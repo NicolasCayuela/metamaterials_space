@@ -1,0 +1,1707 @@
+62	Image method for efficiently simulating small-room acoustics	10.1121/1.382599
+1123	Acoustic control by wave field synthesis	10.1121/1.405852
+1881	Listening: An Introduction to the Perception of Auditory Events	10.2307/3679964
+2046	Analytical expressions for the tonotopic sensory scale	10.1121/1.399849
+2887	Overview of geometrical room acoustic modeling techniques.	10.1121/1.4926438
+4712	Selective Neuronal Entrainment to the Beat and Meter Embedded in a Musical Rhythm	10.1523/jneurosci.3203-12.2012
+5141	Auditory-perceptual interpretation of the vowel	10.1121/1.2024119
+5645	A system for sound analysis/transformation/synthesis based on a deterministic plus stochastic decomposition
+5689	Simulation of the transient and steady-state sound propagation in rooms using a new combined ray-tracing/image-source al	10.1121/1.398336
+8171	Reproduction of plane wave sound fields	10.1121/1.407330
+8636	Frequency selectivity in amplitude-modulation detection	10.1121/1.397956
+8927	Acoustical impedance models for outdoor ground surfaces	10.1016/0022-460x(85)90538-3
+11099	Phase Entrainment of Brain Oscillations Causally Modulates Neural Responses to Intelligible Speech	10.1016/j.cub.2017.11.071
+11143	Robustness and Regularization of Personal Audio Systems	10.1109/tasl.2012.2197613
+13206	Numerical Sound Synthesis	10.1002/9780470749012
+13343	Room Acoustics Simulation Using 3-D Compact Explicit FDTD Schemes	10.1109/tasl.2010.2045179
+13473	Bayesian Inference in Mixtures-of-Experts and Hierarchical Mixtures-of-Experts Models with an Application to Speech Reco	10.1080/01621459.1996.10476965
+14805	Maximization of acoustic energy difference between two spaces.	10.1121/1.3438479
+14891	Acoustic model and evaluation of pathological voice production	10.21437/eurospeech.1993-445
+15113	Learning Neural Acoustic Fields	10.48550/arxiv.2204.00628
+16197	Linear correlates in the speech signal: The orderly output constraint	10.1017/s0140525x98001174
+16766	An Investigation of 2-D Multizone Surround Sound Systems
+16936	Local consonance and the relationship between timbre and scale	10.1121/1.408175
+17079	Automatic detection of discourse structure for speech recognition and understanding	10.1109/asru.1997.658992
+17093	Differential Microphone Arrays	10.1007/1-4020-7769-6_2
+17276	Temporal and spectral estimations of harmonics-to-noise ratio in human voice signals	10.1121/1.419726
+17490	Sound field control with a circular double-layer array of loudspeakers	10.1121/1.4714349
+17589	Hierarchical Organization of Auditory and Motor Representations in Speech Perception: Evidence from Searchlight Similari	10.1093/cercor/bhv136
+17830	Vehicle Speed Estimation Using Acoustic Wave Patterns	10.1109/tsp.2008.2005750
+18265	Self-normalization and noise-robustness in early auditory representations	10.1109/89.294356
+18269	A Unified Theory of Horizontal Holographic Sound Systems
+18486	Aeroacoustics of large wind turbines	10.1121/1.401021
+18917	Sound Field Reproduction Using Planar and Linear Arrays of Loudspeakers	10.1109/tasl.2010.2041106
+19593	Vehicle Speed Estimation Using Acoustic Wave Patterns	10.1109/tsp.2008.2005750
+19857	Open-Sphere Designs for Spherical Microphone Arrays	10.1109/tasl.2006.881671
+19921	Efficient and Accurate Sound Propagation Using Adaptive Rectangular Decomposition	10.1109/tvcg.2009.28
+20036	Local sound field reproduction using digital signal processing	10.1121/1.416060
+20138	Precomputed wave simulation for real-time sound propagation of dynamic sources in complex scenes	10.1145/1833349.1778805
+20605	Sound	10.1515/9780822374824
+20935	Parameter study of sound propagation between city canyons with a coupled FDTD-PE model	10.1016/j.apacoust.2005.09.006
+21135	Acoustic contrast, planarity and robustness of sound zone methods using a circular loudspeaker array	10.1121/1.4866442
+21190	High-order diffraction and diffuse reflections for interactive sound propagation in large environments	10.1145/2601097.2601216
+22037	University physics students’ conceptualizations of factors affecting the speed of sound propagation	10.1080/0950069930150603
+22864	Resonance-frequency discrimination	10.1121/1.396360
+23499	Snoring and Sleep Architecture	10.1164/ajrccm/143.1.92
+24537	Noise Matters	10.4159/9780674287044
+24820	Tree-based State Tying for High Accuracy Acoustic Modeling	10.3115/1075812.1075885
+24938	Identifying students’ mental models of sound propagation: the role of conceptual blending in understanding conceptual ch	10.1103/physrevstper.6.020114
+25533	Parameter study of sound propagation between city canyons with a coupled FDTD-PE model	10.1016/j.apacoust.2005.09.006
+25833	Improved microphone array configurations for auralization of sound fields by Wave Field Synthesis.
+25896	Active noise control using a steerable parametric array loudspeaker	10.1121/1.3409483
+26378	A VARIATIONAL APPROACH FOR THE STUDY OF OUTDOOR SOUND PROPAGATION AND APPLICATION TO RAILWAY NOISE	10.1006/jsvi.1997.1407
+27033	Perception of intonational contours on given and new referents: a completion study and an eyemovement experiment	10.1515/9783110219234.235
+27094	Sound Field Recording Using Distributed Microphones Based on Harmonic Analysis of Infinite Order	10.1109/lsp.2017.2775242
+27561	Visualization of sound propagation and scattering in rooms	10.1250/ast.23.40
+27564	A Practical Handbook of Speech Coders	10.1201/9781420036824
+28904	Cortical Correlates of the Auditory Frequency-Following and Onset Responses: EEG and fMRI Evidence	10.1523/jneurosci.1265-16.2016
+29611	Spatial Aliasing Artifacts Produced by Linear and Circular Loudspeaker Arrays used for Wave Field Synthesis
+31554	Picture My Voice : Audio to Visual Speech Synthesis using Artificial Neural Networks
+31711	Wave-based sound propagation in large open scenes using an equivalent source formulation	10.1145/2451236.2451245
+31782	Sound Propagation: An Impedance Based Approach	10.1002/9780470825853
+31785	Parametric wave field coding for precomputed sound propagation	10.1145/2601097.2601184
+32080	Signal processing for melody transcription
+32704	Time Domain Optimization of Filters Used in a Loudspeaker Array for Personal Audio	10.1109/taslp.2015.2456428
+34967	NUMERICAL MODELLING OF THE SOUND FIELD NEAR A TALL BUILDING WITH BALCONIES NEAR A ROAD	10.1006/jsvi.1996.0584
+35441	Internet of Things for Noise Mapping in Smart Cities: State of the Art and Future Directions	10.1109/mnet.011.1900634
+35546	Accuracy and variability of acoustic measures of voicing onset	10.1121/1.1536169
+37455	On the minimum-phase approximation of head-related transfer functions	10.1109/aspaa.1995.482964
+37526	Personal audio with a planar bright zone	10.1121/1.4893909
+37528	Analysis and control of multi-zone sound field reproduction using modal-domain approach	10.1121/1.4963084
+37632	A scale model experiment for the study of sound propagation in urban areas	10.1016/s0003-682x(00)00028-1
+38117	Hearing Two Things at Once: Neurophysiological Indices of Speech Segregation and Identification	10.1162/0898929053747621
+38217	Sound-producing sources as objects of perception: Rate normalization and nonspeech perception	10.1121/1.399701
+38977	Spherical Microphone Arrays for 3D Sound Recording	10.1007/1-4020-7769-6_3
+39714	An experimental evaluation of regular polyhedron loudspeakers as omnidirectional sources of sound	10.1121/1.2221552
+39930	The Design of Precisely Coincident Microphone Arrays for Stereo and Surround Sound
+40396	Adaptive 3D Sound Systems	10.1007/978-1-4419-8776-1
+41966	Sound reinforcement by wavefield synthesis : Adaptation of the synthesis operator to the loudspeaker directivity charact
+42668	The C/D Model and Prosodic Control of Articulatory Behavior	10.1159/000028467
+43572	Human Auditory Cortical Processing of Changes in Interaural Correlation	10.1523/jneurosci.1266-05.2005
+43625	Numerical Simulation of the Effect of Trees on Downwind Noise Barrier Performance
+45317	On removing the Doppler frequency shift from array measurements of railway noise	10.1016/0022-460x(88)90344-6
+46097	Wave-domain adaptive filtering: acoustic echo cancellation for full-duplex systems based on wave-field synthesis	10.1109/icassp.2004.1326777
+46108	Finite difference computation of head-related transfer function for human hearing	10.1121/1.1561495
+46142	Sound Localization	10.1007/978-1-4612-2728-1_5
+46482	Development of an analytical model for outdoor sound propagation within the harmonoise project
+46485	Wave-ray coupling for interactive sound propagation in large complex scenes	10.1145/2508363.2508420
+46523	Temporal masking effects: I. Broad band noise masker
+47147	Speech Fingerprint to Identify Isolated Word-Person
+47404	Source and Listener Directivity for Interactive Wave-Based Sound Propagation	10.1109/tvcg.2014.38
+48185	Spherical loudspeaker array for local active control of sound	10.1121/1.3110131
+48470	Sound propagation through vegetation	10.1016/0022-460x(82)90387-x
+50173	A Comparison of Wave Field Synthesis and Higher-Order Ambisonics with Respect to Physical Properties and Spatial Samplin
+50251	Calculation of Head-Related Transfer Functions for Arbitrary Field Points Using Spherical Harmonics Decomposition	10.3813/aaa.918493
+50470	Multiple-Speaker Localization Based on Direct-Path Features and Likelihood Maximization with Spatial Sparsity Regulariza	10.1109/taslp.2017.2740001
+51160	Articulatory Control of HMM-Based Parametric Speech Synthesis Using Feature-Space-Switched Multiple Regression	10.1109/tasl.2012.2215600
+53541	A Unified Approach to Content-Based and Fault-Tolerant Music Recognition	10.1109/tmm.2004.834859
+54916	Supersonic Technology Concept Aeroplanes for Environmental Studies	10.2514/6.2020-0263
+55194	Hearing Loss among HIV-Seropositive and HIV-Seronegative Men and Women	10.1001/jamaoto.2014.3302
+55208	Interpersonal Agreement and Disagreement During Face-to-Face Dialogue: An fNIRS Investigation	10.3389/fnhum.2020.606397
+56131	The 2.5-dimensional equivalent sources method for directly exposed and shielded urban canyons	10.1121/1.2783197
+56151	Room Impulse Response Synthesis and Validation Using a Hybrid Acoustic Model	10.1109/tasl.2013.2263139
+57604	Experimental study of sound propagation in a street	10.1016/j.apacoust.2004.07.014
+57721	Regression and Classification for Direction-of-Arrival Estimation with Convolutional Recurrent Neural Networks	10.21437/interspeech.2019-1111
+57786	Auralization of Accelerating Passenger Cars Using Spectral Modeling Synthesis	10.3390/app6010005
+58676	A superdirective array of phase shift sources	10.1121/1.4733556
+58925	Acoustic centering of sources measured by surrounding spherical microphone arrays	10.1121/1.3624825
+59204	A Comparison of Different Conceptual Change Pedagogies Employed Within the Topic of “Sound Propagation”	10.1007/s10956-010-9266-z
+60292	Performance analysis of microphone array methods	10.1016/j.jsv.2017.04.030
+61619	Extension of an Analytic Secondary Source Selection Criterion for Wave Field Synthesis
+61622	Surround System Based on Three-Dimensional Sound Field Reconstruction
+62050	Scene-Aware Audio Rendering via Deep Acoustic Analysis	10.1109/tvcg.2020.2973058
+62161	Prosodic pitch processing is represented in delta-band EEG and is dissociable from the cortical tracking of other acoust	10.1111/ejn.14510
+64561	Acoustic pulse propagation near a right-angle wall	10.1121/1.2180530
+64856	Optimal design of loudspeaker arrays for robust cross-talk cancellation using the Taguchi method and the genetic algorit	10.1121/1.1880852
+65239	Sound attenuation in forests	10.1016/0022-460x(84)90380-8
+66457	Product directivity models for parametric loudspeakers	10.1121/1.3682035
+66493	Analytical driving functions for higher order Ambisonics	10.1109/icassp.2008.4517624
+68127	Controlled sound field with a dual layer loudspeaker array	10.1016/j.jsv.2014.03.025
+68161	Design of a Loudspeaker Array for Personal Audio in a Car Cabin	10.17743/jaes.2016.0065
+68613	Voice analysis during bad news discussion in oncology: reduced pitch, decreased speaking rate, and nonverbal communicati	10.1007/s00520-011-1187-8
+69808	Plane-wave decomposition analysis for spherical microphone arrays	10.1109/aspaa.2005.1540191
+69972	HRTF personalization modeling based on RBF neural network	10.1109/icassp.2013.6638350
+71551	The Effect of Sustained Phonation at High and Low Pitch on Vocal Jitter and Shimmer	10.1159/000266266
+71603	3D sound scattering by rigid barriers in the vicinity of tall buildings	10.1016/s0003-682x(01)00004-4
+71849	Model selection in acoustic modeling	10.21437/eurospeech.1999-274x
+72216	The Parametric Aircraft Noise Analysis Module - status overview and recent applications	10.2514/6.2011-2855
+73566	Fast Time-Domain Edge-Diffraction Calculations for Interactive Acoustic Simulations	10.1155/2007/63560
+74146	Improving future low-noise aircraft technologies using experimental perception-based evaluation of synthetic flyovers.	10.1016/j.scitotenv.2019.07.253
+75692	Reduction of the performance of a noise screen due to screen-induced wind-speed gradients. Numerical computations and wi	10.1121/1.426835
+75718	An overview of directivity control methods of the parametric array loudspeaker	10.1017/atsip.2014.18
+76209	Identifying Students' Models of Sound Propagation	10.1119/perc.2002.pr.006
+76210	Noise pollution and its impact on human health and the environment	10.1016/b978-0-12-809582-9.00019-0
+76317	Sound propagation in a street	10.1016/0022-460x(76)90814-2
+77451	Semantic speech editing	10.1145/985692.985759
+77648	The effect of cross-spectrum correlation on the detectability of a noise band	10.1121/1.394839
+79341	Optimization of radial inflow wind turbines for urban wind energy harvesting	10.1016/j.energy.2020.117772
+79925	Aircraft noise modelling for environmental assessment around airports	10.1016/s0003-682x(97)00101-1
+82142	Ambiophonic Principles for the Recording and Reproduction of Surround Sound for Music
+82274	Models of Sound Localization	10.1007/0-387-28863-5_8
+82335	A Tool for Low Noise Procedures Design and Community Noise Impact Assessment: The Rotorcraft Noise Model (RNM)
+82499	Microphone arrays and sound field decomposition for dynamic binaural recording	10.14279/depositonce-5082
+82806	Neural Acoustic Context Field: Rendering Realistic Room Impulse Response With Neural Fields	10.48550/arxiv.2309.15977
+82808	Numerical analysis of sound propagation in rooms using the finite difference time domain method	10.1121/1.4787029
+82841	Cortical correlates of the auditory frequency-following and onset responses: EEG and fMRI evidence	10.1101/076448
+82905	Predicted ground effect for highway noise	10.1016/0022-460x(82)90249-8
+84349	Phone recognition from ultrasound and optical video sequences for a silent speech interface	10.21437/interspeech.2008-528
+84493	Auralization of air vehicle noise for community noise assessment	10.1007/s13272-019-00373-6
+84762	Mathematically trivial control of sound using a parametric beam focusing source	10.1121/1.3514543
+85020	Comparison of sound propagation and perception of three types of backup alarms with regards to worker safety	10.4103/1463-1741.121249
+85453	Fluctuation Strength of Modulated Tones and Broadband Noise	10.1007/978-3-642-69257-4_41
+87149	Sound Field Analysis along a Circle and Its Applications to HRTF Interpolation
+87228	Effect of room absorption on human vocal output in multitalker situations	10.1121/1.2821410
+87935	A Comparison of Dynamics in Major- and Minor-key Works	10.18061/1811/31941
+87941	Diffraction Kernels for Interactive Sound Propagation in Dynamic Environments	10.1109/tvcg.2018.2794098
+88473	EchoWhisper	10.1145/3411830
+89494	Probabilistic models for the transcription of single-voice melodies
+89519	Real-time prediction framework for frequency-modulated multirotor noise	10.1063/5.0081103
+89634	AN EFFICIENT HOLY QURAN RECITATION RECOGNIZER BASED ON SVM LEARNING MODEL	10.5455/jjcit.71-1593380662
+89709	Application of Acoustic Radiation Modes in the Directivity Control by a Spherical Loudspeaker Array	10.3813/aaa.918253
+89804	Interior and exterior sound field control using general two-dimensional first-order sources	10.1121/1.3518772
+89874	A GENERIC APPROACH TO SYNTHESIZE OPTIMAL ARRAY MICROPHONE ARRANGEMENTS
+90136	Optimal Model-Based Beamforming and Independent Steering for Spherical Loudspeaker Arrays	10.1109/tasl.2011.2116011
+92582	Noise Reduction Techniques	10.1007/978-1-4614-7834-8_8
+92787	A Noise and Emissions Assessment of the N3-X Transport	10.2514/6.2014-0594
+92925	Comparison of Noise Compensation Methods for Room Acoustic Impulse Response Evaluations	10.3813/aaa.918711
+92928	SPHERICAL HARMONICS, SINGULAR-VALUE DECOMPOSITION AND THE HEAD-RELATED TRANSFER FUNCTION	10.1006/jsvi.2000.3227
+92973	Annoyance of bandpass-filtered noises in relation to the factor extracted from autocorrelation function (L)	10.1121/1.1782931
+93132	Assessing Spherical Harmonics Interpolation of Time-Aligned Head-Related Transfer Functions	10.17743/jaes.2020.0070
+93196	Interactive sound propagation using compact acoustic transfer operators	10.1145/2077341.2077348
+93391	Sound Synthesis, Propagation, and Rendering: A Survey	10.48550/arxiv.2011.05538
+93565	Combining VR Visualization and Sonification for Immersive Exploration of Urban Noise Standards	10.3390/mti3020034
+93566	Nonlinear speech enhancement by virtual increase of channels and maximum SNR beamformer	10.1186/s13634-015-0301-3
+95809	Three Dimensional Sound Field Reproduction using Multiple Circular Loudspeaker Arrays: Functional Analysis Guided Approa	10.1109/taslp.2014.2324182
+95824	On the use of microphone arrays to visualize spatial sound field information	10.1016/j.apacoust.2013.02.004
+95920	FREEWAY SPEED DISTRIBUTION AND ACCELERATION NOISE : CALCULATIONS FROM A STOCHASTIC CONTINUUM THEORY AND COMPARISION WITH
+96042	Grating lobe elimination in steerable parametric loudspeaker	10.1109/tuffc.2011.1821
+96095	Comparison of Head-Related Transfer Functions Pre-Processing Techniques for Spherical Harmonics Decomposition	10.14279/depositonce-15235
+98478	The Gift of Speech: Readings in the Analysis of Speech and Voice	10.2307/415836
+98602	A Hybrid Method Combining Synthesis of a Sound Field and Control of Acoustic Contrast
+98717	A Layer Model of Sound Quality	10.21437/pqs.2010-4
+98738	Beamforming in a reverberant environment using numerical and experimental steering vector formulations	10.1016/j.ymssp.2016.12.025
+98796	The effect of buildings on acoustic pulse propagation in an urban environment	10.1121/1.3277245
+98870	A fast calculation method of the head-related transfer functions for multiple source points based on the boundary elemen	10.1250/ast.24.259
+98895	Predicted flight procedures for minimum noise impact	10.1016/s0003-682x(97)00108-4
+98903	Updating 2D acoustic models with the constitutive relation error method	10.1016/j.jsv.2003.10.027
+99614	Computationally-Efficient Simulation of Late Reverberation for Inhomogeneous Boundary Conditions and Coupled Rooms	10.17743/jaes.2022.0053
+101485	Auditory space expansion via linear filtering	10.1121/1.401293
+101816	Virtual Sound Source Rendering Using a Multipole-Expansion and Method-of-Moments Approach
+101836	A new method for global sound field reproduction based on Kirchhoff's integral equation
+101888	Realization of an omnidirectional source of sound using parametric loudspeakers	10.1121/1.4817905
+101950	Sonel mapping: acoustic modeling utilizing an acoustic version of photon mapping	10.1109/have.2004.1391872
+101991	Binaural Reproduction of Finite Difference Simulations Using Spherical Array Processing	10.1109/taslp.2015.2468066
+102308	Comparison of Different Egocentric Pointing Methods for 3D Sound Localization Experiments	10.3813/aaa.918928
+102369	Sound propagation in realistic interactive 3D scenes with parameterized sources using deep neural operators	10.1073/pnas.2312159120
+102944	IDENTIFYING STUDENTS' MENTAL MODELS OF SOUND PROPAGATION
+104861	A novel discontinuity metric for unit selection text-to-speech synthesis.
+105224	Infants' detection of analogs of 'motherese' in noise
+105225	Spatiotemporal Gradient Analysis of Differential Microphone Arrays
+105258	Numerical modeling of urban sound fields by a diffusion process	10.1016/s0003-682x(02)00011-7
+105419	Experimental validation of sound field control with a circular double-layer array of loudspeakers	10.1121/1.4792486
+105442	Prediction of A-weighted aircraft noise based on measured directivity patterns	10.1016/0003-682x(88)90079-5
+105452	Combined wave and ray based room acoustic simulations of audio systems in car passenger compartments, Part I: Boundary a	10.1016/j.apacoust.2013.07.021
+105474	Estimation of the acoustic field directionality by use of planar and volumetric arrays via the Fourier series method and	10.1121/1.401628
+105620	Investigation into the feasibility of using a parametric array control source in an active noise control system
+105749	Acoustic parameters of voluntary cough in healthy non-smoking subjects	10.1046/j.1440-1843.2000.00259.x
+108614	Neural tracking measures of speech intelligibility: Manipulating intelligibility while keeping acoustics unchanged	10.1073/pnas.2309166120
+108863	Politeness and voice quality - the alternative method to measure aspiration noise	10.21437/speechprosody.2004-49
+108874	Moving horizon optimal quantizer for audio signals
+108977	Design of a Highly Directional Endfire Loudspeaker Array
+109132	Plane arrays - Fundamental investigations for correct steering by means of sound field calculations	10.1016/j.wavemoti.2006.10.003
+109284	Quantifying scattered sound energy from a single tree by means of reverberation time	10.1121/1.4808175
+109383	Designing the Wiener post-filter for diffuse noise suppression using imaginary parts of inter-channel cross-spectra	10.1109/icassp.2010.5496202
+109442	Characteristics of Early Transient, Persistent, and Late Onset Wheezers at 9 to 11 Years of Age	10.1080/02770900600878974
+109637	Simulation of outdoor sound propagation with a transmission line matrix method	10.1016/j.apacoust.2005.10.006
+110092	FAST EDGE-DIFFRACTION FOR SOUND PROPAGATION IN COMPLEX VIRTUAL ENVIRONMENTS
+110126	Spatial extrapolation of early room impulse responses in local area using sparse equivalent sources and image source met	10.1016/j.apacoust.2021.108027
+110129	Reduced object related negativity response indicates impaired auditory scene analysis in adults with autistic spectrum d	10.7717/peerj.261
+110344	Pyramid Tracing vs. Ray Tracing for the simulation of sound propagation in large rooms.	10.2495/comac950131
+112693	Concepts Behind Sound Quality: Some Basic Considerations
+112909	Combined wave and ray based room acoustic simulations of audio systems in car passenger compartments, Part II: Compariso	10.1016/j.apacoust.2013.07.020
+112970	Zones of quiet in a broadband diffuse sound field	10.1121/1.1377632
+113174	Detection of silent temporal gaps between narrow-band noise markers having second-formantlike properties of voiceless st	10.1121/1.405550
+114233	Determination of masking-level differences in a reverberant environment	10.1121/1.381405
+115558	Incorporating source directivity in wave-based virtual acoustics: Time-domain models and fitting to measured data.	10.1121/1.5130194
+116525	Robust Fourier descriptors for characterizing amplitude-modulated waveform shapes	10.1121/1.409961
+116726	Combined Features and Kernel Design for Noise Robust Phoneme Classification Using Support Vector Machines	10.1109/tasl.2010.2090657
+116889	Digital Signal Processing in Audio and Acoustical Engineering	10.1201/9781315117881
+116956	Determination of acoustic directivity from microphone array measurements using correlated monopoles	10.2514/6.2008-2855
+117044	Theoretical and experimental analysis of the electromechanical behavior of a compact spherical loudspeaker array for dir	10.1121/1.3500689
+117212	Prewhitening for intelligibility gain in hearing aid arrays	10.1121/1.406676
+117236	Orthogonal acoustical factors of sound fields in a forest compared with those in a concert hall	10.1121/1.424360
+117359	Reproduction of focused sources by the spectral division method	10.1109/isccsp.2010.5463335
+117378	W-Panning and O-Format, Tools for Object Spatialization
+117421	On the Influence of Continuous Subject Rotation During High-Resolution Head-Related Transfer Function Measurements	10.1109/taslp.2019.2894329
+117623	Learning Acoustic Scattering Fields for Dynamic Interactive Sound Propagation	10.1109/vr50410.2021.00111
+118135	Enhancement of alaryngeal speech by adaptive filtering	10.1109/icslp.1996.607475
+120891	The contribution of the murmur and vowel to the place of articulation distinction in nasal consonants	10.1121/1.410465
+121117	Acoustic and Electrical Pattern Analysis of Consonant Perceptual Cues Used by Cochlear Implant Users	10.1159/000072000
+121119	Vowels and Consonants in the Brain: Evidence from Magnetoencephalographic Studies on the N1m in Normal-Hearing Listeners	10.3389/fpsyg.2016.01413
+121133	Is My Decoder Ambisonic
+121266	Reducing Screen-Induced Refraction of Noise Barriers in Wind by Vegetative Screens
+121369	Towards optimal loudspeaker placement for sound field reproduction	10.1109/icassp.2013.6637661
+121449	Practical Processors and Programs for Digital Reverberation
+121712	Generating dual beams from a single steerable parametric loudspeaker	10.1016/j.apacoust.2015.05.004
+121747	Formant extraction from phase using weighted group delay function	10.1049/el:19891080
+121788	Design of Spatial Microphone Arrays for Sound Field Interpolation	10.1109/jstsp.2015.2412097
+125804	The Rapid Emergence of Musical Pitch Structure in Human Cortex	10.1523/jneurosci.1399-19.2020
+125808	The Wave-Field Synthesis Concept Applied to Sound Reinforcement Restriction and Solutions
+125814	Perceptual Evaluation of Focused Sources in Wave Field Synthesis
+125955	Acoustic contrast sensitivity to transfer function errors in the design of a personal audio system	10.1121/1.4809778
+126040	Acoustic modelling for indoor and outdoor spaces	10.1080/19401493.2015.1001616
+126041	Combined Wave And Ray Based Room Acoustic Simulations Of Small Rooms
+126119	Perceptual loss function for neural modeling of audio systems	10.1109/icassp40776.2020.9052944
+126167	Evidence of chaos in phonatory samples	10.21437/eurospeech.1991-41
+126299	Acoustic beamforming for the ranking of aircraft noise
+126357	Optimizing the Planarity of Sound Zones
+126394	A new theory for high definition virtual acoustic display named ADVISE*	10.1250/ast.24.276
+126507	A novel beamformer array design for noise source location from intermediate measurement distances	10.1121/1.4780077
+126578	Time-shift, trial, and gender effects on vocal perturbation measures	10.1016/s0892-1997(05)80121-3
+126677	Spectral shape discrimination of narrow-band sounds	10.1121/1.404431
+126679	Construction of an Omnidirectional Parametric Loudspeaker Consisting in a Spherical Distribution of Ultrasound Transduce	10.3390/s18124317
+127385	Amplitude Matching for Multizone Sound Field Control	10.1109/taslp.2022.3231715
+127463	Near-Field Acoustic Source Localization Using Spherical Harmonic Features	10.1109/taslp.2019.2939782
+127467	Perception and Acoustic Studies of Vowel Intelligibility in Dysphonic Speech.	10.1016/j.jvoice.2019.12.022
+127627	Subjective duration and temporal masking patterns of broadband noise impulses	10.1121/1.381277
+130306	A global, boundary-centric framework for unit selection text-to-speech synthesis	10.1109/tsa.2005.858048
+130673	Digital Signal Processing Tools for Loudspeaker Evaluation and Discrete-Time Crossover Design
+130823	Efficient numerical modeling of traffic noise	10.1121/1.3273890
+130860	Reduced Order Modeling Methods for Aviation Noise Estimation	10.3390/su13031120
+131160	Sound Reproduction	10.4324/9780080888019
+131230	Acoustic contrast control in an arc-shaped area using a linear loudspeaker array	10.1121/1.4906184
+131325	Experiments of multichannel least-square methods for sound field reproduction inside aircraft mock-up: Objective evaluat	10.1016/j.jsv.2016.04.027
+131547	One-dimensional transport equation models for sound energy propagation in long spaces: Simulations and experiments	10.1121/1.3303981
+131577	Computation of Spherical Harmonic Representations of Source Directivity Based on the Finite-Distance Signature	10.1109/taslp.2020.3037471
+132353	Numerical modelling of sound propagation to closed urban courtyards
+132366	Sound propagation in periodic urban areas	10.1063/1.4725487
+132387	AV-GS: Learning Material and Geometry Aware Priors for Novel View Acoustic Synthesis	10.48550/arxiv.2406.08920
+132398	Listen2Scene: Interactive material-aware binaural sound propagation for reconstructed 3D scenes	10.1109/vr58804.2024.00048
+132444	Phonetic characteristics of vocalizations during pain	10.1097/pr9.0000000000000597
+133379	A Holy Quran Reader/Reciter Identification System Using Support Vector Machine	10.18178/ijmlc.2019.9.4.826
+134287	Directional sources and listeners in interactive sound propagation using reciprocal wave field coding	10.1145/3386569.3392459
+136337	A psychoacoustical preprocessing technique for virtual bass enhancement of the parametric loudspeaker	10.1109/icassp.2013.6637603
+136390	A new analytical method for the calculation of outdoor noise propagation	10.1016/s0003-682x(98)00047-4
+136640	Analytical methods of generating multiple sound zones for open and baffled circular loudspeaker arrays	10.1109/waspaa.2015.7336920
+136668	Acoustic Fly-Over Studies of F/A-18 E/F Aircraft During FCLP Mission	10.2514/6.2003-3330
+136675	Quiet zone generation in an acoustic free field using multiple parametric array loudspeakers	10.1121/10.0009587
+136814	An experimental investigation about parameters’ effects on spurious sound in parametric loudspeaker	10.1016/j.apacoust.2018.12.015
+136835	Random process-based stochastic analysis of multirotor hovering noise under rotational speed fluctuations	10.1063/5.0071850
+137039	The wind effect on sound propagation over urban areas: Predictions for generic urban sections	10.1016/j.buildenv.2018.08.041
+137042	Sound propagation over soft ground without and with crops and potential for surface transport noise attenuation	10.1121/1.4904502
+137604	Application of the transmission line matrix method for outdoor sound propagation modelling - Part 1: Model presentation 	10.1016/j.apacoust.2013.07.011
+137623	On the use of leaky modes in open waveguides for the sound propagation modeling in street canyons.	10.1121/1.3259845
+137626	Joint perceptual decision-making: a case study in explanatory pluralism	10.3389/fpsyg.2014.00330
+137638	SynCoPation: Interactive Synthesis-Coupled Sound Propagation	10.1109/tvcg.2016.2518421
+137712	Personal Sound Zones by Subband Filtering and Time Domain Optimization	10.1109/taslp.2020.3023628
+141444	Characterization of Spherical Loudspeaker Arrays
+141491	An Alternative Ambisonics Formulation: Modal Source Strength Matching and the Effect of Spatial Aliasing
+141606	Auditory filter shapes at high frequencies	10.1121/1.413313
+141624	Interpositional Transfer Function for 3D-Sound Generation*
+141656	Synthesis of Noise of Operating Vehicles: Development within SILENCE of a Tool with Listening Features	10.1007/978-3-540-74893-9_45
+141671	Acoustical Properties of Farmland	10.1006/jaer.2000.0547
+141701	Design of a Prototype Variable Directivity Loudspeaker for Improved Surround Sound Reproduction in Rooms
+141827	On Analytic Methods for 2.5-D Local Sound Field Synthesis Using Circular Distributions of Secondary Sources	10.1109/taslp.2016.2531902
+141931	Measurement and modeling techniques for directional sound radiation from the mouth	10.1109/aspaa.1999.810880
+142168	Angular and Radial Directivity Control for Spherical Loudspeaker Arrays
+142184	Audio and Speech Processing with MATLAB	10.1201/9780429444067
+142185	Noise measurements
+142188	Acoustics. Loudness scaling by means of categories	10.3403/30065338
+142279	Cross-Speaker Silent-Speech Command Word Recognition Using Electro-Optical Stomatography	10.1109/icassp40776.2020.9053447
+142295	A theoretical study of sound field reconstruction techniques
+142385	Assessing the anisotropic features of spatial impulse responses	10.25836/sasp.2019.32
+142514	Recent developments in sound quality evaluation
+142688	Sound quality assessment of a medium-range aircraft with enhanced fan-noise shielding design	10.1007/s13272-021-00515-9
+143411	I-Simpa, a graphical user interface devoted to host 3D sound propagation numerical codes
+143418	Model study of the sound propagation behind barriers of finite length	10.1121/1.399177
+143442	Diffraction-Aware Sound Localization for a Non-Line-of-Sight Source	10.1109/icra.2019.8794093
+143464	Overestimated time-to-collision for quiet vehicles: Evidence from a study using a novel audiovisual virtual-reality syst	10.1016/j.aap.2022.106778
+143669	Loudness and masking patterns of narrow noise bands
+146176	Breaking down the cocktail party: Attentional modulation of cerebral audiovisual speech processing	10.1016/j.neuroimage.2020.117365
+147119	Simulation of Room Acoustics using 2-D Digital Waveguide Meshes	10.1109/icassp.2006.1661275
+147451	Corpus-based unit selection for natural-sounding speech synthesis
+147586	A Compact 120 Independent Element Spherical Loudspeaker Array with Programable Radiation Patterns
+147600	Visualization and Analysis Tools for Low-Frequency Propagation in a Generalized 3D Acoustic Space*
+147755	Analogies and differences between three methods for sound field reproduction
+147971	Local Sound Field Synthesis by Virtual Secondary Sources
+147983	Comparing the order of a polynomial phase model for the synthesis of quasi-harmonic audio signals	10.1109/aspaa.2003.1285864
+148052	Sound in the Time Domain	10.1007/978-981-10-5889-9
+148083	An analytical model for a dodecahedron loudspeaker applied to the design of omni-directional loudspeaker arrays	10.1016/j.apacoust.2014.03.023
+148156	A robust sparse approach to acoustic impulse response shaping	10.1109/icassp.2015.7178067
+148229	An Energy Interpretation of the Kirchhoff-Helmholtz Boundary Integral Equation and its Application to Sound Field Synthe	10.3813/aaa.918770
+148259	Characterisation of an airborne sound source for use in a virtual acoustic prototype	10.1016/j.jsv.2006.03.017
+148404	Optimal Higher Order Ambisonics Encoding With Predefined Constraints	10.1109/tasl.2011.2164532
+148413	Combination of robust adaptive beam-forming with acoustic echo cancellation for acoustic human/machine front-ends
+148530	An analytical approach to sound field reproduction with a movable sweet spot using circular distributions of loudspeaker	10.1109/icassp.2009.4959573
+148606	Variable Acoustics by Wave Field Synthesis
+148725	Weighted Pressure and Mode Matching for Sound Field Reproduction: Theoretical and Experimental Comparisons	10.17743/jaes.2022.0058
+148812	A computationally efficient feedforward time-frequency-domain hybrid active sound profiling algorithm for vehicle interi	10.1016/j.ymssp.2023.110279
+148835	Representation of sound fields for audio recording and reproduction
+153577	The soundscape of the Trevi fountain in Covid-19 silence	10.1515/noise-2020-0018
+154153	Estimating Room Impulse Responses from Recorded Balloon Pops
+154171	Design of a Loudspeaker System with a Low-Frequency Cardiodlike Radiation Pattern
+154236	Sound propagation from the inside to the outside of a room through an aperture	10.1016/0003-682x(90)90057-2
+154646	Assessment of acoustic metawindow unit through psychoacoustic analysis and human perception	10.1016/j.apacoust.2022.108885
+154718	Active Noise Control Using High-Directional Parametric Loudspeaker	10.1299/jee.6.140
+154747	Exploiting ground effects for surface transportnoise abatement	10.1515/noise-2016-0001
+154831	Acoustics. Determination of sound power levels and sound energy levels of noise sources using sound pressure. Survey met	10.3403/30094857
+154886	Generation of multiple sound zones by spatial filtering in wavenumber domain using a linear array of loudspeakers	10.1109/icassp.2014.6854500
+154909	Evolutionary array optimization for multizone sound field reproduction	10.1121/10.0010309
+155033	Influence of measurement time on acoustic noise uncertainty	10.1109/i2mtc.2017.7969850
+155057	A simple model for estimating excess attenuation of road traffic noise.	10.1250/ast.8.13
+155114	Aspects of ground effect modeling	10.1121/1.3500694
+155129	Full-scale measurements for noise transmission in tunnels	10.1121/1.1859251
+155170	An open source finite-difference time-domain solver for room acoustics using graphics processing units
+156248	SPPS, a particle-tracing numerical code for indoor and outdoor sound propagation prediction
+156272	Adaptive impulse response modeling for interactive sound propagation	10.1145/2856400.2856414
+156306	The image edge model	10.1051/aacus/2021010
+156314	Capturing the dynamics of peripersonal space by integrating sound propagation properties and expectancy effects	10.1101/756783
+156336	Three-dimensional wave-domain acoustic contrast control using a circular loudspeaker array.	10.1121/1.5110746
+156640	Precise model measurements versus theoretical prediction of barrier insertion loss in presence of the ground	10.1121/1.388722
+160856	Word and Feature Identification by Profoundly Deaf Teenagers Using the Queen's University Tactile Vocoder	10.1044/jshr.3001.137
+161067	Conversion of Discretely Sampled Sound Field Data to Auralization Formats
+161349	Empirical revision of noise mapping	10.1016/j.apacoust.2010.10.012
+161451	Loudspeaker placement for sound field reproduction by constrained matching pursuit	10.1109/waspaa.2013.6701838
+161454	Investigation of noise-shielding efficiency with the method of sequences of maximum length in application to the problem	10.1134/s1063771017040017
+161588	Theoretical and experimental comparative analysis of beamforming methods for loudspeaker arrays under given performance 	10.1016/j.jsv.2016.03.005
+161603	A novel approach for implementing pitch prediction in sub-band coding	10.1109/icassp.1979.1170658
+161664	Precise control of beam direction and beamwidth of linear loudspeaker arrays	10.1109/sam.2004.1503006
+161878	Equal-loudness level contours for pure tone under free field listening conditions. (I). Some data and considerations on 	10.1250/ast.10.329
+161912	Experimental Evaluation of Distortion in Amplitude Modulation Techniques for Parametric Loudspeakers	10.3390/app10062070
+161949	Reproduction of Nearby Sound Sources Using Higher-Order Ambisonics with Practical Loudspeaker Arrays	10.3813/aaa.918491
+162224	Application of the transmission line matrix method for outdoor sound propagation modelling - Part 1: Model presentation 	10.1016/j.apacoust.2013.07.011
+162347	On the acoustic radiation modes of compact regular polyhedral arrays of independent loudspeakers	10.1121/1.3605528
+162391	Comparison of pressure-matching and mode-matching beamforming methods for circular loudspeaker arrays
+163398	POROUS MATERIALS FOR SCALE MODEL EXPERIMENTS IN OUTDOOR SOUND PROPAGATION	10.1006/jsvi.1996.0389
+163418	Improvement of electrolaryngeal speech by introducing normal excitation information	10.21437/eurospeech.1999-84
+163422	Ambient sound propagation	10.1145/3272127.3275100
+163456	Urban Sound Auralization and Visualization Framework-Case Study at IHTApark	10.3390/su14042026
+163468	Numerical studies on small rotor configurations with validation using acoustic wind tunnel data	10.1007/s13272-023-00671-0
+163536	How Face Masks Affect Acoustic and Auditory Perceptual Characteristics of the Singing Voice.	10.1016/j.jvoice.2021.02.028
+164913	Speech Features Extraction Techniques for Robust Emotional Speech Analysis/Recognition	10.17485/ijst/2017/v10i3/110571
+168426	Adversarial Attacks on Automatic Speech Recognition (ASR): A Survey	10.1109/access.2024.3416965
+168475	Wide-Band Pitch Estimation for Natural Sound Sources with Inharmonicities
+168502	Sound Zones: On the Effect of Ambient Temperature Variations in Feed-Forward Systems
+168578	The synthesis of sound figures	10.1007/s11045-013-0261-4
+168777	Assessing the shielding of engine noise by the wings for current aircraft using model predictions and measurements	10.1121/1.5020798
+169060	Psychoacoustics and Sound Quality Metrics
+169077	Effect of blade flutter and electrical loading on small wind turbine noise	10.1016/j.renene.2012.08.057
+169455	Research on an improved amplitude modulation method of audio directional loudspeaker	10.1109/icalip.2008.4589991
+169465	Noise Reduction Potential of Large, Over-the-Wing Mounted, Advanced Turbofan Engines	10.13140/rg.2.1.1373.9608
+169506	High order Ambisonic decoding method for irregular loudspeaker arrays
+169628	Adaptive array reduction method for acoustic beamforming array designs	10.1121/1.5090191
+169671	Sound propagation in the vicinity of an isolated building: An experimental investigation	10.1121/1.2945151
+169691	The Influence of Age on Estimating Sound Change Acoustically From Longitudinal Data	10.4324/9781315696591-6
+169742	Scaling model for a speed-dependent vehicle noise spectrum	10.1016/j.jtte.2017.05.001
+169788	Optimal Conceptual Design of Aircraft Including Community Noise Prediction	10.2514/6.2006-2621
+169934	Local Time-Domain Spherical Harmonic Spatial Encoding for Wave-Based Acoustic Simulation	10.1109/lsp.2019.2902509
+169945	Analysis of Nonstandard Noise Dosimeter Microphone Positions	10.1080/15459620701879438
+170023	Objective and subjective comparison of electrodynamic and MAP loudspeakers for Wave Field Synthesis
+170259	TENET: A Time-Reversal Enhancement Network for Noise-Robust ASR	10.1109/asru51503.2021.9687924
+171133	Sound propagation over vegetation-covered ground
+171156	Spatial Sound Rendering - A Survey	10.9781/ijimai.2018.06.001
+171169	Fast Geometric Sound Propagation with Finite-Edge Diffraction
+175970	Complexity analysis of normal and deaf infant cry acoustic waves
+176130	A real-time Cantonese text-to-audiovisual speech synthesizer	10.1109/icassp.2004.1326070
+176186	Parallel Reference Speaker Weighting for Kinematic-Independent Acoustic-to-Articulatory Inversion	10.1109/taslp.2016.2588340
+176696	Errors in two-point sound reproduction	10.1121/1.1928787
+176856	Variable Acoustics by Wavefield Synthesis: A Closer Look at Amplitude Effects
+176858	Acoustic Simulatin and Visualization Using a New Unified Beam Tracing and Image Source Approach
+176859	Local Wave Field Synthesis by Spatial Band-Limitation in the Circular/Spherical Harmonics Domain
+176860	Maximum-Likelihood Approach to Adaptive Multichannel-Wiener Postfiltering for Wind-Noise Reduction.
+176879	Application of Digital Filters to Loudspeaker Crossover Networks
+176899	Design of Ambisonic Decoders for Irregular Arrays of Loudspeakers by Non-Linear Optimization
+176901	Design of a Compact Cylindrical Loudspeaker Array for Spatial Sound Reproduction
+176995	Compact Green's functions extend the acoustic theory of speech production	10.1016/j.wocn.2006.03.001
+177012	Application of the fast field program to the prediction of average noise levels around sources	10.1016/0003-682x(89)90061-3
+177320	Characterization of acoustic head-related transfer functions for nearby sources
+177328	Sound Reinforcement Engineering	10.1201/9781482267631
+177347	Low bit quantization of the smoothed group delay spectrum for speech recognition	10.1109/icassp.1990.115907
+177485	A Bayesian spherical harmonics source radiation model for sound field control	10.1121/1.5133384
+177492	Sound field planarity characterized by superdirective beamforming	10.1121/1.4805659
+177655	Generalized framework for spherical microphone arrays: Spatial and frequency decomposition	10.1109/icassp.2008.4518848
+177766	Diffraction Culling for Virtual-Acoustic Simulations	10.3813/aaa.918108
+177771	A boundary element method for the calculation of noise barrier insertion loss in the presence of atmospheric turbulence	10.1016/j.apacoust.2003.10.009
+177780	Spherical t-Design for Characterizing the Spatial Response of Microphone Arrays	10.1109/i3da48870.2021.9610850
+178006	Auralization of Amplitude Modulated Helicopter Flyover Noise	10.2514/6.2019-2087
+178124	Effect of tree species and season on the ability of forest floors to abate environmental noise	10.1016/j.apacoust.2021.108349
+178212	Frequency-domain distribution and band-width of unintentional modulation on pulse	10.1049/el.2016.0733
+178349	Fast Fourier-based deconvolution for three-dimensional acoustic source identification with solid spherical arrays	10.1016/j.ymssp.2018.01.028
+178388	Propeller aircraft interior noise model, part II: Scale-model and flight-test comparisons	10.1016/0022-460x(87)90365-8
+178422	Wave-Based Room Acoustics Simulation: Explicit/Implicit Finite Volume Modeling of Viscothermal Losses and Frequency-Depe	10.17743/jaes.2016.0057
+178588	Direction of arrival estimation of partial sound sources of vehicles with a two-microphone array	10.1051/aacus/2021011
+178686	Design and Evaluation of a Prototype System for Real-Time Monitoring of Vehicle Honking	10.1109/tvt.2019.2893777
+179840	A microphone position calibration method based on combination of acoustic energy decay model and TDOA for distributed mi	10.1016/j.apacoust.2015.02.013
+179870	REALIMPACT: A Dataset of Impact Sound Fields for Real Objects	10.1109/cvpr52729.2023.00152
+179895	Determination of optimal acoustic features for reverse alarms : field measurements and the design of a sound propagation	10.1080/001401398186487
+179898	Be Everywhere - Hear Everything (BEE): Audio Scene Reconstruction by Sparse Audio-Visual Samples	10.1109/iccv51070.2023.00722
+179993	Acoustic Analysis of Voice in School Teachers	10.31729/jnma.3626
+180442	Emerging Verbal Functions in Early Infancy: Lessons from Observational and Computational Approaches on Typical Developme	10.1007/s41252-022-00300-7
+183388	Smoothed Cepstral Peak Analysis of Brazilian Children and Adolescents Speakers.	10.1016/j.jvoice.2022.02.002
+186002	An auditory illusion predicted from a weighted cross-correlation model of binaural interaction.	10.1037/0033-295x.103.1.137
+186082	On the Minimum-Phase Nature of Head-Related Transfer Functions
+186087	Computational simulation in architectural and environmental acoustics : methods and applications of wave-based computati	10.1007/978-4-431-54454-8
+186090	A Multiple Regression Model for Predicting Loudspeaker Preference Using Objective Measurements: Part II - Development of
+186232	Attenuation of outdoor noise due to air absorption and ground effect	10.1016/s0003-682x(97)00037-6
+186317	Sound Field Synthesis with Distributed Modal Constraints	10.3813/aaa.918488
+186492	Vocal Behaviour in Welders - A Preliminary Study	10.1159/000265845
+186511	Decoding of Higher Order Ambisonics to Irregular Periphonic Loudspeaker Arrays
+186517	Prediction method for sound from passing vehicle transmitted through building façade	10.1016/j.apacoust.2012.11.011
+186680	Diffraction of sound due to moving sources by barriers and ground discontinuities	10.1121/1.2221535
+186728	Design of a Planar First-Order Loudspeaker Array for Global Active Noise Control	10.1109/taslp.2018.2852479
+186764	Numerical Investigations of Bio-Inspired Blade Designs to Reduce Broadband Noise in Aircraft Engines and Wind Turbines	10.2514/6.2016-0760
+187000	Resynthesis of Spatial Room Impulse Response Tails With Anisotropic Multi-Slope Decays	10.17743/jaes.2022.0017
+187031	Analysis of the complex sound power in the near field of spherical loudspeaker arrays	10.1016/j.jsv.2019.05.044
+187046	Incorporating and Minimizing Aircraft Noise Annoyance During Conceptual Aircraft Design	10.2514/6.2014-2078
+187055	Sound-Source Localization On Flat-Panel Loudspeakers	10.17743/jaes.2016.0066
+187100	Development of a hybrid computer model for simulating the complicated virtual sound field in enclosures	10.1016/s0003-682x(01)00054-8
+187155	Robust design of wideband loudspeaker arrays	10.1109/icassp.2008.4517626
+187351	Sound transmission through opened windows	10.1016/j.apacoust.2008.01.007
+187352	Development of Sound Localization Mechanisms	10.1093/oxfordhb/9780195314731.013.0014
+187498	Effect of Sound Source Scattering on Measurement of Near-Field Head-Related Transfer Functions	10.1088/0256-307x/25/8/053
+187533	Comparison of Strategies for Accurate Reproduction of a Target Signal with Compact Arrays of Loudspeakers for the Genera	10.17743/jaes.2016.0045
+187630	Object-based sound source modeling
+187638	Filtering Periodic Noise by Using Trigonometric Kriging	10.1007/978-94-015-6844-9_37
+188183	CNN-Based Phoneme Classifier from Vocal Tract MRI Learns Embedding Consistent with Articulatory Topology	10.21437/interspeech.2019-1173
+188262	A 3D complex urban sound propagation benchmark case	10.3397/in_2023_0212
+189175	Students' Mental Models of Sound Propagation
+189179	Interactive sound propagation and rendering for large multi-source scenes	10.1145/3072959.3126830
+189215	Dimensionality Reduction of Room Acoustic Impulse Responses and Applications to System Identification	10.1109/lsp.2023.3306619
+192724	A perceptual pitch boundary in a non-human primate	10.3389/fpsyg.2014.00998
+192879	Spatial Upsampling of Head-Related Transfer Functions Using a Physics-Informed Neural Network
+193915	Acoustic noise and vision differentially warp the auditory categorization of speech.	10.1121/1.5114822
+194837	A Digital Reverberator Modeled After the Scattering of Acoustic Waves by Trees in a Forest
+194945	Towards a system for automatic traffic sound event detection	10.1109/telfor51502.2020.9306592
+195482	Wave-front synthesis: A new direction in electroacoustics	10.1121/1.404755
+195817	Speaker Identification using SVM during Oriya Speech Recognition	10.5815/ijigsp.2015.10.04
+195881	Wavetable Interpolation Synthesis Based on Time-Variant Spectral Analysis of Musical Sounds
+195893	ACOUSTIC RENDERING OF BUILDINGS	10.1016/j.jns.2019.04.021
+195942	Aircraft noise synthesis system
+196001	Advances in edge-diffraction modeling for virtual-acoustic simulations
+196008	97. Tone systems	10.1515/9783110194265-034
+196021	An omnidirectional loudspeaker based on a ring-radiator	10.1016/j.apacoust.2013.04.018
+196178	Improving percieved bass and reconstruction of high frequencies for band limited signals
+196193	Is Sound Field Control Determined at All Frequencies? How Is It Related to Numerical Acoustics?
+196345	Acoustical Exploitation of Rough, Mixed Impedance and Porous Surfaces Outdoors	10.21954/ou.ro.0000f076
+196357	Optimisation of ground attenuation for moving sound sources	10.1016/j.apacoust.2004.11.002
+196387	Modelling Spatial Sound Occlusion and Diffraction Effects Using the Digital Waveguide Mesh
+196624	Reduced contribution of a nonsimultaneous mistuned harmonic to residue pitch	10.1121/1.2126823
+196658	Beamforming	10.1016/b978-0-12-396487-8.00006-9
+196706	Interpolation of Head-Related Transfer Functions based on the Common-Acoustical-Pole and Residue model	10.1250/ast.24.335
+196719	Revised expression of vehicle noise propagation over ground.	10.1250/ast.15.233
+196889	Where the action is: Weber fractions as a function of sound pressure at low frequencies	10.1121/1.407370
+196939	Efficient Directivity Pattern Control for Spherical Loudspeaker Arrays	10.1121/1.2934914
+196945	Aircraft Design Optimization for Lowering Community Noise Exposure Based on Annoyance Metrics	10.2514/1.c034009
+196966	The Single-layer Potential Approach Applied to Sound Field Synthesis Including Cases of Non-enclosing Distributions of S	10.14279/depositonce-2663
+196972	Akustische Analyse von Schnarchgeräuschen	10.1007/s11818-014-0668-7
+196974	Time-varying sounds: amplitude envelope modulations	10.1093/oxfordhb/9780199233281.013.0006
+196983	Analysis of absorption in situ with a spherical microphone array	10.1016/j.apacoust.2014.10.008
+197017	Directional loudspeaker arrays for acoustic warning systems with minimised noise pollution	10.1016/j.apacoust.2014.09.024
+197080	Instantaneous frequency and amplitude of vibrato in singing voice	10.1109/icassp.2003.1200025
+197253	Feasibility study of localised active noise control using an audio spotlight and virtual sensors
+197270	A Universal Filter Approximation of Edge Diffraction for Geometrical Acoustics	10.1109/taslp.2023.3264737
+197294	Ground Effects For Aircraft Noise Certification	10.2514/6.2017-3845
+197527	A Multibeam Steerable Parametric Array Loudspeaker for Distinct Audio Content Directing	10.1109/jsen.2022.3179870
+197580	Loudspeaker Array Processing For Personal Sound Zone Reproduction.
+197587	Virtual pitch formation in the ultrasonic range	10.1007/bf01167873
+197601	Analysis and calibration of system errors in steerable parametric loudspeakers	10.1016/j.apacoust.2012.04.003
+197675	Digital car audio system	10.1109/30.234629
+197731	An analytical approach to local sound field synthesis using linear arrays of loudspeakers	10.1109/icassp.2011.5946329
+197745	Angular spectrum decomposition-based 2.5D higher-order spherical harmonic sound field synthesis with a linear loudspeake	10.1109/waspaa.2017.8170019
+197827	Simulating Multi-Channel Wind Noise Based on the Corcos Model	10.1109/iwaenc.2018.8521302
+198470	Numerical and Experimental Analysis of Synchronized Propellers for Noise Mitigation	10.2514/6.2024-3237
+198763	Interactive Sound Rendering on Mobile Devices using Ray-Parameterized Reverberation Filters
+198769	Receiver Placement for Speech Enhancement using Sound Propagation Optimization	10.1016/j.apacoust.2019.04.037
+199308	Sound propagation through forests and tree belts
+199324	Real-time sound propagation hardware accelerator for immersive virtual reality 3D audio	10.1145/3023368.3036842
+199355	3D sound spatialization with game engines: the virtual acoustics performance of a game engine and a middleware for inter	10.1007/s10055-021-00589-0
+199393	Approximate diffraction modeling for real-time sound propagation simulation.	10.1121/10.0002115
+199399	Traffic noise level predictions for buildings with windows opened for natural ventilation in urban environments	10.1080/23744731.2016.1262708
+199554	Aberrant perceptual judgements on speech-relevant acoustic features in hallucination-prone individuals	10.1101/2020.06.26.171330
+199897	Masking-level differences for repeated filtered transients	10.1121/1.381899
+203472	Hyperuniform disordered parametric loudspeaker array	10.48550/arxiv.2301.00833
+205736	Introduction to speech processing	10.1017/cbo9780511754548.001
+205762	Synthesis of virtual motion in 3D auditory space	10.1109/iembs.1998.747062
+205982	A Review: Isolated Arabic Words Recognition Using Artificial Intelligent Techniques	10.1088/1742-6596/1897/1/012026
+206534	Regularisation and robustness of personal audio systems
+206545	Robust word recognition using articulatory trajectories and gestures	10.21437/interspeech.2010-576
+206547	Neuromimetic Sound Representation for Percept Detection and Manipulation	10.1155/asp.2005.1350
+206769	The "Stereo Dipole": Binaural Sound Reproduction Using Two Closely Spaced Loudspeakers
+206772	Proportional Parametric Equalizers-Application to Digital Reverberation and Environmental Audio Processing
+206802	Methods and Limitations of Line Source Simulation
+206809	Automatic singing quality recognition employing artificial neural networks
+206907	Smart Digital Loudspeaker Arrays
+206962	Pressure Matching With Forced Filters for Personal Sound Zones Application	10.17743/jaes.2020.0058
+207182	Discrimination of Wind Noise and Sound Waves by Their Contrasting Spatial and Temporal Properties	10.3813/aaa.918362
+207244	Periphony-Lattice Mixed-Order Ambisonic Scheme for Spherical Microphone Arrays	10.1109/taslp.2018.2800290
+207321	Performance Characteristics of a Phase Domain Approach to Random Noise Synthesis	10.3397/1.2827778
+207604	Low-Order Filter Approximation of Diffraction for Virtual Acoustics	10.1109/waspaa52581.2021.9632674
+207716	The Sensitivity Matrix For A Spectro-Temporal Auditory Model	10.5281/zenodo.38476
+207777	Sound field synthesis for line source array applications in large-scale sound reinforcement	10.18453/rosdok_id00001765
+207911	Toward a Measure of Auditory Handicap in the Army	10.1177/00034894890980s508
+207970	A proposal of the directional speaker system based on the boundary surface control principle	10.1002/ecjc.20122
+208005	Railroad noise in an open space	10.1016/s0003-682x(96)00024-2
+208024	Technical Note: Subjective and Physical Evaluation of Aircraft Noise	10.3397/1.2827769
+208026	Point Source Loudspeaker Design: Advances on the Inverse Horn Approach	10.17743/jaes.2014.0018
+208048	Spherical harmonic analysis of the sound radiation from omnidirectional loudspeaker arrays	10.1016/j.jsv.2014.05.006
+208302	Incorporating directivity in the Fourier pseudospectral time-domain method using spherical harmonics	10.1121/1.4960467
+208317	A Modal Analysis of Spatial Discretization of Spherical Loudspeaker Distributions Used for Sound Field Synthesis	10.1109/tasl.2012.2208625
+208341	Objective quantification of perceived differences between measured and synthesized aircraft sounds	10.1016/j.ast.2017.10.035
+208368	Double-Talk Detection Schemes for Acoustic Echo Cancellation	10.1007/978-1-4419-8644-3_5
+208595	Least-squares estimation of sound source directivity using convex selector of a better solution	10.1250/ast.38.128
+208698	Uncertainty in Acoustics	10.1201/9780429470622
+208912	The NASA Auralization Framework and Plugin Architecture
+209164	Loudspeaker array processing for multi-zone audio reproduction based on analytical and measured electroacoustical transf
+210154	Articulation GAN: Unsupervised modeling of articulatory learning	10.1109/icassp49357.2023.10096800
+210642	Student Understanding Of Sound Propagation: Research And Curriculum Development	10.1063/1.2084706
+210647	Effects of septoplasty on the acoustic parameters of voice	10.1016/j.ejenta.2015.08.006
+210657	SPREAD: sound propagation and perception for autonomous agents in dynamic environments	10.1145/2485895.2485911
+210666	Comparison of two binaural beamforming approaches for hearing aids	10.1109/icassp.2017.7952153
+210686	Computationally Efficient Parametric Filter Approximations for Sound-Source Directivity and Head-Related Impulse Respons	10.1109/i3da48870.2021.9610923
+210781	Fundamental Aspects in the Perception of f0	10.1093/oxfordhb/9780198832232.013.3
+210817	Formants	10.1093/acrefore/9780199384655.013.419
+210845	Understanding degraded speech leads to perceptual gating of a brainstem reflex in human listeners	10.1371/journal.pbio.3001439
+217614	Spatial Processing of Urban Acoustic Wave Fields from High-Performance Computations	10.1109/hpcmp-ugc.2007.68
+217796	The acoustic-to-articulatory mapping of voiced and fricated speech
+218049	External noise evaluation of the XV-15 TiltRotor aircraft
+218154	Objective estimation of tracheoesophageal speech ratings using an auditory model	10.1121/1.3270396
+218257	Joint Acoustic-Video Fingerprinting of Vehicles, Part I	10.1109/icassp.2007.366343
+218446	Combined waveform-cepstral representation for robust speech recognition	10.1109/isit.2011.6034260
+218474	Tuning support vector machines for robust phoneme classification with acoustic waveforms	10.21437/interspeech.2009-366
+218731	Use of Wave Field Synthesis for Natural Reinforced Sound
+218757	Higher Order Loudspeakers for Improved Surround Sound Reproduction in Rooms
+218887	Audio Projection
+218927	Predicting noise from aircraft operated on the ground	10.1016/s0003-682x(03)00064-1
+218968	Recording, Simulation and Reproduction of Spatial Soundfields by Spatial PCM Sampling (SPS)
+218987	Low-frequency room acoustical simulation of a small room with BEM and complex-valued surface impedances	10.1016/j.apacoust.2021.108570
+219276	The influence of regularization on anechoic performance and robustness of sound zone methods	10.1121/1.4805658
+219289	Comparative evaluation of interpolation methods for the directivity of musical instruments	10.1186/s13636-021-00223-6
+219330	19th International Congress on Acoustics, Madrid, Spain
+219381	Benchmark Assessment of an Improved Regularization Technique for Generalized Inverse Beamforming	10.2514/6.2018-4106
+219489	Noise measurement procedures simulating our hearing system.	10.1250/ast.9.75
+219786	Acoustic and production pilot studies of speech vowels produced in noise	10.21437/icslp.1992-263
+219960	Synthesis of wind turbine trailing edge noise in free field	10.1121/10.0009658
+220001	Soundfield reproduction using theoretical continuous loudspeaker	10.1109/icassp.2008.4517625
+220027	Time-Domain Sound Field Reproduction with Pressure and Particle Velocity Jointly Controlled	10.3390/app112210880
+220032	Common-acoustic-poles/zeros approximation of head-related transfer functions	10.1109/icassp.2001.940374
+220213	A standardised test environment to compare aircraft noise calculation programs	10.1016/j.apacoust.2007.08.006
+220327	Pitch estimation using a modulation model of speech	10.1109/icosp.2000.891629
+220369	Directivity of Spherical Polyhedron Sound Source Used in Near-Field HRTF Measurements	10.1088/0256-307x/27/12/124302
+220430	PREDICTION OF ROAD TRAFFIC NOISE AROUND TUNNEL MOUTH
+220481	Design and construction of an omnidirectional sound source with inverse filtering approach for optimization	10.1016/j.ohx.2018.e00033
+220538	Causal MSE-Optimal Filters for Personal Audio Subject to Constrained Contrast	10.1109/taslp.2019.2904839
+220797	Baffled circular loudspeaker array with broadband high directivity	10.1109/icassp.2010.5496204
+220812	Field Measurement of Wayside Low-Frequency Noise Emitted from Tunnel Portals and Trains of High-Speed Railway	10.1260/026309205776232763
+220842	Random walk theory applied to language identification	10.1109/icassp.1997.596138
+220858	Simulation of room acoustics via block-based physical modelingwith the functional transformation method	10.1109/aspaa.2005.1540203
+220985	Perceiving Sound Sources	10.1007/978-0-387-71305-2_1
+221244	Diffraction of sound from a dipole source near to a barrier or an impedance discontinuity	10.1121/1.1566977
+221420	A Review of Wind Turbine Blade Morphing: Power, Vibration, and Noise	10.32604/fdmp.2025.060942
+221524	A Comparison of Aircraft Flyover Auralizations by the Aircraft Noise Simulation Working Group	10.2514/6.2020-2582
+221543	Pressure-matching beamforming method for loudspeaker arrays with frequency dependent selection of control points
+221880	Use of the transmission line matrix method for the sound propagation modeling in urban area	10.1121/1.2935958
+222420	Motion-Tolerant Beamforming with Deformable Microphone Arrays	10.1109/waspaa.2019.8937147
+222627	Fast Random Approximation of Multi-channel Room Impulse Response	10.1109/icasspw62465.2024.10627689
+223064	A Sound Propagation Model for Interagents Communication	10.1007/3-540-45016-5_13
+223068	Event-Based Visual Microphone	10.1109/icassp49357.2023.10094677
+223088	Interactive sound propagation for dynamic scenes using 2D wave simulation	10.1111/cgf.14099
+223279	Spatial Filter Bank Design in the Spherical Harmonic Domain	10.23919/eusipco54536.2021.9616091
+223305	Short-term adaptation to sound statistics is unimpaired in developmental dyslexia	10.1371/journal.pone.0198146
+223625	Sound propagation at a street intersection in an urban environment	10.1016/0022-460x(77)90411-4
+223732	Propagation of noise above ground having an impedance discontinuity	10.1121/1.392276
+223988	Aerodynamic and acoustic characteristics of voice in Prader-Willi syndrome.	10.1016/s0892-1997(01)00029-7
+224985	Effective soundscape characterisation of an acoustic metamaterial based window: A comparison between laboratory and onli	10.1016/j.apacoust.2022.108754
+228068	Pututus, resonance and beats: Acoustic wave interference effects at Ancient Chavín de Huántar, Perú	10.1121/1.4900202
+228077	Distance-varying filters to synthesize head-related transfer functions in the horizontal plane from circular boundary va	10.1250/ast.38.1
+230916	A Physics-Based Approach to the Presentation of Acoustic Depth
+231135	Word-level invariant representations from acoustic waveforms	10.21437/interspeech.2014-518
+231768	Visibility-based beam tracing for soundfield rendering	10.1109/mmsp.2010.5661991
+231794	An Introduction to Random Processes for the Spectral Analysis of Speech Data
+232072	Phoneme Based Embedded Segmental K-Means for Unsupervised Term Discovery	10.1109/icassp.2018.8462264
+232182	Does the acoustic waveform mirror the voice?	10.1080/14015430500238400
+232307	Acoustical Modeling Using a Russian Roulette Strategy
+232319	Combined Quasi-Anechoic and In-Room Equalization of Loudspeaker Responses
+232396	Full-Sphere Sound Field of Constant-Beamwidth Transducer (CBT) Loudspeaker Line Arrays
+232401	Measurements of musical instruments with surrounding spherical arrays
+232415	Which is more important in a concatenative text to speech system - pitch, duration, or spectral discontinuity?
+232513	Psychoacoustic characteristics of fibers	10.1007/bf02874878
+232585	ACOUSTICS AND PERCEPTION OF WET VOCAL QUALITY IN IDENTIFYING PENETRATION/ASPIRATION DURING SWALLOWING
+232737	Matlab Implementation of Reverberation Algorithms	10.1076/jnmr.31.2.153.8096
+232819	Flexible distributed heterogeneous computing in traffic noise mapping	10.1016/j.compenvurbsys.2017.04.012
+232853	Sound texture modelling with linear prediction in both time and frequency domains	10.1109/aspaa.2003.1285816
+232866	Reproduction of sound radiation directivities of musical instruments by a spherical loudspeaker with multiple transducer	10.1145/1900179.1900197
+232929	A Chance-Constrained Programming Approach to the Design of Robust Broadband Beamformers With Microphone Mismatches	10.1109/taslp.2018.2868416
+232975	Noise filtering. Comparative analysis of methods	10.22184/2227-572x.2017.36.5.88.101
+233144	An anechoic configurable hemispheric environment for spatialised sound
+233419	A duration study of speech vowels produced in noise	10.21437/icslp.1994-107
+233527	Visualization of edge diffraction	10.1121/1.1605131
+233689	Spherical harmonic expansions of high-resolution musical instrument directivities	10.1121/2.0001274
+233706	Synchronized amplitude-and-frequency modulation for a parametric loudspeaker	10.1109/apsipa.2017.8282014
+233762	Exploring Roughness Perception in Car Engine Noises through Complex Cepstrum Analysis	10.3813/aaa.918015
+233773	Towards a theory for arbitrarily shaped sound field reproduction systems	10.1121/1.2935982
+233860	Pitch strength of pure tones
+233869	Loudness in relation to iterated rippled noise	10.1016/j.jsv.2007.03.007
+234141	Multi-objective optimization for generation of personal sound zone	10.1121/10.0016822
+234411	Erratum: ‘‘Auditory filter bandwidths as a function of level at low frequencies (125 Hz-1 kHz)’’ [J. Acoust. Soc. Am. 9 	10.1121/1.405326
+234522	APPLICATION OF FUNCTIONAL ANALYSIS TO THE SOUND FIELD RECONSTRUCTION	10.25144/17741
+234667	Design array of loudspeakers for personal audio system in a car cabin
+234923	Acoustic Beamforming: Mapping Sources of Truck Noise	10.17226/14311
+234932	Powerful Sound Effects at Audience Seats by Wave Field Synthesis	10.53829/ntr201712fa5
+235075	Joint Source and Sensor Placement for Sound Field Control Based on Empirical Interpolation Method	10.1109/icassp.2018.8461597
+235080	The role of f0 and duration in perception of female and male speaker age	10.21437/speechprosody.2004-87
+235119	SoundHack: A Brief Overview	10.2307/3681214
+235256	seewave: Sound Analysis and Synthesis	10.32614/cran.package.seewave
+235380	Investigation of the steerable parametric loudspeaker based on phased array techniques	10.32657/10356/51775
+235428	Adaptation of wavelet transform analysis to the investigation of biological variations in speech signals	10.1016/j.medengphy.2007.10.006
+235601	Information theoretic approaches to model selection	10.21437/icslp.1998-178
+235729	Sound propagation in railway line cuttings	10.1016/j.apacoust.2007.11.006
+235734	Evaluation of Real-Time Sound Propagation Engines in a Virtual Reality Framework
+235823	Acoustic focusing headphone based on delay-and-sum beamforming	10.1109/iccas.2010.5670128
+236395	Effects of virtual acoustics on dynamic auditory distance perception	10.1121/1.4981234
+237143	Portal-based sound propagation for first-person computer games	10.1145/1367956.1367965
+237195	Spectral Characteristics of Schwa in Czech Accented English	10.2478/v10015-012-0008-6
+237210	Direction-Aware Neural Acoustic Fields for Few-Shot Interpolation of Ambisonic Impulse Responses	10.48550/arxiv.2505.13617
+237211	SOAF: Scene Occlusion-aware Neural Acoustic Field	10.1109/wacv61042.2026.00399
+237239	Effect of realistic grounds and atmospheric conditions on single-channel active control of outdoor sound propagation	10.1121/1.1859231
+237290	On Physical Aeroacoustics with Some Implications for Low-Noise Aircraft Design and Airport Operations	10.3390/aerospace2010017
+237381	Multimodal Dialog Act Classification for Digital Character Conversations	10.1145/3640794.3665541
+237864	Statistical estimation of road traffic noise in an arbitrary sound propagation environment by use of Stratonovich's theo	10.1016/0022-460x(80)90612-4
+237880	Influence of Test Tone Duration on Auditory Masking Patterns	10.3109/00206097609071764
+237889	Pulsation patterns of sinusoids vs. critical band noise	10.3758/bf03204093
+240245	Acoustic Waves Generated by Parametric Array Loudspeakers	10.1201/9781003354994
+243061	Deep, data-driven modeling of room acoustics: literature review and research perspectives	10.48550/arxiv.2504.16289
+246095	Diphone-Based Concatenative Speech Synthesis System for Mongolian
+246382	A Phonetic-Level Analysis of Different Input Features for Articulatory Inversion	10.21437/interspeech.2019-2526
+246913	Very Deep Convolutional Neural Networks for Raw Waveforms	10.48550/arxiv.1610.00087
+247150	Artificial Intelligent (AI) Clinical Edge for Voice disorder Detection	10.1109/bigdataservice.2019.00060
+247271	Towards Robust Phoneme Classification: Augmentation Of Plp Models With Acoustic Waveforms	10.5281/zenodo.41264
+247770	Objective Measures of Loudness
+247773	Measurement of the Speech Intelligibility Inside Cars
+247789	Energetic Sound Field Analysis of Stereo and Multichannel Loudspeaker Reproduction
+247838	Objective Measure for Assessment of Speech Quality in Rooms
+247843	Simultaneous Measurement of Multichannel Acoustic Systems
+247845	Modeling of Loudspeaker Systems Using High-Resolution Data
+247863	Sound hybridization techniques based on a deterministic plus stochastic decomposition model
+247887	Numerical Simulation of Wave Fields Created by Loudspeaker Arrays
+247897	Arabic Dialect Identification Using Different Machine Learning Methods	10.21203/rs.3.rs-1726491/v1
+248018	Size, shape, and material properties of sound models
+248277	3D sound field reproduction using diverse loudspeaker patterns	10.1109/icmew.2013.6618247
+248363	Mitigating wind noise with a spherical microphone array	10.1121/1.5082290
+248498	MATCHING THE AIRCRAFT NOISE TO A TARGET SOUND: A NOVEL APPROACH FOR OPTIMAL DESIGN UNDER COMMUNITY NOISE CONSTRAINTS
+248553	Characterization of an omnidirectional parametric loudspeaker with exponential sine sweeps	10.1016/j.apacoust.2021.108268
+248563	Field measurements on wind effects to propagation of road traffic noise over open and flat ground	10.1016/j.apacoust.2012.07.003
+248574	Comparing Approaches to the Spherical and Planar Single Layer Potentials for Interior Sound Field Synthesis	10.3813/aaa.918769
+248586	VOCAL TRACT SHAPE IDENTIFICATION FROM FORMANT FREQUENCY SPECTRA-A SIMULATION USING THREE-DIMENSIONAL BOUNDARY ELEMENT MO	10.1006/jsvi.1996.0865
+248595	Design of aircraft noise abatement approach procedures for near-term implementation
+248860	Verification of the accuracy of the Pyramid Tracing algorithm by comparison with experimental measurements of objective 
+248893	Simulation of room transmission functions using a triangular beam tracing computer model	10.1109/aspaa.1995.483002
+249291	On the design of differential loudspeaker arrays with broadside radiation patterns	10.1121/10.0005760
+249320	Noise reduction in tunnels by hard rough surfaces	10.1121/1.2932255
+249437	Development of a Noise Model with Respect to Sound Propagation and its Application to a Mining Complex	10.1260/095745603321537776
+249537	Multiple cues for the discrimination of narrow-band sounds	10.1121/1.414463
+249716	Generalized encoding and decoding functions for a cylindrical ambisonic sound system	10.1109/lsp.2002.806703
+249770	MATLAB program for loudspeaker equalization and crossover design	10.13140/rg.2.2.23696.20486
+249792	Directivity of blade-tower interaction noise	10.1121/10.0005267
+249884	Sound Analysis and Synthesis Adaptive in Time and Two Frequency Bands	10.48550/arxiv.1109.6651
+250169	On the use of a vertical microphone board to improve low signal-to-noise ratios during outdoor measurements	10.1016/s0003-682x(97)00049-2
+250366	Effect of the Repetitive Components of a Noise on Loudness
+250407	NeuralSound	10.1145/3528223.3530184
+250523	Modeling continuous source distributions in wave-based virtual acoustics	10.1121/10.0002956
+250568	The Plenacoustic Function and its Sampling
+250612	PRACTICAL IMPLEMENTATION OF THE 3D TETRAHEDRAL TLM METHOD AND VISUALIZATION OF ROOM ACOUSTICS
+250770	Radiation of roadway noise in windy conditions	10.1109/diped.2009.5307267
+250860	Comparison of Principal Components Analysis on Linear and Logarithmic Magnitude of Head-Related Transfer Functions	10.1109/cisp.2009.5304273
+251049	A Noise Control Method Using Adaptive Adjustable Parametric Array Loudspeaker to Eliminate Environmental Noise in Real T	10.3390/ijerph19010269
+251146	Long-term average spectrum analysis of phonatory effects of noise and filtered auditory feedback	10.1016/s0095-4470(19)30487-5
+251792	Extraction of exterior field from a mixed sound field for 2D height-invariant sound propagation	10.1109/iwaenc.2016.7602967
+252392	Nonnegative Tensor Factorization for Directional Blind Audio Source Separation
+253268	Efficient geometric sound propagation using visibility culling
+253287	Modeling for auralization of urban environments : incorporation of directivity in sound propagation and analysis of a fr
+253293	Verbal communication: using approximate sound propagation to design an inter-agents communication language	10.1145/336595.337452
+253375	Geometry reconstruction and mesh generation techniques for acoustic simulations over real-life urban areas using digital	10.1250/ast.35.108
+253380	Aeroacoustics research in Europe: The CEAS-ASC report on 2017 highlights	10.1016/j.jsv.2019.03.006
+253410	Effects of Background Sounds on Annoyance Reaction to Foreground Sounds in Psychoacoustic Experiments in the Laboratory:	10.3390/app9091872
+253426	MIMO auralization: An example of loudspeaker	10.1109/cscc49995.2020.00036
+253442	Prediction of noise emission from power plant by a mathematical model	10.1016/s0003-682x(98)00028-0
+253468	A multizone sound field reproduction method with constrained zone acoustic energy in the modal domain	10.1016/j.apacoust.2024.109959
+259913	The Concept of the Auditory Training for Blind and Visually Impaired Children and Teenagers	10.12693/aphyspola.125.a-31
+261875	Learning Paralinguistic Features from Audiobooks through Style Voice Conversion	10.18653/v1/2021.naacl-main.377
+264002	Auditory scene analysis as Bayesian inference in sound source models	10.32470/ccn.2018.1039-0
+264008	Globally Optimal Training of Unit Boundaries in Unit Selection Text-to-Speech Synthesis	10.1109/tasl.2006.881675
+264047	Time-delay neural network for audio monitoring of road traffic and vehicle classification	10.1117/12.267145
+264165	Robust Phoneme Classification: Exploiting The Adaptability Of Acoustic Waveform Models	10.5281/zenodo.41311
+265005	The History and Future of CASA	10.1007/0-387-22794-6_13
+265114	Subband acoustic waveform front-end for robust speech recognition using support vector machines	10.1109/slt.2010.5700860
+265541	Acoustic cues of ‘‘retroflex’’ and ‘‘bunched’’ American English rhotic sound	10.1121/1.4782272
+265649	Selective Mixing of Sounds
+265651	Distributed Mode Loudspeaker Polar Patterns
+265654	Distributed-Mode Loudspeaker Simulation Model
+265656	The Audibility of Loudspeaker Phase Distortion
+265670	Far-Field Loudspeaker Interaction: Accuracy in Theory and Practice
+265672	Separating simultaneous sound sources: issues, challenges and models
+265674	Relationships between Speech Intelligibility Measures for Sound Systems
+265676	Subjective Evaluation of Multichannel Sound with Surround-Height Channels
+265689	Sound Morphing using Loris and the Reassigned Bandwidth-Enhanced Additive Sound Model: Practice and Applications
+265690	Comparing Continuous Subjective Loudness Responses and Computational Models of Loudness for Temporally Varying Sounds
+265732	Measurement and Estimation of Large Loudspeaker Array Performance
+265755	A Theoretical Analysis of Sound Localization, with Application to Amplitude Panning
+265828	Simulation-based design of a steerable acoustic warning device to increase (H)EV detectability while reducing urban nois
+265832	Dipole Loudspeaker Response in Listening Rooms
+266299	Simulation study of low-frequency outdoor noise reduction using undulating landscaping	10.1109/secon.2009.5174116
+266447	Evaluating a model of auditory masking for applications in audio coding	10.1109/aspaa.1995.482989
+266567	Sound Sketch: Shaping sound in space and time using loudspeaker arrays
+266626	Pitch, Periodicity, and Noise in the Voice	10.7551/mitpress/4808.003.0018
+266704	The scattering of 3D sound sources by rigid barriers in the vicinity of tall buildings	10.1016/s0955-7997(02)00042-5
+266770	Sound and Noise	10.1515/9780228004493
+266773	Noise Reduction - Statistical Analysis and Control of Musical Noise	10.1002/9780470727188.ch5
+266900	Log-magnitude modelling of auditory tuning curves	10.1109/icassp.2001.940362
+266979	Loudspeakers	10.4324/9781315149202
+267012	A swap-based sparse array design method in personal sound zone	10.1121/10.0022048
+267275	Far-field extrapolation of Maximum Noise Levels produced by individual vehicles	10.1016/j.apacoust.2013.06.006
+267339	Sound Directivity Control in a 3-D Space by a Compact Spherical Loudspeaker Array
+267547	THE AERO-ACOUSTIC ANALYSIS FOR EACH PART OF DOUBLE ARM PANTOGRAPH OF HIGH SPEED TRAIN	10.6112/kscfe.2015.20.2.061
+267701	B-Format Acoustic Impulse Response Measurement and Analysis In the Forest at Koli National Park, Finland
+268173	Modelling of Helicopter Noise in Arbitrary Maneuver Flight using Aeroacoustic Database
+268215	Proximity of Surfaces - Acoustic and Perceptual Effects	10.17743/jaes.2017.0039
+268280	Use of computational psychoacoustical models in speech processing: Coding and objective performance evaluation	10.1109/icassp.1984.1172447
+268418	On the modelling of ground-board mounted microphones for outdoor noise measurements	10.1016/j.jsv.2023.117894
+268480	Introduction to special issue on noise modeling	10.1007/s10825-015-0674-4
+268513	COSMA - Community Oriented Solutions to Minimise Aircraft Noise Annoyance
+268641	Design of a microphone array for headsets	10.1109/aspaa.2003.1285803
+268746	A hybrid BIE/FFP scheme for predicting barrier efficiency outdoors	10.1121/1.1381539
+268774	Robustness of a compact endfire personal audio system against scattering effects (L)	10.1121/1.4964752
+268862	Higher-Order Directional Audio Coding	10.1002/9781119252634.ch6
+268928	Raw Sign and Magnitude Spectra for Multi-Head Acoustic Modelling	10.21437/interspeech.2020-18
+269123	Modelling Speech Intelligibility in Adverse Conditions	10.1007/978-1-4614-1590-9_38
+269545	Directional sound source modeling by using spherical harmonic functions for finite-difference time-domain analysis	10.1121/1.4798990
+269547	Generation of a Near-field Sound Zone Using Broadside Differential Array	10.1109/i3da48870.2021.9610889
+269614	LOUDSPEAKER MATRIX ARRAYS CHALLENGING THE WAY WE CREATE AND CONTROL SOUND	10.25144/14145
+269764	Characterization of the Reverberant Sound Field Emitted by a Wave Field Synthesis Driven Loudspeaker Array
+269789	Low-Resource Multilingual and Zero-Shot Multispeaker TTS	10.18653/v1/2022.aacl-main.56
+269871	Directional Measurement of Airborne Sound Transmission Paths Using a Spherical Microphone Array
+270454	Effects of air conditioning on sound propagation in a large space	10.1121/1.416098
+270511	Fast and Accurate Geometric Sound Propagation Using Visibility Computations	10.1260/1351-010x.18.1-2.123
+270758	Sound Field Estimation: Theories and Applications	10.1561/2000000121
+272098	Time varying sound propagation for a large industrial area
+272108	IMPROVED METHOD FOR SELECTING SCALE FACTORS AND MODEL MATERIALS FOR SCALE MODELLING OF OUTDOOR SOUND PROPAGATION	10.1006/jsvi.2000.3462
+272109	Sound propagation to two-dimensional shielded urban areas: a numerical and scale model study of façade treatments
+272168	Multichannel impulse responses for outdoor sound propagation	10.1121/1.413615
+272194	Wave-based sound propagation for VR applications	10.1109/sive.2014.7006289
+272201	Deep Speech Extraction with Time-Varying Spatial Filtering Guided By Desired Direction Attractor	10.1109/icassp40776.2020.9053629
+272223	Spatial attention modulates the precedence effect	10.1037/a0028348
+272284	Unidirectional Sound Signage for Speech Frequency Range Using Multiple-Loudspeaker Reproduction System	10.4236/oja.2013.34018
+272291	Research on the radiation characteristics of aerodynamic noises in the connection position of high-speed trains	10.21595/jve.2017.18307
+272298	Interactive real-time auralization of airborne sound insulation in buildings	10.1051/aacus/2021013
+280023	Some Mathematical and Computational Relations Between Timbre and Color	10.1007/978-3-031-07015-0_11
+280065	Learning Joint Articulatory-Acoustic Representations with Normalizing Flows	10.21437/interspeech.2020-2004
+280284	Deriving Vocal Fold Oscillation Information from Recorded Voice Signals Using Models of Phonation	10.3390/e25071039
+284737	A Survey Report on Speech Recognition System	10.5120/21581-4672
+284982	Propagation acoustique en milieu extérieur complexe : Problèmes spécifiques au ferroviaire dans le contexte des trains à
+285181	Sound Field	10.4324/9781315707525-10
+285481	Application of novelty filter to segmentation of speech	10.1109/icassp.1978.1170488
+285501	Time delay estimation from HRTFs and HRIRs
+285840	Compressible and Leaky Trains in Tunnels	10.1243/pime_proc_1987_201_178_02
+285858	BODO Speech Recognition based on Hidden Markov Model Toolkit (HTK)
+286434	Low bit-rate vector excitation coding of phonetically classified speech
+286552	Discussant response to ‘Does the acoustic waveform mirror the voice?’	10.1080/14015430500358570
+286774	Auditory Brainstem Representation of the Voice Pitch Contours in the Resolved and Unresolved Components of Mandarin Tone	10.3389/fnins.2018.00820
+286817	Sound Field of a Directional Source in a Reverberant Room
+286828	Simulating the Directivity Behavior of Loudspeakers with Crossover Filters
+286831	Simulation of Loudspeaker Crossover Filters with a Digital Signal Processor
+286835	SYNTHESIS AND GENERATION OF PIECE-WISE STATIONARY RANDOM ACOUSTIC LOCAL FIELDS
+286843	Measurements and Perception of Nonlinear Distortion-Comparing Numbers and Sound Quality
+286848	Practical Measurement of Loudspeaker Distortion Using a Simplified Auditory Perceptual Model
+286921	Prediction of the Full-Space Directivity Characteristics of Loudspeaker Arrays
+286930	Low-Frequency Loudspeaker-Room Simulation Using Finite Differences in the Time Domain-Part 1: Analysis
+287060	Representations of sound that are insensitive to spectral filtering and parametrization procedures	10.1121/1.1470164
+287206	Impact of diversity in aircraft noise ratings	10.3397/1.2828381
+287235	Comparative study of two geometrical acoustic simulation models	10.1007/s40430-018-1226-1
+287273	Interpolation of head-related transfer functions using spherical fourier expansion	10.1007/s11767-009-0048-9
+287335	Sound Field Synthesis on Flat Panels Using a planar Source Array Controlled by its Active and Reactive Radiation Modes	10.3813/aaa.919295
+287467	Sound Field Reproduction	10.1002/9781118368480.ch6
+287500	Dynamical management of dejitter buffers based on speech quality	10.1109/iscc.2010.5546799
+287794	Optimal design of panel speaker array with omnidirectional characteristics	10.1121/1.1509435
+287910	Simulation of Diffraction Based on the Uncertainty Relation
+288047	Positioning actuators in efficient locations for rendering the desired sound field using inverse approach	10.1016/j.jsv.2015.07.037
+288284	A GPU-Based Method to Approximate Acoustical Reflectivity	10.1080/2151237x.2011.619888
+288364	Modelling of scattering of sound from trees by the PSTD method
+288472	Transducer Distribution on Spherical Arrays for Ambisonics Recording and Playback	10.1109/i3da57090.2023.10289552
+288572	Ground effects in FAA's integrated noise model	10.3397/1.2827979
+288741	Numerical examination of effects of discretization spacing on accuracy of sound field reproduction	10.1250/ast.36.362
+288792	The Study of Soundscape { COST Training School 2012 on "Measurement, Analysis and Evaluation of Soundscapes"
+289021	Calculation of impulse responses of rooms by using the finite-difference method	10.1121/1.417074
+289046	Development of a steerable stereophonic parametric loudspeaker	10.1109/apsipa.2014.7041715
+289072	Acoustic factors affecting the dynamic range of a choir	10.1121/1.5004569
+289199	Full Range Omnidirectional Sound Source for Near-Field Head-Related Transfer-Functions Measurement	10.17743/jaes.2021.0004
+289391	Localization of a Source of Sound in a Room
+289392	Adjoint-Based Time Domain Sound Reinforcement
+289403	PITCH DETECTION AUDITORY MODEL VERSUS INVERSE FILTERING	10.25144/20309
+289426	On the effect of the dispersion error when updating acoustic models	10.1016/j.cma.2004.10.012
+289442	Optimal secondary source position in exterior spherical acoustical holophony	10.1016/j.jsv.2011.10.009
+289678	A Digital Loudspeaker: Experimental Construction	10.14311/858
+289716	Assessment of automobile radio system performance in noisy EM environments	10.1109/isemc.2005.1513465
+289771	Linking atmospheric and urban auralization models	10.1051/aacus/2022021
+289786	Analysis of Near-Field Effects of Wave Field Synthesis Using Linear Loudspeaker Arrays
+290004	Optimisation of the target sound fields for the generation of independent listening zones in a reverberant environment	10.1109/i3da48870.2021.9610888
+290145	STATISTICS OF BINAURAL PARAMETERS AND LOCALIZATION IN NOISE	10.1142/9789812818140_0045
+290673	Spatial Correlation of Radial Gaussian and Uniform Spherical Volume Near-Field Source Distributions	10.1109/taslp.2015.2500028
+290731	Acoustic Performance of a Real-Time Three-Dimensional Sound-Reproduction System
+290881	Active noise control at low frequencies for outdoor live music events using the conjugate gradient least square method	10.1016/j.apacoust.2023.109235
+290967	Ideal focusing and optimally-conditioned systems in sound field control with loudspeaker arrays	10.1016/j.jsv.2021.116218
+291024	SMALL SCALE EXPERIMENTAL INVESTIGATIONS OF SHIELDING AVIATION NOISE SOURCES	10.15593/2224-9982/2016.45.08
+291108	Basic auditory processes involved in the analysis of speech sounds	10.1093/oso/9780199561315.003.0003
+291311	ACOUSTIC ANALYSIS OF AN ACEHNESE DIALECT: PIDIENESE ORAL MONOPHTHONG VOWELS	10.1344/dialectologia2022.28.8
+291447	A Combination of the Sound Particle Simulation Method and the Radiosity Method	10.1260/1351-010x.18.1-2.97
+291471	Spectro-temporal activity pattern (STAP) features for noise robust ASR	10.21437/interspeech.2004-641
+291547	Numerical Simulation Concept for Low-Noise Wind Turbine Rotors
+291702	ESPRO 2.0 - Implementation of a surrounding 350-loudspeaker array for sound field reproduction
+291917	Influence of microphone characteristics on demodulated sound measurement in near field of parametric loudspeaker	10.35848/1347-4065/ac4078
+292130	Sounds of Slowness: Ambience and Absurd Humour in Slow Sound Design	10.3366/sound.2018.0115
+292935	Psychoacoustic Evaluation of an Array of Distributed Propellers Under Synchrophasing Operation	10.2514/6.2024-3321
+294508	Automatic detection of manner events based on temporal parameters	10.21437/eurospeech.1999-700
+294514	3D Audio: The Next Step in Realism for Gaming: Benefits and pitfalls of 3D audio in games from a creative content and te	10.1145/3583059
+294523	Virtual environment using cellular automata for experimental studies of sound propagation and echo classification with a	10.1109/isfee.2014.7050535
+294534	Diffraction modeling for interactive virtual acoustical environments	10.5220/0002075802410248
+294540	Dynamic Sound Field Synthesis for Speech and Music Optimization	10.1145/3240508.3240644
+294577	Measurements of acoustic impedance and their data application to calculation and audible simulation of sound propagation	10.1250/ast.29.21
+294670	Effects of measured and simulated diffraction from a plate on sound source localization.	10.1121/10.0025922
+294678	VMInNet: Interpolation of Virtual Microphones in Optimal Latent Space Explored by Autoencoder	10.2299/jsp.25.245
+294736	ARQUITECTURA Y PAISAJE SONORO DE UN ASENTAMIENTO INKA EN EL NOROESTE ARGENTINO	10.4067/s0717-73562017005000025
+294806	Reply to Novembre and Iannetti: Conceptual and methodological issues	10.1073/pnas.1815750115
+294911	New diagnostic methods of evaluation of voice activity for phoniatrists’ and speech therapists’ needs	10.18778/2544-7238.01.08
+294979	Room Acoustic Rendering Networks With Control of Scattering and Early Reflections	10.1109/taslp.2024.3436702
+294998	The Impact of Protective Face Coverings on Acoustic Markers in Voice: A Systematic Review and Meta-Analysis	10.3390/jcm12185922
+303974	Estimation and Statistical Analysis of Physical Task Stress on Human Speech Signal	10.5815/ijigsp.2015.10.04
+304433	Automatic Correction System Design for English Pronunciation Errors Assisted by High-Sensitivity Acoustic Wave Sensors	10.1155/2021/2853056
+309456	An Approach of Automatic Vehicle Classification by Acoustic Wave Based on PCA-RBF	10.1109/iciecs.2009.5364602
+309477	Combined PLP - Acoustic waveform classification for robust phoneme recognition using support vector machines
+309735	Time Domain Analysis Of The Myoelectric Signal Secondary To Speech	10.1109/iembs.1990.691767
+310643	Signal fading curves from computed urban acoustic wave fields	10.1117/12.777166
+310810	Sparse decomposition of mixed audio signals by basis pursuit with autoregressive models	10.1109/icassp.2009.4959931
+310955	Speech syllable recognition with a neural network
+311163	A redundant hash addressing method adapted for the postprocessing and error-correction of computer recognized speech	10.1109/icassp.1979.1170639
+311566	Towards robust phoneme classification with hybrid features	10.1109/isit.2010.5513345
+312162	When hybrid sound effects are better than real recordings	10.1121/2.0001581
+312794	Inverse sound rendering : in-situ estimation of surface acoustic impedance for acoustic simulation and design of real in
+312954	Point-based Acoustic Scattering for Interactive Sound Propagation via Surface Encoding	10.24963/ijcai.2021/126
+313011	Wav2Nas: An Exploratory Approach to Nasalance Estimation in Speech	10.1109/iscslp63861.2024.10800253
+313956	Acoustic based modal filtering: Experiments
+313965	Sound Zones: Scattering Study with Head and Torso Simulator
+314018	Development of a noise prediction software NASEFA and its application in medium-to-high frequency ranges	10.1016/j.advengsoft.2015.01.003
+314028	Post-processing and center adjustment of measured directivity data of musical instruments
+314042	Computation of Spherical Harmonics Based Sound Source Directivity Models from Sparse Measurement Data	10.48465/fa.2020.0042
+314044	First-Order Loudspeaker Design and an Experimental Application on Sound Field Reproduction With Sparse Equivalent Source	10.17743/jaes.2021.0036
+314059	Sound Field Reproduction by Combination of Circular and Spherical Higher-Order Ambisonics: Part I-A New 2.5-D Driving Fu	10.17743/jaes.2020.0062
+314070	Fluctuation Strength	10.1007/978-3-540-68888-4_10
+314094	On the Scattering of Synthetic Sound Fields
+314104	Application of virtual bass in audio crosstalkcancellation	10.1049/el:20001033
+314143	Controlling a distance from linear loudspeaker arrays to a listening point by using tangent line method	10.1121/10.0005602
+314151	Spherical harmonic representation of the observed directional wave front in the time domain	10.1121/10.0015044
+314170	Sound delivery to listening point using tangent line method	10.1121/10.0020812
+314173	Application of Radiation Mode in Desired Sound Field Generation Using Loudspeaker Array	10.1109/iscas.2005.1465293
+314190	Actively created quiet zones by parametric loudspeaker as control sources in the sound field	10.1063/1.4749371
+314208	Binaural analysis/synthesis of interior aircraft sounds	10.1109/aspaa.2011.6082313
+314344	Noise reduction strategies employing interaural parameters	10.1121/1.425696
+314350	Active Noise Control Using High-Directional Parametric Loudspeaker : Numerical Study on Radiated and Interfered Field(Me	10.1299/kikaic.76.177
+314355	Target-Oriented Acoustic Radiation Generation Technique for Sound Field Control	10.1093/ietfec/e89-a.12.3671
+314357	Development of energy-based calculation methods of noise radiation from semi-underground road using a numerical analysis	10.1250/ast.31.75
+314360	Comparison of sound reproduction using higher order loudspeakers and equivalent line arrays in free-field conditions	10.1121/1.4883363
+314371	Steerable parametric loudspeaker with preprocessing methods	10.1121/1.4805448
+314375	Performance of Low Frequency Sound Zones Based on Truncated Room Impulse Responses	10.1145/3561212.3561248
+314411	Performance degradation due to transfer function errors in acoustic brightness and contrast control: Sensitivity analysi
+314440	Sound field reproduction using directional loudspeakers and the equivalent acoustic scattering problem
+314479	Acoustic beamforming array design using an iterative microphone removal method	10.2514/6.2018-2807
+314607	Sound dispersion and reverberation by a single tree
+314627	New measurement technique for ground acoustic impedance in wind farm	10.1016/j.renene.2020.09.095
+316391	Sound propagation in enclosed spaces
+316407	Numerical simulations of the sound propagation in non rectilinear streets
+316422	The harmonoise sound propagation model further developments and comparison with other models
+316425	Comparison of numerical prediction techniques for sound propagation in complex outdoor environments
+316437	Emergency Siren Sound Propagation and Coverage Optimization Analysis	10.26716/redlands/master/2014.16
+316453	Below 100 Hz	10.1093/oso/9780199985227.003.0005
+316454	Modelling of sound propagation of technical systems for real-time VR-applications	10.5755/j02.mech.15931
+316456	Hearing with Eyes in Virtual Reality	10.1109/vr.2019.8797903
+316469	A numerical hybrid model for outdoor sound propagation in complex urban environments.	10.1121/1.5027506
+316472	Visibility preprocessing suitable for virtual reality sound propagation with a moving receiver and multiple sources	10.1109/icmew.2016.7574738
+316514	ANALYTICAL NOISE CONTOUR CONSTRUCTION USING INVERSE SQUARE LAW OF SOUND PROPAGATION	10.30638/eemj.2008.061
+316529	Acoustic consultant - An under-development novel indoors and outdoors noise assessment software	10.1016/j.asej.2017.12.002
+316602	Mode-Matching-Based Sound Field Recording and Synthesis with Circular Double-Layer Arrays	10.3390/app8071084
+316605	Interpolation of scheduled simulation results for real-time auralization of moving sources	10.1051/aacus/2023070
+316647	DIFFBAS: An Advanced Binaural Audio Synthesis Model Focusing on Binaural Differences Recovery	10.3390/app14083385
+316699	Aeroacoustic investigation of multi-directional wings aligned in tandem under wing-in-ground effect	10.1063/5.0185398
+316714	Evaluating sound attenuation of single trees using 3D information.	10.1016/j.jenvman.2024.122818
+316729	Non-invasive Acoustic Sensing of Belowground Wooden Tissues: Possible Application to Spatial Mapping of Soil Usage by Tr	10.2525/ecb.53.175
+316881	The assessment of acoustic effects of exploited road vehicles with the use of subjective features of sound	10.17531/ein.2019.3.19
+316924	Synthetic Aperture Computation as the Head is Turned in Binaural Direction Finding	10.3390/robotics6010003
+317045	Influence of Khasi Language on Nasal and Oral Passages in English: A Nasometric Study	10.47210/bjohns.2020.v28i1.22
+317672	Sound Attenuation Over Ground Cover	10.1177/058310247801000703
+318408	STARTLE RESPONSE ANALYSIS OF FOOD-IMAGE PROCESSING IN PRADER-WILLI SYNDROME
+321866	An accurate measurement of parametric array using a spurious sound filter topologically equivalent to a half-wavelength 	10.1016/j.apacoust.2025.110910
+321898	ACOUSTIC WAVE PROPAGATION IN STANDING TREES-PART I. NUMERICAL SIMULATION	10.22382/wfs-2020-006
+322594	GlottDNN-based spectral tilt analysis of tense voice emotional styles for the expressive 3D numerical synthesis of vowel	10.21437/ssw.2019-24
+328254	Active Noise Control Using Acoustic Wave Reflection of a Parametric Loudspeaker	10.1299/kikaic.77.764
+335776	Recognition of speech from signals secondary to speech	10.1109/iembs.1988.94868
+336431	Lsm-Based Boundary Training for Concatenative Speech Synthesis	10.1109/icassp.2006.1660122
+337304	Optimal Design of Hovering Contra-Rotating Propulsion System	10.2514/6.2022-0145
+337824	InfantNet: A Deep Neural Network for Analyzing Infant Vocalizations	10.48550/arxiv.2005.12412
+337877	Excitation synchronous formant analysis	10.1049/ip-i-2.1989.0014
+338214	Robust phoneme discrimination using acoustic waveforms	10.1109/icassp.2002.5743718
+339220	An adaptive method for tracking voicing irregularities	10.1121/1.402835
+339932	A Comparison of Measured and Predicted XV-15 Tiltrotor Surface Acoustic Pressures	10.4050/jahs.44.285
+340254	Assessment of the Directional Characteristics of the Ear Canal Using 3D Printed Replicas and Numerical Simulations	10.61782/fa.2023.1054
+340315	Efficient geometric sound propagation using visibility culling	10.17615/zhas-td44
+341211	Acoustic modeling of sequential spaces: A parametric study	10.1016/j.buildenv.2021.108733
+341215	The Wave-Field Synthesis Concept Applied to Sound Reproduction
+341259	Engineering methods to predict noise levels at reference points with known source properties	10.1016/j.apacoust.2015.03.014
+341277	On the Implementation of a Room Acoustics Modeling Software Using Finite-Differences Time-Domain Method
+341313	Masking	10.1007/978-3-540-68888-4_4
+341400	Sound Field Simulator for Room Acoustic Design and Assessment-Introduction of Wave-Theoretical Treatment to Synthesized 
+341414	Sound Field Control With Hemi-Cylindrical Loudspeaker Arrays
+341435	Phase approximation of linear geometry driving functions for sound field synthesis
+341477	A Novel Algorithm for Directional Scattering in Acoustic Ray Tracers	10.3390/acoustics5040054
+341518	Perceptual Loss Function for Neural Modelling of Audio Systems	10.48550/arxiv.1911.08922
+341545	A Subband Approach to Personal Sound Zone with Joint Optimization of Sound Pressure and Particle Velocity	10.1109/apsipaasc58517.2023.10317382
+341556	Nonuniqueness of the solution of the sound field reproduction problem
+341572	A Compact Representation of the Head-Related Transfer Function Inspired by the Wavelet Transform on the Sphere	10.1109/iih-msp.2015.108
+341585	3D Localized Sound Zone Generation with a Planar Omni-Directional Loudspeaker Array	10.1109/waspaa.2019.8937132
+341593	2.5D Localized Sound Zone Generation with a Circular Array of Fixed-Directivity Loudspeakers	10.1109/iwaenc.2018.8521366
+341659	Real-time sound synthesis of pass-by noise: comparison of spherical harmonics and time-varying filters	10.1051/aacus/2023029
+341664	On in situ beamforming in an automotive cabin using a planar loudspeaker array	10.18154/rwth-conv-239269
+341688	Open acoustic measurements for validating edge diffraction simulation methods
+341701	Model-based direction estimation of concurrent speakers in the horizontal plane.	10.1121/1.4783519
+341711	Techniques for adaptive metamodelling of propeller arrays far-field noise	10.3397/in-2021-2203
+341744	Sound field simulation for circular array based on spatial circular convolution	10.1250/ast.35.99
+341761	Filter-based first- and higher-order diffraction modeling for geometrical acoustics	10.1051/aacus/2024059
+344130	Sound propagation of reverse alarms used on heavy vehicles
+344134	Sound Waves, Acoustic Energy, and the Perception of Loudness	10.1007/978-0-387-09474-8_3
+344141	Tree Traversal Algorithms for Real Time Sound Propagation Calculation
+344142	High frequency sound propagation in a network of interconnecting streets	10.1016/j.jsv.2012.07.030
+344144	From source to brain: Modelling sound propagation and localisation in rooms
+344145	A real-time sound propagation system for noise prediction in outdoor spaces
+344226	Adaptive geometric sound propagation based on A-weighting variance measure	10.1016/j.gmod.2021.101109
+344243	Numerical predictions of sound propagation from a cutting over a road-side noise barrier	10.1142/s0218396x05002517
+344248	Visual-auditory Volume Rendering of Scalar Fields	10.21785/icad2019.004
+344265	Sound propagation cellular processors architectures, comparisons and performances	10.1109/cnna.2012.6331461
+344283	GPU-accelerated rectangular decomposition for sound propagation modeling in 2D	10.1109/sccc49216.2019.8966434
+344296	An Architecture and Implementation of Real-Time Sound Propagation Hardware for Mobile Devices	10.1145/3610548.3618237
+344419	What’s the Matter with Sound? - How Primary School Students Perceive the Nature of Sound	10.1007/s11165-023-10108-7
+344437	AV-Surf: Surface-Enhanced Geometry-Aware Novel-View Acoustic Synthesis	10.48550/arxiv.2503.12806
+344505	Real-time auralisation of outdoor sound propagation	10.30819/5629
+344517	GSound-SIR: A Spatial Impulse Response Ray-Tracing and High-order Ambisonic Auralization Python Toolkit	10.48550/arxiv.2503.17866
+344524	PARDOS: An Educational Software Tool for the Analysis of Sound Propagation	10.1109/access.2020.3033894
+344530	Higher-Order Ambisonic Microphones and the Wave Equation (Linear, Lossless)	10.1007/978-3-030-17207-7_6
+344578	Modulation domain processing and speech phase spectrum in speech enhancement	10.32469/10355/33117
+344805	Remote Binaural System (RBS) for Noise Acoustic Monitoring	10.3390/jsan12040063
+345742	Strip Coupled Acoustic Convolvers	10.1109/ultsym.1973.196168
+348541	Evaluation of flyover auralisations of today's and future long-range aircraft concepts	10.3397/in_2022_0182
+360322	Articulatory Speech Synthesis from the Fluid Dynamics of the Vocal Apparatus	10.2200/s00398ed1v01y201112sap009
+360489	Comparison on Classification of the Holy Quran Verses using MFCC and RQA	10.1145/3489088.3489102
+360510	Multimedia Interactive System of Vocal Music Teaching Based on Voice Recognition	10.1109/icmtma52658.2021.00138
+360926	Acoustically Induced Vocal Training for Individuals With Impaired Hearing.	10.1016/j.jvoice.2021.01.020
+369409	Acoustic wave propagation over a depressed road having finite impedances	10.1250/ast.8.77
+370320	Structure-based modeling of head -related transfer functions towards interactive customization of binaural sound systems
+370710	Effects of domain-specific SVM kernel design on the robustness of automatic speech recognition	10.1109/icdsp.2013.6622705
+371629	TRIPWIRE: mediating software self-awareness	10.1049/ic:20040343
+371729	Determinism in speech pitch relation to emotion	10.1145/1655925.1655931
+371740	Small aperture microphone arrays	10.1121/1.4933471
+372796	As Slow as Possible? On the Machinic (Non-)Sense of the Sonic Present and Digital Indifference toward Time	10.1353/asa.2019.0044
+373014	A proposed control scheme for a vocal prosthesis	10.1109/secon.1990.117867
+373151	Parrot-like speaking using optimal vector quantization	10.1109/icnn.1995.488190
+373173	Spatial sound reproduction by wave field synthesis	10.5040/9780367533441.ch-010
+373456	An MRI-based time-domain speech synthesis system	10.1121/1.4787184
+373476	Simulation of vehicle acoustics in support of netted sensor research and development	10.1117/12.607146
+374044	Acoustic Scene Classification from Few Examples	10.23919/eusipco.2018.8553184
+374331	An articulatory-feature-based HMM for automated speech recognition	10.1121/1.409444
+374332	Talker variability in vowel perception	10.1121/1.414090
+374339	Linearizing Auditory Distance Estimates by Means of Virtual Acoustics	10.3813/aaa.918101
+374493	The role of the bandwidth-duration product WT in the detectability of diotic signals	10.1121/1.4776788
+375081	EEG-based Objective Quality Assessment of Interrupted Speech	10.1109/embc40787.2023.10340901
+375463	EVALUATION OF FLYOVER AURALIZATIONS OF TODAY'S AND FUTURE LONG-RANGE AIRCRAFT CONCEPTS	10.25144/14823
+375686	Compressive Sensing based Image Reconstruction Using Generalized Adaptive OMP with Forward-Backward Movement	10.5815/ijigsp.2016.10.03
+376715	Optimized geometric and electronic wavefront shaping with line source arrays for large-scale sound reinforcement	10.14279/depositonce-7870
+376733	Sound propagation: Review nad tutorial	10.3397/1.3703082
+376920	Near-field sound propagation based on a circular and linear array combination	10.1109/icassp.2015.7178044
+378240	Sound Field Synthesis	10.1016/b978-0-12-396501-1.00032-7
+378249	Building impact sound sources and ratings
+378256	Temporal change of timbre of helicopter noise
+378259	Efficient Simulation of Sound Paths in the Atmosphere
+378260	Acoustic centering for high-order source directivities
+378280	Surround with Depth on First-Order Beam-Controlling Loudspeakers
+378285	Acoustic Echo Cancellation in the Presence of Continuous Double-Talk
+378299	Three-Dimensional Loudspeaker Arrangement for Creating Sound Envelopment
+378319	Critical Bandwidth Determined by Masking in the Presence of Two Narrow-Band Noises	10.1016/s0385-8146(12)80175-1
+378322	Experimental measurements of rotating and stationary wind turbine rotor blade noise
+378325	Radiation modes and loudspeaker arrays for close-listening: Experimental verification	10.1016/j.apacoust.2022.109135
+378344	Quality and Performance Assessment of Wave Field Synthesis Reproducing Moving Sound Sources
+378347	3D-Sound in Car Compartments Based on Loudspeaker Reproduction Using Crosstalk Cancellation
+378362	The synthesis of a diffuse sound field with a near-field array of loudspeakers
+378379	Linking Acoustic Simulation Tools for Efficient Computation of Exterior Noise in Vehicles
+378380	On the application of well-known diffraction models to the sound field in the shadow zone of an isolated building	10.1016/j.apacoust.2009.02.002
+378398	A computational method for updating a probabilistic model of an uncertain parameter in a voice production model
+378399	Beamforming Regularization, Scaling Matrices, and Inverse Problems for Sound Field Extrapolation and Characterization: P	10.17743/jaes.2014.0007
+378448	Practical Development of Directive Sound System	10.1587/essfr.1.3_37
+378571	A statistical analysis for estimating the noise level probability distribution from Leq and Lx noise levels.	10.1250/ast.10.175
+378592	LEAST SQUARES APPROXIMATIONS TO EXACT MULTIPLE POINT SOUND REPRODUCTION	10.25144/21890
+378644	Non-spherical microphone array structures for 3D beamforming and spherical harmonic analysis
+378696	On the Influence of Transfer Function Noise on Low Frequency Pressure Matching for Sound Zones	10.1109/sam.2018.8448689
+378705	Near-field loudspeaker array with fixed-frequency design and its performance in confining	10.1299/jsmedmc.2020.326
+378728	DESIGN AND EVALUATION OF OPEN SPHERICAL MICROPHONE ARRAYS	10.25144/23846
+378740	Methodologies for Helicopter Noise Footprint Prediction in Maneuvering Flights
+378742	Frequency dependent selection of control sensors in multi-channel acoustic control	10.1007/s12567-020-00329-1
+378749	"RAMSETE" UN NUOVO SOFTWARE PER LA PREVISIONE DEL CAMPO SONORO IN TEATRI, AMBIENTI INDUSTRIALI ED AMBIENTE ESTERNO
+378836	Auralization of novel aircraft configurations
+378841	Excess attenuation by reactive obstacles at a noise barrier edge	10.1121/1.421451
+378880	Virtual sound source generation: Its various methods and performances	10.1121/1.4805225
+378900	Musical instrument directivity database for simulation and auralization	10.1121/1.4969977
+378927	Time-Domain Local Wave Field Synthesis of Virtual Point Sources	10.1109/i3da57090.2023.10289499
+378943	The spatial coherence of noise fields evoked by continuous source distributions	10.1121/1.5009451
+378946	VALIDATION OF THE NUMERICAL SIMULATION OF THE SCATTERED SOUND FIELD WITH A GEOMETRICAL PYRAMID TRACING APPROACH	10.25144/18548
+378962	On loudness and pitch of ‘‘complex noise’’ in relation to the factors extracted from the autocorrelation function	10.1121/1.427737
+378977	Design of Robust Broadband Frequency-Invariant Broadside Beampatterns for the Differential Loudspeaker Array	10.3390/app14146383
+378989	A quantitative prediction of modulation masking with an optimal-detector model.	10.1121/1.415040
+379002	Validation of adaptive rectangular decomposition for three-dimensional wave-based acoustic simulation in architectural m	10.1121/1.4800221
+379022	Far Field Extrapolation of the Noise Radiated by Vehicles to the Near Field	10.4271/2012-36-0610
+379044	Aeroacoustic Assessment of Wind Turbine Blade Tips
+379084	Reviving the Low-Frequency Response of a Rupestrian Church by Means of FDTD Simulation	10.3390/acoustics5020023
+379105	Sculpting the sound of aircraft: a novel MDO approach for noise annoyance alleviation
+379195	Linear arrays with polynomial phase distribution
+379283	Robust Fir Filters for Wireless Low-Frequency Sound Zones	10.1109/icassp49357.2023.10095256
+379285	Fast evaluation of sound diffraction over complex and multiple rigid obstacles
+379457	The effect of compression on tuning estimates in a simple nonlinear auditory filter model	10.1121/1.4799637
+382127	Sound Propagation in 3D Environments
+382142	Efficient Interactive Sound Propagation in Dynamic Environments
+382145	Validation of calculation methods for sound propagation outdoors
+382151	Calculation of sound propagation with highly reflective environments
+382160	Cloud-Enabled Interactive Sound Propagation for Untethered Mixed Reality
+382163	NUMERICAL STUDY ON SOUND PROPAGATION FROM DEPRESSED/SEMI-UNDERGROUND ROADS
+382170	Analysis of Acoustic Modeling and Sound Propagation in Aircraft Noise Prediction
+382177	Adaptive Ray-Frustum Tracing for Interactive Sound Propagation in Complex Environment
+382187	A numerical hybrid method for modeling outdoor sound propagation in complex urban environments
+382206	Automated construction noise prediction by considering the variability of noise sources and outdoor sound propagation
+382245	Mixed Reality Visualization of Room Impulse Response Map using Room Geometry and Physical Model of Sound Propagation	10.1145/3588028.3603693
+382252	Experimental Evaluation of the Acoustic Impedance of Different Ground Types by Sound Propagation in Open-Air Environment	10.4028/www.scientific.net/amr.902.185
+382282	Vehicle pass-by noise auralization in a virtual urban environment	10.3397/in_2022_0269
+382292	Improved hybrid algorithm for real time sound propagation using intelligent prioritization	10.1109/melcon.2016.7495416
+382307	On sparse beamformer design with reverberation	10.1016/j.apm.2017.10.035
+382358	Reflections on sonic digital unreality	10.1080/14626268.2019.1653929
+382380	X3D Audio Graph for the consistent declarative representation of the W3C Audio API	10.1145/3485444.3487645
+382399	Event-Based Visual Microphone Based on Specular Reflections Off Angularly Deformed Surfaces	10.1109/tpami.2025.3595008
+382461	Sound Space: Communicating Acoustics Through Interactive Visualization	10.1109/gem.2019.8811535
+382478	Real-time sound propagation and noise modeling in outdoor environments using Equivalent Source Formulation	10.1121/1.4754931
+382599	Grid-agnostic personalized head-related transfer function modeling with neural fields	10.1121/10.0018387
+382643	Specular Path Generation and Near-Reflective Diffraction in Interactive Acoustical Simulations	10.1109/tvcg.2023.3238662
+382699	COMPARISON OF NOISE PREDICTION AND MEASUREMENT FROM CONSTRUCTION SITES	10.11113/mjce.v27n0.391
+382701	Urban Sound Propagation: a Benchmark for 1-Step Generative Modeling of Complex Physical Systems	10.48550/arxiv.2403.10904
+382724	Making Sense of Landscape: A New Study of Sound Propagation between Tarquinian Funerary and Habitation Settings	10.1515/etst-2022-0004
+382774	Linking Acoustic Indices to Vegetation and Microclimate in a Historical Urban Garden: Setting the Stage for a Restorativ	10.3390/land14101970
+382790	A Markovian Approach To The Modeling Of Sound Propagation In Urban Streets	10.11113/jt.v52.123
+382796	Acoustic Road Monitoring	10.1051/matecconf/201823105002
+382804	Modeling of aerodynamic noise of quadrotor type aerotaxi	10.32620/aktt.2023.4.05
+383099	How nasal airflow can affect Nasalance magnitude	10.1121/10.0027721
+383147	The relation of velopharyngeal coupling area to the identification of stop versus nasal consonants in North American Eng	10.1121/10.0007223
+383156	Effects of nasal emission and microphone placement on nasalance score during /s/	10.1121/2.0001353
+383262	Nasalance scores in Spanish-speaking children aged 3 to 5 years according to gender, age, and vowel load	10.5209/rlog.88054
+383280	Computing nasalance with MFCCs and Convolutional Neural Networks	10.1371/journal.pone.0315452
+384359	Sound Attenuation Over Ground Cover III	10.1177/058310248101301103
+384367	Literature Review : Sound Attenuation Over Ground Cover	10.1177/058310247500701006
+384382	Masking patterns of subcritical versus critical band maskers at 8.5 kHz
+384393	A New Digital Reverberator with Excellent Control Capability of Early Reflection
+384399	Loudness of Noise in the Presence of Tones: Measurements and Nonlinear Model Results	10.1007/978-94-009-9144-6_46
+384615	On the Interpretation of Certain Sound Spectra of Musical Instruments	10.1121/1.1908700
+384619	Linguistic feedback supports rapid adaptation to acoustically degraded speech	10.1016/j.isci.2024.110055
+384676	Propagation of noise over short distances above asphalt-Refractive and impedance effects	10.1121/1.2020413
+406643	In-system parametric calibration for two-microphone wave separation in acoustic waveguides
+407030	Do WaveNets Dream of Acoustic Waves?
+407044	Adaptive Approach to Acoustic Car Driving Detection in Mobile Devices	10.12693/aphyspola.124.381
+407635	Recent Trends in Text to Speech Synthesis of Indian Languages	10.29042/2019-4931-4936
+407824	Radiation mode-based personal audio system: Robustness against wall reflection	10.3397/in_2023_0067
+408076	A new sixth-order Eigenmike® spherical microphone array for spatial sound field recording	10.1121/10.0018443
+408315	Stratifying the Air: A review of Scott Magelssen’s Performing Flight	10.1080/13528165.2021.2059291
+408333	Sound wave propagation taking into account architectural-planning and relief features terrain in the area of I station	10.52170/1815-9265_2025_73_12
+408341	МАТЕМАТИЧЕСКОЕ МОДЕЛИРОВАНИЕ ЗОН МАКСИМАЛЬНОГО ШУМОВОГО И ВИБРАЦИОННОГО ВОЗДЕЙСТВИЯ ЖЕЛЕЗНОДОРОЖНОГО ТРАНСПОРТА	10.36622/2541-9110.2025.33.2.012
+409055	WaveBlender: Practical Sound-Source Animation in Blended Domains	10.1145/3680528.3687696
+409235	Normal hearing and verbal discrimination in real sounds environments.	10.1016/j.otoeng.2024.05.005
+416637	Comparison of Sound Pressure Level and Speech Intelligibility of Emergency Broadcasting System at T-junction Corridor Sp	10.7731/kifse.2019.33.1.105
+416676	PHONOLOGICAL ANALYSIS OF ERHUAYUN(儿化韵) IN MANDARIN	10.53744/bambuti.v4i1.40
+422540	Acoustic environment analysers as tools for deaf persons helping
+423004	A STUDY ON ISSUES IN SPEECH RECOGNITION SYSTEMS
+424555	Représentation et perception des espaces auditifs virtuels
+424666	Optimisation Methods For Training Deep Neural Networks in Speech Recognition	10.17863/cam.37773
+425370	scikit-maad/scikit-maad: Last stable release	10.5281/zenodo.4752390
+425413	Computer-based speech training aids	10.1121/1.2026298
+425494	Acoustic propagation in the vicinity of an isolated building	10.1121/1.4781840
+425876	Detection and Cortical Representations of the Break in Interaural Correlation of Narrowband Noises Are Affected by Cente	10.1121/1.2933686
+426668	A New Algorithm for Vocal Tract Shape Extraction from Singer's Waveforms
+427216	6 - Segmentation automatique de la parole : pourquoi? Quels segments?
+427323	Alzheimer's Dementia Detection from Audio and Text Modalities	10.48550/arxiv.2008.04617
+428187	Microcomputer implementable low cost speaker-independent word recognition	10.1109/icassp.1983.1172082
+428249	Cepstral synthesis of Japanese from CV syllable parameters	10.1109/icassp.1980.1170968
+428431	Boundary conditions of finite difference time domain simulation in room acoustics
+429042	Speaker Independent Isolated Tamil Words for Speech Recognition using MFCC, IPS and HMM
+429786	Pronunciation of Digit Sequences in Text-to-Speech Systems	10.1080/09540099008915671
+430377	Application of Linear-Phase Digital Crossover Filters to Pair-Wise Symmetric Multi-Way Loudspeakers Part 2: Control of B
+430677	Mexican Emotional Speech Database (MESD)
+432026	Estimating direction of arrival in reverberant environments for wake-word detection using a single structural vibration 	10.1121/10.0032367
+432207	Codec with Neuro-Fuzzy Motion Compensation & Multi-Scale Wavelets for Quality Video Frames	10.5815/ijigsp.2017.09.02
+432243	From spikes to speech: NeuroVoc - A biologically plausible vocoder framework for auditory perception and cochlear implan	10.1016/j.heares.2025.109469
+433449	A Comparative Study of 3D and 1D Acoustic Simulations of the Higher Frequencies of Speech	10.1109/taslp.2023.3313423
+434938	Outdoor sound propagation using an exact finite element method	10.2514/6.2001-2261
+434958	Parameter study of sound propagation between city canyons with coupled FDTD-PE model	10.1016/j.apacoust.2005.09.006
+434976	Accuracy improvement in speech sound propagation measurement using logarithmic temporal manipulation
+435002	Auralization of numerical simulation results on outdoor sound propagation: Application of six-channel recording/binaural	10.1250/ast.38.318
+435004	Effects of diffusion on the sound propagation in a street
+435038	Simulation and Auralization of Outdoor Sound Propagation	10.1007/978-3-030-51202-6_12
+435090	ON THE DESIGN OF A BROAD FREQUENCY BAND SOURCE FOR SCALE MODELLING OF SOUND PROPAGATION	10.25144/20662
+435124	Selection of a sound propagation model for noise annoyance prediction: A perceptual approach	10.1121/1.5025849
+435205	The initial development of a hybrid method for modeling outdoor sound propagation in urban areas	10.1121/1.4933447
+435226	Sound propagation in a street canyon: A study by modal decomposition	10.1121/1.2933176
+435253	Benchmark cases for urban sound propagation	10.1121/1.4989306
+435295	Prediction of urban sound propagation via adaptive beam tracing.	10.1121/1.3588168
+437562	Boundary Layer Noise
+437592	Sound-Field Control in Enclosures by Spherical Arrays
+437606	(SPECIAL SECTION - SIGNAL PROCESSING FOR SOUND SYNTHESIS )
+437617	Directivity Filter for Sequential Loudspeaker Array Measurements
+437623	The Influence of Temperature Profile on Noise Propagation Outdoors	10.11372/souonseigyo1977.14.18
+437635	Experiments of Sound Field Reproduction Inside Aircraft Cabin Mock-Up
+437639	Improvement of Acoustic Models for Community Noise Exposure Prediction	10.2514/6.2008-12
+437642	Alert sound design considering musical-chord and frequency-sweep effects
+437668	Auralisation of truck engine sound - preliminary results using a granular approach
+437677	CHARACTERISATION OF AIR-BORNE NOISE BY A DUMMY-SOURCE APPROACH
+437683	Influence of audience on propagation of sound at low frequencies
+437704	Directional loudness measured in a real sound field: Implications for sound quality evaluation
+437706	Evaluation of Modified Amplitude Modulation Methods in the Parametric Array Loudspeaker (応用音響)
+437707	Emphasis of sounds in a specific 2-dimentional area using estimated positions of sound sources
+437718	Derivation of IIR prefilters for soundfield synthesis using linear secondary source distributions	10.14279/depositonce-8769
+437722	Auralization of a Hybrid Sound Field using a Wave-Stress Tensor Based Model	10.48465/fa.2020.0833
+437725	Wave Field Synthesis Driving Functions for Large-Scale Sound Reinforcement Using Line Source Arrays
+437730	Measurements of sound reduction by a noise barrier in the presence of wind and atmospheric turbulence
+437754	Sound field simulations in a car passenger compartment using combined wave- and ray-based simulation methods
+437789	Spatial decomposition using adaptive beamforming to generate dynamic impulse responses for virtual sound field synthesis	10.13140/2.1.3846.7847
+437790	A Note on the Implementation of Directive Sources in Discrete Time-Domain Dispersive Meshes for Room Acoustic Simulation
+437802	Acoustic measurements using a frequency domain velvet noise and interference-free power spectral representations of peri
+437818	The Application of Digital Signal Processing to Large Scale Simulation of Room Acoustics-Part I: Signal Processing Requi
+437832	Synthese komplexer Richtcharakteristiken für eine Schallfeldoptimierung im Zeitbereich	10.14279/depositonce-9997
+437857	Spherical Array Configurations	10.1007/978-3-319-99561-8_4
+437858	Non-smooth secondary source distributions in wave field synthesis	10.5281/zenodo.33661
+437865	Beamforming with Noise Minimization	10.1007/978-3-662-45664-4_7
+437881	Simulation of Sound in Rooms	10.1007/978-3-030-51202-6_11
+437909	Typical Applications of Parametric Array Loudspeakers	10.1007/978-981-96-3548-1_7
+437915	Transmission Path Control of Noise Pollution	10.1007/978-981-99-4638-9_56-1
+437918	Beam Control of Parametric Array Loudspeakers	10.1007/978-981-96-3548-1_6
+438071	Image Source Method Based on the Directional Impulse Responses	10.1109/icassp49357.2023.10095916
+438306	ACOUSTIC CONTRAST CONTROL WITH L1 CON- STRAINT
+438358	Practical and efficient implementation of the Levinson algorithm for multichannel sound reproduction	10.1109/icassp.2000.859075
+438398	Real-time steerable directional sound sources
+438400	On the design of a (H)EV steerable warning device using acoustic beam forming and advanced numerical acoustic simulation
+438405	Assessment of adequacy of ray acoustics approach for prediction of barrier insertion loss in the presence of a reflectin	10.1121/1.4778723
+438417	NUMERICAL COMPARISON OF SOUND FIELD CONTROL STRATEGIES UNDER FREE-FIELD CONDITIONS FOR GIVEN PERFORMANCE CONSTRAINTS	10.25144/16240
+438421	Reflector microphones for field recording of natural sounds	10.1121/1.4743590
+438483	Dual-layer loudspeaker array for multiple listening zones	10.1121/1.4707993
+438533	Analysis of enclosed sound fields using spherical microphone array processing	10.1121/1.2933743
+438553	Spectral and temporal processing in the human auditory system
+438583	Calculation of noise barrier performance using the substitute-sources method for a three-dimensional turbulent atmospher
+438584	Ground effect due to periodic and resonant roughness structures
+438596	Sound measurements using a large microphone array
+438602	Spherical harmonic analysis applied to the reconstruction of the sound field radiated by a loudspeaker	10.1121/1.2932591
+438631	Equal-loudness contours at high frequencies reconsidered	10.1121/1.4744260
+438654	Arrangements of a Pair of Loudspeakers for Sound Field Control with Double-Layer Arrays
+438662	A theoretical study of sound field reproduction with a planar array of loudspeakers.	10.1121/1.3508349
+438700	Sound field reproduction with an array of loudspeakers
+438734	Measurements of variations in binaural transfer functions caused by displacements of sources and receivers
+438751	A multi-channel audio system based on the theory of integral equations.	10.1121/1.4783610
+438812	Binaural simulation in an enclosure using the phased beam tracing	10.1121/1.4776800
+438827	THE EFFECT OF ENCLOSURE COUPLING ON A DUAL-LAYER LINEAR LOUDSPEAKER ARRAY	10.25144/24126
+438872	An analytical solution for a low barrier in a turbulent atmosphere
+438879	The influence of masker variability on estimates of monaural and binaural critical bandwidths	10.1121/1.422907
+438898	Noise From Flight Procedure Designed With Statistical Wind: Auralization and Psychoacoustic Evaluation	10.2514/6.2024-3017
+438908	Validation of 3D numerical simulation for acoustic pulse propagation in an urban environment	10.1121/1.4708474
+438920	Filter-based solutions for finite and infinite edge diffraction	10.1121/10.0022745
+439001	Robustness and efficiency of an acoustically coupled two-source superdirective array
+439035	Characterization of the effects of ground boards on acoustic signals	10.1121/1.5136559
+439042	Beitrag zur Messung und Berechnung der Schallausbreitung in raumähnlicher Umgebung	10.3929/ethz-a-000887866
+439097	Crossover frequency between geometric acoustics and wave-based simulations: perceptual study
+439102	Recent advances in the simulation of exterior noise field propagation and its frequency extension
+439185	DESIGN OF A NEW OMNI-DIRECTIONAL SOUND SOURCE
+439284	Measurement methodology for the acoustic scattering of a single tree
+440334	Statistical Context-Dependent Units Boundary Correction for Corpus-based Unit-Selection Text-to-Speech
+440959	DynamicSound simulator for simulating moving sources and microphone arrays
+440979	When Fine-Tuning Fails and when it Generalises: Role of Data Diversity and Mixed Training in LLM-based TTS
+443510	Sound propagation over grass
+443529	The wind effect on sound propagation over urban areas
+443532	Acoustic Energy as the Basis for Given Name Preferences
+443546	Comparison of 3 engineering methods for outdoor sound propagation
+443570	Efficient Techniques for Wave-based Sound Propagation in Interactive Applications
+443572	Interactive Edge-Diffraction for Sound Propagation in Complex Virtual Environments
+443579	A model for calculating specular and diffuse reflections in outdoor sound propagation
+443580	Time-frequency characterization of a sound propagation channel as an educational tool
+443588	Efficient Light and Sound Propagation in Refractive Media with Analytic Ray Curve Tracer
+443605	Approaches to stratified sampling and variance reduction in outdoor sound propagation calculations
+443608	Sound propagation direction control using three configurations of two-dimensional loudspeaker arrays
+443611	Numerical modeling for urban sound propagation : developments in wave-based and energy-based methods
+443619	Dissertation Proposal : Simulation and Evaluation of Sound Propagation Effects for Virtual Environments
+443642	Developing a modelling approach for sound propagation through turbulent boundary layer and applying to train pantograph	10.1016/j.ymssp.2022.109888
+443644	Multi-Evaluation of Blast Sound Propagation Attenuation by using Digital Simulation for Both Frequency and Time Weightin	10.11372/souonseigyo1977.17.261
+443651	Study on measurements of acoustic properties of turf and typical surfaces and on characteristics of sound propagation ab
+443657	Loudspeaker equalization based on multi-location observation with reliable time-frequency region selection and its evalu
+443699	Mixed Reality Visualization of Instantaneous Sound Intensity with Moving 4-ch Microphone Array	10.1145/3388770.3407401
+443765	Improving computational efficiency for implementing a sound propagation simulation environment using Python and GPU	10.1109/ecai.2016.7861096
+443790	Vehicle Classification Using Acoustic Energy Signature in Wavelet Scale Space and Neural Network	10.1061/40932(246)152
+443808	Points Further North: An acoustemological cartography of non-place	10.1080/09298215.2019.1704020
+443818	Locating impulsive sound sources in microscale urban spaces	10.1121/10.0015529
+443836	Effective Algorithm to Control Depth Level for Performance Improvement of Sound Tracing	10.13052/jwe1540-9589.2137
+443947	Sound propagation in an urban environment. I: Preliminary analysis of measurements	10.1121/1.4779255
+443970	Temporal Modeling of Room Impulse Response Generation via Multi-Scale Autoregressive Learning	10.21437/interspeech.2025-60
+444120	Validation of a learning progression for sound propagation in air	10.29333/ejmste/14704
+444125	Ray-Space Constrained Multichannel Nonnegative Matrix Factorization for Audio Source Separation	10.23919/eusipco63174.2024.10715403
+444141	Physics-Aware Novel-View Acoustic Synthesis with Vision-Language Priors and 3D Acoustic Environment Modeling	10.48550/arxiv.2601.19712
+444179	Sound Propagation and Reconstruction Algorithm Based on Geometry	10.3991/ijoe.v15i13.11212
+444180	Sound field visualization for primary reflection using equivalent sources and image source methods	10.1117/12.2591020
+444269	Extracting boundary conditions for sound propagation calculations using augmented reality	10.1007/s00502-021-00884-3
+444281	Should hybrid and electric vehicles have acoustic alerting systems?	10.1121/1.5101159
+444288	Map-Guided Few-Shot Audio-Visual Acoustics Modeling	10.1109/icassp49660.2025.10889097
+444313	Multichannel Speech Enhancement	10.5772/6291
+444349	Evaluation of the extension and coloration of multiple listening zones synthesized by the shared field reproduction syst	10.1250/ast.40.241
+444356	The analysis of the implementation of the pictorial riddle method in improving the creative thinking skill of fourth gra	10.1088/1742-6596/1563/1/012055
+444380	The effect of ambient noise within a vehicle on the audibility of safety sirens	10.1121/10.0018335
+444401	Low-delay interactive rendering of virtual acoustic environments with extensions for distributed low-delay transmission 	10.1121/10.0018062
+444408	Acoustic radiosity simulation with custom bidirectional reflectance distribution implementation in three dimensions	10.1121/10.0043765
+444414	Explainable machine learning models for outdoor exceedance level prediction based on geospatial variables.	10.1121/10.0042225
+444420	Binaural effects and rendering of edge diffraction in geometrical acoustics	10.1121/10.0023528
+444559	Prediction of sound fields after propagation through sound barriers by CNN and DCNN algorithms	10.1121/1.5136711
+444560	Digital Geometry for Virtual Museum Based on Field Studies	10.1088/1755-1315/738/1/012026
+444567	The Influence of Tactile Cognitive Maps on Auditory Space Perception in Sighted Persons	10.3389/fpsyg.2016.01683
+444909	EVALUATION OF ACOUSTIC RISKS IN AIRCRAFT USING THE RISK MATRIX	10.17973/mmsj.2017_11_201713
+445207	NORMATIVE VALUES OF NASAL RESONANCE: PRELIMINARY DATA FOR POLISH WORKING-AGE ADULTS	10.17430/jhs/175324
+445291	Cortical Pitch Response Components Correlate with the Pitch Salience of Resolved and Unresolved components of Mandarin T	10.1109/embc.2019.8856565
+445320	AESTHETIC AUTOPHONY AND THE NIGHT	10.1080/0969725x.2018.1473927
+445409	Management of Aircraft Noise to Increase Ecological Compatibility of Residential Areas	10.1088/1757-899x/471/2/022015
+445413	Circling back on theories of sound localization	10.1121/1.5101438
+445438	Electrophysiological indices of hierarchical speech processing differentially reflect the comprehension of speech in noi	10.1101/2023.03.30.534927
+447223	Noise and Acoustic Fatigue in Aeronautics. Edited by E. J. RICHARDS and D. J. MEAD. Wiley, 1968. 512 pp. 150s.	10.1017/s0022112070211647
+447559	Influence of reflections at the ground on insertion loss of barriers	10.1121/1.2016735
+447625	Barriers and ground effects: practice, model experiments, and theories	10.1121/1.2019349
+452604	A REVIEW OF ACOUSTIC SPACE FILLING CURVE METAMATERIALS FOR JET ENGINE INLETS	10.25144/13338
+473356	Estimating direction of arrival in reverberant environments for wake-word detection using a single structural vibration 	10.1121/10.0032367
+475671	Sound Field Synthesis with Acoustic Waves	10.1109/iwaenc61483.2024.10694220
+476341	Acoustic Wave Modeling Using 2D FDTD: Applications in Unreal Engine For Dynamic Sound Rendering	10.48550/arxiv.2507.09376
+476385	Uncertainty Analysis in the Noise Parameters Estimation	10.1051/matecconf/20120101005
+476511	Target announcer voice detection by shcoolchildren of different psychophysiological status in case of vocal competition	10.17816/ped10451-59
+513433	AE Source Location by Means of Acoustic Waves Imitation in Segmental Grid Model
+514113	Un approccio geometrico per l'analisi e la sintesi di campi acustici per applicazioni multimediali. A geometric approach
+514478	Structure, Movement, Sound, and Perception	10.1044/ssod24.1.7
+515384	Комплексный алгоритм объективной оценки качества декодированного речевого сигнала при действии акустических помех	10.15622/sp.56.2
+515822	Adaptive Equalization of Frequency Response of Acoustic Wave Propagation Channels in Closed Rooms	10.31114/2078-7707-2022-2-61-68
+516164	Development of a Ray Tracing Framework for Simulating Acoustic Waves Propagation Enhanced by Neural Networks	10.1109/elit61488.2023.10310731
+516544	Auralization of Three-Dimensional Sound Field in an Acoustic Scale Model Using Laser-Induced Sound Sources	10.1109/i3da57090.2023.10289254
+516844	Bit rate reduction in CELP coders by applying Vocal Tract Filter similarity behaviour	10.1109/tencon.2019.8929532
+516967	Speech Emotion Recognition Method Using Depth Wavefield Extrapolation and Improved Wave Physics Model	10.1109/ecit52743.2021.00081
+519157	Room Impulse Response Completion Using Signal-Prediction Diffusion Models Conditioned on Simulated Early Reflections
+519338	A method for visualization of volumetric acoustic wave propagation in Rhinoceros 3D	10.1121/10.0038121
+519389	Performance and Noise predictions of the Joby eVTOL Propeller NFAC Wind Tunnel Test Using GPU-accelerated Large-Eddy Sim	10.4050/f-0081-2025-85
+519869	SYNTHESIS OF A SOUND FIELD INCLUDING VIRTUAL SCATTERING OBJECTS IN WAVE FIELD SYNTHESIS	10.25144/24421
+520045	Measurements of acoustic properties of synthetic 3-D printed grass blades to predict sound attenuation of tall grass-cov	10.1121/10.0034954
+520504	CAWN: Continuous Acoustic Wave Networks for Autoregressive Language Modeling	10.5281/zenodo.19339514
+533783	Frequency stability of articulatory and acoustic modulation functions	10.1121/10.0016304
+539116	Front-back localization in rooms with uniform distribution of sound absorption
+541242	Presence Detection by Measuring the Change of Total Sound Absorption
+541683	Impulse Response Analysis Method considering Sound Absorption Model and Auralization using VR Technology	10.2208/jscejam.75.2_i_259
+542297	REMOVING ADDITIVE NOISE IN MEASUREMENTS OF LOW SOUND PRESSURE LEVELS	10.17973/mmsj.2020_10_2020044
+542368	Seasonal factors of acoustic pollution in the forest highway zone	10.21285/2500-1582-2025-10-1-20-31
+542739	Ground Attenuation Factor Based on Measurements	10.3397/in-2021-2405
+543001	Environmental Noise Monitoring and Management in the Context of Artificial Intelligence	10.54097/d7vr1f98
+562196	SONORITY AS VARIATION: A STUDY ABOUT THE CONCEPTUALIZATION OF PHYSICAL NOTIONS IN UNIVERSITY STUDENTS.	10.1088/1742-6596/90/1/012021
+562376	ACOUSTICS2008/223 The ability of temporally integrating acoustic waveforms is associated with release of speech from inf	10.1121/1.2933718
+565324	Inverse design of the modular source array system	10.1109/iccas.2008.4694555
+565448	Broadband Constant Directivity Control of Line Array Loudspeakers	10.1109/cost57098.2022.00050
+565509	Entanglement	10.1002/9783527619153.ch8
+565699	Prediction of discrete-frequency noise generated by a propfan at cruise	10.1088/1742-6596/2820/1/012044
+565889	Time-domain sound field estimation for arbitrary 2-D room shapes using deep operator network	10.1121/10.0040072
+565941	BypTalker: An Adaptive Adversarial Example Attack to Bypass Prefilter-enabled Speaker Recognition	10.1109/msn60784.2023.00077
+566455	Sound Propagation Outdoors and in Rooms	10.1201/9781315274911-10
+567143	A coupled modal-FE method for the sound propagation modeling in urban canyons
+567486	One-way approximation of the sound propagation in a urban canyon with non-flat boundaries
+567568	A numerical and experimental study of micrometeorological effects on urban sound propagation
+568350	Time-domain simulations of sound propagation in a simplified forest: A parametric study based on the transmission line m
+569465	Relationship between correct answer rate for Japanese monosyllables and their initial acoustic energy in hearing impaire	10.4295/audiology.65.271
+570307	Modeling outdoor sound propagation in urban environments	10.1121/1.4949788
+570454	Three-dimensional pseudospectral time-domain calculations of sound propagation to closed urban courtyards.	10.1121/1.3383884
+570621	Equations for finite-difference, time-domain simulation of sound propagation in moving media with arbitrary Mach numbers	10.1121/10.0017834
+573297	An experimental and numerical study of the tonal noise from two scall-scale propellers
+573958	Relationship between amplitude envelope of speech sounds and ERPs	10.1016/j.neures.2010.07.2532
+576713	Prediction of Noise Propagation	10.11372/souonseigyo1977.14.2
+576716	Characteristics of Aircraft Noise	10.11372/souonseigyo1977.19.132
+576723	PREDICTION SCHEMES FOR OUTDOOR NOISE	10.25144/21159
+576745	Array processing in semi-reverberant spaces
+576755	Effect of Horizontal Diffusivity on Loudness
+576766	Uniqueness Problem in Sound Field Reproduction
+576781	Effects of surface roughness on outdoor acoustics
+576785	Military aircraft noise prediction model in Japan
+576814	Study of wind noise reduction using a microphone array
+576827	Early Days of Adaptive Beamforming for Sound Acquisition
+576851	Risk to hearing from overflight noise of military aircraft
+576863	Sound attenuation by crops and hedges
+576887	A NUMERICAL STUDY OF INCIDENT SOUND FIELD REPRODUCTION SYSTEMS	10.25144/17975
+576903	Subband Comfort Noise Insertion for an Acoustic Echo Suppressor
+576910	Direct vs. indirect methods for scaling sound-quality attributes
+576913	Evaluation of the Scattered Sound Field using Temporal Diffusion
+576916	Method and apparatus to facilitate correlating symbols to sounds	10.1121/1.2720062
+576923	Unattended monitoring and source identification of aircraft noise
+576981	Virtual quiet zone method for sound zone reproduction in coupled rooms	10.1016/j.apacoust.2024.110341
+576991	Hearing thresholds for low-frequency complex tones of less than 150 Hz	10.1260/1475-4738.10.4.29
+577002	Sound Field Control by Array of Loudspeakers with a Constant Beam Width
+577018	The Effect of Head Turning on Sound Localization in the Horizontal Plane
+577021	Perception of sound image largeness and shape in an anechoic environment
+577027	Sound intensity vector fields in relation to different reference signals
+577037	Beam Control Based on Multi-phased Array for Parametric Array Loudspeaker
+577041	Modeling of ground reflection effects in aircraft flyover noise synthesis
+577049	In-Situ Sound Power Estimation Using Scattered Sound Intensity Data Sets	10.61782/fa.2023.0640
+577067	EXTENSION OF THE OPTIMAL SOURCE DISTRIBUTION FOR BINAURAL SOUND REPRODUCTION	10.25144/17618
+577076	701 Active Noise Control using High-directional Parametric Array Loudspeaker	10.1299/jsmehs.2010.47.233
+577080	SONORUS report on Göteborg Test Site including Urban Sound Planning Workshop
+577143	Information Interface Between Sound Transmission Programs and Auralization Systems
+577158	An Evaluation of Demodulation for Parametric Loudspeaker based on Spectral Envelope
+577168	Subjective evaluation of virtual sound field varying in density of loudspeaker array
+577213	RIR2FDN: An Improved Room Impulse Response Analysis and Synthesis
+577254	Sound field reproduction using the lasso and OMP method with fixed directivity loudspeakers
+577300	Effective Simulation for Evaluation, Problem Identification & Reduction of Environmental Noise
+577349	Spherical Harmonics Representation of the Sound Field in a Room Based on Finite Element Simulations
+577380	Optimal positioning of sources and absorbing materials for the sound field rendering by array speakers
+577414	Rendering the Sound Field of a Partially Enclosed Space Using a Source Array Designed in a Holographic Way
+577436	Consideration on suppression of two noise sources in the same direction by instantaneous spectral subtraction
+577447	NEW TECHNIQUES FOR THE NOISE POLLUTION MONITORING OF MOVING SOURCES. APPLICATION TO MOTORBIKES IN A RACE-TRACK
+577460	Real-Time Simulation of Far-Field Rotorcraft Noise with Ground Effects using an Efficient Hybrid Method and GIS
+577468	Sound Field Reproduction by Combination of Circular and Spherical Higher-Order Ambisonics: Part II-Hybrid System	10.17743/jaes.2020.0073
+577584	Effekt des Signal-Rausch-Abstandes und der Bandbreite von schmalbandigen Geräuschkomponenten auf die Wahrgenommene Tonha
+577622	A scale model approach to simulate aircraft noise in street canyons: a comparison between in-situ and laboratory measure	10.61782/fa.2023.0264
+577630	Joint Symposium between German Acoustical Society and the Acoustical Society of Japan. Measurement and evaluation of env	10.1250/ast.21.295
+577643	A probabilistic evaluation method for an arbitrarily fluctuating signal-to-noise ratio for two different sound waves in 	10.1016/s0022-460x(87)80138-4
+577693	Supplementary material to "A listening experiment exploring the relationship between noise annoyance and sound quality m	10.5194/wes-2024-125-supplement
+577739	Optimized Sound Field Generation in the Time Domain - Validation for Source Arrays in 2D	10.14279/depositonce-8684
+577806	Measurements of the Acoustical Properties of Ground Surfaces and Comparisons with Models	10.1201/9780429470806-7
+577812	Discussion on Certain Questions in Sound Reinforcement System Design
+577821	Matlab Scripts for the Book "Analytic Methods of Sound Field Synthesis"	10.14279/depositonce-5579
+577871	Simulation Methods	10.1007/978-3-030-51202-6_10
+577878	Sound Prediction Methods	10.1007/978-3-658-37959-9_6
+577929	Spatial Primary Sensations of Noise	10.1007/978-4-431-55432-5_5
+577931	Measurement of Parametric Array Loudspeakers	10.1007/978-981-96-3548-1_4
+578109	Broad Frequency Selectivity at High Sound Pressure Levels is Important for Speech Coding in the Cochlear Nucleus	10.1007/978-1-4612-2784-7_48
+578110	Some Problem on Designing & Configuring Surrounding Sound & Effect Sound in Sound Reinforcement System
+578215	Noise synthesis for the Virtual Community Noise Simulator	10.3233/978-1-61499-119-9-69
+578216	Multimedia software for evaluation of traffic noise reduction solutions
+578242	EFFECT OF THE GROUND SURFACE AND METEOROLOGICAL CONDITIONS ON THE ACTIVE CONTROL OF A MONOPOLE NOISE SOURCE
+578280	NEW WINDSCREEN DEVELOPED FOR UNATTENDED LOW FREQUENCY NOISE MEASUREMENT
+578332	Investigation of dash-8 run-up noise characteristics for local active noise control
+578377	The influence of temporal processes on spectral masking patterns of harmonic complex tones and vowels	10.21437/eurospeech.1993-172
+578381	Acoustic source beam control using a compact virtual loudspeaker array
+578415	Calculation of sound reduction by a thick noise barrier in downwind conditions	10.1121/1.426552
+578485	Generation of sound zones in 2.5 dimensions
+578516	Annoyance caused by simultaneously and successively presented multiple noise sources
+578528	The perception of susurration: envelopment in indoor and outdoor spaces
+578672	Control of a dual-layer loudspeaker array for the generation of private sound
+578683	A New Method for the Multichannel Sound Reproduction in a Prespecified Region	10.1109/icics.2005.1689300
+578720	Compensation for the frequency response of loudspeaker array at specific frequency band
+578755	Propeller source noise model with mean flow:Basic considerations on description
+578763	Theoretical Sound Field Analysis Analyse de champs sonores théorique
+578802	Applying well-known diffraction models to the sound field in the shadow zone of an isolated building.	10.1121/1.4808991
+578821	A grating lobes suppression method for a steerable parametric array loudspeaker	10.1121/10.0023196
+578838	Prediction of the Noise Radiated from Moving Source on Road by Reciprocity Theorem and Interpolation of Transfer Functio	10.1299/kikaic.73.1147
+578872	A method to improve the quality of an audio signal reproduced by a compact loudspeaker array in a private sound zone
+578925	Sound Field Reproduction Applied to Flight Vehicles Sound Environments
+578973	HOW SPHERICAL LOUDSPEAKERS CAME INTO AURALIZATION	10.25144/16458
+578997	Array processing methods for the determination of reflection properties of architectural surfaces	10.1121/1.4919981
+579121	Multipole, spherical harmonics and integral equation for sound field reproduction	10.1121/1.4830585
+579146	Radiated Sound Field Reproduction for Surrounding Loudspeaker Array Based on Higher-order Ambisonics	10.1109/apsipaasc58517.2023.10317432
+579178	Reproduction of higher order virtual sources using loudspeaker arrays	10.1121/1.4877765
+579209	Simulations of spectral masking and the asymmetry of masking	10.1121/1.425483
+579240	Analysis of near field speaker using parametric array loudspeaker	10.1299/jsmedmc.2023.331
+579253	Parametric representations for speech synthesis	10.21437/ecst.1987-110
+579320	Neural Acoustic Multipole Splatting for Room Impulse Response Synthesis	10.1109/icassp55912.2026.11463493
+579335	Combining Image and Equivalent Sources for Room Acoustic Simulations	10.18154/rwth-conv-239359
+579344	A trial on the measurement of the acoustic properties by using a parametric loudspeaker	10.1121/1.4970989
+579356	Acoustic propagation over periodic and quasi-periodic rough surfaces
+579359	Synthesis of helicopters noise for sound quality analysis	10.2514/6.2007-3707
+579362	A study on effective selection of control points in sound field reproduction based on Kirchhoff’s integral equation	10.1121/1.417076
+579418	Aircraft take-off noise synthesis in a non-standard atmosphere	10.3233/aop-150053
+579445	A stochastic evaluation for non-stationary random noise over a long timeperiod based on local statinarity and its applic
+579447	Analysis of pre-echo artifact in generating a focused source	10.1121/1.4805660
+579465	Effects of source side roughness on the acoustical performance of a traffic noise berm
+579489	One-dimensional near field speaker based on the sound radiation characteristics of a flexible beam	10.1299/jsmedmc.2018.340
+579512	Generalized alternative image theory to estimating sound field for complex shapes of indoor spaces
+579537	Excess attenuation and effective impedance associated with rough hard ground	10.1121/1.4754979
+579548	Spherical harmonic analysis applied to the reconstruction of the sound field radiated by a loudspeaker (abstract only)	10.1121/1.2932591
+579564	Generation of localized sound using speaker array
+579573	Wave front design by acoustic contrast control	10.1121/1.4787266
+579622	625 Active control of incoming noise using high-directional parametric loudspeaker	10.1299/jsmedmc.2011._625-1_
+579636	Generation of a sound signal	10.1121/1.3183056
+579670	A unified approach for the spatial enhancement of sound	10.1121/1.4809066
+579703	Limitations and Performance Analysis of Spherical Sector Harmonics for Sound Field Processing	10.3390/app142210633
+579704	Conditional Sound Effects Generation with Regularized WGAN	10.5281/zenodo.8316168
+579716	Loudspeaker compensation using mixed phase technology	10.1121/1.4708978
+579721	Parametric speaker analysis in acoustic space with impedance boundary by using concentrated mass model	10.1299/jsmedmc.2021.312
+579723	Evaluating Acoustic Characteristics used by Conditional GANs for Room Impulse Response Modeling	10.61782/fa.2025.0354
+579779	Acoustic radiosity for computation of sound fields in diffuse environments	10.1121/1.4777776
+579816	Identification of weak spots in the sound insulation of walls using a spherical microphone array	10.1121/1.4780389
+579832	A generalized method to optimize acoustic intensity field by using source array
+579909	Acoustic effects of a tree simulated by a FDTD model
+579940	Noise source identification in transportation systems in Brazil using beamforming technique.	10.1121/1.3249340
+579954	Experimental and theoretical evaluation of outdoor noise barriers including propagation effects.	10.1121/1.402354
+579964	Auralization of Finite-Element and Boundary Element Vibroacoustic Models With Wave Field Synthesis	10.17743/jaes.2022.0205
+579987	Acoustic pulse propagation in an urban environment using a three-dimensional numerical simulation	10.17615/edvg-dh37
+579988	Intrinsic envelope fluctuations and modulation-detection thresholds for narrow-band noise carriers.	10.1121/1.415038
+579989	Reproduction of the sound field from a virtual source inside of loudspeaker arrays	10.1121/1.4707997
+580016	Effect of embankment slope on road traffic noise propagation: numerical investigation and construction of correction for	10.3397/in_2023_0230
+580022	A real-time auralization framework for scientific experiments	10.1121/10.0023455
+580037	Acoustic Radiation Properties of Dynamic Loudspeaker Arrays versus Multiactuator Panels for Wave Field Synthesis	10.1121/1.2933359
+580058	Methodological aspects in the determination of the auditory filters and critical band at low and mid-frequencies	10.1121/1.2933216
+580144	On the Impact of Model Fidelity for the Prediction of Acoustic Source and Propagation of Near-Field Propeller Noise	10.3397/in_2025_1073187
+580157	Effects of Reduced Information in the Performance of Low-Frequencies Sound Zones	10.17743/jaes.2022.0207
+580171	Three-dimensional numerical investigation on propagation characteristics of road traffic noise from an embankment road: 	10.1250/ast.e23.54
+580181	Virtual multi-boosted amplitude modulation toward high-pressure audible sound with parametric array loudspeakers	10.1109/apsipaasc63619.2025.10848917
+580184	Spatial Fourier transform-based localized sound zone generation methods with loudspeaker arrays	10.1121/1.5136561
+580200	A Similarity-Based Conditioning Method for Controllable Sound Effect Synthesis	10.17743/jaes.2022.0226
+580211	A polar-coordinate-discretized wave equation finite-difference time-domain simulation for controlling the emission chara	10.1121/1.4805888
+580243	Auditory filters at low-frequencies: filter shape in the range 50 Hz to 1000 Hz
+580267	APLODSP, Design of Customizable Audio Processors for Loudspeaker System Compensation by DSP
+580337	THE EFFECT OF RELATIVE OPTIMISM ON RESPONSES TO ANTICIPATED CHANGES IN NOISE EXPOSURE	10.1097/00001648-200309001-00018
+580365	Design of Multichannel Spherical Loudspeaker Array for the Spatial Sound Manipulation	10.7776/ask.2012.31.4.214
+580381	Source arrays for directional and non-directional sound generation
+580387	Optimizing calculation points using Gaussian process regression	10.1121/1.5067909
+580393	Beamforming loudspeaker array in a multi-layered configuration	10.1121/1.5068255
+580409	FDTD-based simulation and optimization of open plan offices involving novel acoustic lattices and retroreflectors	10.26868/25222708.2025.1955
+580579	Formulation and Simulation of Sound Fields in an Enclosure	10.1016/b978-0-12-815938-5.00004-2
+580596	Prediction of Diffuser Noise Footprint of Ducted Wind Turbine	10.2139/ssrn.5201809
+580663	An investigation of microphone calibration in a diffuse sound field
+580696	Influence of stand characteristics on the acoustic forest floor effect
+580722	Important Subjective Attributes for the Sound Field, Based on the Model	10.1007/978-1-4612-0609-5_6
+580750	4448 INTER-INDIVIDUAL DIFFERENCE IN SUBJECTIVE PREFERENCE OF SOUND FIELDS
+580957	Integration of Acoustic Installation Effects in Inverse Generalized BeamForming Algorithm	10.2514/6.2018-2965
+581059	Hearing Threshold and Equal Loudness Level Contours of 1/3-octave Noise Bands in a Diffuse Sound Field
+581080	The Relationship Between Background Noise Envelope Power and Speech Intelligibility in Adverse Conditions
+581082	Application of Finite-Difference Time Domain Method to the Study of Practical Solutions in Room Acoustics	10.18154/rwth-conv-240174
+581424	Measurement methodology for sound power levels of industrial noise sources	10.1121/1.426241
+581721	Horn and Other Loading Variations	10.1002/9781118706275.ch6
+582114	Discrimination of rippled spectra in background of maskers of different frequencies	10.1121/1.4949823
+582140	Binaural reproduction of time-domain spectral element method simulations using spherical harmonic spatial encoding	10.1121/10.0004403
+582174	An efficient method to calculate the insertion loss of a rigid barrier
+586744	Effect of head posture on phonation of French vowels
+586780	A Subband-Based SVM Front-End for Robust ASR
+586799	Using Acoustic Diffusors to Reduce Noise in Urban Areas	10.3813/aaa.918194
+587826	Synthetic Transaural Audio Rendering (STAR): a Perceptive Approach for Sound Spatialization
+587853	Temporal coordination of articulatory gestures in consonant clusters and sequences of consonants
+587882	Perceptual control of convolution based room simulators	10.1121/1.4707990
+588103	Improving sound field reproduction based on higher-order ambisonics in a small room with a 157-loudspeaker array
+589491	One-way approximation of the sound propagation in an urban canyon with irregular boundaries
+590041	Fast rendering of sound occlusion and diffraction effects for virtual acoustic environments
+590288	Modeling Sound Reflection and Diffraction in Architectural Environments with Beam Tracing
+590351	ECHO & NarSYS - An accoustic modeler and sound renderer
+590436	Discrete Simulation of Sound Propagation in the City Based on Cellular Automaton	10.12783/dtcse/cmsam2017/16363
+590469	Use of the cellular automatons (CA) for the discrete simulation of urban sound waves propagation in the smart cities con	10.4108/eai.20-12-2017.153497
+590546	Validation of Acoustical Simulations in the "Bell Labs Box	10.1109/mcg.2002.1016696
+590562	The acoustics of performance spaces (theatres and stadiums): a case study
+590572	Simulation Tools and Methods of Physical Phenomena for Smart City	10.2991/acaai-18.2018.33
+590611	Adequacy of Engineering Predictions of Soft Ground Effect	10.48465/fa.2020.0278
+590631	Effects of solar panel fields on sound propagation	10.48465/fa.2020.0275
+590639	Time-domain Beamforming for Room Acoustics Analysis based on Reverberant Field Estimation	10.1109/icassp49660.2025.10889527
+590648	Capabilities of IESTA-CARMEN to predict aircraft noise
+590678	Loudspeaker Beamforming to Enhance Speech Recognition Performance of Voice Driven Applications	10.1109/icassp49660.2025.10889702
+590682	Extending Geometrical Acoustics to Highly Detailed Architectural Environments
+590742	Experimental data for a better understanding of sound propagation in forests	10.3397/in_2024_2670
+590770	Joint estimation of sound source location and boundary impedance with physics-driven cosparse regularization	10.1109/icassp.2016.7472897
+590968	A simplified approach for making soundmaps within a GIS software
+591035	Implementation of a continuously variable delay line by crossfading between several tap delays
+591163	Analytical Study and Simulation for Propagation of Alerts, Case of Emergency Vehicles in Smart Cities	10.5121/csit.2019.90807
+591172	Simplified model of a harmonic point source moving above an impedance ground
+591191	Predicting tree belt noise shielding with neural networks	10.48465/fa.2020.0179
+591334	Can We Hear from Events? Generating Speech from Event Camera
+591397	Intra- and inter-speaker variation in eight Russian fricatives	10.1121/10.0017827
+591436	Extending standard outdoor noise propagation models to complex geometries
+591484	Wave based modelling of enclosed spaces by a sequence of matrix multiplications
+591493	Harmonoise reference model : Evaluation against experimental data
+591497	Probabilistic modeling framework for multisource sound mapping	10.1016/j.apacoust.2018.04.017
+591521	Uncertainty of an in situ method for measuring ground acoustic impedance
+591541	Acoustic Properties of Strident Fricatives at the Edges: Implications for Consonant Discrimination	10.21437/interspeech.2020-2913
+591599	Rendu sonore dynamique d'environnements complexes	10.70675/4a8a7a4ezf770z4469z809bz2984a664f410
+591600	Augmenting road noise engineering methods using the Boundary Element Method
+591665	Adaptive Time-frequency Scattering for Periodic Modulation Recognition in Music Signals
+591736	Designing Directional Reverberators for Spatial Sound Reproduction
+591739	Modèles physiques et perception, contributions à l'analyse du milieu sonore urbain	10.70675/c0362f3dz1639z405ez8785z902414d45162
+591768	Precomputed acoustic radiance transfer for interactive higher-order reflections in dynamic scenes
+591798	On the approximation of total absorption of the street open ceiling at low frequencies	10.1016/j.apacoust.2012.02.006
+591820	A stimulus-brain coupling analysis of regular and irregular rhythms in adults with dyslexia and controls	10.1016/j.bandc.2020.105531
+591830	Extending standard urban outdoor noise propagation models to complex geometries	10.1121/1.5027826
+591848	Instant Sound Scattering	10.2312/egwr/egsr07/111-120
+591969	Optimising Sound Field Synthesis using Acoustic Cross-Energy Metrics	10.48465/fa.2020.1079
+592039	Word onset phonetic properties and motor artifacts in speech production EEG recordings	10.1111/psyp.12982
+592367	Capturing the dynamics of peripersonal space by integrating expectancy effects and sound propagation properties	10.1016/j.jneumeth.2019.108534
+592592	Beyond Acoustics: Using Music to Explore the Brain Responses to Rhythms with Minimal Acoustic Energy at the Beat Level	10.48465/fa.2020.0144
+592796	Estimation et modélisation paramétrique de l'onde glottique en vue de la caractérisation objective de la voix pathologiq
+592829	Teachers' analysis of and support for students' collaborative problem- solving activity: a study in a CSCL environment f
+592920	APPROCHE MULTI-ÉCHELLE ET TRANS-DISCIPLINAIRE DE L'ACOUSTIQUE ENVIRONNEMENTALE
+592929	Flexible binaural resynthesis of room impulse responses for augmented reality research	10.25836/sasp.2019.31
+600675	Sound propagation in an urban environment
+600677	FROM SOUND PROPAGATION TO SOUND PERCEPTION	10.25144/16592
+600680	SPCE: Sound Propagation Comparison Exercise
+600685	Sound propagation at microscale in urban areas
+600693	Interactive Geometric Sound Propagation for Games
+600711	1 Identifying students ’ models of sound propagation
+600715	INTERACTIVE GEOMETRIC SOUND PROPAGATION AND RENDERING
+600733	Prioritized Computation for Numerical Sound Propagation
+600748	Handling sound propagation attenuation over a housing area
+600760	GSoundAU Sound Propagation for Professional Audio Production
+600764	COMPUTATION AND SIMULATION OF SOUND PROPAGATION IN ENCLOSURES
+600768	Prediction of Sound Propagation From Power Transmission Plant
+600769	Invited: SPH Simulation of Sound Propagation and Interference
+600777	Hybrid acoustic model for sound propagation in a street canyon
+600791	Reducing the Time Required to Visualize and Map Sound Propagation	10.1260/0957-4565.44.7.11
+600826	Calculation of sound propagation and prediction of noise levels inside
+600830	Sound propagation and wind flow around blockages and their correlation
+600835	3D time-domain simulations of sound propagation in complex environments
+600865	Perceptually Driven Interactive Sound Propagation for Virtual Environments
+600875	Interactive Sound Propagation using Frustum Tracing ackground and Challenge
+600882	Computational model for long-range sound propagation over urban environments
+600914	Interactive sound propagation for large acoustic spaces using wave-ray coupling
+600918	Development of an Adaptive Equalization Algorithm Using Acoustic Energy Density
+600933	Outdoor and Indoor Sound Propagation in a Variety of Temperature and Surface Type
+600934	Interactive Sound Propagation using Precomputation and Statistical Approximations
+600935	Source Directivity and Spatial Audio for Interactive Wave-based Sound Propagation
+600937	Efficient Wave-based Sound Propagation and Optimization for Computer-Aided Design
+600947	Study on effects of indoor barriers upon sound propagation with computer simulation
+600970	Interactive Sound Propagation for Massive Multi-user and Dynamic Virtual Environments
+600993	Proposal : Efficient Wave-base Sound Propagation Optimization for Computer-Aided Design
+600995	Sound propagation elements in evaluation of en route noise of advanced turbofan aircraft
+601050	Role of Acoustic Energy Density Ratio as a Factor of of Head Localization" in Binaural Hearing*
+601064	The Audibility of Chacoan Tower Kivas: Analysing Sound Propagation Across a Prehistoric Landscape
+601068	Development of a Computational Tool for the Evaluation of Sound Propagation in Closed Environments	10.2139/ssrn.4278183
+601115	Prediction of Sound Propagation in Long Enclosures with Different Impedance Boundaries Using Coherent Model
+601125	The contribution of children's spatial skills to their scientific recall and reasoning about sound propagation
+601129	Numerical study to the effects of façade properties on sound propagation to a three-dimensional urban courtyard
+601138	Implementing spherical microphone array to determine 3D sound propagation in the "Teatro 1763" in Bologna, Italy
+601141	Towards a realistic Approach of Sound Propagation in EIAs : How to represent moving Sources and moving Receivers
+601159	Quality assurance methods demonstrated with the calculation of sound propagation with ISO 9613-2 and with CNOSSOS-EU
+601173	Logarithmic temporal processing applied to accurate empirical transfer function measurements in vocal sound propagation
+601202	High-Oder Diffraction and Diffuse Reflections for Interactive Sound Propagation in Large Environments ( Supplementary Ma
+601205	The differential influence of vowels on oral and nasal intensity in nasalance scores and transpalatal transfer of acoust
+601212	Addressing Students' Mental Models of Sound Propagation: Overcoming the Hurdle of Hybrid Mental Models and the Real Time
+601222	Near-Field Sound Propagation Based on Individual Delay-Filtering for Carrier and Multiple Sideband Waves with Parametric
+601226	Information Flow During Individual Model Construction and Group Model Construction Type in the Sound Propagation Model C	10.14697/jkase.2018.38.3.393
+601229	A Study on Near-field Sound Propagation with Parametric Loudspeaker Based on Individual-filtering for Carrier and Multip
+601238	Sound propagation in woods. Comparative analysis between in situ measurements, laboratory measurements and the values pr
+601241	Three-dimensional wave-based simulation of outdoor sound propagation using the constrained interpolation profile method 
+601277	FIFTH INTERNATIONAL CONGRESS ON SOUND AND VIBRATION DECEMBER 15-18, 1997 ADELAIDE, SOUTH AUSTRALIA COMPUTER PREDICTION O
+601282	Signal Processing in Acoustics ( others ) : Paper ICA 2016-306 A study on near-field sound propagation based on delay-fi
+601292	Calculation and auralization of the sound propagation characteristics based on the A-method in the ASJ Prediction Model 	10.1250/ast.24.394
+601355	Sound propagation and individual acoustic signature in the zebra finch Taeniopygia guttata	10.3389/conf.fnbeh.2012.27.00359
+601374	Sound field visualization with data-driven simulation for trapezoidal room shape	10.1117/12.3019124
+601510	An Implementation of Inverse Cosine Hardware for Sound Rendering Applications	10.3390/s23156731
+601521	Sound propagation modelling in a lecture hall	10.21279/1454-864x-19-i2-033
+601530	Visualization System of Measured and Simulated Sound Intensities with Mixed Reality	10.1109/gcce50665.2020.9291749
+601531	Audio Simulation for Sound Source Localization in Virtual Environment	10.1109/wfpst58552.2024.00011
+601533	Audio Simulation for Sound Source Localization in Virtual Evironment	10.48550/arxiv.2404.01611
+601573	Equalization of a one-dimensional sound field using acoustic energy density	10.1121/1.4779712
+601597	INDOOR NOISE PREDICTION: FROM MYTH TO REALITY	10.25144/20514
+601599	INVESTIGATIONS OF WIND CONDITIONS AROUND A ROAD EMBANKMENT AND THEIR INFLUENCE ON SOUND PROPAGATION BY TWO-POINT SIMULTA	10.3130/aije.78.317
+601600	A Psychoacoustic Quality Criterion for Path-Traced Sound Propagation	10.1109/tvcg.2022.3213514
+601680	Methodological issues in eliciting blend mental models: The context of sound propagation	10.1119/perc.2016.pr.035
+601722	Interactive MR visualization system of 3D sound field with physical model of sound propagation	10.1117/12.3019347
+601755	HOW TO PREDICT FACTORY SOUND PROPAGATION	10.25144/22064
+601850	Modification of ISO9613-2 for long propagation distances	10.3397/in_2023_0659
+601864	Learning Acoustic Scattering Fields for Highly Dynamic Interactive Sound Propagation	10.1109/vr50410.2021.00111
+601878	A Directional Sound Delivery System Based on Active Visual Tracking	10.1109/irce66030.2025.11203162
+601891	THREE DIMENSIONAL NUMERICAL MODELLING OF SOUND PROPAGATION OVER NOISE BARRIERS OF ARBITRARY UNIFORM CROSS-SECTION	10.25144/20740
+601991	ACTIVITIES AND EXPERIENCES WITH QUALITY ASSURANCE OF CNOSSOS-EU IMPLEMENTED SOFTWARE	10.25144/24711
+602026	Highlights from the technical committee on noise	10.1121/10.0040092
+602069	ChurchIR: A Dataset of Multichannel Church Impulse Responses for Spatial Audio Applications	10.23919/eusipco63237.2025.11226459
+602088	Sound propagation prediction with emphasis on planning needs	10.1121/1.425880
+602101	BEDRF: Bidirectional Edge Diffraction Response Function for Interactive Sound Propagation	10.48550/arxiv.2306.01974
+602113	Mixed Reality visualization of sound field using the room impulse responses modeled by room geometry and physical model	10.3397/in_2023_1033
+602131	Acoustic mapping and noise levels on the University of Panama campus during COVID-19 lockdown	10.20937/rica.55685
+602264	Directional analysis of aerodynamic noise sources of a high-speed maglev train head based on frequency characteristics	10.1088/1742-6596/2939/1/012006
+602269	Ray tracing for efficient simulation of curved sound propagation paths: Towards real-time auralization of aircraft noise	10.1121/1.5147012
+602353	Interpolation of scheduled simulation results for real-time auralization	10.1121/10.0018317
+602391	Potenciales ventajas del método pseudoespectral en auralizaciones	10.37537/rev.elektron.3.2.75.2019
+602401	Elevated noise sources in the European noise prediction model	10.3397/in_2024_3943
+602417	Reciprocal Latent Fields for Precomputed Sound Propagation	10.48550/arxiv.2602.06937
+602469	Response delay in voice-controlled robots: the combined effect of sound propagation speed and circuit processing time	10.54254/2977-3903/2025.23018
+602484	Computational modeling integrated with occupational noise management	10.3397/in_2025_1074698
+602529	The associations between spatial skills and specific components of physics knowledge: a primary school classroom study o	10.31234/osf.io/5n9fd
+602565	Velocity Potential Neural Field for Efficient Ambisonics Impulse Response Modeling	10.1109/icassp55912.2026.11460631
+602593	Real-time Prediction of Urban Sound Propagation with Conditioned Normalizing Flows	10.48550/arxiv.2510.04510
+602601	Component-wise regression sound source models for the aircraft noise prediction framework J-FRAIN	10.3397/in_2023_0112
+602676	Interactive sound field visualization with mixed reality based on geometric acoustics simulation	10.1121/10.0040403
+602681	Design Of virtual binaural manikins and auditorium acoustic system	10.3397/in_2022_0730
+602711	Urban impulse responses measured via the synchronous addition of fireworks to access speech intelligibility in evacuatio	10.1121/10.0043590
+602745	Mixed reality visualization of room impulse responses on two planes by moving microphone	10.1117/12.2631798
+602787	GPU-based image method for room impulse response calculation	10.1007/s11042-015-2943-4
+602788	Overview of the acoustics and psychoacoustics of reverse alarms installed on moving vehicles	10.3397/in_2023_0493
+602789	MAGIC: Map-Guided Few-Shot Audio-Visual Acoustics Modeling	10.48550/arxiv.2405.13860
+602819	Prediction and evaluation of the low-frequency noise impact from industrial noise sources	10.3397/in_2024_3872
+602917	Research on FPGA-based modulation algorithm for directional sound sources	10.1109/eebda53927.2022.9744911
+602934	Auralizing arbitrary urban environments including diffraction	10.1051/aacus/2026033
+602959	A comparison of the ground excess attenuation model in Harmonoise with finite-difference time-domain solutions under gro	10.3397/in-2021-3165
+602986	Revisiting the theory of auditory displays based on the virtual sphere model	10.1250/ast.41.276
+603000	Perceptual Identification and Perception of Sibilants of English Language by Turkish English Majors	10.1016/j.sbspro.2016.10.102
+603011	Modeling the acoustic field based on sound disperersion during reflections of wave tracing in open areas	10.31650/2618-0650-2024-6-1-26-35
+603021	Mitigation of the Sound Impact of Outdoor Concerts through Computational Simulations and Solutions for Community Acousti	10.3397/in_2025_1076823
+603024	Measurements of acoustic impedance and their application to sound propagation calculations and audible simulations	10.1121/1.4781291
+603052	Fluctuations by atmospheric turbulence in aircraft flyover auralisation	10.3397/in_2022_0193
+603054	Sound projection using primary sound reflections based on sparse equivalent source method	10.1121/10.0040399
+603055	Psychoacoustic analysis of the perceptual influence of rotational speed fluctuations in an urban mobility vehicle with d	10.3397/in_2025_1089756
+603118	Primary-ambient extraction based on a physical model preserving spatial information	10.1121/10.0040397
+603162	On the 3D Acoustic Analysis in UNESCO Sites: The Example of San Vitale, Ravenna, Italy	10.1088/1742-6596/1351/1/012008
+603186	An auditory-visual cooperative perception method for honking vehicle localization	10.1371/journal.pone.0337352
+603232	Experimental Analysis of Sound Propagation and Room Acoustics in Airport Terminal Piers	10.3390/buildings15060915
+603251	Auditory Regression and New Soundscapes: The Digital Intimacies of ASMR	10.54254/2754-1169/2024.18258
+603256	Treble10: A high-quality dataset for far-field speech recognition, dereverberation, and enhancement	10.48550/arxiv.2510.23141
+603264	The Fluidity of a Concept: Auditory Species in the Conimbricenses, Arriaga and Schelhammer	10.17454/arist07.06
+603320	Research for Characteristics of Sound Localization at Monaural System Using Acoustic Energy	10.7776/ask.2011.30.4.181
+603381	Low Frequency Sound Field Reproduction within a Cylindrical Cavity Using Higher Order Ambisonics	10.1051/jnwpu/20183640649
+603405	Efficient learning-based sound propagation for virtual and real-world audio processing applications	10.48550/arxiv.2409.15335
+603450	Environmental Impact Assessment of Quarrying Plants: An IRF Kriging Solution to Noise and Airborne Dust Monitoring	10.3844/ajessp.2019.7.22
+603451	Reproduction of sound field dynamics by considering virtual acoustic impedance	10.1121/1.5136947
+603497	An efficient DSP network for the real-time auralization of complex urban scenarios	10.1121/1.5136683
+603553	Die Ausbreitung von Schall aus der Perspektive von Grundschulkindern - eine phänomenographische Studie	10.1007/s40573-023-00154-z
+603576	Title Vowels production by Cantonese-speaking children with cochlear implant
+603671	Acoustic Energy Analysis of Vowels in Western Yugur Language
+604672	Spectral Features of Wolaytta Ejectives	10.3390/languages10100250
+604730	Research on the Reduction of the Aerodynamic Drag and Noise of EMU6 Air Conditioner	10.12783/dtetr/icia2017/15676
+604850	Wave-domain acoustic energy difference maximization method for multi-zone sound field reproduction	10.1177/14613484251413848
+604859	A Unified Mathematical Model for Human Vocal Dynamics Integrating Energy, Entropy, and Resonance for Voice Activity Dete	10.1109/icocics68032.2025.11384095
+604964	Localizing Acoustic Energy in Sound Field Synthesis by Directionally Weighted Exterior Radiation Suppression	10.1109/icassp48485.2024.10448224
+605068	The dynamic effect of speaking fast on speech prosody	10.14712/24646830.2022.28
+605100	Sensitivity to speech-relevant features in hallucination-prone individuals	10.1121/10.0027440
+605128	An acoustic study on the whispery voice	10.1117/12.2615299
+605150	Geoecology of Technogenic Infrasound	10.1109/dynamics52735.2021.9653701
+605219	Investigation of voice characteristics and their modification in dental prosthetics	10.14748/isuvsme.v24i2.6224
+605251	Identification of the primary speech cues of Hebrew speakers: Perceiving the place of articulation of high-frequency con	10.1121/10.0041296
+605265	Stereo personal sound zone rendering with spatially adaptive neural network and realistic acoustic modeling	10.1121/10.0041588
+605270	Modeling retroflex fricative variation in accented mandarin	10.1121/10.0015547
+605308	Acoustic effects of syllable position of /s/ in American English: Is there a “dark” [s]?	10.1121/10.0010610
+605377	Frequency-dependent limitations of nasometer plate affect the accuracy of nasalance	10.1121/10.0041550
+605378	Articulatory and acoustic characteristics of occlusivized sonorants in Shakou Hakka	10.1121/10.0022853
+605394	Acoustic properties of utterance-initial glottal stop in Hawaiian	10.1121/10.0043708
+605400	Using nasalance estimated from speech audio for improved quantification of nasality	10.1121/10.0041471
+605490	Optimizing effective perceived noise in distributed electric propulsion with neural networks and differential propeller 	10.3397/in_2025_1092889
+605500	Practice and Exploration on the Application of Sound Reinforcement Technology in Outdoor Chorus	10.22158/asir.v9n1p231
+605627	The Different Orientations of Western Symphony Orchestras and Chinese National Orchestras in Tonal Balance Control	10.65102/is2026987
+605636	Retrospective longitudinal analysis of spectral features reveals divergent vocal development patterns for treble and non	10.1121/10.0039243
+605646	Reaction Time to Amplitude-Modulated Tones Under Spectral Masking: Implications for Architectural Acoustic Design	10.3390/app16083814
+605774	Classifying females’ stressed and neutral voices using acoustic-phonetic analysis of vowels: an exploratory investigatio	10.1007/s10772-018-09574-6
+605832	Parsing Emotion in Classical Music: A Behavioral Study on the Cognitive Mapping of Key, Tempo, Complexity and Energy in 	10.3390/app16031371
+605913	An Annoyance and Sleep Disturbance Related to Environmental Noise Exposure Outside in Dhaka Airport Area	10.36347/sjams.2020.v08i03.016
+605988	Development and Evaluation of a Low-Cost Open-Source Nasometer	10.3390/s26092739
+606003	АКУСТИЧНА ПОМІТНІСТЬ БЕЗПІЛОТНИХ ЛІТАЛЬНИХ АПАРАТІВ З СИЛОВИМИ УСТАНОВКАМИ НА БАЗІ ПОРШНЕВИХ ДВИГУНІВ	10.32620/oikit.2020.88.05
+606058	UNDERLYING PHONETIC EXPLANATIONS: REPRESENTING CASUAL KNOWLEDGE IN A PHONETIC KNOWLEDGE BASE	10.25144/22349
+610839	Experiments in Direct/Reverberant Ratio Modification
+610866	Considerations on Methods for Obtaining Noise-Environment	10.11372/souonseigyo1977.6.2
+610887	The perception of harmonics in an acoustical periodic pulse
+611478	Encoding standards for 2-channel surround sound	10.1049/el:19750399
+611657	Noise Testing of Vehicles-Acoustic Propagation Phenomena	10.4271/800276
+611760	An overview	10.1121/1.2018231
+611868	Ground reflection and standard procedures for measuring noise	10.1121/1.1919565
+612067	Effects of masking noise on auditory-nerve coding of vowels	10.1121/1.2018391
+612127	Model experiments of propagation above mixed-impedance ground and of barrier insertion loss	10.1121/1.2020414
+612262	Measurement of normal-incidence impedance of outdoor ground surfaces in the frequency range 20-500 Hz	10.1121/1.2023040
+612356	Calculation of Annoyance Level for Sounds Containing Multiple Pure Tones	10.1121/1.1974784
+612487	Comparison of theoretical and measured sound levels behind barriers with ground	10.1121/1.2004018
+612597	Attenuation of noise by diffraction at a barrier edge	10.1121/1.386529
+614935	A generational acoustic analysis of Mexican Spanish and English vowels	10.1121/1.5101665

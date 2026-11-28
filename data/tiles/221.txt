@@ -1,0 +1,1426 @@
+1990	Optoelectronic oscillator for photonic systems	10.1109/3.517013
+2330	High performance RF filters via bandwidth scaling with Kerr micro-combs	10.1063/1.5080246
+2748	Photonic RF Phase-Encoded Signal Generation With a Microcomb Source	10.1109/jlt.2019.2958564
+3371	Broadband Photonic RF Channelizer With 92 Channels Based on a Soliton Crystal Microcomb	10.1109/jlt.2020.2997699
+3864	Programmable phase-change metasurfaces on waveguides for multimode photonic convolutional neural network	10.1038/s41467-020-20365-z
+6772	Optical sinc-shaped Nyquist pulses of exceptional quality	10.1038/ncomms3898
+6861	Reconfigurable broadband microwave photonic intensity differentiator based on an integrated optical frequency comb sourc	10.1063/1.4989871
+6955	A photonic technique for microwave frequency measurement	10.1109/lpt.2006.874742
+7051	Breaking the limitation of mode building time in an optoelectronic oscillator	10.1038/s41467-018-04240-6
+9320	Optoelectronic oscillators with time-delayed feedback	10.1103/revmodphys.91.035006
+9809	A Wideband Frequency Tunable Optoelectronic Oscillator Incorporating a Tunable Microwave Photonic Filter Based on Phase-	10.1109/tmtt.2012.2189231
+11039	Integrated lithium niobate microwave photonic processing engine	10.1038/s41586-024-07078-9
+11590	Photonic RF Arbitrary Waveform Generator Based on a Soliton Crystal Micro-Comb Source	10.1109/jlt.2020.3009655
+13568	Design of optical neural networks with component imprecisions	10.1364/oe.27.014009
+13621	Matrix Optimization on Universal Unitary Photonic Devices	10.1103/physrevapplied.11.064044
+14191	Phase noise of a high performance OEO and an ultra low noise floor cross-correlation microwave photonic homodyne system	10.1109/freq.2008.4623111
+14290	Photonic RF and microwave filters based on 49 GHz and 200 GHz Kerr microcombs	10.1016/j.optcom.2020.125563
+14772	Matrix optimization on universal unitary photonic devices	10.1103/physrevapplied.11.064044
+14914	Integrated optoelectronic oscillator	10.1364/oe.26.012257
+16174	Toward a photonic arbitrary waveform generator using a modelocked external cavity semiconductor laser	10.1109/lpt.2002.803326
+16402	Silicon Photonic Integrated Optoelectronic Oscillator for Frequency-Tunable Microwave Generation	10.1109/jlt.2018.2829823
+17811	Phase Modulation With Interferometric Detection as an Alternative to Intensity Modulation With Direct Detection for Anal	10.1109/tmtt.2007.904087
+18453	Photonic-delay technique for phase-noise measurement of microwave oscillators	10.1364/josab.22.000987
+19985	Tailoring of the Brillouin gain for on-chip widely tunable and reconfigurable broadband microwave photonic filters.	10.1364/ol.41.000436
+20199	Phase noise in RF and microwave amplifiers	10.1109/tuffc.2012.2502
+20749	Microwave Photonics for Optical Sensors	10.1109/jstqe.2017.2651117
+20987	Photonic Generation of Broadly Tunable Microwave Signals Utilizing a Dual-Beam Optically Injected Semiconductor Laser	10.1109/jphot.2011.2158413
+21010	Recent advances in optoelectronic oscillators	10.1117/1.ap.2.4.044001
+21237	An integrated optoelectronic oscillator	10.1109/mwp.2017.8168642
+21603	Scalable and Differentially Private Distributed Aggregation in the Shuffled Model	10.48550/arxiv.1906.08320
+23109	Brillouin selective sideband amplification of microwave photonic signals	10.1109/68.651138
+25108	Stabilizing an optoelectronic microwave oscillator with photonic filters	10.1109/jlt.2003.821724
+25816	Amplitude independent RF instantaneous frequency measurement system using photonic Hilbert transform.	10.1364/oe.16.013707
+26491	Widely tunable, low phase noise microwave source based on a photonic chip.	10.1364/ol.41.004633
+27002	Spectral encoding and decoding of 10 Gbit/s femtosecondpulses using high resolution arrayed-waveguide grating	10.1049/el:19990783
+27360	RF photonics signal processing in subcarrier multiplexed optical-label switching communication systems	10.1109/jlt.2003.822237
+27778	Optimizing the ultrawide-band photonic link	10.1109/22.618440
+28668	Signal-to-Noise Performance of Two Analog Photonic Links Using Different Noise Reduction Techniques	10.1109/mwsym.2007.380216
+28746	Toward Monolithic Integration of OEOs: From Systems to Chips	10.1109/jlt.2018.2825246
+29433	Linearized analog photonic links based on a dual-parallel polarization modulator.	10.1364/ol.37.001823
+29454	Optical real-time Fourier transformation with kilohertz resolutions	10.1364/optica.3.000001
+29917	All-optical graph representation learning using integrated diffractive photonic computing units	10.1126/sciadv.abn7630
+31378	Photonic time-stretch digitizer and its extension to real-time spectroscopy and imaging	10.1002/lpor.201200015
+32977	Optical-analog-to-digital conversion based on successive-like approximations in octagonal-shape photonic crystal ring re	10.1016/j.spmi.2017.11.021
+36181	Wideband tunable optoelectronic oscillator based on a microwave photonic filter with an ultra-narrow passband	10.1364/ol.43.002328
+36818	Artificial neural networks for photonic applications-from algorithms to implementation: tutorial	10.1364/aop.484119
+37852	Fiber Bragg gratings for microwave photonics subsystems.	10.1364/oe.21.022868
+37894	Polarization-modulated analog photonic link with compensation of the dispersion-induced power fading.	10.1364/ol.37.000866
+38565	The cross-spectrum experimental method	10.48550/arxiv.1003.0113
+39256	Tutorial on optoelectronic oscillators	10.1063/5.0050311
+39520	Photonic generation of tunable microwave signals by beating a dual-wavelength single longitudinal mode fiber ring laser	10.1007/s00340-008-2940-7
+40811	SFDR enhancement in analog photonic links by simultaneous compensation for dispersion and nonlinearity.	10.1364/oe.21.020999
+40898	Broadband physical layer cognitive radio with an integrated photonic processor for blind source separation	10.1038/s41467-023-36814-4
+44086	Tunable Optoelectronic Oscillator Incorporating a Single Passband Microwave Photonic Filter	10.1109/lpt.2013.2293505
+44097	A Linearization Analog Photonic Link With High Third-Order Intermodulation Distortion Suppression Based on Dual-Parallel	10.1109/jphot.2015.2438445
+45842	Integral order photonic RF signal processors based on a soliton crystal micro-comb source	10.1088/2040-8986/ac2eab
+46743	Wideband tunable optoelectronic oscillator based on the deamplification of stimulated Brillouin scattering.	10.1364/oe.25.010287
+46768	A small microring array that performs large complex-valued matrix-vector multiplication	10.1007/s12200-022-00009-4
+49790	High-Accuracy Multiple Microwave Frequency Measurement With Two-Step Accuracy Improvement Based on Stimulated Brillouin 	10.1109/jlt.2020.3044251
+51779	Improvement of linearity in phase-modulated analog photonic link.	10.1364/ol.38.002391
+51851	Dynamic range improvement of a microwave photonic link based on bi-directional use of a polarization modulator in a Sagn	10.1364/oe.21.015692
+52940	Predistortion Compensation of Nonlinearities in Channelized RF Photonic Links Using a Dual-Port Optical Modulator	10.1109/lpt.2010.2090040
+52949	Photonic Multiple Frequency Measurement Using a Frequency Shifting Recirculating Delay Line Structure	10.1109/jlt.2014.2329488
+53004	Third-order intermodulation distortion elimination of microwave photonics link based on integrated dual-drive dual-paral	10.1364/ol.38.004285
+53138	Harnessing optoelectronic noises in a photonic generative network	10.21203/rs.3.rs-795091/v1
+53145	Broadband photonic tensor core with integrated ultra-low crosstalk wavelength multiplexers	10.1515/nanoph-2021-0752
+53402	High dynamic range analog photonic links : Design and implementation	10.3990/1.9789036528603
+53498	Radio-frequency line-by-line Fourier synthesis based on optical soliton microcombs	10.1364/prj.450103
+54251	Future proof optical network infrastructure for 5G transport	10.1364/jocn.8.000b80
+55396	Large-scale photonic computing with nonlinear disordered media	10.1038/s43588-024-00644-1
+55842	Photonic generation of microwave signals using a dual-transmission-band FBG filter with controllable wavelength spacing	10.1007/s00340-006-2471-z
+56870	Photonic unsupervised learning variational autoencoder for high-throughput and low-latency image transmission	10.1126/sciadv.adf8437
+57101	Ultra-low jitter modelocking of Er-fibre laser at 10 GHz and its application in photonic sampling for analogue-to-digita	10.1049/el:20010066
+58029	Compensation of the Dispersion-Induced Power Fading in an Analog Photonic Link Based on PM-IM Conversion in a Sagnac Loo	10.1109/jlt.2015.2420658
+59545	Estimation of the uncertainty for a phase noise optoelectronic metrology system	10.1088/0031-8949/2012/t149/014025
+59943	Photonic generation of microwave signal using a rational harmonic mode-locked fiber ring laser	10.1109/tmtt.2005.862624
+60973	Tunable Optoelectronic Oscillator Incorporating a High-Q Spectrum-Sliced Photonic Microwave Transversal Filter	10.1109/lpt.2012.2201462
+60999	Enhanced Spurious-Free Dynamic Range in Intensity-Modulated Analog Photonic Link Using Digital Postprocessing	10.1109/jphot.2014.2308196
+61073	Highly parallel simulation and optimization of photonic circuits in time and frequency domain based on the deep-learning	10.1038/s41598-019-42408-2
+62476	Multitap microwave photonic filters with programmable phase response via optical frequency comb shaping.	10.1364/ol.37.000845
+62610	A Coherent Photonic Crossbar for Scalable Universal Linear Optics	10.1109/jlt.2023.3234689
+62899	Class-B Microwave-Photonic Link Using Optical Frequency Modulation and Linear Frequency Discriminators	10.1109/jlt.2006.888173
+62915	Improvement in the Phase Noise of a 10 GHz Optoelectronic Oscillator Using All-Photonic Gain	10.1109/jlt.2008.2009472
+63039	Microcomb-based photonic local oscillator for broadband microwave frequency conversion	10.1364/ofc.2019.th3c.2
+64065	Angular Velocity Measurement With Improved Scale Factor Based on a Wideband-Tunable Optoelectronic Oscillator	10.1109/tim.2021.3067183
+65694	Enabling scalable optical computing in synthetic frequency dimension using integrated cavity acousto-optics	10.1038/s41467-022-33132-z
+66014	Dual photonic-delay line cross correlation method for phase noise measurement	10.1109/freq.2004.1418469
+66237	Photonic Multiple Microwave Frequency Measurement Based on Frequency-to-Time Mapping	10.1109/jphot.2018.2807919
+67208	Multi-octave linearized analog photonic link based on a polarization-multiplexing dual-parallel Mach-Zehnder modulator.	10.1364/oe.24.011009
+67273	An optically tunable wideband optoelectronic oscillator based on a bandpass microwave photonic filter.	10.1364/oe.21.016381
+67292	Wideband analog photonic links: some performance limits and considerations for multi-octave implementations	10.1117/12.912528
+67300	Microwave Photonic Link With Improved Dynamic Range Using a Polarization Modulator	10.1109/lpt.2013.2266115
+67338	Demonstration of WDM weighted addition for principal component analysis.	10.1364/oe.23.012758
+67858	Microwave/Millimeter-Wave Generation Using Multi-Wavelength Photonic Crystal Fiber Brillouin Laser	10.2528/pier07112202
+69134	Approximate analog computing with metatronic circuits	10.1038/s42005-021-00683-4
+69188	Perfect linear optics using silicon photonics	10.1038/s41467-024-49768-y
+70806	Tailoring Wideband Signals With a Photonic Hardware Accelerator	10.1109/jproc.2015.2418538
+74622	Millimeter-Wave Generation in an Optoelectronic Oscillator Using an Ultrahigh Finesse Etalon as a Photonic Filter	10.1109/jlt.2013.2294944
+74635	Time-bandwidth engineering	10.1364/optica.1.000023
+75151	Experimental demonstration of a balanced electroabsorption modulated microwave photonic link	10.1109/22.954814
+75361	Dead-band-free, high-resolution microwave frequency measurement using a free-running triple-comb fiber laser	10.1109/jstqe.2017.2770098
+76682	The DREAM: An Integrated Photonic Thresholder	10.1109/jlt.2013.2246544
+76715	Broadband Chaotic Signals and Breather Oscillations in an Optoelectronic Oscillator Incorporating a Microwave Photonic F	10.1109/jlt.2014.2308261
+76879	Optoelectronic parametric oscillator	10.1038/s41377-020-0337-5
+76895	RF and microwave photonic, fractional differentiation, integration, and Hilbert transforms based on Kerr micro-combs	10.1117/12.2584018
+79037	Quantifying the Accuracy of Microcomb-Based Photonic RF Transversal Signal Processors	10.1109/jstqe.2023.3266276
+79604	All-optical analog-to-digital converter based on Kerr effect in photonic crystal	10.1016/j.optlastec.2017.11.007
+80211	Programming nonlinear propagation for efficient optical learning machines	10.1117/1.ap.6.1.016002
+81054	Flexible Nyquist Pulse Sequence Generation With Variable Bandwidth and Repetition Rate	10.1109/jphot.2014.2331240
+81267	Perspectives on optoelectronic oscillators	10.1063/5.0134289
+81732	Class-AB techniques for high-dynamic-range microwave-photonic links	10.1109/lpt.2006.872324
+83301	Directly Generated Gaussian-Shaped Optical Frequency Comb for Microwave Photonic Filtering and Picosecond Pulse Generati	10.1109/lpt.2012.2205673
+83496	Broadband random optoelectronic oscillator	10.1038/s41467-020-19596-x
+83516	RF and microwave photonic temporal signal processing with Kerr micro-combs	10.1080/23746149.2020.1838946
+84316	Photonic radio frequency and microwave intensity differentiator based on an optical frequency comb source in an integrat	10.48550/arxiv.1710.00678
+84317	Narrow-linewidth single-frequency photonic microwave generation in optically injected semiconductor lasers with filtered	10.1364/ol.43.004184
+85783	Phase noise measurement of wideband microwave sources based on a microwave photonic frequency down-converter.	10.1364/ol.40.001326
+85984	A reconfigurable optoelectronic oscillator based on cascaded coherence-controllable recirculating delay lines.	10.1364/oe.20.013296
+86112	On-chip two-step microwave frequency measurement with high accuracy and ultra-wide bandwidth using add-drop micro-disk r	10.1364/ol.44.002402
+86124	Photonic RF and Microwave Integrator Based on a Transversal Filter With Soliton Crystal Microcombs	10.1109/tcsii.2020.2995682
+86146	Photonic convolutional accelerator and neural network in the Tera-OPs regime based on Kerr microcombs	10.1117/12.2584017
+88561	Frequency-time coherence for all-optical sampling without optical pulse source	10.1038/srep34500
+88737	ADEPT: Automatic Differentiable DEsign of Photonic Tensor Cores	10.1145/3489517.3530562
+89348	Wideband Adaptive Feedforward Photonic Link	10.1109/jlt.2008.927189
+90038	Design of Efficient Convolutional Layers using Single Intra-channel Convolution, Topological Subdivisioning and Spatial 	10.48550/arxiv.1608.04337
+91430	Savitzky-Golay filtering as image noise reduction with sharp color reset	10.1016/j.micpro.2020.103006
+91471	Modelling and record technologies of address fibre Bragg structures based on two identical ultra-narrow gratings with di	10.1088/1742-6596/1368/2/022049
+92143	Wideband (0.045-6.25 GHz) 40 km analogue fibre-optic link with ultra-high (>40 dB) all-photonic gain	10.1049/el:20060166
+94044	Photonic signal processor based on a Kerr microcomb for real-time video image processing	10.1038/s44172-023-00135-7
+94581	Arbitrary control over multimode wave propagation for machine learning	10.1038/s41567-025-03094-2
+96671	Mitigation of nonlinearities in fiber optic DWDM system	10.1016/j.ijleo.2019.02.073
+96993	High-speed demodulation of weak fiber Bragg gratings based on microwave photonics and chromatic dispersion.	10.1364/ol.43.002430
+97183	Rayleigh-Scattering-Induced RIN and Amplitude-to-Phase Conversion as a Source of Length-Dependent Phase Noise in OEOs	10.1109/jphot.2013.2250940
+97383	Programmable matrix operation with reconfigurable time-wavelength plane manipulation and dispersed time delay.	10.1364/oe.27.020456
+98104	Digitally linearized wide-band photonic link	10.1109/50.917872
+98199	Signal Reconstruction by Phase Retrieval and Optical Backpropagation in Phase-Diverse Photonic Time-Stretch Systems	10.1109/jlt.2007.905893
+100356	Wideband Phase Noise Measurement Using a Multifunctional Microwave Photonic Processor	10.1109/lpt.2014.2358617
+100393	A Study of the Linearity Performance of a Stimulated Brillouin Scattering-Based Microwave Photonic Bandpass Filter	10.1109/jlt.2013.2296072
+100633	Heavy tails and pruning in programmable photonic circuits for universal unitaries	10.1038/s41467-023-37611-9
+101361	Low Noise Figure Microwave Photonic Link	10.1109/mwsym.2007.380561
+101737	Dissipative microwave photonic solitons in spontaneous frequency-hopping optoelectronic oscillators	10.1364/prj.451109
+104049	Characterization and Optimization of Coherent MZI-Based Nanophotonic Neural Networks Under Fabrication Non-Uniformity	10.1109/tnano.2022.3223915
+104077	In-memory analog solution of compressed sensing recovery in one step	10.1126/sciadv.adj2908
+104115	High-efficiency reinforcement learning with hybrid architecture photonic integrated circuit	10.1038/s41467-024-45305-z
+104776	Suppression of Even-Order Photodiode Nonlinearities in Multioctave Photonic Links	10.1109/jlt.2008.927180
+104867	Multi-octave analog photonic link with improved second- and third-order SFDRs	10.1016/j.optcom.2017.11.022
+105005	A light-induced microwave oscillator
+105076	Microwave Photonic Link With Improved Dynamic Range Through π Phase Shift of the Optical Carrier Band	10.1109/jlt.2018.2884350
+107307	Nonlinear Electronic/Photonic Component Modeling Using Adjoint State-Space Dynamic Neural Network Technique	10.1109/tcpmt.2015.2484284
+107374	Ultrafast electrical spectrum analyzer based on all-optical Fourier transform and temporal magnification.	10.1364/oe.25.007520
+107489	Photonic independent component analysis using an on-chip microring weight bank.	10.1364/oe.383603
+107507	Induced homomorphism: Kirchhoff’s law in photonics	10.1515/nanoph-2020-0655
+107530	Data-Driven Modeling of Mach-Zehnder Interferometer-Based Optical Matrix Multipliers	10.1109/jlt.2023.3263235
+110989	Digital Phase Noise Cancellation for a Coherent-Detection Microwave Photonic Link	10.1109/lpt.2014.2306065
+111013	Frequency-tunable optoelectronic oscillator using a dual-mode amplified feedback laser as an electrically controlled act	10.1364/ol.40.004340
+111135	Photonic principal component analysis using an on-chip microring weight bank.	10.1364/oe.27.018329
+111222	Microwave Photonic Signal Processing and Sensing Based on Optical Filtering	10.3390/app9010163
+111376	Characterizing Coherent Integrated Photonic Neural Networks Under Imperfections	10.1109/jlt.2022.3193658
+111414	Optical Time-Mapped Spectrograms (II): Fractional Talbot Designs	10.1109/jlt.2023.3260706
+111431	Programmable integrated photonic coherent matrix: Principle, configuring, and applications	10.1063/5.0184982
+112178	Graphical Approach for Evaluating Performance Limitations in Externally Modulated Analog Photonic Links	10.1109/tmtt.2007.912224
+114990	Digital joint compensation of IMD3 and XMD in broadband channelized RF photonic link.	10.1364/oe.20.025636
+115019	Active and Passive Mode-Locked Fiber Lasers for High-Speed High-Resolution Photonic Analog-to-Digital Conversion	10.1109/jqe.2012.2217731
+115111	Optical Sideband Processing Approach for Highly Linear Phase-Modulation/Direct-Detection Microwave Photonics Link	10.1109/jphot.2014.2360293
+115198	Microwave photonic system for instantaneous frequency measurement based on principles of “frequency-amplitude” conversio	10.1117/12.2270839
+115440	Hybrid-integrated wideband tunable optoelectronic oscillator.	10.1364/oe.485897
+116381	Optoelectronic Oscillator Based on Polarization Modulation	10.1080/01468030.2014.967895
+116550	Opto-Electronic Microwave Oscillator	10.1364/opn.7.12.000034
+119428	Diffractive Coupling For Photonic Networks: How Big Can We Go?	10.1109/jstqe.2019.2930454
+119465	Highly sensitive, broadband microwave frequency identification using a chip-based Brillouin optoelectronic oscillator.	10.1364/oe.27.012855
+119467	Simple frequency-tunable optoelectronic oscillator using integrated multi-section distributed feedback semiconductor las	10.1364/oe.27.007036
+119594	Multiple radio frequency measurements with an improved frequency resolution based on stimulated Brillouin scattering wit	10.1364/ol.428788
+120469	Noise Reduction in Class-AB Microwave-Photonic Links	10.1109/mwp.2005.203605
+120507	PHOTONIC A/D CONVERSION USING LOW-TEMPERATURE-GROWN GAAS MSM SWITCHES
+120519	Low-biased microwave-photonic link using optical frequency or phase modulation and fiber-Bragg-grating discriminator	10.1109/ofc.2006.215474
+120593	Phase-Modulated Microwave-Photonic Link With Optical-Phase-Locked-Loop Enhanced Interferometric Phase Detection	10.1109/jlt.2008.927593
+120998	All-optical microwave oscillator based on semiconductor optical amplifier and stimulated Brillouin scattering	10.1364/ol.43.001774
+121132	Low-Noise X-Band Tunable Microwave Generator Based on a Semiconductor Laser With Feedback	10.1109/lpt.2018.2859748
+123349	Integrated photonic FFT for photonic tensor operations towards efficient and high-speed neural networks	10.1515/nanoph-2020-0055
+123413	Artificial Neural Networks for Photonic Applications: From Algorithms to Implementation	10.1364/aop.484119
+123456	Performance Analysis of Microwave Photonic Spectral Filters based on Optical Microcombs	10.1002/apxr.202400084
+123626	Suppression of even-order photodiode distortions via predistortion linearization with a bias-shifted Mach-Zehnder modula	10.1364/oe.21.014368
+123693	Suppression of Rayleigh-scattering-induced noise in OEOs.	10.1364/oe.21.022255
+123825	Digital suppression of both cross and inter-modulation distortion in multi-carrier RF photonic link with down-conversion	10.1364/oe.22.028247
+124262	Integrated electro-optic digital-to-analogue link for efficient computing and arbitrary waveform generation	10.1038/s41566-025-01719-9
+125838	Improvement of Linearity and Mitigation of Dispersion-Induced Power Fading in Multi-Channel Phase-Modulated Analog Photo	10.1109/jlt.2018.2851601
+128181	I/Q intensity-demodulation analog photonic link based on polarization modulator.	10.1364/ol.36.004602
+128196	Photonic diffractive generators through sampling noises from scattering media	10.1038/s41467-024-55058-4
+128230	Cascaded injection of semiconductor lasers in period-one oscillations for millimeter-wave generation.	10.1364/ol.44.004905
+128254	Optoelectronic oscillator for 5G wireless networks and beyond	10.1088/1361-6463/ac13f2
+128597	Simultaneous even- and third-order distortion suppression in a microwave photonic link based on orthogonal polarization 	10.1364/oe.24.014812
+128943	Phase-stable millimeter-wave generation using switchable dual-wavelength fiber laser	10.1016/j.optlaseng.2020.106390
+129071	Analog spatiotemporal feature extraction for cognitive radio-frequency sensing with integrated photonics	10.1038/s41377-024-01390-9
+130545	Parity-time symmetric frequency-tunable optoelectronic oscillator based on a Si3N4 microdisk resonator	10.1364/ao.417003
+133183	Mitigation of Photodiode Induced Even-Order Distortion in Photonic Links With Predistortion Modulation	10.1109/jlt.2014.2321481
+133563	An Analog Photonic Link With Compensation of Dispersion-Induced Power Fading	10.1109/lpt.2015.2421271
+133581	A Widely Tunable Optoelectronic Oscillator Based on Directly Modulated Dual-Mode Laser	10.1109/jphot.2015.2498906
+133630	A silicon photonic integrated frequency-tunable optoelectronic oscillator	10.1109/mwp.2017.8168643
+133759	Application of Gaussian Function for Modeling Two-Frequency Radiation from Addressed FBG	10.1109/ieeeconf48371.2020.9078587
+133790	Microwave Photonic Link With Improved Dynamic Range Through π Phase Shift of the Optical Carrier Band	10.1109/jlt.2018.2884350
+133846	Multi-Order Nonlinear Distortions Analysis and Suppression in Phase Modulation Microwave Photonics Link	10.1109/jlt.2019.2943209
+133892	SOA pattern effect mitigation by neural network based pre-equalizer for 50G PON.	10.1364/oe.426781
+134099	Low Error and Broadband Microwave Frequency Measurement Using a Silicon Mach-Zehnder Interferometer Coupled Ring Array	10.1109/jlt.2023.3278325
+135161	Broadband class-AB microwave-photonic link using polarization modulation	10.1109/lpt.2006.873356
+135208	Relative Intensity Noise Suppression for RF Photonic Links	10.1109/lpt.2008.928838
+135370	Distribution of a phase-stabilized 10002 GHz millimeter-wave signal over a 160 km optical fiber with 41 × 10^-17 instabi	10.1364/oe.26.000339
+135587	Widely Tunable Optoelectronic Oscillator Using a Dispersion-Induced Single Bandpass MPF	10.1109/lpt.2017.2765743
+135831	Quaternionic spinor MLP.	10.1038/s41422-024-01026-y
+138644	Analogue of electromagnetically induced absorption in the microwave domain using stimulated Brillouin scattering	10.1038/s42005-020-0367-6
+138804	Cancellation of photodiode-induced second harmonic distortion using single side band modulation from a dual parallel Mac	10.1364/oe.20.027163
+138872	A Linearized Optical Single-Sideband Modulation Analog Microwave Photonic Link Using Dual Parallel Interferometers	10.1109/jphot.2013.2281613
+138911	Photonic-assisted wideband phase noise measurement of microwave signal sources	10.1049/el.2015.0810
+139011	Photonic Measurement of Microwave Frequency With Low-Error based on an Optomechanical Microring Resonator	10.1109/jphot.2017.2774827
+139047	Optically tunable microwave, millimeter-wave and submillimeter-wave utilizing single-mode Fabry-Pérot laser diode subjec	10.1364/oe.24.002655
+139079	Linearized phase-modulated analog photonic link with the dispersion-induced power fading effect suppressed based on opti	10.1364/oe.25.010397
+140707	Optimization of an Externally Modulated RF Photonic Link	10.1080/01468030701697567
+141299	Switchable 10, 20, and 30  GHz region photonics-based microwave generation using thulium-doped fluoride fiber laser	10.1364/josab.35.001603
+144467	Photonic generation of high-performance microwave frequency combs using an optically injected semiconductor laser with d	10.1364/ol.437564
+144585	Improved microwave photonic link performance through optical carrier suppression and balanced coherent heterodyne detect	10.1117/12.850087
+144714	Noise Comparison of RF Photonic Filters Based on Coherent and Incoherent Multiwavelength Sources	10.1109/lpt.2012.2201712
+144719	A Tunable Optoelectronic Oscillator Based on a Dispersion-Induced Microwave Photonic Filter	10.1109/lpt.2013.2255269
+144941	Photonics-Based Broadband RF Spectrum Measurement With Sliced Coherent Detection and Spectrum Stitching Technique	10.1109/jphot.2017.2757609
+144981	Frequency-modulated continuous-wave generation based on an optically injected semiconductor laser with optical feedback 	10.1364/oe.27.001217
+144984	Phase noise measurement of an optoelectronic oscillator based on the photonic-delay line cross-correlation method.	10.1364/ol.44.001992
+145123	Tera-sample-per-second single-shot device analyzer.	10.1364/oe.27.023321
+145141	Period-One Microwave Photonic Sensing by a Laser Diode With Optical Feedback	10.1109/jlt.2020.2993320
+145156	Instantaneous microwave frequency measurement using few-mode fiber-based microwave photonic filters.	10.1364/oe.410847
+145491	Low-Latency Short-Time Fourier Transform of Microwave Photonics Processing	10.1109/jlt.2023.3279261
+145555	Multi-wavelength optical information processing with deep reinforcement learning	10.1038/s41377-025-01846-6
+145558	Programmable metasurfaces for future photonic artificial intelligence	10.1038/s42254-025-00831-7
+150783	Few Mode Fiber-Based Microwave Photonic Finite Impulse Response Filters	10.1109/jlt.2017.2769480
+150899	Dispersion Compensation in Analog Photonic Link Utilizing a Phase Modulator	10.1109/jlt.2014.2362916
+151157	An optically tunable frequency-doubling optoelectronic oscillator incorporating a phase-shifted-fiber-Bragg-grating-base	10.1109/mwp.2011.6088763
+151160	Advanced DSP technique for dynamic range improvement of a phase-modulation and coherent-detection microwave photonic lin	10.1109/mwp.2013.6724022
+151226	Optimization of an analog intersatellite microwave photonics link with an optical preamplifier.	10.1364/josaa.29.002525
+151355	Dynamic Range Improvement for an Analog Photonic Link Using an Integrated Electro-Optic Dual-Polarization Modulator	10.1109/jphot.2016.2547844
+151359	Recent progress in attenuation counterpropagating optical phase-locked loops for high-dynamic-range radio frequency phot	10.1364/prj.2.000b45
+151427	Photonic RF channelizer based on a 90 wavelength optical soliton crystal 49GHz Kerr microcomb	10.1109/jlt.2020.2997699
+151534	Demonstration of Multivariate Photonics: Blind Dimensionality Reduction With Integrated Photonics	10.1109/jlt.2019.2945017
+151561	Parallel fault-tolerant programming of an arbitrary feedforward photonic network
+151588	Nonlinear Distortions Compensation Based on Artificial Neural Networks in Wideband and Multi-Carrier Systems	10.1109/jqe.2019.2936594
+151602	Photonic microwave harmonic down-converter based on stabilized period-one nonlinear dynamics of semiconductor lasers.	10.1364/ol.44.004869
+151658	Analysis of Non-Idealities in the Generation of Reconfigurable Sinc-Shaped Optical Nyquist Pulses	10.1109/access.2021.3082847
+151849	Ultra-narrow linewidth dual-cavity opto-mechanical microwave oscillator based on radial guided acoustic modes of single-	10.1063/5.0134838
+151908	Wideband image-reject RF channelization based on soliton microcombs (invited paper)	10.1063/5.0165848
+151988	Recent Advancement in Microwave Photonics Sensing Technologies: A Review	10.1109/jsen.2024.3367963
+157392	Ultra-Compact and NonVolatile Nanophotonic Neural Networks	10.1002/adom.202300215
+157450	Performance comparison of analogue inter-satellite microwave photonics link using intensity modulation with direct detec	10.1049/iet-opt.2014.0036
+157979	A Novel High-Linearity Microwave Photonic Link Based on the Strategy of Adding a Compensation Path Using a Bidirectional	10.1109/jphot.2016.2614500
+158062	Analog Photonic Link With Tunable Optical Carrier to Sideband Ratio and Balanced Detection	10.1109/jphot.2017.2667891
+158088	Injection-Locked Millimeter Wave Frequency Divider Utilizing Optoelectronic Oscillator Based Optical Frequency Comb	10.1109/jphot.2019.2916919
+158352	Design of Microwave Photonic Subsystems Using Brillouin Scattering	10.1109/jlt.2020.3045629
+158540	Photonic Computing to Accelerate Data Processing in Wireless Communications	10.1364/oe.423747
+160197	High performance microwave photonic links using double sideband suppressed carrier modulation and balanced coherent hete	10.1109/milcom.2009.5380042
+160666	Stable and Compact Dual-Loop Optoelectronic Oscillator Using Self-Polarization-Stabilization Technique and Multicore Fib	10.1109/jlt.2018.2871106
+164618	Low Power, Compact Integrated Photonic Sampler Based on a Silicon Ring Modulator	10.1109/jphot.2022.3197300
+165054	Improved linearity in down-converted analog photonic link by polarization manipulation.	10.1364/ol.39.002641
+165238	Performance Improvement in Analog Photonics Link Incorporating Digital Post-Compensation and Low-Noise Electrical Amplif	10.1109/jphot.2014.2332474
+165264	Optical length-change measurement based on an incoherent single-bandpass microwave photonic filter with high resolution	10.1364/prj.2.000b35
+165287	Additive phase noise of fiber-optic links used in photonic microwave-generation systems.	10.1364/ao.56.000b18
+165321	Photonic microwave carrier recovery using period-one nonlinear dynamics of semiconductor lasers for OFDM-RoF coherent de	10.1364/ol.42.002402
+165439	Real-time frequency-to-time mapping based on spectrally-discrete chromatic dispersion.	10.1364/oe.25.016660
+165541	Agnostic sampling transceiver.	10.1364/oe.425548
+165715	Deep-learning-enabled high-performance full-field direct detection with dispersion diversity.	10.1364/oe.453635
+165873	Tunable Microwave Frequency Comb Generation Based on Actively Mode-Locked OEO	10.1109/lpt.2023.3234391
+165891	Ultralow Noise Microwave Synthesis Via Difference Frequency Division of a Brillouin Resonator	10.1364/optica.515321
+165943	Compact Photonics-Assisted Short-Time Fourier Transform for Real-Time Spectral Analysis	10.1109/jlt.2023.3307680
+167405	RF Photonic Technology in Optical Fiber Links: Opto-electronic oscillators	10.1017/cbo9780511755729.010
+167442	Phase noise characterization by carrier suppression techniques in RF photonic systems	10.1109/lpt.2004.839781
+167572	Instantaneous photonic microwave frequency measurement with a maximized measurement range
+168425	ADEPT	10.1145/3489517.3530562
+171525	Event-based diffractive neural network chip for dynamic action recognition	10.1016/j.optlastec.2023.110136
+172375	Linearization of Photonic Link Based on Phase-Controlled Dual Drive Dual-Parallel Mach-Zehnder Modulator	10.1007/s11277-020-07351-w
+172633	A System for Validating Resistive Neural Network Prototypes	10.1145/3477145.3477260
+173038	Suppression of Rayleigh backscattering noise using cascaded-SOA and microwave photonic filter for 10 Gb/s loop-back WDM-	10.1364/oe.22.011770
+173660	Photonic-assisted single system for microwave frequency and phase noise measurement	10.3788/col202018.092501
+173772	Photonic microwave and RF channelizers based on Kerr micro-combs	10.1117/12.2584015
+173793	Calibration of an RF/Microwave Phase Noise Meter with a Photonic Delay Line	10.3390/photonics9080533
+174014	Deep Learning Enhanced Time-Domain Microwave Photonic Sensor	10.1109/jlt.2023.3292261
+175767	A broadband high dynamic range analog photonic link using push-pull directly-modulated semiconductor lasers	10.1109/mwsym.2008.4633214
+175867	Photonic generation of microwave/millimeter-wave sources without cavity or modulation using fiber stimulated Brillouin s	10.1002/mop.24285
+175917	Optimization of Linearity Figure of Merit for Microwave Photonic Links	10.1109/lpt.2009.2021072
+176517	Frequency-Tunable OEO Using a DFB Laser at Period-One Oscillations With Optoelectronic Feedback	10.1109/lpt.2018.2861884
+181252	Device-System End-to-End Design of Photonic Neuromorphic Processor Using Reinforcement Learning	10.1002/lpor.202200381
+181791	Tunable microwave generation based on a Brillouin fiber ring laser and reflected pump	10.1016/j.optlastec.2011.04.007
+181967	Linearization of an intensity-modulated analog photonic link using an FBG and a dispersive fiber	10.1016/j.optcom.2014.10.030
+181974	20 GHz analog photonic link with 16 dB gain based on a high-power balanced photodiode	10.1109/ipcon.2015.7323665
+182039	Photonic generation of triangular pulses based on nonlinear polarization rotation in a highly nonlinear fiber.	10.1364/ol.39.004758
+182070	Photonic-Assisted Wideband Phase Noise Analyzer Based on Optoelectronic Hybrid Units	10.1109/jlt.2016.2568159
+182260	Low-Power RF Signal Detection Using a High-Gain Tunable OEO Based on Equivalent Phase Modulation	10.1109/jlt.2019.2939666
+182273	Photonics-Based Real-Time Spectrogram Analysis of Broadband Waveforms	10.1109/jlt.2020.3010516
+182318	Microwave photonic injection locking frequency divider based on a tunable optoelectronic oscillator.	10.1364/oe.412049
+182329	On-chip Phase Change Optical Matrix Multiplication Core	10.1109/iedm13553.2020.9372052
+182439	Roll-Off Factor Analysis of Optical Nyquist Pulses Generated by an On-Chip Mach-Zehnder Modulator	10.1109/lpt.2021.3112485
+182534	High sensitivity microwave phase noise analyzer based on a phase locked optoelectronic oscillator.	10.1364/oe.27.018910
+182547	Reconfigurable and real-time high-bandwidth Nyquist signal detection with low-bandwidth in silicon photonics.	10.1364/oe.454163
+182740	Photonics-enabled Nanosecond Scale Real-time Spectral Analysis with 92-GHz Bandwidth and MHz resolution	10.23919/ofc49934.2023.10116329
+182783	Integrated Microwave Photonics Coherent Processor for Massive-MIMO Systems in Wireless Communications	10.1109/jstqe.2023.3264434
+182791	Performing photonic nonlinear computations by linear operations in a high-dimensional space	10.1515/nanoph-2023-0234
+183022	Dual-polarization RF channelizer based on microcombs.	10.1364/oe.519235
+184832	Wideband dynamic range improvement of microwave photonic links	10.1109/avfop.2005.1514161
+184833	Performance of Analog Photonic Links Employing Phase Modulation	10.1364/cota.2006.cfa6
+184934	Microwave Photonic Links with Gain and Low Noise Figure	10.1109/leos.2007.4382263
+184946	Limitation Due to Signal-Clipping in Linearized Microwave-Photonic Links	10.1109/lpt.2007.898771
+190634	Wideband microwave phase noise measurement based on photonic-assisted I/Q mixing and digital phase demodulation.	10.1364/oe.25.022760
+190663	M3ICRO: Machine Learning-Enabled Compact Photonic Tensor Core based on PRogrammable Multi-Operand Multimode Interference	10.48550/arxiv.2305.19505
+191370	Optimization of intersatellite microwave photonic links by utilizing an optical preamplifier under dual-tone modulation.	10.1364/ao.51.006818
+191474	Analog photonic link based on the Aulter-Townes splitting induced dual-band filter for OCS and the SOI signal processor.	10.1364/ol.40.002225
+191531	Photonic digital-to-analog conversion based on wavelength multiplexing	10.1016/j.optcom.2017.04.063
+191700	Broadband Spurious-Free Dynamic Range Expander for Microwave Photonic Links Based on Optical Distortion Control	10.1109/jphot.2019.2894568
+191712	Simultaneous Suppression of Even-Order and Third-Order Distortions in Directly Modulated Analog Photonic Links	10.1109/jphot.2017.2700048
+191883	Photonic instantaneous frequency measurement of wideband microwave signals	10.1371/journal.pone.0182231
+192030	Frequency response measurement of high-speed photodiodes based on a photonic sampling of an envelope-modulated microwave	10.1364/oe.420662
+192173	High-frequency characterization of high-speed modulators and photodetectors in a link with low-speed photonic sampling	10.1088/1674-4926/42/4/042303
+192358	Adaptable Photonic Artificial Neurons for Attention-Based Object Identification	10.1016/j.nanoen.2023.109221
+194468	Modulation-dependent limits to intensity-noise suppression in microwave-photonic links	10.1109/lpt.2005.856416
+194475	Intensity-noise suppression in microwave-photonic links using polarization modulation	10.1109/lpt.2005.853525
+194559	A Low Phase Noise 10GHz Optoelectronic RF Oscillator Implemented Using CMOS Photonics	10.1109/isscc.2007.373548
+194700	High-performance microwave-photonic links	10.1109/rws.2008.4463444
+194761	A new definition of opto-microwave S-parameters and noise figures for an IM-DD microwave photonic link
+194944	Real-Time Nyquist Pulse Modulation Transmitter Generating Rectangular Shaped Spectra of 112 Gbit/s 16QAM Signals	10.1364/sppcom.2011.spma5
+194998	FBG wavelength demodulation based on a radio frequency optical true time delay method	10.1364/ol.43.002664
+195265	Nanophotonic Media for Artificial Neural Inference	10.48550/arxiv.1810.07815
+201014	Highly Linear Microwave Photonic Link Using a Polarization Modulator in a Sagnac Loop	10.1109/lpt.2013.2289938
+201204	On the stability & phase locking to a system reference of an optoelectronic oscillator with large delay	10.1038/s41598-023-31248-w
+201653	Fiber-optic links with all-photonic RF gain and low RF noise figure	10.1109/mwsym.2011.5973431
+201656	Optical carrier suppression and balanced coherent heterodyne detection for improved performance in wideband microwave ph	10.1364/ofc.2010.othf6
+201891	Optical frequency discriminator with ultrahigh-amplitude-and-phase linearity for frequency-modulated microwave photonic 	10.1109/ipcon.2016.7830964
+202060	Photonic-Assisted Microwave Temporal Convolution	10.1109/jlt.2016.2603067
+202219	High Power Efficiency and Dynamic Range Analog Photonic Link with Suppressed Dispersion-Induced Power Fading	10.1109/jlt.2020.3007463
+202332	Enhanced analog-optical link performance with noiseless phase-sensitive fiber optical parametric amplifiers.	10.1364/oe.397999
+202717	Truly Distributed and Ultra-Fast Microwave Photonic Fiber-Optic Sensor	10.1109/jlt.2020.2982063
+202749	2Serial-2Parallel Optical DAC for High-Resolution Photonic-Efficient Energy-Efficient 4|16|64|256 QAM	10.1109/lpt.2023.3255789
+202775	‘Perfect’ PAM4 Serial Digital-Optical Conversion	10.1109/lpt.2021.3069527
+202898	Narrow Linewidth All-Optical Optomechanically Microwave Oscillator Based on Forward Stimulated Brillouin Scattering	10.1109/jlt.2023.3257312
+202907	Optical Time-Mapped Spectrograms (I): From the Time-Lens Fourier Transformer to the Talbot-Based Design	10.1109/jlt.2023.3243531
+202912	Ultra-Wideband Instantaneous Frequency Measurement Based on Differential Photonic Time-Stretch	10.2139/ssrn.4334148
+202985	Low-loss microwave photonic switching for satellite communication.	10.1364/ol.494704
+203066	Interferometric Fiber-Optic Hydrophone System Based on Linear Frequency Modulation	10.1109/jlt.2022.3193167
+203090	Towards the Information-Theoretic Limit of Programmable Photonics	10.48550/arxiv.2408.09673
+205313	Silicon Electronic Photonic Integrated Circuits for High Speed Analog to Digital Conversion	10.1109/group4.2006.1708213
+205317	Demonstration of a class-B microwave-photonic link using optical frequency modulation and complementary fiber-Bragg-grat	10.1109/ofc.2006.216071
+205941	Non-Uniform Sub-Nyquist Optical Sampling by Acousto-Optic Delay Modulation	10.1109/jlt.2018.2843288
+206245	Coherent photonic crossbar as a universal linear operator	10.48550/arxiv.2208.12033
+210133	Physics-AI Symbiosis	10.1088/2632-2153/ac9215
+212425	Theoretical investigation of the capture effect in intensity-modulation direct-detection microwave photonic links.	10.1364/ao.52.007011
+212482	Inherently broadband linearized modulator for high-SFDR, low-NF microwave photonic links	10.1109/mwp.2016.7791331
+213076	RF photonic link employing optical phase sensitive amplification	10.1364/ofc.2012.om3b.5
+213204	Photonic chip based tunable and dynamically reconfigurable microwave photonic filter using stimulated Brillouin scatteri	10.1364/bgpp.2012.jw4d.5
+213412	Spectral Analysis Using a Dispersive Microwave Photonics Link Based on a Broadband Chirped Fiber Bragg Grating	10.1109/jlt.2015.2466680
+213498	Frequency switched narrow linewidth microwave signal photonic generation based on a double-Brillouin-frequency spaced fi	10.1364/ao.53.002352
+213503	Linearization of an analog photonic link based on chirp modulation and fiber dispersion	10.1088/2040-8978/17/3/035705
+213513	Dynamic Range Improvement of a Microwave Photonic Link Based on Brillouin Processing	10.1109/lpt.2016.2615065
+213645	Broadband high dynamic range fiber optic link based on a dual-polarization modulator.	10.1364/oe.27.004734
+213730	Linearized phase modulated microwave photonic link based on integrated ring resonators.	10.1364/oe.413392
+213777	A Tunable Single-Mode All-Optical Microwave Oscillator by Using Period-One Oscillation in DFB-LD	10.1109/lpt.2019.2900764
+213814	Tunable optoelectronic oscillator based on a polarization-dependent phase modulator cascaded with a linear chirped FBG	10.1016/j.optlastec.2019.105643
+213921	Phase-encoded RF signal generation based on an integrated 49GHz micro-comb optical source	10.1109/jlt.2019.2958564
+213925	Photonic Kernel Machine Learning for Ultrafast Spectral Analysis	10.1103/physrevapplied.17.034077
+214169	Analog wavelet-like transform based on stimulated Brillouin scattering.	10.1364/ol.477007
+214334	Dual-frequency optoelectronic oscillator incorporating a single cavity and multiband microwave photonic filter.	10.1364/oe.423148
+214564	Tunable Microwave Pulse Generation Based on an Actively Mode-Locked Optoelectronic Oscillator	10.2139/ssrn.4119778
+214684	Photonic KAN: a Kolmogorov-Arnold network inspired efficient photonic neuromorphic architecture	10.48550/arxiv.2408.08407
+217088	Sensitivity enhancement of electrooptic probing based on photonic downconversion by sideband management	10.1109/qels.2005.1549073
+217122	Photonic MSK transmitter models using linear and nonlinear phase shaping for noncoherent long-haul optical transmission	10.1117/12.685730
+217355	2nd Order Distortion Cancellation in Photonic Time Stretch Analog-to-Digital Converter	10.1109/mwsym.2007.380369
+217663	Modelling Nonlinearities in RF Photonic Links	10.1109/jlt.2018.2840044
+218008	Optical Carrier Suppression and Balanced Coherent Heterodyne Detection for Improved Performance in Wide-band Microwave P	10.1364/ofc.2010.othf6
+218113	Photonic-Delay Line Cross Correlation Method Based on DWDM for Phase Noise Measurement	10.1109/jphot.2018.2799591
+218513	Compensation of Dispersion-Induced Power Fading in Analog Photonic Links by Gain-Transparent SBS	10.1109/lpt.2018.2812188
+218692	Parallel fault-tolerant programming of an arbitrary feedforward photonic\n network	10.48550/arxiv.1909.06179
+218835	Generation of Widely Tunable Narrow-Linewidth Photonic Microwave Signals Based on an Optoelectronic Oscillator Using an 	10.1109/jphot.2018.2878781
+225197	Microwave Photonic Link With Improved SFDR Using Two Parallel MZMs and a Polarization Beam Combiner	10.1109/jlt.2019.2947230
+225726	Dynamic linearity improvement of phase and frequency modulated microwave photonic links using optical lattice filter dis	10.1109/mwp.2011.6088664
+225764	A tunable optoelectronic oscillator based on a high-Q spectrum sliced photonic microwave transversal filter	10.1109/mwp.2011.6088731
+226113	A Linearized Intensity Modulator for Photonic Analog-to-Digital Conversion Using an Injection-Locked Mode-Locked Laser	10.1109/jlt.2014.2345670
+226166	Coherent photonic RF channelization based on stimulated brillouin scattering	10.1109/mwp.2015.7356719
+226198	Spurious-free dynamic range improvement in a photonic time-stretched analog-to-digital converter based on third-order pr	10.1364/prj.2.000097
+226209	A programmable, multi-format photonic transceiver platform enabling flexible optical networks	10.1109/icton.2015.7193636
+226362	Dynamic range improvement in analog photonic link by intermodulation-compensation receiver.	10.1364/oe.23.011242
+226527	An Analog Photonic Down-Conversion Link With Simultaneous IMD3 Distortion Suppression and Dispersion-Induced Power Fadin	10.1109/jlt.2020.2984678
+226592	Linearization of photonic components for digital and analog optical fiber communication systems	10.1109/wocc.2017.7928985
+226601	Mathematical modeling of optical response of address fiber Bragg structure using Gauss function	10.1117/12.2557598
+226642	High-sensitivity displacement sensing based on an OEO incorporating an unbalanced MZI	10.1016/j.optlastec.2019.105816
+226952	Comparative analysis of microwave photonic links based on different modulators using polarizers	10.1007/s11107-021-00931-1
+226961	All-optical linearized Mach-Zehnder modulator.	10.1364/oe.438519
+227039	Microwave photonics applications of stimulated Brillouin scattering	10.1088/2040-8986/ac6baa
+227077	Sensitivity-improved fiber optic current sensor based on an optoelectronic oscillator utilizing a dispersion induced mic	10.1364/oe.440551
+227111	Wideband Photonic Microwave Frequency Divider With Large Harmonic Suppression Capability	10.1109/jphot.2022.3195260
+227339	Fast Self-Adaptive Generic Digital Linearization for Analog Microwave Photonic Systems	10.1109/jlt.2021.3076821
+227361	Photonic microwave frequency measurement with improved resolution based on bandwidth-reduced stimulated Brillouin scatte	10.1016/j.yofte.2021.102803
+227369	Compact and Low-Loss PCM-based Silicon Photonic MZIs for Photonic Neural Networks	10.1109/ipc57732.2023.10360728
+227373	Integrated photonic fractional convolution accelerator	10.1364/prj.517491
+227387	High-availability displacement sensing with multi-channel self mixing interferometry.	10.1364/oe.485955
+227405	Photonic RF Channelization Applications of Microcombs	10.1109/jstqe.2024.3398419
+227554	SimPhony: A Device-Circuit-Architecture Cross-Layer Modeling and Simulation Framework for Heterogeneous Electronic-Photo	10.1109/dac63849.2025.11132427
+227652	Novel Parallel Digital Optical Computing System (DOC) for Generative A.I	10.1109/iedm50854.2024.10873552
+227713	Frequency-Tunable Microwave Pulse Generation Using a Dual-Drive Active Mode-Locked Optoelectronic Oscillator	10.1109/jlt.2024.3431520
+227847	All-optical synthesis chip for large-scale intelligent semantic vision generation.	10.1126/science.adv7434
+227903	320 GHz photonic-electronic analogue-to-digital converter (ADC) exploiting Kerr soliton microcombs	10.1038/s41377-025-01778-1
+230221	Frequency tunable microwave-photonic carrier generation using heterodyne beat between all-optically frequency locked two	10.1109/leos.2001.969300
+230227	Ultra-low jitter mode-locking of Er-fiber laser at 10 GHz and its application in photonic analog-to-digital conversion	10.1109/mwp.2000.889836
+230386	The "effective" gains and noise figures of individual components in an analog photonic link	10.1109/mwp.2003.1422924
+230505	Modulation Diversity for Chromatic Dispersion Compensation in Analog Photonic Links	10.21236/ada451332
+230511	Two-Tone Analysis of Distortion Suppression in Microwave-Photonic Links Using Phase Modulation and Fiber-Bragg Grating F	10.1109/issse.2007.4294553
+230538	A Low-Jitter Master-Slave Optoelectronic Oscillator Employing All-Photonic Gain	10.1109/mwp.2007.4378138
+230575	RF and microwave photonics in biomedical applications	10.1117/12.707993
+230636	Analytical expression for large signal transfer function of an optically filtered analog link.	10.1364/oe.17.015449
+231638	Ultralow-phase-noise and broadband frequency-hopping coupled optoelectronic oscillator under quiet point operation	10.1364/prj.522880
+232445	Cascaded Microwave Photonic Filters for Side Mode Suppression in a Tunable Optoelectronic Oscillator applied to THz Sign	10.1109/jphot.2020.3044342
+239598	RF and microwave photonic signal processing with Kerr micro-combs	10.21203/rs.3.rs-473364/v1
+239675	Packet-optical transport network for future radio infrastructure	10.1364/jocn.522775
+239692	Integrated photonic programmable random matrix generator with minimal active components	10.1038/s44310-025-00054-9
+240227	Optoelectronic phase noise system designed for microwaves photonics sources measurements in metrology application	10.1117/12.886694
+240392	Analog microwave photonic link based on a high power directly modulated laser, a high power photodiode and passive imped	10.1109/mwp.2012.6474109
+240403	A wideband frequency tunable optoelectronic oscillator incorporating a tunable microwave photonic filter based on a phas	10.1117/12.905387
+240631	Equiangular spiral photonic crystal fiber for code synchronization in all-optical analog-to-digital conversion based on 	10.1016/j.ijleo.2016.02.017
+240657	Enhanced phase stability in passive analog photonic links with coherent Rayleigh noise reduction.	10.1364/oe.23.005744
+240754	Broadband linearized analog intersatellite microwave photonic link using a polarization modulator in a Sagnac loop.	10.1364/ao.55.001022
+240821	Context-Aware Image Compression	10.1371/journal.pone.0158201
+240861	Performance evaluation of an optoelectronic oscillator based on a band-pass microwave photonic filter architecture	10.13164/re.2017.0642
+240875	Phase-shifted Brillouin dynamic gratings using single pump phase-modulation: proof of concept.	10.1364/oe.24.011218
+240877	Digital linearization for broadband multicarrier analog photonic link incorporating downconversion	10.1117/1.oe.55.3.031102
+240886	A coherent microwave photonic link With digital phase noise cancellation	10.1109/mwp.2014.6994593
+241017	Active ring resonance cavity assisted single-mode all-optical microwave oscillator	10.1016/j.optcom.2018.10.068
+241163	A monolithically integrated, optically clocked 10 GS/s sampler with a bandwidth of >30 GHz and a jitter of <30 fs in pho	10.1109/cicc.2017.7993673
+241171	RF Photonic Signal Processing with Kerr Micro-Combs: Integration, Fractional Differentiation and Hilbert Transforms	10.20944/preprints202009.0597.v1
+241187	Ultra-Low Phase Noise and Frequency Agile X-Band Frequency Synthesizer Based on a Phase Locked Optoelectronic Oscillator	10.1109/fcs.2019.8856046
+241338	Comparison of Models for Training Optical Matrix Multipliers in Neuromorphic PICs	10.1364/ofc.2022.m2g.5
+241350	120 GBaud PAM-4/PAM-6 Generation and Detection by Photonic Aided Digital-to-Analog Converter and Linear Equalization	10.1109/jlt.2020.2966548
+241548	A Linearized Analog Microwave Photonic Link With an Eliminated Even-Order Distortions	10.1109/jsyst.2021.3051394
+241704	Fundamental SNR Limits Imposed by ASE in Frequency-Shifting Loops	10.1109/jlt.2022.3178057
+241725	Cascaded Microwave Photonic Filters for Side Mode Suppression in a Tunable Optoelectronic Oscillator applied to THz Sign	10.1109/jphot.2020.3044342
+241845	Ultra-Wideband Wireless Channel and Environment Characterization Assisted by Dual Optical Frequency Comb	10.1109/jlt.2023.3238159
+241853	Temporal RF photonic signal processing with Kerr micro-combs: Hilbert transforms, integration and fractional differentia	10.31219/osf.io/hx9gb
+241856	High-resolution timing jitter measurement based on the photonics time stretch technique.	10.1364/oe.479124
+242333	Toward the information-theoretic limit of programmable photonics	10.1063/5.0269741
+242533	High-Speed Multifunctional Photonic Memory on a Foundry-Processed Photonic Platform	10.1364/optica.536866
+242584	Low-Phase-Noise Ultra-Wide Arbitrary Waveforms Generation Using a Wideband Injection-Locked Optoelectronic Oscillator	10.1109/jlt.2024.3371669
+242629	Versatile Optoelectronic Oscillator for Single-Frequency, Dual-Frequency, and Mode-Locking Oscillation	10.1109/jlt.2025.3558773
+245389	Photonic sampler for 1550-nm signals.	10.1364/ol.20.000641
+245899	Digital coherent detection of multi-gigabit 16-QAM signals at 40 GHz carrier frequency using photonic downconversion
+245988	Balanced coherent heterodyne detection with double sideband suppressed carrier modulation for high performance microwave	10.1109/avfop.2009.5342725
+246212	Sources of RF Intermodulation Distortion in Silicon Photonic Modulators	10.1109/avfop.2018.8550462
+246516	Fast Equalizer Kernel Initialization for Coherent PDM-QPSK Burst-mode Receivers Based on Stokes Estimator	10.1364/sppcom.2013.spm2e.2
+247106	Optical Kerr soliton crystal microcomb source for RF photonic fractional differentiation	10.48550/arxiv.2001.03420
+247112	PIC-based joint transform correlator CNN	10.1117/12.2613810
+247415	Dual-wavelength linearization of analog photonic link based on PM-IM conversion	10.1016/j.optcom.2018.03.049
+247738	Hashing for secure optical information compression in a heterogeneous convolutional neural network	10.1063/5.0127492
+247818	Photodiodes and Transimpedance Amplifiers for 100-Gbit/s Digital Coherent Optical Communications	10.53829/ntr201103fa10
+255821	Photonic Microwave and RF Channelizers using Kerr Micro-combs	10.1088/1674-4926/42/4/041302
+255872	Narrow-Linewidth Microwave Generation by Optoelectronic Oscillators With AlGaInAs/InP Microcavity Lasers	10.1109/jlt.2018.2828461
+256056	Low phase noise and frequency tunable 95-115 GHz photonic LO based upon DSB-SC modulation in an MZM and FWM in an UL-SOA	10.1109/mwp.2012.6474079
+256199	Optimizing the Accuracy of Microcomb-Based Microwave Photonic Transversal Signal Processors	10.1109/jlt.2023.3314526
+256927	Fully photonic analogue to digital conversion technique for super broadband digitized radio over fibre link
+256977	Linear analog photonic link based on cascaded polarization modulators	10.1364/acpc.2012.af4a.40
+256998	Photonic generation of tunable microwave signal using Brillouin fiber laser.	10.1364/ao.51.001028
+257160	Intermodulation distortion elimination for analog photonics link based on integrated dual-parallel Mach-Zehnder modulato	10.1364/cleo_at.2014.jw2a.36
+257197	Super-Homogeneous Saturation of Microwave-Photonic Gain in Optoelectronic Oscillator Systems	10.1109/jphot.2012.2207098
+257292	Noise figure of microwave photonic links operating under large-signal modulation and its application to optoelectronic o	10.1364/ao.53.006414
+257345	Large bandwidth and high accuracy photonic-assisted instantaneous microwave frequency estimation system based on an inte	10.1109/group4.2014.6962043
+257358	Suppression of nonlinear distortions in intensity modulated analog photonic link employing digital signal post-processin	10.1109/mwp.2016.7791296
+257370	Chromatic Dispersion Induced Second-Order Distortion in Long-Haul Photonic Links	10.1109/jlt.2016.2552080
+257450	All-Optical Virtual Private Network in OFDM-PON Using Microwave Photonic Filter	10.1109/lpt.2016.2623334
+257472	Dynamic-Range Enhancement for a Microwave Photonic Link Based on a Polarization Modulator	10.1109/tmtt.2015.2430351
+257473	Digital linearization of multi-carrier RF link with photonic bandpass sampling.	10.1364/oe.23.023177
+257622	Application of Coupled Optoelectronic Oscillator on Optical Sampling	10.1016/j.proeng.2015.09.240
+257644	A Linearized Analog Photonic Link Based on a Single z-Cut LiNbO3 Dual-Output Mach-Zehnder Modulator	10.1109/jphot.2017.2695000
+257667	RF output-power enhancement by optical-pulse compression in photonic-based RF generation	10.23919/ursirsb.2017.8113429
+257670	Sagnac Interferometer-Assisted Microwave Photonic Link With Improved Dynamic Range	10.1109/jphot.2017.2676985
+257734	High-gain phase modulated analog photonic link using high-power balanced photodiodes	10.1364/ofc.2017.th1a.5
+257758	Mitigating the Effects of Non-Linear Distortion Using Polarizers in Microwave Photonic Link	10.1515/joc-2019-0244
+257823	A Microwave Photonics Fiber Loop Ring-Down System	10.1109/jsen.2017.2745199
+257835	Adaptive High Linearity Intensity Modulator for Advanced Microwave Photonic Links	10.5772/intechopen.69262
+257876	FBG Demodulation With Enhanced Performance Based on Optical Fiber Relative Delay Measurement	10.1109/lpt.2020.2995363
+258000	A general analytical method for suppressing the third-order intermodulation in microwave photonic link based on dual-par	10.1016/j.optcom.2019.124818
+258480	Linearized wideband and multi-carrier link based on TL-ANN	10.3788/col202119.113901
+258513	Frequency Response Tailoring of a Phase Modulated Link With Stimulated Brillouin Scattering	10.1109/lpt.2022.3199586
+258570	Microwave-photonics iterative nonlinear gain model for optoelectronic oscillators.	10.1364/oe.456088
+258615	Optical wavelength meter with machine learning enhanced precision	10.1364/prj.473686
+258743	Microwave Photonic PS-Pulse and 140 GHz RF Comb Generator	10.1109/jlt.2023.3251112
+258893	Ultra-Low Phase Noise Measurement of Microwave Sources Using Carrier Suppression Enabled by a Photonic Delay Line	10.1109/jlt.2021.3110800
+259099	Acousto-optic reconfigurable filter based on vector mode fusion in dispersion-compensating fiber.	10.1364/oe.495123
+259160	Exploring machine learning to hardware implementations for large data rate x-ray instrumentation	10.1088/2632-2153/ad0d12
+259245	FIONA: Photonic-Electronic CoSimulation Framework and Transferable Prototyping for Photonic Accelerator	10.1109/iccad57390.2023.10323920
+259260	A Data Processing and Distribution System Based on Apache Nifi	10.3390/photonics10020210
+259472	Optoelectronic Oscillators: Progress from Classical Designs to Integrated Systems	10.3390/photonics12020120
+259478	Photonic Chip Based on Ultrafast Laser-Induced Reversible Phase Change for Convolutional Neural Network	10.1007/s40820-025-01693-5
+259484	High-Fidelity WDM-Compatible Photonic Processor for Matrix-Matrix Multiplication	10.1364/cleo_at.2024.jth2a.87
+259580	Analog feedforward equalizer optimization in the context of 50G-PON	10.1364/jocn.551393
+259792	Experimental Investigation of a Recurrent Optical Spectrum Slicing Receiver for Intensity Modulation/Direct Detection Sy	10.1109/jlt.2024.3430489
+262863	Optoelectronic thyristor-based photonic smart comparator for analog-to-digital conversion	10.1109/68.789722
+262902	Ultrahigh-stability photonic sampling streams from an actively-modelocked semiconductor diode ring laser	10.1109/cleo.2001.947516
+263190	Optically-Amplified Short-Length Analog Photonic Links	10.1109/mwp.2006.346525
+263215	DSP-Based Highly Linear Microwave Photonic Link	10.1109/mwsym.2007.380540
+263623	Low-noise-figure photonic links without pre-amplification	10.1109/sarnof.2009.4850375
+264489	Linearization of two cascaded intensity-modulator-based analog photonic link	10.1117/1.oe.57.8.080501
+264539	Single-shot photonic time-stretch digitizer using a dissipative soliton-based passively mode-locked fiber laser	10.1364/oe.26.006519
+275075	Dynamic-Range Enhancement in Microwave Photonic Link Based on Single-Sideband Phase Modulation	10.1364/acpc.2016.af2a.16
+275140	Optoelectronic nonlinear Softmax operator based on diffractive neural networks.	10.1364/oe.527843
+275344	Linear phase-and-frequency-modulated photonic links using optical discriminators.	10.1364/oe.20.026292
+275412	Photonics-Based Short-Time Fourier Transform Without High-Frequency Electronic Devices and Equipment	10.1109/lpt.2022.3225547
+275451	Frequency response measurement of high-speed electro-optic phase modulators via a single scan based on low-speed photoni	10.1364/oe.27.032370
+275453	Microwave Phase Noise Analyzer Based on Photonic Delay-Matched Frequency Translation	10.1109/tmtt.2024.3366591
+275468	Comparing Performance of Deep Convolution Networks in Reconstructing Soliton Molecules Dynamics from Real-Time Spectral 	10.3390/photonics8020051
+276409	Photonic microwave channelizer with improved channel characteristics based on spectrum-controlled stimulated Brillouin s	10.1364/nfoec.2013.jth2a.60
+276435	Photonic Delay-line Phase Noise Measurement System	10.21236/ada553302
+276538	Impact of pointing errors on performance of an intersatellite microwave photonics link with an optical preamplifier unde	10.1364/ao.52.001771
+276613	Linearity improvement based on digital signal processing in intensity-modulated analog optical links incorporating photo	10.1364/nfoec.2012.jw2a.88
+276751	Influence of optical amplifier on inter-satellite microwave photonics links employing a low-biased Mach-Zehnder modulato	10.1049/iet-opt.2013.0008
+276840	Procedure for aligning polarization modulator link for amplitude modulation applications.	10.1364/oe.22.024859
+276877	HNLF-Based Photonic Pattern Recognition Using Remote Transmitter	10.1109/lpt.2013.2296506
+276931	Implementation of the photonic time-stretch concept using an incoherent pulsed light source.	10.1364/ao.54.002757
+276964	High-throughput biological cell classification featuring real-time optical data compression	10.1109/ciss.2015.7086896
+277056	Silicon microring weight banks for multivariate RF photonics	10.1109/ipcon.2016.7830958
+277126	Data regeneration for an all-photonic digital radio over fibre	10.1049/iet-opt.2013.0147
+277177	Wideband frequency tunable optoelectronic oscillator based on a dispersion compensated microwave photonic filter	10.1007/s11082-017-1252-8
+277617	High performance photonic microwave filters based on a 50GHz optical soliton crystal Kerr micro-comb	10.1109/jlt.2019.2892158
+277816	Microwave Frequency Measurement Using Brillouin Phase-Gain Ratio With Improved Measurement Accuracy	10.1109/lmwc.2021.3110247
+277823	Sub-terahertz photonic frequency divider with a large division ratio based on phase locking.	10.1364/ol.431630
+277908	Reconfigurable Optical Frequency Comb and Nyquist Pulses Generation With Tunable Sensitivities	10.1109/access.2020.3014421
+278122	Microwave Photonic Sensing for High Performance Displacement Measurement Based on Period-One Dynamics in a Laser	10.1109/jlt.2022.3176318
+278161	Suppression of third-order intermodulation distortion in analog photonic link based on an integrated polarization divisi	10.1016/j.optcom.2020.126253
+278163	Wideband Microwave Phase Noise Analyzer Based on All-Optical Microwave Signal Processing	10.1109/jphot.2022.3184596
+278177	Stochastic Analysis of Miniature Optoelectronic Oscillators Based on Whispering-Gallery Mode Electrooptical Modulators	10.1109/jphot.2021.3070846
+278278	High-Efficiency Mitigation of Nonlinear Distortion in Microwave Photonics Link Assisted by Artificial Neural Network	10.1155/2022/6327479
+278375	Self-reference frequency response characterization of photodiode chips based on photonic sampling and microwave de-embed	10.1364/oe.448191
+278393	Noise Analysis for Coherent Phase-Modulated RF Fiber-Optic Link	10.1109/jlt.2021.3058335
+278462	Broadband Transient Waveform Digitizer Based on Photonic Time Stretch	10.1109/jlt.2021.3061511
+278583	Weighted Decision Enabled Phase Retrieval Receiver With Adaptive Intensity Transformation	10.1109/jlt.2023.3280517
+278703	High-gain narrowband radio frequency signal amplifier based on a dual-loop optoelectronic oscillator.	10.1364/oe.454634
+278717	Reconfigurable matrix multiplier with on-site reinforcement learning.	10.1364/ol.472729
+279285	Identifying Ordinal Similarities at Different Temporal Scales	10.3390/e26121016
+279347	Photonic neural networks with spatiotemporal chaos in multimode fibers
+279550	Nonlinear Unitary Circuits for Photonic Neural Networks	10.1021/acsphotonics.5c01820
+283583	Demonstration and Analysis of Single Sideband Photonic Time-Stretch System
+283672	Overcoming distortion limitations in hybrid radio/photonic systems for the distribution of WCDMA signals	10.1007/s00202-003-0162-x
+283690	A sparse reconfigurable adaptive filter based on a photonic switch	10.1109/acssc.2004.1399127
+283880	Performance Evaluation of Opto-electronic Oscillators Employing Photonic Crystal Fibers	10.1109/eumc.2006.281150
+284008	A photonic microwave mixer using an optically injected semiconductor laser for RoF applications	10.1109/oecc.2009.5219067
+286193	Optical frequency comb based on cascading intensity modulation for optical arbitrary waveform generation	10.1117/12.888458
+286366	18 Terabit per second photonic digital signal processor for real time video image processing	10.31219/osf.io/j3q84
+286381	Bi2O2Se-Based Bimode Noise Generator for the Application of Generative Adversarial Networks	10.1021/acsami.3c10106
+291901	Advances in Harmonic Analysis and Partial Differential Equations	10.1090/conm/748
+298463	Coherent dimension reduction with integrated photonic circuits exploiting tailored disorder	10.1364/josab.479898
+298594	Versatile Photonic Spectrograms for Ultrafast Real-Time Broadband Microwave Signal Analysis	10.1109/tmtt.2024.3493834
+298683	Integral order photonic RF and microwave signal processors based on Kerr micro-combs	10.21203/rs.3.rs-441212/v1
+299765	A novel simple RF-to-digital photonic link based on a single phase modulator	10.1109/ipoc.2011.6122862
+299784	Robust and environmental insensitive fiber optic Sagnac interferometer for microwave photonic applications.	10.1364/ao.51.002075
+299958	Microwave photonic filters based on optical frequency combs	10.1109/ipcon.2012.6358609
+299965	Highly stable optoelectronic oscillator with a 105 finesse etalon as a photonic filter	10.1109/avfop.2012.6344063
+300013	Ka-band RF photonic link with optimized performance	10.1109/mwsym.2012.6259655
+300029	Linearized Frequency Doubling for Microwave Photonics Links Using Integrated Parallel Mach-Zehnder Modulator	10.1109/jphot.2013.2271636
+300067	Programmable microwave photonic phase filters with large time-bandwidth product based on ultra-broadband optical frequen	10.1109/mwp.2012.6474059
+300101	Fiber Bragg Gratings for Microwave Photonics Applications	10.1201/b13886-4
+300617	Linearization of microwave photonic link based on nonlinearity of distributed feedback laser	10.1117/1.oe.55.2.026115
+300898	Volterra Series Based Linearity Analysis of a Phase-Modulated Microwave Photonic Link	10.1109/jlt.2017.2782886
+301104	SFDR and gain enhancement in photonic downconversion link by linearization and full spectrum utilization.	10.1364/ao.58.000579
+301184	Microwave Photonic Link With Flexible Even-Order and Third-Order Distortion Suppression	10.1109/jqe.2019.2903490
+301190	Method for the generation of microwave frequency combs based on a Vernier optoelectronic feedback loop.	10.1364/oe.408601
+301246	All-optical gain optoelectronic oscillator based on a dual-frequency integrated semiconductor laser: potential to break 	10.1364/oe.415429
+301247	Frequency domain signal and noise analysis of optoelectronic oscillators under the effects of modulator frequency chirpi	10.1364/josab.36.002678
+301401	Increased Performance of Single-Channel Analog Photonic Links Enabled by Optical Wavelength-Division Multiplexing	10.1109/tmtt.2018.2889035
+301652	Analysis of the Hardware Imprecisions for Scalable and Compact Photonic Tensorized Neural Networks	10.1109/ecoc52684.2021.9605948
+301808	Elimination of odd and even intermodulation distortions of analog microwave photonics link based on GaAs MZMs.	10.1364/oe.394461
+301874	Optical Phase/Frequency Demodulation Using Polarization-Maintaining Fiber Bragg Gratings	10.1109/jlt.2022.3202788
+301930	Effects of the Nonlinearity Caused by the ‘MZM-WDM’ Structure in Time-Wavelength Interleaved Photonic Analog-to-Digital 	10.1109/jlt.2021.3115940
+302032	Towards a Robust Multiply-Accumulate Cell in Photonics using Phase-Change Materials	10.23919/date56975.2023.10137313
+302267	Scalable and self-correcting photonic computation using balanced photonic binary tree cascades	10.48550/arxiv.2210.16935
+302273	Photonic Millimeter Wave Generation and Stabilization in Optically Injected Discrete-Mode Semiconductor Lasers Subject t	10.1109/jlt.2023.3268748
+302389	Mastering Silicon Photonics Device Design for Scalable and Robust Optical Neural Networks	10.1364/iprsn.2024.iw2b.1
+302599	Filterless Reception of Terabit, Faster Than Nyquist Superchannels With 4 GHz Electronics	10.1109/jlt.2024.3387020
+302896	A Tunable Optoelectronic Oscillator with Phase-to-Amplitude Modulation Transformation via an Acetylene Reference Cell	10.3390/photonics10020196
+302903	Automatic Power Control for a Frequency Tunable Optoelectronic Oscillator	10.1109/tcsii.2022.3225845
+303080	Discovery of dissipative microwave photonic soliton molecules in dual-bandpass optoelectronic oscillator	10.1063/5.0205357
+303440	Improving Scalability of Mach-Zehnder Interferometer Based Photonic Computers via Algorithm-Hardware Codesign	10.1109/jlt.2024.3439336
+303687	Inverse-designed nanophotonic neural network accelerators for ultra-compact optical computing	10.1038/s41467-026-68648-1
+303705	Frequency-Stabilized Optoelectronic Oscillator With Simultaneous Wideband Tunability	10.1109/tmtt.2024.3502627
+304022	Harmonically Mode-Locked Optoelectronic Oscillator Incorporating a Microwave Photonic Filter for Supermode Noise Suppres	10.1109/jlt.2025.3526793
+308250	Characteristics and performance of a novel photonic oscillator	10.1109/freq.1995.483897
+308489	Non-linear Signal Retrieval in Wide-Band Photonic Time-Stretch Systems Using the Gerchberg-Saxton Algorithm	10.1109/mwp.2006.346566
+309021	PHASE AND FREQUENCY NOISE METROLOGY	10.1142/9789812838223_0012
+309203	Enhanced Dynamic Range in a Directly Modulated Analog Photonic Link	10.1109/lpt.2009.2033811
+310011	Data repository of "Arbitrary control over multimode wave propagation for machine learning"	10.48550/arxiv.2402.17750
+311223	Machine learning-assisted design and control for period-one microwave photonic sensing signal	10.1016/j.optlastec.2024.111449
+311377	Real-Time Optical Spectrum Fourier Transform With Time-Bandwidth Product Compression	10.1109/jphot.2017.2780180
+320825	Low-Coherence Interferometry Using Microwave Photonics for Multilayered Samples	10.1109/jlt.2018.2827098
+320876	Programmable Photonic Architecture Solving Systems of Ordinary Differential Equations	10.1109/psc57974.2023.10297288
+321201	A review of photonic microwave generation	10.1109/ogc.2016.7590480
+321460	Mode Competition Dynamics in an Optoelectronic Oscillator: A Study Using an Extended Microwave-Photonic Iterative Nonlin	10.1109/jlt.2025.3546737
+321683	An Optoelectronic Oscillator Based on Carrier-Suppression-Effect-Free Single Bandpass Microwave Photonic Filter	10.1109/jphot.2013.2283244
+322164	Int5Gent: An integrated end-to-end system platform for verticals and data plane solutions beyond 5G	10.1109/eucnc/6gsummit51104.2021.9482436
+322461	Robust photonic radio frequency multiplication technique by utilizing Fabry-Pérot laser diode injection locking	10.1117/1.3600598
+322776	RF-IF downconversion and linearization of an analog photonic link based on digital signal post-compensation	10.1364/acpc.2012.as1g.5
+322823	Nonlinear mixing based photonic correlator	10.1109/mwp.2012.6474045
+322917	Instantaneous microwave frequency measurement using a microfiber ring resonator (MRR) based photonic differentiator	10.1109/mwp.2011.6088711
+323146	Downconversion and linearization of X- and K-band analog photonic links using digital post-compensation	10.1364/nfoec.2013.jw2a.59
+323150	Intermodulation distortion analysis of an analog photonic link employing parametric phase sensitive amplification	10.1109/ecoc.2014.6963992
+323174	Photonic generation of frequency-tunable microwave signal based on an optoelectronic oscillator	10.1109/mwsym.2013.6697567
+323190	Integrated photonic threshold comparator based on square-wave synthesis.	10.1364/oe.21.014251
+323520	Optical Phase Sensitive Amplification for Microwave Photonics Applications: intermodulation distortion analysis	10.1364/photonics.2014.s4a.3
+323653	A time-domain compensation model with high IMD3 suppression for microwave photonic links	10.1109/iceict.2016.7879751
+323664	All-optical virtual private network based on microwave photonic bandpass filter in OFDM-PON system	10.1109/icton.2016.7550417
+323729	Linear demodulation of intensity-modulated analog photonic link based on polarization modulator	10.1109/mwp.2014.6994543
+323811	Experimental demonstration of impact of optical nonlinearity on photonic time stretched analog-to-digital converter base	10.1016/j.ijleo.2015.09.160
+323850	A broadband and high linearity directly-modulated analog photonic link based on push-pull structure and digital signal p	10.1364/ofc.2016.th2a.22
+323861	Modified Sagnac Loop Coherent Phase Modulated RF Photonic Link With an ACP-OPLL	10.1109/lpt.2017.2693686
+323884	High-sensitivity phase noise measurement of RF sources by photonic-delay line and digital phase demodulation	10.1109/icocn.2017.8121559
+323936	Output power enhancement by optical pulse compression in photonic-based RF generation	10.1109/ursiap-rasc.2016.7601173
+324099	Adaptive non-uniform photonic time stretch for blind RF signal detection with compressed time-bandwidth product	10.1016/j.optcom.2017.03.052
+324123	Demonstration of a Photonic Digital-to-Analog Converter based PAM-4 Transmitter	10.1109/ogc50007.2020.9260435
+324306	LTE Signal Transmission Over a Linearized Analog Photonic Link With High Fidelity	10.1109/jphot.2019.2905100
+324381	Real-Time Analog Time-Frequency Signal Analysis	10.1109/pacrim47961.2019.8985072
+324560	Investigation of analog signal distortion introduced by a fiber phase sensitive amplifier	10.1364/josab.397469
+324597	Numerical investigation on the frequency-modulated continuous-wave generation based on an optically injected semiconduct	10.1117/12.2575238
+324607	Photonic radio frequency and microwave integration based on a multi-wavelength 49GHz Kerr microcomb source
+324699	Joint Phase Noise Compensation in Dual-Comb Assisted OFDM Receiver	10.1109/lpt.2020.3022972
+324862	Photonics-Based Dual-Functional System for Microwave Signal Generation and Phase Noise Measurement	10.1364/acpc.2021.t3e.4
+325119	Recent advances in optoelectronic oscillators and quantum microwave photonics	10.1109/mwp53341.2021.9639409
+325177	Linearity optimization of multi-octave analog photonic links based on power weighting, polarization multiplexing and bia	10.1364/oe.414424
+325202	Frequency response of a continuously tuning narrow-band optical filter based on stimulated Brillouin scattering.	10.1364/oe.434008
+325337	Integral order RF and microwave photonic based signal processors using Kerr soliton crystal micro-combs	10.31219/osf.io/bvxnu
+325450	Linearization of a Dual-Parallel Mach-Zehnder Modulator Using Optical Carrier Band Processing	10.1109/jlt.2023.3240317
+325482	Ultra simple low-power RF signal detection based on an optoelectronic feedback DFB laser.	10.1364/oe.434493
+325597	Enhanced frequency-modulated continuous-wave generation by injection-locking period-one oscillation in a semiconductor l	10.1364/oe.454944
+325756	Power Reduction in Photonic Meshes by MZI Optimization	10.1364/fio.2023.jw4a.7
+325839	A Compact Photonic-delay Line Phase Noise Measurement System Based on an Electro-absorption Modulated Laser	10.1109/piers53385.2021.9694746
+325926	Frequency Response Enhancement of Photonic Sampling Based on Cavity-Less Ultra-Short Optical Pulse Source	10.1109/jphot.2022.3162667
+325931	Phase noise of a microwave photonic channel: direct-current versus external electro-optic modulation	10.1364/josab.514025
+326070	Photonic microwave frequency divider with a tunable division ratio and harmonic suppression capability.	10.1364/oe.462236
+326194	Fully Programmable Microwave Photonic Filter Based on Manageable Two-Soliton Microcombs	10.1109/jlt.2023.3317289
+326292	Accurate, Cost-Efficient Microwave Photonic Fiber-Transfer-Delay Measurement System	10.1109/jlt.2024.3434571
+326557	Optical pulse interharmonic extraction and repetition rate division based on a microwave photonic phase detector.	10.1364/ol.486694
+326648	Optical DACs for Ultra-High-Speed Green Photonic Interconnects	10.1109/icton59386.2023.10207379
+326654	On-chip photonic convolution by phase-change in-memory computing cells with quasi-continuous tuning.	10.1364/oe.519018
+326953	Optical Tunable Frequency-Doubling OEO Using a Chirped FBG Based on Orthogonally Polarized Double Sideband Modulation	10.3390/photonics10091002
+327168	Wide-Range Operation of Microwave Photonic Sensor Using Recurrent Neural Network	10.1109/jlt.2024.3429490
+327251	Experimental Demonstration of Imperfection-Agnostic Local Learning Rules on Photonic Neural Networks with Mach-Zehnder I	10.48550/arxiv.2401.03564
+327340	Tuneable Photonic Microwave Waveforms Generation Based on a Dual-Loop Optoelectronic Oscillator	10.1109/jphot.2024.3400600
+327373	Axial clearance measurement method based on wavelength division multiplexing with all-fiber microwave photonic mixing.	10.1364/oe.516498
+327390	Reconfigurable Photonic GEMM Based on Phase-Change-Materials and Stochastic Computing	10.1109/jlt.2024.3421621
+327583	Integrated plasmonic digital to analog converter based on broadband low-loss hybrid plasmonic switches having transparen	10.1364/oe.532025
+327789	Continuously and Precisely Tunable Microwave Frequency Comb Generation Based on Actively Mode-Locked OEO	10.1109/jlt.2024.3422075
+333912	The role of photonic and electronic gain in the design of analog optical links	10.1109/avfop.2005.1514163
+334163	Ultra-wideband signal detection using photonic signal preprocessing	10.1109/leosst.2005.1528041
+334280	Suppression of Intermodulation Distortion in Phase-Modulated Analog Photonic Links	10.1109/mwp.2006.346518
+334656	Multi-Wavelength Variable Drive-Voltage Modulator for use in High Dynamic Range Photonic Links	10.1109/apmc.2007.4555082
+334698	Suppressed carrier techniques for multi-octave high dynamic range microwave photonic links	10.1117/12.839697
+334929	Tunable photonic microwave generation using optically injected semiconductor laser	10.7498/aps.58.7241
+335051	Algorithms for a Sparse Reconfigurable Adaptive Filter and a Photonic Switch Architecture	10.1109/tcsi.2007.910647
+335209	Femto-second real-time single-shot digitizer	10.1063/1.2799741
+335660	Pulsed Sagnac Loop Phase-Modulated Microwave Photonic Link	10.1109/lpt.2018.2791198
+336120	PIC-based opto-electronic oscillator for communication and sensing applications	10.1364/jot.90.000719
+336446	Distortion in Fiber Optic Links	10.1002/9781119029816.ch4
+336471	Fibre axial strain sensor based on a microwave photonic filter with dual-passband	10.1080/09500340.2018.1458914
+337492	High-Accuracy Methods for Cyclic-Like Aclock Digitization of Subnanosecond Signals	10.1134/s1064226919020104
+337514	A Theoretical Model of Dual Tunable Optoelectronic Oscillator	10.1088/1742-6596/1038/1/012106
+337920	Signal-to-noise ratio and capture effect of microwave photonic links operating under small- and large-signal modulations	10.1016/j.optcom.2018.03.044
+338066	Digital Signal Processing for Multi-gigabit Real-time OFDM	10.1364/sppcom.2011.spmb2
+338492	High-speed secure optical hashing for transformational computing (Conference Presentation)	10.1117/12.2633919
+338540	Evolution of Optical Sampling	10.5772/8643
+345525	Mitigation of FWM in the Fiber Optic DWDM System by using Different Modulation Techniques and Optical Filters	10.1109/icces48766.2020.9138080
+349786	Microwave Photonic Links: Optimizing SiP Modulator Design and Operation	10.1364/ofc.2019.tu3i.2
+349877	Use of Fiber Optic Link for Phase-Noise Measurement	10.1109/foan59927.2023.10328137
+350059	Performance Analysis of Instantaneous Frequency Measurement Using Photonics Technique for Different Types of Dispersion 	10.1109/sopo.2011.5780586
+350344	Photonics-Based Real-Time Spectral Analysis Over 40-GHz Bandwidth with Fine Frequency Resolution	10.1109/rapid54473.2023.10264773
+350368	WE1.2 - Photontorch: Simulation and Optimization of Large Photonic Circuits Using the Deep Learning Framework PyTorch	10.1109/phosst.2019.8794941
+350436	SOA-MZI photonic sampler with a post-distortion linearization technique.	10.1364/oe.427628
+350501	Michelson interferometer system with acoustic optic filter and fiber Bragg grating for reduction of four-wave mixing	10.14808/sci.plena.2019.074802
+350631	Comparison of Microcomb-Based Radio-Frequency Photonic Transversal Signal Processors Implemented with Discrete Component	10.3390/mi14091794
+350708	Universality of physical neural networks with multivariate nonlinearity	10.48550/arxiv.2509.05420
+350880	Offline measurements of photonic devices	10.1109/imoc.2017.8121156
+351026	Embedding matrices in programmable photonic networks with flexible depth and width.	10.1364/ol.553436
+352083	Photonic generation of RF multiple carriers using a mode-locked laser and a single photodiode	10.1117/12.876136
+352183	Photonic digital-to-analog conversion and digitally driven integrated optics modulator	10.1109/comcas.2011.6105814
+352562	Gaussian-shaped Optical Frequency Comb Generation For Microwave Photonic Filtering
+352688	Optical frequency comb shaping for simultaneous complex multi-tap microwave photonic filtering and downconversion sampli	10.1109/mwp.2012.6474123
+352876	Materials used for the optical section of an optoelectronic oscillator	10.1088/2043-6262/1/4/045008
+352924	Analysis for Commanding the Self-Pulsation of DFB Laser Diode With Electronic Feedback for Photonic Analog-to-Digital Co	10.1109/jphot.2010.2091267
+353033	Photonic time stretch preprocessor employing coherent detection in analog-to-digital converter	10.1016/j.ijleo.2013.01.036
+353129	Simple digital linearization for phase-modulation photonic downconvertion	10.1109/ipcon.2013.6656503
+353138	High linearity downconverting analog photonic link based on digital signal post-compensation	10.1364/ofc.2014.w2a.37
+353154	Adaptive rate and bandwidth WDM optical sampling pulse streams with LCoS-based photonic spectral processor	10.1364/ofc.2013.otu3c.2
+353258	Digital nonlinearities compensation based on forward distortion information acquisition in channelized RF photonic links	10.1109/mwp.2012.6474061
+353282	Using bidirectional modulation of 2-Ch phase modulator as basis for nonlinear distortion compensation in analog photonic	10.3788/col201311.080603
+353316	Linear, Low Noise Microwave Photonic Systems using Phase and Frequency Modulation	10.21236/ada561677
+353339	Optoelectronic oscillator using an ultra-high finesse Fabry-Perot etalon as a photonic filter for low phase noise at hig	10.1109/mwp.2013.6724018
+353428	Performance of a 40 GHz RF photonic balanced link using a polarization modulator	10.1109/avfop.2013.6661598
+353574	What Role for Photonics in Xhaul Networks of 5G systems	10.1364/acpc.2015.as3g.2
+353584	Linearized Phase-Modulated Analog Photonic Link with Large Spurious-Free Dynamic Range	10.1364/acpc.2016.af3h.7
+353637	Nonlinear equalization of microwave photonic links	10.1109/mwp.2016.7791332
+353639	Third-order distortion elimination in phase-encoded analog-photonic links using a four-wave mixing comb source	10.1364/cleo_at.2014.jtu4a.81
+353645	Fiber optic loop based integrated RF-photonic system for analog signal processing	10.1109/avfop.2016.7789919
+353697	Advanced fiber Bragg gratings for microwave photonics applications	10.1109/icocn.2015.7203606
+353722	Linearized phase-modulated analog photonic link based on optical carrier band processing	10.1109/wocc.2016.7506600
+353790	Elimination of cross-modulation distortion in a radio frequency-amplified intensity-modulation direct-detection analog p	10.1117/1.oe.55.3.031103
+353971	Photonic aided bandpass sampling in coherent phase modulated radio-over-fiber links	10.1016/j.optcom.2016.02.015
+354089	Widely Tunable Dual Loop Optoelectronic Oscillator based on a Single-Bandpass Microwave Photonic Filter and a Recirculat	10.1364/acpc.2014.af3a.5
+354255	Simultaneous Improvements of Gain and Linearity in Dispersion-Tolerant Phase-Modulated Analog Photonic Link	10.1109/jphot.2017.2651579
+354263	Applications of optoelectronic oscillators for high speed clock recovery and RF signal discrimination	10.1109/ipcon.2014.6995422
+354266	Tunable optoelectronic oscillator incorporating an all-optical microwave photonic filter	10.1117/1.oe.54.1.015106
+354374	Two-tone optical heterodyning method for the self-calibrated measurement of half-wave voltage of electrooptic phase modu	10.7498/aps.64.124211
+354479	GHz-speed Tracking of the Frequency Spectrum of Complex Continuous Waveforms through Photonic Analog Processing	10.1364/sppcom.2019.spm3e.1
+354530	Photonic downconversion link with linearization and full spectrum utilization	10.1109/mwp.2017.8168665
+354544	Dynamic Range Improvement of Microwave Photonic Link Based on Destructive Combination of Nonlinear Distortions	10.1109/mwp.2019.8892019
+354629	Single-Loop Opto-electronic Oscillator at 10.4 GHz with a cascaded Microstrip Bandpass Filter Configuration	10.1109/foan.2019.8933678
+354646	Integrated Kerr comb-based reconfigurable transversal differentiator for microwave photonic signal processing	10.1117/12.2282642
+355012	The Effects of Digital Predistortion in a CO-OFDM System-A Stochastic Approach	10.1109/lpt.2020.2994892
+355048	Modeling of Microwave-Photonic System for Assessing the Tangential Component of Tire Deformation	10.1109/weconf48837.2020.9131541
+355063	High resolution relatively short fiber length measurement system based on microwave photonic link	10.1016/j.yofte.2020.102377
+355108	Linear analog photonic link enabled RoF-5G front haul transmission system	10.1016/j.ijleo.2019.02.056
+355152	Low Phase Noise and Highly Stable Optoelectronic Oscillator by Using Frequency-Multiplying Phase Locked Loop	10.1109/ifcs-isaf41089.2020.9234890
+355154	Photonic RF channelizer based on 49GHz soliton crystal microcombs	10.36227/techrxiv.11965518.v1
+355202	Photonic Microwave Generation Based on an OISL by Subharmonic Modulation From an OEO	10.1109/lpt.2019.2949278
+355228	Tunable Photonic Microwave Up-Converter Using Opto-Electronic Oscillator Based on Monolithic Integrated Three-Section La	10.1109/jphot.2020.3030625
+355440	Optical PRBS Generation with Threefold Bandwidth of the Employed Electronics and Photonics	10.1364/sppcom.2021.sptu4d.6
+355583	Photonic Real-time Fourier Transform Based on Frequency Stretching of RF Signals	10.1109/mwp53341.2021.9639387
+355591	Phase-noise suppression for the optical-heterodyne-generated microwave based on the amplitude-to-phase conversion	10.35848/1882-0786/ac09be
+355612	A photonic microwave and RF integrator based on a transversal filter	10.36227/techrxiv.11888217
+355705	Linearized microwave photonic link based on dual-driven Mach-Zehnder modulator	10.1117/1.oe.59.1.016117
+355711	Multi-octave linearized RF/photonic link based on orthogonal modulation and optimized demodulation.	10.1364/ol.444243
+355905	Instantaneous photonic frequency measurement based on compressive sensing	10.1016/j.optcom.2022.129189
+355962	FFT-based Convolution Neural Network on Silicon Photonics Platform	10.1109/ipc53466.2022.9975735
+355983	Study of Efficient Photonic Chromatic Dispersion Equalization Using MZI-Based Coherent Optical Matrix Multiplication
+356051	Impacts of Modulation Instability in a Fiber Recirculation Loop Used for Photonics-Assisted Microwave Pulse Replication	10.1109/acp55869.2022.10088738
+356288	Breaking the accuracy and resolution limitation of filter- and frequency-to-time mapping-based time and frequency acquis	10.1109/tmtt.2023.3241688
+356303	RF Multiplier Based on Harmonic-Locked SMFP-LD and OEO Structure	10.1109/access.2021.3138433
+356327	Improving SNR of SM-OFI Signal Using RLS Adaptive Filter Algorithm	10.1109/wispnet51692.2021.9419433
+356346	Photonic dot-product engine for optical signal and information processing	10.1088/2515-7647/ac5f17
+356400	Photonic RF Synthesizer Based on a Phase-Locked Optoelectronic Oscillator Using Anti-Stokes Loss Spectrum of Stimulated 	10.1109/jphot.2022.3174921
+356532	Direct Intensity Detection of Complex Communication Data Signals Using a Real-time Photonics Spectrogram	10.23919/ofc49934.2023.10117033
+356548	Timing jitter suppression below 100 fs in photonic frequency band migration from MHz to GHz for Millimeter-wave Band Arb	10.23919/oecc/psc53152.2022.9850073
+356553	Machine Learning Assisted Accurate Estimation of QoT Impairments of Photonics Switching System on 400ZR	10.1364/acpc.2021.t2b.2
+356640	Applications of digital micromirror devices in photonic neural networks	10.1117/12.2649385
+356667	A dual parallel Mach-Zehnder modulator linearization scheme based on 90° phase shifters	10.1515/freq-2021-0126
+356792	Microwave Photonic Interferometric System for Monitoring Delay and Temperature of Optical Cables deployed in Radio Teles	10.1109/mwp58203.2023.10416618
+356810	Wideband tunable optoelectronic oscillator based on stimulated Brillouin scattering and a Mach-Zehnder interferometer.	10.1364/ao.426368
+356827	Optically clocked switched-emitter-follower THA in a photonic SiGe BiCMOS technology.	10.1364/oe.425710
+357018	Digital subcarrier multiplexing-enabled carrier-free phase-retrieval receiver	10.1117/1.apn.2.4.046004
+357060	Widely tunable frequency-doubling optoelectronic oscillator using a polarization modulator and a phase-shifted fiber Bra	10.1117/1.oe.61.2.026105
+357146	Photonics Enabled Real-time Spectrogram for Continuous Signal Processing	10.1364/fio.2022.jtu4a.71
+357412	Generation and Stabilization of a Terahertz Spanning Electro-Optic Modulated Oscillator Comb	10.1109/lpt.2023.3338551
+357452	Stable and Widely Tunable Optoelectronic Oscillator Using a Cascade Microwave Photonic Filter	10.1109/lpt.2022.3220633
+357507	A Survey of Machine Learning to FPGA Tool-Flows for Instrumentation	10.1109/nss/mic44845.2022.10399017
+357532	Quantifying Additive and Multiplicative Noise in Optoelectronic Oscillators: An Experimental and Theoretical Analysis	10.1109/jlt.2024.3388909
+357556	A photonic chip-based machine learning approach for the prediction of molecular properties	10.48550/arxiv.2203.02285
+357671	Tunable X-band opto-electronic synthesizer with ultralow phase noise
+358097	Single-mode Optoelectronic Oscillator Based on ASE Source and Cascaded Zero-dispersion Recirculating Loops	10.1109/mwp65272.2025.11371789
+358206	An optical scheme of on-chip matrixing by phase-change based tunable weighting of photonic tensor unit	10.1088/1361-6463/aceb73
+358332	Foundry fabricated compact slow-light Mach-Zehnder modulator and photodetector for on-chip analog photonic computing.	10.1364/oe.540194
+358443	All-Optical Single-Longitudinal-Mode Forward Brillouin Microwave Oscillator with an Unbalanced Fiber Mach-Zehnder Interf	10.3390/mi16020209
+358492	Scalable Back-Propagation-Free Training of Optical Physics-Informed Neural Networks	10.48550/arxiv.2502.12384
+358592	Vision transformer with photonic integrated circuits	10.1117/12.3037375
+358619	MIMO Signals Processing Utilizing Optical Crossbar Linear Operator	10.23919/eucap60739.2024.10501694
+358645	Convolutional Neural Network Classification of Beam Profiles from Silicon Photonics Gratings	10.1364/ao.531306
+358648	Machine learning with complex wave propagation in inverse-designed photonic device	10.1117/12.3002762
+358739	Microwave photonics frequency measurement with improved accuracy based on an artificial neural network.	10.1364/ao.519402
+358747	Tunable Single and Dual-Frequency Optoelectronic Oscillator Incorporating a Single Cavity	10.1109/mwp62612.2024.10736306
+358909	Physics-informed machine learning for programmable photonic circuits	10.1117/12.3017656
+358952	High-Resolution Optical Convolutional Neural Networks Using Phase-Change Material-Based Microring Hybrid Waveguides	10.1002/adpr.202400108
+358994	Microwave Photonic Filter for Fiber Optic Sensing Applications: A Review	10.1109/sr.2025.3611416
+359087	Inverse-Designed Photonic Computing Core for Parallel Matrix-Vector Multiplication	10.1109/jlt.2024.3467128
+359475	Absolute Optical Encoder Chip With Self-Reference Compensation	10.1109/jsen.2024.3520623
+359796	Forthcoming optical x-haul infrastructure supporting 6G mobile network requirements	10.1364/jocn.571798
+367373	Wide-band analog-digital photonic link with third-order linearization	10.1109/mwsym.2000.863277
+367548	Brillouin amplification-a powerful new scheme for microwave photonic communications	10.1109/leos.1997.645158
+367903	Group delay measurement of WDM components using photonic microwave technique	10.1002/mop.10602
+368274	38 GHz microwave photonic generation utilizing four-wave mixing and fiber Bragg gratings	10.1109/mwp.2004.1396877
+368380	Noise Conversion in Photonic-Microwave Filters	10.1109/mwp.2007.4378177
+368733	Optimally biased coherent I/Q analog photonic link	10.1109/cleo.2008.4551270
+370558	Optical Signal Measurement Using Electro-Absorption Sampling	10.1364/ueo.1997.ue4
+372077	Photontorch: Simulation and Optimization of Large Photonic Circuits Using the Deep Learning Framework PyTorch	10.1109/phosst.2019.8794941
+372935	Applications of Stimulated Brillouin Scattering in Microwave Photonic Links	10.1109/rapid.2018.8508912
+373535	Integrated coupled optoelectronic oscillator for ultra-low-noise and ultra-wideband tunable microwave generation	10.1364/prj.563250
+373946	Cross-correlation technology for decreasing the noise figure of microwave photonic link	10.1016/j.ijleo.2018.05.054
+374321	Software stack for an analog mesh computer	10.1145/3387902.3394030
+375408	Harnessing Optoelectronic Noises in a Hybrid Photonic Generative Adversarial Network (GAN)	10.21203/rs.3.rs-795091/v1
+376834	Single step measurement of optical transmitters Henry factor using sinusoidal optical phase modulations.	10.1364/oe.19.021396
+390668	Novel ML-Assisted Optical Equalization Photonic Integrated Circuit for High-Speed IM/DD Systems	10.1364/ofc.2025.w4h.6
+390855	Photonics-Based Real-Time 2D (Time-Frequency) Broadband Signal Analysis and Processing	10.1109/mwp.2019.8892100
+390920	STFT Based on Stabilized Period-One Nonlinear Laser Dynamics and Stimulated Brillouin Scattering	10.1109/lpt.2024.3486625
+390944	A multi-passband microwave photonic filter for sensing applications	10.1088/1755-1315/252/2/022007
+391017	Optical Arbitrary Vector-Matrix Multiplication in a Single Time-Varying Ring	10.1002/lpor.71242
+391168	Application study of ultra high frequency modulation of laser radiation for fiber-optic gyroscope noise reduction	10.1088/1742-6596/1697/1/012171
+391317	Continuous tuning&thermally induced frequency drift stabilisation of time delay oscillators such as the optoelectronic o
+391568	Compact photonic transient digitizer operating with one-twelfth of required electronic bandwidth	10.1364/fio.2022.jw4a.72
+391765	Miniaturized optoelectronic oscillator in microwave photonics	10.1117/12.2617987
+392353	A Hybrid Time-Amplitude Analog MAC Circuit with Silicon Nitride Electro-Photonics	10.1364/cleo_at.2024.jth2a.111
+392433	Estimation of Single-Mode Fiber Dispersion Based on Measurement of Phase-Shift Microwave Signal Using a Vector Network A	10.1109/eexpolytech56308.2022.9950799
+394075	All photonic analogue to digital and digital to analogue conversion techniques for digital radio over fibre system appli
+394414	A modified system-based adaptive algorithm for a sparse reconfigurable photonic filter	10.1109/acssc.2011.6190008
+394928	Influence of photodiode nonlinearity on the performance of a basic microwave photonic link
+395047	Photonic time-stretch: From world's fastest digitizer to the world's fastest camera	10.1109/mwp.2010.5664147
+395210	Novel photonic approach to microwave frequency measurement using tunable group delay line (Chinese Title: 一种基于光子学技术的微波频率	10.3788/col201109.081301
+395515	Nonlinear intermodulation distortion suppression in digital photonic link using polarization modulator	10.1109/mwp.2011.6088720
+395903	Modelling and optimization of optically preamplified inter-satellite microwave photonics links	10.1360/112012-267
+395934	The use of photonic techniques in tunable microwave oscillators	10.1117/12.2031265
+395972	Photonic filtering for high-frequency optoelectronic oscillator operation	10.1364/cleo_si.2013.ctu3g.7
+396047	Modulation diversity transmitter for broadband chromatic dispersion compensation and spur-free dynamic range improvement	10.1364/cleo_at.2013.jtu4a.97
+396111	An optically tunable optoelectronic oscillator incorparating a bandpass microwave photonic filter	10.1109/icocn.2013.6617225
+396128	Linearization of intensity-modulated analog photonic link based on optical carrier processing	10.1109/mwp.2013.6724072
+396324	Mitigation of cross-modulation distortion in wideband analog photonic link based on digital post-processing	10.1109/mwp.2014.6994594
+396741	Wide-band RF photonic link based on analog linearization	10.1364/acpc.2015.asu1j.4
+396833	Suppressed XMD in multi-carrier, RF-amplified RF photonic link by cascaded MZMs	10.1364/cleo_at.2015.jth2a.42
+396835	Photonic Processing of Microwave Signals for Simultaneous Dispersion Compensation, Linearization and System-Gain Improve	10.1364/sppcom.2016.spm3e.2
+396868	Optoelectronic oscillator based on class AB photonic link	10.1109/icton.2016.7550276
+397003	Simultaneous down-converting and linearizing wideband, multi-carrier analog photonic link based on digital post-processi	10.1109/mwp.2015.7356680
+397019	Optical radio-photonic channel for transmission of a coherent narrowband analog signal	10.1134/s0030400x15100276
+397482	Analog gearbox: A photonic hardware accelerator	10.1109/avfop.2016.7789911
+397528	Impact of optical amplification and pulse interleaving in low phase noise photonic microwave generation	10.1364/cleo_si.2014.sth3o.2
+397607	Photonic millimeter-wave frequency multiplication with tunable multiplication factor utilizing period-one dynamics of se	10.1109/mwp.2014.6994538
+397642	High frequency microwave phase noise measurement by photonic microwave down-conversion based on an optoelectronic oscill	10.1109/icocn.2016.7875618
+397676	Photonic system for spectrum analysis of SHF-band signals based on stimulated Mandelstam-Brillouin scattering	10.1117/12.2270840
+397677	Mode locked laser diode modelling for designing a Photonic Analogue-to-Digital converter	10.1109/rtuwo.2015.7365716
+397716	Photonic high speed ultra-wideband microwave spectral scanning	10.1109/mwp.2017.8168730
+397775	A novel phase noise measurement of phase modulation microwave photonic links	10.1080/09500340.2015.1137984
+397846	Optimized Single-Shot Photonic Time-Stretch Digitizer Using Complementary Parallel Single-Sideband Modulation Architectu	10.1109/jphot.2017.2694442
+397888	Dual-passband microwave photonic filter for fiber axial strain measurement	10.1109/icocn.2017.8121299
+398103	Deep Learning Approaches for Photonic-Assisted Modulation Format Recognition
+398431	Stimulated Brillouin scattering based microwave photonic signal processors	10.1109/icton.2017.8024903
+399049	Integrated all optical sampling of microwave signals in silicon photonics	10.1109/mwp.2019.8892128
+399090	Dynamic range improvement for a microwave photonic link using a phase modulator	10.1117/12.2518324
+399121	Frequency-dependent noise figure analysis of continuous photonic time-stretch system.	10.1364/ao.56.008246
+399143	Signal Frequency Chirp of Photonic Time-Stretch System Due to Nonlinear Dispersion	10.1109/lpt.2019.2897723
+399170	Real-time Simulation of Microwave-photonic System for Estimating the Tangential Deformation of Tire	10.1109/synchroinfo49631.2020.9166028
+399272	Improved RF Interference Suppression Method	10.1109/jlt.2020.2991633
+399352	IEEE Trans on Circuits and Systems Photonic Integrator with Microcombs	10.31219/osf.io/twdup
+399372	A manufacture-friendly design framework for optical neural networks	10.1117/12.2580470
+399623	Optical Adaptive LMS Equalizer with an Opto-electronic Feedback Loop	10.1364/cleo_si.2022.sm3j.3
+399633	Theoretical Analysis on OPLL-based Phase Modulated RF Photonic Links	10.1364/acpc.2020.m4a.344
+399651	Artificial Neural Network Assisted Mitigation of Cross-modulation Distortion in Microwave Photonics Link	10.1007/978-3-030-90196-7_42
+399910	All-optical microwave oscillator based on feedback modulation within distributed feedback laser diode	10.1117/1.oe.60.1.010501
+399935	RF Interferometry Measurement of Beat Length in Polarization-Maintaining Fiber	10.1109/jphot.2020.2969692
+399977	Highly sensitive optical length measurement by using a microwave photonic filter with multi-passband	10.1080/09500340.2019.1631404
+400034	Tunable Broadband Optoelectronic Oscillator Based on Integrated Mutually Coupled Distributed Feedback Lasers	10.1109/lpt.2021.3090680
+400233	Photonics-Supported 5G Test Facilities for Low Latency Applications	10.1109/icton.2019.8840155
+400357	Optical Linear Operator with Optimal Fidelity	10.1109/ipc53466.2022.9975645
+400368	One-Time Training That Transfers to Arbitrary Highly Faulty Optical Neural Networks	10.1364/fio.2022.fth1b.3
+400382	Scalable fast-Fourier-transform-based (FFT-based) integrated optical neural network for compact and energy-efficient dee	10.1117/12.2578009
+400486	Integral Order Photonic RF Signal Processors Based on Kerr Micro-combs	10.20944/preprints202104.0493.v1
+400552	Use of the Stimulated Brillouin Scattering Effect in Optical Fibers to Generate Microwave Signals	10.1109/lamc50424.2021.9655378
+400566	Based on Brillouin Scattering Photoelectric Research of Oscillator	10.1109/icait52638.2021.9702047
+400641	Digital Linearization for WDM-RoF System	10.1109/vtc2021-spring51267.2021.9448651
+400737	Holographic photonic neuron	10.1088/2634-4386/ac3ba5
+400761	RF and microwave photonic signal generation and processing based on Kerr micro-combs	10.1117/12.2607905
+400781	Brillouin Effect Impact in RoF Systems with Photonic-Assisted RF Amplification	10.14209/jcis.2020.17
+400859	Real-Time Video Image Processing based on Kerr Soliton Krystal Microcombs	10.20944/preprints202104.0318.v1
+401199	Calculating with Phase Opens up the High-Precision and High-Reconfigurability Integrated Photonic Computing	10.23919/ofc49934.2023.10116934
+401297	Photonics-Based Microwave Signal Replication with Low Noise Figure Using a Hybrid Amplifier	10.1109/acp/poem59049.2023.10368802
+401299	A simple fiber length measurement method with improved accuracy using microwave photonic technology	10.1007/s11801-021-0188-1
+401309	Photonic Time Compressing Assisted Real-time Fourier Transform System	10.1109/acp/poem59049.2023.10369639
+401329	Comparison of Polarization Fading Compensation Methods for Broadband Microwave Photonic Links by Introduced Noise and Ac	10.1134/s1063784223080157
+401372	Phase noise mitigation in photonics-based radio frequency multiplication.	10.1364/ol.474582
+401466	A photonic transmission link with enhanced dynamic range by incorporating phase shifters in dual drive dual parallel Mac	10.1515/joc-2021-0080
+401516	Bandpass filter and frequency-time mapping method for pulse measurement with optical delay.	10.1364/ol.499554
+401624	An Optical Front-End for Wideband Transceivers Based on Photonic Time Compression and Stretch	10.3390/photonics9090658
+401695	Asymmetric Millimeter-Wave Spectrum in Laser Mode Partition Noise Generated by Fiber Transmission	10.1109/jlt.2020.3043339
+401746	A Continuously-Tunable Optoelectronic Oscillator With Full Locking Range Utilizing Three Frequency Tuning Mechanisms	10.1109/tcsi.2023.3312332
+401807	Fiber-based arrayed waveguide grating for spectral sensing	10.1117/12.2610329
+402083	Flexible Time-Domain De-Multiplexing of Nyquist OTDM Channels by Orthogonal Sampling in Silicon Photonics	10.1364/cleo_si.2022.sth5m.2
+402105	Wideband and High-Sensitivity Microwave Phase Noise Measurement Based on Photonic Time Delay and Frequency-Conversion De	10.1109/oecc56963.2023.10209675
+402320	Photonic generation of frequency-doubled sinc-shaped Nyquist pulse based on external modulation	10.1007/s11082-022-04175-9
+402340	Optical kernel machine with programmable nonlinearity
+402412	Bag-Of-Features-Based Knowledge Distillation For Lightweight Convolutional Neural Networks	10.1109/icip46576.2022.9897390
+402415	Femtosecond-resolution optical pulse interleaving time error detector.	10.1364/ol.504910
+402515	Stacked Reconfigurable Optical Cavities for Smart Sensing Pixels	10.1109/jstqe.2022.3195480
+402672	Driving system for Mach-Zehnder electro-optic modulators in microwave photonics.	10.1364/ao.468044
+402744	Ring Modulator Based High-Sampling Rate Integrated Photonic Sampler	10.1109/cleo/europe-eqec57999.2023.10232705
+402778	A Futuristic Optical and Wireless Convergence Network Towards 6G and Beyond	10.1109/icecet61485.2024.10698672
+402845	Microring Perceptron Sensing for Low-Power Radio-Frequency Detection with Quantum-Compatible Photonic Preprocessing
+402922	Data Acquisition and Performance Analysis of Image-Based Photonic Encoder Using Field-Programmable Gate Array (FPGA)	10.1166/jno.2023.3542
+403073	Photonic Transposed Convolution Accelerator Based on Micro-combs	10.1364/ofc.2025.th1c.3
+403095	Feedback control in RF photonic transversal filter systems based on optical microcombs	10.1109/oecc54135.2024.10975353
+403108	Universal Unitary Transformations on a Programmable Integrated Photonic Processor	10.1109/sum60964.2024.10614542
+403109	Integrated Non-sliced OAWM Engine Enabling 320 GHz Photonic-Electronic Analog-to-Digital Conversion	10.1364/ofc.2024.w3b.4
+403165	Tunable optical injection locking for wide-range microwave frequency measurement	10.1117/1.oe.64.1.014102
+403188	High-resolution polarization-dependent loss measurement using microwave photonics	10.1117/12.3036441
+403230	Cross-Spectrum Phase Noise Measurements of 10-15-Level Stability Photonic Microwave Oscillators	10.1109/ims40360.2025.11103821
+403263	Active mode-locking optoelectronic oscillator based on a high-Q microring resonator	10.1109/mwp58203.2023.10416580
+403395	Opto-Electronic Oscillator Design for Photonic Radar System	10.1109/punecon58714.2023.10450001
+403900	Feedback Control in Microwave Photonic Transversal Filter Systems Based on Optical Microcombs	10.1109/jstqe.2024.3377249
+403998	Wavefront Correction-Enabled Stable Multi-Channel Coherent Combining for Microwave Photonic Communication in All-Fiber L	10.1109/jlt.2025.3621478
+404045	Phase Noise Measurement for Improving the Performance of High-Order Modulation Scheme Wireless Links	10.1109/balkancom61808.2024.10557170
+404280	Reduction of Additive Phase Noise of Electrical Amplifiers for Electronic-Photonic Low Noise Signal Generation	10.1364/cleo_at.2024.jtu2a.113
+404323	Gapless FWM-based Photonic Spectrogram Using Overlapping Time-Lens Arrays	10.1109/ipc60965.2024.10799884
+404373	Photonics-based RF comb generation up to 325GHz	10.1117/12.3043308
+404388	Photonic sampling of microwave signals with adjustable sampling frequencies using an optical frequency comb.	10.1364/oe.532840
+404472	Tunable Multi-Band Linear Frequency Modulated Waveforms Generation Based on Self-Subharmonic Modulating of Optically Inj	10.1109/jphot.2025.3532894
+404478	Modelling Tunable Integrated Optoelectronic Oscillators	10.1109/icop62013.2024.10803643
+404529	Microwave photonic short-time Fourier transform based on stabilized period-one nonlinear laser dynamics and stimulated B
+404626	Expanding detection bandwidth via a photonic reservoir for ultrafast optical sensing	10.48550/arxiv.2510.10404
+404758	Optical Signal Transport on Aerospace Platforms: Analog Versus Digital Links	10.1109/maes.2025.3554480
+404782	Compact Optical Sampler for Broadband Wireless Signals	10.1109/access.2024.3513482
+404839	Single-Shot Full-Stokes Analysis of Partially-Polarized Light With a Photonic Deep Random Neural Network	10.1002/lpor.202501467
+405409	Experimental Demonstration of an Optical Neural PDE Solver via On-Chip PINN Training	10.48550/arxiv.2501.00742
+405484	PCM-based silicon photonic neural networks under fabrication nonuniformity	10.1117/12.3042663
+405526	Design of a photonic unitary neural network based on MZI arrays	10.37190/oa240101
+405668	Optoelectronic Oscillator-Based Microwave Photonic 20× Frequency Multiplier with Low Phase Noise	10.3390/mi16030317
+405999	Polaritonic Machine Learning for Graph-based Data Analysis
+406008	Photonics-Enabled High-Sensitivity and Wide-Bandwidth Microwave Phase Noise Analyzers	10.3390/photonics12070691
+406167	Automatically starting, flat-top electro-optic frequency comb based on photonic sampling.	10.1364/ol.577991
+406231	Optical Triple-Band Multiplexing Enabling Beyond-600 Gb/s Single-Photodiode Reception for Intra-AIDC Interconnects	10.3390/photonics13010011
+406316	Scalable optical neural network with nonlocally coupled coherent photonic processor
+406342	High Contrast and High Efficiency Optical Weighting for Integrated Photonic Computing	10.1002/adom.202500025
+406541	An Approach to Reduce Tuning Sensitivity in the PIC-Based Optoelectronic Oscillator by Controlling the Phase Shift in It	10.3390/mi16010032
+406794	Silicon Photonics on EA-Oscillator with ADC Controlled Design for Sensing Vibration	10.1109/iccste65902.2025.11138418
+418340	Performance considerations for RF photonic links	10.1109/leos.1997.630684
+418457	Distributed balanced photodetectors for high-performance rf photonic systems	10.1117/12.370170
+418465	Chromatic dispersion measurement using photonic microwave technique	10.1109/ofc.2002.1036301
+418597	Photonic morphological image processing	10.1117/12.449677
+419457	Scattering-parameters characterization of microwave photonics networks	10.1117/12.498368
+419719	Enhancement of multioctave dynamic range in a push-pull modulated analog photonic link
+420129	Photonic microwave harmonic generator driven by an optoelectronic ring oscillator	10.1109/imoc.2007.4404344
+420853	Performance of an extended input power range microwave photonic link with dual link architecture	10.1109/mwp.2008.4666660
+421299	Push-pull modulated analog photonic link with enhanced SFDR
+421535	Photonic Microwave Frequency Mixing Using an Optically Injected Semiconductor Laser	10.1364/fio.2009.fmd3
+421598	Tunable, single passband photonic microwave filter based on stimulated Brillouin scattering in nonlinear fiber	10.1109/leos.2009.5343401
+422799	Stochastic Optimization of Nonlinear Nanophotonic Media for Artificial Neural Inference	10.1364/cleo_at.2019.jm3m.4
+423190	Advances in opto-electronic oscillator operation for sensing and component characterization	10.70675/9e173c5bz4520z424eza193z438d8e9b9433
+423302	Phaser High Speed, High Frequency Electro-Photonic ADC for Space Enabled Router
+424437	Breakthrough on high-speed oscillation mode controlling in optoelectronic oscillator.	10.1016/j.scib.2018.05.033
+425182	Assessment of MPI Compensation Effectiveness as Functions of MPI Level and Number of Crosstalk Terms for a 256 Gb/s PM-1	10.1364/sppcom.2015.sps4d.4
+425223	Mitigation of modulation distortion in wideband and multi-carrier analog photonics links based on artificial neural netw	10.1109/acp.2018.8595854
+425396	Progress of an all-photonic network for a 6G mobile network in the IOWN Global Forum [Invited]	10.1364/jocn.565631
+425875	Characterization and Optimization of Integrated Silicon-Photonic Neural Networks under Fabrication-Process Variations	10.48550/arxiv.2204.09153
+425985	HoloNeuroNet: A nano-holography-based AI optical computing framework	10.1201/9781003675259-76
+426174	Time-Stretch Accelerated Instrumentation for High-Speed Signal Analysis and Ultra-fast Device Characterization
+426192	Focus on test and measurement	10.1063/pt.3.3113
+426592	Comparing investigation of optical sampling schemes using NOLM and degenerate FWM	10.1364/acpc.2012.ath2a.6
+426604	Modulation format identification Based on PCA and ADTS in Optical Communication	10.1364/acpc.2017.m1h.2
+427153	A tunable dual-frequency optoelectronic oscillator based on stimulated Brillouin scattering	10.1117/12.2538656
+427877	High resolution photonic RF switching based on coherent Brillouin interactions	10.1364/cleopr.2018.f2f.5
+428026	New class of optoelectronic oscillators (OEO) for microwave signal generation and processing	10.1117/12.259008
+428398	Pruning photonic circuits for realizing artificial materials with efficient universal unitary operators
+428896	Optoelectronic Oscillators	10.1002/047134608x.w8304
+429391	All photonic-gain Optoelectronic Oscillator at 10 GHz	10.1109/mwp.2018.8552910
+429556	Phase noise in semiconductors and amplifiers	10.1017/cbo9780511812798.006
+430389	Wideband tunable microwave signal generation in a silicon-based optoelectronic oscillator	10.48550/arxiv.1903.01137
+431586	Spatial dispersion of pulse shaping system with high resolution based on the frequency comb	10.7498/aps.61.184201
+431673	Dual-polarization RF Channelizer based on a Kerr Soliton Crystal Microcomb	10.20944/preprints202311.0813.v1
+431933	Device-system Co-design of Photonic Neuromorphic Processor using\n Reinforcement Learning	10.48550/arxiv.2203.06061
+432103	Design and Performance Analysis of Microwave Photonic Spectral Domain Filters Using Optical Microcombs	10.20944/preprints202306.1976.v1
+432325	AI-integrated photonic crystal fiber-based devices	10.1201/9781003591030-2
+432640	Invited commentary: metaphotonic interpretation of Nyquist sampling criterion	10.1186/s43593-025-00111-y
+432783	Review of: "Designing and modeling microwave photonic spectral filters based on optical microcombs"	10.32388/c178dt
+432833	Optical Access Networks to Support Future 5G & 6G Mobile Networks [Invited]	10.1364/opticaopen.27997349.v1
+433166	Processing Accuracy of Microwave Photonic Signal Processors Based on Microcombs as a Function of Different Input Signal 	10.20944/preprints202310.1541.v1
+433241	Comparing the Performance of RF Photonic Transversal Signal Processors Based on Microcombwith Discrete Components and In	10.20944/preprints202308.1097.v1
+433261	Mode-multiplexed photonic integrated vector dot-product core from inverse design	10.1364/prj.524419
+433355	Advantages of Feedback Control in Microwave Photonic Transversal Filters Based on Kerr Microcombs	10.20944/preprints202312.0330.v1
+433377	Performance, analysis and design of microwave photonic spectral domain filters using optical microcombs	10.36227/techrxiv.23622846.v1
+437907	Maxwell’s Fish-Eye in (2+1)D Spacetime Acoustics	10.1007/978-3-319-23413-7_126
+447763	On-chip Input-Hidden-Layer-Degenerate Optical Diffractive Nonlinear Neural Network	10.1364/optica.578963
+464345	NARROW-BAND FIBER LASERS FOR APPLICATIONS IN MICROWAVE PHOTONIOCS	10.61527/appfe-2023.10-12
+464390	Photonics-assisted radio frequency down conversion with quantum-dot mode-locked lasers	10.1117/12.3106229
+464485	Linearized Phase-Modulated Optical Analog Links using Interferometric Detection and Sum-Frequency Generation	10.1364/fio.2020.fth5e.3
+464573	A Novel Time-delay Compensation Scheme Utilizing a Linearly Chirped Fiber Bragg Grating in Photonics Analog-to-digital C	10.1364/acpc.2013.af2d.27
+464602	DiffLight: Generative Diffusion Model Acceleration With Silicon Photonics	10.1109/mdat.2025.3647759
+464622	Deep Neural Network Enhanced Chip-on-Board Hybrid-Packaged Photonic-Electrical Silicon Transceiver for High-speed Optica	10.1364/cleo_si.2024.sth1k.3
+465052	Analog RF-photonic correlation processing for ultra-short and transient signals	10.1117/12.3026899
+465333	A Flexibly Frequency Switchable Optoelectronic Oscillator Based on a Multi-Passband Microwave Photonic Filter	10.1109/acp55869.2022.10088707
+465695	Device-system Co-design of Photonic Neuromorphic Processor using Reinforcement Learning	10.48550/arxiv.2203.06061
+465876	Opto-ViT: Architecting a Near-Sensor Region of Interest-Aware Vision Transformer Accelerator with Silicon Photonics	10.1109/iccad66269.2025.11240696
+465998	Synthesis of symmetrical wave and phase address fiber Bragg structures	10.1117/12.3026648
+466903	Microwave photonics instantaneous frequency measurement receiver based on a Sagnac Loop: publisher's note.	10.1364/ol.44.001124
+467004	Microcomb-driven photonic convolutional engine	10.1364/cleo_si.2023.sf1o.2
+467105	Photonic frequency synthetic dimensions for high-dimensional convolutions	10.1364/cleo_si.2023.sm3j.5
+467129	Digital Post-Compensation of Nonlinearity in Intensity Modulated Analog Photonic Links	10.1364/acpc.2013.ath4e.3
+467220	Frequency Multiplication and Spectral Purification of Microwave Signals by an In-Resonance Pumped Fiber Brillouin Cavity	10.1364/cleo_at.2024.jw2a.78
+467290	Super-Bandwidth Detection using a Real-Time, Gapless Broadband Photonics Spectrogram with High Frequency Resolution	10.1109/rapid60772.2024.10647031
+467352	Low-biased analog photonic link capable of multi-octave span RF signal delivery	10.1109/coin.2014.6950545
+467548	Real-time and high-accuracy photonic-assisted microwave frequency measurements in random fiber grating array	10.1117/12.3076379
+467613	AI photonics	10.1117/12.3032303
+467716	SFDR improvement of a phase-modulated analog photonic link	10.1117/12.2587355
+467814	Machine-learning-aided photonic hardware implementation incorporating natural optical phenomena	10.1117/12.2578029
+467848	Qualitative comparison of the different photonic based frequency measurement methods	10.1117/12.3027342
+467864	Photonic RF and microwave fractional differentiation, integration, and Hilbert transforms with optical Kerr micro-combs	10.31219/osf.io/s5w3z
+467978	Phase Reconfigurability-Enhanced Metasurface Image Compression with an Integrated Photonic Encoder	10.1021/acsphotonics.5c03007
+468134	Photonics-aided frequency agile microwave generation based on coupled opto-electronic oscillators	10.1109/radar.2016.8059288
+468135	INVESTIGATION OF DISPERSION ORDER ON CHIRP MICROWAVE GENERATION USING MICROWAVE PHOTONIC LINK WITHOUT OPTICAL FILTER	10.24200/sci.2017.4376
+468167	Influence of Amplifiers on Performance of Transmission Systems with Optical Non-Linearity Impairments	10.1109/icicacs60521.2024.10499076
+468292	High-Gain Ka-Band Analog Photonic Link Using High-Power Photodiode at 1064 nm	10.1109/jlt.2020.3043184
+468310	Single-Sideband Hybrid Opto-Electronic Oscillator	10.1109/cleoe-eqec.2019.8871553
+468326	Linearity improvement of analog photonic link based on a phase-coherent orthogonal light wave generator.	10.1364/ol.433471
+468486	Photonic AI Accelerators for Ultra-Fast Wireless Signal Processing in 6G Networks	10.18280/ts.430103
+468565	Frequency division optoelectronic oscillator for high division factor.	10.1364/oe.570724
+468605	Noise Figure: Estimation of Noise Characteristics of a Radio- Photonic Path Based on the Results of Noise Figure Measure	10.15826/urej.2024.8.2.004
+468786	High-Resolution Real-Time Microwave Frequency Variation Detection Enabled by Photonic Delay Line	10.1109/tmtt.2025.3589060
+468834	Fusion-oil: a multimodal deep learning and photonic-inspired framework for high-frequency crude oil price prediction	10.1117/12.3101638
+468951	BYOD: A System-Level Simulator Framework for End-To-End Evaluation and Architecture Design of Photonic AI Accelerators	10.1109/cleo/europe-eqec65582.2025.11109777
+469719	Laser Diode Chirp Requirements in Wideband Analog Photonic Signal Processing	10.1364/ofc.2020.w2a.34
+469774	Evolution of Photonic Time Stretch: From Analog to Digital Conversion to Blood Screening
+469781	Microwave Photonic Signal Processing Using a Quantum Dash Optical Frequency Comb Source	10.1109/cleo-pr60912.2024.10676750
+469871	High-fidelity microwave photonic filtering using optical frequency combs	10.1109/avfop.2012.6344068
+469955	Recurrent Optical Spectrum Slicers as Multi- $\lambda$ Processors for WDM Optical Equalization of IM/DD Channels	10.1109/ecoc66593.2025.11263236
+470050	Stable photonic transmitting link based on passive phase compensation with active-assisted control method	10.1049/el.2019.2162
+470054	Microwave frequency measurement using photonic methods	10.1109/emeit.2011.6023630
+470158	Research of Ultrafast Pulse Waveform Parameters Based on Electro-Optic Sampling	10.1109/apmc60911.2024.10867426
+470283	Focus Session: Accelerating Diffusion Models for Generative AI Applications with Silicon Photonics	10.23919/date69613.2026.11539575
+470580	Mathematical description of the self excitation of the optoelectronic oscillator	10.1117/12.2634046
+471361	Correction to “Nonlinear Distortion Equalization in Multi-Span Optical Links Via a Feed-Forward Photonic Neural Network”	10.1002/lpor.70909
+474744	Photonic sampled and electronically quantized analogue to digital conversion in access networks
+475076	Integrated Photonic Circuits for Ultra-fast Sampling and Inherently Linear 6-bits Flash Quantization Based on Coherent M
+475551	From Analog to Digital Conversion to Blood Screening; Evolution of Photonic Time Stretch	10.1364/cleo_si.2011.cwc3
+475781	Wireless fiber laser sensor combining photonic generation beat frequency demodulation technology	10.1117/12.904625
+475803	A Photonic Method for Measuring the AM Noise of Periodic Electrical Signals	10.1109/lpt.2010.2046027
+475999	Photonic generation of microwave signals by exploiting fiber birefringence effect in single-longitudinal-mode distribute	10.1002/mop.24961
+476288	Proceedings of the 13th International Congress on High Speed Photography and Photonics, Tokyo, 1978 DEVELOPMENT OF A HIG	10.1117/12.957645
+476768	Analog Photonic Fractional
+478239	High dynamic range linearized FM photonic link	10.1109/phosst.2012.6280794
+478251	Microwave photonic waveform generation using low-speed electronics and optical repetition rate multiplication	10.1109/photonics.2010.5698795
+478329	Self-phase-modulation based low-noise, cavity-less short pulse source for photonic-assisted ADC	10.1364/eceoc.2012.th.1.f.5
+478419	A wideband tunable optoelectronic oscillator using a tunable microwave photonic filter based on a phase modulator and a 	10.1364/cleo_si.2013.ctu2g.6
+478438	Tunable optoelectronic oscillator with 105 finesse Fabry-Perot etalon as a photonic filter and optical frequency referen	10.1109/ipcon.2012.6358464
+478468	Theoretical comparsion on the performance of Analog Photonic Links using Phase Modulation and Balanced Detection	10.1364/iont.2012.if5a.5
+478597	Photonic Filter Based Data Format Conversion	10.1109/sopo.2012.6270506
+478930	Super-homogeneous microwave-photonic gain and its impact on optoelectronic oscillators	10.1109/fcs.2012.6243658
+479092	Comparative study of noise performance of microwave photonic filters based on coherent and incoherent multi-wavelength l	10.1109/mwp.2012.6474126
+479568	Time lens assisted photonic sampling extraction
+480872	Digital Signal Post-Compensation of a Downconverting Analog Photonic Link Based on DP-QPSK MZM	10.1364/acpc.2013.af2f.80
+480920	Photonic phase noise characterization of W-band oscillators	10.1109/ipcon.2013.6656611
+481014	High Frequency Optoelectronic Oscillator Operation via Photonic Filtering with an Ultra-High Finesse Fabry-Perot Etalon	10.1364/fio.2013.ftu1b.8
+481164	A broadband linearization in microwave photonics link based on integrated parallel Mach-Zehnder modulator	10.1364/fio.2014.jw3a.23
+481186	Microwave Photonic Applications of Dual-Wavelength Fiber Lasers Using Stimulated Brillouin Scattering Gain	10.1364/filas.2012.fth3a.4
+481484	Flick Noise in Opto-electronic Oscillator and Photonic-Delay Homodyne Phase Noise Measurement System	10.1109/iccect.2013.43
+481495	Fast tunable and broadband microwave sweep-frequency source based on photonic technology	10.1007/s11431-012-5117-x
+481511	A novel tunable optoelectronic oscillator based on a photonic RF phase shifter	10.1007/s11801-013-3132-1
+481836	A connection-constraint algorithm for a sparse adaptive photonic filter	10.1109/acssc.2012.6489123
+481853	Enhancing the Performance of Electro-Optical Heterodyne Receivers Using Gain Switched Photonic Local Oscillators	10.1109/jlt.2013.2248121
+481971	Noise sources in microwave photonic links	10.1109/ipcon.2013.6656500
+482070	High-performance transmission in analog photonic links	10.1117/12.2036760
+482581	Real-time frequency measurement method based on photonic technique
+483092	A microwave photonic link with high spurious-free dy- namic range based on a parallel structure	10.1007/s11801-015-4228-6
+483539	Photonic-based synthesis of low phase noise microwave signals	10.1109/mwp.2016.7791324
+483611	Incoherent-light implementation of the photonic time stretch concept	10.1364/cleo_at.2015.jw2a.69
+483726	Passive approach to compensate for the phase fluctuation in analog photonic links	10.1364/oedi.2014.oth2b.2
+483744	Phase noise measurement of microwave signal sources based on microwave photonic technologies	10.1364/cleo_at.2015.jth2a.73
+483794	Photonic frequency downconversion link theory and simulation	10.1109/avfop.2014.6999444
+483821	Distortionless analog photonic link employing optical phase sensitive amplification	10.1364/bgpp.2014.jm5a.39
+483847	Nonlinearity analysis of photonic time stretch system	10.1109/wocc.2016.7506605
+484083	High-resolution microwave-photonic applications via precise synchronization between RF and mode-locked laser pulses (Con	10.1117/12.2238627
+484197	Flicker Noise in Opto-Electronic Oscillator and Photonic-Delay Homodyne Phase Noise Measurement System	10.4028/www.scientific.net/amm.719-720.869
+484315	Relative intensity noise measurement of a laser based on microwave photonic link	10.1360/n112014-00231
+484409	A microwave photonic link with high spurious-free dynamic range based on a parallel structure	10.1007/s11801-015-4228-6
+484471	Phase noise measurement of phase modulation microwave photonic links	10.1117/12.2197555
+484484	Flat optical frequency comb generation for high frequency and broadband photonic RF channelization	10.1109/icsp.2016.7878130
+484676	Nonlinear distortions in silicon microring resonator filters and their impact on integrated photonic ADCs	10.1117/12.2213638
+486102	Improve Gain, Noise figure and Spurious Free Dynamic Range in Intensity Modulation Analog Photonic link using Digital Si
+486109	Mathematical modelling of microwave photonic time-stretch system	10.1088/1742-6596/737/1/012001
+486178	Radio Frequency Detection Based on Photonic Time-Stretched Technique	10.1364/apos.2016.th4a.43
+486403	Photonic-chip based widely tunable microwave source using a Brillouin opto-electronic oscillator	10.1364/fio.2016.fth4g.3
+486478	Intermoduation Distortion Suppression for Microwave Photonic Links Incorporating Bi-Directional Phase Modulation	10.1364/acpc.2016.af2a.11
+486480	56-Gb/s PAM-4 Transmission Over 5-Km SSMF Using Photonic Digital-to-analog Converter (PDAC) Based on Polarization Multip	10.1364/acpc.2016.af1c.7
+486587	Microwave photonic filter using multiwavelength Brillouin-erbium fiber laser with double-Brillouin-frequency shift	10.1063/1.4915234
+486739	Dynamic modes of microwave signal autogeneration in a radio photonic ring generator	10.1134/s1063784217020153
+486758	Design for High-Gain Microwave Photonic Link	10.12677/oe.2017.71001
+486789	Compact photonic oscillator employing FP resonator based on travelling-waveguide-type EO modulator	10.1109/fcs.2016.7546812
+486968	A high linearized microwave photonic link under dual-tone modulation	10.1109/piers.2016.7735783
+487810	Applications of Photonic Neural Architectures to Optical Cryptography
+487979	Two-layer all-optical deep neural network with photonic integrated weighted addition
+488390	Innovative applications of microwave photonics	10.1109/ipcon.2016.7830960
+488401	Highly linear analog photonic link based on composite optical phase-locked loop	10.1364/ofc.2017.w2a.33
+488410	Photonic Generation of Continuous Pulse Based on Injection Locking	10.1364/acpc.2017.su2a.16
+488479	System Metrics of Brillouin Integrated RF Photonic Filters	10.1364/fio.2019.fth3c.4
+488515	Photonic-Chip Based RF Signal Detection System with Improved Bandwidth and Sensitivity	10.23919/cleo.2019.8749728
+488523	Suppression of Even-Order Distortions in Directly Modulated APL for the Mobile Fronthaul System	10.1364/acpc.2020.m4a.347
+488702	Widely tunable RF signal generation based on cascade microwave photonic filters	10.1109/mwp.2017.8168338
+488798	Sensitivity improvement of phase noise measurement system using photonic-delay based frequency discriminator	10.1109/mwp.2017.8168750
+488825	Radiophotonic method for spectrum analysis of SHF-band signals based on stimulated Mandelstam-Brillouin scattering	10.1109/icatt.2017.7972667
+488856	Photonics-based high purity microwave oscillators at 10 GHz	10.1109/radar41533.2019.171402
+488868	Phase noise of RF signal in photonic link	10.1117/12.2520595
+488896	Photonic RF and microwave channelizer based on a Kerr soliton crystal micro-comb	10.36227/techrxiv.13167611.v1
+488929	Investigation of self-generation of broadband microwave chaotic and noise signals in microwave photonic ring oscillator	10.1088/1742-6596/929/1/012023
+488966	Low-Power RF Signal Detection with High Gain Using a Tunable Optoelectronic Oscillator	10.1109/icsidp47821.2019.9172953
+489061	review on microwave photonics with microcombs	10.31219/osf.io/jeuq2
+489211	Design and Analysis of Optoelectronic Oscillator	10.1109/ice348803.2020.9122847
+489224	Modified Square Lattice Photonic Crystal Fiber (SLPCF) Incorporating EDFA and Definite Power CW Laser for Improved RoF L	10.1109/ceee.2017.8412853
+489312	Challenges and opportunities for optical neural network (Conference Presentation)	10.1117/12.2553030
+489314	Phase noise reduction of an RF oscillator by photonic-based highly sensitive phase noise analyzer	10.1109/cleoe-eqec.2017.8087477
+489613	Design of optoelectronic oscillator based on multiple-length single mode fiber and chirped fiber Bragg grating	10.1515/joc-2020-0120
+489616	Demonstration of RF multiplier using an injection-locked laser with OEO	10.1117/12.2537791
+489654	Nonlinear Distortions Induced by Coherent Combinations in Microwave Photonic Links	10.1109/globecom38437.2019.9014199
+489657	Analysis of red-shift in SMFP-LD with positive and negative wavelength detuning	10.1117/12.2537656
+489695	RF signal generation, hopping and switching based on negative wavelength detuning in SMFP-LDs	10.1117/12.2550124
+490052	On the undesired frequency chirping in photonic time-stretch systems	10.1016/j.optcom.2017.08.005
+490201	Scaling laws and topology-properties of Boolean greedy learning in photonic neural networks	10.1109/cleoe-eqec.2019.8872462
+490425	Kerr Micro-combs for Radio Frequency Photonics -INVITED	10.1051/epjconf/202023801004
+490433	European Optical Society Annual Meeting Invited Talk Sept (2020)	10.31219/osf.io/rjexa
+490496	Parallel Fault-Tolerant Programming and Optimization of Photonic Neural Networks	10.1364/cleo_si.2020.sm1e.5
+490533	Applications of Kerr Micro-combs to RF Photonics	10.1364/fio.2019.fw6c.5
+490796	CLEO Pacific Rim 2020 conference Microwave RF microcombs	10.31219/osf.io/nh3b8
+490826	Dispersion elimination in high-linear, low-cost and phase-modulated analog photonic link	10.1109/oecc.2017.8114838
+490912	Impact of finite extinction ratio of modulator on photonic time-stretch system	10.1109/mwp.2017.8168686
+490964	RF phase sensitive amplifier with 70 dB phase sensitive dynamic range	10.1016/j.optcom.2018.10.002
+490967	大动态范围微波光子链路的建模与分析 Modeling and Analysis of Large-Dynamic Range Microwave Photonic Links	10.12677/oe.2017.71002
+491010	Sagnac Loop Phase-Modulated RF Photonic Link for Wideband High Dynamic Range Operation	10.1109/mwp.2019.8892004
+491017	Broadband Photonic RF Channelizer Based on a C-Band Kerr Soliton Crystal Micro-Comb	10.20944/preprints202011.0180.v1
+491071	Photonics West 2018 Invited Talk	10.31219/osf.io/75vub
+491279	Phase Synchronization of Monolithic Dual DFB Lasers for Microwave Photonics: Experiment vs Model	10.1109/cleoe-eqec.2019.8871740
+491350	Photonic based phase-encoded RF signal generation for advanced radar systems with a 49GHz soliton crystal micro-comb opt	10.36227/techrxiv.11400765.v1
+491392	Phase-encoded RF photonic signal generation for advanced radar systems with a 49GHz soliton crystal micro-comb source	10.31219/osf.io/wvkjy
+491513	Highly Stable Photonic Local Carriers for Phased Array Receiver System	10.48084/etasr.3464
+491585	Big Data Dimensionality Reduction at IoT Edge Through Optical Graph Signal Processing	10.1109/iccc51575.2020.9345213
+491689	Microwave photonic signal processing exploiting coherent interactions between Brillouin Stokes and anti-Stokes resonance	10.23919/ursiap-rasc.2019.8738430
+491911	A Simple Optoelectronic Oscillator with All-optical Gain Based on the Dual-frequency Integrated Semiconductor Laser	10.1109/iccc51575.2020.9345252
+491970	OPTICAL PROCESSING BASED ON BRILLOUIN SCATTERING	10.4995/thesis/10251/124820
+492222	Analog bandwidth optimization in photonic sampling system based on cavity-less optical pulse source	10.1364/acpc.2021.t4a.241
+492590	Product-sum photonic integrated circuit based on microring resonators and MMI coupler on SOI	10.1109/nusod52207.2021.9541433
+492678	Linearity Optimization Modelling and Analysis of Multi-octave Analog Photonic Links	10.1109/pn52152.2021.9597899
+492714	Back-propagation neural network assisted photonic real-time Fourier transformation system	10.1364/acpc.2021.m4e.3
+492735	Optical Single Sideband Microwave Photonic Links Using Fiber Bragg Gratings	10.1109/ipc47351.2020.9252503
+492748	Coherent Fiber-Optic Link with High SFDR Using DSP Linearization	10.1109/rapid51799.2021.9521463
+492760	IEEE OSA CLEO PacRIm 2020 Paper 7F RF Channelizer OSF	10.31219/osf.io/6ag9r
+492893	Broadband photonic RF channelizer based on a Kerr soliton crystal microcomb	10.23919/mwp48676.2020.9314605
+493101	Photonic radio frequency arbitrary waveform generator based on an integrated 49GHz FSR Kerr micro-comb source	10.36227/techrxiv.12276623.v1
+493114	High bandwidth RF photonic signal processing with Kerr micro-combs	10.31219/osf.io/esnuf
+493117	Analysis of RF Photonic Link Linearization Using Truncated Fourier Series	10.1109/mwp.2019.8892005
+493225	RF and microwave variable waveform generator based on photonics with an integrated 49GHz FSR Kerr micro-comb source	10.21203/rs.3.rs-526417/v1
+493228	Photonic RF and microwave temporal signal processing based on optical Kerr micro-combs	10.36227/techrxiv.14129000.v1
+493231	Low-speed photonic sampling for self-referenced frequency response characterization of high-speed photodetectors	10.1117/12.2601282
+493251	Photonic RF and microwave spectral filters based on transversal filters with Kerr microcombs	10.21203/rs.3.rs-582860/v1
+493309	An Optical Pulse Shaping Scheme for Simultaneous Photonic Filtering and Digitizing Systems	10.1109/jphot.2020.2967809
+493342	Associative learning on phase change photonics	10.1117/12.2593248
+493611	Janelle ShaneSteering light, steering AI	10.1145/3313134
+493628	Discovery of dissipative microwave photonic solitons
+493662	Real-time video image processing based on optical Kerr microcombs	10.36227/techrxiv.14429087.v1
+493681	Minute Wavelength Shift Detection of Actively Mode-Locked Fiber Laser Based on Stimulated Brillouin Scattering Effect	10.1109/jlt.2021.3073980
+493979	Bragg Gratings Slopes Shape and the Measurement Error of the Microwave Signals Instantaneous Frequency	10.1109/synchroinfo51390.2021.9488407
+494515	Photonic Frequency Analysis of Microwave Signals using an Integrated Ring Resonator and Heterodyne Detection	10.1364/cleo_at.2022.jth3a.45
+494573	Photonics-enabled Continuous and Gapless Time-frequency Analysis of Fast Transient Events	10.1364/cleo_si.2022.sth5m.5
+494618	Demonstration of Differential and Phase-Diverse Photonic Time-Stretch Systems	10.1364/fio.2022.jtu5a.51
+494673	Dual-frequency Optoelectronic Oscillator Incorporating Multiband Microwave Photonic Filter in a Single Cavity	10.1364/sppcom.2021.spw1f.3
+494791	A High Dynamic Range Phase Modulated Analog Photonic Link Based on IMD3 and IMD5 Suppression	10.1109/icait56197.2022.9862668
+494839	Photonic Microwave and RF Spectrum Channelizers based on Optical Kerr Micro-combs	10.36227/techrxiv.14128988.v1
+494980	IEEE Microwave Photonics Conference 2020 Tu1.2 channelizer OSF	10.31219/osf.io/ajd76
+494998	Photonic RF signal processors with integral order based on Kerr micro-combs	10.36227/techrxiv.14445636.v1
+495071	Optical kernel computing: a photonic hardware accelerator for AI	10.1117/12.2613829
+495113	Self-calibrated frequency response measurement of photodetectors based on photonic sampling	10.1117/12.2642457
+495115	A Photonic in-Memory Analog Matrix-Vector-Multiplier Based on Passive Microring Resonator and Photonic Nonvolatile Memor	10.1109/acp55869.2022.10088815
+495176	Self-reference photonic sampling measurement of photodiode chips with microwave de-embedding	10.1117/12.2642304
+495178	An ultra-low phase noise and spurs injection locked 10 GHz dual-loop optoelectronic oscillator	10.1117/12.2565416
+495213	Photonic Fractional Fourier Transformation Based on Discrete-Frequency Processing	10.1109/jlt.2022.3169413
+495257	Microwave photonic filters using optical to microwave frequency bandwidth translation with Kerr soliton crystal micro-co	10.21203/rs.3.rs-844249/v1
+495271	A photonic based microwave and RF integrator with a transversal filter	10.21203/rs.3.rs-558391/v1
+495328	Phase-encoded RF signal generation based on an integrated 49GHz micro-comb soliton crystal optical source	10.21203/rs.3.rs-669487/v1
+495519	RF and microwave photonic signal processing and generation with Kerr optical micro-combs	10.36227/techrxiv.19166531.v1
+495543	Radio and microwave frequency photonic signal processing and generation based on Kerr optical micro-combs	10.31219/osf.io/w8ug6
+495549	Radio and microwave frequency signal generation and processing based on photonics using integrated Kerr optical micro-co	10.21203/rs.3.rs-1344379/v1
+495728	A tunable repetition rate multiplier for multi-wavelength optical pulse trains	10.1016/j.optcom.2020.126487
+495790	Linear Dual-Series Mach Zehnder Modulator Employing Electrostatic Doping for Photonic Integrated Circuits	10.1109/jphot.2022.3186764
+496270	Multi-octave linearized analog photonic link based on double MZM and DSP technique	10.1364/acpc.2021.t4a.237
+496313	Performance of dual frequency comb channelizers for RF signal processing	10.1364/ofc.2021.tu5f.4
+496449	Achieving multi-dimensional convolutions in photonic frequency synthetic dimensions	10.1364/fio.2022.jtu5b.40
+496479	SOAs and Digital Linearization in Optical Networks - A Stochastic Investigation	10.1364/cleo_si.2021.sth1f.6
+496488	Phase Recovery of Ultrabroadband Waveforms Over Long Time Durations by Unwrapping a Photonic Spectrogram	10.1364/sppcom.2023.sptu3e.3
+496543	Photonics-based reconfigurable chirp signal generation with controllable amplitude, phase, and frequency	10.1364/acpc.2021.w3e.3
+496718	Photonic RF and Microwave Photonic Channelizers based on Kerr Micro-combs	10.22541/au.163880748.87224586/v1
+496723	Review of Photonic Microwave and RF Channelizers based on Kerr Optical Micro-combs	10.31219/osf.io/zfehj
+496783	An implementation of complex-valued matrix-vector multiplication based on MZI array for photonic neural networks	10.1117/12.3007862
+496896	How to capture brilliant flashes of information	10.1117/12.2578843
+496922	MEMS-SOA Tunable Optoelectronic Oscillator	10.1109/nrsc57219.2022.9971320
+496993	Bi-directional frequency shifting loops for real-time processing of broadband RF signals	10.1051/epjconf/202328707024
+497044	Linearized Mach-Zehnder Modulators for Microwave Photonic Applications	10.1109/mwp54208.2022.9997669
+497071	High bandwidth RF and microwave photonic signal processing using Kerr micro-combs	10.22541/au.162307893.38500826/v1
+497147	High sensitive TFBG sensing demodulation scheme based on microwave photonic interrogation	10.1117/12.2656279
+497155	A Tunable Optoelectronic Oscillator Based on Microwave Phase Shifters	10.1109/icait59485.2023.10367355
+497197	Tunable multi-frequency optoelectronic oscillator based on a microwave photonic filter and an electrical filter	10.1007/s11082-021-03061-0
+497319	Radio-Frequency Multiplication Without Phase Noise Degradation in an Electro-Optic Frequency-Shifting Loop	10.1109/cleo/europe-eqec57999.2023.10232447
+497326	Enhancing long-term frequency stability of a single-mode optoelectronic oscillator based on phase conjugation.	10.1364/oe.504461
+497339	Performance enhancement of microwave photonic-filter-based interrogation system using machine-learning algorithm	10.1117/12.2601268
+497399	Microwave and radio frequency fractional differentiation with a 49GHz Kerr soliton crystal microcomb source	10.21203/rs.3.rs-536844/v1
+497608	Noise analysis in coherent phase demodulated analog photonics transmission link under different power levels	10.1117/12.2651367
+497612	Microwave Photonic Approach for Optic Differential Flowmeters on Two Fiber Bragg Gratings	10.1109/weconf57201.2023.10147999
+497651	Real time video image processing with Kerr microcombs	10.21203/rs.3.rs-413035/v1
+497692	Wideband physical layer cognitive radio with an integrated photonic processor for blind source separation	10.1038/s41467-023-36814-4
+497788	Frequency-Tunable Active Mode-Locked Optoelectronic Oscillator Incorporating an Electrically-Switchable Silicon Photonic	10.1109/acp/poem59049.2023.10369085
+497815	Ultra-high speed reconfigurable microwave and radio frequency photonic intensity differentiators using Kerr frequency op	10.21203/rs.3.rs-1054757/v1
+497830	Photonic time-stretch based on phase modulation for sub-octave applications.	10.1364/ao.430215
+497868	Building Real Time Edge Machine Learning Systems for High Data Rate Acquisition	10.1109/nssmicrtsd49126.2023.10338331
+497907	Multi-Wavelength Diffractive Photonic Neural Network for Multi-Task Learning	10.1109/oecc56963.2023.10209650
+497962	Flexible demodulation for rotation-induced phase difference based on a phase-controlled microwave photonic filter.	10.1364/oe.472191
+497979	A Survey of Methods and Architectures for Multi-Attack Detection using Forensics and Coherent Integrated Photonic Neural	10.65521/ijeecs.v12i2.2640
+498065	Ultrahigh bandwidth applications of optical microcombs	10.1117/12.2647952
+498167	Integrated photonic deep neural networks for image classification	10.1117/12.3032552
+498230	Modelling the Performance Accuracy of Microcomb based Photonic Microwave Transversal Signal Processors	10.2139/ssrn.4531072
+498251	Suppression of third-order intermodulation distortion in analog photonic link based on dual-parallel Mach-Zehnder modula	10.1080/01468030.2021.2005185
+498432	Silicon Photonics-Based All-Optical Image Compression	10.1364/cleo_si.2023.sm1p.3
+498462	On-Chip Photonic Frequency Divider for Dual-Wavelength Optical Signal	10.1364/cleo_at.2023.jw2a.8
+498506	Dimension Reduction for Photonic Processing Using Tailored Disorder	10.1364/cleo_si.2023.sm1p.5
+498662	Self-referenced Full-field Acquisition of Optical Signals Via a Real-time Photonics Spectrogram	10.1109/ipc57732.2023.10360592
+498693	Machine learning for photonics: from computing to communication	10.1109/sum57928.2023.10224400
+498704	Highly Stable and Fully Integrated Opto-Electronic Frequency Synthesizers for RF Front-End Receivers	10.1109/naecon58068.2023.10365934
+499000	A shot noise limited balanced microwave photonic link	10.1117/12.3043325
+499168	Processing RF signals using low-power Brillouin nonlinearities	10.1364/jsapo.2023.20a_a308_5
+499231	Photonic detector for quantum applications: DiPho	10.1117/12.2660654
+499235	The demonstration of integrated coupled DFB lasers to generate tunable microwave signal	10.1117/12.2690240
+499344	System Modelling for Microwave Photonic Generation Based on Period-One Dynamics in a Laser with Optical Feedback	10.1109/iceaa57318.2023.10297750
+499425	A Threshold-Independent Approach to Stochastic Fluctuations in Optoelectronic Oscillators	10.1109/lpt.2024.3486577
+499433	Tandem Neural Networks for the Inverse Programming of Linear Photonic Processors	10.1109/mwp58203.2023.10416579
+499460	High-Performance Microwave-Frequency Comb Generation Based on Directly Modulated Laser with Filtering Operations	10.3390/photonics12050433
+499465	A Photonic Frequency Divider using a DO-MZM-based Optoelectronic Oscillator	10.1109/mwp58203.2023.10416593
+499472	Analyzing side mode suppression ratio in optoelectronic oscillator with phase shifter	10.1117/12.2681197
+499478	Photonic Generation of Nyquist Pulse Based on Time-Domain Jointing	10.1109/acp/ipoc63121.2024.10809712
+499566	Coherent photonic time stretch for ultrafast spectrum measurement	10.1117/12.3027191
+499631	Hybrid-integrated optoelectronic oscillator with wideband tunability and low phase noise	10.1117/12.2687858
+499699	Photonic assisted arbitrary microwave signal generation based on opto-electronic oscillator	10.1117/12.2687597
+499779	Spatial-Wavelength Multiplexing Reliable Photonic Integrated General-Purpose Analog Computing System
+499818	Transmitter dispersion eye closure quaternary assessment based on linear CNN with 1 × 1 convolutional kernel.	10.1364/ol.504361
+499854	Photonics-assisted high-precision free space RF synchronization technology.	10.1364/oe.533053
+499860	Photonics-Assisted Complex-Valued Discrete Fourier Transform Processor Based on Temporal Computing	10.1109/acp/poem59049.2023.10369864
+499902	High-Gain, Narrow-Band Optical Amplification for Photonic Microwave Applications Using Stably Injection-Locked Semicondu	10.1109/cleo/europe-eqec57999.2023.10232364
+499966	Dynamic range enhancement of photonic sampling based on chirp management in cavity-less optical pulse source	10.1117/12.3006386
+500059	Integrating Photonics and Fiber Bragg Grating Sensors with Deep Reinforcement Learning for Advanced Robotic Systems	10.23919/indiacom61295.2024.10498916
+500177	On the Advantages of Microwave Photonic Interrogation of Fiber-Based Sensors: A Noise Analysis	10.3390/s23073746
+500195	Time-frequency transform based on frequency-to-time mapping and filtering	10.1117/12.2686537
+500213	Photonics-enabled wavelet-like transform via nonlinear optical frequency sweeping and stimulated Brillouin scattering-ba
+500284	Artificial Intelligence Techniques for Multi-Attack Detection using Forensics and Coherent Integrated Photonic Neural Ne	10.65521/intjournalrecadvengtech.v12i2.2195
+500602	Vision transformer architectures for AI-enhanced optical testing of photonic integrated circuits	10.1117/12.3079319
+500826	Narrowband Chirping of Microwave Waveforms Using Stimulated Brillouin Scattering	10.1109/cleo-pr60912.2024.10676887
+500831	Accelerating the Convolution Processing Harnessing Bi-Directional Arrayed Waveguide Grating	10.1364/cleo_si.2025.ss162_2
+500849	Compressive sampling of RF chirp signals with multimode fiber and photonic time stretch	10.1117/12.2672767
+500946	Compact 6-bit Resolution, Band-Edge Operated, Single Bragg-Grating Modulator for Optical Computing Applications	10.1364/fio.2024.jw4a.46
+501099	Performance Enhancement of Photonic Microwave Down-Conversion Using Injection-Locked Semiconductor Lasers	10.23919/oecc/psc62146.2025.11111271
+501114	A Photonic-Electronic Predistortion for IMD2 and IMD3 Elimination in Directly Modulated Analog Photonic Links	10.1364/cleo_si.2025.ss135_3
+501118	Low noise photonic millimeter-wave generation in a coherent dual-frequency Brillouin laser oscillator	10.1109/mwp65272.2025.11371800
+501119	Optical Transfer Delay Change Monitoring Based on a Sub-Femtosecond-Resolution Photonic Subsampling Phase Shift Discrimi	10.1109/cleo-pr60912.2024.10676581
+501252	Photonic Data Encoding/Decoding Using Hybrid Fourier Phase Shift Neural Network	10.23919/moc65514.2025.11269240
+501322	Optoelectronic Oscillator Combining a High-Finesse Cavity and Tilt-Locking Stabilization	10.1109/lpt.2025.3544428
+501338	The optic-optical photonic ADC based on magneto-optical modulators	10.15593/2411-4375/2025.2.01
+501382	A microwave photonics receiving method for low SNR QAM signals based on optical pulse shaping	10.1117/12.3046594
+501407	An integrated transmission quality perception method for radio over fiber link based on matched filtering	10.1117/12.3046472
+501483	Photonic Neural Networks with Random Projection Kernel Optimization	10.1109/cleo/europe-eqec65582.2025.11110168
+501500	Flat microwave frequency comb generation based on stimulated Brillouin scattering	10.1109/icocn67308.2025.11145403
+501505	Microwave Photonics Low Phase Noise RF Comb Generator for D- and J-Band	10.1109/jlt.2025.3632095
+501508	A novel microwave photonic filter based on directly modulated distributed feedback semiconductor lasers	10.1117/12.3048488
+501730	Wavelength Measurement Based on Optical Fiber Chromatic Dispersion and Microwave Photonics	10.1109/i2mtc62753.2025.11079110
+501765	Image Processing using VITIS Model Composer	10.55041/ijsrem40938
+501797	Photonic generation of frequency-doubling Nyquist pulses using external modulation.	10.1364/ao.499378
+501801	Photonic implementation for arbitrary complex-valued matrices	10.1117/12.3028149
+501851	Sustainable Acceleration of Generative AI Neural Network Models with Silicon Photonics	10.1109/iccd65941.2025.00123
+501862	Dispersion-Compensation-Fiber-Enabled Photonic-Delay Phase-Noise Measurement	10.1109/mwp62612.2024.10736326
+501891	Advanced packaging for enhancements to photonic machine learning accelerators	10.1117/12.3040743
+502149	Arbitrarily programmable wave propagation on a photonic chip	10.1117/12.3017660
+502151	Exploring the photonic superiority: powerful computational expressiveness and trainability in optical computing	10.1117/12.3047727
+502282	Measurement of Group Delay and Chromatic Dispersion of Single-Mode Optical Fiber in Microwave Photonic Transmission Link	10.1109/eexpolytech66949.2025.11252060
+502462	Integrated photonic multigrid solver for partial differential equations
+502490	Analyzing partially-polarized light with a photonic deep random neural network
+502615	Investigation on photonic generation of narrow-width frequency-doubled Nyquist pulses based on spectrum manipulation	10.1007/s11082-025-08171-7
+502634	Clock synchronization via an X-band passive phase-stabilized microwave photonics link	10.1117/12.3076424
+502785	Indium Tin Oxide-based Transparent Electrode Memristor for Integrated Photonic Phase Modulation on Silicon Nitride Platf	10.1364/jsapo.2025.8p_n203_4
+503180	A Field Programmable Gate Array-Assisted Optoelectronic Emulator for Photonic Neuromorphic Computing	10.1002/aisy.202500223
+503622	Recent Advances in Multi-Attack Detection using Forensics and Coherent Integrated Photonic Neural Networks-based Prevent	10.65521/mjret.v12i2.2791
+503649	High-Precision, Large-Bandwidth, Multimode Nonvolatile Photonic Neural Network Based on Phase-Change Metasurface	10.1002/adom.202502670
+503775	All-Analytic Statistical Modeling of Constellations in (Optical) Transmission Systems Driven by High-Speed Electronic Di	10.3390/photonics11080747
+503888	Investigation of jitter in an optoelectronic oscillator with suppressed parasitic harmonics	10.18127/j00338486-202411-09
+503941	DESIGN OF PHOTONIC INTEGRATED CIRCUITS FOR ANALOG MATRIX TO VECTOR MULTIPLICATION	10.31891/2307-5732-2025-353-6
+504395	Megapixels Image Encoding with On-Chip Diffraction-Based Photonic Processor	10.1364/cleo_si.2025.ss169_6
+504479	Optical Signal Transport on Aerospace Platforms: ADC-Defined Limits on Digital Link Implementation	10.1109/rapid60772.2024.10646898
+504583	A Novel High-Speed Photonic Instantaneous Frequency Measurement using Frequency Shifting Recirculating Loops	10.1364/ofc.2026.th2a.58
+504823	Efficient Hardware Configuration Method for Photonic Neural Network with Genetic Algorithm	10.1364/cleo_si.2024.sm3m.2
+504897	Instantaneous microwave frequency measurement based on fiber Bragg gratings with high chromatic dispersion	10.30898/1684-1719.2025.4.4
+504921	Reconfigurable Mode Demultiplexing-Routing Integrated Diffractive Photonic Chip with In-Situ Training	10.1109/acp/ipoc63121.2024.10809396
+504965	Multiplane light conversion-based multichannel photonic computing	10.1117/12.3079212
+505047	Optoelectronic oscillator frequency tuning based on loop-back control	10.1117/12.3026503
+505136	Novel Photonic Synchronization Approach for Dual Optical Frequency Combs Based on Spread Spectrum Communication	10.1109/acp66871.2025.11349781
+505172	Tunable injection-locked DBR laser towards ultra-wideband microwave frequency down-conversion	10.3788/col202624.053901
+505228	Extending the reach of IM/DD links: chromatic dispersion compensation through MZI-based photonic processors	10.1117/12.3043478
+505230	Research on frequency response effect of microwave photonic filter based on Brillouin effect	10.54254/2755-2721/75/20240554
+505261	Accelerating Diffusion Models for Generative AI Applications with Silicon Photonics
+505275	Beyond Compute: A Weighted Framework for AI Capability Governance	10.5220/0013128800003890
+505318	Tunable Low-Noise Photonic Microwave Synthesizer Based on a Polarization Multiplexing Fiber Brillouin Cavity	10.1109/cleo/europe-eqec65582.2025.11109170
+505324	Extraction of linearized models from pre-trained networks via knowledge distillation
+505382	Dispersion-tuned Mode-locked Optoelectronic Oscillator	10.1109/mwp65272.2025.11371835
+505396	6G-EWOC: AI-Enhanced Fiber-Wireless Optical 6G Network in Support of Connected Mobility	10.1109/camad62243.2024.10942755
+505398	Photonic Nyquist Pulse Generation Based on Phase-Modulated Fiber Bragg Gratings in Transmission	10.3390/photonics13010030
+505447	Multi-delay real-time photonic correlator for broadband RF signal processing	10.1117/12.3002288
+505479	Monolithically integrated optical computing component for photonic matrix multiplication based on electro-optically modu	10.1117/12.3017020
+505480	Tunable Optical Pulse Interleaving for Low Phase Noise Microwave Generation	10.1109/mwp65272.2025.11371799
+505558	Photonic Nonlinear Synthesis by Vector-Spatial Dimension Expansion	10.1109/jlt.2024.3443918
+505561	A Wide Bandwidth TIA with Low Power Consumption for PNN Prototyping	10.1109/apccas67402.2025.11376883
+505629	Massively parallel and programmable photonic differential equation solver	10.29026/oea.2026.250244
+505683	Real-time Spectrogram of 20 GHz Bandwidth Frequency Hopping Signals using a 6 GHz Detector	10.1109/mwp65272.2025.11371796
+505688	High-resolution photonic real-time Fourier transformation	10.1117/12.3106818
+505698	Characterizing power-dependent chirp dynamics of DML based on a time lens.	10.1364/ol.586389
+505723	Photonic-computing error correction through optical en-/decoder calibrations
+505784	Dual-Fiber Wavelength-Tuned Photonic-Delay Phase-Noise Measurement	10.1109/jlt.2025.3538128
+505811	Theoretical and simulated analysis of a 6 × 6 MZI-based optical neural network	10.1117/12.3047635
+505916	PIC-Based Continuous Frequency Tuning of the Optoelectronic Oscillator	10.1109/piere62470.2024.10804972
+505936	Online Axial Drift Measurement of Ball Screw Ends Using Dual-Wavelength Microwave Photonics	10.1364/ao.595934
+506080	Compute-and-Transmit Photonic Convolution Using a Microcomb-Driven 300 GHz Wireless Link	10.1364/oe.592110
+506155	Optoelectronic oscillator system with low phase noise based on a microwave multiplexor: evaluation of construction possi	10.32446/0368-1025it.2024-11-14-18
+506209	Dispersion-Aware Modeling Framework for Parallel Optical Computing
+506283	Wavelength-multiplexed computation with a large-scale 16×16 silicon photonic processor	10.1117/12.3078394
+506583	Optimizing the physical front end: microring neuromorphic sensing for weak RF signals	10.1117/12.3080787
+506728	Microwave Photonic Techniques in Phase-Noise Measurements of Microwave Sources: A Review of Fiber-Optic Delay-Line Metho	10.3390/photonics13010060
+506750	Sparse weight mapping and computation reuse strategy for scalable photonic matrix multiplication.	10.1364/oe.584125
+506846	Broadband linearly frequency-modulated signal generation utilizing ultrashort optical feedback in an optically injected 	10.1364/oe.587180
+506869	Light-Bound Transformers: Hardware-Anchored Robustness for Silicon-Photonic Computer Vision Systems
+506976	Optimal Design of Optoelectronic Combination of Optical Communication System Combined with Artificial Neural Network	10.1109/icaml64299.2024.00055
+506991	Stable and wideband-tunable optoelectronic oscillator utilizing a narrow-passband microwave photonic filter	10.1117/1.oe.63.11.118102
+507352	Photonic matrix multiplication circuit based on double racetrack resonator building blocks	10.1007/s11082-025-08524-2
+507404	A Nonvolatile Programmable Photonic Crystal Nanobeam Cavity Based on Sb 2 Se 3 for Photonic Neural Networks	10.1021/acsphotonics.5c02246
+507514	Photonic computing enabled end-to-end image compression and reconstruction with adjustable ratio and high-fidelity	10.1038/s41467-026-71296-0
+507576	Small-scale photonic Kolmogorov-Arnold networks using standard telecom nonlinear modules
+507599	Noise figure spectrum measurement of optical fiber amplifier in highly coherent microwave photonic link	10.1364/oe.587038
+507703	Unlocking High-Speed and High-Resolution Photonic-Swept Microwave Frequency Identification via Ringing Effect	10.1364/prj.579795
+507809	High-frequency tunable integrated optoelectronic oscillator for advanced communication systems	10.30574/ijsra.2026.19.2.0961
+508014	Optimizing Image Recognition: Advancements through Conditional Deep Learning for Energy Conservation	10.55041/ijsrem36248
+508105	Optical Computation-in-Communication enables low-latency, high-fidelity perception in telesurgery	10.48550/arxiv.2510.14058
+508173	High-speed PAM8 silicon photonics IM-DD system with artificial neural network equalization	10.1117/12.3036347
+508350	Method for compensating the constant component of noise in the reflectogram of a fiber-optic communication line under co	10.17586/2226-1494-2024-24-6-907-912
+508903	Photonic Random Matrix Generator with Minimal Layer Complexity	10.1109/siphotonics68911.2026.11520762
+508964	Resource-Optimal Programmable Photonics for Neural Networks	10.1364/cleo_si.2025.ss184_1
+509024	Seamless Conversion of a Photonic Convolution Output to a 300-GHz Wireless Transmitter	10.1364/cleo_si.2025.ss153_4
+509049	Photonic Dilated Convolution Operator Using Matched Dispersion Coefficient Mechanism	10.1109/acp66871.2025.11349774
+509051	Design and Implementation of a 6×6 MZI-Based Coherent Crossbar Array for Scalable Photonic Matrix Comnutation	10.1364/cleo_si.2025.ss172_6
+509058	Mode Conversion-Enabled Photonic Computing Core for Parallel Matrix-vector Multiplication	10.1109/oecc54135.2024.10975639
+509168	Error Correction for Photonic Matrix-Vector Multiplication Processors through Offsetting Optical En-/Decoder Calibration	10.1364/iprsn.2025.ith1b.3
+509395	Large-Scale, Zero-Static Power Photonic Accelerator via Non-Volatile Silicon Material Transformation in MZI Phase Shifte	10.1109/acp66871.2025.11350633
+509524	Optoelectronic Multiplication Emulator Based on FPGA	10.1109/edtm61175.2025.11041617
+509580	Quadrature- Lock Circuit for a Photonic-Delay Phase-Noise Meter	10.1109/foan63517.2024.10765654
+509588	Compact On-Chip Metalens Enabled Photonic Integrated Circuits for Ultrafast Fourier Transform-Based Convolutional Neural	10.1109/mems64181.2026.11419407
+509645	Photonic generation of flat microwave frequency combs based on stimulated Brillouin scattering and linear spectral filte	10.1364/ol.573036
+509855	Improving ASE-based Optoelectronic Oscillator Performance Using a Chirp-like Slicing Approach	10.1109/mwp65272.2025.11371937
+509969	Progress of an all-photonic network for a 6G mobile network in the IOWN Global Forum	10.1364/jocn.565631
+510009	N-ary Distributed Architecture Based on Noise-Aware Search for Large-Scale Photonic Convolutional Neural Networks	10.1109/acp66871.2025.11350451
+510016	Precise Transmission Delay Measurement in Microwave Photonic Links	10.1109/mwp65272.2025.11371841
+510059	Non-volatile programmable directional couplers for high-integration and low-loss photonic computing	10.1364/prj.582627
+510093	Lithium-niobate photonic integrated circuits for GHz, sub-picojoule/bit optical image processing	10.1117/12.3022398
+510121	Fine-Grained Diffractive Slab for Accurate and Low-Complexity On-Chip Photonic Convolution	10.1109/mwp65272.2025.11371975
+510282	Low-Complexity Photonic Wireless Channel Estimation System Based on Matrix- Condition-Number Theory	10.1109/lpt.2025.3545867
+510308	A comparative study of dual-tone MWP links based on dual-drive MZM and DPMZM for tackling 3IMDs profile	10.1515/joc-2025-0170
+510367	Nonvolatile PCM-driven photonic computing using programmable sub-wavelength digital metasurfaces.	10.1364/ol.565443
+510760	Optimal linear operation point control of silicon-based Mach-Zehnder modulator.	10.1364/oe.563164
+510965	Machine Learning and Optoelectronics for Automated Decision Support in Engineering Project Management	10.52710/mt.42
+510971	Microwave Photonic Multimode Injection-Locked Frequency Divider With a Wide Operational Range Based on an Optoelectronic	10.1109/tmtt.2024.3509412
+511299	Improving the Sensitivity of the Sensing Interrogation System Based on an Optoelectronic Oscillator Incorporating a Dual	10.3390/photonics13050499
+511320	Photonics-Enhanced Graph Convolutional Networks	10.48550/arxiv.2512.15549
+511405	Enhancing O-Band PAM Performance With a CNN at Equal Complexity to an FIR Filter	10.1109/jlt.2025.3633949
+511514	Deterministic-Frequency Optoelectronic Synthesizer Architecture Using Injection-Locked Oscillators	10.1109/mwp65272.2025.11371797
+511579	Black Phosphorus/Ferroelectric CuInP 2 S 6 Heterostructures Empowering Nonvolatile Photonic Convolutional Computing	10.1002/lpor.71189
+511601	Phase Noise Reduction in Optoelectronic Oscillator With Quadratic Fiber Bragg Grating Dispersion Engineering	10.1109/tim.2025.3551794
+511663	Independently Tunable Dual-Frequency Optoelectronic Oscillator With Single-Mode Operation via Cascaded Zero-Dispersion R	10.1109/jlt.2025.3632744
+511713	Bias Control for Mach-Zehnder Modulators: A Gradient-Based Optimization Approach	10.1109/tmtt.2025.3602740
+511754	Broadening Gain Margin of an Optoelectronic Oscillator for Stable Single-Mode Oscillation	10.1109/jlt.2025.3614387
+511823	Scalable photonic diffractive generators through sampling noises from scattering medium
+511836	Approaching physical limits of latent dimensionality in optical computing
+511950	Ultrahigh bandwidth signal processing and neuromorphic computing based on integrated Kerr microcombs	10.1117/12.3044362
+512019	Programmable Reconfigurable Packet-Optical 6G Front-/Mid-Haul Infrastructure	10.1109/icton67126.2025.11125182
+512202	Superstructured addressed fiber Bragg structures for differentiation and integration of UWB signal envelopes in microwav	10.1117/12.3070978
+512222	Non-Volatile Sb 2 S 3 -ITO Post-Fabrication Trimming for High-Precision Optical Convolutional Neural Networks	10.1002/lpor.71146
+512462	End-to-end image compression and reconstruction with ultrahigh speed and ultralow energy enabled by opto-electronic comp
+512481	Deep Learning and Optimization Approaches in Multi-Attack Detection using Forensics and Coherent Integrated Photonic Neu	10.65521/itsi-teee.v14i2.2830
+512517	Accurate high-frequency measurement of electro-optic phase modulators based on optical spectrum analysis and microwave f	10.1117/12.3044688
+512622	Software-Defined Reconfigurable Multi-Function Optoelectronic Oscillator	10.1109/jlt.2025.3626767
+512686	A Comprehensive Review of Multi-Attack Detection using Forensics and Coherent Integrated Photonic Neural Networks-based 	10.65521/ijacte.v14i2.2768
+512694	Microwave Photonic-Based Step Frequency Reflectometry for Electronic Circuit Defect Detection	10.1109/tmtt.2025.3542225
+512706	AI-Driven Self-assembled Nanophotonic Crystals for High-performance Optical Computing	10.52088/ijesty.v5i2.1363
+512756	Optimization of MZI-Based Photonic Neural Networks via Pseudo-Real Number Theory and GridNet Architecture	10.31449/inf.v50i7.11668
+512881	Integrated optoelectronic oscillator frequency tuning based on a variable optical time delay line in a loop-back	10.18127/j00338486-202412-14
+515111	Integrated Wideband Wireless Signal Receiver based on Cascaded Ring Modulators	10.1109/irmmw-thz61557.2025.11319735
+515363	Toward Large-Scale Photonics-Empowered AI Systems: From Physical Design Automation to System-Algorithm Co-Exploration	10.48550/arxiv.2601.00129
+518338	Recurrent Optical Spectrum Slicers as multi-λ processors for WDM optical equalization of IM/DD channels	10.1109/ecoc66593.2025.11263236
+519554	Microwave Photonic Multi-Mode Injection-Locked Frequency Divider With a Wide Operational Range Based on an Optoelectroni	10.1109/tmtt.2024.3509412
+520501	Multi-objective Bayesian Optimization with Human-in-the-Loop for Flexible Neuromorphic Electronics Fabrication	10.1039/D5TC03660G
+532994	Optoelectronic Oscillators for High-Quality Microwave Signal Generation	10.1109/radar53847.2021.10028283
+545741	Photonic A/D Converters and Terminal Processing
+546013	Multiscale Photonic Data Fusion Networks and Their Interfaces
+546580	Virtual Radio Free Space Network using Advanced Photonic Network and Radio-on-Fiber techniques
+547168	Microwave Photonic Links with Very Low (≈ 3 dB) Amplifierless Noise Figure	10.1007/978-1-4899-1480-4_29
+547561	Modelocked semiconductor laser clocks for applications in photonic analog to digital converters	10.1109/leos.2000.890840
+547803	Frequency-converted, polarization insensitive, and dispersion immune photonic link with Brillouin amplification	10.1109/mwp.1999.819695
+548060	Noise suppression properties of distributed balanced photodetectors for high performance RF photonic links	10.1109/cleo.1999.834246
+548127	Multitone photonic oscillator	10.1117/12.455442
+548200	Photonic synthesis of RF frequency	10.1109/leos.2001.969202
+548257	An ultra low jitter clock for photonic A/D converter	10.1109/cleo.1999.834041
+550429	Transmission performance evaluation of optical signals propagating in microwave photonic links	10.1109/mape.2005.1617945
+550500	Measurement of semiconductor optical index variation in photonic devices based on optical heterodyning microwave experim	10.1049/el:20030224
+550873	Spur-free dynamic range of photonic links using polarization modulation	10.1117/12.628070
+551000	Demonstration of an RF-photonic spectrum analyzer using ultrafast optical pulses	10.1364/fio.2003.wii4
+551286	High Linearity Wideband Coherent Amplitude Modulation (AM) Radio Frequency (RF)-Photonic Links	10.21236/ada440576
+551377	A photonic microwave source for optical applications	10.1117/12.627946
+553275	Major Advances in Microwave Photonic Signal Processing Including Implementation of Ultra-General Filters	10.1364/ofs.2006.fa1
+553406	A new architecture of photonic link with balanced receivers to reduce relative intensity noise of LD	10.1117/12.690927
+553548	Sampled fiber gratings for high-resolution and high-speed photonic signal processing	10.1109/imoc.2007.4404350
+554382	Multiwavelength microwave photonic systems with n-th order linearization	10.14711/thesis-b917831
+554383	Improved microwave figures of externally modulated photonic links with a multi-lasers source	10.1117/12.628815
+554606	Photonic A/D Conversion by Tuning Micro-resonator
+554992	Managing non-linear signal distortion in photonic time-stretch systems
+556638	Optical carrier proccessor of microwave/millimeter-wave photonic signals by using a fiber Bragg grating in transmission	10.1117/12.662992
+558605	Photonic time stretch analog -to -digital conversion for high resolution and real-time burst sampling of ultra-wideband 
+558942	Performance comparison of two analog photonic links employing a pair of directly modulated lasers and a balanced photode	10.1109/leos.2009.5343125
+559048	Single-shot, real-time full characterization of high-speed continuous optical signals based on ‘balanced’ ultrafast phot	10.1109/leos.2009.5343261
+559838	A feedforward system for dynamic equalization of a chirped laser source suitable For photonic analog-to-digital conversi	10.1117/12.820686
+565689	HyperLens: Quantifying Cognitive Effort in LLMs with Fine-grained Confidence Trajectory
+567604	Circuit Architecture Exploration for Optical Neural Network based on Integrated Nanophotonics
+568112	Real-time photonic sampling with improved signal-to-noise and distortion ratio using polarization-dependent modulators	10.1016/j.optcom.2017.12.019
+568731	Aspects of analog optical computing using nanophotonic structures (Conference Presentation)	10.1117/12.2528933
+569006	A Photonic Convolution Processor Based on Matched Pair of Arrayed Waveguide Gratings	10.1007/978-3-031-63378-2_42
+583253	The Photonic Delay Technique for Phase Noise Measurement of Microwave Oscillators	10.1364/josab.22.000987
+583275	RF and microwave photonic based signal processors of integral order using Kerr integrated micro-combs
+583471	Self-stabilized optoelectronic oscillator using optical feedback on integrated heterodyne source	10.1109/cleoe-eqec.2017.8086956
+583964	RF and microwave photonic signal generation abd processing using Kerr optical micro-combs
+584224	Effect of Time Delay on the Stability of Optoelectronic Oscillators Based on Whispering-Gallery Mode Resonators	10.1109/jqe.2016.2616129
+584285	Radio frequency and microwave photonic integrator based on soliton crystal Kerr microcombs	10.31219/osf.io/qxbsc
+584372	18 Terabit/s photonic digital signal processor for real time video images	10.36227/techrxiv.20696023
+584418	Modelling the Performance of Photonic Microwave Transversal Signal Processors based on Microcombs
+584634	A theoretical investigation of fiber phase sensitive amplifiers for applications	10.70675/02426166z9eacz4079z9d18zeee9df546592
+584821	Optical real-time Fourier transformation with kHz resolutions	10.1364/optica
+584891	Theoretical and experimental study of optical solutions for analog-to-digital conversion of high bit-rate signals	10.70675/04867080z376dz4107z92dbz517b9be781bb
+584958	Femto second sampler
+584981	Phase noise optoelectronic metrology system for microwaves photonics sources
+585620	Radio frequency and microwave spectrum channelizers based on Kerr micro-combs
+586176	On-chip multipurpose microwave frequency identification
+586401	Tunable optoelectronic oscillator based on silicon micro-ring resonator	10.1364/oedi.2019.ow3c.1
+586895	Opto-RF characterization of an integrated ring resonator for the development of optoelectronic oscillators
+587297	Analyzing the performance of microcomb based microwave photonic transversal filters with different input waveforms
+587593	Comparison of the performance of RF photonic transversal signal processors based on microcombs using discrete components
+587675	Reconfigurable microwave intensity differentiator based on integrated microcombs
+587925	The use of feedback control in microwave photonic transversal filters with microcombs
+587960	Performance, analysis and design of photonic spectral microwave filters based on microcombs	10.31219/osf.io/p3xfe
+589026	Dynamic matrix multiplications in memory with photonics and phase-change materials	10.70675/1d6092f1z2c59z4af2z8518z2c4c0a578d32
+589154	Study of optoelectronic and optical feedback for the applications to microwave photonic filter and random signal generat
+604201	Deep Physical Neural Networks based on Ultrafast Nonlinear Optics	10.1364/np.2022.npm3g.4
+605021	Physical Neural Network Based on Kolmogorov Arnold Representation Theorem for Solving Kuramoto-Sivashinsky Equation	10.1109/bddm68348.2025.11442221
+605864	Thermal Anomaly Detection using Physics Aware Neuromorphic Networks: Comparison between Raw and L1C Sentinel-2 Data

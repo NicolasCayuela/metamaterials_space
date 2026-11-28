@@ -1,0 +1,1805 @@
+34	A variational eigenvalue solver on a photonic quantum processor	10.1038/ncomms5213
+144	Linear optical quantum computing with photonic qubits	10.1103/revmodphys.79.135
+1074	Demonstration of a small programmable quantum computer with atomic qubits	10.1038/nature18648
+1113	Towards quantum chemistry on a quantum computer.	10.1038/nchem.483
+1140	Boson Sampling on a Photonic Chip	10.1126/science.1231692
+1656	Experimental entanglement of six photons in graph states	10.1038/nphys507
+1690	Experimental demonstration of memory-enhanced quantum communication	10.1038/s41586-020-2103-5
+1732	Photonic Boson Sampling in a Tunable Circuit	10.1126/science.1231440
+1746	All-photonic quantum repeaters	10.1038/ncomms7787
+1878	Quantum circuits with many photons on a programmable nanophotonic chip	10.1038/s41586-021-03202-1
+1966	Beating the channel capacity limit for linear photonic superdense coding	10.1038/nphys919
+2016	Large-scale silicon quantum photonics implementing arbitrary two-qubit processing	10.1038/s41566-018-0236-y
+2090	Qudits and High-Dimensional Quantum Computing	10.3389/fphy.2020.589504
+2137	Ultra-large-scale continuous-variable cluster states multiplexed in the time domain	10.1038/nphoton.2013.287
+2318	Integrated multimode interferometers with arbitrary designs for photonic boson sampling	10.1038/nphoton.2013.112
+2467	Shor’s Quantum Factoring Algorithm on a Photonic Chip	10.1126/science.1173731
+2506	Demonstration of Blind Quantum Computing	10.1126/science.1214707
+2552	Fusion-based quantum computation	10.1038/s41467-023-36493-1
+2700	New class of quantum error-correcting codes for a bosonic mode	10.1103/physrevx.6.031006
+2720	Quantum discord as resource for remote state preparation	10.1038/nphys2377
+2848	High-Dimensional Quantum Communication: Benefits, Progress, and Future Challenges	10.1002/qute.201900038
+2857	Deterministic generation of a two-dimensional cluster state	10.1126/science.aay4354
+2919	Experimental demonstration of a BDCZ quantum repeater node	10.1038/nature07241
+3239	Photonic quantum metrology	10.1116/5.0007577
+3408	Simple quantum computer.	10.1103/physreva.52.3489
+3777	Strawberry Fields: A Software Platform for Photonic Quantum Computing	10.22331/q-2019-03-11-129
+3883	Experimental superposition of orders of quantum gates	10.1038/ncomms8913
+4008	Blueprint for a Scalable Photonic Fault-Tolerant Quantum Computer	10.22331/q-2021-02-04-392
+4056	Quantum Teleportation in High Dimensions.	10.1103/physrevlett.123.070505
+4080	Photonic State Tomography	10.1016/s1049-250x(05)52003-2
+4297	Almost-linear time decoding algorithm for topological codes	10.22331/q-2021-12-02-595
+4494	High-speed linear optics quantum computing using active feed-forward	10.1038/nature05346
+4670	Complete experimental toolbox for alignment-free quantum communication	10.1038/ncomms1951
+4699	Strawberry Fields: A Software Platform for Photonic Quantum Computing	10.22331/q-2019-03-11-129
+4922	Computing prime factors with a Josephson phase qubit quantum processor	10.1038/nphys2385
+4990	Linear optical controlled- NOT gate in the coincidence basis	10.1103/physreva.65.062324
+5035	A programmable qudit-based quantum processor	10.1038/s41467-022-28767-x
+5089	Active learning machine learns to create new quantum experiments	10.1073/pnas.1714936115
+5139	Experimental demonstration of a compiled version of Shor's algorithm with quantum entanglement.	10.1103/physrevlett.99.250505
+5168	Maximum efficiency of a linear-optical Bell-state analyzer	10.1007/s003400000484
+5263	Quantum generalisation of feedforward neural networks	10.1038/s41534-017-0032-4
+5377	Experimental non-classicality of an indivisible quantum system	10.1038/nature10119
+5490	Experimental quantum Hamiltonian learning	10.1038/nphys4074
+5878	Deterministic quantum teleportation of photonic quantum bits by a hybrid technique	10.1038/nature12366
+5910	Frequency-encoded photonic qubits for scalable quantum information processing	10.1364/optica.4.000008
+5969	Remote preparation of single-photon "hybrid" entangled and vector-polarization States.	10.1103/physrevlett.105.030407
+6221	Invited Article: Generation of one-million-mode continuous-variable cluster state by unlimited time-domain multiplexing	10.1063/1.4962732
+6296	A versatile single-photon-based quantum computing platform	10.1038/s41566-024-01403-4
+6453	Demonstration of a compiled version of Shor's quantum factoring algorithm using photonic qubits.	10.1103/physrevlett.99.250504
+7030	Distributed quantum computing across an optical network link	10.1038/s41586-024-08404-x
+7374	Freely Scalable Quantum Technologies using Cells of 5-to-50 Qubits with Very Lossy and Noisy Photonic Links	10.1103/physrevx.4.041041
+7413	Experimental validation of photonic boson sampling	10.1038/nphoton.2014.135
+7493	Quantum optical neural networks	10.1038/s41534-019-0174-7
+7849	Witnessing eigenstates for quantum simulation of Hamiltonian spectra	10.1126/sciadv.aap9646
+7998	Efficient measurement of quantum dynamics via compressive sensing.	10.1103/physrevlett.106.100401
+8042	Conclusive quantum steering with superconducting transition-edge sensors	10.1038/ncomms1628
+8263	Overcoming Noise in Entanglement Distribution	10.1103/physrevx.9.041042
+8382	Learning quantum systems	10.1038/s42254-022-00552-1
+8798	Permutationally invariant quantum tomography.	10.1103/physrevlett.105.250403
+8802	Entanglement-based machine learning on a quantum computer.	10.1103/physrevlett.114.110504
+8944	Scaling and networking a modular photonic quantum computer	10.1038/s41586-024-08406-9
+9125	Experimental Quantum Teleportation of a Two-Qubit Composite System	10.1038/nphys417
+9153	Very-large-scale integrated quantum graph photonics	10.1038/s41566-023-01187-z
+9352	High-threshold fault-tolerant quantum computation with analog quantum error correction	10.1103/physrevx.8.021054
+9384	Negative quasi-probability as a resource for quantum computation	10.1088/1367-2630/14/11/113011
+9409	Efficient generation of entangled multi-photon graph states from a single atom	10.1038/s41586-022-04987-5
+9513	Quantum information and computation for chemistry	10.1002/9781118742631
+10399	Boson Sampling with Single-Photon Fock States from a Bright Solid-State Source.	10.1103/physrevlett.118.130503
+11032	An experimental test of noncontextuality without unphysical idealizations	10.1038/ncomms11780
+11205	Photonic implementation of boson sampling: a review	10.1117/1.ap.1.3.034001
+11289	Logical states for fault-tolerant quantum computation with propagating light	10.1126/science.adk7560
+12194	Time-Bin-Encoded Boson Sampling with a Single-Photon Device.	10.1103/physrevlett.118.190501
+12407	Experimental Bayesian Quantum Phase Estimation on a Silicon Photonic Chip.	10.1103/physrevlett.118.100503
+12531	A quantum Fredkin gate	10.1126/sciadv.1501531
+12833	Machine learning method for state preparation and gate synthesis on photonic quantum computers	10.1088/2058-9565/aaf59e
+13175	Permanents in linear optical networks	10.48550/arxiv.quant-ph/0406127
+13338	High-dimensional optical quantum logic in large operational spaces	10.1038/s41534-019-0173-8
+13422	Deterministic multi-mode gates on a scalable photonic quantum computing platform	10.1038/s41567-021-01296-y
+13429	Experimental verification of quantum computation	10.1038/nphys2763
+14014	Efficient Multiphoton Sampling of Molecular Vibronic Spectra on a Superconducting Bosonic Processor	10.1103/physrevx.10.021060
+14280	Linear optical quantum computing in a single spatial mode.	10.1103/physrevlett.111.150501
+14536	Experimental quantum repeater without quantum memory	10.1038/s41566-019-0468-5
+14545	Deterministic generation of all-photonic quantum repeaters from solid-state emitters	10.1103/physrevx.7.041023
+14697	SeQUeNCe: a customizable discrete-event simulator of quantum networks	10.1088/2058-9565/ac22f6
+14850	Creation of memory-memory entanglement in a metropolitan quantum network	10.1038/s41586-024-07308-0
+14884	Direct characterization of quantum dynamics.	10.1103/physrevlett.97.170501
+15283	Optically generated 2-dimensional photonic cluster state from coupled quantum dots	10.1103/physrevlett.105.093601
+15344	Designing quantum memories with embedded control: photonic circuits for autonomous quantum error correction.	10.1103/physrevlett.105.040502
+15463	Heralded noiseless amplification of a photon polarization qubit	10.1038/nphys2469
+15466	Experimental verification of multipartite entanglement in quantum networks	10.1038/ncomms13251
+15982	Continuous-variable quantum computing in the quantum optical frequency comb	10.1088/1361-6455/ab526f
+16502	High-dimensional quantum cloning and applications to quantum hacking	10.1126/sciadv.1601915
+16679	Reliable quantum certification of photonic state preparations	10.1038/ncomms9498
+16815	Programmable four-photon graph states on a silicon chip	10.1038/s41467-019-11489-y
+17024	Progress towards practical qubit computation using approximate Gottesman-Kitaev-Preskill codes	10.1103/physreva.101.032315
+17387	Quantifying Photonic High-Dimensional Entanglement.	10.1103/physrevlett.118.110501
+18378	Experimental Realization of Quantum Tomography of Photonic Qudits via Symmetric Informationally Complete Positive Operat	10.1103/physrevx.5.041006
+18411	Error-protected qubits in a silicon photonic chip	10.1038/s41567-021-01333-w
+18615	Entanglement of spin waves among four quantum memories	10.1038/nature09568
+18822	Signifying quantum benchmarks for qubit teleportation and secure quantum communication using Einstein-Podolsky-Rosen ste	10.1103/physreva.88.062338
+19025	Rate-distance tradeoff and resource costs for all-optical quantum repeaters	10.1103/physreva.95.012304
+19285	Simulating boson sampling in lossy architectures	10.22331/q-2019-08-05-169
+19513	Conversion of Gaussian states to non-Gaussian states using photon-number-resolving detectors	10.1103/physreva.100.052301
+19944	Factoring with Qutrits: Shor's Algorithm on Ternary and Metaplectic Quantum Architectures	10.1103/physreva.96.012306
+20231	Integrated photonic source of Gottesman-Kitaev-Preskill qubits	10.1038/s41586-025-09044-5
+20997	Efficient quantum walk on a quantum processor	10.1038/ncomms11511
+21819	Experimental device-independent tests of classical and quantum dimensions	10.1038/nphys2333
+22369	Fault-Tolerant Continuous-Variable Measurement-based Quantum Computation Architecture	10.1103/prxquantum.2.030325
+23133	Architectural design for a topological cluster state quantum computer	10.1088/1367-2630/11/8/083032
+23362	Extending Quantum Links: Modules for Fiber- and Memory-Based Quantum Repeaters	10.1002/qute.201900141
+23697	A quantum router architecture for high-fidelity entanglement flows in quantum networks	10.1038/s41534-022-00582-8
+23993	A two-qubit photonic quantum processor and its application to solving systems of linear equations	10.1038/srep06115
+24023	Hybrid quantum logic and a test of Bell’s inequality using two different atomic isotopes	10.1038/nature16184
+25007	Quantum mutual information capacity for high-dimensional entangled states.	10.1103/physrevlett.108.143603
+25045	Variational quantum unsampling on a quantum photonic processor	10.1038/s41567-019-0747-6
+25330	Path-polarization hyperentangled and cluster states of photons on a chip	10.1038/lsa.2016.64
+25353	Complete logic Bell-state analysis assisted with photonic Faraday rotation	10.1103/physreva.92.042314
+25595	Efficient Toffoli Gates Using Qudits	10.1103/PhysRevA.75.022313
+25719	Entanglement distribution over 150 km in wavelength division multiplexed channels for quantum cryptography	10.1002/lpor.201500258
+25744	Fault-tolerant resource estimate for quantum chemical simulations: Case study on Li-ion battery electrolyte molecules	10.1103/physrevresearch.4.023019
+26487	Observation of non-locality sharing among three observers with one entangled pair via optimal weak measurement	10.1038/s41534-018-0115-x
+26513	Testing Real Quantum Theory in an Optical Quantum Network.	10.1103/physrevlett.128.040402
+27674	Experimental quantum tomography of photonic qudits via mutually unbiased basis.	10.1364/oe.19.003542
+27782	Quantum bit regeneration.	10.1103/physrevlett.76.4281
+27831	Self-testing nonprojective quantum measurements in prepare-and-measure experiments	10.1126/sciadv.aaw6664
+28728	Conclusive Experimental Demonstration of One-Way Einstein-Podolsky-Rosen Steering	10.1103/physrevlett.121.100401
+28991	Experimental test of universal complementarity relations.	10.1103/physrevlett.110.220402
+29001	Mapping coherence in measurement via full quantum tomography of a hybrid optical detector	10.1038/nphoton.2012.107
+29004	Experimental violation of local causality in a quantum network	10.1038/ncomms14775
+29483	Interleaving: Modular architectures for fault-tolerant photonic quantum computing	10.48550/arxiv.2103.08612
+29685	Experimental statistical signature of many-body quantum interference	10.1038/s41566-018-0097-4
+29879	Experimental demonstration of nonbilocal quantum correlations	10.1126/sciadv.1602743
+29897	Percolation thresholds for photonic quantum computing	10.1038/s41467-019-08948-x
+30323	Computer-inspired quantum experiments	10.1038/s42254-020-0230-4
+30753	Self-testing non-projective quantum measurements in prepare-and-measure experiments	10.1126/sciadv.aaw6664
+31405	High-Dimensional Pixel Entanglement: Efficient Generation and Certification	10.22331/q-2020-12-24-376
+31421	Perceval: A Software Platform for Discrete Variable Photonic Quantum Computing	10.22331/q-2023-02-21-931
+31915	Quantum Machine Learning over Infinite Dimensions.	10.1103/physrevlett.118.080501
+32235	Experimental optimal cloning of four-dimensional quantum states of photons.	10.1103/physrevlett.105.073602
+33203	Robust and Efficient High-Dimensional Quantum State Tomography	10.1103/physrevlett.126.100402
+33333	Bound States for Magic State Distillation in Fault-Tolerant Quantum Computation	10.1103/physrevlett.104.030503
+34036	Simulating realistic non-Gaussian state preparation	10.1103/physreva.100.022341
+34317	Classical simulation of photonic linear optics with lost particles	10.1088/1367-2630/aadfa8
+34660	Quantum experiments and graphs II: Quantum interference, computation, and state generation	10.1073/pnas.1815884116
+34673	High-fidelity quantum state evolution in imperfect photonic integrated circuits	10.1103/physreva.92.032322
+34735	Experimental learning of quantum states	10.1126/sciadv.aau1946
+34951	Characterizing Multipartite Entanglement with Moments of Random Correlations	10.1103/physrevlett.122.120505
+35953	Experimental test of nonlocal causality	10.1126/sciadv.1600162
+35975	Creation of Entangled Photonic States Using Linear Optics	10.48550/arxiv.2106.13825
+36569	Advances in Quantum Dense Coding	10.1002/qute.201900011
+37183	Robust quantum network architectures and topologies for entanglement distribution	10.1103/physreva.97.012335
+37393	The efficiencies of generating cluster states with weak nonlinearities	10.1088/1367-2630/9/6/193
+37402	Experimental quantum coding against qubit loss error	10.1073/pnas.0800740105
+38655	Nonreciprocal Dzyaloshinskii-Moriya Magnetoacoustic Waves.	10.1103/physrevlett.125.217203
+39246	Scalable on-chip quantum state tomography	10.1038/s41534-018-0063-5
+39350	Active volume: An architecture for efficient fault-tolerant quantum computers with limited non-local connections	10.48550/arxiv.2211.15465
+39648	Reconstruction of a Photonic Qubit State with Reinforcement Learning	10.1002/qute.201800074
+40109	Entangling measurements for multiparameter estimation with two qubits	10.1088/2058-9565/aa9212
+40121	Quantum Phase Estimation with Time-Frequency Qudits in a Single Photon	10.1002/qute.201900074
+40137	Fault-Tolerant Quantum Computation with Static Linear Optics	10.1103/prxquantum.2.040353
+40604	Percolation based architecture for cluster state creation using photon-mediated entanglement between atomic memories	10.1038/s41534-019-0215-2
+40890	All-optical long-distance quantum communication with Gottesman-Kitaev-Preskill qubits	10.1103/physrevresearch.3.033118
+40910	Remote-Entanglement Protocols for Stationary Qubits with Photonic Interfaces	10.1103/prxquantum.5.010202
+40914	Fusion of deterministically generated photonic graph states	10.1038/s41586-024-07357-5
+41276	Reconstruction of a Photonic Qubit State with Reinforcement Learning	10.1002/qute.201800074
+41588	State-independent experimental test of quantum contextuality in an indivisible system.	10.1103/physrevlett.109.150401
+42365	Teleportation-based realization of an optical quantum two-qubit entangling gate	10.1073/pnas.1005720107
+42705	Fundamental building block for all-optical scalable quantum networks	10.1103/physreva.100.052303
+42738	Experimental Measurement-Device-Independent Quantum Steering and Randomness Generation Beyond Qubits	10.1103/physrevlett.123.170402
+44315	Photonic module: An on-demand resource for photonic entanglement	10.1103/physreva.76.052312
+44379	Simple preparation of Bell and Greenberger-Horne-Zeilinger states using ultrastrong-coupling circuit QED	10.1103/physreva.98.062327
+44382	Production of photonic universal quantum gates enhanced by machine learning	10.1103/physreva.100.012326
+44966	Simple method of generating and distributing frequency-entangled qudits	10.1088/2058-9565/1/1/015004
+45273	Postselection-Loophole-Free Bell Violation with Genuine Time-Bin Entanglement	10.1103/physrevlett.121.190401
+45764	Calculating unknown eigenvalues with a quantum algorithm	10.1038/nphoton.2012.360
+45792	Experimental Demonstration of Self-Guided Quantum Tomography.	10.1103/physrevlett.117.040402
+45871	Realizing an Entanglement-Based Multiuser Quantum Network with Integrated Photonics	10.1103/physrevapplied.18.024059
+45897	Quantum key distribution implemented with d-level time-bin entangled photons	10.1038/s41467-024-55345-0
+46428	Computer-inspired concept for high-dimensional multipartite quantum gates	10.1103/physrevlett.125.050501
+46695	Noisy quantum teleportation: An experimental study on the influence of local environments	10.1103/physreva.90.042332
+46740	Experimental time-reversed adaptive Bell measurement towards all-photonic quantum repeaters	10.1038/s41467-018-08099-5
+46755	Conceptual Understanding through Efficient Automated Design of Quantum Optical Experiments	10.1103/physrevx.11.031044
+47121	Transmission of photonic polarization states through 55-m water: towards air-to-sea quantum communication	10.1364/prj.7.000a40
+47129	Quantum Computing: Navigating the Future of Computation, Challenges, and Technological Breakthroughs	10.3390/quantum6040039
+47459	Topological cluster state quantum computing	10.26421/qic9.9-10-1
+47619	Photonic implementation for the topological cluster-state quantum computer	10.1103/physreva.82.032332
+48597	Experimental distribution of entanglement with separable carriers.	10.1103/physrevlett.111.230504
+48717	Quantum computing with multidimensional continuous-variable cluster states in a scalable photonic platform	10.1103/physrevresearch.2.023138
+49728	Quantum data compression of a qubit ensemble.	10.1103/physrevlett.113.160504
+50838	Is high-dimensional photonic entanglement robust to noise?	10.1116/5.0033889
+51852	Bell-inequality violation with entangled photons, free of the coincidence-time loophole	10.1103/physreva.90.032107
+51867	Qudit-Teleportation for photons with linear optics	10.1038/srep04543
+51943	Experimental adaptive Bayesian estimation of multiple phases with limited data	10.1038/s41534-020-00326-6
+53043	Device-Independent Certification of a Nonprojective Qubit Measurement.	10.1103/physrevlett.117.260401
+53150	Photonic Source of Heralded Greenberger-Horne-Zeilinger States.	10.1103/physrevlett.132.130604
+53374	Quantum entanglement enhances the capacity of bosonic channels with memory	10.1103/physreva.72.042330
+53563	Experimental Validation of Quantum Steering Ellipsoids and Tests of Volume Monogamy Relations	10.1103/physrevlett.122.070402
+54342	Nonlocal photonic quantum gates over 7.0 km	10.1038/s41467-024-52912-3
+55474	Entanglement-based linear-optical qubit amplifier	10.1103/physreva.88.012327
+55538	Statistical Properties of the Quantum Internet.	10.1103/physrevlett.124.210501
+55582	Reconfigurable continuously-coupled 3D photonic circuit for Boson Sampling experiments	10.1038/s41534-022-00568-6
+55631	Deep reinforcement learning for quantum multiparameter estimation	10.1117/1.ap.5.1.016005
+55919	Quantum experiments and graphs. III. High-dimensional and multiparticle entanglement	10.1103/physreva.99.032338
+55926	Quantum multiplexing	10.1103/physreva.99.022337
+56356	Experimental few-copy multi-particle entanglement detection	10.1038/s41567-019-0550-4
+56618	2D quantum computation with 3D topological codes	10.48550/arxiv.1810.09571
+56766	Experimentally exploring compressed sensing quantum tomography	10.1088/2058-9565/aa6ae2
+56849	Experimental Property Reconstruction in a Photonic Quantum Extreme Learning Machine.	10.1103/physrevlett.132.160802
+57300	Quantum communication with time-bin entanglement over a wavelength-multiplexed fiber network	10.1063/5.0073040
+58273	High-fidelity four-photon GHZ states on chip	10.1038/s41534-024-00830-z
+58605	Demonstration of analyzers for multimode photonic time-bin qubits	10.1103/physreva.97.043847
+58733	Generation of arbitrary all-photonic graph states from quantum emitters	10.1088/1367-2630/ab193d
+59462	Optimal synthesis of the Fredkin gate in a multilevel system	10.1088/1367-2630/ab8e13
+59478	Digital Discovery of 100 diverse Quantum Experiments with PyTheus	10.22331/q-2023-12-12-1204
+59594	Experimentally modeling stochastic processes with less memory by the use of a quantum processor	10.1126/sciadv.1601302
+59606	Calibration of Quantum Sensors by Neural Networks.	10.1103/physrevlett.123.230502
+59650	High-Threshold Quantum Computing by Fusing One-Dimensional Cluster States.	10.1103/physrevlett.131.120603
+61018	Proposal for Microwave Boson Sampling.	10.1103/physrevlett.117.140505
+61143	An atomic boson sampler	10.1038/s41586-024-07304-4
+61582	ON states as resource units for universal quantum computation with photonic architectures	10.1103/physreva.97.062315
+62051	Simple preparation of Bell and GHZ states using ultrastrong-coupling circuit QED	10.1103/physreva.98.062327
+62388	Multipartite entanglement analysis from random correlations	10.1038/s41534-020-0281-5
+62548	Classical simulation of linear optics subject to nonuniform losses	10.22331/q-2020-05-14-267
+62619	Classical Shadow Tomography for Continuous Variables Quantum Systems	10.1109/tit.2024.3357972
+63910	Hardy's paradox and violation of a state-independent Bell inequality in time.	10.1103/physrevlett.106.200402
+64106	How to compute a 256-bit elliptic curve private key with only 50 million Toffoli gates	10.48550/arxiv.2306.08585
+64416	Implementation of projective measurements with linear optics and continuous photon counting	10.1103/physreva.71.022318
+64539	Quantum entanglement creation for distant quantum memories via time-bin multiplexing	10.1103/physreva.104.062409
+64541	Cloning entangled photons to scales one can see	10.1103/physreva.82.053814
+65601	Certifying an Irreducible 1024-Dimensional Photonic State Using Refined Dimension Witnesses.	10.1103/physrevlett.120.230503
+65664	Photonic resource state generation from a minimal number of quantum emitters	10.1038/s41534-022-00522-6
+65724	Dissipative ground state preparation and the Dissipative Quantum Eigensolver	10.48550/arxiv.2303.11962
+66106	Photonic graph state generation from quantum dots and color centers for quantum communications	10.1103/physrevb.98.085303
+67355	Resource-Efficient Topological Fault-Tolerant Quantum Computation with Hybrid Entanglement of Light.	10.1103/physrevlett.125.060501
+67460	Near-deterministic hybrid generation of arbitrary photonic graph states using a single quantum emitter and linear optics	10.22331/q-2023-04-27-992
+67833	Measuring measurement	10.1038/nphys1133
+68989	Entropy power inequalities for qudits	10.1063/1.4950785
+69049	Cost-reduced all-Gaussian universality with the Gottesman-Kitaev-Preskill code: Resource-theoretic approach to cost anal	10.1103/physrevresearch.2.023270
+69741	Witnessing Genuine Multiphoton Indistinguishability	10.1103/physrevlett.122.063602
+69754	A deterministic qudit-dependent high-dimensional photonic quantum gate with weak cross-kerr nonlinearity	10.1016/j.optlastec.2024.111440
+70775	Experimental scheme for qubit and qutrit symmetric informationally complete positive operator-valued measurements using 	10.1103/physreva.86.062107
+70777	Bounding the speed of `spooky action at a distance'	10.1103/physrevlett.110.260407
+70866	Scalable Generation of Multiphoton Entangled States by Active Feed-Forward and Multiplexing.	10.1103/physrevlett.129.150501
+70958	Heralded Three-Photon Entanglement from a Single-Photon Source on a Photonic Chip.	10.1103/physrevlett.132.130603
+70973	Deterministic and reconfigurable graph state generation with a single solid-state quantum emitter	10.1038/s41467-025-59693-3
+71335	Weak nonlinearities and cluster states	10.1103/physreva.75.042323
+72750	Ultrafast fault-tolerant long-distance quantum communication with static linear optics	10.1103/physreva.95.012327
+72780	Multiphoton Graph States from a Solid-State Single-Photon Source	10.1021/acsphotonics.0c00192
+72781	Deterministic Generation of Loss-Tolerant Photonic Cluster States with a Single Quantum Emitter.	10.1103/physrevlett.125.223601
+72877	Resource-efficient photonic quantum computation with high-dimensional cluster states	10.1038/s41566-024-01524-w
+72904	Faster quantum chemistry simulations on a quantum computer with improved tensor factorization and active volume compilat	10.1103/yngp-5fpm
+73432	Solving systems of linear equations on a quantum computer	10.48550/arxiv.1302.1210
+74757	Time-Bin and Polarization Superdense Teleportation for Space Applications	10.1103/physrevapplied.14.014044
+74782	Resource-efficient high-dimensional subspace teleportation with a quantum autoencoder	10.1126/sciadv.abn9783
+75234	Encoding, manipulating and measuring quantum information in optics	10.14264/136626
+76831	Relative multiplexing for minimising switching in linear-optical quantum computing	10.1088/1367-2630/aa7095
+78668	Zero-Added-Loss Entangled-Photon Multiplexing for Ground- and Space-Based Quantum Networks	10.1103/physrevapplied.19.054029
+78678	Quantum machine learning with Adaptive Boson Sampling via post-selection	10.1038/s41467-025-55877-z
+78855	The effect of turbulence on entanglement-based free-space quantum key distribution with photonic orbital angular momentu	10.1088/2040-8978/18/6/064002
+78898	Towards the standardization of quantum state verification using optimal strategies	10.1038/s41534-020-00317-7
+80382	Resource-efficient measurement device independent entanglement witness	10.1103/physrevlett.116.190501
+81848	Resource-efficient analyzer of Bell and Greenberger-Horne-Zeilinger states of multiphoton systems	10.1103/physreva.100.052302
+83348	Test of mutually unbiased bases for six-dimensional photonic quantum systems	10.1038/srep02726
+83553	OneQ: A Compilation Framework for Photonic One-Way Quantum Computation	10.1145/3579371.3589047
+83573	All-optical quantum computing using cubic phase gates	10.1103/physrevresearch.6.023332
+83603	Programmable photonic integrated meshes for modular generation of optical entanglement links	10.1038/s41534-023-00708-6
+83637	Demonstration of hypergraph-state quantum information processing	10.1038/s41467-024-46830-7
+84057	Efficient construction of photonic quantum-computational clusters	10.1103/physreva.73.064303
+85776	A Spin-Optical Quantum Computing Architecture	10.22331/q-2024-07-24-1423
+85901	Experimental amplification of an entangled photon: what if the detection loophole is ignored?	10.1088/1367-2630/13/6/063031
+86119	Temporal distinguishability in Hong-Ou-Mandel interference for harnessing high-dimensional frequency entanglement	10.1038/s41534-021-00504-0
+86196	Measuring dimensionality and purity of high-dimensional entangled states	10.1038/s41467-021-25447-0
+86241	Tailoring Fusion-Based Photonic Quantum Computing Schemes to Quantum Emitters	10.1103/prxquantum.6.020304
+86860	Quantum repeaters and computation by a single module: Remote nondestructive parity measurement	10.1103/physreva.85.062309
+86875	Exact gate decompositions for photonic quantum computing	10.1103/physreva.99.022341
+86959	Classical simulability of noisy boson sampling	10.48550/arxiv.1809.01953
+88108	Possible bandgap values of graphene-like ZnO in density functional theory corrected by the Hubbard U term and HSE hybrid	10.1016/j.mtcomm.2019.100756
+88374	Fault-Tolerant Logical Measurements via Homological Measurement	10.1103/physrevx.15.021088
+88526	Teleporting photonic qudits using multimode quantum scissors	10.1038/srep03548
+88538	Quantum-enhanced tomography of unitary processes	10.1364/optica.2.000510
+88599	Deterministic local doubling of W states	10.1364/josab.33.002313
+88724	Einstein-Podolsky-Rosen steering in two-sided sequential measurements with one entangled pair	10.1103/physreva.105.032211
+88827	Variational quantum algorithm for experimental photonic multiparameter estimation	10.1038/s41534-024-00821-0
+89465	Certification of high-dimensional entanglement and Einstein-Podolsky-Rosen steering with cold atomic quantum memory	10.1103/physreva.98.042126
+90438	Realizable receivers for discriminating arbitrary coherent-state waveforms and multi-copy quantum states near the quantu	10.1103/physreva.89.032318
+91123	Switch networks for photonic fusion-based quantum computing	10.48550/arxiv.2109.13760
+91365	Experimental Demonstration of Four-Dimensional Photonic Spatial Entanglement between Multi-core Optical Fibres	10.1038/s41598-017-04444-8
+91388	Real-time imaging of spin-to-orbital angular momentum hybrid remote state preparation	10.1103/physreva.92.022321
+91400	Satellite-Based Photonic Quantum Networks Are Small-World	10.1103/prxquantum.2.010304
+92189	Linear-optical hyperentanglement-assisted quantum error-correcting code	10.1103/physreva.79.022305
+92215	High Performance Quantum Computing	10.2201/niipi.2011.8.6
+93387	Witnessing genuine multi-photon indistinguishability	10.1103/physrevlett.122.063602
+94025	Experimental observation of impossible-to-beat quantum advantage on a hybrid photonic system.	10.1103/physrevlett.108.090501
+94189	Loophole-Free Bell Test Based on Local Precertification of Photon's Presence	10.1103/physrevx.2.021010
+94403	Pearson correlation coefficient as a measure for certifying and quantifying high-dimensional entanglement	10.1103/physreva.101.022112
+94511	Simulating complex networks in phase space: Gaussian boson sampling	10.1103/physreva.105.012427
+94550	Frequency-bin entanglement-based quantum key distribution	10.1038/s41534-025-00991-5
+94571	Optimizing Graph Codes for Measurement-Based Loss Tolerance	10.1103/prxquantum.4.020328
+96665	Automated Discovery of Autonomous Quantum Error Correction Schemes	10.1103/prxquantum.3.020302
+96719	A comprehensive analysis of structural, electronic, optical, mechanical, thermodynamic, and thermoelectric properties of	10.1016/j.inoche.2024.113607
+96983	Experimental multipartite entanglement and randomness certification of the W state in the quantum steering scenario	10.1088/2058-9565/aa629b
+97040	Skyrmions: topological structures, properties, and applications	10.1080/00107514.2018.1515259
+97142	Implementing the Aharon-Vaidman quantum game with a Young type photonic qutrit	10.1103/physreva.86.012321
+97338	Experimental adaptive process tomography	10.1103/physreva.95.012302
+97478	Experimental multiparameter quantum metrology in adaptive regime	10.1103/physrevresearch.5.013138
+97573	Qudit-based variational quantum eigensolver using photonic orbital angular momentum states	10.1126/sciadv.ado3472
+98532	Aharon-Vaidman quantum game with a Young-type photonic qutrit	10.1103/physreva.86.012321
+98599	Interleaving: Modular architectures for fault-tolerant photonic quantum\n computing	10.48550/arxiv.2103.08612
+100092	High-Photon-Loss Threshold Quantum Computing Using GHZ-State Measurements.	10.1103/physrevlett.133.050604
+100355	Loss-resilient photonic entanglement swapping using optical hybrid states	10.1103/physreva.94.062337
+100405	Experimental implementation of a quantum optical state comparison amplifier.	10.1103/physrevlett.114.120505
+100417	Optimal experimental demonstration of error-tolerant quantum witnesses	10.1103/physreva.95.032122
+100476	Designing quantum information processing via structural physical approximation	10.1088/1361-6633/aa7d45
+100575	All-Photonic Architecture for Scalable Quantum Computing with Greenberger-Horne-Zeilinger States	10.1103/prxquantum.3.030309
+100649	Graph-theoretical optimization of fusion-based graph state generation	10.22331/q-2023-12-20-1212
+100682	High-dimensional discrete Fourier transform gates with a quantum frequency processor.	10.1364/oe.454677
+101353	Efficient generation of photonic entanglement and multiparty quantum communication
+101374	Cluster-state quantum computing enhanced by high-fidelity generalized measurements.	10.1103/physrevlett.103.240504
+103500	Experimental nonclassicality in a causal network without assuming freedom of choice	10.1038/s41467-023-36428-w
+103675	Cloning Entangled Qubits to Scales One Can See	10.1103/physreva.82.053814
+103842	Physical-depth architectural requirements for generating universal photonic cluster states	10.1088/2058-9565/aa913b
+103951	Quantum computer-aided design of quantum optics hardware	10.1088/2058-9565/abfc94
+103986	Reducing the Amount of Single-Qubit Rotations in VQE and Related Algorithms	10.1002/qute.202000063
+104014	Certification of a non-projective qudit measurement using multiport beamsplitters	10.1038/s41567-022-01845-z
+104088	Completeness for arbitrary finite dimensions of ZXW-calculus, a unifying calculus	10.1109/lics56636.2023.10175672
+104095	Weight-Reduced Stabilizer Codes with Lower Overhead	10.1103/prxquantum.5.040302
+104097	A general-purpose single-photon-based quantum computing platform	10.1117/12.3001061
+106985	Demonstration of Quantum Nonlocality in the Presence of Measurement Dependence.	10.1103/physrevlett.114.220404
+107215	Requirements for a loophole-free photonic Bell test using imperfect setting generators	10.1103/physreva.93.032115
+107450	A local and scalable lattice renormalization method for ballistic quantum computation	10.1038/s41534-018-0076-0
+107534	Certification of non-classicality in all links of a photonic star network without assuming quantum mechanics	10.1038/s41467-023-37842-w
+107642	Fault-Tolerant Quantum Computation by Hybrid Qubits with Bosonic Cat Code and Single Photons	10.1103/prxquantum.5.030322
+108347	Remote implementation of quantum operations	10.1088/1464-4266/7/10/026
+110680	Versatile multipartite Einstein-Podolsky-Rosen steering via a quantum frequency comb	10.1103/physrevresearch.2.032046
+110793	Fault-Tolerant Qubit from a Constant Number of Components	10.1103/prxquantum.2.040345
+110955	Quantum contextuality in a Young-type interference experiment	10.1103/physreva.89.052106
+110985	Realistic loophole-free Bell test with atom-photon entanglement	10.1038/ncomms3104
+111028	Bell inequality of frequency-bin entangled photon pairs with time-resolved detection	10.1364/optica.4.000388
+111077	Heralded creation of photonic qudits from parametric down conversion using linear optics	10.1103/physreva.97.053814
+111097	Observation of Stronger-than-Binary Correlations with Entangled Photonic Qutrits.	10.1103/physrevlett.120.180402
+111145	Polylog-overhead highly fault-tolerant measurement-based quantum computation: all-Gaussian implementation with Gottesman
+111277	Tailoring Fusion-Based Error Correction for High Thresholds to Biased Fusion Failures.	10.1103/physrevlett.131.120604
+111301	Optimal Mapping for Near-Term Quantum Architectures based on Rydberg Atoms	10.1109/iccad51958.2021.9643490
+111312	Performance analysis of quantum repeaters enabled by deterministically generated photonic graph states	10.22331/q-2023-02-16-924
+111338	Entanglement Distribution with Minimal Memory Requirements Using Time-Bin Photonic Qudits	10.1103/prxquantum.3.040319
+111392	End-to-end variational quantum sensing	10.1038/s41534-024-00914-w
+112187	One-way quantum computation with four-dimensional photonic qudits	10.1103/physreva.76.052326
+112188	Experimental realization of a photonic Bell-state analyzer	10.1103/physreva.72.010302
+112543	High-fidelityZ-measurement error encoding of optical qubits	10.1103/physreva.71.060303
+112664	Fibre based hyperentanglement generation for dense wavelength division\n multiplexing	10.48550/arxiv.1807.04498
+113839	Single-shot quantum memory advantage in the simulation of stochastic processes	10.1103/physrevx.9.041013
+114950	Selective and efficient quantum process tomography with single photons.	10.1103/physrevlett.104.123601
+115158	Continuous-variable quantum Gaussian process regression and quantum singular value decomposition of nonsparse low-rank m	10.1103/physreva.97.022315
+115205	Universal programmable photonic architecture for quantum information processing	10.1103/physreva.101.042319
+115208	Experimental Self-Characterization of Quantum Measurements.	10.1103/physrevlett.124.040402
+115228	Multidimensional Entanglement Generation with Multicore Optical Fibers	10.1103/physrevapplied.15.034024
+115241	Quantum-enhanced barcode decoding and pattern recognition	10.1103/physrevapplied.14.064026
+115323	Experimental test of quantum causal influences	10.1126/sciadv.abm1515
+115335	Imperfect Quantum Photonic Neural Networks	10.1002/qute.202200125
+115428	High-Dimensional Entanglement for Quantum Communication in the Frequency Domain	10.1002/lpor.202201010
+115457	Quantum learning advantage on a scalable photonic platform.	10.1126/science.adv2560
+116114	DENSE CODING IN PHOTONIC QUANTUM COMMUNICATION WITH ENHANCED INFORMATION CAPACITY	10.1103/physreva.59.1092
+118839	Photonic Implementation of Quantum Information Masking.	10.1103/physrevlett.126.170505
+118866	Error-correcting entanglement swapping using a practical logical photon encoding	10.1103/physreva.104.052623
+118909	Minimal state tomography of spatial qubits using a spatial light modulator.	10.1364/oe.18.024423
+119202	Quantum state estimation when qubits are lost: a no-data-left-behind approach	10.1088/1367-2630/aa65de
+119215	Simple scheme for universal linear-optics quantum computing with constant experimental complexity using fiber loops	10.1103/physreva.91.012306
+119453	Compact linear optical scheme for Bell state generation	10.1103/physrevresearch.3.043031
+119511	Error mitigation on a near-term quantum photonic device	10.22331/q-2021-05-04-452
+119560	Riemannian optimization of photonic quantum circuits in phase and Fock space	10.21468/scipostphys.17.3.082
+119600	Quantum spherical codes	10.1038/s41567-024-02496-y
+120518	Quantum dense coding via cavity decay	10.1080/09500340600829333
+120547	High-fidelity Z-measurement error encoding of optical qubits	10.1103/physreva.71.060303
+120572	Photonic entanglement as a resource in quantum computation and quantum communication	10.1364/josab.24.000241
+122972	Towards quantum computing based community detection	10.1016/j.cosrev.2020.100313
+123420	Photonic entanglement-assisted quantum low-density parity-check encoders and decoders.	10.1364/ol.35.001464
+123664	Quantum network teleportation for quantum information distribution and concentration	10.1103/physreva.87.022302
+123895	Photonic multipartite entanglement conversion using nonlocal operations	10.1103/physreva.94.052309
+123911	Complete hyperentangled-Bell-state analysis for photonic qubits assisted by a three-level Λ-type system	10.1038/srep19497
+123956	Setting Up Experimental Bell Tests with Reinforcement Learning.	10.1103/physrevlett.125.160401
+124039	Measuring coherence of quantum measurements	10.1103/physrevresearch.1.033020
+124068	Belief propagation with quantum messages for quantum-enhanced classical communications	10.1038/s41534-021-00422-1
+124147	Efficiency of photonic state tomography affected by fiber attenuation	10.1103/physreva.105.062437
+124186	Quantifying high-dimensional spatial entanglement with a single-photon-sensitive time-stamping camera.	10.1364/ol.487182
+125840	Ab initio experimental violation of Bell inequalities	10.1103/physrevresearch.4.013159
+127110	Experimental measurement of the collectibility of two-qubit states	10.1103/physreva.94.052334
+128179	Design of quantum optical experiments with logic artificial intelligence	10.22331/q-2022-10-13-836
+128186	Deterministic generation of multidimensional photonic cluster states using time-delay feedback	10.1103/physreva.104.013703
+128211	Piquasso: A Photonic Quantum Computer Simulation Software Platform	10.22331/q-2025-04-15-1708
+128352	The simplest demonstrations of quantum nonlocality	10.1088/1367-2630/14/11/113020
+128412	No-go theorem for passive single-rail linear optical quantum computing	10.1038/srep01394
+128441	Entangling time-bin qubits with a switch	10.1103/physreva.89.062328
+128456	Direct method for measuring of purity, superfidelity, and subfidelity of photonic two-qubit mixed states	10.1103/physreva.88.052104
+128581	High-efficient entanglement distillation from photon loss and decoherence.	10.1364/oe.23.031550
+128717	Efficient quantum key distribution against collective noise using polarization and transverse spatial mode of photons.	10.1364/oe.374292
+128794	Experimental quantum cloning in a pseudo-unitary system	10.1103/physreva.101.010302
+128848	Protocol for generation of high-dimensional entanglement from an array of non-interacting photon emitters	10.1088/1367-2630/ac475d
+128914	Semi-device-independent certification of indefinite causal order in photonic quantum switch	10.1364/optica.483876
+128925	Toward coherent quantum computation of scattering amplitudes with a measurement-based photonic quantum processor	10.1103/physrevresearch.6.043065
+128972	High-dimensional quantum information processing on programmable integrated photonic chips	10.1007/s11432-022-3602-0
+130268	Satellite-Relayed Global Quantum Communication without Quantum Memory	10.1103/physrevapplied.20.024048
+130300	Native measurement-based quantum approximate optimization algorithm applied to the Max K-Cut problem	10.1103/physreva.106.022437
+130476	Experimental realization of a quantum image classifier via tensor-network-based machine learning	10.1364/prj.434217
+130519	Quantum-Enhanced Pattern Recognition	10.1103/physrevapplied.20.024072
+130561	Robust method for certifying genuine high-dimensional quantum steering with multimeasurement settings	10.1364/optica.454597
+132008	Concatenated quantum codes can attain the quantum Gilbert-Varshamov bound	10.1109/tit.2014.2313577
+132082	Hard limits on the postselectability of optical graph states	10.1088/2058-9565/aae950
+133235	A robust W-state encoding for linear quantum optics	10.22331/q-2020-08-03-303
+133523	Reliable entanglement verification	10.1103/physreva.87.062331
+133809	Optimal photonic indistinguishability tests in multimode networks.	10.1016/j.scib.2018.10.009
+133882	A classical to quantum transition via key experiments	10.1088/1361-6404/ab8e52
+133933	Proof-of-principle demonstration of compiled Shor's algorithm using a quantum dot single-photon source.	10.1364/oe.390209
+133967	Experimental test of the Greenberger-Horne-Zeilinger-type paradoxes in and beyond graph states	10.1038/s41534-021-00397-z
+133972	Long-distance distribution of qubit-qubit entanglement using Gaussian-correlated photonic beams	10.1103/physreva.105.062454
+134016	Loss-tolerant architecture for quantum computing with quantum emitters	10.22331/q-2024-03-28-1302
+134052	Contextuality or Nonlocality: What Would John Bell Choose Today?	10.3390/e25020280
+134074	Quantum Linear Optics via String Diagrams	10.4204/eptcs.394.6
+134088	Single-shot and measurement-based quantum error correction via fault complexes	10.1103/cjb4-l57n
+134104	Architecture and Protocols for All-Photonic Quantum Repeaters	10.1109/qce60285.2024.00217
+134149	Large-scale photonic network with squeezed vacuum states for molecular vibronic spectroscopy	10.1038/s41467-024-50060-2
+134178	Quantum reservoir computing for photonic entanglement witnessing	10.1126/sciadv.ady7987
+138007	Tuning the optical properties through bandgap engineering in Si-doped YAuPb: ab initio study	10.1007/s10825-021-01845-x
+138479	Experimental Demonstration that No Tripartite-Nonlocal Causal Theory Explains Nature's Correlations.	10.1103/physrevlett.129.150402
+138502	Entangling quantum memories via heralded photonic Bell measurement	10.1103/physrevresearch.5.033149
+138510	Deterministic quantum computation with one photonic qubit	10.1103/physreva.92.012337
+139032	Multiantenna Quantum Backscatter Communications	10.1109/glocomw.2017.8269081
+139287	Emergent complex quantum networks in continuous-variables non-Gaussian states	10.1088/2058-9565/accdfd
+139327	Manipulating Complex Hybrid Entanglement and Testing Multipartite Bell Inequalities in a Superconducting Circuit.	10.1103/physrevlett.125.180503
+139459	All-photonic Gottesman-Kitaev-Preskill-qubit repeater using analog-information-assisted multiplexed entanglement ranking	10.1103/physrevresearch.5.043056
+139468	Genuine Multipartite Entanglement Detection with Imperfect Measurements: Concept and Experiment.	10.1103/physrevlett.133.150201
+140791	Understanding photonic quantum-logic gates: The road to fault tolerance
+141233	Implementing quantum algorithms on temporal photonic cluster states	10.1103/physreva.98.032316
+141291	Universal distributed blind quantum computing with solid-state qubits	10.1126/science.adu6894
+141463	Demonstration of universal time-reversal for qubit processes	10.1364/optica.469109
+143828	The electronic structures, elastic constants, dielectric permittivity, phonon spectra, thermal properties and optical re	10.1016/j.tsf.2021.138549
+143837	Exploring optoelectronic properties of ZnO monolayers originated from NaCl- and GeP-like polymorphs: A first-principles 	10.1016/j.rinp.2020.103367
+144450	Heralded mapping of photonic entanglement into single atoms in free space: proposal for a loophole-free Bell test	10.1088/1367-2630/15/8/085004
+144570	Experimental realization of a four-photon seven-qubit graph state for one-way quantum computation.	10.1364/oe.20.006915
+144675	Testing nonlocality over 12.4 km of underground fiber with universal time-bin qubit analyzers	10.1103/physreva.81.052106
+144730	Entanglement-free certification of entangling gates	10.1103/physreva.89.042323
+145139	Nonlocality, Steering, and Quantum State Tomography in a Single Experiment.	10.1103/physrevlett.127.020401
+145228	Construction of efficient Schmidt-number witnesses for high-dimensional quantum states	10.1103/physreva.107.022431
+145262	On the role of entanglement in qudit-based circuit compression	10.22331/q-2023-10-16-1141
+145337	A compiler for universal photonic quantum computers	10.1109/qcs56647.2022.00012
+145514	Boosted Bell-state measurements for photonic quantum computation	10.1038/s41534-025-00986-2
+146686	Knill-Laflamme-Milburn quantum computation with bosonic atoms.	10.1103/physrevlett.99.130503
+146869	Photonic Quantum Dual-Containing LDPC Encoders and Decoders	10.1109/lpt.2009.2019262
+147044	Dimensional Quantum Memory Advantage in the Simulation of Stochastic Processes	10.1103/physrevx.9.041013
+147188	Boosting linear-optical Bell measurement success probability with predetection squeezing and imperfect photon-number-res	10.1103/physreva.99.032302
+149437	Boosting Linear-Optical Bell Measurement Success Probability with Pre-Detection Squeezing and Imperfect Photon-Number-Re	10.1103/physreva.99.032302
+150735	Discriminating distinguishability	10.1103/physreva.98.043839
+150837	Synchronous Observation of Bell Nonlocality and State-Dependent Contextuality.	10.1103/physrevlett.130.040201
+151086	Optical spin-1 chain and its use as a quantum-computational wire	10.1103/physreva.82.012328
+151277	Simulating and assessing boson sampling experiments with phase-space representations	10.1103/physreva.97.042304
+151337	Classical multiparty computation using quantum resources	10.1103/physreva.96.062317
+151339	Single-Photon Quantum Contextuality on a Chip	10.1021/acsphotonics.7b00793
+151374	Enhancing the W State Fusion Process With a Toffoli Gate and a CNOT Gate via One-Way Quantum Computation and Linear Opti	10.12693/aphyspola.127.1189
+151571	Quantum verification of NP problems with single photons and linear optics	10.1038/s41377-021-00608-4
+151686	Experimentally bounding deviations from quantum theory for a photonic three-level system using theory-agnostic tomograph	10.1103/physreva.105.032204
+151703	Extracting perfect GHZ states from imperfect weighted graph states via entanglement concentration	10.1103/physrevresearch.5.023124
+151812	Efficient qudit based scheme for photonic quantum computing	10.21468/scipostphyscore.7.2.032
+151935	A Sixteen-user Time-bin Entangled Quantum Communication Network With Fully Connected Topology	10.1002/lpor.202301026
+151943	Nonlocality activation in a photonic quantum network	10.1038/s41467-024-47354-w
+151956	Deterministic Generation of Concatenated Graph Codes from Quantum Emitters	10.1103/prxquantum.6.010305
+153397	Full tomography from compatible measurements.	10.1103/physrevlett.103.250402
+153837	Light in quantum computing and simulation: perspective	10.1364/opticaq.507527
+153848	Quantum Meta-Heuristics and Applications	10.1002/9781119711308.ch10
+154101	Experimental demonstration of quantum advantage for one-way communication complexity surpassing best-known classical pro	10.1038/s41467-019-12139-z
+157345	Characterizing the multipartite continuous-variable entanglement structure from squeezing coefficients and the Fisher in	10.1038/s41534-018-0119-6
+157626	Experimental characterization of qutrits using SIC-POVMs	10.1103/physreva.83.051801
+157964	Experimental demonstration of a measurement-based realisation of a quantum channel	10.1088/1367-2630/aa9b5c
+158074	Counting Classical Nodes in Quantum Networks.	10.1103/physrevlett.124.180503
+158129	Experimental Detection of Information Deficit in a Photonic Contextuality Scenario.	10.1103/physrevlett.119.220403
+158136	Efficient sampling from shallow Gaussian quantum-optical circuits with local interactions	10.1103/physreva.105.052412
+158243	Quantum steering with vector vortex photon states with the detection loophole closed	10.1038/s41534-022-00531-5
+158258	Quantum Algorithm for Simulating Single-Molecule Electron Transport.	10.1021/acs.jpclett.0c03724
+158410	Dynamical learning of a photonics quantum-state engineering process	10.1117/1.ap.3.6.066002
+158448	Deterministic Generation of Qudit Photonic Graph States from Quantum Emitters	10.1103/prxquantum.5.020346
+158461	Solving Graph Problems with Single-Photons and Linear Optics	10.1109/qce57702.2023.10239
+158470	All-photonic one-way quantum repeaters with measurement-based error correction	10.1038/s41534-023-00775-9
+158478	Bayesian homodyne and heterodyne tomography.	10.1364/oe.456597
+158515	High-fidelity generation of four-photon GHZ states on-chip
+158565	Selected Concepts of Quantum State Tomography	10.3390/opt3030026
+158670	Certifying long-range quantum correlations through routed Bell tests	10.22331/q-2024-05-02-1332
+158679	Simulating quantum field theories on continuous-variable quantum computers	10.1103/physreva.110.012607
+158685	Exact gradients for linear optics with single photons
+160145	Publisher's Note: Linear optical quantum computing with photonic qubits [Rev. Mod. Phys. 79, 135 (2007)]	10.1103/revmodphys.79.797
+160988	Recycling nonlocality in quantum star networks	10.1103/physrevresearch.5.013104
+164632	Quantum-enhanced multi-parameter estimation for unitary photonic systems	10.1088/2058-9565/aa6fea
+164876	Tests of bell inequality with arbitrarily low photodetection efficiency and homodyne measurements	10.1103/physreva.86.030101
+164973	Distilling quantum entanglement via mode-matched filtering	10.1103/physreva.84.032315
+165161	Experimental creation of superposition of unknown photonic quantum states	10.1103/physreva.94.033844
+165248	Recursive multiport schemes for implementing quantum algorithms with photonic integrated circuits	10.1103/physreva.93.012323
+165732	Error-mitigated photonic variational quantum eigensolver using a single-photon ququart	10.1364/optica.441163
+165780	Variational Entanglement-Assisted Quantum Process Tomography with Arbitrary Ancillary Qubits.	10.1103/physrevlett.129.133601
+165827	Enhanced discrimination of high-dimensional quantum states by concatenated optimal measurement strategies	10.1088/2058-9565/ac37c4
+165858	OnePerc: A Randomness-aware Compiler for Photonic Quantum Computing	10.1145/3620666.3651372
+165860	Encoding Error Correction in an Integrated Photonic Chip	10.1103/prxquantum.4.030340
+165887	Analogue Quantum Simulation	10.1007/978-3-030-87216-8
+165915	Increasing Quantum Communication Rates Using Hyperentangled Photonic States	10.1364/opticaq.520406
+165958	Minimizing resource overhead in fusion-based quantum computation using hybrid spin-photon devices	10.1103/8l5g-x3b7
+165999	Quantum cryptography with structured photons	10.1063/5.0185281
+166045	Generalized Quantum Repeater Graph States.	10.1103/physrevlett.134.190801
+166064	Experimental memory control in continuous-variable optical quantum reservoir computing	10.1038/s41566-026-01880-9
+166310	Faithful quantum teleportation via a nanophotonic nonlinear Bell state analyzer	10.1103/PhysRevLett.134.160802
+167107	Contextual bound states for qudit magic state distillation	10.1103/physreva.101.010303
+167423	Photonic quantum information
+167455	Operational quantification of continuous-variable correlations.	10.1103/physrevlett.100.110505
+167992	Efficient linear optics quantum computation	10.26421/qic1.s-4
+168385	Cross-verification of independent quantum devices	10.1103/physrevx.11.031049
+168410	Towards quantum state preparation with materials science: An analytical review	10.1002/qua.27148
+168487	Distribution of genuine high-dimensional entanglement over 10.2 km of noisy metropolitan atmosphere	10.1103/physreva.107.l050402
+171644	Electronic properties of zigzag ZnO nanoribbons with hydrogen and magnesium passivations	10.1016/j.physb.2018.12.003
+172371	Loss-tolerant all-photonic quantum repeater with generalized Shor code	10.1364/optica.439170
+172508	Ab-initio experimental violation of Bell inequalities	10.1103/physrevresearch.4.013159
+172934	Efficient amplification of photonic qubits by optimal quantum cloning	10.1103/physreva.89.062322
+173144	Quantum probabilistic sampling of multipartite 60-qubit Bell-inequality violations	10.1103/physreva.90.012111
+173165	Odd orders in Shor’s factoring algorithm	10.1007/s11128-014-0910-z
+173422	Estimation of Pure States Using Three Measurement Bases	10.1103/physrevapplied.14.064004
+173519	Questions on the Structure of Perfect Matchings Inspired by Quantum Physics	10.5592/co/ccd.2018.05
+173574	Optimized Detection of High-Dimensional Entanglement.	10.1103/physrevlett.127.220501
+173634	Demonstration of a quantum advantage by a joint detection receiver for optical communication using quantum belief propag	10.1103/physreva.106.032613
+173695	Continuous-variable quantum approximate optimization on a programmable photonic quantum processor	10.1103/physrevresearch.5.043005
+173745	Experimentally Realizable Continuous-variable Quantum Neural Networks	10.1364/quantum.2022.qtu2a.4
+173823	Modular architectures to deterministically generate graph states	10.22331/q-2023-03-02-935
+173834	Ancilla-free continuous-variable SWAP test	10.22331/q-2022-09-08-800
+173935	Linear Optical Logical Bell State Measurements with Optimal Loss-Tolerance Threshold	10.1103/prxquantum.4.040322
+174038	Flexible entangled-state generation in linear optics	10.1103/physreva.110.032402
+174079	Solving the Traveling Salesman Problem via Different Quantum Computing Architectures	10.48550/arxiv.2502.17725
+174086	Optimization of deterministic photonic-graph-state generation via local operations	10.1103/physreva.110.052605
+174098	Benchmarking the operation of quantum heuristics and Ising machines: scoring parameter setting strategies on optimizatio	10.1007/s42484-025-00311-2
+174100	Experimental observation of counter-intuitive features of photonic bunching
+174159	Quantum physics informed neural networks for multi-variable partial differential equations
+176373	Nondestructive detector for exchange symmetry of photonic qubits	10.1038/s41534-018-0087-x
+176773	It’s a Good Time for Time-Bin Qubits	10.1103/physics.6.110
+179381	On the local equivalence of complete bipartite and repeater graph states	10.1103/physreva.98.032305
+179386	Permutational symmetries for coincidence rates in multi-mode multi-photonic interferometry	10.1103/physreva.97.063802
+181241	Experimental computational advantage from superposition of multiple temporal orders of quantum gates
+181482	Universal Quantum Optimization with Cold Atoms in an Optical Cavity.	10.1103/physrevlett.131.103601
+181681	Photonic Implementation of Quantum Relay and Encoders/Decoders for Sparse-Graph Quantum Codes Based on Optical Hybrid	10.1109/lpt.2010.2060477
+181684	Quantum circuits for spin and flavor degrees of freedom of quarks forming nucleons	10.1007/s11128-011-0232-3
+181911	Experimental semi-device-independent certification of entangled measurements.	10.1103/physrevlett.113.080405
+182200	Photonic Realization of a Quantum Finite Automaton	10.1103/physrevresearch.2.013089
+182248	Quantifying the Mesoscopic Nature of Einstein-Podolsky-Rosen Nonlocality.	10.1103/physrevlett.123.120402
+182262	Hybrid photonic loss resilient entanglement swapping	10.1088/2040-8986/aa858a
+182326	Experimental demonstration of adaptive quantum state estimation for single photonic qubits	10.1103/physreva.96.022124
+182447	Scheme for realizing quantum dense coding via entanglement swapping	10.1088/1361-6455/ab68b6
+182577	Understanding Quantum Technologies 2025
+182629	Marginal probabilities in boson samplers with arbitrary input states
+182675	Resource-efficient simulation of noisy quantum circuits and application to network-enabled QRAM optimization	10.1038/s41534-023-00773-x
+182687	Simulation of Entanglement Generation between Absorptive Quantum Memories	10.1109/qce53715.2022.00084
+182808	Photonic quantum metrology with variational quantum optical nonlinearities	10.1103/physrevresearch.6.013299
+182848	Experimental Virtual Distillation of Entanglement and Coherence.	10.1103/physrevlett.132.180201
+182861	Model-aware reinforcement learning for high-performance Bayesian experimental design in quantum metrology	10.22331/q-2024-12-10-1555
+182864	Timing Constraints Imposed by Classical Digital Control Systems on Photonic Implementations of Measurement-Based Quantum	10.1109/tqe.2022.3175587
+182907	Enhancing quantum state tomography via resource-efficient attention-based neural networks	10.1103/physrevresearch.6.033248
+182978	Proposals for ruling out real quantum theories in an entanglement-swapping quantum network with causally independent sou	10.1103/physreva.109.012211
+183123	Practical blueprint for low-depth photonic quantum computing with quantum dots	10.1038/s41534-026-01258-3
+184523	Short-depth circuits for efficient expectation-value estimation	10.1103/physreva.101.022328
+185048	Generic two-qubit photonic gates implemented by number-resolving photodetection	10.1103/physreva.81.012303
+185402	Local equivalence of complete bipartite and repeater graph states	10.1103/physreva.98.032305
+190873	Hybrid Quantum-Classical Boson Sampling Algorithm for Molecular Vibrationally Resolved Electronic Spectroscopy with Dusc	10.1021/acs.jpclett.2c01475
+191143	Bipartite entanglement in continuous variable cluster states	10.1088/1367-2630/12/11/113046
+191333	Mutually unbiased measurements for high-dimensional time-bin-based photonic states	10.1209/0295-5075/104/30003
+191668	Limitations of teleporting a qubit via a two-mode squeezed state	10.1364/prj.7.0000a7
+191686	Sample-efficient benchmarking of multiphoton interference on a boson sampler in the sparse regime	10.1103/physreva.103.023722
+191787	Efficient fusion of photonic W-states with nonunitary partial-swap gates	10.1088/1367-2630/abb279
+191891	Trotterized adiabatic quantum simulation and its application to a simple all-optical system	10.1088/1367-2630/ab7a31
+191907	Boson Sampling in a reconfigurable continuously-coupled 3D photonic circuit
+192018	Simulations of Photonic Quantum Networks for Performance Analysis and Experiment Design	10.1109/photonics49561.2019.00010
+192247	A learning theory for quantum photonic processors and beyond	10.22331/q-2024-08-08-1433
+192285	Quantum Volume for Photonic Quantum Processors.	10.1103/physrevlett.130.110602
+192368	Experimental post-selection loophole-free time-bin and energy-time nonlocality with integrated photonics	10.1109/ipc60965.2024.10799850
+192401	All-photonic quantum repeater for multipartite entanglement generation.	10.1364/ol.482287
+192480	Quantum encryption in phase space with displacement operators	10.1140/epjqt/s40507-023-00183-0
+192505	Comprehensive analysis: Exploring quaternary Heusler alloys CoFeXGe (X = Hf and Ta) through first-principles calculation	10.1111/jace.20014
+192578	Photonic Quantum Computers	10.48550/arxiv.2409.08229
+192588	Kerr-Effect-Based High-Dimensional Entanglement Generation for Qudit Systems	10.1002/qute.202500010
+192629	Distributed Quantum Approximate Optimization Algorithm on a Quantum-Centric Supercomputing Architecture	10.1038/s41534-026-01283-2
+192643	Efficient learning of mixed-state tomography for photonic quantum walk	10.1126/sciadv.adl4871
+194488	Fault-tolerant Quantum Communication with Minimal Physical Requirements	10.1103/physrevlett.96.070504
+195125	Standard super-activation for Gaussian channels requires squeezing	10.1088/1367-2630/15/12/123003
+195813	Cyclic permutations for qudits in d dimensions	10.1038/s41598-019-42708-7
+198874	Quantum key distribution over scattering channel	10.1103/physrevapplied.17.034045
+198939	Applicability of Measurement-based Quantum Computation towards Physically-driven Variational Quantum Eigensolver	10.1088/1367-2630/ad634a
+200022	First principles prediction of structural and electronic properties of TlxIn1-xN alloy	10.1016/j.jallcom.2014.05.144
+200980	High-dimensional entanglement between a photon and a multiplexed atomic quantum memory	10.1103/physreva.101.032312
+201145	Local and scalable detection of genuine multipartite single-photon path entanglement	10.22331/q-2022-03-22-671
+201164	Experimental Demonstration of Genuine Tripartite Nonlocality under Strict Locality Conditions.	10.1103/physrevlett.129.060401
+201802	Demonstrating elements of measurement-based quantum error correction	10.1103/physreva.90.042302
+201930	Practical and efficient experimental characterization of multiqubit stabilizer states	10.1103/physreva.91.022325
+202063	High-capacity quantum secure direct communication using hyper-entanglement of photonic qubits	10.1142/s021974991650043x
+202249	Training a Quantum Neural Network to Solve the Contextual Multi-Armed Bandit Problem	10.4236/ns.2019.111003
+202260	Efficient entanglement distillation for quantum channels with polarization mode dispersion	10.1103/physreva.103.032425
+202308	Setting up experimental Bell test with reinforcement learning	10.1103/physrevlett.125.160401
+202325	Photonic scheme of quantum phase estimation for quantum algorithms via cross-Kerr nonlinearities under decoherence effec	10.1364/oe.27.031023
+202490	Direct Experimental Certification of Quantum Non-Gaussian Character and Wigner Function Negativity of Single-Photon Dete	10.1103/physrevlett.126.043601
+202538	Encoding strongly-correlated many-boson wavefunctions on a photonic quantum computer: application to the attractive Bose	10.22331/q-2021-11-08-572
+202585	Directly Measuring a Multiparticle Quantum Wave Function via Quantum Teleportation.	10.1103/physrevlett.127.030402
+202635	Experimental realization of quantum controlled teleportation of arbitrary two-qubit state via a five-qubit entangled sta	10.1088/1674-1056/ac43b0
+202745	Atomic boson sampling in a Bose-Einstein-condensed gas	10.1103/physreva.106.063312
+202939	Optical neural network quantum state tomography	10.1117/1.ap.4.2.026004
+203021	Spin-squeezed Gottesman-Kitaev-Preskill codes for quantum error correction in atomic ensembles	10.1103/physreva.108.022428
+203084	Photon-distillation schemes with reduced resource costs based on multiphoton Fourier interference	10.1103/physrevapplied.23.044003
+203133	Applications of model-aware reinforcement learning in Bayesian quantum metrology	10.1103/physreva.109.062609
+203168	A large-scale reconfigurable multiplexed quantum photonic network	10.1038/s41566-025-01806-x
+203201	Quantum machine learning via continuous-variable cluster states and teleportation	10.1140/epjqt/s40507-025-00352-3
+203205	Efficient High-Dimensional Entangled State Analyzer with Linear Optics	10.22331/q-2025-04-18-1711
+203220	Variational approach to photonic quantum circuits via the parameter shift rule	10.1103/physrevresearch.7.023227
+204954	Quantum Distributed Complexity of Set Disjointness on a Line	10.1145/3512751
+205018	Shape resonance induced electron attachment to cytosine: The effect of aqueous media.	10.1063/5.0157576
+206181	Permutational symmetries for coincidence rates in multimode multiphotonic interferometry	10.1103/physreva.97.063802
+212495	Quantum state tomography of undetected photons	10.1103/physreva.109.022413
+212521	Boosted fusion gates above the percolation threshold for scalable graph-state generation
+213255	Transformation of Quantum Photonic Circuit Models by Term Rewriting	10.1109/jphot.2013.2243721
+213271	Calibration and high fidelity measurement of a quantum photonic chip	10.1088/1367-2630/15/6/063017
+213933	Optimizing spontaneous parametric down-conversion sources for boson sampling	10.1103/physreva.101.063821
+214312	Quantum teleportation of hybrid qubits and single-photon qubits using Gaussian resources	10.1103/physreva.105.032434
+214339	Remote entanglement distribution in a quantum network via multinode indistinguishability of photons	10.1103/physreva.106.032609
+214514	Applications and resource reductions in measurement-based variational quantum eigensolvers	10.1088/2058-9565/ace2e6
+214523	Transforming graph states via Bell state measurements	10.22331/q-2025-07-14-1795
+214549	Photonic quantum convolutional neural networks with adaptive state injection	10.1117/1.ap.7.6.066012
+214570	A Photonic-reconfigurable Entanglement Distribution Network Based on Silicon Quantum Photonics	10.1364/prj.489139
+214651	Four-qubit variational algorithms in silicon photonics with integrated entangled photon sources	10.1038/s41534-025-01061-6
+214676	Demonstration of hardware efficient photonic variational quantum algorithm	10.1103/d7bb-ybfh
+214790	Robust Approach for Time-Bin-Encoded Photonic Quantum Information Protocols.	10.1103/physrevlett.134.180802
+214807	Loophole-Free Test of Local Realism via Hardy's Violation.	10.1103/physrevlett.133.060201
+214819	Detecting genuine multipartite entanglement in multi-qubit devices with restricted measurements	10.1038/s41467-026-69320-4
+214863	Certifying high-dimensional quantum channels	10.1103/bwd5-wx7j
+214870	Blocklet concatenation: Low-overhead fault-tolerant protocols for fusion-based quantum computation
+216878	Noise mitigation in quantum teleportation	10.1103/physreva.110.012442
+217477	Sensing intruders using entanglement: a photonic quantum fence	10.1117/12.820221
+217640	Initial states for quantum field simulations in phase space	10.1103/physrevresearch.2.033304
+217728	Gauge subsystems, separability and robustness in autonomous quantum memories	10.1088/1367-2630/15/3/035014
+222432	Demonstration of Shor's factoring algorithm for N=21 on IBM quantum processors	10.1038/s41598-021-95973-w
+222825	X-ray absorption fine structure study of the bound state electronic transitions at the vanadium K and L edges in low sym	10.1039/a800568k
+225125	Coherent manipulation of graph states composed of finite-energy Gottesman-Kitaev-Preskill-encoded qubits	10.1103/physreva.105.052416
+225221	Recycling nonlocality in a quantum network	10.21203/rs.3.rs-1821563/v1
+225296	Advancing quantum networking: some tools and protocols for ideal and noisy photonic systems	10.1117/12.3023843
+225727	Simple scheme for expanding photonic cluster states for quantum information	10.1364/josab.27.00a181
+225977	On the Photonic Implementation of Universal Quantum Gates, Bell States Preparation Circuit, Quantum Relay and Quantum LD	10.1109/jphot.2010.2042707
+226061	Fourier-transform quantum state tomography	10.1103/physreva.87.012117
+226216	Experimental demonstration of high fidelity entanglement distribution over decoherence channels via qubit transduction	10.1038/srep15384
+226246	Enhanced delegated computing using coherence	10.1103/physreva.93.032339
+226247	Implementation of bipartite or remote unitary gates with repeater nodes	10.1103/physreva.94.022320
+226259	Universal digital photonic single-qubit quantum channel simulator
+226572	Boosting photonic quantum computation with moderate nonlinearity	10.1103/physrevapplied.15.054054
+226616	Higher amounts of loophole-free Bell violation using a heralded entangled source	10.1088/1367-2630/ab4538
+226998	Closing the Locality and Detection Loopholes in Multiparticle Entanglement Self-Testing.	10.1103/physrevlett.128.250401
+227094	Detection of polarization shift-keyed/switched/multiplexed quantum coherent states in M-ary photonic communication syste	10.1007/s11128-022-03687-3
+227179	Optimising graph codes for measurement-based loss tolerance	10.1103/prxquantum.4.020328
+227197	Quantum violation of local causality in an urban network using hybrid photonic technologies	10.1117/12.2655118
+227270	Extending the Q-Score to an Application-Level Quantum Metric Framework	10.1109/qce60285.2024.00113
+227297	Gottesman-Kitaev-Preskill Encoding in Continuous Modal Variables of Single Photons.	10.1103/physrevlett.132.170601
+227375	Implementation of Shor’s algorithm with a single photon in 32 dimensions	10.1103/physrevapplied.22.034003
+227412	Boosted quantum teleportation	10.1038/s41534-025-00992-4
+227446	Simulating the Photon Statistics of Multimode Gaussian States by Automatic Differentiation of Generating Functions	10.1063/5.0129638
+227456	Optimal function estimation with photonic quantum sensor networks	10.1103/physrevresearch.6.013246
+227477	Enhanced Fault-tolerance in Photonic Quantum Computing: Comparing the Honeycomb Floquet Code and the Surface Code in Tai
+227628	Minimising the number of edges in LC-equivalent graph states	10.22331/q-2026-02-09-2001
+227684	Experimental demonstration of deterministic quantum search algorithms on a programmable silicon photonic chip	10.1007/s11433-023-2130-9
+227738	Comparison of schemes for highly loss tolerant photonic fusion based quantum computing
+227759	Toward quantum advantage with photonic state injection	10.1103/physrevresearch.7.033051
+227824	Optimization complexity and resource minimization of emitter-based photonic graph state generation protocols	10.1038/s41534-025-01056-3
+228382	Generation of genuine multipartite entangled states via indistinguishability of identical particles	10.1103/PRXQuantum.5.040350
+229866	Elastic scattering on a quantum computer	10.1103/physrevc.111.034001
+230675	Methods for producing decoherence-free states and noiseless subsystems using photonic qutrits	10.1103/physreva.77.012314
+232295	Hyper-parallel photonic quantum computation and manipulation on hyperentangled states	10.7498/aps.64.160303
+236367	In-line detection and reconstruction of multi-photon quantum states	10.1364/optica.6.000041
+238136	Quantum Data Centres: why entanglement changes everything.	10.1098/rsta.2024.0518
+239639	Rigorous noise reduction with quantum autoencoders	10.1116/5.0192456
+239671	Photonic parameter-shift rule: Enabling gradient computation for photonic quantum computers	10.1103/physreva.111.032429
+239680	Orchestrating Measurement-Based Quantum Computation over Photonic Quantum Processors	10.1109/dac56929.2023.10247944
+239699	Letting the Tiger out of Its Cage: Bosonic Coding without Concatenation	10.1103/ls5r-vj7r
+240201	Integration of highly probabilistic sources into optical quantum architectures: perpetual quantum computation	10.1088/1367-2630/13/9/095001
+240526	Efficient graph state generation and operation error detection with a controlled-path gate	10.1088/0953-4075/46/5/055502
+240527	Quantum and classical capacity boosted by a Lorentz transformation	10.1103/physreva.90.022308
+240722	Information Causality in the Quantum and Post-Quantum Regime	10.1038/srep06955
+240748	Coherent states in projected Hilbert spaces	10.1103/physreva.94.063851
+240891	Beating the classical limits of information transmission using a quantum decoder	10.1103/physreva.97.012315
+241030	Experimental Collision-Free Dominant Boson Sampling
+241262	Photonic hybrid state entanglement swapping using cat state superpositions	10.1098/rspa.2020.0237
+241460	Demonstration of Complete Information Trade-Off in Quantum Measurement.	10.1103/physrevlett.128.050401
+241692	Deep-learning-based quantum imaging using NOON states	10.1088/2399-6528/ac5e25
+241826	Experimental demonstration of an efficient, semi-device-independent photonic indistinguishability witness
+241849	Quantum computing overview: discrete vs. continuous variable models	10.48550/arxiv.2206.07246
+241866	Teleportation of discrete-variable qubits via continuous-variable lossy channels	10.1103/physreva.105.062407
+241907	A multiplexed synthesizer for non-Gaussian photonic quantum state generation	10.1088/2058-9565/acb4b8
+241995	A Quadratic Speedup in the Optimization of Noisy Quantum Optical Circuits	10.22331/q-2023-08-29-1097
+242150	Fusion and flow: formal protocols to reliably build photonic graph states
+242167	Simulating photonic devices with noisy optical elements	10.1103/physrevresearch.6.033337
+242231	A Graphical Rule Book for Clifford Manipulations of Stabilizer States	10.1109/tqe.2026.3653200
+242241	Unveiling quantum steering by quantum-classical uncertainty complementarity	10.1038/s41534-025-01017-w
+242270	One Nine Availability of a Photonic Quantum Computer on the Cloud Toward HPC Integration	10.1109/qce57702.2023.10193
+242296	Optimising the quantum/classical interface for efficiency and portability with a multi-level hardware abstraction layer 	10.1140/epjqt/s40507-023-00192-z
+242319	Full Bell-basis measurement of an atom-photon 2-qubit state and its application for quantum networks	10.1103/physrevresearch.6.023061
+242352	Polarization-encoded photonic quantum-to-quantum Bernoulli factory based on a quantum dot source	10.1126/sciadv.ado6244
+242361	Analysis of optical loss thresholds in the fusion-based quantum computing architecture	10.1063/5.0214728
+242491	Efficient tomography of microwave photonic cluster states	10.1103/3vnw-yjd5
+242617	Quantum circuit compression using qubit logic on qudits
+242621	Experimental implementation of a qubit-efficient variational quantum eigensolver with analog error mitigation on a super	10.1007/s11433-025-2620-6
+242622	Hybrid quantum-classical reinforcement learning in latent observation spaces	10.1007/s42484-025-00306-z
+242679	Simulating lossy and partially distinguishable quantum optical circuits: theory, algorithms, and applications to experim	10.1117/1.ap.8.1.016010
+245793	Relativistically covariant state-dependent cloning of photons	10.1103/physreva.77.042302
+246056	The physics of communication : proceedings of the XXII solvay conference on physics
+246089	Loss tolerant one-way quantum computation -- a horticultural approach
+246653	Quantum interference in universal linear optical devices for quantum computation and simulation	10.25560/67638
+247145	Generating scalable graph states in an atom-nanophotonic interface	10.1088/2058-9565/ad33ad
+247903	Continuous Variable Quantum MNIST Classifiers-Classical-Quantum Hybrid Quantum Neural Networks	10.4236/jqis.2022.122005
+247933	Deterministic optimal quantum cloning via a quantum-optical neural network	10.1103/physrevresearch.5.013139
+252463	Experimental device-independent tests of quantum channels	10.1088/2058-9565/ab19f2
+252663	Effect of Protonation and Deprotonation on Electron Transfer Mediated Decay and Interatomic Coulombic Decay	10.1002/cphc.202200340
+254628	Distributed Variational Quantum Algorithm with Many-qubit for Optimization Challenges	10.48550/arxiv.2503.00221
+255939	Photonic hybrid quantum computing	10.1016/j.newton.2025.100359
+256781	Measurement strategy for spatially encoded photonic qubits	10.1103/physreva.82.055801
+257179	Heralded generation of Bell states using atomic ensembles	10.1103/physreva.88.063844
+257189	Probabilistic simulation of mesoscopic "Schrödinger cat" states	10.1016/j.physleta.2014.01.045
+257302	Entropy generation in Gaussian quantum transformations: applying the replica method to continuous-variable quantum infor	10.1038/npjqi.2015.8
+257618	Efficient quantum computation in a network with probabilistic gates and logical encoding	10.1103/physreva.95.042312
+257748	Single-qubit rotations in parameterized quantum circuits
+257869	Quantum-inspired microwave signal processing for implementing unitary transforms.	10.1364/oe.27.000436
+258041	Generation of photonic non-Gaussian states by measuring multimode Gaussian states
+258251	Schemes for fusing photonic W-state simultaneously without qubit loss via weak cross-Kerr nonlinearities	10.1007/s11128-021-03210-0
+258509	All-photonic one-way quantum repeaters	10.21203/rs.3.rs-2536477/v1
+258525	Experimental optimal verification of three-dimensional entanglement on a silicon chip	10.1088/1367-2630/ac8a67
+258598	Calculating the Green’s function of two-site fermionic Hubbard model in a photonic system	10.1088/1367-2630/ac61d1
+258646	Quantum teleportation of high-dimensional spatial modes: Towards an image teleporter
+258850	Perhaps they are everywhere? Undetectable distributed quantum computation and communication for alien civilizations can 
+259077	Higher-dimensional symmetric informationally complete measurement via programmable photonic integrated optics	10.1364/optica.551264
+259154	Towards fully passive time-bin quantum key distribution over moving free-space channels.	10.1364/oe.558610
+259246	Photonic quantum information with time-bins: Principles and applications
+259278	Measurement-based quantum computation on weighted graph states with arbitrarily small weight
+259293	Simple Rules for Two-Photon State Preparation with Linear Optics	10.1109/qce60285.2024.00088
+259312	Generalized Type II Fusion of Cluster States	10.1103/w9w5-2h7r
+259367	Reinforcement Learning-Guided Graph State Generation in Photonic Quantum Computers	10.1145/3695053.3731085
+259382	Experimental validation of boson sampling using detector binning	10.1088/2058-9565/adecbc
+259427	Photonic counterdiabatic quantum optimization algorithm	10.1038/s42005-024-01807-2
+259531	Entanglement swapping via lossy channels using photon-number-encoded states	10.1103/physreva.110.052603
+259555	End-to-end switchless architecture for fault-tolerant photonic quantum computing	10.22331/q-2025-07-14-1796
+259676	Quantum information processing with spatially structured light	10.1117/1.ap.8.1.014005
+259769	The stellar decomposition of Gaussian quantum states	10.22331/q-2026-01-19-1971
+259806	Microhardness, Young’s and Shear Modulus in Tetrahedrally Bonded Novel II-Oxides and III-Nitrides	10.3390/ma18030494
+259888	Enhancing optical imaging via quantum computation	10.1103/s94k-929p
+262651	Energy bounds for entangled states	10.1103/physrevresearch.2.022057
+263391	Photonic quantum computing: Shor’s algorithm and the road to fault-tolerance	10.1109/qels.2008.4553035
+263763	Quantum simulation of Hamiltonian spectra on a silicon chip
+264766	Quantum Teleportation of Single Qubit Mixed Information using Werner-Like State as Resource	10.1364/photonics.2014.s5a.82
+265174	Interaction-free measurement as quantum channel discrimination	10.1103/physreva.96.062129
+265206	Observation of Nonlocality Sharing among Three Observers with One Entangled Pair via Optimal Weak Measurement	10.48550/arxiv.1609.01863
+265231	A variational eigenvalue solver on a quantum processor
+265391	FCM: A Fusion-aware Wire Cutting Approach for Measurement-based Quantum Computing	10.1145/3649329.3657346
+271140	Characterizing $d-$dimensional quantum channels by means of quantum process tomography	10.1364/ol.43.004398
+274460	Sparse quantum Gaussian processes to counter the curse of dimensionality	10.1007/s42484-020-00032-8
+275318	Universal Quantum Computation by a Single Photon
+275371	Playing the Aharon-Vaidman Quantum Game with a Young Type Photonic Gutrit	10.1364/qim.2012.qw3a.5
+275384	Generalized fusions of photonic quantum states using static linear optics
+275442	Implementing positive-operator-valued-measurement elements in photonic circuits for performing minimum quantum state tom	10.1103/physreva.99.062324
+275461	Implementation of photon partial distinguishability in a quantum optical circuit simulation	10.1016/j.cpc.2023.108773
+275470	Secure Quantum Communication With the Preservation of Optimal Measurements	10.1109/jsac.2025.3568037
+276143	Imperfect linear-optical photonic gates with number-resolving photodetection	10.1103/physreva.84.032341
+276353	Photonic quantum information and experimental tests of foundations of quantum mechanics
+276415	Scalable method for demonstrating the Deutsch-Jozsa and Bernstein-Vazirani algorithms using cluster states	10.1103/physreva.82.030305
+276456	Generation of graph-state streams	10.1103/physreva.83.010302
+276890	Explaining quantum correlations through evolution of causal models	10.1103/physreva.95.042120
+276915	Experimental characterization of a non-local convertor for quantum photonic networks.	10.1364/oe.25.007839
+277131	Tomography of a displacement photon counter for discrimination of single-rail optical qubits	10.1088/1361-6455/aab5dd
+277199	Thinning, photonic beamsplitting, and a general discrete Entropy power Inequality	10.1109/isit.2016.7541390
+277256	Robustness of quantum Fourier transform interferometry.	10.1364/ol.44.000343
+277510	Relativistic corrections to photonic entangled states for the space-based quantum network	10.1103/physreva.101.012322
+277557	OpticalGAN : Generative Adversarial Networks for Continuous Variable Quantum Computation
+277595	Proposal for demonstration of long-range cluster state entanglement in the presence of photon loss	10.1063/1.4983822
+277669	Photonic realization of erasure-based nonlocal measurements	10.1515/nanoph-2019-0089
+277825	Faithful entanglement distribution using quantum multiplexing in noisy channel	10.1209/0295-5075/ac18f9
+278095	Quantum Information Science	10.1109/mic.2021.3132591
+278211	Segmented composite design of robust single-qubit quantum gates	10.1103/physreva.108.042401
+278229	Direct and efficient verification of entanglement between two multimode-multiphoton systems	10.1364/optica.397943
+278234	Assessing the quality of near-term photonic quantum devices
+278267	PhotoniQLAB: a framework for simulating photonic quantum information processing experiments	10.1088/2058-9565/abc1ba
+278344	Entanglement Verification of Hyperentangled Photon Pairs	10.1103/physrevapplied.18.054025
+278359	A Computer Aided Design Tool for NISQ Logic Synthesis	10.1109/wpmc59531.2023.10338987
+278380	Graph-theoretic insights on the constructability of complex entangled states	10.22331/q-2024-07-03-1396
+278453	Experimental verification of the steering ellipsoid zoo via two-qubit states	10.1103/physreva.109.032415
+278474	Direct measurement of density-matrix elements with a phase-shifting technique on a quantum photonic chip	10.1103/physreva.105.062414
+278509	Errors in heralded circuits for linear optical entanglement generation
+278530	Programmable heralded linear optical generation of two-qubit states	10.1103/physrevapplied.20.054030
+278537	Entanglement Routing Based on Fidelity Curves for Quantum Photonics Channels	10.48550/arxiv.2303.12864
+278674	Efficient percolation simulations for lossy photonic fusion networks	10.1103/physrevresearch.6.033273
+278686	FMCC: Flexible Measurement-based Quantum Computation over Cluster State	10.1145/3622781.3674185
+278822	Visualizing the Hardy's Paradox using Hyper-Entanglement-Assisted Ghost Imaging	10.1002/lpor.202200865
+278848	High-Dimensional Photonic Quantum Computing with a Measurement-Free Auxiliary System	10.1002/qute.202400208
+278892	Resource-efficient loss-aware photonic graph state preparation using atomic emitters	10.1103/2cbn-448l
+278934	A programmable silicon-photonic quantum simulator based on a linear combination of unitaries	10.1364/prj.517294
+279002	Energetic Analysis of Emerging Quantum Communication Protocols
+279169	Error-corrected quantum repeaters with GKP qudits
+279178	Atom-Mediated Deterministic Generation and Stitching of Photonic Graph States	10.1103/prxquantum.6.010340
+279187	Autonomous quantum error correction beyond break-even and its metrological application
+279199	An Improved Design for All-Photonic Quantum Repeaters
+279235	Quantum teleportation of a silicon nanophotonic CNOT gate	10.1364/opticaq.554577
+279321	Experimental benchmarking of quantum state overlap estimation strategies with photonic systems	10.1038/s41377-025-01755-8
+279334	Simultaneous Verification of Genuine Multipartite Nonlocality and Full Network Nonlocality.	10.1103/physrevlett.134.080202
+279344	Experimental adaptive Bayesian estimation for a linear function of distributed phases in photonic quantum networks	10.1364/optica.532865
+279440	Feasibility of Logical Bell State Generation in Memory-Assisted Quantum Networks	10.1109/qcnc64685.2025.00113
+279442	Quantum Switches for Gottesman-Kitaev-Preskill Qubit-Based All-Photonic Quantum Networks	10.1109/tqe.2024.3476009
+279443	Quantification of the energy consumption of entanglement distribution
+279496	GraphiQ: Quantum circuit design for photonic graph states	10.22331/q-2024-08-28-1453
+279516	Bell Nonlocality in Quantum Networks with Unreliable Sources: Loophole-Free Postelection via Self-Testing.	10.1103/bqwm-ll5y
+279548	Adaptive Resource Orchestration for Distributed Quantum Computing Systems	10.1109/mic.2026.3652322
+279588	Observation of Lie algebraic invariants in Quantum Linear Optics	10.1103/7961-hg2q
+280970	Non-native Quantum Generative Optimization with Adversarial Autoencoders	10.48550/arxiv.2407.13830
+282468	Structural, Mechanical, Electronic, Optical, and Thermodynamic Properties of New Oxychalcogenide A2O2B2Se3 (A = Sr, Ba; 	10.3390/cryst13010122
+283702	Preparing multi-partite entanglement of photons and matter qubits	10.1088/1464-4266/7/7/006
+283982	Continuous-Variable Teleportation of Single-Photon States and AN Accidental Cloning of a Photonic Qubit in Two-Channel T	10.1142/9789812838681_0009
+284687	Experimental Purification of Single Qubits	10.1063/1.1834402
+284741	High-Dimensional Quantum Communication: Benefits, Progress, and Future Challenges (Adv. Quantum Technol. 12/2019)	10.1002/qute.201970073
+285219	Experimental witnessing for entangled states with limited local measurements	10.1364/prj.462212
+285311	Digital Discovery of a Scientific Concept at the Core of Experimental Quantum Optics	10.48550/arxiv.2210.09981
+285830	Dephasing of Single-Photon Orbital Angular Momentum Qudit States in Fiber: Limits to Correction via Dynamical Decoupling	10.1103/physrevapplied.5.064013
+286756	Research progress of measurement-based quantum computation	10.7498/aps.70.20210923
+287056	Computational advantage from quantum superposition of multiple temporal orders of photonic gates	10.1103/prxquantum.2.010320
+292308	Compressed sensing of twisted photons.	10.1364/oe.27.017426
+293581	Proposal for generating complex microwave graph states using superconducting circuits	10.1364/quantum.2022.qtu2a.21
+293897	Accessible versus Holevo Information for a Binary Random Variable
+297338	Topology Optimization With Quantum Approximate Bayesian Optimization Algorithm	10.1115/detc2023-116549
+298114	Complementary properties of multiphoton quantum states in linear optics networks	10.1088/1367-2630/abb964
+298273	Optimizing Timing of High-Success-Probability Quantum Repeaters
+298476	Experimental quantum natural gradient optimization in photonics	10.1364/ol.494560
+298512	Experimental quantum teleportation of a Toffoli gate across three spatially distributed parties in a photonic quantum ne	10.1364/oe.537668
+298557	Tractable protocol for detection-loophole-free Bell tests over long distances	10.1103/xw66-nqfs
+298569	Improving quantum metrology protocols with programmable photonic circuits	10.1515/nanoph-2024-0640
+298619	Application of Machine Learning to Experimental Design in Quantum Mechanics	10.1142/s0219749924500023
+298743	Self-error-rejecting photonic qubit transmission in polarization-spatial modes with linear optical elements	10.1007/s11433-017-9091-0
+298915	Unitary-transformed projective squeezing: applications for circuit-knitting and state-preparation of non-Gaussian states	10.1103/q15h-nmq9
+299472	Simultaneous teleportation of multiple single-photon degrees of freedom	10.1080/09500340.2010.543291
+299938	Experimental Boson Sampling with integrated photonics	10.1364/qim.2014.qth1a.3
+300010	Fault-tolerance against loss for photonic FTQEC
+300375	Observation of Majorization Principle for quantum algorithms via 3-D integrated photonic circuits
+300928	Theory of quantum path computing with Fourier optics and future applications for quantum supremacy, neural networks and 	10.1038/s41598-020-67364-0
+301034	Graph state engineering by phase modulation of the quantum optical frequency comb
+301227	Experimental Connection between the Instrumental and Bell Inequalities	10.3390/proceedings2019012027
+301484	Multi-port beamsplitters based on multi-core optical fibers for high-dimensional quantum information	10.6084/m9.figshare.c.4933383.v1
+301598	Elementary tripartite quantum communication photonic network at the telecom wavelength	10.1088/1555-6611/ac16e2
+301706	Photonic Gravitational Interactions from a Quantum Point of View	10.4236/opj.2021.111002
+301857	A Programmable Photonic Chip for High-dimensional Quantum Computing	10.1109/tencon55691.2022.9977476
+301974	Experimental remote entanglement distribution in a photonic quantum network through multinode indistinguishability
+302023	General scheme for complete high-dimensional Bell state measurement.	10.1364/ol.476425
+302079	Experimental self-testing for photonic graph states.	10.1364/oe.446154
+302266	Continuous gravitational waves in the lab: recovering audio signals with a table-top optical microphone	10.1119/10.0009409
+302498	Efficient Photonic Graph State Generation
+302651	Physical Realization of Measurement Based Quantum Computation	10.1109/access.2023.3289005
+302712	Scalable quantum detector tomography by high-performance computing	10.1088/2058-9565/ad8511
+302833	Error-mitigated variational algorithm on a photonic processor.	10.1364/ol.532017
+302865	Realistic Bell tests with homodyne measurements
+302891	The loss tolerance of cat breeding for fault-tolerant grid state generation
+302945	Deterministic and multiuser quantum teleportation network of continuous-variable polarization states	10.1103/physrevresearch.6.l032062
+302950	Entanglement topography of large-scale quantum networks
+303022	A linear photonic swap test circuit for quantum kernel estimation	10.1088/2058-9565/ad7be7
+303067	Quantum error cancellation in photonic systems: Undoing photon losses	10.1103/physreva.110.022622
+303088	MUSS-TI: Multi-level Shuttle Scheduling for Large-Scale Entanglement Module Linked Trapped-Ion	10.1145/3725843.3756129
+303097	Telecommunications fiber-optic and free-space quantum local area networks at the Air Force Research Laboratory
+303103	Variational graphical quantum error correction codes	10.1038/s42005-026-02681-w
+303149	Non-Binary Hypergraph Product Codes for Qudit Error Correction	10.1109/qce60285.2024.00021
+303153	Towards violations of Local Friendliness with quantum computers	10.22331/q-2025-09-05-1851
+303215	Breadth-first graph traversal union-find decoder
+303222	Nonlinear photonic architecture for fault-tolerant quantum computing
+303264	Photonic variational quantum eigensolver using entanglement measurements	10.1088/2058-9565/ad6d87
+303274	Improved Entanglement-Based High-Dimensional Optical Quantum Computation with Linear Optics	10.1002/andp.202400144
+303309	Continuous-variable quantum Boltzmann machine	10.1007/s42484-025-00259-3
+303316	Variational approach to learning photonic unitary operators.	10.1364/oe.532512
+303399	Exponential improvement in benchmarking multiphoton interference
+303417	First-principles investigation of bandgap engineering and stability of LiBeZ (Z = P, As) half-Heusler alloys for optoele	10.1038/s41598-025-14470-6
+303526	Closing the Detection Loophole in the Triangle Network with High-Dimensional Photonic States.	10.1103/nwzw-tqzp
+303544	Photonic communications with quadrature-amplitude modulated quantum coherent states in alternated and dual polarizations	10.1007/s11128-024-04479-7
+303549	Towards quantum advantage with photonic state injection	10.1103/physrevresearch.7.033051
+303568	Quantum Advantage: A Single Qubit's Experimental Edge in Classical Data Storage.	10.1103/physrevlett.133.200201
+303604	Efficient learning of bosonic Gaussian unitaries	10.48550/arxiv.2510.05531
+303607	Robustly self-testing all maximally entangled states in every finite dimension	10.21203/rs.3.rs-9359447/v1
+303623	Classical algorithms for estimating expectation values in linear-optical circuits
+303636	Practical Framework for Analyzing High-Dimensional Quantum Key Distribution Setups.	10.1103/physrevlett.135.010802
+303637	Entangling Quantum Memories at Channel Capacity	10.1364/opticaq.570931
+303661	Generation of frequency-bin-encoded dual-rail cluster states via time-frequency multiplexing of microwave photonic qubit	10.1103/rrct-dpfv
+303689	Below-threshold error reduction in single photons through photon distillation
+303733	Realizing ultrahigh capacity quantum superdense coding on quantum photonic chip	10.1038/s41534-025-01007-y
+305576	Process tomography of structured optical gates with convolutional neural networks	10.1088/2632-2153/ad9ba8
+309818	Tutorial: Remote entanglement protocols for stationary qubits with photonic interfaces	10.48550/arxiv.2310.19878
+310255	Experimental quantum hamiltonian learning using a silicon photonic chip and a nitrogen-vacancy electron spin in diamond	10.1109/cleoe-eqec.2017.8087392
+310329	Transmission of Photonic Polarization States through 55-meter Water: Towards Air-to-sea Quantum Communication	10.48550/arxiv.1811.11176
+311385	Scattershot multiboson correlation sampling with random photonic inner-mode multiplexing	10.48550/arxiv.1801.03832
+312090	Recovering quantum entanglement after its certification	10.1126/sciadv.adi5261
+312476	Observation of photonic states dynamics in 3-D integrated Fourier circuits	10.1088/2040-8986/aac68b
+312980	Near-deterministic production of universal quantum photonic gates enhanced by machine learning	10.1103/physreva.100.012326
+314926	Testing honesty of quantum server	10.1038/nphys2765
+315017	The optimal reordering of measurements for photonic quantum tomography	10.1364/oe.26.032878
+315021	Multi-core fiber integrated multi-port beamsplitters for quantum information processing	10.6084/m9.figshare.c.4933383.v1
+320885	Localization-based two-photon wave-function information encoding.	10.1364/oe.27.020787
+321127	The Grand Challenge of Quantum Computing: Bridging the Capacity Gap	10.3389/fict.2014.00002
+321132	23 Photonic Realization of Qudit Quantum Computing	10.1002/9783527837427.ch23
+321310	OneAdapt: Resource-Adaptive Compilation of Measurement-Based Quantum Computing for Photonic Hardware	10.1145/3725843.3756100
+321428	A dataflow programming framework for linear optical distributed quantum computing	10.22331/q-2026-01-19-1972
+321695	Bell state measurements in quantum optics: a review of recent progress and open challenges	10.1088/2058-9565/ae609e
+321794	A Scalable Framework for Automation of Quantum Network Experiments	10.1109/qce60285.2024.10436
+322313	A short and efficient error correcting code for polarization coded photonic qubits in a dissipative channel	10.1016/j.optcom.2010.09.006
+322569	Fusing imperfect photonic cluster states	10.1080/09500340.2011.604437
+322928	On the photonic implementation of universal quantum gates, bell states preparation circuit and quantum LDPC encoders and	10.1364/oe.18.008115
+323186	Minimum tomography of two entangled qutrits using local measurements of one-qutrit SIC-POVM	10.1103/physreva.88.012112
+323294	Bell tests with random measurements require very high detection efficiencies	10.1103/physreva.88.022102
+323474	Q-MUSE: A QUANTUM COMPUTER MUSIC SYSTEM DESIGNED FOR A PERFORMANCE FOR ORCHESTRA, ELECTRONICS AND LIVE INTERNET- CONNECT
+323643	Quantum enhanced estimation of optical detector efficiencies	10.1515/qmetro-2016-0002
+324191	Exponential enhancement of quantum metrology using continuous variables
+324407	Quantum Path Computing and Communications with Fourier Optics.
+324409	Noise resilience of Bayesian quantum phase estimation tested on a Si quantum photonic chip	10.1109/cleoe-eqec.2017.8087408
+324445	High dimensional quantum logic gates and quantum information processing	10.1360/n972019-00252
+324574	Single-photon Bell state measurement based on a quantum random walk	10.1103/physreva.100.042302
+324651	Resource-efficient and fault-tolerant topological quantum computation with hybrid entanglement of light
+324713	Exposure of subtle multipartite quantum nonlocality	10.1038/s41534-021-00402-5
+324857	Experimental demonstration of all-photonic quantum repeater	10.23919/cleo.2019.8750288
+324951	Bosonic indistinguishability-dependent contextuality	10.1103/physreva.105.012404
+325166	Experimental violation of n-locality in a star quantum network	10.1038/s41467-020-16189-6
+325176	Quantum speed-ups in reinforcement learning	10.1117/12.2593720
+325342	Direct conversion of Greenberger-Horne-Zeilinger state to Knill-Laflamme-Milburn state in decoherence-free subspace.	10.1364/ol.458723
+325621	Chip-to-Chip High-Dimensional Teleportation via A Quantum Autoencoder	10.21203/rs.3.rs-809022/v1
+325657	Current Status and Future Development of Quantum Computation	10.15302/j-sscae-2022.04.016
+325804	Quantum pattern recognition in photonic circuits	10.1088/2058-9565/ac3460
+325902	Photonic entanglement during a zero-g flight	10.22331/q-2024-02-15-1256
+325948	Photonic implementation of the quantum Morra game	10.1103/physrevresearch.6.023248
+325988	Observation of quantum nonlocality in Greenberger-Horne-Zeilinger entanglement on a silicon chip.	10.1364/oe.515070
+326086	Photonic-reconfigurable entanglement distribution network based on silicon quantum photonics	10.1364/prj.489139
+326196	Reconfigurable quantum photonic convolutional neural network layer utilizing photonic gate and teleportation mechanism	10.1007/s11082-022-04168-8
+326278	Machine learning for efficient generation of universal photonic quantum computing resources	10.1364/opticaq.523445
+326300	Experimental Evaluation of Xanadu X8 Photonic Quantum Computer: Error Measurement, Characterization, and Implications	10.1145/3581784.3607058
+326340	Possible Teleportation of Quantum States using Squeezed Sources and Photonic Integrated Circuits	10.1109/iicm60532.2023.10443082
+326394	Experimental Demonstration of Inequivalent Mutually Unbiased Bases.	10.1103/physrevlett.132.080202
+326406	Dissipation-induced Quantum Homogenization for Temporal Information Processing	10.1103/physreva.111.012622
+326525	Experimental optimal discrimination of N states of a qubit with fixed rates of inconclusive outcomes	10.1103/physrevresearch.5.043149
+326558	Qubit Recycling in Entanglement Distillation	10.1109/qce57702.2023.00013
+326604	Experimental violation of a Bell-like inequality for causal order
+326693	Model-free distortion canceling and control of quantum devices	10.1088/2058-9565/ad80c1
+326711	Multiplexed Bilayered Realization of Fault-Tolerant Quantum Computation Over Optically Networked Trapped-Ion Modules	10.1109/tqe.2025.3649617
+326787	Implementation of double Feynman gate in high dimensional quantum systems	10.1038/s41598-025-97002-6
+326840	Multiplexed Quantum Communication with Surface and Hypergraph Product Codes	10.22331/q-2025-01-28-1613
+326861	Optimizing qubit control pulses for state preparation	10.1007/s11128-024-04613-5
+326971	Routing and Wavelength Assignment for Entanglement Swapping of Photonic Qubits	10.1109/infocom52122.2024.10621354
+327023	N-qubit universal quantum logic with a photonic qudit and O(N) linear optics elements	10.1063/5.0223431
+327037	Generation of multipartite photonic entanglement using a trapped-ion quantum processing node
+327062	Error suppression in multicomponent cat codes with photon subtraction and teleamplification.	10.1364/oe.519638
+327309	Variational quantum cloning machine on a photonic integrated interferometer	10.1364/opticaq.553762
+327366	Binarization of multioutcome measurements in high-dimensional quantum correlation experiments	10.1103/physreva.111.042433
+327370	Macromux: scalable postselection for high-threshold fault-tolerant quantum computation
+327382	Photon catalysis for general multimode multi-photon quantum state preparation	10.1103/ktc9-9rjb
+327549	LiDMaS: Architecture-Level Modeling of Fault-Tolerant Magic-State Injection in GKP Photonic Qubits
+327639	Deep reinforcement learning for near-deterministic preparation of cubic- and quartic-phase gates in photonic quantum com	10.1103/wkfp-tf74
+327675	Quantum contextuality requiring counterfactual gain	10.1103/ngxx-2kcp
+327724	Fast simulations of continuous-variable circuits using the coherent state decomposition
+327725	Experimental verification of threshold quantum state tomography on a fully-reconfigurable photonic integrated circuit	10.1038/s41534-025-01111-z
+327728	Shedding light on classical shadows: learning photonic quantum states
+327814	A central limit theorem for partially distinguishable bosons
+327838	A Complete Graphical Language for Linear Optical Circuits with Finite-Photon-Number Sources and Detectors	10.48550/arxiv.2402.17693
+327946	Time-series forecasting with multiphoton quantum states and integrated photonics	10.1038/s41534-026-01236-9
+328207	Optimizing Quantum Photonic Integrated Circuits using Differentiable Tensor Networks
+328327	Fiber transmission of cluster states via multi-level time-bin encoding
+329584	Retrieving space-dependent polarization transformations via near-optimal quantum process tomography.	10.1364/oe.491518
+333886	Energy-Time Entangled Qutrits: Bell Tests and Quantum Communication	10.1063/1.1834427
+334005	Quantum process tomography and the search for decoherence-free subspaces	10.1117/12.541178
+334246	Efficiency limits for linear optical processing of single photons and single-rail qubits	10.1364/josab.24.000189
+334291	Polarization preserving quantum nondemolition photodetector	10.1080/09500340600753822
+334454	Photonic Qubits for Quantum Communication Exploiting photon-pair correlations; from theory to applications
+335481	Using hyperentanglement for advanced quantum communication
+335900	Optimal reordering of measurements for photonic quantum tomography	10.1364/oe.26.032878
+335977	Multiparty quantum anonymous voting with discrete modulated coherent states and an optical frequency comb	10.1364/oe.471000
+336369	Testing Bell inequalities for multi-partite systems with frequency-encoded photonic qubits	10.17586/2220-8054-2018-9-4-484-490
+336627	Photonic Realization of Qudit Quantum Computing	10.1002/9783527837427.ch23
+337016	Experimental Demonstration of Blind Quantum Computing	10.48550/arxiv.1110.1381
+337276	A Photonic Model of the Big Bang	10.4236/jmp.2018.914157
+337568	Relation between nonlocality and contextuality for a biphoton	10.1103/physreva.87.022120
+337642	Qubit-loss-free fusion of W states	10.26421/qic18.1-2-4
+337746	Certification of a Nonprojective Qudit Measurement using Multiport Beamsplitters	10.48550/arxiv.2201.11455
+338375	A photonic source of heralded GHZ states	10.48550/arxiv.2308.05709
+339274	Complete hyperentangled state analysis using high-dimensional entanglement	10.15302/frontphys.2025.023302
+342425	Visualising multiqubit correlatons using the Wigner function	10.1140/epjd/s10053-022-00419-1
+342449	All-optical Quantum State Engineering for Rotation-symmetric Bosonic States	10.1364/cleo_qels.2022.ff2i.2
+346301	A Discovery of Pressure-Induced New Semiconductor Electronic Phase Transitions by DFT Calculations: Introducing a Glimps	10.1021/acsami.4c12029
+349987	Experimental Equivalence Checking of Quantum Circuits by Nonlocality.	10.1103/physrevlett.133.260602
+350031	Generation of two pairs of qudits using four photons and a single degree of freedom.	10.1364/oe.24.030149
+350453	Commutativity from a single Bargmann invariant equality
+350523	Modeling quantum light interference on a quantum computer	10.1063/5.0103361
+350589	Leveraging Quantum Dynamics for Physical Computing Applications	10.1109/qce57702.2023.10262
+351221	Photonic Quantum Computing For Polymer Classification	10.48550/arxiv.2211.12207
+352599	Layered architectural design with photonic qubit topological cluster state computation	10.1364/qels.2011.qtht3
+352753	Proposed experiment in two-qubit linear optical photonic gates for maximal success rates	10.1088/0953-4075/45/18/185502
+353001	Photonic quantum information processingwith the complex Hadamard operator
+353310	Is the Measurement Based Quantum Computing Search Algorithm Really Grover's Algorithm?
+353430	A quantum algorithm for obtaining the lowest eigenstate of a Hamiltonian assisted with an ancillary qubit system	10.1007/s11128-014-0836-5
+353942	Quantum Algorithmic Engineering With Photonic Integrated Circuits
+354216	Optimal Fusion Transformations for Linear Optical Cluster State Generation	10.1103/physreva.91.062318
+354220	Distributed Photonic Quantum Computations Assisted by Atomic Ensembles	10.1109/jqe.2016.2578041
+354299	Generalized Quantum Fast Transformations via Femtosecond Laser Writing Technique	10.4036/iis.2017.a.14
+354308	Photonic quantum simulator for unbiased phase covariant cloning	10.1007/s00340-017-6871-z
+354664	Nonclassical Preparation of Quantum Remote States
+354733	Progress toward optimal quantum tomography with unbalanced homodyning	10.1103/physreva.96.042333
+354740	Entanglement certification and quantification in spatial-bin photonic qutrits
+354801	Distillation of lossy hyperentangled states	10.1103/physreva.102.022425
+355147	Taking tomographic measurements for photonic qubits 88 ns before they are created	10.1088/1674-1056/abe29c
+355623	Simulation of Continuous-Variable Quantum Systems with Tensor Network	10.1109/qce52317.2021.00067
+355939	Device-Aware Quantum Photonic Simulator for Gaussian States	10.1364/fio.2022.jtu4a.32
+355964	Early Experiences with a Photonic Quantum Simulator for Solving Job Shop Scheduling Problem	10.1007/978-3-031-30445-3_15
+356021	Three-dimensional compact photonic circuits for quantum state tomography of multipath qudits in any finite dimension	10.1088/2040-8986/ac23a6
+356041	Blind quantum factorization of 21	10.1103/physreva.106.012421
+356060	Quantum violation of local causality in urban network with hybrid photonic technologies	10.1117/12.2624583
+356093	The Category of Linear Optical Quantum Computing
+356761	Minimizing Photonic Cluster State Depth in Measurement-Based Quantum Computing	10.48550/arxiv.2312.10865
+356862	The universal impossibility of photonic quantum nonlocality	10.29328/journal.ijpra.1001055
+356873	Entanglement Distribution and Quantum Teleportation in Higher Dimension over the Superposition of Causal Orders of Quant	10.48550/arxiv.2303.10683
+356909	Protocols for All-Photonic Quantum Repeaters	10.1109/qce57702.2023.10259
+356919	Correlation thresholds for effective composite pulse quantum error mitigation	10.1103/physreva.110.052614
+357359	Polarisation Based Entanglement Distribution Quantum Networking	10.23919/mipro57284.2023.10159792
+357493	Hybrid Path-Transverse Electric Mode Qudit Encoding on an Integrated Photonic Chip
+357516	Error correlations in photonic qudit-mediated entanglement generation	10.1103/physrevresearch.6.023075
+357647	Physical-layer machine learning with multimode interferometric photon counting	10.1103/mft4-mbzc
+357714	Resource-efficient high-threshold fault-tolerant quantum computation with weak nonlinear optics
+357778	Optical decoder learning for fiber communication at the quantum limit	10.1364/opticaq.521637
+357841	A Multiplexed Programmable Quantum Photonic Network	10.1364/quantum.2024.qth2b.6
+357851	Generation of four-photon GHZ states on a laser written integrated platform	10.1364/quantum.2023.qm4a.7
+357956	Detecting genuine non-Gaussian entanglement
+358023	Quantum entanglement distribution via uplink satellite channels	10.1103/v3p1-kz4h
+358042	Resource-efficient linear-optical generation of GHZ-like states
+358081	Revealing nonclassicality of multiphoton optical beams via artificial neural networks	10.1103/physrevapplied.22.034048
+358108	High-Dimensional Bell States: A Paradigm Shift for Quantum Illumination
+358175	Photonic quantum computing with probabilistic single photon sources but without coherent switches
+358182	A GKP Qubit-Based All-Photonic Quantum Switch	10.1109/icc51166.2024.10622457
+358279	Network-Aware Scheduling for Remote Gate Execution in Quantum Data Centers	10.48550/arxiv.2504.20176
+358307	Gauge freedom in measurement based quantum compiling	10.1088/1742-6596/3017/1/012043
+358324	Experimental Test of the Principle of Tomographic Locality
+358327	A Scalable and Robust Compilation Framework for Emitter-Photonic Graph State	10.1109/dac63849.2025.11132949
+358363	Quantum-enhanced learning with a controllable bosonic variational sensor network	10.1088/2058-9565/ad752d
+358374	Programming quantum computers with large language models	10.1117/12.3049666
+358676	OneAdapt: Adaptive Compilation for Resource-Constrained Photonic One-Way Quantum Computing	10.48550/arxiv.2504.17116
+358693	Quantum phase estimation without controlled unitaries	10.1103/7qcr-znl2
+358698	Efficient Measurement of Orbital Angular Momentum Entanglement Using Convolutional Neural Network	10.1002/lpor.202400720
+358702	Quantum Approaches to the Minimum Edge Multiway Cut Problem	10.48550/arxiv.2601.00720
+358730	Fusion-based implementation of qLDPC codes with quantum emitters	10.1038/s41534-026-01233-y
+358773	Scalable and Modular Generation of W-State Entanglements via Memory-Enhanced Fusion.	10.1103/w4w4-lf6r
+358779	DeepQuantum: A PyTorch-based Software Platform for Quantum Machine Learning and Photonic Quantum Computing
+358792	Certification of linear optical quantum state preparation
+358857	Quantum Resource Estimates for Computing Binary Elliptic Curve Discrete Logarithms	10.1109/tqe.2025.3586541
+358871	Estimating the electrical energy cost of performing arbitrary state preparation using qubits and qudits in integrated ph
+358966	Entanglement Capacity Estimates and Throughput Measurements of Quantum Channels	10.1109/scw63240.2024.00114
+359034	Quantum Light Detection with Enhanced Photonic Neural Network
+359176	PhotonWeave	10.21105/joss.07468
+359182	Experimental Advances in Phase Estimation with Photonic Quantum States	10.3390/e27070712
+359226	Quantum network sensing with efficient multi-partite entanglement distribution via lossy channels
+359251	Adaptive non-Gaussian quantum state engineering	10.1103/jhkz-84dz
+359405	Quantum remeshing and efficient encoding for fracture mechanics
+359497	Using Reinforcement Learning to Guide Graph State Generation for Photonic Quantum Computers
+359514	Qukkos: Measurement-Based Quantum Compilation System	10.1109/acdsa65407.2025.11165960
+359590	Faithful and secure distributed quantum sensing under general-coherent attacks	10.1038/s41534-025-01180-0
+359606	Classical algorithms for measurement-adaptive Gaussian circuits	10.1103/rpl7-ylg8
+359615	Pre-distillation of magic states via composite schemes	10.1103/ngrr-863r
+359634	Optomechanical resource for fault-tolerant quantum computing	10.1103/4k7h-4vwc
+365479	Prediction of ternary alkaline-earth metal Sn(II) and Pb(II) chalcogenide semiconductors	10.1103/physrevmaterials.4.055004
+365533	Ab initio study of the structural, electronic, mechanical, dynamical, thermodynamic, linear and nonlinear optical proper	10.1016/j.jpcs.2021.110042
+367363	Adaptive quantum-limited estimates of phase
+367760	Comment on "measuring a photonic qubit without destroying it.	10.1103/physrevlett.95.048901
+368057	Quantum state tomography of single photons in the spectral degree of freedom
+368363	Scheme for Concentration of Unknown Photonic GHZ Entangled States via Linear Optical Elements	10.1088/0253-6102/46/5/017
+368545	On the use of photonic N00N states for practical quantum interferometry
+368625	Focus on Measurement-Based Quantum Information Processing	10.1088/1367-2630/9/6/e03
+369710	Playing the Aharon-Vaidman quantum game with a Young type photonic qutrit	10.1364/qels.2012.qm2h.7
+370140	Reconstruction of a Photonic Qubit State with Quantum Reinforcement Learning	10.1002/qute.201800074
+370277	Quantum simulation of molecular vibronic spectra on a superconducting bosonic processor
+370463	Quantum Computing: How Close Are We?	10.1364/opn.27.10.000030
+370636	Positive operator valued measure in quantum information processing	10.1117/12.312643
+370796	Optimized protocol to create repeater graph states for all-photonic quantum repeater	10.48550/arxiv.1811.10214
+370838	Efficient detection of useful long-range entanglement in imperfect cluster states	10.48550/arxiv.1702.01958
+371503	Semi-device-independent certification of indefinite causal order in a photonic quantum switch	10.48550/arxiv.2202.05346
+371890	Continuous Variable Quantum Advantages and Applications in Quantum Optics	10.48550/arxiv.2102.05227
+372605	Synchronous observation of Bell nonlocality and state-dependent Kochen-Specker contextuality	10.48550/arxiv.2204.05385
+374048	Quantum tomography for arbitrary single-photon polarization-path states	10.1103/physreva.109.022421
+374222	Temporal distinguishability in Hong-Ou-Mandel interference: Generation and characterization of high-dimensional frequenc	10.48550/arxiv.2010.03335
+374399	Data for "Faster quantum chemistry simulations on a quantum computer with improved tensor factorization and active volum	10.48550/arxiv.2501.06165
+374478	QT_Stakeholder_WoS	10.5281/zenodo.7848870
+374583	Solving combinatorial optimization and machine learning problems on hybrid near-term quantum photonic computers	10.1016/j.future.2025.107934
+375026	Adaptive quantum tomography in an indistinct measurement system with superconducting circuits	10.1103/physrevapplied.20.064007
+375557	Decoherence, Noise, and Error Correction: Why the Field is Solving the Wrong Problem	10.5281/zenodo.19143454
+375780	Liquid Crystals: Unlocking the Quantum Revolution in Computing	10.26434/chemrxiv-2024-ql0fx
+375868	Continuous Variable Quantum Advantages and Applications in Quantum\n Optics	10.48550/arxiv.2102.05227
+380460	Witnessing the non-objectivity of an unknown quantum dynamics
+381192	Excitation-energy resolved fluorescence spectra of hydrogen molecules in the regime of singly excited molecular states	10.1088/1742-6596/635/11/112130
+385052	Two-dimensional nitride ordered alloys: A class of ultrawide bandgap semiconductors	10.1103/physrevmaterials.8.l111002
+390516	Graph states in large-scale integrated quantum photonics
+391108	Average Rényi entanglement entropy in Gaussian boson sampling	10.1103/physrevresearch.7.023125
+391137	Determination of spatial quantum states by using point diffraction interferometry	10.1088/2040-8986/abbb5c
+391244	Success rates for linear optical generation of cluster states in coincidence basis
+391347	Towards high-dimensional quantum key distribution over long-distance free-space links (Conference Presentation)	10.1117/12.2326600
+391384	Machine Learning Algorithms Using Classical and Quantum Photonics
+391538	Quantum Multiplexing as a Resource Saver in Quantum Networks	10.1109/phosst.2018.8456694
+391866	High-fidelity heralded quantum squeezing gate based on entanglement.	10.1364/oe.398096
+392117	Quantum Optical Neuron for Image Classification via Multiphoton Interference
+392643	Distributed photonic variational quantum eigensolver with parameterized weak measurements	10.1038/s41534-025-01163-1
+392826	Ground-state energy of He atom using a four-qubit photonic processor with the variational quantum eigensolver	10.1007/s11128-025-04960-x
+394471	Ancilla-less selective and efficient quantum process tomography
+394728	Optimal cloning of arbitrary mirror-symmetric distributions on the Bloch sphere: a proposal for practical photonic reali	10.1088/0031-8949/2012/t147/014003
+395342	EFFICIENT SCHEME FOR PREPARING POLARIZATION-ENTANGLED PHOTONIC CLUSTER STATES BASED ON CROSS-KERR NONLINEARITY	10.1142/s0219749911007915
+396156	Quantum noise eater for a single photonic qubit	10.1088/1367-2630/15/8/083050
+396351	Assessing quantum error correction: fidelity and entanglement measures with application to photonic codes
+396778	High-dimensional Quantum Key Distribution with Photonic Orbital Angular Momentum	10.1364/fio.2014.fm4e.4
+396981	Experimental demonstration of high-dimensional photonic spatial entanglement between multi-core optical fibers	10.1038/s41598-017-04444-8
+397018	Photonic Programmable Tele-Cloning Network	10.1038/srep28903
+397030	Experimental nonlocality-based network diagnostics of multipartite entangled states	10.1038/s41598-017-17457-0
+397059	Encoding M classical bits in the arrival time of dense-coded photons	10.1117/12.2227482
+397167	Loss-tolerant hybrid measurement test of CHSH inequality with weakly amplified N00N states	10.1088/1751-8113/48/7/075306
+397295	Heralding Photonic Qubits for Quantum Communication
+397361	Enhancing and expanding remote photonic entanglement via local filtering operations	10.1016/j.optcom.2014.01.083
+397362	Phase retrieval algorithms applied to the reconstruction of photonic quantum states
+397708	A periodic probabilistic photonic cluster state generator	10.1117/12.2067493
+397723	Quantum Cloning of Binary Coherent States - Optimal Transformations and Practical Limits	10.1103/physreva.96.042311
+397754	A Local Theory of Entangled Photons That Matches QM Predictions	10.4236/opj.2014.410030
+397891	Optimal nonlocal conversion of photonic four-partite entanglement from two Bell pairs in quantum networks	10.1103/physreva.97.042341
+397908	Structure of Multipartite Entanglement in Random Cluster-Like Photonic Systems	10.3390/e19090473
+398099	Correlated photonic qutrit pairs for quantum information and communication
+398205	Experimental Multi-Qubit Robustness by Local Encoding	10.1364/qim.2019.t5a.36
+398320	Erratum: A two-qubit photonic quantum processor and its application to solving systems of linear equations	10.1038/srep42653
+398604	A witness to quantify high-dimensional entanglement
+398752	Efficient recurrence quantum entanglement distillation algorithm for quantum channels impaired by fiber birefringence
+398853	PHYSICAL REVIEW RESEARCH 2, 013089 (2020) Photonic realization of a quantum finite automaton
+398908	Photonic Quantum Error Correction of Qudits Using W-state Encoding	10.1364/cleopr.2020.p5_23
+399223	Supervised learning for quantum maximum entropy estimation
+399276	Experimental test of Tsirelson’s bound with a single photonic qubit	10.1007/s11432-020-2901-0
+399300	Quantum coherence measurement of qudit systems using three-dimensional photonic circuits	10.1103/physreva.102.032609
+399598	Experimental violation of n-locality in a star quantum network[1]	10.1364/cleo_qels.2021.ff2j.3
+399941	Continuous Variable Quantum Compilation	10.1109/csci54926.2021.00335
+400140	Massively-multiplexed generation of Bell-type entanglement using a quantum memory	10.1038/s42005-021-00551-1
+400470	Characterizing Bell state analyzer using weak coherent pulses	10.1007/s11128-021-03092-2
+400632	Single-Copy Certification of Two-Qubit Gates Without Entanglement	10.1103/physrevapplied.18.044046
+400868	Minimum detection efficiency for testing a multi-particle Bell inequality	10.1088/1367-2630/aca0b6
+401169	Increasing Communication Rates Using Photonic Hyperentangled States	10.1364/fio.2022.jtu5a.41
+401333	Proposal for the complete high-dimensional Greenberger-Horne-Zeilinger state measurement	10.1088/1612-202x/ace9cd
+401379	Erratum: Entanglement distribution with minimal memory requirements using time-bin photonic qudits [PRX Quantum 3, 04031	10.1103/prxquantum.4.020901
+401478	Machine learning assisted quantum adiabatic algorithm design	10.7498/aps.70.20210831
+401503	Experimental demonstration of quantum contextuality with nine observables on a single photonic qutrit	10.1103/physreva.107.042431
+401580	Experimental certification of contextuality, coherence, and dimension in a programmable universal photonic processor	10.1126/sciadv.adj4249
+401756	Violation of Bell Inequality by Four-Photon Greenberger-Horne-Zeilinger State with a Phase from a Warm Atomic Ensemble	10.1002/qute.202300190
+401957	Photonic Quantum Computing: An Overview	10.2139/ssrn.4546053
+402266	Sequential minimum optimization algorithm with small sample size estimators	10.1116/5.0148369
+402302	Quantum-inspired clustering with light	10.1038/s41598-024-73053-z
+402324	Tree Cluster State Generation using Percolation	10.1364/quantum.2023.qth4a.3
+402336	Teleamplification on the Borealis boson-sampling device	10.1103/physreva.108.062606
+402414	Linear-optical four-dimensional Bell state measurement with two-photon interference	10.1364/josab.568256
+402454	Optimization of deterministic generation of photonic graph states via local operations	10.1117/12.3027040
+402461	Directly Estimating Mixed-State Entanglement with Bell Measurement Assistance
+402466	Parallel Quantum Circuit Extraction from MBQC-Patterns	10.1109/ipdpsw63119.2024.00179
+402804	A Quantum Gate Architecture via Teleportation and Entanglement
+402843	Quantum Computing for Image Processing and Artificial Vision: Innovations in Advanced Quantum Physics	10.1109/pais60821.2023.10322089
+402915	Application of zero-noise extrapolation-based quantum error mitigation to a silicon spin qubit	10.1103/925y-b4s1
+403089	Modeling and Simulation of All-photonic Quantum Repeaters and Networks	10.1145/3749096.3750031
+403097	Feasibility Study of a Hybrid Quantum-Classical Setup for Multiple GPUs and Two Photonic Quantum Computers	10.1007/978-3-031-85700-3_25
+403178	Quantum retrodiction	10.1098/rsta.2023.0338
+403398	Quantum mechanics can find a needle in a haystack every time
+403403	The logical essence of quantum entanglement: from the Paul Kwiat experiment to the foundations of photonic artificial in	10.1117/12.3086970
+403437	Simulating imperfect quantum optical circuits using unsymmetrized bases
+403488	High-Fidelity Qudit-Encoded High-Dimensional Photonic Toffoli Gate Through Imperfect Photon Scattering	10.1002/qute.202500350
+403624	Generating redundantly encoded resource states for photonic quantum computing
+403642	Topological network analysis using a programmable photonic quantum processor
+403662	Experimental Efficient Influence Sampling of Quantum Processes
+403711	Photonic Simulation of Localization Phenomena Using Boson Sampling	10.1103/physreva.111.032622
+403760	What is a Gaussian channel, and when is it physically implementable using a multiport interferometer?	10.48550/arxiv.2505.02834
+403839	Self-correcting High-speed Opto-electronic Probabilistic Computer	10.48550/arxiv.2511.04300
+403926	Large-Scale Tree-Type Photonic Cluster State Generation with Recurrent Quantum Photonic Neural Networks
+403934	Practical Advantage of Classical Communication in Entanglement Detection.	10.1103/hlcv-qcnw
+404066	Quantum-Assisted Adaptive Stereo Vision System (QASVS) for Autonomous Robotics	10.1109/icmctc62214.2025.11196130
+404092	Hardware-inspired Continuous Variables Quantum Optical Neural Networks
+404093	Coherently mitigating boson samplers with stochastic errors
+404111	Gaussian Models to Non-Gaussian Realms of Quantum Photonic Simulators
+404136	Photonic processor benchmarking for variational quantum process tomography	10.1088/1367-2630/ae0ea9
+404476	Resource-efficient variational quantum solver for the travelling salesman problem and its silicon photonics implementati
+404524	Connecting quantum circuit amplitudes and matrix permanents through polynomials
+404547	Automated generation of photonic circuits for Bell tests with homodyne measurements	10.22331/q-2026-03-10-2021
+404568	Generalized Gottesman-Kitaev-Preskill States on a Quantum Torus
+404672	Long-distance quantum communication using concatenated ring graph codes	10.1103/fxcg-xxry
+404702	Bayesian phase difference estimation based on single-photon projective measurement	10.1088/1674-1056/adde33
+404755	Controlled-joint remote implementation of operators and its possible generalization	10.1140/epjd/s10053-024-00883-x
+404818	Extensible universal photonic quantum computing with nonlinearity
+404850	An Improved Decimation Technique for Erasure Decoding of Quantum LDPC Codes	10.1109/itw62417.2025.11240302
+404889	Foundations of photonic quantum computation
+404922	Quantum Computing Systems with Qubit Technology: A Technical Overview	10.32996/jcsts.2025.7.2.27
+404944	Heralded photonic graph states with inefficient quantum emitters	10.1038/s41534-026-01181-7
+404945	A hardware-native time-frequency GKP logical qubit toward fault-tolerant photonic operation
+404952	Bridging All-Photonic and Memory-Based Quantum Repeaters	10.1109/tqe.2026.3653126
+404990	QuMod: Parallel Quantum Job Scheduling on Modular QPUs Using Circuit Cutting	10.1109/qcnc69040.2026.00020
+405054	Deterministic high-dimensional quantum remote implementation via hybrid photonic encoding	10.1088/1555-6611/adf837
+405088	Comparative Analysis of Contemporary Quantum Computer Processors: Architectures, Performance, and Perspectives	10.1109/access.2026.3670749
+405111	Probing Threshold Behavior of Adaptive Cascaded Quantum Codes Under Variable Biased Noise for Practical Fault-Tolerant Q	10.3390/electronics15020436
+405122	Quantum Compressed Sensing Enables Image Classification with a Single Photon
+405222	Codesigned counterdiabatic quantum optimization on a photonic quantum processor
+405236	Single-click protocols for remote state preparation using weak coherent pulses
+405308	Variational Quantum Algorithm for Photonic Crystals(Invited Paper)	10.2528/pier25081203
+405381	Experimental quantum voting using photonic GHZ states	10.1364/quantum.2025.qm3b.7
+405466	Optical states with higher stellar rank.	10.1364/oe.569547
+405498	Towards Synalgebraic Photonic Quantum Computing	10.1109/qce65121.2025.00166
+405506	Synalgebraic Reasoning for Automation of Photonic Quantum Learning	10.1109/qce65121.2025.10340
+405512	Analytical Modeling of Real-World Photonic Quantum Teleportation
+405521	Quantum State Tomography of Photonic Qubits with Realistic Coherent Light Sources	10.2478/qic-2024-0002
+405571	Suppressing photon detection errors in nondeterministic state preparation	10.1145/3665870.3665873
+405608	Entanglement-efficiency trade-offs in the fusion-based generation of photonic GHZ-like states	10.1103/t375-mck9
+405699	Gravitational redshift of broadband relativistic quantum photons
+405746	Binarisation-loophole-free observation of high-dimensional quantum nonlocality	10.1103/ydch-vgmy
+405789	Monitoring the generation of photonic linear cluster states with partial measurements	10.1088/2058-9565/ae21ff
+405803	An Overview of Josephson Junctions Based QPUs	10.48550/arxiv.2504.02500
+405815	Hybrid Approach to Mitigate Errors in Linear Photonic Bell-State Measurement for Quantum Interconnects	10.1103/prxquantum.5.030331
+405880	A Binary Optimisation Algorithm for Near-Term Photonic Quantum Processors
+405940	Remote Entanglement in Lattice Surgery: To Distill, or Not to Distill
+405953	A Universal Quantum Information Preserving Photonic Switch for Scalable Quantum Networks
+405981	A single programmable photonic circuit for universal quantum measurements
+406001	Bridging chemistry and Gaussian boson sampling: a photonic hierarchy of approximations for molecular vibronic spectra	10.1038/s41534-026-01250-x
+406106	Satellite-assisted Entanglement Distribution with High-Dimensional Photonic Encoding
+406118	Certification of genuinely entangled subspaces of the five qubit code via robust self-testing	10.1088/1361-6633/add560
+406121	Hybrid Quantum Repeater Chains with Atom-based Quantum Processing Units and Quantum Memory Multiplexers
+406122	Ground State Energy of He molecule Using a Four-Qubit Photonic Processor with the Variational Quantum Eigensolver	10.21203/rs.3.rs-6847079/v1
+406218	No Scratch Quantum Computing by Reducing Qubit Overhead for Efficient Arithmetics	10.48550/arxiv.2506.17135
+406253	Limits of multimode bunching for boson sampling validation: anomalous bunching induced by time delays
+406341	Photonic variational quantum eigensolver for NISQ-compatible quantum technology	10.1186/s40580-025-00525-x
+406398	STMC: Small-Tile Multiple-Copy Compilation for Reliable Measurement-Based Quantum Computing	10.1109/iccad66269.2025.11240760
+406435	High-Dimensional Quantum Key Distribution by a Spin-Orbit Microlaser	10.1103/physrevx.15.011024
+406494	Automated discovery of heralded ballistic graph state generators for fusion-based photonic quantum computation	10.1103/c4v4-wz65
+406524	Metabolic Network Universality Fits Cyclic-Cosmology Predictions: Quantitative Attractor Dynamics Evidence	10.36347/sjpms.2026.v13i03.002
+406530	Biological Information as Conformally Invariant Topological Data: A Cyclic Cosmology Solution to Initial Condition Fine-	10.59324/ejtas.2026.4(2).05
+406551	Test of local realism via entangled \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{	10.1038/s41467-025-59498-4
+406870	ObliQ: Solving Quadratic Unconstrained Binary Optimization Problems on Real Photonic Quantum Machines	10.1145/3771573
+407241	Distillation of continuous variable qudits from single photon sources: A cascaded approach
+407284	In Silico Benchmarking of Detectable Byzantine Agreement in Noisy Quantum Networks	10.48550/arxiv.2509.02629
+418135	Erratum: Dense coding in photonic quantum communication with enhanced information capacity [Phys. Rev. A 59 , 1092 (1999	10.1103/physreva.60.1731
+418478	Verifying Atom Entanglement Schemes by Testing Bell's Inequality	10.1515/zna-2001-0106
+419302	On the relevance of fair sampling assumption in the recent Bell photonic experiments	10.1080/09500340500052507
+420200	Photonic Implementation of Quantum Computation Algorithm Based on Spatial Coding	10.1007/s10043-007-0260-5
+420423	Investigating Photonic Quantum Computation
+420504	Intrusion Detection With Quantum Mechanics: A Photonic Quantum Fence
+420984	Optimal eavesdropping strategies in quantum cryptography using photonic quantum control	10.1117/12.734764
+421601	A short and efficient quantum-erasure code for polarization-coded photonic qubits	10.1109/cleoe-eqec.2009.5191786
+421696	Nearly Deterministic Teleportation of a Photonic Qubit with Weak Cross-Kerr Nonlinearities	10.1088/0256-307x/26/10/100301
+421735	Simple Linear Optical `Binary Measurement Tree' for Single Photonic Polarization Qubit	10.1088/0256-307x/26/2/020311
+422027	Photonic Quantum Computing II
+422775	Deterministic generation of arbitrary all-photonic graph states from quantum emitters
+422818	Experimental boson sampling in arbitrary integrated photonic circuits
+422876	Deterministic generation of a two-dimensional cluster state for universal quantum computing
+423068	Recursive quantum algorithm to find the lowest eigenstate of a general Hamiltonian
+423123	Towards molecular energy calculations on a quantum computer
+423916	Demonstration of a multi-particle collective measurement for optimal quantum state estimation	10.1364/oe.574950
+423992	Experimental Masking of Real Quantum States	10.1103/physrevapplied.16.024052
+424098	FeynmanPAQS: A Graphical Interface Program for Photonic Analog Quantum Computing	10.48550/arxiv.1810.02289
+424364	Spin squeezed GKP codes for quantum error correction in atomic ensembles	10.48550/arxiv.2211.05181
+424434	Quantum computation with single photons	10.1017/cbo9781139193658.007
+424815	Erratum: Dense coding in photonic quantum communication with enhanced information capacity [Phys. Rev. A59, 1092 (1999)]	10.1103/physreva.60.1731
+425073	Experimental non-locality in a quantum network	10.1364/qim.2017.qw6b.1
+425364	EncodingMclassical bits in the arrival time of dense-coded photons	10.1117/12.2227482
+425580	A robust approach for time-bin encoded photonic quantum information protocols	10.48550/arxiv.2404.16106
+425777	Generation of three-dimensional cluster entangled state	10.48550/arxiv.2309.05437
+425862	Quantum Computing with Distributed Modules	10.6082/0jkmx-65027
+426010	Demonstration of quantum advantage by a joint detection receiver for optical communications using quantum belief propaga	10.48550/arxiv.2102.13052
+426163	QUANTUM DIGITAL-ANALOGUE COMPUTING	10.15588/1607-3274-2022-4-4
+427015	Introduction and Beginners Guide to Quantum Computing	10.4018/978-1-7998-9183-3.ch001
+427221	A Photonic Parameter-shift Rule: Enabling Gradient Computation for Photonic Quantum Computers	10.48550/arxiv.2410.02726
+427243	The Energy-Information Gradient (EiG) Framework: Laws and Principles (v1.7)	10.31219/osf.io/xztkf_v1
+427508	Strategies for generating, distributing and certifying entanglement in photonic systems
+427674	Photonic Quantum Computer
+428281	Generation of one-million-mode continuous-variable cluster state by unlimited time-domain multiplexing
+428499	Quantum software for linear photonic simulations
+428658	Analogue Quantum Simulation: A New Instrument for Scientific Understanding
+428853	All-photonic architectural roadmap for scalable quantum computing using Greenberger-Horne-Zeilinger states	10.48550/arxiv.2109.12280
+429327	Supplementary data for "Resource-efficient photonic quantum computation with high-dimensional cluster states"	10.5281/zenodo.8358012
+429579	Factorisation of Numbers, Schrödinger Cats and the Riemann Hypothesis	10.1364/fio.2008.stha2
+429606	Reconstruction of a Photonic Qubit State with Reinforcement Learning (Adv. Quantum Technol. 7-8/2019)	10.1002/qute.201970041
+429670	Photonic quantum algorithm for Monte Carlo integration	10.48550/arxiv.1809.02579
+429847	Model of a programmable quantum processing unit based on a quantum transistor effect	10.1063/1.5025452
+430105	Hacking energy-time entanglement-based systems with classical light
+430145	Experimental demonstration of quantum advantage for one-way communication complexity
+430160	Ultimate communication capacity of quantum optical channels by solving the Gaussian minimum-entropy conjecture
+430511	Proposals for ruling out the real quantum theories in an entanglement-swapping quantum network with causally independent	10.48550/arxiv.2312.14547
+430737	QOptCraft: A Python package for the design and study of linear optical quantum systems	10.1016/j.cpc.2022.108511
+430780	Integrated photonic quantum computing	10.1016/b978-0-323-91765-0.00008-6
+431245	Experimental demonstration of an efficient, semi-device-independent\n photonic indistinguishability witness	10.48550/arxiv.2112.00067
+431301	Approaching near-perfect state discrimination of photonic Bell states\n through the use of unentangled ancilla photons	10.48550/arxiv.1802.10527
+431553	Quantum teleportation in high dimensions with spatially structured photons	10.1117/12.2656986
+431669	Quantum Algorithm for Simulating Single-Molecule Electron\nTransport	10.1021/acs.jpclett.0c03724.s001
+431751	Data loss in quantum image representation methods	10.1016/j.procs.2023.10.432
+431757	The Hidden Loopholes Undermining Photonic Quantum Nonlocality: Quantum Rayleigh Scattering and Time-Dependent Multi-Phot	10.20944/preprints202307.2077.v2
+431762	Quantum photonic integrated circuits simulation tool for linear optical quantum computing gates	10.1117/12.3022597
+431799	Perhaps they are everywhere? Undetectable distributed quantum\n computation and communication for alien civilizations ca	10.48550/arxiv.2107.13023
+432804	Experimental Dataset for Demonstration of Hardware Efficient Photonic Variational Quantum Algorithm
+433147	Entanglement certification and quantification in spatial-bin photonic\n qutrits	10.48550/arxiv.1909.01367
+433179	The Hidden Loopholes Undermining Photonic Quantum Nonlocality: Quantum Rayleigh Scattering and Time-Dependent States of 	10.20944/preprints202307.2077.v6
+433267	Versatile Quantum State Generation and Manipulation in a Programmable Silicon-Photonic 4-Qubit System with High-Fidelity	10.1364/opticaopen.24901572.v1
+433319	Experimental qudit state estimation via point tomography	10.1103/gpfl-wdgg
+433325	New Experiment for Bell’s Inequalities for Photons Using Different Polarization Angles	10.24214/jcbps.c.14.2.11117
+433470	Distinguishability in Quantum Multiphoton Interference: From Bunching Phenomena to the Validation of Boson Sampling
+434919	A Three-User Fully Connected Quantum Network Based on Hyperentanglement	10.7498/aps.74.20250458
+440241	Quantum violation of an instrumental test	10.1038/s41567-017-0008-5
+440675	The quantum beam splitter with many partially indistinguishable photons: multiphotonic interference and asymptotic class
+440678	Variational quantum algorithm for Gaussian discrete solitons and their boson sampling	10.1103/physreva.106.013518
+445347	Advancing quantum imaging through learning theory	10.1038/s41467-025-67884-1
+447993	Quantum Sequential Circuits	10.48550/arxiv.2602.05166
+448618	Cyclone: Designing Efficient and Highly Parallel QCCD Architectural Codesigns for Fault Tolerant Quantum Memory	10.1109/hpca68181.2026.11408498
+452754	Factorization Machine with Iterative Quantum Reverse Annealing: A Python Package for Batch Black-Box Optimization With R	10.1002/aidi.202500231
+463107	Distributed Quantum Optimization for Large-Scale Higher-Order Problems with Dense Interactions
+464073	Photonic quantum information processing: generalized concurrence of multimode photonic states
+464437	Heralded Noiseless Amplification of Photonic Qubits	10.1364/iqec.2011.i955
+465085	Efficient entanglement purification for polarization logic Bell state with the photonic Faraday rotation
+465184	Experimental Device-Independent Certification of a SIC-POVM	10.1109/cleoe-eqec.2019.8872159
+465210	Mitigating the barren plateau problem in linear optics
+465329	Demonstration of a reconfigurable ground to space quantum networking scheme	10.1364/opticaq.571470
+465394	Deterministic and Universal Frequency-Bin Gate for High-Dimensional Quantum Technologies
+465407	Quantum reservoir computing with nonlinear optics: experimental continuous variable memory control	10.1117/12.3063910
+466199	Cloud-Native Topological Quantum Computing Using Distributed Photonic Anyon Networks	10.62311/nesx/rp8-30042026
+466296	Fusing and Recycling Dephased Photonic Cluster States
+466387	Quantum photonic processors: towards quantum computing with light	10.1117/12.2656117
+466421	Simulation of Photonic Quantum Computers Enhanced by Data-Flow Engines
+466438	Implementing quantum Fourier transform with integrated photonic devices
+466502	Photonic quantum information science for stochastic simulation and non-locality
+467001	Benchmarks for near-term photonic quantum processors	10.1364/cleo_fs.2023.fm3a.2
+467014	Tree-Type Photonic Cluster State Generation with a Single Quantum Emitter	10.1364/cleo_qels.2021.fm1n.6
+467066	Compressive Sensing of Photonic Qudits through Positivity Constraints.	10.1364/quantum.2020.qtu8a.5
+467067	Verifying Multi-Particle Entanglement with a Few Detection Events	10.1364/qim.2019.f5a.7
+467254	WF1.5 - Long-range Distribution of Multiphoton Entanglement	10.1109/phosst.2019.8794867
+467349	How to Build a Useful Quantum Computer using Light in a Scalable Photonic Platform	10.1364/cleo_at.2023.jw4a.2
+467671	Construction of secure direct communication protocols in the topological quantum computing model	10.20535/tacs.2664-29132025.1.332175
+468006	Maximizing quantum discord from interference in multi-port fiber beamsplitters	10.1038/s41534-021-00502-2
+468045	SIC-POVM tomography in integrated photonics chips	10.59277/romrepphys.2023.75.409
+468082	Satellite-to-Ground Multi-dimensional Quantum Teleportation via Orbital Angular Momentum	10.1109/iccworkshops53468.2022.9814462
+468101	Energy efficiency of quantum computers
+468114	Identifying genuine entanglement of lossy noisy very large scale continuous variable Greenberger-Horne-Zeilinger state
+468160	Quantum photonics for secure quantum and classical computing (Conference Presentation)	10.1117/12.2534521
+468170	A Monty-Hall test of non-contextual determinism with a single qutrit
+468265	Protocol for nearly deterministic parity projection on two photonic qubits	10.1103/physrevresearch.6.043143
+468345	A Programmable Linear Optical Quantum Reservoir with Measurement Feedback for Time Series Analysis
+468347	Connecting Quantum Contextuality and Nonlocality
+468378	A Comparison of Quantum Computer Architectures in Running Fuzzy Inference Engines	10.1109/fuzz52849.2023.10309673
+468402	Resource Estimates for Excited-State Calculations of Diarylethenes on Fault-Tolerant Photonic Quantum Computers	10.1021/acsomega.4c09568
+468408	Efficient evaluation of optical quantum modules via two-photon high-dimensional interference.	10.1073/pnas.2515503123
+468601	Experimental Test of the Three-Setting Clauser-Horne-Shimony-Holt Inequality with Nonmaximally Orbital Angular Momentum 	10.1002/adpr.202500105
+468614	Automated discovery of nonlocal photonic gates	10.1103/f415-kgwr
+468659	Resource Management in Heterogeneous Quantum Repeater Networks
+468933	Pulse-Driven Spin Paradigm for Noise-Aware Quantum Classification	10.3390/computers14110475
+468938	STUDY OF POSSIBILITIES OF USING PHOTONIC AND QUANTUM COMPUTING TECHNOLOGIES TO CALCULATE EXACT PROBABILITY DISTRIBUTIONS	10.18522/2311-3103-2025-6-121-136
+469995	Multipartite entanglement purification for three-level trapped atom systems
+470119	Towards a Measurement-Based Quantum Computing Architecture Using Continuous-Variable Optical Qubits	10.1109/qce65121.2025.10493
+470533	QFiLa: Entanglement-Assured Link Metric Design for Long-Distance Quantum Networks	10.1109/qcnc69040.2026.00080
+470645	Analysis of quantum information processors using quantum metrology	10.1103/physreva.97.062302
+470698	Deterministic Entanglement as a Prerequisite for Scalable Quantum Photonic Resource State Generation	10.1002/qute.70301
+473315	Ab Initio Study of Structural, Electronic, Optical, and Elastic Properties of YNₓBi1-x and YAsₓBi1-x Alloys for Infrared	10.54503/0002-3035-2025-60.4-601
+474772	Nearly deterministic controlled teleportation for photonic qubit via weak cross-Kerr nonlinearity
+474780	Quantum Measurement: Concepts, Algorithms, and Experiments in Photonic Quantum Information Science
+475179	Optimal Reconstruction of Photonic Qudit States	10.1364/laop.2010.mb31
+476769	Photonic Quantum Computing
+476897	Towards fault tolerant quantum photonics circuits
+477152	Photonic Implementation of the One-Way Model of Quantum Computation
+477239	Chapter 6 Mapping photonic entanglement into and out of quantum memories
+477313	Experimental techniques for continuous variable photonic quantum information
+477424	Recent Results in Photonic Quantum Computations, Simulations and Quantum Networks
+477882	Efficient method for direct measuring purity, superfidelity, and subfidelity of photonic two-qubit mixed states
+478173	Path Qubit Fusion for Photonic Cluster State Generation	10.1364/icqi.2011.qmi2
+478319	Preparation and local manipulation of photonic W states using expansion and fusion gates	10.1364/qels.2011.qtht2
+478407	Photonic Quantum Measurements for Metrology and Entanglement Verification	10.1364/ls.2011.ltui3
+478533	Recent Photonic Quantum Tests on Local Realism with Freedom of Choice and on the Noclassicality of an Indivisible System	10.1364/icqi.2011.qwc1
+478570	Efficient and robust photonic entanglement distribution using decoherence-free subspace	10.1063/1.3630192
+478849	Teleportation of a Photonic Qubit with Non-maximally Entangled State by Using Weak Cross-Kerr Nonlinearities	10.1007/s10773-013-1919-2
+478957	An optical gate for simultaneous fusion of four photonic W or Bell states	10.1007/s11128-013-0578-9
+479181	Remote state preparation of a photonic quantum state via quantum teleportation	10.1007/s00340-013-5635-7
+479599	Photonic router is a step toward quantum computing	10.1557/mrs.2014.206
+479822	Chapter 14 : Quantum Information Theory and Photonic Communications
+479844	Test of mutually unbiased bases for six-dimensional photonic quantum	10.1038/srep02726
+480572	Quantum experiment preludes the endgame for local realism - photonic Bell violation closes the fair-sampling loophole
+480581	Implementing Grover's search algorithm using the one-way quantum computing model and photonic orbital angular momentum.
+480585	Quantum Correlations: Experimental EPR-Steering, Bilocality and Weak Tomography in Photonic Quantum Information Science
+480936	Knitting Entanglement: Assembling Photonic States with Delay Lines	10.1364/cqo.2013.m2b.1
+481273	Scalable Photonic Quantum Networks	10.1364/cqo.2013.t3.1
+481409	Arbitrary Interferometric Structures in 3D Integrated Photonics	10.1364/fio.2013.fm3d.3
+481554	Theory and experimental requirements of imperfect two-qubit linear optical photonic gates	10.1117/12.920477
+481855	Photonic Communications and Quantum Information Storage Capacities	10.4236/opj.2013.32b032
+482074	Photonic hybrid multidimensional systems and their application in quantum communication	10.1117/12.1518444
+482411	Measurement-based generation of photonic quantum states
+482428	Power of photonic states : from computation to cosmology
+482715	Blind Quantum Computation over a collective-noise photonic quantum channel
+482757	Quantum phase estimation algorithm on a reconfigurable silicon photonic chip
+483553	Photonic quantum simulation	10.1364/qim.2014.qth1a.1
+483573	Photonic Quantum Cloud Computing	10.1364/qim.2014.qth2a.1
+483672	Photonic Quantum Simulation & Emulation	10.1364/fio.2015.fw3d.1
+484209	Photonic Four-qubit Entangled Decoherence-free States Assisted by Cavity-QED System	10.1007/s10773-016-3108-6
+484945	Fiber Transport of Entangled Photonic Qudits
+484978	Photonic Quantum Computation & Quantum Simulation
+485011	New class of photonic quantum error correction codes
+486164	Scalable quantum tomography in a photonic chip	10.1364/cleo_at.2017.jth3e.5
+486197	Successive Measurements in Photonic Systems Via Indirect Measurements	10.1364/laop.2016.ltu4a.5
+486224	Advances in photonic remote entanglement sharing	10.1109/cleopr.2015.7376439
+486232	Quantum Chemistry on a Photonic Chip	10.1007/978-3-319-21518-1_5
+486306	Bayesian quantum phase estimation on an integrated Silicon photonic device	10.1364/fio.2016.ftu3g.5
+486312	Implementation and verification of boson sampling with integrated photonics	10.1364/cleo_si.2017.sm3o.4
+487057	Complete analysis for arbitrary concatenated Greenberger-Horne-Zeilinger state assisted with photonic Faraday rotation
+487441	Power of photonic states: from quantum computation to cosmology
+487520	Real-time imaging of photonic quantum teleportation	10.1117/2.1201502.005800
+487570	Practical Photonic Quantum Computing
+487650	Photonic implementation of algebraic number theory
+487706	Quantum information processing with photonic graph states
+487782	Improving a control system for quantum photonic processor analysis
+487787	Quatum deletion: photonic simulation and relevance as No-Go Theorem
+488030	Experimental Optical Quantum Science: Transforming and Measuring Photonic Quantum Systems
+488114	Quantum key distribution over multicore fiber based on silicon photonics. - DTU Orbit (19/01/2019)
+488640	Learning nitrogen-vacancy electron spin dynamics on a silicon quantum photonic simulator	10.1364/cleo_qels.2017.ftu1f.5
+488727	Quantum Information Experiments with Multiple Photons in One and High-Dimensions: Concepts and Experiments	10.1364/qim.2019.t3a.3
+488888	Direct Quantum Error Detection in Spatially Multiplexed Transmission	10.1109/cleoe-eqec.2019.8872449
+489000	Time/Frequency High-Dimensional Entanglement via Engineered Parametric Downconversion	10.1364/qim.2019.t5a.15
+489072	Inline multiphoton quantum state tomography	10.1117/12.2539146
+489415	Continuous Variable Single Mode Quantum Decoder for Image Reconstruction and Denoising
+489637	Photonic quantum error correction of linear optics using W-state encoding
+489908	All-Photonic Quantum Repeaters Internet
+490063	Near-term protocols for deterministic photonic graph state generation
+490091	High-Fidelity, Scalable Quantum-Classical Control Interface using Photonics
+490097	Quantum photonics for secure quantum computing and novel communication tasks
+490274	Resource-efficient quantum communication using all-photonic graph states generated from quantum emitters
+490398	First Proof-of-principle Experiment of Quantum Repeaters with All Photonics--Major Step towards a Quantum Internet as th	10.53829/ntr201907sr3
+490479	Measuring the quality of boson samplers in the sparse regime	10.1364/fio.2020.ftu6d.2
+490511	Stronger Quantum Contextuality	10.1364/cleo_at.2020.jth2a.19
+490522	Validation of multi-photon interference in photonic boson sampling	10.1364/qim.2019.s2c.6
+490601	Verifying Multi-Partite Entanglement with a Few Detection Events	10.23919/cleo.2019.8749720
+490629	Photonic Quantum Programmable Gate Arrays	10.1364/cleo_at.2020.jm4g.8
+490674	Photonic Architecture of Entanglement Assisted Binary Quantum Tensor Product Codes	10.1364/fio.2019.jtu4a.99
+490680	Variational Quantum Unsampling on a Programmable Nanophotonic Processor	10.23919/cleo.2019.8749570
+490700	A Bell-state analyzer for photonic frequency	10.1109/ipc47351.2020.9252223
+490940	A Reconfigurable Silicon Generator of Four-Photon Entangled States	10.1109/cleoe-eqec.2019.8871601
+490980	Towards the Photonic Quantum Computer	10.3938/phit.28.009
+491420	Experimental quantum-enhanced response function estimation
+491534	Distribution and certification of photonic entanglement for quantum communication	10.13097/archive-ouverte/unige:119899
+491909	Multi-Photon, Multi-Dimensional Hyper-Entanglement using Higher-Order Radix qudits with Applications to Quantum Computin
+492057	Causal Discovery of Photonic Bell Experiments
+492232	Generation of heralded multi-photon parallel state for realizing a large-scale photonic quantum circuit	10.14989/doctor.k22448
+492336	Photonic tests of multiplicative Bell inequalities and other bounds on nonlocal correlations	10.1117/12.2595381
+492415	A two-qudit operation on a 256-dimensional Hilbert space	10.23919/cleo.2019.8749190
+492448	Ab-initio Automated Optimization of Nonlocality in Photonic Quantum States	10.1364/qim.2021.th2c.2
+492465	Entanglement-Based Quantum Networking	10.1364/qim.2019.s1d.1
+492497	Harmonizing continuous noise to build a modular photonic quantum computer	10.22331/qv-2021-03-29-51
+492525	Multidimensional quantum communication without sharing basis information on the classical channel	10.1364/fio.2020.fm7a.4
+492558	Quantum algorithms on a four-qubit photonic controlled-shift gate	10.1364/qim.2019.f5a.41
+492647	Demonstration of Four-Party 32-Dimensional Greenberger-Horne-Zeilinger Entangled State	10.23919/cleo.2019.8749691
+492733	Photonic Entanglement Sharing and Conclusively Asymmetric Nonlocality with the Detection Loophole Closed	10.1364/cleo_qels.2020.fm3c.7
+492959	Supervised Learning by Chiral-Network-Based Photonic Quantum Computing
+493193	Direct quantum error detection in multiplexed photonic transmission channels	10.1117/12.2539688
+493216	Preface to Topical Papers on the Progress of Photonic Quantum Computer and Pertinent Technologies	10.2184/lsj.48.9_465
+493452	Experimental Witness of Genuine Multiphoton Indistinguishability	10.1109/cleoe-eqec.2019.8873266
+493609	Coherent randomized benchmarking	10.1103/physrevresearch.3.033038
+493773	Imaging hyper-entanglement based on the Hardy-type nonlocality paradox
+493778	3D compact photonic circuits for realizing quantum state tomography of qudits in any finite dimension
+493960	Reconfigurable Quantum Photonic Convolutional Neural Network Layer Utilizing Reconfigurable Photonic Gate and Teleportat	10.21203/rs.3.rs-650201/v1
+494278	Data of "Nondestructive detection of photonic qubits"	10.5281/zenodo.4381767
+494439	Benchmarking Quantum Correlations in Scalable Photonic Systems	10.1364/cleo_qels.2021.fm1n.5
+494502	Creation of Photonic Cat and GKP States Using Modulated Electrons	10.1364/cleo_qels.2022.ftu5a.4
+494587	Experimental resource-efficient photonic variational quantum eigensolver	10.1364/cleo_qels.2022.ff3j.1
+494632	Entangled photon factory: How to generate quantum resource states from a minimal number of quantum emitters	10.1364/quantum.2022.qtu2a.22
+494697	A silicon photonics processor for error-protected measurement-based quantum computing	10.1364/fio.2020.fth1c.3
+494779	Quantum Computing Chip with Error-Correction Encoding	10.1364/cleo_qels.2022.ff2i.5
+495195	Quantum nonlocality in an urban network combining SPDC- and quantum dot-based photonic hardware (Conference Presentation	10.1117/12.2632610
+495352	Quantum teleportation of an image	10.21203/rs.3.rs-1219806/v1
+495609	Timing Constraints Due to Real-Time Graph-Traversal Algorithms on Incomplete Cluster States in Photonic Measurement-Base	10.1103/physrevapplied.20.024019
+495783	High-Dimensiоnаl Quаntum Сlоning	10.22214/ijraset.2021.36696
+495890	Frontiers of quantum optics: photonics tolls, computational complexity, quantum metrology, and quantum correlations	10.14264/uql.2020.1022
+496065	Photonic graph state anonymous quantum conference key agreement	10.1117/12.2644977
+496066	Quantum multiphase estimation in an integrated photonic circuit
+496213	Special Issue on Photonic State Tomography: Methods and Applications	10.3390/photonics10121370
+496266	Multi-Photonic Entanglement, A Geometric Approach	10.1364/fio.2021.fth6d.6
+496379	Demonstration of a photonic indistinguishability witness on a programmable quantum photonic processor	10.1364/bgppm.2022.jtu2a.25
+496389	Gradient-based Quantum Neural Network Using Quantum Computing Chips	10.1364/cleo_at.2023.jth2a.22
+496564	Adaptive two-phase estimation on a photonic integrated device	10.1364/qim.2021.tu2a.5
+496577	Experimental test of quantum causal influences within an instrumental process	10.1364/cleo_qels.2022.fth5o.6
+496647	Towards large-scale entanglement-based quantum networks	10.1049/icp.2023.2638
+496660	Compressive tomography of unstructured high-dimensional photonic entanglement	10.1049/icp.2023.2466
+496800	Bell State Measurement between Two Spectrally Multiplexed Elementary Quantum Links	10.1109/acp55869.2022.10088554
+496831	Open Source Photonics Simulation for Quantum Applications	10.1117/12.2603535
+496889	Time-multiplexed programmable continuous-variable photonic quantum computing	10.1117/12.2672528
+496986	Global Quantum Communication via a Satellite Train	10.1103/physics.16.s103
+496995	Generative Adversarial Learning Boosted by a Photonic Quantum Frequency Coprocessor	10.1109/cleo/europe-eqec57999.2023.10231993
+497002	Generation of high-dimensional photonic entanglement	10.1117/12.2598853
+497043	Physical contradictions ruling out photonic quantum nonlocality	10.17352/amp.000057
+497245	A strong no-go theorem and experiment for the Wigner's friend paradox	10.1117/12.2592509
+497259	Fidelity estimation of quantum states on a silicon photonic chip
+497422	Fault-tolerant quantum computing with photonics	10.1117/12.2593558
+497443	Quantum machine learning, secure quantum computing and other applications using integrated quantum photonics	10.1117/12.2596862
+497661	Experimental 61-partite entanglement on a three-dimensional photonic chip.	10.1364/oe.492725
+497959	Quantum computing of analytical functions by linear optics methods
+498155	One step closer to scalable photonic quantum computing	10.1016/j.newton.2025.100061
+498268	Large Photonic Processor Solves Graph Problems	10.1103/physics.16.s64
+498299	Programmable Quantum Photonic Networks	10.1364/cleo_fs.2024.fm1k.3
+498365	Generation and distribution of entangled time-bin qubits	10.1364/quantum.2024.qth3a.26
+498384	Nonlocality detection in photonic triangle networks	10.1364/cleo_fs.2023.ff3a.2
+498400	Phase Uncertainty Model for Realistic Quantum Multiphase Estimation	10.1364/quantum.2023.qth2a.25
+498410	SWAP-test algorithm implemented on the photonic platform for Quantum Machine Learning	10.1364/iprsn.2023.ith3b.1
+498457	Generating hypergraph states on a silicon-photonic chip	10.1364/cleo_fs.2023.fm2l.5
+498480	Photon-Matter Hybrid Cluster States for Quantum Networks	10.1364/cleo_fs.2024.fm2k.6
+498497	Towards Realizing an “All-Photonic” Quantum Repeater based on a Spin-Photon Quantum Interface	10.1364/quantum.2022.qtu4b.1
+498499	Experimental High-dimensional One-way Quantum Computation on a Very-large-scale Photonic Chip	10.1364/cleo_fs.2023.fth5b.2
+498515	Deterministic generation of building-block photonic cluster states from a single quantum emitter	10.1117/12.2636914
+498525	Adaptive multiparameter estimation at the quantum bound on chip	10.1364/cleo_fs.2023.ftu4a.1
+498536	VLSI Quantum Graph Photonics	10.1364/cleo_fs.2023.fth5b.4
+498562	Evidence-Based Quantum-Information Processing: Applications on Photonic Quantum Systems	10.1109/cleo-pr60912.2024.10676859
+498633	Non-Gaussian state design with the quantum frequency processor	10.1364/cleo_qels.2022.ftu5a.3
+498646	Experimental Comparison of Strategies for Quantum State Overlap Estimation	10.1364/cleo_fs.2023.fm4a.8
+498729	Quantum Approximate Optimization for Continuous Problems on a Programmable Photonic Quantum Computer	10.1364/fio.2022.fm5b.3
+498840	Entanglement, causality and quantum networks	10.1051/epn/2023105
+498962	Calculating HOMFLY-PT polynomials on a photonic processor	10.1364/ol.546177
+499129	Complete analysis of hyperentangled Bell state in three degrees of freedom using Kerr effect and self-assisted mechanism	10.1088/1555-6611/ad4eb9
+499185	Efficient deterministic generation of photonic graph states	10.1117/12.2656532
+499190	Multiport Cyclic Interferometer for Genuine n-photon Indistinguishability Assessment	10.1109/cleo/europe-eqec57999.2023.10232662
+499328	Quantum Process Learning Through Neural Emulation
+499511	Two-detector reconstruction of multiphoton states in linear optical networks	10.1103/cv1s-4yht
+499594	Highly fault-tolerant quantum computing using both discrete and continuous variables of light	10.1364/quantum.2023.qtu4a.6
+499668	Realization of algorithmic identification of cause and effect in quantum correlations	10.1103/physreva.109.012406
+499727	Cabello's nonlocality argument for multisetting high-dimensional systems and its experimental test	10.1103/physreva.110.012441
+499866	Adaptive Quantum Tomography in Weak Measurement with Superconducting Circuits	10.1109/qce53715.2022.00101
+500235	Experimental quantum state certification by actively sampling photonic entangled states	10.1126/sciadv.aea4144
+500494	Automated design of photonic quantum circuits. (Conception automatisée de circuits quantiques photoniques)	10.70675/137f6c70zbc72z4cbdzb338z6722012d84e0
+500518	Fault-tolerant quantum computing with photonics	10.1117/12.3021437
+500706	Scalable Photonic Quantum Network	10.1364/cleo_fs.2024.ftu3f.4
+500711	A Roadmap Towards Entanglement Distribution Over Useful Telecom Distances	10.1364/ofc.2024.tu3c.3
+500796	Variational Quantum Factorization on a Silicon Photonic Chip	10.1364/cleo_fs.2025.ff105_6
+500829	Quantum State Tomography of Two-Qubit Photonic States with Undetected Photons	10.1364/fio.2024.jw4a.21
+500837	Time-bin entangled photons for scalable quantum information processing	10.1364/bgpp.2024.jm3e.2
+500908	Programmable High-Dimensional Quantum Circuits in Space and Time	10.1364/quantum.2024.qth2b.7
+501074	Entangling Quantum Memories at High Rate using Gottesman-Kitaev-Preskill Qudits	10.1364/quantum.2024.qth3a.20
+501182	Programmable Continuous-Variable Photonic Quantum Computing in the Time Domain	10.1109/ecoc66593.2025.11263362
+501197	Fault-tolerant photonic quantum computing	10.1117/12.2648457
+501262	Invariants in Linear Optics
+501544	Quantum-Enhanced CycleGAN Approach with Photonic Integration for Image to Image Translation	10.1109/cicn67655.2025.11367841
+501567	An Open Letter to the 2022 Winners of the Nobel Prize in Physics	10.61927/igmin260
+501586	Atom-mediated photonic quantum computation	10.1117/12.3063031
+501613	Photonic QPU With Coherent States for Reversible Quantum Logic	10.1002/andp.202500635
+501694	CLEO®/Europe-EQEC 2025 Non-Degenerate Photonic Sources for Entanglement-Based Quantum Networks	10.1109/cleo/europe-eqec65582.2025.11110291
+501806	Hamiltonian Benchmark of a Solid-State Spin-Photon Interface for Computation
+501856	Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation.	10.1364/oe.574950
+501880	Comparing Homodyne and Heterodyne Tomography of Quantum States of Light
+501916	Unveiling the link between quantum ghost imaging and Grover’s quantum searching algorithm	10.1063/5.0322996
+501934	Qubit: The Leap into Quantum Computation	10.54254/2753-8818/51/2024ch0159
+501965	Efficient quantum repeater with single atoms in cavities	10.1007/s44464-026-00016-w
+502008	Feasibility study of frequency-encoded photonic qubits over a free-space channel.	10.1364/quantum.2025.qm3a.2
+502065	Hybrid and Fusion Approach for Fault-tolerant Quantum Computing	10.3938/phit.33.027
+502070	When More Light Means Less Quantum: Modeling Bell Inequality Degradation from Accidental Counts
+502098	Experimentally enhancing high-dimensional subchannel discrimination via optimal local filtering	10.1103/physrevresearch.7.l032035
+502240	Robust Variational Ground-State Solvers via Dissipative Quantum Feedback Models
+502297	Efficient Quantum Estimation of Hamiltonian Spectra via Shallow Circuits.	10.1021/acs.jctc.4c01601
+502350	Overshifted Parameter-Shift Rules: Optimizing Complex Quantum Systems with Few Measurements	10.1088/2058-9565/ae73ad
+502361	Quantum consistent neural/tensor networks for photonic circuits with strongly/weakly entangled states	10.48550/arxiv.2406.01157
+502421	Demonstration of sequential processors with quantum advantage and analysis of classical performance limits	10.1103/xj4v-k86w
+502495	Full Software Control on MZI-Based Photonic Integrated Circuit	10.1109/access.2024.3474014
+502505	Modeling and Simulation of Multiple-Valued and Nonlinear Quantum Photonic Components	10.1109/ismvl64713.2025.00032
+502520	Quantum PIC simulation tool for linear optical quantum computing gates	10.1117/12.3022597
+502527	Implementing the Koopman-von Neumann Approach on Continuous-Variable Photonic Quantum Computers	10.2514/6.2026-0442
+502535	Multipartite nonlocality in photonic quantum networks	10.1117/12.3048917
+502667	Photon-Loss Effects on the Efficiency of Quantum Linear-Optical Gates and Cluster States	10.1142/s0219749925400076
+502699	Resource-efficient parallel entanglement generation for multinode quantum networks via time-bin multiplexing	10.1063/5.0336696
+502723	Quantification of Quantum Dynamical Properties with Two Experimental Settings
+502749	Adaptive Quantum Tomography in a Weak Measurement System with Superconducting Circuits	10.1109/qce53715.2022.00101
+502804	Quantum Analog-to-Digital Converter for Phase Estimation
+502810	Exploring polymer classification with a hybrid single-photon quantum approach	10.48550/arxiv.2512.18125
+502815	Qcanvas: An Interactive Browser-Based Quantum Circuit Design and Simulation Platform	10.1109/qsw67625.2025.00025
+502817	Entanglement Distribution in Quantum Optical Networks Using Multimode Photonic Circuits	10.1109/optima67660.2025.11380360
+502831	Direct tomography of high-dimensional entangled states	10.1117/12.2691751
+502912	W-state graphs: Structure and Algorithms
+502984	Investigating the performance of adaptive optics on different bases of spatial modes in turbulent channels.	10.1364/oe.582413
+503092	Hybrid Quantum-Classical Learning of Nonlinear Entanglement Witnesses via Continuous-Variable Quantum Neural Networks
+503102	Fourier State Tomography of Polarization-Encoded Qubits
+503247	Scalable MHz-Rate Entanglement Distribution in Low-Latency Quantum Networks Interconnecting Quantum Processors	10.1364/opticaq.569352
+503248	Parameter Shift Rule for Variational Photonic Quantum Circuit	10.1109/cleo/europe-eqec65582.2025.11109568
+503268	Quantum Optical Implementation of Adaptive Quantum State Tomography	10.1109/wpmc67460.2025.11351214
+503306	The Hidden Variables in the Future of Quantum Computing in 6G	10.1109/iceaa65662.2025.11305848
+503332	Digital Quantum Simulation of Squeezed States via Enhanced Bosonic Encoding and its Demonstration With Superconducting Q	10.1002/andp.202500333
+503397	Implementation of the quantum full-adder algorithm using integrated optics.	10.1364/oe.564056
+503399	From Qubits To Bits Logic Conversion For Mixed Circuits Design	10.1109/iccad60883.2024.10553817
+503471	Entanglement Swapping Enables the Practical Security of Quantum Cryptography	10.3390/e28050518
+503483	From NISQ to Scalable Architectures: Challenges and Prospects for Practical Quantum Computing	10.1109/icac69156.2025.11361428
+503533	Advances in Quantum Error Correction: From Theory to Experimental Realization	10.47760/oajmr.2025.v01i06.004
+503661	Topology and density control of satellite-defined photonic quantum networks	10.1103/physrevresearch.7.013314
+503758	Cost-aware Photonic Graph State Generation: A Graphical Framework
+503761	InterQ: Communication-Aware Scheduling Across Modular QPUs with Classical and Quantum Links
+503986	Quantum Machine Learning Goes Photonic	10.1103/physics.17.s41
+503996	Fault-tolerant integrated photonic quantum computing	10.1117/12.3028617
+503998	Experimental quantum voting using photonic GHZ states	10.1103/jlvb-t2xl
+504166	Embedding classical partial differential equations in photonic continuous-variable quantum systems	10.1103/ggsj-mhkb
+504316	Correction	10.1088/2058-7058/37/06/24
+504408	An Open Quantum System for Discrete Optimization	10.1364/quantum.2024.qw4a.8
+504451	Efficient Qutrit Transmission with Error Correction Using On-chip Quantum Autoencoders	10.1364/cleo_at.2025.jps200_66
+504468	All-Photonic GKP-Qubit Repeater Using Analog-Information-Assisted Multiplexed Entanglement Ranking	10.1364/quantum.2024.qm5a.4
+504488	Achieving High-Efficiency Error-Correcting Transmission of Qutrits with On-Chip Quantum Autoencoder	10.1364/ofc.2025.th2a.56
+504490	Xanadu's Path to Fault Tolerant Photonic Quantum Computing	10.1364/ofc.2025.m1a.1
+504540	Experimental photonic quantum computation with high-dimensional cluster states	10.1364/quantum.2024.qw4a.3
+504587	Photonic quantum networks reveal the nonlocal nature of Bell-local states	10.1364/quantum.2024.qw2b.2
+504601	Demonstration of Quantum Generative Adversarial Network with a Silicon Photonic Chip	10.1364/cleo_at.2024.jth2a.73
+504666	Long-Range Transmission of Cluster States over 25 km of Optical Single-Mode Fiber via Multi-Level Time-Bin Encoding	10.1364/fio.2025.fth3c.6
+504668	Classification on a Large-Scale Digital Photonic Quantum Processor	10.1109/ecoc66593.2025.11263438
+504709	Programmable Continuous-Variable Photonic Quantum Computing in the Time Domain	10.1109/cleo-pr60912.2024.10676435
+504769	Strict Verification of Multiple Indefinite Causal Orders on a Programmable Silicon-Photonic Quantum Chip	10.1364/cleo_fs.2024.fm4k.6
+504803	Modular Photonic Implementation of a Quantum-to-Quantum Bernoulli Factory with Polarization Encoding	10.1364/cleo_fs.2025.ff117_2
+504808	Swap Test Algorithm on a Linear Photonic Chip for Scalable Quantum Machine Learning Tasks	10.1364/cleo_fs.2024.fm2k.3
+504856	All-photonic approaches to quantum repeaters	10.1117/12.3028166
+504891	Photonic Quantum Processor for Novel Applications	10.1109/pn66844.2025.11097157
+504985	Photonic Metrology with Hierarchic Quantum Frequentist Bounds	10.1002/adpr.202500199
+505044	Quantum Photonic Computer Challenges: Quantum Decoherence, Quantum Error Correction (QEC), and Scalability	10.1364/fio.2024.jd4a.42
+505049	Generation of Hyperentangled Photon Pairs in the Frequency-Bin and Time-Bin Domains with a Silicon Photonic Chip	10.1109/cleo/europe-eqec65582.2025.11109958
+505050	Random entanglement percolation on realistic quantum networks
+505156	Kaiwu-PyTorch-Plugin: Bridging Deep Learning and Photonic Quantum Computing for Energy-Based Models and Active Sample Se	10.48550/arxiv.2602.19114
+505218	Cavity-QED tools for MBQC with optical binomial-codes
+505225	Physics-Informed Discrete-Event Simulation of Polarization-Encoded Quantum Networks
+505308	Continuous-Variable Quantum State Tomography Enabled by Quantum Mirrors
+505397	Resource-efficient Bayesian phase estimation via adaptive photon-number strategy in noisy quantum circuits	10.1088/1674-1056/ae50e4
+505402	Infinite-Fold Asymptotic Quantum Advantage in Classical Optical Correlation Sensing	10.1109/qce65121.2025.00161
+505460	Error-protected photonic logical cluster states generation based on photonic Faraday rotation in atom-cavity coupling sy	10.1364/oe.587623
+505609	Zeno Blockade Enabling Photonic Quantum Optimization
+505628	A Critical Comment on'Entropy Computing: A Paradigm for Optimization in Open Photonic Systems'
+505684	A generating-function approach to the interference of squeezed states with partial distinguishability
+505709	Optimization Method for Microgrid Demand Response Based on Coherent Photonic Quantum Computing	10.1109/icpes63746.2024.10856580
+505719	Dissipation-induced quantum homogenization for temporal information processing	10.1103/physreva.111.012622
+505787	Quantum information processing and communication protocols based on time-bin entangled photonic qudits	10.1117/12.3080571
+505794	Hybrid Photonic Quantum Reservoir Computing for High-Dimensional Financial Surface Prediction
+505795	Chernoff Information Bottleneck for Covert Quantum Target Sensing.	10.1103/my2s-wypw
+505801	Testing a continuous-variable Bell-like inequality with a hybrid-encoded system
+505849	Photonic Quantum Computing	10.1093/acrefore/9780190871994.013.84
+505855	High fidelity preservation of photonic hyperentanglement in a free-space optical delay line
+506037	Hyperbolic and Semi-Hyperbolic Floquet Codes for Photonic Quantum Computing
+506058	One-way quantum repeater with rare-earth ions doped in solids	10.1007/s11128-025-04837-z
+506067	Automated experimental design for high-probability entanglement generation
+506090	Lightweight Noise Diagnosis for Photonic Quantum Detectable Byzantine Agreement	10.1109/qcnc69040.2026.00123
+506133	Experimental realization and self-testing of semisymmetric informationally complete measurements via a one-dimensional p
+506325	Quantum and classical processing with photonic quantum machine learning
+506328	Experimental observation of entropic-singularity-induced nonadditive quantum communication in a qutrit platypus channel
+506368	Quantum communication protocols based on time-entangled photonic qudits	10.1117/12.3005444
+506382	Quantum neuro-inspired computing with loop-based photonic arquitectures	10.1117/12.3028007
+506383	Control-Plane Openness in Near-Term Quantum Computing: A Survey of Vendor Stacks and Field Implications
+506442	Quantum coherent states in platonic constellations for multidimensional photonic communications	10.1007/s11128-026-05104-5
+506468	Single-photon-boosted type-I fusion gates
+506661	Learning Entanglement Quasiprobability from Noisy and Incomplete Data
+506692	Efficient and scalable inter-module switching for distributed quantum computing architectures
+506743	What quantum computer to buy?
+506748	High-dimensional quantum communication with scalable photonic entanglement in time and frequency
+506779	Boson Sampling with a reconfigurable 128 modes 3D integrated photonic circuit
+506825	Toward nanophotonic platforms for solid-state $^{229}$Th nuclear clocks
+506833	Continuous-Variable Quantum Fourier Layer: Applications to Filtering and PDE Solving	10.3390/a19050370
+506898	Measuring a Quantum Measure Exceeding Unity
+506929	Non-maximally hybrid entangled state as quantum channel for quantum teleportation of single-rail qubit	10.1088/1612-202x/ae56fb
+506942	Adaptive Framework for Failure-Aware Protocols in Fusion-Based Graph-State Generation
+507027	Quantum Jacobi-Davidson Method
+507081	DC-MBQC: A Distributed Compilation Framework for Measurement-Based Quantum Computing	10.1109/hpca68181.2026.11408612
+507146	A 67%-Rate CSS Code on the FCC Lattice: [[192,130,3]] from Weight-12 Stabilizers
+507179	Quantum Gravity Effects on Telecommunication Systems: GUP-Induced Distortions and Interference Based Correction	10.1142/s0219887826501318
+507252	Environment-Assisted Decoherence Suppression of Optical Non-Gaussian States
+507265	Near-perfect Noisy Quantum State Teleportation
+507306	Effectiveness of the DEJMPS purification protocol in noisy entangled photon systems, a Monte Carlo simulation
+507354	A Distributed Switching Protocol for Quantum Networks
+507502	Loss-Tolerant Quantum Communication via Bosonic-GKP-Parity-Encoding
+507525	Variational Learning of Integrated Quantum Photonic Circuits via Genetic Algorithm	10.1002/lpor.202400359
+507666	First-Principles Investigation of the Electronic, Phonon, Optical, and Elastic Properties of AgBiTeSe	10.1002/apxr.202500155
+507702	Boson Sampling as a Probe of Chaotic and Integrable Quantum Dynamics
+507774	Optimal logical Bell measurements on stabilizer codes with linear optics
+507815	Quantum Interference dynamics in chip-scale Photonic Boson Sampling Circuit	10.1109/jqe.2026.3695457
+507879	Towards Efficient Synthesis of Quantum Graph States by Fusing Graph Motifs
+507936	Single-shot measurement learning as a self-certifying estimator for quantum-enhanced sensing
+508047	Q-PhotoNAS: Hybrid Quantum Neural Architecture Search Framework on Photonic Devices
+508051	Topology-Dependent Performance of Free-Space Photonic Quantum Networks Under Noise	10.3390/photonics13040310
+508062	Optimizing photon-number distributions of Gaussian states in the presence of loss: Towards minimizing the impact of loss
+508089	Gigahertz-rate thin-film lithium niobate receiver for time-bin quantum communication	10.1038/s41377-026-02306-5
+508192	RaCS: Near-Zero-Error Classical Data Encoding on Photonic Quantum Processors via Redundancy-Assisted Coherent-State Code	10.1002/prop.70095
+508224	All-optical quantum memory using bosonic quantum error correction codes
+508238	Extending Repeater Spacing in All-Photonic Quantum Repeaters	10.1109/qcnc69040.2026.00011
+508252	A Unified Hardware-to-Decoder Architecture for Hybrid Continuous-Variable and Discrete-Variable Quantum Error Correction
+508267	Boundary-Aware Stabilizer Scheduling for Distributed Quantum Error Correction
+508288	ATHENA: A Compiler For Optimized Scheduling In Distributed Quantum Computers
+508431	Quantum non-deterministic noiseless linear amplification	10.7498/aps.74.20250865
+508486	Hybrid Circuit and Measurement-Based Quantum Computing Architecture With Encoded-Fusion-Assisted Teleportation	10.1109/access.2026.3690417
+508528	Quantum photonic neural networks	10.1117/12.3066813
+508612	Research Paper on Integrated Photonic Systems for Distributed Quantum Computing	10.2139/ssrn.5206345
+508813	Corrigendum to "Solving combinatorial optimization and machine learning problems on hybrid near-term quantum photonic co	10.1016/j.future.2026.108408
+508828	Entangled light leads to quantum advantage	10.1088/2058-7058/38/12/11
+508857	qlass: A Python Package for Variational Quantum Algorithms on Photonic Devices	10.21105/joss.09316
+508954	Silicon photonics variational quantum circuits leveraging integrated entangled photon sources	10.1364/quantum.2025.qtu4a.6
+509042	Electro-Optic Photonic Ququart Variational Quantum Eigensolver on Lithium-Niobate-on-Insulator	10.1364/fio.2025.ftu1b.3
+509064	Threshold Quantum State Tomography on a Fully-Reconfigurable Photonic Integrated Circuit	10.1364/cleo_fs.2025.ff106_5
+509114	Simulating Circuit Layout for Distributed Quantum Computing
+509132	Time-Bin Photonic Qudits for Entanglement-Based Quantum Key Distribution Protocols	10.1364/cleo_fs.2025.ff114_4
+509187	SimDisQ-Layout: Simulating Circuit Layout for Distributed Quantum Computing	10.1364/ofc.2026.tu3k.5
+509244	Photon distillation with reduced resource costs for fault-tolerant quantum computation	10.1117/12.3041144
+509442	Path-Transverse Electric Mode Hyperentanglement on an Integrated Photonic Chip	10.1109/cleo/europe-eqec65582.2025.11110386
+509610	Entropy computing: efficient optimization in an open quantum photonic system	10.1117/12.3045254
+509627	Compressing Quantum Fisher Information
+509642	Simulations and Theoretical Background: Quantum Entanglement in Photonic Quantum Computing and Cryptography	10.1109/nusod64393.2025.11199727
+509666	ObliQ: Solving Quadratic Unconstrained Binary Optimization Problems on Real Photonic Quantum Machines	10.1145/3801489.3806895
+509795	Parallelized projective measurements for spatial photonic qudits estimation.	10.1364/ol.570564
+509843	A resource-efficient and noise-robust entanglement witness based on the swap test
+509931	Qumode-Based Quantum Image Storage with Entropy-Guided Frame Indexing and Fidelity-Preserved Retrieval	10.21203/rs.3.rs-7098110/v1
+509985	Detection-loophole-free nonlocality in the simplest scenario
+510008	$d+1$ Measurement Bases are Sufficient for Determining $d$-Dimensional Quantum States: Theory and Experiment
+510054	Finding Photonics Circuits via δ-weakening SMT	10.48550/arxiv.2509.11678
+510156	Protocol for Efficient Generation of Fusion-Based Quantum Computing Resource States from Quantum Emitters
+510239	Quantum approach to jam session	10.1080/17459737.2024.2315120
+510245	On the Efficacy of the Peeling Decoder for the Quantum Expander Code	10.1109/isit63088.2025.11195550
+510323	Quantum Teleportation with Error Perception	10.1109/ccpqt66408.2025.11382813
+510381	Gravitational Redshift of Light and the Heisenberg Uncertainty Principle
+510415	Fault-tolerant fusing of repeater graph states and its application	10.1088/2058-9565/ad33ab
+510425	Experimental Certification of Quantum Measurements with Maximally Mixed States
+510453	Strategies for entanglement distribution in optical fiber networks	10.1103/84qz-1jz2
+510456	Experimental Test of Quantum Nonlocality from Contextuality
+510483	Microcomb-driven large-scale fully connected quantum network
+510548	Towards the Implementation of a Quantum Internet in Recife	10.1109/imoc65414.2025.11365928
+510679	Generalized Fusion of Qudit Graph States
+510729	Optyx: A ZX-based Python library for networked quantum architectures
+510840	Measurement-based continuous-variable quantum reservoir computing	10.1117/12.3063922
+511006	Error reduction for image encoding - reconstruction for quantum photonic systems	10.1109/codit66093.2025.11321676
+511093	SDQC: Distributed Quantum Computing Architecture Utilizing Entangled Ion Qubit Shuttling
+511152	Ab initio investigation of structural, elastic, dynamic, and electronic properties of YN binary rare earth nitride in ZB	10.31349/revmexfis.70.060502
+511157	Transition from Statistical to Hardware-Limited Scaling in Photonic Quantum State Reconstruction
+511223	DFT-Based Study of TlX and BX (X= N, P, As) Compounds: A Comparative Insight into Structural, Electronic, and Optical Be	10.26565/2312-4334-2025-4-48
+511231	Machine learning of quantum data using optimal similarity measurements
+511275	Identification of phase plate properties using photonic quantum sensor networks	10.35848/1347-4065/adf427
+511279	Rate-Fidelity Tradeoffs in All-Photonic and Memory-Equipped Quantum Switches	10.1109/qcnc69040.2026.00013
+511357	Pressure-dependent structural stability and Enhanced Electronic Properties of Cubic Ti2C MXene for Unlocking Energy and 	10.1142/s0129183126500257
+511410	Qlustering: Harnessing Network-Based Quantum Transport for Data Clustering
+511444	Towards Continuous-variable Quantum Neural Networks for Biomedical Imaging	10.48550/arxiv.2511.02051
+511507	Experimental realization of a photonic weighted graph state for quantum metrology
+511563	Pre-Asymptotic Trainability in Photonic Variational Circuits under Postselection
+511578	Rigorous no-go theorems for heralded linear-optical state generation tasks
+511592	Integrating Entanglement Purification into All-Photonic Quantum Repeaters	10.1109/qce65121.2025.00100
+511705	Photonic Simulation of Beyond-Quantum Nonlocal Correlations (e.g. Popescu-Rohrlich Box) with Non-Signaling Quantum Resou
+511767	Multi-Outcome Circuit Optimization for Enhanced Non-Gaussian State Generation
+511779	Finding trail covers: near-optimal decompositions of graph states as linear fusion networks
+511921	Hardware Co-Designed Optimal Control for Programmable Atomic Quantum Processors via Reinforcement Learning
+512036	Quantum optical synthesis of high-dimensional ultrafast frequency-bin qudits
+512043	A Comparative Study of All-Photonic and Memory-Based Quantum Repeaters and Networks	10.1109/qce65121.2025.00099
+512067	Experimental qudit-assisted quantum operations by dimension expansion and partial measurement	10.1063/5.0309870
+512075	Efficient classical training of model-free quantum photonic reservoir
+512087	Graybox characterization and calibration with finite-shot estimation on superconducting-qubit experiments	10.1088/1367-2630/ae6df2
+512226	Building an analog simulator of a photonic quantum computer with transparent tape, maple syrup, and cat lasers, and impl	10.21203/rs.3.rs-9180395/v1
+512312	Any DOF all at once: single photon state tomography in a single measurement setup	10.1364/oe.603415
+512371	On the Mitigability of Probabilistic Photonics CNOT Failures of Variational Quantum Classifiers	10.1109/qce65121.2025.00164
+512378	A Continuous-Variable Quantum Fourier Layer: Applications to Filtering and PDE Solving	10.3390/a19050370
+512464	Suppressing the Erasure Error of Fusion Operation in Photonic Quantum Computing
+512585	Photonic-Implemented Efficient Deep Quantum Neural Network via Virtual-Driven Hilbert Space Expansion
+512717	Gate Teleportation vs Circuit Cutting in Distributed Quantum Computing
+512842	Exploring the physical features through computational understanding of ternary oxide perovskite BJO3(J=CrandMn) crystals	10.1142/s0217979225502212
+512905	Theoretical foundations for creating a quantum photon computer	10.18127/j20729472-202402-01
+514157	Frequency-Bin Quantum Key Distribution with Entangled Photons Generated by a Silicon Photonic Chip	10.1364/cleo_fs.2025.ff114_1
+514269	Quantum-safe network across the French Riviera: operation, performance, and future	10.1109/sum65312.2025.11121790
+514655	Photonic Networking of Quantum Memories in High-Dimensions
+515554	DifGa: Differentiable Error Mitigation for Multi-Mode Gaussian and Non-Gaussian Noise in Quantum Photonic Circuits	10.1088/2515-7647/ae7864
+518368	Invariants in Linear Optics
+518830	Photonic Quantum Computers
+518941	Infinite-fold Asymptotic Quantum Advantage in Classical Correlation Sensing	10.1109/qce65121.2025.00161
+519275	Improved entanglement-based high-dimensional optical quantum computation with linear optics
+519366	The Influence of Experimental Imperfections on Photonic GHZ State Generation	10.1088/1367-2630/ad916f
+519706	A Variational Approach to Learning Photonic Unitary Operators
+519783	What quantum computer to buy?
+520136	Variational learning of integrated quantum photonic circuits
+538629	Near-Term Quantum-Computing-Inspired Sampling for Community Detection in Low-Modularity Graphs
+542958	Optical absorption preceding resonant double photoionization of aromatic hydrocarbons hydrocarbons	10.1142/s0217984918500835
+543757	Is Contextuality Sufficient for Quantum Computation? Bound States for Qudit Magic State Distillation
+545095	Effect of charge and solvation shell on non-radiative decay processes in s-block cationic metal ion water clusters.	10.1063/5.0153598
+546041	Photonic quantum computing : 23-24 April 1997, Orlando, Florida
+546096	Photonic quantum computing II : 15-16 April 1998, Orlando, Florida
+548265	TRANSFORMATIONS, GENERATION AND MEASUREMENT OF PHOTONIC STATES THAT POSSESS A GAUSSIAN DENSITY MATRIX	10.1142/s0217979292001456
+548959	Photonic Quantum Communication and One-Way Quantum Computation
+550820	Photonic entangled states at telecom wavelengths	10.1109/eqec.2003.1314259
+551041	A Reply to the Comment by Pieter Kok and William J. Munro	10.1103/physrevlett.95.048902
+551422	Entangled photonic qutrits
+551818	24pRG-6 Experimental photonic one-way Quantum computation II
+552161	Implementation of Grover Search Algorithm in 2-dimensional Photonic Crystals
+552765	Quantum State Tomography of a Fiber-Based Source of MURI Center for Photonic Quantum Information Systems : AROI ARDA Pro
+553500	Scheme for Realizing Probabilistic Teleportation of Bipartite Photonic States via Linear Optical Elements	10.1088/0253-6102/46/4/013
+554830	Photonic quantum information processing team : selected papers
+555278	Evaluation of photonic quantum state tomography methods based on convex optimization
+556055	Process Characterization of Experimental Photonic One-Way Quantum Computing	10.1063/1.3131373
+556249	Evaluation of an Optimal Experiment Design Protocol Based on Convex Optimization for Photonic State Tomography	10.1364/fio.2009.jtub2
+557240	Experimental Manipulation of Photonic Entanglement : Applications in Quantum Communication, Quantum Teleportation and Qu	10.11588/heidok.00010120
+557542	Photonic qubits for remote quantum information processing
+557797	Photonic Entanglement in Quantum Communication and Quantum Computation	10.1142/9789814282130_0047
+566788	Variational Quantum Unsampling on an Photonic Quantum Processor
+567911	Generating large-scale tree-type photonic cluster states with a recurrent quantum photonic neural network	10.1117/12.3063140
+568160	Encoding information in time-bin entangled photonic systems for scalable quantum state processing
+569802	Path-encoded multidimensional entanglement distribution between integrated photonic devices through multi-core fibre	10.1117/12.3000037
+570104	Modelling quantum photonics on a quantum computer	10.48550/arxiv.2111.15183
+570244	Realistic quantum photonic neural networks	10.48550/arxiv.2208.06571
+582566	Single Qubit Arbitrary Unitary Synthesis using Photonic Spectral Encoding
+582631	Multimode Photonic Spectral Encoding for Single Qubit Arbitrary Unitary Synthesis
+583976	A scrutiny of landmark experiments disproves photonic quantum nonlocality	10.20944/preprints202212.0362.v1
+584838	Generation of non-Gaussian quantum photonic states with multimode input resources
+585029	Automated design of photonic quantum circuits	10.70675/137f6c70zbc72z4cbdzb338z6722012d84e0
+585115	Design of photonic components of CV quantum computing
+585127	Non-Gaussian resources for photonic quantum technologies
+586060	Model of a Programmable Quantum Processing Device
+586087	Approaching near-perfect state discrimination of photonic Bell states through the use of unentangled ancilla photons
+586239	Simulating Quantum Circuits by Shuffling Paulis
+586307	La Teoría de Urán: un marco electromagnético unificado para la formación determinista de la materia.	10.17605/osf.io/j2cem
+586805	Simplifying quantum logic using higher-dimensional Hilbert spaces	10.1038/nphys1150
+587118	Simulability of non-classical continuous-variable quantum circuits
+587702	Demonstration of a Reconfigurable Entangled Radiofrequency-Photonic Sensor Network	10.1103/physrevlett.124.150502
+588875	Complex quantum Networks for machine learning protocols	10.70675/9cf94ee2z8367z4741zb21bz2eb55cf23f29
+590497	Finding Photonics Circuits via $\delta$-weakening SMT	10.48550/arxiv.2509.11678
+591241	Interference and Measurement: Changing amplitude phase information to amplitude magnitude information	10.1142/s0219749925500248
+591699	Nonlinearity of the Fidelity in Open Qudit Systems: Gate and Noise Dependence in High-dimensional Quantum Computing	10.22331/q-2025-04-07-1690
+592065	Study of the Bound State, Electron-Detachment Energy and Reactivity of Hydride Ion using Variational Quantum Eigensolver
+593428	Co-designed counterdiabatic quantum optimization on a photonic quantum processor	10.1103/7gl4-zrh6
+597957	An Application of Quantum Computing to Modeling Human Decision-Making	10.1109/qce65121.2025.10445
+614314	GAN Decoder on a Quantum Toric Code for Noise-Robust Quantum Teleportation	10.1002/qute.202500257
+614384	Parallel Construction of Cluster States From Quantum Frequency Combs via Multipixel Homodyne Detection	10.1002/qute.202500929
+614400	Atypical Pressure Dependent Structural Phonon and Thermodynamic Characteristics of Zinc Blende BeO	10.3390/ma18153671
+614516	First-principles study of vanadium-based Half-Heusler compounds: structural, electronic, optical, and thermomechanical p	10.1039/d5ra08828c
+614672	OAM-Induced Lattice Rotation Reveals a Fractional Optimum in Fault-Tolerant GKP Quantum Sensing

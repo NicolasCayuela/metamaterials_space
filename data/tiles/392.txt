@@ -1,0 +1,984 @@
+2512	Piezoelectric Actuators for Distributed Vibration Excitation of Thin Plates	10.1115/1.2930143
+3050	Phononic band gaps and vibrations in one- and two-dimensional mass-spring structures	10.1016/s0022-460x(02)01629-2
+4101	Mechanically triggered transformations of phononic band gaps in periodic elastomeric structures	10.1103/physrevb.77.052105
+4627	A sonic band gap based on the locally resonant phononic plates with stubs	10.1088/1367-2630/12/8/083049
+5919	Theoretical study of a tunable phononic band gap system	10.1103/physrevb.64.075118
+9245	Lamb waves in binary locally resonant phononic plates with two-dimensional lattices	10.1063/1.2739369
+11132	Genetic algorithm optimization of phononic bandgap structures	10.1016/j.ijsolstr.2005.12.002
+11579	Phononic Crystal with Adaptive Connectivity	10.1002/adma.201305280
+11988	Experimental and numerical evidence for the existence of wide and deep phononic gaps induced by inertial amplification i	10.1016/j.jsv.2013.06.022
+12084	Modeling and experimental verification of an ultra-wide bandgap in 3D phononic crystal	10.1063/1.4971290
+12150	Vibrations of an elastic structure with shunted piezoelectric patches: efficient finite element formulation and electrom	10.1002/nme.2632
+12745	Band gap tunability of magneto-elastic phononic crystal	10.1063/1.3687928
+12792	Phononic crystal with low filling fraction and absolute acoustic band gap in the audible frequency range: a theoretical 	10.1103/physreve.65.056608
+12876	Enlargement of a locally resonant sonic band gap by using double-sides stubbed phononic plates	10.1063/1.3696050
+13121	Theory of phononic gaps induced by inertial amplification in finite structures	10.1016/j.physleta.2010.07.001
+13156	Wave propagation and attenuation in plates with periodic arrays of shunted piezo-patches	10.1016/j.jsv.2012.11.005
+13990	Low-frequency locally resonant band-gaps in phononic crystal plates with periodic spiral resonators	10.1063/1.4803075
+15024	Subwavelength and directional control of flexural waves in zone-folding induced topological plates	10.1103/physrevb.97.054307
+15051	Quasi-One-Dimensional Periodic Structure with Locally Resonant Band Gap	10.1115/1.2061947
+16564	Effects of material parameters on elastic band gaps of two-dimensional solid phononic crystals	10.1063/1.3159644
+19003	Tunable bandgaps in soft phononic plates with spring-mass-like resonators	10.1016/j.ijmecsci.2018.11.029
+19351	Combining pattern instability and shape-memory hysteresis for phononic switching.	10.1021/nl9006112
+19959	Double Dirac cones in phononic crystals	10.1063/1.4890304
+20294	Design of phononic materials/structures for surface wave devices using topology optimization	10.1007/s00158-006-0076-0
+20300	Quasi-one-dimensional phononic crystals studied using the improved lumped-mass method: Application to locally resonant b	10.1103/physrevb.71.104302
+20668	Effective Electromechanical Coupling Coefficients of Piezoelectric Adaptive Structures: Critical Evaluation and Optimiza	10.1080/15376490902746863
+21207	Simulating hyperbolic space on a circuit board	10.1038/s41467-022-32042-4
+22513	Control analysis of the tunable phononic crystal with electrorheological material	10.1016/j.physb.2007.06.030
+22514	Elastic wave band gaps for three-dimensional phononic crystals with two structural units	10.1016/s0375-9601(03)00807-7
+23150	Design of phononic materials/structures for surface wave devices using topology optimization	10.1007/s00158-006-0076-0
+24653	Analysis and experimental realization of locally resonant phononic plates carrying a periodic array of beam-like resonat	10.1088/0022-3727/47/4/045307
+24998	Hybrid phononic crystal plates for lowering and widening acoustic band gaps.	10.1016/j.ultras.2014.06.008
+25308	Spiral-Based Phononic Plates: From Wave Beaming to Topological Insulators.	10.1103/physrevlett.120.205501
+25697	Mechanically tunable phononic band gaps in three-dimensional periodic elastomeric structures	10.1016/j.ijsolstr.2012.05.008
+27668	Isolating low-frequency vibration from power systems on a ship using spiral phononic crystals	10.1016/j.oceaneng.2021.108804
+28191	Experimental demonstration of topological waveguiding in elastic plates with local resonators	10.1088/1367-2630/aaeb61
+29237	Electromechanical coupling correction for piezoelectric layered beams	10.1109/jmems.2003.820286
+29419	Influences of active control on elastic wave propagation in a weakly nonlinear phononic crystal with a monoatomic lattic	10.1016/j.ijmecsci.2015.12.004
+29858	Wave propagation in single column woodpile phononic crystals: Formation of tunable band gaps	10.1016/j.jmps.2014.06.012
+30377	Active control of elastic wave propagation in nonlinear phononic crystals consisting of diatomic lattice chain	10.1016/j.wavemoti.2017.12.009
+30874	Asymmetric Acoustic Propagation of Wave Packets Via the Self-Demodulation Effect.	10.1103/physrevlett.115.234301
+30875	Switchable phononic wave filtering, guiding, harvesting, and actuating in polarization-patterned piezoelectric solids	10.1063/1.3341197
+31351	Elastic Foundation Induced Wide Bandgaps for Actively-tuned Topologically Protected Wave Propagation in Phononic Crystal	10.1016/j.ijmecsci.2020.106215
+32413	Optimum design of phononic crystal perforated plate structures for widest bandgap of fundamental guided wave modes and m	10.1016/j.jmps.2016.01.010
+32933	Designing a broad locally-resonant bandgap in a phononic crystals	10.1016/j.physleta.2019.01.061
+35295	Single phase 3D phononic band gap material	10.1038/s41598-017-04235-1
+37865	Tuning Elastic Waves in Soft Phononic Crystal Cylinders via Large Deformation and Electromechanical Coupling	10.1115/1.4038770
+37866	Tunable topological edge states and rainbow trapping in two dimensional magnetoelastic phononic crystal plates based on 	10.1016/j.ijmecsci.2022.107360
+40794	Hyperuniform disordered phononic structures	10.1103/physrevb.95.094120
+41513	Asymmetric scattering of flexural waves in a parity-time symmetric metamaterial beam.	10.1121/1.5116561
+43000	Size-dependent analysis of a three-layer microbeam including electromechanical coupling	10.1016/j.compstruct.2014.05.009
+44019	Enhancement of phononic band gaps in ternary/binary structure	10.1016/j.physb.2012.07.014
+44022	Ultra-wide acoustic band gaps in pillar-based phononic crystal strips	10.1063/1.4936836
+44024	Novel cross shape phononic crystals with broadband vibration wave attenuation characteristic: Design, modeling and testi	10.1016/j.tws.2021.107665
+44025	Phononic gaps induced by inertial amplification in BCC and FCC lattices	10.1016/j.physleta.2013.05.022
+44890	Topological design of phononic band gap crystals with sixfold symmetric hexagonal lattice	10.1016/j.commatsci.2017.07.037
+44891	Non-reciprocal elastic wave propagation in 2D phononic membranes with spatiotemporally varying material properties	10.1016/j.jsv.2018.02.028
+44898	Tunability of longitudinal wave band gaps in one dimensional phononic crystal with magnetostrictive material	10.1063/1.4866364
+45740	A new hybrid phononic crystal in low frequencies	10.1016/j.physleta.2016.09.019
+45747	Three-dimensional adaptive soft phononic crystals	10.1063/1.4923032
+45748	Research on the tunability of point defect modes in a two-dimensional magneto-elastic phononic crystal	10.1088/0022-3727/49/17/175103
+46468	Piezoelectric Actuators for Distributed Vibration Excitation of Thin Plates: A Comparison Between Theory and Experiment	10.1115/1.2930353
+46650	Opening a large full phononic band gap in thin elastic plate with resonant units	10.1063/1.4867617
+48609	Bandgap properties in locally resonant phononic crystal double panel structures with periodically attached spring-mass r	10.1016/j.physleta.2016.07.068
+48618	Design of phononic crystals for self-collimation of elastic waves using topology optimization method	10.1007/s00158-014-1206-8
+48623	Vibration band gaps in double-vibrator pillared phononic crystal plate	10.1063/1.4939484
+49665	Tuning the locally resonant phononic band structures of two-dimensional periodic electroactive composites	10.1016/j.physb.2013.08.042
+49670	Ultra-wide low-frequency band gap in a tapered phononic beam	10.1016/j.jsv.2021.115977
+50041	Control of the elastic wave bandgaps in two-dimensional piezoelectric periodic structures	10.1088/0964-1726/17/01/015008
+50527	Interfacial waveforms in chiral lattices with gyroscopic spinners	10.1098/rspa.2018.0132
+50705	Designing broad phononic band gaps for in-plane modes	10.1016/j.physleta.2017.12.050
+50708	Complete band gaps in a polyvinyl chloride (PVC) phononic plate with cross-like holes: numerical design and experimental	10.1016/j.ultras.2014.07.016
+50709	Band gaps in the low-frequency range based on the two-dimensional phononic crystal plates composed of rubber matrix with	10.1016/j.physb.2013.02.011
+50722	Non-reciprocal Rayleigh wave propagation in space-time modulated surface	10.1016/j.jmps.2020.104196
+51640	Dynamics of gyroelastic spacecraft	10.2514/3.20231
+51661	Topology of vibrational modes predicts plastic events in glasses	10.1038/s41467-023-38547-w
+52822	Magnetically tunable longitudinal wave band gaps in hard-magnetic soft laminates	10.1016/j.ijmecsci.2023.108262
+52966	Periodically Alternated Elastic Support Induced Topological Phase Transition in Phononic Crystal Beam Systems	10.1016/j.ijsolstr.2022.111461
+52977	Surface effect on the propagation of flexural waves in periodic nano-beam and the size-dependent topological properties	10.1016/j.compstruct.2019.03.016
+54180	Ultralow frequency acoustic bandgap and vibration energy recovery in tetragonal folding beam phononic crystal	10.1142/s0217979216501113
+54607	Measurements and calculations of the sound attenuation by a phononic band gap structure suitable for an insulating parti	10.1063/1.1592016
+55417	Thermal tuning of Lamb wave band structure in a two-dimensional phononic crystal plate	10.1063/1.3669391
+55738	Experimental Observation of a Large Low-Frequency Band Gap in a Polymer Waveguide	10.3389/fmats.2018.00008
+57775	Bending and free vibration of a circular magnetoelectroelastic plate with surface effects	10.1016/j.ijmecsci.2019.05.029
+57856	Determination of twinning path from broken symmetry: A revisit to deformation twinning in bcc metals	10.1016/j.actamat.2020.06.031
+57901	Optimization and experimental validation of stiff porous phononic plates for widest complete bandgap of mixed fundamenta	10.1016/j.ymssp.2017.05.019
+57909	Wave propagation in viscoelastic phononic crystal rods with internal resonators	10.1016/j.apacoust.2018.07.029
+58036	Topology optimization of phononic crystal with prescribed band gaps	10.1016/j.cma.2023.116071
+58037	Reconfigurable waveguides defined by selective fluid filling in two-dimensional phononic metaplates	10.1016/j.ymssp.2021.108392
+58039	A three-dimensional twisted phononic crystal with omnidirectional bandgap based on inertial amplification by utilizing t	10.1016/j.jsv.2022.117307
+58568	Resonance modes and gap formation in a two-dimensional solid phononic crystal	10.1103/physrevb.72.012301
+58781	Vehicle interior noise active control based on piezoelectric ceramic materials and improved fuzzy control algorithm	10.1016/j.apacoust.2019.02.018
+59482	Dynamic response of a tunable phononic crystal under applied mechanical and magnetic loadings	10.1088/0964-1726/24/6/065027
+60929	Observation of elastic spin with chiral meta-sources	10.1038/s41467-021-27254-z
+62410	Vibration reduction of car body based on 2D dual-base locally resonant phononic crystal	10.1016/j.apacoust.2019.02.020
+63565	Feasibility of Using PZT Actuators to Study the Dynamic Behavior of a Rotating Disk due to Rotor-Stator Interaction	10.3390/s140711919
+65387	Hybridization bandgap induced by an electrical resonance in piezoelectric metamaterial plates	10.1063/1.5016496
+65462	Tunability of band structures in a two-dimensional magnetostrictive phononic crystal plate with stress and magnetic load	10.1016/j.physleta.2017.01.044
+65467	Design and Fabrication Challenges for Millimeter-Scale Three-Dimensional Phononic Crystals	10.3390/cryst7110348
+65477	Multifunctional applications of topological valley-locked elastic waves	10.1016/j.ijmecsci.2023.108589
+65478	Observation of topological valley waveguide transport of elastic waves in snowflake plates	10.1016/j.compstruct.2022.115297
+65482	Research on bandgap property of a novel small size multi-band phononic crystal	10.1016/j.physleta.2018.10.042
+65489	Brillouin scattering-like effect and non-reciprocal propagation of elastic waves due to spatio-temporal modulation of el	10.1063/1.4975680
+66631	‘Parabolic’ trapped modes and steered Dirac cones in platonic crystals	10.1098/rspa.2014.0746
+67180	Multiple low-frequency broad band gaps generated by a phononic crystal of periodic circular cavity sandwich plates	10.1016/j.compstruct.2017.05.048
+67210	A numerical simulation capability for electroelastic wave propagation in dielectric elastomer composites: Application to	10.1016/j.ijsolstr.2018.04.023
+68883	Generalized plane wave expansion method for non-reciprocal discretely modulated waveguides	10.1016/j.jsv.2019.03.001
+68891	Flexural vibration band gaps in a double-side phononic crystal plate	10.1063/1.4927627
+68894	Application of magnetoelastic materials in spatiotemporally modulated phononic crystals for nonreciprocal wave propagati	10.1088/1361-665x/aa9d3d
+69638	Phononic band gap crystals with periodic fractal inclusions: Theoretical study using numerical analysis	10.1063/1.2931955
+70669	Switching band-gaps of a phononic crystal slab by surface instability	10.1088/0964-1726/24/7/075009
+71553	Torsional topology and fermion-like behavior of elastic waves in phononic structures	10.1016/j.crme.2015.07.003
+71568	Vibrational Dynamics of Icosahedrally Symmetric Biomolecular Assemblies Compared with Predictions Based on Continuum Ela	10.1016/j.bpj.2009.03.016
+72266	Edge modes for flexural waves in quasi-periodic linear arrays of scatterers	10.1063/5.0059097
+72590	Ultra-Wide Band Gap in Two-Dimensional Phononic Crystal with Combined Convex and Concave Holes	10.1002/pssr.201700317
+72610	Inverse design of high-Q wave filters in two-dimensional phononic crystals by topology optimization	10.1016/j.ultras.2016.12.018
+74485	Study on broad flexural wave bandgaps of piezoelectric phononic crystal plates for the vibration and noise attenuation	10.1016/j.tws.2022.109481
+74531	Tunable effective constants of the one-dimensional piezoelectric phononic crystal with internal connected electrodes.	10.1121/1.4906162
+76169	Distributed transducer vibration control of thin plates	10.1121/1.401960
+76185	Chatter model with structure-process-control coupled and stability analyses in the cold rolling system	10.1016/j.ymssp.2020.106692
+76241	Tunable topological interface states in one-dimensional extended granular crystals	10.1016/j.ijmecsci.2020.105549
+76588	Tunable phononic structures using Lamb waves in a piezoceramic plate	10.1103/physrevb.99.094302
+76601	Modeling Bloch Waves in Prestressed Phononic Crystal Plates	10.3389/fmats.2019.00074
+78707	Tunable characteristics of low-frequency bandgaps in two-dimensional multivibrator phononic crystal plates under prestra	10.1038/s41598-021-87904-6
+78717	Bandgap properties of a piezoelectric phononic crystal nanobeam based on nonlocal theory	10.1007/s10853-018-3124-4
+80498	Microscale size effects on the electromechanical coupling in piezoelectric material for anti-plane problem	10.1088/0964-1726/23/12/125043
+80904	Magnetically tunable bandgaps in phononic crystal nanobeams incorporating microstructure and flexoelectric effects	10.1016/j.apm.2022.07.005
+80917	Exploring Periodic Bicontinuous Cubic Network Structures with Complete Phononic Bandgaps	10.1021/acs.jpcc.7b07267
+83252	A hollow inclusion self-similarity phononic crystal with an ultra-low-frequency bandgap	10.1142/s0217979218500054
+84454	Anisotropic structural predictor in glassy materials	10.1103/physreve.99.060601
+85314	Electromechanical coupling characteristics of double-layer piezoelectric quasicrystal actuators	10.1016/j.ijmecsci.2021.106293
+85318	Nonlinear vibrations of elastic beam with piezoelectric actuators	10.1016/j.jsv.2018.09.005
+85801	Emergence of an enslaved phononic bandgap in a non-equilibrium pseudo-crystal.	10.1038/nmat4920
+85809	Mechanism for controlling the band gap and the flat band in three-component phononic crystals	10.1016/j.jpcs.2018.08.012
+85829	Dissipative Dynamics of Polymer Phononic Materials	10.1002/adfm.202103424
+85841	Numerical study and topology optimization of 1D periodic bimaterial phononic crystal plates for bandgaps of low order La	10.1016/j.ultras.2014.11.001
+87887	BEM modeling of damping forces on MEMS with thin plates	10.1016/j.enganabound.2005.05.012
+87929	Twin boundary structure and mobility	10.1016/j.actamat.2021.117316
+88403	Complete phononic band gaps in the 3D Yablonovite structure with spheres.	10.1016/j.ultras.2020.106265
+88411	Topological phononic crystal plates with locally resonant elastic wave systems	10.1016/j.apacoust.2021.107931
+90579	Analytical studies on Mode III fracture in flexoelectric solids	10.1115/1.4053268
+91136	Vibration and noise reduction of phononic crystal structure laid on the noise transmission path of axial piston pump	10.1016/j.apacoust.2022.109075
+91147	Exploiting pattern transformation to tune phononic band gaps in a two-dimensional granular crystal.	10.1121/1.4718384
+91181	Active/passive tuning of wave propagation in phononic microbeams via piezoelectric patches	10.1016/j.mechmat.2022.104249
+92209	Phononic band gaps of elastic periodic structures: A homogenization theory study	10.1103/physrevb.75.054104
+94057	An implantable hydrogel-based phononic crystal for continuous and wireless monitoring of internal tissue strains	10.1038/s41551-025-01374-z
+94082	Electro-mechanical coupling wave propagating in a locally resonant piezoelectric/elastic phononic crystal nanobeam with 	10.1007/s10483-020-2586-5
+94089	Study on the vibration attenuation property of one finite and hybrid piezoelectric phononic crystal beam	10.1016/j.euromechsol.2020.104017
+94109	Active control of flexural waves in a phononic crystal beam with staggered periodic properties	10.1016/j.wavemoti.2019.102481
+95732	Elastic Chiral Waveguides with Gyro-Hinges	10.1093/qjmam/hby001
+96502	Optimal Shape Control of Composite Thin Plates with Piezoelectric Actuators	10.1177/1045389x9800900607
+96506	Dynamic model of piezoelectric actuator-driven thin plates	10.1117/12.175216
+97044	Phononic crystal pipe with periodically attached sleeves for vibration suppression	10.1016/j.ijmecsci.2023.108344
+97047	A novel hybrid composite phononic crystal plate with multiple vibration band gaps at low frequencies	10.1016/j.physb.2021.413366
+97048	Comprehensive analysis of band gap of phononic crystal structure and objective optimization based on genetic algorithm	10.1016/j.physb.2023.415157
+97061	Topological Interface States of Shear Horizontal Guided Wave in One-Dimensional Phononic Quasicrystal Slabs	10.1002/pssr.201800322
+97069	Tuning characteristic of band gap and waveguide in a multi-stub locally resonant phononic crystal plate	10.1063/1.4935067
+97085	Complete band gaps of phononic crystal plates with square rods.	10.1016/j.ultras.2011.11.006
+97120	Bandgap properties of a piezoelectric phononic crystal nanobeam with surface effect	10.1063/1.5039952
+97123	Structurally embedded reflectors and mirrors for elastic wave focusing and energy harvesting	10.1063/1.5008724
+97918	Bidirectional deep-subwavelength band gap induced by negative stiffness	10.1016/j.jsv.2021.116474
+98245	The two-dimensional phononic band gaps tuned by the position of the additional rod	10.1016/j.physleta.2006.10.061
+99772	Semicoherent heterophase interfaces with core-spreading dislocation structures in magneto-electro-elastic multilayers un	10.1016/j.jmps.2018.11.016
+100123	Topological rainbow trapping, concentration and guiding in graded elastic valley phononic crystal plate	10.1016/j.engstruct.2024.117596
+100138	Experimental evidence of absolute bandgaps in phononic crystal pipes	10.1063/5.0007532
+100181	Flexural Wave Band Gaps in Phononic Crystal Euler-Bernoulli Beams Using Wave Finite Element and Plane Wave Expansion Met	10.1590/1980-5373-mr-2016-0877
+100197	Band gap extending of locally resonant phononic crystal with outward hierarchical structure	10.1007/s00339-022-05566-1
+100974	Experimental demonstration of extremely asymmetric flexural wave absorption at the exceptional point	10.1016/j.eml.2022.101649
+101573	The two-dimensional phononic band gaps tuned by the position of the additional rod	10.1016/j.physleta.2006.10.061
+103514	Ultrawide low frequency band gap of phononic crystal in nacreous composite material	10.1016/j.physleta.2014.06.021
+103519	Octave omnidirectional band gap in a three-dimensional phononic crystal	10.1109/tuffc.2010.1592
+103565	Material vs. Structure: Topological Origins of Band-Gap Truncation Resonances in Periodic Structures	10.1103/physrevmaterials.7.124201
+106344	Strain gradient and electric field gradient effects in piezoelectric cantilever beams	10.1515/jmbm-2015-0014
+106348	Electroelastic behavior of piezoelectric composites with coated reinforcements: Micromechanical approach and application	10.1016/j.ijsolstr.2009.05.019
+106969	Tunable Lamb wave band gaps in two-dimensional magnetoelastic phononic crystal slabs by an applied external magnetostati	10.1016/j.ultras.2016.05.023
+106975	Band Gap Formation and Tunability in Stretchable Serpentine Interconnects	10.1115/1.4037314
+106984	Elastic waves in phononic monolayer granular membranes	10.1088/1367-2630/13/7/073042
+106992	Phononic canonical quasicrystalline waveguides	10.1063/5.0013528
+106994	Tunability of Band Gaps of Programmable Hard-Magnetic Soft Material Phononic Crystals	10.1007/s10338-022-00336-1
+107010	Surface effect on band structure of flexural wave propagating in magneto-elastic phononic crystal nanobeam	10.1088/1361-6463/aa8878
+108591	Effects of material parameters on elastic band gaps of three-dimensional solid phononic crystals	10.1088/0031-8949/87/05/055604
+110024	Fully Lagrangian modeling of MEMS with thin plates	10.1109/jmems.2007.878891
+110031	Benchmark exact free vibration solutions for multilayered piezoelectric composite plates	10.1016/j.compstruct.2017.09.035
+110048	A three-dimensional collocation finite element method for higher-order electromechanical coupling	10.1016/j.compstruc.2023.107219
+110784	An investigation on interior noise reduction using 2D locally resonant phononic crystal with point defect on car ceiling	10.1177/1077546318782242
+110808	Evolution of full phononic band gaps in periodic cellular structures	10.1007/s00339-017-1278-6
+110831	Dipolar Localization of Waves in Twisted Phononic Crystal Plates	10.1103/physrevapplied.15.l011001
+114318	Tuning of topological interface modes in an elastic beam array system with inerters	10.1016/j.ijmecsci.2021.106573
+114758	Research on the elastic wave band gaps of curved beam of phononic crystals	10.1016/j.physb.2014.09.021
+114763	Phononic crystal-based acoustic demultiplexer design via bandgap-passband topology optimization	10.1016/j.compstruct.2024.118622
+114795	Folding beam-type piezoelectric phononic crystal with low-frequency and broad band gap	10.1007/s10483-017-2171-7
+114833	Research on flexural wave band gap of a thin circular plate of piezoelectric radial phononic crystals	10.1177/1077546314544694
+114837	Topological waves guided by a glide-reflection symmetric crystal interface	10.1103/physrevb.106.064304
+115776	Bidirectional Elastic Diode with Frequency-Preserved Nonreciprocity	10.1103/physrevapplied.15.054022
+116727	Elasticity Control of Piezoelectric Lead Zirconate Titanate (PZT) Materials Using Negative-Capacitance Circuits	10.1143/jjap.44.7019
+118670	Two-dimensional discrete granular phononic crystal for shear wave control	10.1103/physrevb.86.134307
+118937	Nonlinear bandgap properties in a nonlocal piezoelectric phononic crystal nanobeam	10.1016/j.physleta.2019.07.006
+118941	Rotational modes in a phononic crystal with fermion-like behavior	10.1063/1.4872142
+118945	Evolution of Phononic Band Gaps in One-Dimensional Phononic Crystals that Incorporate High-Tc Superconductor and Magneto	10.1007/s10948-017-4072-y
+118980	Tunability for anomalous refraction of flexural wave in a magneto-elastic metasurface by magnetic field and pre-stress	10.35848/1882-0786/ac4925
+119021	Analysis of Bending Waves in Phononic Crystal Beams with Defects	10.3390/cryst8010021
+120627	Flexural vibration band gaps in thin plates with two-dimensional binary locally resonant structures	10.1088/1009-1963/15/2/004
+123172	Extracting torsional band gaps and transient waves in phononic crystal beams: Method and validation	10.1016/j.jsv.2019.115004
+123476	The Lamb wave bandgap variation of a locally resonant phononic crystal subjected to thermal deformation	10.1063/1.5026523
+123479	Designing a phononic crystal with a defect for target frequency matching using an analytical approach	10.1080/15376494.2021.1953648
+123487	Band Gaps of Three-Dimensional Phononic Crystal with Anisotropic Spheres	10.1080/15376494.2011.627630
+123499	Broadening band gaps of Bragg scattering phononic crystal with graded supercell configuration	10.1115/1.4055876
+123552	Extremely low-frequency Lamb wave band gaps in a sandwich phononic crystal thin plate	10.1142/s0217979215500277
+124311	Plate Waves in Locally Resonant Sonic Materials	10.1143/jjap.49.07hb11
+127329	Additive manufacturing of W-12Ta(wt%) alloy: Processing and resulting mechanical properties	10.1016/j.jallcom.2021.159193
+128061	Double-Focusing Gradient-Index Lens with Elastic Bragg Mirror for Highly Efficient Energy Harvesting	10.3390/nano12061019
+128201	Influences of Anisotropy on Band Gaps of 2D Phononic Crystal	10.1016/s0894-9166(10)60020-1
+128203	Bandgap properties in simplified model of composite locally resonant phononic crystal plate	10.1016/j.physleta.2017.08.058
+128247	Frequency selective wave beaming in nonreciprocal acoustic phased arrays	10.1038/s41598-020-77489-x
+128262	Bandgap and its defect band analysis of flexoelectric effect in phononic crystal plates	10.1016/j.euromechsol.2023.105192
+132073	Director switching dynamics of ferromagnetic nematic liquid crystals	10.1039/c8sm01377b
+133246	Shape transformers for phononic band gaps tuning in two-dimensional Bloch-periodic lattice structures	10.1016/j.euromechsol.2021.104278
+133249	Tunable defect states of flexural waves in magnetostrictive phononic crystal beams by magneto-mechanical-thermal couplin	10.1016/j.tws.2024.111848
+133306	Topology optimization of a second-order phononic topological insulator with dual-band corner states	10.1016/j.jsv.2022.117410
+133328	An Enhanced Plane Wave Expansion Method to Solve Piezoelectric Phononic Crystal with Resonant Shunting Circuits	10.1155/2016/4015363
+138573	Investigation on Band Gap Mechanism and Vibration Attenuation Characteristics of Cantilever-Beam-Type Power-Exponent Pri	10.2139/ssrn.4334579
+138590	Locally Resonant Gaps of Phononic Beams Induced by Periodic Arrays of Resonant Shunts	10.1088/0256-307x/28/9/094301
+138594	Flexural wave propagation in periodic tunnels with elastic foundations	10.1080/15376494.2020.1769233
+138614	Electro-mechanical coupling band gaps of a piezoelectric phononic crystal Timoshenko nanobeam with surface effects.	10.1016/j.ultras.2020.106225
+138616	Research on local resonance and Bragg scattering coexistence in phononic crystal	10.1142/s0217984917501275
+138625	Active tuning of flexural wave in periodic steel-concrete composite beam with shunted cement-based piezoelectric patches	10.1080/15376494.2020.1753864
+138633	Research on multi-band structural noise reduction of vehicle body based on two-degree-of-freedom locally resonant phonon	10.1016/j.apacoust.2021.108073
+138646	Bandgaps and vibration isolation of local resonance sandwich-like plate with simply supported overhanging beam	10.1007/s10483-021-2790-7
+138663	Tunability of a One-Dimensional Elastic/Piezoelectric Phononic Crystal Using External Capacitances	10.3813/aaa.918846
+138672	Study on bandgap characteristics of particle damping phononic crystal	10.1016/j.apacoust.2020.107352
+139598	Elastic Valley Hall Edge Wave in a Hierarchical Hexagonal Lattice	10.1016/j.jsv.2022.116817
+142759	Nanotube mechanics - Recent progress in shell buckling mechanics and quantum electromechanical coupling	10.1016/j.compscitech.2005.10.018
+144100	Coupled Piezoelectric Phononic Crystal for Adaptive Broadband Wave Attenuation by Destructive Interference	10.1115/1.4047205
+144257	Anisotropic phononic crystal structure with low-frequency bandgap and heat flux manipulation	10.1007/s11433-019-9437-x
+144416	Three-dimensional modeling and bandgap performance of a rotating phononic crystal pipe conveying fluid	10.1016/j.jfluidstructs.2024.104172
+144456	Mixed-variational formulation for phononic band-structure calculation of arbitrary unit cells	10.1016/j.mechmat.2014.03.002
+144486	Evolution of low-frequency phononic band gaps using quasi-periodic/defected phononic crystals	10.1088/2053-1591/ab4213
+144494	Topological valley mode separation of elastic waves and potential applications	10.1016/j.ijmecsci.2024.109229
+144499	Arbitrary-curved waveguiding and broadband attenuation in additively manufactured lattice phononic media	10.1016/j.matdes.2021.109714
+144513	Symmetry breaking induces band gaps in periodic piezoelectric plates	10.1063/1.4870137
+144534	Sandwich Plate Structure Periodically Attached by S-Shaped Oscillators for Low Frequency Ship Vibration Isolation	10.3390/ma16062467
+144541	Achromatic elastic metalens for high-performance confocal piezoelectric energy harvesting	10.1063/5.0153290
+146332	Creating the Coupled Band Gaps in Piezoelectric Composite Plates by Interconnected Electric Impedance	10.3390/ma11091656
+149609	Sound insulation performance of plates with interconnected distributed piezoelectric patches	10.1016/j.cja.2016.12.012
+149618	Design of piezoelectric transducer arrays for passive and active modal control of thin plates	10.12989/sss.2013.12.5.547
+150248	Control of elastic wave propagation in one-dimensional piezomagnetic phononic crystals.	10.1121/1.4950756
+150448	Topological Transition in Spiral Elastic Valley Metamaterials	10.1103/physrevapplied.15.014058
+150991	Nonreciprocal Elastic Wave Beaming in Dynamic Phased Arrays	10.1103/physrevapplied.16.034033
+151081	The band gap variation of a two dimensional binary locally resonant structure in thermal environment	10.1063/1.4973723
+157146	Structural periodicity dependent scattering behavior in parity-time symmetric elastic metamaterials	10.1103/physrevb.106.014303
+157422	Stable elastic wave band-gaps of phononic crystals with hyperelastic transformation materials	10.1016/j.eml.2016.11.007
+157447	Research on wave bandgaps in a circular plate of radial phononic crystal	10.1142/s0217979216501629
+157453	Topological rainbow trapping of elastic waves in two-dimensional valley phononic crystal plates	10.1063/5.0190691
+157460	Gap evolution of Lamb wave propagation in magneto-elastic phononic plates with pillars and holes by modulating magnetic 	10.1063/1.5040768
+157482	Study on Band Gap and Sound Insulation Characteristics of an Adjustable Helmholtz Resonator	10.3390/app12094512
+157488	On the universality of the frequency spectrum and band-gap optimization of quasicrystalline-generated structured rods	10.1098/rsta.2019.0240
+157491	Low-frequency bandgaps of two-dimensional phononic crystal plate composed of asymmetric double-sided cylinder stubs	10.1142/s0217979216500296
+157502	Dynamics of time-modulated, nonlinear phononic lattices.	10.1103/physreve.107.034211
+157505	Defect mode-induced unidirectional flexural wave transmission using prismatic beams with concentrated gradient masses	10.1063/1.5010770
+157567	Geometric phase invariance in spatiotemporal modulated elastic system	10.1016/j.jsv.2019.07.009
+159345	Tailoring phonon band structures with broken symmetry by shaping spatiotemporal modulations of stiffness in a one-dimens	10.1103/physrevb.96.064304
+163342	Numerical modelling of electromechanical coupling using fictitious domain and level set methods	10.1002/nme.2636
+163883	Fano resonance line shapes in the Raman spectra of tubulin and microtubules reveal quantum effects	10.1016/j.bpr.2021.100043
+164014	Locally resonant effective phononic crystals for subwavelength vibration control of torsional cylindrical waves	10.1115/1.4052748
+164452	Modeling and Analysis of Phononic Crystal With Coupled Lanes for Enhanced Elastic Wave Attenuation	10.1115/1.4048394
+164678	The effect of stiffness and mass on coupled oscillations in a phononic crystal	10.1063/1.4834335
+164698	Topologically evolved phononic material: breaking the world record in band gap size	10.1117/12.916549
+164711	Flexural-wave-generation using a phononic crystal with a piezoelectric defect	10.1007/s10483-023-3015-7
+164717	Flexural wave band structure of magneto-elastic phononic crystal nanobeams based on the nonlocal theory	10.1016/j.physleta.2020.127090
+164719	Bandgap properties in locally resonant phononic crystal double panel structures with periodically attached pillars	10.15632/jtam-pl.55.4.1167
+164733	Surface effect on band structure of magneto-elastic phononic crystal nanoplates subject to magnetic and stress loadings	10.1007/s10483-022-2806-7
+164738	Quasistatic stopband and other unusual features of the spectrum of a one-dimensional piezoelectric phononic crystal cont	10.1016/j.crme.2015.07.005
+164761	Optimization of a ring-like phononic crystal structure with bonding layers for band gap	10.1016/j.ymssp.2022.109059
+164763	Dual-tuning mechanism for elastic wave transmission in a triatomic lattice with string stiffening	10.1016/j.wavemoti.2022.102951
+164860	Coiled Phononic Crystal with Periodic Rotational Locking: Subwavelength Bragg Band Gaps	10.1103/physrevapplied.18.014035
+171024	Independent modal variable structure fuzzy active vibration control of thin plates laminated with photostrictive actuato	10.1016/j.cja.2013.02.012
+171049	Investigation into the electromechanical coupling unstability of a rolling mill	10.1016/s0924-0136(02)00679-9
+171052	Identification of dynamic coupling coefficients in a structure with piezoceramic sensors and actuators	10.2514/6.1988-2418
+171295	Superior energy absorption in porous magnesium: Contribution of texture development triggered by intra-granular misorien	10.1016/j.actamat.2018.11.037
+171356	Directional Control of Rayleigh Wave Propagation in an Elastic Lattice by Gyroscopic Effects	10.3389/fmats.2020.602960
+171842	Experimental full wavefield reconstruction and band diagram analysis in a single-phase phononic plate with internal reso	10.1016/j.jsv.2021.116098
+172097	Evidence of zero group velocity at the lowest dispersion branch through local interactions	10.1063/5.0179959
+172545	Investigation of phononic band gap structures considering interface effects	10.1016/j.physb.2014.06.012
+172548	Applying the phononic crystal concept to the intake muffler of a refrigeration compressor	10.1016/j.apacoust.2022.108800
+172550	Elastic band structures of two-dimensional solid phononic crystal with negative Poisson's ratios	10.1016/j.physb.2012.07.002
+172551	Band structure properties of elastic waves propagating in the nanoscaled nearly periodic layered phononic crystals	10.1016/j.camss.2017.03.005
+172562	Research on low-frequency band gap property of a hybrid phononic crystal	10.1142/s0217984918501658
+172585	Wave propagation in a thermo-magneto-mechanical phononic crystal nanobeam with surface effects	10.1007/s10853-018-03208-7
+172594	Free transverse vibration in periodically hinged identical beams on elastic foundations: a single material phononic crys	10.1002/pssr.201307178
+172607	Study on Band Gap Characteristics of Phononic Crystal Double-Layer Beam Structure Attached by Multilayer Cylinder	10.3390/cryst13040638
+172608	Bound modes in the continuum based phononic waveguides	10.1063/5.0101654
+172623	Low-Frequency Forbidden Bands in Phononic Crystal Plates with Helmholtz Resonators	10.1143/jjap.50.07hb01
+172629	Tunable Bandgaps in Phononic Crystal Microbeams Based on Microstructure, Piezo and Temperature Effects	10.3390/cryst11091029
+172648	Correlating multimode strain and electrode configurations for high-performance gradient-index phononic crystal-based pie	10.1039/d2mh01041k
+172676	Phononic band structure in carbon microtube composites	10.1039/c4ra12360c
+172706	Application of phononic crystals in modern engineering vibration and noise control, a review	10.1177/09574565251333071
+172722	Simulation and experimental investigation of low-frequency vibration reduction of honeycomb phononic crystals	10.1088/1674-1056/27/12/126301
+176342	A study of frequency band structure in two-dimensional homogeneous anisotropic phononic K3-metamaterials	10.1088/1361-665x/aa7dfa
+176658	Independent Goldstone modes for translations and shift symmetry from a real modulated scalar	10.1103/physrevd.101.045016
+179676	Distributed transducer control design for thin plates	10.1117/12.21671
+181392	Effect of eddy current damping on phononic band gaps generated by locally resonant periodic structures	10.1016/j.jsv.2016.11.027
+181393	Low frequency elastic waves and vibration control mechanism of innovative phononic crystal thin plates	10.1016/j.physb.2023.415189
+181409	Modulation instability and wavenumber bandgap breathers in a time layered phononic lattice	10.1103/physrevresearch.6.023045
+181415	The bandgap controlling by geometrical symmetry design in hybrid phononic crystal	10.1142/s0217979218500340
+181430	Tunable low-frequency bandgaps of a new two-dimensional multi-component phononic crystal under different pressures, geom	10.1080/15376494.2021.1916139
+181443	Flexural Vibration Band Gaps Characteristics in Phononic Crystal Euler Beams on Two-Parameter Foundation	10.1155/2013/935258
+181474	Reconfigurable localized effects in non-Hermitian phononic plate	10.1063/5.0152606
+181484	Phononic dispersion in anisotropic pseudo-fractal hyper-lattices	10.1016/j.matdes.2018.107560
+181532	Three-field topology optimization of single-phase phononic crystals with desired bandgaps for elastic wave manipulation	10.1016/j.engstruct.2024.119554
+181536	The Potential for Phononic Sound Diffusers (PSD)	10.1260/1351-010x.18.1-2.37
+181538	Elastic Wave Packets Crossing a Space-Time Interface.	10.1103/physrevlett.133.267201
+181561	Encircling exceptional points of Bloch waves: mode conversion and anomalous scattering	10.1088/1361-6463/ac5859
+183629	On the generalized Snell's law for the design of elastic metasurfaces	10.1063/5.0139679
+185235	Transmission properties of locally resonant sonic materials with finite slab thickness	10.1524/zkri.2005.220.9-10.871
+188231	A staggered explicit-implicit isogeometric formulation for large deformation flexoelectricity	10.1016/j.enganabound.2020.10.004
+189162	An electromechanical cohesive zone model merging with contact and friction effects for fiber debonding and pushing-out i	10.1016/j.apm.2021.01.048
+189166	Design, modeling and testing of d33-mode surface-bondable multilayer piezoelectric actuator	10.1088/1361-665x/ab6698
+190367	Universal route for the emergence of exceptional points in PT-symmetric metamaterials with unfolding spectral symmetries	10.1088/1367-2630/ac09c9
+190561	Phononic Layered Composites for Stress-wave Attenuation	10.1016/j.mechrescom.2015.05.001
+190818	Effective phononic crystals for non-Cartesian elastic wave propagation	10.1103/physrevb.102.134308
+190829	Tunability of hysteresis-dependent band gaps in a two-dimensional magneto-elastic phononic crystal using magnetic and st	10.7567/1882-0786/aafa02
+190832	Broad omnidirectional acoustic band gaps in a three-dimensional phononic crystal composed of face-centered cubic Helmhol	10.1121/10.0006043
+190838	Modelling Propagating Bloch Waves in Magnetoelectroelastic Phononic Structures with Kagomé Lattice Using the Improved Pl	10.3390/cryst10070586
+190867	Enlargement of the locally resonant Lamb wave band gap of the phononic crystal plate at the deep sub-wavelength scale	10.1088/2053-1591/1/4/045801
+190874	Lamb waves propagation in a novel metal-matrix phononic crystals plate	10.1142/s0217984916503383
+190897	Modeling and Analysis of Elastic Waves in One-Dimensional Micro-Nano Phononic Crystals Based on the Nonlocal Theory	10.1007/s42417-022-00442-x
+190913	Structure optimization of quasi one-dimensional acoustic filters with the use of a genetic algorithm	10.1016/j.wavemoti.2020.102645
+190914	Tuning flexural elastic wave propagation in electroactive phononic crystals	10.1063/1.5024880
+190963	Pseudomagnetic fields and Landau levels for out-of-plane elastic waves in gradient snowflake-shaped crystals	10.1016/j.physleta.2019.125974
+190969	Multibranch Elastic Bound States in the Continuum.	10.1103/physrevlett.132.187202
+195771	Local resonant acoustic band gaps in two-dimensional square-arranged Helmholtz resonators array	10.7498/aps.61.104302
+199256	A Coupling Electromechanical Cell-Based Smoothed Finite Element Method Based on Micromechanics for Dynamic Characteristi	10.1155/2019/4913784
+199304	Phase field fracture modelling of flexible piezoelectric materials considering different electrical boundary conditions	10.1007/s00707-024-04083-x
+199489	Nonlinear resonances and antiresonances of a forced sonic vacuum.	10.1103/physreve.92.063203
+199743	Plasmonic Trapping-Induced Crystallization of Acetaminophen	10.1021/acs.cgd.8b01361
+200268	Electro-mechanical demultiplexer enabled by tunable electric circuits	10.1016/j.eml.2022.101610
+201225	Microdynamics of Phononic Materials	10.1201/b14795-2
+201230	Enhanced sound insulation performance by a staggered phononic crystal with fins	10.1016/j.apacoust.2023.109398
+201235	Physical realization and experimental validation of effective phononic crystal for control of radial torsional waves	10.1016/j.jsv.2022.117305
+201239	Low-frequency Vibration Characteristics of Periodic Spiral Resonators in Phononic Crystal Plates	10.3901/jme.2013.10.062
+201255	Microstructured Phononic Crystal Isolates from Ultrasonic Mechanical Vibrations	10.3390/app12052499
+201292	Studies on calculation method and bandgap properties of a nonlocal piezoelectric phononic crystal nanoplate	10.1080/00150193.2020.1839264
+201303	Optimal geometric parameters for a double panel structure with low frequency forbidden characteristics	10.1016/j.apacoust.2021.107944
+201308	Large band gaps in radial phononic crystal structure with round mass block	10.1051/epjap/2016150592
+201309	Switchable Frequency Gaps in Piezoelectric Phononic Crystal Slabs	10.1143/jjap.51.07ga04
+201322	Band structure of a magneto-electro-elastic phononic crystal nanobeam with surface effect and size effect	10.1007/s10854-023-10054-0
+201352	Band Gap and Vibration Reduction Properties of Damped Rail with Two-Dimensional Honeycomb Phononic Crystals	10.1155/2021/8814962
+201385	The effects of composite primitive cells on band gap property of locally resonant phononic crystal	10.1142/s0217984921503346
+201386	Studies on thermo-electro-mechanical coupling bandgaps of a piezoelectric phononic crystal nanoplate with surface effect	10.1142/s0217979219503697
+201388	Graded elastic meta-waveguides for rainbow reflection, trapping and mode conversion	10.1051/epjam/2022004
+201416	Phononic First Band Gap of Quaternary Layered Periodic Structure with the Lumped-Mass Method	10.1155/2014/189539
+201471	Zero-frequency and extremely slow elastic edge waves in mechanical granular graphene	10.1016/j.eml.2016.08.003
+203435	Theoretical analysis of guided waves propagation in periodic piezoelectric plates with shunting circuits	10.3389/fphy.2022.1094077
+204116	Wavenumber-space band clipping in nonlinear periodic structures	10.1098/rspa.2021.0052
+205554	Prediction of band gaps in phononic quasicrystals based on single-rod resonances	10.1103/physrevb.75.134303
+207569	Forcing the silence of the Lamb waves: Uni-directional propagation in structured gyro-elastic strips and networks	10.1016/j.euromechsol.2023.105070
+210563	Energy-Based Optimal Placement of Piezoelectric Actuator on Smart Thin Plate	10.1007/s42417-023-00944-2
+210584	Continuum Electromechanical Theory for Nematic Continua with Application to Freedericksz Instability	10.1007/s10659-017-9665-y
+210979	Towards a Data-Driven Process Monitoring for Machining Operations Using the Example of Electric Drive Production	10.1109/edpc.2018.8658293
+211319	Nonlinear bandgap transmission with zero frequency in a cross-stitch lattice	10.1016/j.chaos.2023.113349
+211625	Topological Interface and Corner States of Flexural Waves in Metamaterial Plates with Glide-symmetric Holes	10.1016/j.jsv.2024.118795
+212099	Phononic Crystals Applied to Localised Surface Haptics	10.1109/toh.2021.3072566
+212236	Manipulation of elastic waves by zero index metamaterials	10.1063/1.4902065
+212401	Frontal waves and transmissions for temporal laminates and imperfect chiral interfaces	10.1098/rsta.2021.0385
+212607	Multimode topological interface states in a one-dimensional elastic-wave phononic crystal	10.1016/j.physleta.2023.128929
+212610	Leveraging nonlinear wave mixing in rough contacts-based phononic diodes for tunable nonreciprocal waves	10.1016/j.eml.2022.101821
+212630	Research on the large band gaps in multilayer radial phononic crystal structure	10.1142/s0217984916501098
+212642	Multiple wide band gaps in a convex-like holey phononic crystal strip	10.1515/rams-2022-0010
+212653	Flexural wave bandgap properties of phononic crystal beams with interval parameters	10.1007/s10483-023-2947-8
+212687	Exploring phononic crystal tunability using dielectric elastomers	10.1121/1.4988241
+212722	Implementation of integrated 1D hybrid phononic crystal through miniaturized programmable virtual inductances	10.1088/1361-665x/aa6cf7
+212734	Utilizing reversible solid-liquid phase transition to tune phononic bandgaps	10.1063/5.0077881
+212753	Thermally controlled topological states for elastic waves	10.1063/1.5123178
+212774	Research on tunable bandgap characteristics of the phononic crystal duct with piezoelectric thin plates for the broad no	10.1016/j.apacoust.2023.109809
+216591	One-Dimensional Theoretical Solution and Two-Dimensional Numerical Simulation for Functionally-Graded Piezoelectric Cant	10.3390/polym11111728
+222562	Molecular orbitals of an elastic artificial benzene	10.1103/physreva.105.022826
+223024	A novel coupling algorithm for the electric field-structure interaction using a transformation method between solid and 	10.1016/j.finel.2019.02.001
+224350	Phononic Graded Meta-MEMS for Elastic Wave Amplification and Filtering	10.1109/jmems.2023.3320198
+224659	Band gap characteristics of new composite multiple locally resonant phononic crystal metamaterial	10.1088/1361-648x/ad266e
+225316	Robust Large-Area Flexural Wave Transport in Perforated Phononic Crystal Plates with Tunable Working Frequencies	10.1016/j.euromechsol.2025.105771
+225317	Magnetically tunable band gaps and defect states of longitudinal waves in hard magnetic soft phononic crystal beams	10.1016/j.euromechsol.2025.105575
+225324	Breaking bands degeneracy in two-dimensional hybrid triangular lattice phononic crystal: A theoretical and experimental 	10.1016/j.ssc.2010.05.033
+225358	Influences of different types of piezoelectric shunting circuits on band gaps of phononic beam	10.7498/aps.59.387
+225371	Nonlinear band gap characteristics of piezo-electro-magnetic phononic crystal micro and nanobeams based on size-dependen	10.1080/15376494.2022.2032887
+225403	A method for determining the minimum period number in finite locally resonant phononic crystal beams	10.1177/1077546319889851
+225430	Reconfigurable local-resonance elastic waveguides in piezoelectric phononic crystals plate	10.1177/1045389x241232728
+225449	Emergence of Pseudo-Phononic Gaps in Periodically Architected Pendulums	10.3389/fmats.2019.00119
+225458	Coupling between two kinds of band gaps of a shunted tube piezoelectric phononic crystal	10.1177/1045389x16685437
+225468	A functionally arranged phononic crystal rod enabling ultra-wideband vibration attenuation and orderly frequency distill	10.1142/s0219455425501731
+225505	Topological Phoxonic Crystals for Simultaneously Controlling Electromagnetic and Elastic Waves	10.2139/ssrn.4326003
+231288	Elastic properties and auxetic behavior of Galfenol for a range of compositions	10.1117/12.776173
+232302	Tunable bandgaps in novel two-dimensional piezoelectric phononic crystal slab	10.7498/aps.67.20180611
+232317	On spatial aliasing in the phononic band-structure of layered composites	10.1016/j.ijsolstr.2016.05.014
+237028	Electromechanical coupling enriched finite element method for dynamic characteristic of piezoelectric materials structur	10.1080/15376494.2023.2238212
+237742	In Situ Observation of Chiral Symmetry Breaking in NaClO3 Chiral Crystallization Realized by Thermoplasmonic Micro-Stirr	10.1021/acs.cgd.8b00420
+238004	Atomic force microscopy in the assessment of erythrocyte membrane mechanical properties with exposure to various physico	10.18786/2072-0505-2021-49-059
+238319	Efficient pure-mode elastic mode-converting diode	10.1088/1361-6463/ac026a
+239554	Designing an electromechanical metamaterial beam with arbitrary decoupled defect modes for multi-band wave localization	10.1088/1361-665x/adb35e
+239765	Topology Optimization of Phononic Dirac-Like Cones and Topological Insulators with On-Demand Operation Frequencies	10.1002/adts.202200103
+239777	Vibration Isolation and Noise Reduction Method Based on Phononic Crystal	10.1155/2022/9903645
+239806	Introducing Obliquely Perforated Phononic Plates for Enhanced Bandgap Efficiency	10.3390/ma11081309
+239824	Size and Temperature Effects on Band Gap Analysis of a Defective Phononic Crystal Beam	10.3390/cryst14020163
+239831	Experimental demonstration of rainbow trapping of elastic waves in two-dimensional axisymmetric phononic crystal platesa	10.1121/10.0025179
+239838	A modified star-shaped phononic crystal for the vibration wave filtration in plates: design and experiment	10.1007/s00419-023-02430-3
+239859	Spacetime representation of topological phononics	10.1088/1367-2630/aaba18
+239868	Experimental Validation for Mechanically Tunable Defect Bands of a Reconfigurable Phononic Crystal with Permanent Magnet	10.3390/cryst14080701
+239880	Study on Low-Frequency Band Gap Characteristics of a New Helmholtz Type Phononic Crystal	10.3390/sym13081379
+239888	Vibrational loss analysis of a new type of phononic crystal with a tungsten block embedded inside a rubber matrix	10.1177/14613484231185473
+239896	Vibration Attenuation Investigations on a Distributed Phononic Crystals Beam for Rubber Concrete Structures	10.1155/2021/9982376
+239900	Mechanically Tunable Solid/Solid Phononic Crystals Through the Rearrangement of Hard Scatterers Controlled by the Deform	10.1115/1.4047365
+239903	Tunable bandgaps and defect states in 3D phononic hollow structures	10.1063/1.5099216
+239965	Hybrid Method for Analyzing the Torsional Vibration of One-Dimensional Phononic-Band-Gap Shafts	10.1143/jjap.51.052001
+239979	Optimization scheme of geometric parameters for a 2D locally resonant phononic crystal structure	10.7567/1347-4065/ab10b3
+239981	Synthesized dispersion-engineered elastic metasurfaces for achromatic focusing and harvesting across the audible to ultr	10.1073/pnas.2425407122
+240030	Local gradient theory of dielectrics incorporating polarization inertia and flexodynamic effect	10.1007/s00161-023-01229-5
+240031	Generalized thermoelastic wave band gaps in phononic crystals without energy dissipation	10.1088/0022-3727/49/2/025502
+245875	Three-phase phononic materials
+247921	Experimental demonstration of rainbow trapping of elastic waves in two-dimensional axisymmetric phononic crystal plates	10.1121/10.0025179
+253165	Effective electromechanical coupling coefficient of adaptive structures with integrated multi-functional piezoelectric s	10.12989/sss.2014.13.4.501
+253217	An investigation of the electromechanical coupling and broadband shunt damping in composite plates with integrated piezo	10.1177/1045389x19873045
+253443	Three-dimensional modeling of static deformation of arbitrary functionally graded multilayered multiferroic composites p	10.1177/1045389x20983883
+253705	THEORY AND EXPERIMENTAL INVESTIGAION OF FLEXURAL WAVE PROPAGATION IN THIN RECTANGULAR PLATE WITH PERIODIC STRUCTURE	10.3901/cjme.2005.03.385
+254721	Controlling the motion of gravitational spinners and waves in chiral waveguides	10.1038/s41598-023-50052-0
+254948	Generalized phononic networks : of length scales, symmetry breaking and (non) locality : "controlling complexity through
+255433	Phononic BandGap coupled Bulk Acoustic wave Resonators	10.1109/memsys.2012.6170288
+255574	Viaduct-Like Phononic Crystal Beams with Point Elastic Supports for Robust Transverse Wave Transport	10.1007/s42417-024-01363-7
+256237	Phononic Band Gaps in One Dimensional Mass Spring System
+256257	Multi-field induced reconfigurable topological transport of elastic waves in magnetostrictive phononic crystals	10.1016/j.ymssp.2025.112859
+256304	Band-Gap Tuning in Two-Dimensional Spatiotemporal Phononic Crystals	10.1103/physrevapplied.15.014022
+256321	Local Resonance Broadband Gap in a Homogeneous Plate with Periodic Truncated Cones	10.7567/jjap.52.034301
+256334	Optimal Designs of Phononic Crystal Microstructures Considering Point and Line Defects	10.3390/sym13111993
+256343	Design and Optimization of Omnidirectional Band Gap for One-Dimensional Periodic and Quasiperiodic Phononic Heterostruct	10.1088/0256-307x/32/1/014301
+256397	A magnetically field-controllable phononic crystal	10.1117/12.2046345
+256398	Study on Tunable Band Gap of Flexural Vibration in a Phononic Crystals Beam with PBT	10.3390/cryst11111346
+256438	A novel gradient phononic crystal-Helmholtz cavity structure for simultaneous noise and vibration reduction	10.1557/s43579-023-00341-6
+256492	Thermal Tuning of Vibration Band Gaps in Thin Phononic Crystal Plates with Nitinol	10.4028/www.scientific.net/amm.597.78
+256529	Phononic band gap with/without a defect layer in periodic and quasi-periodic structure	10.56053/3.1.19
+256636	Analysis of Vibration-Damping Characteristics and Parameter Optimization of Cylindrical Cavity Double-Plate Phononic Cry	10.3390/ma16134605
+259976	Embedded elastic wave mirrors for enhanced energy harvesting	10.1109/icsens.2016.7808822
+261561	Design method and infeasibility criteria for honeycomb pentamode cloak	10.1016/j.physleta.2022.128174
+263492	VIBRATION PROPERTY OF TWO DIMENSION PHONONIC CRYSTALS THIN PLATE	10.3901/jme.2006.02.150
+265295	One and Two-Dimensional Mass Spring Computational Model for Phononic Band Gap Analysis
+265434	Phononic Band Gaps in Al2O3/Epoxy Composite	10.4028/www.scientific.net/msf.912.112
+270449	Theoretical analysis on shear-bending deflection of a ring-shape piezoelectric plate	10.1063/1.4943219
+271696	The analysis and model formulation of a coupled micro-probe and elastic thin plate subjected to electrostatic force	10.1016/j.ijmecsci.2015.08.010
+271929	Size-dependent static response of a functionally graded nanobeam attached to a piezoelectric fibre-reinforced composite 	10.1038/s41598-025-13726-5
+271959	Design and experiments of ultra-precision aerostatic turning machine tool	10.1177/09544062221110393
+272018	Modeling of the bilayer piezoelectric microbeam based on the strain gradient effect	10.1063/5.0084020
+272440	Tunable topological interface states and resonance states of surface waves based on the shape memory alloy	10.1088/1674-1056/ac8727
+273450	Contact Nonlinear Acoustic Diode	10.1038/s41598-020-59270-2
+275139	Experimental realization of an additively manufactured monatomic lattice for studying wave propagation	10.1119/5.0085124
+275516	A tunable phononic crystal working with magnetofluid	10.1504/ijhm.2023.10057303
+275530	A band gap optimization scheme for two-dimensional locally resonant phononic crystal with square spiral rings	10.1016/j.physleta.2022.128134
+275538	Tunable non-reciprocity of elastic waves in one-dimensional magnetoelastic phononic crystal plate with oblique incident 	10.1016/j.physleta.2024.129356
+275572	Study on Band Gaps Characteristics of Local Resonance Phononic Crystal with Four-Core Structure	10.1088/1742-6596/1213/4/042071
+275593	Research on bending vibration characteristics of phononic crystal plates based on Mindlin’s piezoelectric plate theory	10.1088/1361-665x/acf425
+275599	One-Dimensional Bi-Stage Phononic Band Gap Shaft Structure for Reducing Torsional Vibration	10.4028/www.scientific.net/amm.141.54
+275604	A hybrid phononic crystal for roof application.	10.1121/1.5010790
+275628	Band gap formation in thin plates with a periodic array of resonators	10.1051/meca/2016062
+275674	Designing Phononic Band Gaps With Sticky Potentials	10.3389/fphy.2021.665391
+275752	Band Gap Design of Beam-Supported Phononic Crystal by Regulation and Control of Beam Bending Stiffness	10.1007/s42417-023-00932-6
+275775	Multi-frequency and low frequency bandgap characteristics of concentric ring cement-based locally resonant phononic crys	10.1007/s00339-024-07745-8
+275781	Frequency-dependent elastic wave filtration and separation by hexagonal topological phononic crystals	10.1016/j.compstruct.2025.119289
+275797	Topology optimization of 2D phononic band gap crystals based on BESO methods
+275814	Multi-field induced reconfigurable point defect state of flexural waves in magnetostrictive phononic crystals plates	10.1016/j.mechmat.2025.105415
+275817	Investigation of unidirectional vibration isolation and nonreciprocal design of axial elastic waves based on topological	10.1016/j.ijsolstr.2024.113192
+275852	Tunability of the band structure of a piezoelectric phononic crystal using electrical negative capacitance	10.1109/ultsym.2015.0052
+275867	Dispersion and non-reciprocal elastic wave propagation in a membrane coupled with a uniform flow	10.1063/1.5003024
+275950	Tunable Low Frequency Band Gap and Waveguide of Phononic Crystal Plates with Different Filling Ratio	10.3390/cryst11070828
+275976	Study on the Bandgap Characteristics and Vibration-Reduction Mechanism of Symmetric Power-Exponent Prismatic Phononic Cr	10.3390/cryst12081125
+282321	Tunable band gap in distorted square lattice’s phonon spectrum	10.1016/j.rinp.2021.104697
+285004	Phononic characteristics to determine absorbing shock-wave energy for low-dimensional materials	10.1016/j.carbon.2022.12.006
+285123	Acoustic transmission in slabs of compacted composites	10.1002/pssb.200844267
+286796	Low frequency band gaps of Helmholtz resonator coupled with membrane	10.7498/aps.68.20190673
+292609	Thin plate electrostrictive element for active vibration control	10.1117/12.436496
+294065	OPTO-ELECTROMECHANICAL ACTUATOR PATCHES FOR ACTIVE VIBRATION CONTROL OF THIN PLATES	10.2514/6.2001-1556
+294282	Classic finite elements for simulation of piezoelectric smart structures	10.5755/j01.mech.86.6.15974
+294299	Electromechanical coupling analysis of geometrically exact functionally graded piezoelectric shells based on weak form q	10.1007/s00419-024-02619-0
+294357	Finite Element Analysis and Vibration Control of a Deep Composite Cylindrical Shell Using MFC Actuators	10.1155/2012/513271
+294393	Local gradient Bernoulli-Euler beam model for dielectrics: effect of local mass displacement on coupled fields	10.1177/1081286520963374
+295438	Dynamics of gyroelastic beams	10.2514/6.1994-1438
+295718	Direct atomic-scale imaging of a screw dislocation core structure in inorganic halide perovskites.	10.1039/d2cp00183g
+296612	Seashell-inspired polarization-sensitive tonotopic metasensor	10.1063/5.0201722
+297268	Comparison of Transmission Measurement Methods of Elastic Waves in Phononic Band Gap Materials	10.3390/ma14051133
+297912	Localized waves in elastic plates with perturbed honeycomb arrays of constraints	10.1098/rsta.2021.0404
+298645	Forming Mechanisms of Low-Frequency Complete Band Gaps in Phononic Crystal Plate
+298733	A novel 3D-printed magnesium alloy phononic crystal with broadband bandgap	10.1063/5.0135770
+298751	Observation of merged Fabry-Perot bound states in the continuum within an underwater phononic crystal	10.1103/physrevb.110.184108
+298796	Structural Analysis of Phononic Crystals and Propagation of Elastic Waves in Cubic Solids in Fractal Dimensions	10.1007/s10659-025-10117-9
+298809	Band Gap Effects in a Two-Dimensional Regular Polygonal Graphene-Like Structure	10.4236/csta.2014.31002
+298815	Low-frequency broadband vibration reduction based on a square spiral beam local resonance phononic crystal	10.35848/1347-4065/ad2c68
+298817	Wave Propagation in a LRPC Composite Double Panel Structure with Periodically Attached Pillars and Etched Holes	10.24425/aoa.2018.125165
+298818	Elastic Wave Localization in Layered Phononic Crystals With Fractal Superlattices	10.1115/1.4023818
+298820	Low-frequency and tuning characteristic of band gap in a symmetrical double-sided locally resonant phononic crystal plat	10.1142/s0217979216502039
+298874	Propagation Characteristics of Flexural Wave in One-Dimensional Phononic Crystals Based on Lattice Dynamics Model	10.4236/jamp.2022.105100
+298931	Tunable bandgaps in DNA-Inspired piezoelectric phononic crystal Beams via PWE/FE method	10.1016/j.ymssp.2025.112678
+298932	Vibration and acoustic insulation properties of generalized phononic crystals	10.1051/epjap/2021210036
+298933	Analysis on vibration characteristics of large-size rectangular piezoelectric composite plate based on quasi-periodic ph	10.1088/1674-1056/ac3649
+298962	Band Tunability of Coupled Elastic Waves along Thickness in Laminated Anisotropic Piezoelectric Phononic Crystals	10.3390/cryst9080426
+298989	Planes approximation method for investigating the physical origins of deep, wide phononic bandgaps	10.1016/j.physleta.2022.128267
+299101	Parity-Time Symmetry and Exceptional Points for Flexural-Gravity Waves in Buoyant Thin-Plates	10.3390/cryst10111039
+309272	Band gaps in a phononic crystal constituted by cylindrical dots on a homogeneous plate	10.1121/1.2932724
+309315	Tunable Phononic Band Gap Crystal Using Eccentric Multilayered Scatterers	10.1115/imece2004-59671
+309872	Local Gradient Theory for Dielectrics	10.1201/9781003006862
+310113	Topological defects in 1D elastic waves	10.1016/s1386-9477(03)00233-9
+310159	Large enhancement of phononic gap in periodic and quasiperiodic elastic composites by using air inclusions	10.1524/zkri.2005.220.9-10.877
+311960	Vibrational Modes and Particle Rearrangements in Sheared Quasi-Two-Dimensional Complex Plasmas	10.1103/6bjy-m2j4
+315906	Hybrid Magnetic Levitation System for Thin Steel Plate by Electromagnets and Permanent Magnets	10.14243/jsaem.24.149
+315953	Electrostrictive patches for active vibration control of thin plate host structures	10.1117/12.388884
+316272	Algorithm for the layout of a piezoelectric element in an elastic medium providing the maximal piezoelectric effect with	10.1080/19475411.2019.1576070
+316361	Controllable electromechanical stability of a torsional micromirror actuator with piezoelectric composite structure unde	10.46690/capi.2022.03.02
+316378	Nonlinear characterization of piezoelectric patches and piezoelectric stacks from vibrations of piezo-actuated structure	10.1117/12.2514262
+317772	Spinning Systems in Quantum Mechanics: An Overview and New Trends	10.3390/universe10100389
+317964	Conformational disorders of RBC membranes during long-term storage	10.35754/0234-5730-2022-67-2-181-192
+320507	Wave Propagations in Metamaterial Based 2D Phononic Crystal: Finite Element Analysis	10.1088/1742-6596/1045/1/012034
+321510	Design and analysis of pneumatic composite phononic crystal	10.1016/j.compstruct.2024.118758
+321511	Acoustic Valley-Hall Edge States in phononic elastic waveguides
+321522	Phononic crystal bandgap optimization based on a multistage grid-pixel refinement method	10.1016/j.eml.2023.102036
+321528	Active tuning of size-dependent band gaps of functionally graded porous phononic beam at nanoscale	10.1016/j.apm.2024.115891
+321533	Improving the performance of destructive interference phononic crystal structure through topology optimization	10.1016/j.finel.2024.104138
+321586	Three-component pillared phononic crystal plate containing viscoelastic material	10.1142/s0217984917501779
+321620	Phononic band gap in random spring networks.	10.1103/physreve.108.044306
+321624	Linear Defect States of Phononic Crystal Thin Plates - An Application of Finite Element Method	10.4028/www.scientific.net/amr.652-654.48
+321674	Tunability of “spring-mass” resonator on band gaps with surface effects of a piezoelectric phononic crystal double-layer	10.1080/00150193.2023.2227071
+321682	Phonon and Shifton from a Real Modulated Scalar	10.1103/physrevd.101.045016
+321684	Study on bandgaps of two-dimensional square phononic crystal slabs with cross-like holes	10.1109/spawda.2011.6167210
+321690	In-plane vibration analysis of phononic crystal curved beams	10.3397/1/376410
+321722	Active and passive vibration isolation in piezoelectric phononic rods with external voltage excitation	10.1063/1.4984030
+321724	Experimental and Theoretical Investigation of Lowering the Band Gaps of Phononic Crystal Beams through Fluid-Solid Coupl	10.3390/cryst7120366
+321741	Band gaps of a fan-like solid-fluid phononic crystal	10.1088/1757-899x/770/1/012044
+321760	Emulation of π-Electron Systems with Mechanical Waves: Borazine	10.12693/aphyspola.140.532
+321769	ELASTIC WAVE BAND GAPS IN A TWO-DIMENSIONAL MAGNETOELECTROELASTIC PHONONIC CRYSTAL	10.13140/rg.2.2.36035.09767
+321791	Research on the Design of Phononic Crystal Rod Band Gaps Based on Lumped Mass Method	10.3103/s0025654422601422
+321800	Low-Frequency BG Analysis and Structural Optimization of Toroidal Helmholtz Phononic Crystal	10.1007/s42417-023-01209-8
+321834	Bandgap prediction of single cantilever beam piezoelectric phononic crystals.	10.1121/10.0036387
+321917	Passive energy redirection in a phononic lattice network through nonlinear wave scattering mechanisms	10.1016/j.ijnonlinmec.2025.105306
+321949	Phononic band gap structures based on compacted nanoceramics	10.1063/1.4825311
+321952	Omindirectional Non-Reciprocity via 2D Modulated Radial Sonic Crystals	10.3390/cryst10070624
+322036	Nonreciprocal wave propagation and parametric amplification of bulk elastic waves in nonlinear anisotropic materials	10.1088/1367-2630/ab61d9
+322038	An analysis for support loss of micro-cantilever beam based on PML method	10.21595/vp.2023.23676
+322045	CPA-Lasing in Thin-Elastic Plates via Exceptional Points
+322048	Electro-mechanical coupling properties of band gaps in an elastic/piezoelectric phononic crystal nonlocal nanobeam with 	10.1007/s11766-023-4576-0
+322231	Simulation and Optimization of Nonlinear Structures on Low Frequency Vibration and Noise of Lightweight Car Body	10.1142/s0219876221400053
+331953	Coupled Band Gaps in the Piezoelectric Composite Plate With Interconnected Electric Impedance	10.1115/smasis2018-7948
+331988	Broadening Low-Frequency Band Gap of Double-Panel Structure Using Locally Resonant Sonic Crystal Comprised of Slot-Type 	10.24425/aoa.2021.136587
+332022	Investigations on the Band-Gap Characteristics of Variable Cross-Section Periodic Structure Support Made of Acrylonitril	10.3390/ma15124308
+332128	Band Gap and Stiffness Tuning of a Sandwich Plate by Magnetostrictive Materials	10.1115/1.4050194
+332372	Optimal placement of thin piezoelectric patches for maximum modal coupling	10.1177/1045389x241282054
+339148	Band gaps of the phononic piezoelectric smart materials with LCR shunting circuits	10.7498/aps.65.164202
+340292	Perturbation finite element solution for chemo-elastic boundary value problems under chemical equilibrium	10.1007/s10409-019-00871-0
+343747	The coupling electromechanical enriched finite element method for statics characteristic of piezoelectric structures	10.1080/15376494.2024.2316796
+343977	Dynamics Analysis on Piezoelectric Laminated Vibrator and Optimization of PZT Position	10.1155/2016/8403829
+344047	Approximate evaluations and simplified analyses of shear- mode piezoelectric modal effective electromechanical coupling	10.12989/aas.2015.2.3.275
+344059	Condition monitoring techniques for machine bearings in non-stationary operation	10.1016/j.prostr.2020.02.044
+347759	Radio-Frequency-Based Resonating Sensor for Condition Monitoring on Rotary Equipment	10.1109/sensors47087.2021.9639594
+347849	Dual-band topological rainbow trapping and frequency separation in two-dimensional elastic phononic crystals	10.1063/5.0274359
+347922	Klein tunneling of gigahertz elastic waves in nanoelectromechanical metamaterials	10.1016/j.device.2024.100474
+348700	Asymptotic Modeling of Phononic Box Crystals	10.1137/18m1209647
+349988	Analysis of the interaction between torsion wave and phononic crystal in pipes	10.1063/5.0160973
+350795	Research on the band gap in a kind of phononic crystal beam with local resonant structure
+350797	Designer disordered complex media : hyperuniform photonic and phononic band gap materials.
+350822	Frequency band structures and band-gaps of elastic wave propagation in graphene origami-reinforced Love-Bishop phononic 	10.1080/15376494.2025.2502849
+350861	Elastic Wave Propagation in Anisotropic and Functionally Graded Layered Phononic Crystals: Band-Gaps, Pass-Bands and Low	10.1007/978-3-319-56062-5_23
+350905	Band gap properties of a curved phononic crystal truss structure	10.1007/s00707-025-04266-0
+350906	Flexural Vibration Band Gaps in a Ternary Phononic Crystal Thin Plate	10.4028/www.scientific.net/msf.675-677.1085
+350937	Thickness-Modulated One-Dimensional Periodic Phononic Crystal	10.4028/www.scientific.net/amr.750-752.1207
+350949	Band gap control of phononic beam with negative capacitance piezoelectric shunt	10.1088/1674-1056/20/1/014301
+351003	Towards tunable graphene phononic crystals	10.1088/2053-1583/acec58
+351014	Optimal locally resonant bandgaps in a windmill-like phononic crystal structure	10.1142/s021798492150264x
+351053	Research on High-Frequency Vibration Isolation for Rod-Shaped Structures Based on One-Dimensional Phononic Crystals	10.2991/jimec-16.2016.22
+351075	Investigation on waveguide and directional transmission properties of a tunable liquid-solid phononic crystal based on r	10.1142/s1793292024501327
+351079	The Calculation of the Band Structure in 3D Phononic Crystal with Hexagonal Lattice	10.1515/zna-2015-0353
+351081	FE/PDE: a novel approach applied to PC plate structure with multi-scale and multi-physics field coupling	10.1088/1402-4896/ad49ea
+351091	Directional Bandgap Analysis in Phononic Crystal with Rectangular Super Cell Structure	10.33889/ijmems.2022.7.3.023
+351165	Minimizing the number of layers of the quasi one-dimensional phononic structures	10.24425/bpasts.2021.139394
+351216	Dissipation-induced acoustic nonreciprocity	10.1121/10.0018519
+351256	Complex band structure and evanescent wave propagation of composite corrugated phononic crystal beams	10.1007/s00707-023-03522-5
+351313	Dynamically control the elastic wave bandgap in wrinkled two-dimensional materials	10.1016/j.jsv.2026.119771
+351483	A helical elastic wave metasurface based on GSL	10.1088/1742-6596/2230/1/012002
+351676	PWE/FE: a novel approach tailored for investigating the structure of coupled phononic crystal beams with multiple physic	10.1007/s00707-025-04429-z
+351717	Theoretical method and experimental verification for solving two/three component phononic crystals based on comsol parti	10.1088/1402-4896/adadac
+351718	Robust transport and topological valley refraction of fundamental symmetric lamb waves in perforated phononic crystal pl	10.1088/1402-4896/ad2bc6
+351853	On-demand harmonic wave suppression in non-Hermitian space-time-periodic phased arrays	10.1088/1361-665x/acd597
+368616	Band Gap Engineering in N-Dimensional Phononic Crystals	10.1115/imece2006-13416
+369540	Phononic band gap of locally resonant sonic materials with finite thickness	10.14711/thesis-b837461
+373396	Temperature-Controlled Stop Bands for Elastic Bloch-Floquet Waves in Periodic Thermo-Elastic Structures	10.1115/imece2007-41307
+373679	Forced Vibration Analysis of Magneto-Electro-Elastic beam
+380414	In-Plane Linear Stress Waves in Layered Media: I. Non-Hermitian Degeneracies and Modal Chirality	10.1016/j.wavemoti.2025.103610
+381391	Improving the mechatronic system for automatic control of the reversing stands of mill 5000	10.1088/1757-899x/635/1/012019
+381691	Numerical modelling of nonlinear electromechanical coupling of an atomic force microscope with finite element method	10.5194/ars-8-33-2010
+381699	Active Vibration Control of Thin Plate Milling Using Piezoelectric Actuator	10.1109/wcmeim54377.2021.00022
+381877	Modelling the electromechanical coupling of RF switch using Extended Finite Element	10.1109/esime.2008.4525039
+381991	Optimizing the Location of the Piezoelectric Actuator and Analyzing Its Effect on the Dynamics of Asymmetric Flexible Sp	10.3390/aerospace10080716
+382044	Extended Finite Element for Electromechanical Coupling	10.1109/esime.2007.359935
+382067	Comparative analysis for optimal placement of piezoelectric actuators on smart thin plate	10.1080/15397734.2024.2371903
+383384	Tunable Lamb Wave Bandgap Based on 90° Diffuse Domain Walls in Ferroelectric Thin Films	10.1016/j.actamat.2025.121284
+383965	Spectral and Modal Behaviour of 3D Euler-Bernoulli Gyroelastic Beams	10.1115/detc2014-35389
+384216	A recursive formulation for open-loop gyroelastic multibody dynamics	10.1007/s42064-022-0137-1
+387154	Research on the control method of Bragg bandgap characteristics of phononic crystal beams based on Cantor fractals	10.1088/1361-6463/ae248c
+388627	Generating defect modes in resonator-based metamaterial using piezoelectric wafers	10.1088/1361-665x/ae2c29
+389115	Band structure engineering of coupled-resonator phononic polyacetylene and polyaminoborane	10.1016/j.ijsolstr.2025.113435
+389407	Realization of broadband ultrasonic chiral Landau levels in an elastic metamaterial	10.1103/physrevb.111.184303
+389514	Band degeneration and evolution in nonlinear triatomic chain superlattices	10.21203/rs.3.rs-1705218/v1
+390312	Three-dimensional phononic crystals with self-similar structures	10.1088/1402-4896/ad55b2
+392212	Principles underlying 2-D phononic pseudocrystal isolators	10.2172/2430943
+392215	Tuning of 2D Phononic Band Structures via Buckling Instability
+392231	Control of Elastic Waves Using Phonon Waveguides and Phononic Crystals	10.53829/ntr202204fa7
+392232	Topological Edge States for Flexural Waves in Perforated Phononic Plates
+392237	PHONONIC CRYSTAL WAVE MECHANICS IN PERIODICALLY MODULATED TUBULAR STRUCTURES
+392260	A new type of phononic crystal material with vibration and noise reduction properties	10.1080/15376494.2025.2505958
+392276	Band gap structure analysis of phononic crystal rods with hybrid shunted piezoelectric patches
+392298	Design and measurement of topological elastic waveguide based on phononic crystal フォノニック結晶を用いたトポロジカル弾性波導波路の設計・ 計測
+392322	EXPERIMENTAL STUDY OF PHONONIC STRUCTURES WITH DDA ENHANCED UNIT-CELLS	10.7712/120123.10452.20430
+392393	Wave transmission through a layered piezoelectric/elastic phononic crystal with capacitors	10.1088/1742-6596/1461/1/012040
+392402	Effects of rotated square inserts on the longitudinal vibration band gaps in thin phononic crystal plates	10.1142/s0217984915501055
+392420	The effects of the rod rotation on the band gaps of a two-dimensional piezoelectric phononic crystal	10.1109/spawda.2013.6841120
+392444	Inverse Design of Phononic Crystal with Desired Transmission via a Gradient-Descent Approach	10.1088/0256-307x/40/9/090502
+392445	Band Gap Characteristics of Phononic Crystal Made from Different Material	10.4028/www.scientific.net/amm.723.778
+392459	Interaction between band gaps of beam piezoelectric phononic crystal	10.1109/spawda.2015.7364535
+392466	Cyclically symmetric radially self-similar phononic pseudocrystal isolator for broadband, ultrasonic vibration bandstop 	10.1063/5.0246151
+392478	Wave Propagation Characteristics of One Dimensional Rod Phononic Crystal	10.4028/www.scientific.net/amr.452-453.1230
+392486	Band Gap Optimization for GHz Elastic Waves in Gold Phononic Crystals	10.1088/1757-899x/585/1/012051
+392513	Study on the Properties of Sound Isolation for Acoustic Band Gaps Materials with Tandem Structure	10.1109/icece.2010.535
+392549	Robust topological rainbow trapping in shamrock-leaf phononic crystal plates	10.1088/1402-4896/adaaaf
+392559	Lamb wave band gaps in a homogeneous plate with inclined cylindrical dots	10.1142/s0217979214501136
+392566	Analysis of Frequency Band Gaps in a Plate With Periodic Stubbed Surface	10.1115/imece2010-39949
+392600	Evaluation of gel time of TEOS using the idea of phononic band-gap for macro bi-mass system	10.1016/j.physb.2020.412371
+392609	The band gap properties of the three-component semi-infinite plate-like LRPC by using PWE/FE method	10.1142/s0217984918501737
+392615	Asymmetric acoustic wave scattering by a nonreciprocal and position-dependent mass defect	10.1088/1361-648x/ac05e6
+392627	The Influence of the Topology of Quasi One-Dimensional Structure on Frequency Distribution Inside Phononic Crystal	10.12693/aphyspola.142.7
+392673	Phononic Localization in Locally Resonant Ternary Thue-Morse and Rudin-Shapiro Structures	10.12783/dtmse/smne2016/10547
+392702	Broadband controllable defect state of longitudinal waves in one-dimensional pillared phononic crystal beams	10.1142/s0217984924505043
+392705	Flexural Wave Attenuation in a Multi-Frequency Locally Resonant Phononic Crystals Beam Resting on Elastic Foundations	10.1061/9780784482810.007
+392760	Observation of nonreciprocal propagation for guided Lamb modes in piezoelectric phononic crystalsa).	10.1121/10.0037209
+392771	Solid-solid phononic crystal with strongly time-modulated elastic constituentsa).	10.1121/10.0036846
+392845	Tapered resonator-based phononic crystal: Avoided level crossings, robust self-collimation, and bi-refringence	10.1063/5.0128957
+392858	Modulation of Dirac cones in phononic crystals with continuously varying lattice symmetry	10.1103/physrevapplied.22.064062
+392859	Obliquely incident elastic waves in one-dimensional phononic crystals with chiral material	10.1098/rspa.2025.0064
+392908	Design of interface modes in canonical phononic waveguides	10.1016/j.jmps.2025.106291
+392925	Analytical and numerical study on bandgap and transmission of periodical truss structures based on phononic crystal theo	10.1186/s43251-025-00161-9
+392937	Band gap and dispersion characteristics of phononic crystal microchannels under fluid solid coupling	10.1038/s41598-025-13858-8
+392958	Non-reciprocal acoustic transmission through a dissipative phononic crystal with asymmetric scatterers (Conference Prese	10.1117/12.2295997
+392969	The topological phase transition and the tunable interface states in granular crystal	10.7498/aps.66.224502
+393004	Wave dispersion in a phononic metaplate with Boater-like cells	10.1016/j.physb.2024.415679
+393023	Novel Acoustic Materials for Vibration and Noise Reduction--Phononic Crysta1s
+393024	Finite Element Modeling of Acoustic Shielding via Phononic Crystal structures
+393078	Theoretical analysis on vibration reduction characteristics of a novel phononic-like crystal plate structure	10.1016/j.ssc.2025.115986
+393095	Reduction of Low-frequency Noise in Phononic Crystal Plates with Composite Locally Resonant Structures and Thin Membrane	10.3788/gzxb20164507.070731002
+393137	Study on the Vibration Reduction of Phononic Crystal Structural Plate	10.4028/www.scientific.net/amm.543-547.3900
+393148	Study on the Band Gap and its Influencing Factors for one Dimensional Phononic Crystal	10.4028/www.scientific.net/amm.121-126.448
+393153	Effects of Material Parameters on Longitudinal Vibration Band Gaps in Thin Phononic Crystal Plates	10.4028/www.scientific.net/amm.654.16
+393332	The study of low-frequency ultrawide band gap of conical scatterer phononic crystal	10.1117/12.2686843
+393367	A Linear Acoustic Phased Array for Nonreciprocal Transmission and Reception	10.1115/imece2020-24237
+393375	Achieving large acoustic and phonon band gaps in multilayered structures	10.1002/pssa.201532473
+393626	Oblique incidence properties of locally resonant sonic materials with resonance and Bragg scattering effects	10.1088/1674-1056/22/7/074302
+393722	Impact of Input Signal Characteristics on Energy-Localization Performance of a Phononic Crystal with a Defect: A Compara	10.3390/cryst13050827
+393801	Theoretical and Experimental Study on Phononic Crystal Structures for Low-Frequency Noise Reduction in the Brake	10.1115/imece2013-62423
+393826	Investigation of stressed state of shell structure	10.1088/1742-6596/1926/1/012069
+393833	Size-dependent nonlocal resonance of smart phononic adsorber for biosensing under interatomic energy and magnetic intens	10.1007/s41939-025-01087-5
+393858	Torsional wave band gap properties in a circular plate of a two-dimensional generalized phononic crystal	10.1063/1.5027600
+407245	Moiré Twisted Lieb Metasurface Enabled for All-Magic-Angle	10.1002/adfm.202419986
+412651	Low Frequency Attenuation Characteristics of Two-Dimensional Hollow Scatterer Locally Resonant Phonon Crystals	10.3390/ma16113982
+415317	Design of a Functionally Graded Material Phonon Crystal Plate and Its Application in a Bridge	10.3390/app13137677
+415515	Topological Optimization of Piezoelectric Materials for the Control of Wave Propagation in Periodic Structures	10.1115/imece2021-70964
+421262	Phononic engineered materials and devices	10.1016/j.jnoncrysol.2007.10.075
+421342	Study on the Band Gaps of 2D Nesting Complex Structure Phononic Crystal
+421383	Evidence of the existence of complete phononic band gaps in phononic crystal plates
+421720	Band gaps in a phononic crystal made of a periodical array of dots on a plate	10.1109/therminic.2008.4669901
+421946	Neural network control of elastic waves transformations and suppression of amplitudes of oscillations in laminated piezo	10.1109/coc.2000.874293
+422495	Band Gap Characteristics of One-dimensional Phononic Crystal with Quasi-periodical Structure
+422599	Simulation and design of applied electromagnetic systems : proceedings of the International ISEM Symposium on Simulation
+422638	COMPARISION OF RUN BACK STRATEGY BETWEEN SUPERCRITICAL AND SUBCRITICAL UNITS
+424260	Exceptional points and chiral mode conversion in non-Hermitian elastic media	10.1016/j.jmps.2025.106385
+425472	Experimental Investigation of Galfenol Elastic Properties and Auxetic Behavior	10.1115/smasis2008-587
+425700	Multimodal and unimodal Functionally Graded Piezoelectric Ultrasonic Transducers	10.1109/ultsym.2009.5441803
+426570	Vibration analysis on automatic take-up device of belt conveyor	10.1117/12.807513
+426862	Directed Motion and Pinning of Atomic Lattices at Disordered Interfaces	10.1380/ejssnt.2023-007
+428695	Neural network control of elastic waves transformations and suppression of amplitudes of oscillations in laminated piezo	10.1109/coc.2000.874293
+428866	Granular monolayers : wave dynamics and topological properties	10.70675/516e7819z9264z4db7z8083z4f6849e79c11
+429251	Study on Low Frequency Vibration Isolation Characteristics of Transformer by Phononic Crystal	10.1007/978-981-19-1577-2_33
+430281	Solid-solid phononic crystal with strongly time-modulated elastic constituents	10.1121/10.0036846
+431354	Nonreciprocal and dispersive solutions of a magnetoelectroelastic slab waveguide	10.1103/physrevapplied.21.014013
+432319	Design of a defect containing bi-material nested structure phononic crystal with adjustable band gap	10.1016/j.apacoust.2025.110930
+433219	Observation of nonreciprocal propagation for guided Lamb modes in piezoelectric phononic crystals	10.1121/10.0037209
+434573	Some Preliminary Results for Highway Noise Barrier Designs Based on Acoustic Band Gap Phenomenon	10.1115/ncad2008-73090
+435309	Manipulation for Asymmetric Wave Reflection in Space-Time Modulated Media With Exceptional Points	10.1115/1.4068367
+442056	Thin Plate Active Vibration Control	10.1109/iccc51557.2021.9454648
+442575	Electromechanical coupling analysis of cold strip steel temper mill
+442657	Electromechanical coupling Voronoi cell finite element method for simulating interface debonding in piezoelectric partic	10.1016/j.compstruct.2025.119226
+442666	Deep Learning-Based Quality-Efficiency Coupling Intelligent Prediction and Monitoring in the Machining Process of Multi-	10.2139/ssrn.4281800
+442786	A New Electromechanical Coupling Model for Piezoelectric Actuator	10.4028/www.scientific.net/amr.97-101.867
+442840	Coupling analysis of screwing motion of double-walled carbon nanotubes	10.1016/j.physleta.2019.04.046
+443122	On location of piezoelectric element in a smart-structure: numerical investigation and experiment	10.1088/1757-899x/208/1/012047
+443225	Electromechanical coupling responses of functionally graded piezoelectric microplates incorporating flexoelectric effect	10.1007/s00707-025-04480-w
+443269	Modal effective electromechanical coupling approximate evaluations and simplified analyses: numerical and experimental a	10.1007/s00707-014-1206-1
+443344	Efficient excitation of transverse vibrational modes using improved configurations of PFCs connected to an isotropic pla	10.1016/j.compstruct.2021.113718
+443426	Design and modeling of surface bondable piezoelectric stack actuators for actuation of large structures	10.1117/12.2514028
+443873	Simulation analysis on the design of the PZT stacked array deformable mirror	10.1117/12.2612138
+446978	Nonlinear Interactions in Nanolattices Described by the Classical Morse, Biswas - Hamann and Modified Lennard - Jones Po	10.20537/nd220203
+448051	Discrete Breathers in a Honeycomb Lattice Near a Semi-Dirac Point
+448288	q-Breathers in the diatomic β-Fermi-Pasta-Ulam-Tsingou chains	10.1088/1367-2630/adba08
+448659	Bandgaps characteristics of the periodical slit metal tubes with backstraps	10.1142/s0217979217501259
+448754	Engineering disordered phononic metamaterials
+448833	Phononic Metamaterials: Past, Present and Future Challenges
+448978	Theoretical Modeling of Mechanical Waves in Periodic Phononic Structures
+450650	Temporal super-cell engineering and acoustic amplification in dispersive phononic time crystals	10.1038/s41467-026-73459-5
+451653	Wave propagation in phononic stubbed metamaterials Numerical and experimental characterization
+452289	Fabrication of Piezoceramic Multilayer Actuators with Metamaterial Construction	10.1109/spawda51471.2021.9445476
+452300	Elastic Wave Propagation in a Cement-Based Piezoelectric Metamaterial Plate by Using Fem	10.1109/spawda56268.2022.10045895
+454025	Consideration of methods to derive effective parameters of 2D phononic metamaterials
+455087	Characterization of phononic heterostructures by infrared thermography	10.1117/12.2177323
+455602	Experimental Investigation of Bulk Elastic Wave Propagation in the Volume of Metamaterials	10.3390/acoustics7030040
+455620	Realization of Weyl elastic metamaterials with spin skyrmions
+455781	Harnessing curvature for helical-wave generation in spiral-based metamaterial structures	10.1103/hc58-b5cr
+457691	Strong dipolar interaction in aperiodic Twisted Phononic Crystal Plates - METAMATERIALS 2021	10.1109/metamaterials52332.2021.9577162
+457876	Theory for Rotation-Induced Band Splitting in Hollow-Pillar Phononic Metamaterials	10.4028/p-y9vmqv
+458128	Flexural Wave Propagation in a Phononic Crystal Beam Lying on an Elastic Foundation	10.1109/spawda56268.2022.10046030
+458740	Wave propagation in phononic stubbed metamaterials.
+459381	Dynamic analysis of phononic crystals and elastic metamaterials using semi-analytical and numerical approaches = Análise
+460285	Broadband chirality in twisted metamaterials	10.1201/9781315364438-7
+460571	Phononic rainbow trapping and reflection phase time in one-dimensional graded superlattices	10.35848/1347-4065/ae3b4b
+460662	Investigating the robustness of interface topological modes in rods	10.3397/in_2024_2186
+463054	Resonant transparency and multistability of waves scattered by a frequency-dependent and nonlinear effective mass defect	10.1088/1361-648x/ae19ba
+463808	3 D elastic phononic crystal structure with ultra-wide bandgap
+464053	Dynamics of ‘small-world’ network phononic lattices: spectral gaps and diffusive transport
+464446	Editorial: Introducing the Collection on Phononics and Metamaterials	10.1103/physrevapplied.24.040001
+469046	Topological modes in phononic waveguide interfaces	10.1117/12.3052513
+469050	Phononic subsurface: Flow stabilization by crystals
+469058	ACTIVE CONTROL OF BAND GAPS ON A SMART PHONONIC BEAM	10.26678/abcm.cobem2019.cob2019-0531
+469071	Theoretical proposal of reconfigurable phononic crystal
+469122	INVESTIGATION OF LOCALLY RESONANT ABSORPTION OF PHONONIC GLASS
+469133	Band Structures of Phononic Crystal Beam on Elastic Foundations
+469144	Glide-Reﬂection Symmetric Topological Phononic Crystal Waveguide
+469164	Keynote: Instability Induced Patterns of 2D Soft Phononic Materials
+469170	From periodically perforated plates to fluid-loaded phononic plates
+469186	Flexural Wave Band Gaps in Phononic Crystal Thick Plates with Defects	10.26678/abcm.diname2019.din2019-0002
+469187	Opto-band tuning in a liquid crystal elastomer phononic crystal plate	10.1016/j.wavemoti.2025.103599
+469198	Reconfigurable phononic crystal platform guided by user specifications	10.1016/j.measurement.2025.119751
+469222	Vibration bandgaps of a phononic rod with piezoelectric shunting circuits
+469225	F eb 2 01 9 Emergence of Pseudo-Phononic Gaps in Periodically Architected
+469243	Design of elastic phononic waveguides with double-zero effective properties	10.2514/6.2018-0339
+469245	Two-dimensional liquid-liquid phononic crystal topology optimization method
+469300	Forming Flexural Band Gaps of Phononic Crystal Beams Based on Concentrated Masses
+469320	Tunability of Soft Phononic Crystal with Lattice Structures Under Large Deformation
+469332	Characteristics of Wave Propagations through Phononic Structure Having Cloaking Zone
+469343	The Influence of Material Parameters on the Band Gap of Orthorhombic Phononic Crystal
+469406	Tunability of Longitudinal Wave Band Gap in One Dimensional Magneto-Elastic Phononic Crystal
+469423	Experimental Observation of Nonreciprocal Waves in a Spatiotemporally Modulated Phononic Chain
+469489	Effects of Hierarchy on Poisson’s Ratio and Phononic Bandgaps of Two-Dimensional Honeycomb Structures
+469490	Sound Propagation Characteristic of Phononic Crystals Pipeline with Periodic Vibration Isolation Mass	10.13182/t32022
+469493	Topological design of 2D phononic bandgap crystals with the six-fold symmetry or the reduced symmetry
+469516	A new topology optimization method of an asymmetric phononic crystal for enhancing bandgap distributions	10.1007/s11431-025-3003-2
+469518	Study on Sound Insulation of 1D Two-component Phononic Crystal Based on the Theory of Sound Transmission
+469536	Supplemental Material for ‘ Observation of non-reciprocal wave propagation in a dynamic phononic lattice ’
+469542	Fabrication and experimental characterization of eccentrically layered scatterers in 2-D Phononic materials
+469565	Research on Band Structure of Elastic Shear Waves in 2D Phononic Crystal with Square-like Archimedean Lattices
+469614	Analysis and investigation of vibration attenuation characteristics in novel solid-waste-based phononic crystal material	10.1016/j.ssc.2026.116399
+469617	Non-Reciprocal Phononic Acoustic Waveguide based on Adaptive Guided Mode-Localized Mode Matching by Structural Anisotrop
+469630	Theoretical calculations of vibration reduction band gaps characteristics of novel phononic-like crystal Euler beam stru	10.1080/15376494.2025.2453641
+469637	Tunable bandgaps and second harmonic generation of a one-dimensional nonlinear phononic material with periodic rough int	10.26226/morressier.5f5f8e69aa777f8ba5bd606a
+469639	Nonreciprocal transmission of sound through a 2D phononic crystal with viscous background and broken P-symmetry of the u
+469665	Researchers Develop Phononic Crystal for Tailored Sound Control	10.1063/10.0004329
+469790	Flexural Wave Band Gaps in a 1D Phononic Crystal Beam	10.1007/978-3-319-91217-2_34
+469836	Finite element analysis on bandgap control of phononic crystal with cross holes	10.1299/jsmecmd.2017.30.126
+469970	Tunable piezoelectric phononic crystal plates	10.1109/metamaterials.2017.8107899
+469986	Investigating topological modes in one dimensional acoustic and elastic waveguides	10.20396/revpibic2720191721
+470020	Dual-lane Phononic Crystal for Low-frequency Elastic Wave Attenuation	10.1109/icsmd50554.2020.9261702
+470041	Ultrahigh frequency vibration control in a piezoelectric phononic crystal beam at the nanoscale considering surface effe	10.15632/jtam-pl/174870
+470077	Variational Methods for Phononic Band-Structure Evaluation	10.1115/imece2014-36594
+470136	Experimental study of the attenuation properties of metal-viscoelastic bi-layered materials	10.1088/1757-899x/380/1/012001
+470146	Broadband Attenuation in Phononic Beams Induced by Periodic Arrays of Feedback Shunted Piezoelectric Patches	10.1088/0256-307x/29/6/064302
+470183	A roadmap for truncation resonance placement in lattice-based phononic materials	10.1117/12.3023036
+470199	Research On Band Gap Characteristics Of Pmma/Ai Criss-Crossed Elliptical Holes Phononic Crystal Plate	10.1109/spawda51471.2021.9445502
+470200	Finite Element Method for Analysis of Flexural Vibration Propagating in Ternary Phononic Crystal Thin Plates	10.4028/www.scientific.net/amm.256-259.596
+470232	Influence of Meta-Atom Geometry on the Occurrence of Local Resonance Regions in Two-Dimensional Finite Phononic Structur	10.12693/aphyspola.144.308
+470242	Stable Band-Gaps in Phononic Crystals by Harnessing Hyperelastic Transformation Media
+470249	Wave Propagation in One-Dimensional Periodic Cement-Based Piezoelectric Composite Layered Structures Using Fem	10.1109/spawda48812.2019.9019252
+470290	The Existence of Simultaneous Bragg and Locally Resonant Band Gaps in Composite Phononic Crystal	10.1088/0256-307x/30/4/044301
+470343	Band structure computation of polygonal solid-solid phononic crystal with features using frequency domain spectral super	10.1117/12.2260121
+470368	The Influence of the Filling Factor on the Formation of Local Resonance Regions in a Two-Dimensional Phononic Hexagonal 	10.12693/aphyspola.147.172
+470388	Research on BG characteristics of a new multi-bandgap PnC	10.1063/5.0091771
+470419	Interpreting phononic Bragg band gaps through finite system dynamics and transfer functions	10.1117/12.2296658
+470442	Topological bound states in elastic phononic plates induced by disclinations	10.1007/s10409-021-09083-0
+470458	Transmission of radial vibration along piezoelectric tubular phononic crystal in parallel with resonant shunting circuit	10.1109/spawda.2015.7364468
+470472	Spectral features of one dimensional phononic quasicrystals	10.1088/1742-6596/1579/1/012018
+470473	Investigation of quasi-one-dimensional finite phononic crystal with conical section	10.1007/s12043-014-0822-6
+470530	Numerical Analysis and Parametric Study of Phononic Band Gap Structures	10.4028/www.scientific.net/amm.846.120
+470568	Study on Band Gap Characteristics of Boat-Shaped Phononic Crystal	10.4236/jamp.2022.1012247
+470575	Comparative study on 1D phononic crystal vibration transmission - A case study on surgical tool structure	10.1109/icaset.2018.8376896
+470576	Solutions Space State Analysis for Transmission Minimizing of Quasi One-Dimensional Phononic Structures	10.12693/aphyspola.138.299
+470596	Regulation of high-frequency vibrations via phononic crystal structure with zero Poisson’s ratio	10.1063/5.0251616
+470614	Complex band structure in viscoelastic thin plate phononic crystals	10.3397/no_2023_0107
+470635	Design of Three-dimensional Topological Phononic Crystals with Tight-binding Model	10.1299/jsmecmd.2023.36.os-2605
+470676	Wave propagation in piezoelectric phononic and nesting Fibonacci composite laminates: A parametric study	10.1177/10812865251403002
+470690	Metal-Matrix Embedded Phononic Crystals	10.5772/intechopen.80790
+470692	Engineering Perspective of Spin Phenomena in Elastic Media	10.3397/in_2025_1073697
+470727	Flexural vibration reduction of phononic crystal floating bridge	10.2991/iccet-15.2015.266
+470737	Optimization of the Finite Hybrid Piezoelectric Phononic Crystal Beam for the Low-Frequency Vibration Attenuation	10.4271/2020-01-0913
+470741	Determination of the sound insulation property of 2D periodic wall structures by a fluid-structure interaction model	10.1002/pamm.202000101
+470758	Flexural Vibration in a Binary Phononic Crystal Thick Plate with a Point Defect	10.4028/www.scientific.net/amr.168-170.1577
+470760	Wave propagation in a non-local piezoelectric phononic crystal Timoshenko nanobeam	10.1142/s0217984921500640
+470764	Bandgaps in phononic crystal third-order shear deformation microbeams	10.1007/s11012-024-01823-0
+470775	Controlling elastic wave propagation in plates using magic squares	10.1121/10.0018521
+470803	Band Gap Regulation Mechanism and Rule of Locally Resonant Thermo-Magneto-Mechanical Phononic Crystal Double-Layer Nanob	10.20855/ijav.2025.30.22149
+470831	Low Frequency Vibration Isolation for Honeycomb Sandwich Plate by Locally Resonance	10.1109/spawda63926.2024.10878894
+470866	Linear and Nonlinear Dynamics of Crystals with B2 (CsCl) Structure	10.3390/cryst16050286
+470893	Analysis of truncation resonances in 2-D periodic discrete lattices	10.1121/10.0037610
+470914	Elastic Wave Propagation in a Bio-Inspired Phononic Crystal	10.4028/www.scientific.net/msf.1012.9
+470937	Fast distributed phononic band-structure calculations through a GPU accelerated mixed-variational formulation
+470950	Study on tunable bandgap of three-component phononic crystals based on the thermosensitive properties of hydrogels	10.1088/1361-665x/ae4150
+470960	Studies of a New-style Resonator on Electro-mechanical Coupling Bandgap Control of a Locally Resonant Piezoelectric/elas	10.21203/rs.3.rs-520315/v1
+470963	Time-modulated phononic crystal of oscillating bimetallic rods	10.1121/10.0038207
+470973	A kind of single-phase full bandgaps phononic crystals and experimental evidence	10.1088/2631-8695/ad68c8
+470986	Bandstructure of phononic crystal of rotating heterogeneous cylinders: Time periodicity due to pure mechanical modulatio	10.1121/10.0018370
+471033	Aesthetic-inspired bandgap design in phononic crystal plates	10.1038/s41598-025-34382-9
+471058	Study on vibration bandgap characteristics of a cantilever beam type local resonance unit	10.1051/jnwpu/20244240643
+471061	Magnetic intensity-driven frequency change of smart microcore-based hydrogen-phononic adsorber system for nanomass sensi	10.1515/zna-2025-0255
+471075	Analysis of Wave Propagation Properties of Flexoelectric Phononic Crystal Beams	10.21656/1000-0887.460003
+471112	Experimental elastic wave control in a piezoelectric phononic crystal with spatio-temporal modulation of electrical cond	10.1121/10.0010596
+471130	Transfer Path Analysis and Low-Frequency Vibration Reduction by Locally Resonant Phononic Crystal	10.4271/2019-01-0786
+471190	Effect of introducing viscoelastic polyurethane on the dispersion and vibration isolation efficiency of chiral phononic 
+471192	Hyperuniform disordered phononic structures (Conference Presentation)	10.1117/12.2290072
+471201	LOW-FREQUENCY BANDGAP CHARACTERISTICS OF A GRAPHENE-INSPIRED TWO-DIMENSIONAL TWISTED BILAYER COMPOSITE PHONONIC CRYSTAL	10.1115/1.4072088
+471211	Practical implementation of a chiral phononic crystal demonstrator with ultra-low frequency bandgap
+471233	Direct Dispersion-Curve Engineering of Phononic Crystal Defect Modes for Prescribed Frequencies via Topology Optimizatio
+471264	Research on the Bandgap Characteristics and Vibration Isolation and Sound Insulation Performance of Hollowed-Out Composi	10.3390/app152312451
+471327	Research on Intelligent Optimization Design of Large-scale Three-dimensional Ultrasonic Vibration System	10.7498/aps.73.20240006
+471331	Comparative analysis of bandgap characteristics of single-and double-layer ring-like multi-oscillator locally resonant p	10.1142/s021798492550054x
+471337	Analysis of Influence of Excitation Source Direction on Sound Transmission Loss Simulation Based on Alloy Steel Phononic	10.3390/pr12112446
+471447	Elastic wave band gaps in 2D fractal phononic crystals	10.26678/abcm.cobem2021.cob2021-2336
+471468	Phononic band gap and mechanical anisotropy in spider silk
+471546	Controlling Mechanical Dissipation through Phononic Bandgap Substrates
+471568	Nonreciprocal elastic wave propagation in time-space periodic structures
+471585	Band gaps of thin phononic crystal plates with complex square-like lattice
+471637	Topological Interface State of Elastic Wave in One-Dimensional Phononic Crystals
+471659	Sound Transmission Loss through a Phononic Crystal Panel: Prediction and Validation
+471774	Phononic and Topological Characteristics of Kagome Lattices in The Limit of Continuum Elasticity
+471810	Low-frequency bandgaps and sound isolation characteristics of a novel Helmholtz-type phononic crystal	10.7498/aps.71.20211932
+471862	Electronic Traps for Elastic Wave Manipulation: A framework for piezo-enabled tunability of mechanical waves
+471980	Study on Band Gap Characteristics of Periodic Structure Beams Based on Phononic Crystal Vibration Mechanism and ANSYS Op	10.12677/mos.2023.122123
+472073	Effect of matching layer for non-reciprocal lamb wave device using hetero-phononic structure	10.1299/jsmecmd.2018.31.161
+472097	Topology and Duality of Sound and Elastic Waves	10.1007/978-3-319-62380-1_3
+472120	Study on Band-Gap Characteristics of 2D Hierarchical Phononic Crystal	10.1007/978-981-16-5912-6_72
+472285	Band Gaps of 2D Phononic Crystal with Graded Interphase	10.4028/www.scientific.net/amm.121-126.2567
+472361	Transferable Analytical Model of Phononic Bandgap in Cross-Hole Phononic Crystals	10.1109/ultsym.2018.8579923
+472432	A wrinkly phononic crystal slab	10.1117/12.2086340
+472436	Two-dimensional phononic crystal thin-plate embedded structure for vibration and noise reduction	10.1117/12.3030586
+472471	Study on Vibration Isolation Performance of Intelligent Periodic Structure for Urban Viaduct	10.1109/spawda48812.2019.9019278
+472497	Elastic wave band gaps of a one dimensional rod phononic crystal with two inside-period structures	10.1109/mace.2011.5988124
+472619	Radiation-pressure-induced non-Hermitian skin effect in elastic membranes
+472630	Using Optimization Algorithms to Design Phononic Barriers Protecting Monuments or Building Facades	10.36868/ijcs.2024.02.09
+472632	Comparative study on 1D phononic crystal vibration transmission	10.1109/icaset.2018.8376881
+472642	Electromagnetically Modulated Sonic Structures	10.12794/metadc799496
+472659	Multiband Large-Area Topological Elastic Waveguides	10.1109/icsmd67131.2025.11365352
+472678	Experimental demonstration of tunable spectral flow of elastic localized modes	10.1063/5.0293535
+472689	Design techniques for superposition of acoustic bandgaps using fractal geometries
+472709	A novel modal calculation method of 1-D phononic crystal band gap	10.1108/mmms-11-2014-0057
+472858	The multi-bandgap of local effect phononic crystal	10.1063/5.0131763
+472863	Design on Multiple L-Shaped Antisymmetric Low-Frequency and Wide Babd Gap Vibration Damping Structure	10.1109/spawda56268.2022.10045891
+472896	Shock attenuation in lattices using phononics	10.7282/t3-zhra-tx78
+472908	Subwavelength topological edge states in a mechanical analogy of nanoparticle chain	10.1088/1367-2630/adbccc
+472934	Bandgap and Vibration Reduction of Laminated Galfenol Phononic Crystal With Shunt Circuit	10.1109/tmag.2020.3014603
+473045	Topological Edge States in an Elastic Lieb Lattice	10.3397/in_2025_1076818
+473121	Magic phononic structures	10.1121/10.0007936
+473135	Realization of Rainbow Chiral Landau Levels for Multiplexed Ultrasonic Energy Trappings	10.1002/adfm.76042
+473216	Design of phononic crystal plate with folded helical beam for vibration isolation in MEMS resonators	10.62756/jmsi.1674-8042.2025031
+473321	The Thermal Modulation of the Bending Wave Bandgap and Waveguide of Phononic Crystal Plates	10.3390/cryst15040356
+473328	A novel plate-type phononic crystal for efficient vibration and noise attenuation performance	10.2139/ssrn.5363966
+473334	Optimal design and performance testing of phononic crystal acoustic barriers	10.1109/itnet65199.2025.11162841
+473622	Hofstadter butterflies in phononic structures: commensurate spectra, wave localization and metal-insulator transitions	10.1093/qjmam/hbag002
+473688	Mechanically tunable bending-wave actuators via defective phononic crystals on elastic foundations	10.1063/5.0296411
+473694	On the non-dispersive and pseudo-homogeneous behavior of harmonically-graded phononic crystals at high frequency regimes	10.1088/1361-6463/ae6d0b
+473912	Comprehensive sensitivity analysis of bandgap characteristics in 2D three-component locally resonant phononic crystals b	10.1088/1402-4896/ae2d01
+514169	Gap Solitons in Anharmonic Diatomic lattice	10.21275/v5i6.nov164397
+514571	Controlling Hydrodynamic Generator Emission Intensity at the Edge Tone Frequency	10.1016/j.proeng.2016.07.690
+515040	Topologically protected dual-wave rainbow trapping and robust acousto-optic interaction in valley phoxonic crystals	10.1088/1674-1056/ae3554
+517338	The lattice wave solution and its dispersion relation of two coupled Frenkel-Kontorova chains	10.7498/aps.71.20212362
+519393	Opening and closing a bandgap via alternating softening and hardening nonlinearities	10.1103/qf3q-11hl
+531553	Transverse wave control of a long tape tether based on periodic locally resonant beams	10.1007/s10409-025-25517-x
+534430	Tunable bound states in the continuum in piezoelectric composite beam	10.1016/j.tws.2026.114940
+537342	LAMB Wave Propagation In One-Dimensional Periodic Cement-Based Piezoelectric Structure	10.1109/spawda51471.2021.9445554
+537369	The Characteristics of Lamb Wave in Cement-Based Piezoelectric Composite Periodic Plate with Holes	10.1109/spawda56268.2022.10046028
+537473	Study On Band Gaps Of The Periodic Cement-Based Piezoelectric Structure With Holes	10.1109/spawda51471.2021.9445439
+537646	Low frequency broadband study of Helmholtz resonant cavity with symmetrical structure	10.1088/1402-4896/adbe13
+538706	Numerical simulation of band gap characteristics for periodically arranged curvilinear fiber laminated plates	10.1016/j.mechmat.2025.105265
+538724	Torque Hyperuniformity in Frictional Granular Matter - Theory and Experiments	10.1016/j.jmps.2026.106621
+538742	Band Gap Optimization of Topological Waveguides	10.2514/6.2020-0144
+540111	Interaction integral approach for the Evaluation of Crack-front Singularities in a Solid Cantilever Beam under Magneto-E	10.1177/1045389x221128578
+540762	Design and simulation of a novel ancient Chinese bow-type piezoelectric actuator	10.1088/1757-899x/531/1/012078
+540869	Modal effective electromechanical coupling coefficient of shear-mode piezoceramic sandwich cantilevers with segmented mu	10.1177/1077546320972908
+544544	Acoustic transparency by switching of phononic band gaps	10.1121/1.2932722
+557756	Design of Phononic Surface Wave Devices Using Topology Optimization	10.2514/6.2006-6932
+557924	Nonlinear vibration analysis of drive systems using torsional elastic waves
+557937	Elastic wave band gaps of 1D and 2D phononic crystals: theory and experiment
+557988	OPTIMAL DESIGN OF PHONONIC CRYSTAL BEAMS FOR ATTENUATING VIBRATION PROPAGATION
+558075	Influence of scatterers′ tropism on the band gaps of two-dimension phononic crystal
+558453	A Study of Band Gap for Two Dimensional Phononic Crystal with Square Lattices Based on Plane Wave Algorithm
+558465	Out-of-plane propagation and defect guiding of elastic waves in two-dimensional phononic band-gap materials.
+559268	Study on Vibration Band Gap Characteristics of Phononic Crystal Consisted of Ti and Rubber	10.4028/www.scientific.net/amr.79-82.3
+559416	Basic Studies of Electrically Controlled Elasticity of Lead Zirconate Titanate (PZT) Ceramic and its Application to Inte	10.1109/isaf.2007.4393343
+559633	Evidence of the existence of phononic band gaps: A practical example of a tunable sound insulation by a periodic device 	10.1121/1.4779123
+562439	Phonons in a two-dimensional auxetic lattice
+564424	Numerical Demonstration of Topologically Protected Elastic Waveguide in Hierarchical Hexagonal Lattices
+565675	Characterize localization length of disordered lattices via critical coupling effect
+566288	Homotopy continuation of viscoelastic waveguide dispersion curves: from intra-manifold tracking to inter-manifold transp
+566465	Tunable magneto-elastic phononic crystal
+566752	3D elastic phononic crystal structure with ultra-wide bandgap
+566881	Elastic waves in phononic granular membranes
+566910	Phononic structures based on magnetic spheres
+567062	Highly efficient elastic wave transport using topological phononic crystal
+567213	TUNABLE MANIPULATION OF ELASTIC WAVES IN PHO- NONIC STRUCTURES BY FLUID FILLINGS
+567319	Design of valley phononic crystals with complete phononic bandgaps of elastic waves
+567337	Wide surface acoustic wave bandgaps for conical pillars on a piezoelectric substrate
+567419	1D hybrid phononic Bragg-stacks : propagation of hypersound in soft periodic structures
+567707	Subwavelength and directional topological waveguides in thin plates using Pseudo spin Hall Effect
+567712	Structural design of elastic waveguide based on a topological phononic crystal with C 3v symmetry
+567936	Vibration Isolation by Phononic Crystal with Symmetrical and Folding Beam Structure
+567956	Evolution of Bragg and low frequency gaps in a phononic plate formed by pillars deposited on a drilled plate
+568210	[Invited] Propagation of Elastic Waves in Randomly Distributed Pillars on Metamaterial Phononic Plate
+568265	Band Gaps and Interface States Jointly Induced Rainbow Trapping of Flexural Wave in Periodic Non-Uniform Beams with Sine	10.2139/ssrn.5033298
+568418	Electrical Bragg Band Gaps in Piezoelectric Media: Tunability, Non-Reciprocity and Application to Surface Acoustic Wave 
+568499	Experimental demonstration of nonreciprocal propagation in a piezoelectric phononic crystal with spatio-temporal modulat
+568571	A thin plate electrostrictive finite element Numerical results and experimental validations
+569874	202 Improvement of Modal Electromechanical Coupling Coefficients of Piezoelectric Elements Attached to Flexible Structur	10.1299/jsmesed.2009.8.84
+569951	Active vibration control of a thin plate using piezoelectric sensors and actuators	10.1121/1.2029400
+570169	WAVE-DIODE EFFECT EXPLOITING DISCRETELY MODULATED PHONONIC WAVEGUIDES
+570433	Electromechanical coupling optimization for a sandwich beam activation using piezoceramics	10.3397/in_2024_3578
+570556	Frequency spectra and stop-band optimisation of generalised canonical quasicrystalline phononic waveguides
+570979	Compound elastic concentrator for achromatic superfocusing and amplified energy harvesting over an ultra-broadband spect	10.1016/j.ymssp.2026.114525
+578252	Design of a chiral elastic structure supporting interfacial waveforms	10.1109/metamaterials.2018.8534138
+579545	Design of a smart periodic beam with coupling between local resonances and bragg band-gaps
+585653	[Invited] Tunability of electrically controlled piezoelectric phononic crystals
+586574	MECHANICAL ENGINEERING FILTER BASED ON PHONONIC BAND GAP
+587076	Wave and finite element analysis of quasi-periodic 2D phononic super-cell crystals
+587376	Bandgap analysis of periodic composite microplates using curvature-based flexoelectricity: a finite element approach	10.1007/s10338-022-00359-8
+587778	On the wave propagation in hydroelastic phononic crystals
+587809	Quasistatic stopband and other unusual features of the spectrum of one-dimensional piezoelectric phononic crystal contro	10.1016/j.crme.2015.07.005
+588182	Study of ultrasonic waves propagation in 1D piezoelectric tunable phononic crystals
+588276	A Plate Electrostrictive Finite Element - Part I: Modeling and Variational Formulations	10.1177/104538901400438046
+588746	Guides d'onde phononiques topologiques	10.70675/42328fa8z834dz4648zba4fze6aee58fa0f4
+590823	Transfer coefficients for evaporation of a system with a Lennard-Jones long-range spline potential	10.1103/physreve.75.061604
+590908	Piezoceramic shunted damping concept: testing, modelling and correlation	10.1051/meca/2009073
+591924	Beyond the classical nucleation theory	10.1051/978-2-7598-1997-3.c009
+592202	Optimization of a smart beam for monitoring a connected inaccessible mechanical system: Application to bone-implant coup	10.1016/j.ymssp.2023.110188
+592231	Optimized placement of piezoelectric patches from a purely mechanical model
+592251	An Original DEM Bearing Model with Electromechanical Coupling	10.1142/s0219876218400066
+592338	Experimental identification of smart material coupling effects in composite structures	10.1088/0964-1726/22/7/075007
+592393	Harnessing Piezoelectric Shear Actuators for Vibration Control in Sandwich Beams
+595779	A Piezoelectric Rotating Actuator using Bending Vibrations of a Thin Plate
+596037	Parametric Optimization of a Piezoelectric Actuator Bonded to an Isotropic Thin Plate
+596490	Shape Memory mal Hysteresis Effect Related to Thin Plate Martensite in Ausaged Fe-Ni-Co-Ti Alloy with Large Ther-Tadashi
+597361	Vibration suppression of circular thin plates with piezoactuators using a wave-absorbing controller	10.1109/icmech.2011.5971203
+597366	320 Development of an Active Sound Absorbing Device Unit of the Transmission Noise through a Thin Plate Using a Plate Sp	10.1299/jsmedmc.2004._320-1_
+597379	Active Control of Sound Transmission through Thin Plate : Minimization of Radiating Sound Power	10.1299/jsmemecjo.2000.2.0_539
+597742	Optimal shape control of thin plate using laminated piezoelectric actuators with genetic algorithm	10.1109/spawda.2008.4775842
+597781	Optimal Placement and Shape Morphing Of Thin Plates Using Dynamic Inversion Design	10.1016/j.ifacol.2018.05.013
+598241	Electromechanical coupling effects of piezoelectric laminated devices
+598267	Investigation for Electromechanical Coupling Unstability of Rolling Mill
+598604	Effect of piezoelectric patches segmentation and adhesive layer properties on the electromechanical coupling of smart st	10.26678/abcm.diname2019.din2019-0105
+598806	FEA Dual Model and Experimental Characterization to Investigate the Effect of an FCC Microstructure on the Macroscale an	10.3390/materproc2022008089
+598990	SELF-CONSISTENT SOLUTIONS FOR ELECTROMAGNETIC COUPLING COEFFICIENTS OF FIBROUS PIEZOCOMPOSITE	10.1615/compmechcomputapplintj.v5.i1.50
+599043	Photodeformation Based Optomechanical Shell Actuators Applied to Vibration Control of Continua: A Sensitivity Study	10.1115/imece1998-0398
+599053	Problems in the Manufacture of Hydrogen Fuel Cells Bipolar Plates	10.1109/mees61502.2023.10402487
+599117	Response analysis and control of composite thin plate with piezoelectric actuators by Finite Element Method	10.15632/jtam-pl/194881
+599212	Fracture Damage Evolution of Piezoelectric Solids by Phase-Field Modeling	10.1109/spawda63926.2024.10878828
+599378	Robotic Polishing of the Thin Plate Eyeglasses frame Under Effective Path Planning and Stable Force	10.1109/rcar49640.2020.9303322
+599426	Study on Stiffness and Positioning Accuracy of Active Fixing Cylinders for Thin Plate Machining	10.7735/ksmte.2025.34.1.17
+599450	On the deduction of the nonlinear behavior of piezoelectric actuators from vibrational response of piezoelectric-beams	10.1117/12.2581739
+599606	A Microstructural Model for Micro-Cracking in Piezoceramics	10.4028/www.scientific.net/kem.774.479
+599757	Dynamic Modeling and Structural Optimization of a Partially Laminated Piezoelectric-Metal-Piezoelectric Actuator	10.3390/nano16090517
+599760	Crack Propagation of Ground Insulation in Electric Vehicle Drive Motor End-Winding Based on Electromechanical Coupling P	10.3390/wevj17010036
+599825	Gradient Bending Model of Inhomogeneous Piezoelectric Beam	10.18522/1026-2237-2022-4-1-10-20
+599916	Multi-Objective Optimization for Piezoelectric-Based Approaches With Applications Toward Bladed Disks	10.1115/gt2019-91861
+599948	Analysis of electromechanical coupling responses of piezoelectric nanobeams under multi-physical field coupling	10.1063/5.0292053
+600005	Modelling of a Piezoelectric Actuator under Large Deformation for Smart Structure Applications	10.1109/icma65362.2025.11120782
+600081	Temperature Prediction of Tobacco Leaf Thin Plate in Flue-Curing Machine Based on PSO-BP Neural Network	10.1109/sdpc62810.2024.10707740
+600107	Fault Diagnosis of Static Eccentricity in Marine Diesel Generators Using 2D Short-Time Fourier Transform of Three-Phase 	10.3390/s25247604
+600143	Mesh-Distortion Immune Trefftz Element for Flexoelectric Kirchhoff Plates Within Consistent Couple Stress Theory	10.1002/nme.70179
+600210	A Multi-Field Coupled Multiphase Hybrid Finite Element Method for the Piezoelectric Fiber-Reinforced Composite	10.1002/nme.70264
+603494	Construction and multivariate influence pattern analysis of Mass Energy Coupling Coefficient (MEC) for steel rolling reh	10.1016/j.tsep.2026.104667
+606782	Complex Dispersion Analysis of Topologically Protected Flexural Wave Transport in Periodic Viscoelastic Plates	10.2139/ssrn.4231269
+607098	Mechanical Gate in a Nonlinear Gyroscopic Lattice	10.1109/metamaterials54993.2022.9920707
+610919	Topological Pumping In Spatially Modulated Elastic Media: Theory
+613191	Tunable topological edge states of Rayleigh waves in composite piezoelectric half-space	10.1016/j.compstruct.2025.120027

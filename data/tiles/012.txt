@@ -1,0 +1,1463 @@
+2883	A Printed Leaky-Wave Antenna Based on a Sinusoidally-Modulated Reactance Surface	10.1109/tap.2011.2143668
+3721	A leaky-wave analysis of the high-gain printed antenna configuration	10.1109/8.7194
+4449	Gain enhancement methods for printed circuit antennas through multiple superstrates	10.1109/tap.1987.1144186
+4588	Spiral Leaky-Wave Antennas Based on Modulated Surface Impedance	10.1109/tap.2011.2165691
+5786	Fundamental Properties and Optimization of Broadside Radiation From Uniform Leaky-Wave Antennas	10.1109/tap.2006.874350
+6996	Flat lens antenna concept using aperture coupledmicrostrip patches	10.1049/el:19961451
+9235	All-metamaterial-based subwavelength cavities (λ/60) for ultrathin directive antennas	10.1063/1.2172740
+10078	Frequency-Reconfigurable Antenna Using Metasurface	10.1109/tap.2013.2288112
+10157	Wideband Linear-to-Circular Polarization Converters Based on Miniaturized-Element Frequency Selective Surfaces	10.1109/tap.2015.2504999
+10710	325 GHz Single Layer Sub-Millimeter Wave FSS Based Split Slot Ring Linear to Circular Polarization Convertor	10.1109/tap.2010.2048874
+10897	Forward and backward leaky wave radiation with large effective aperture from an electronically tunable textured surface	10.1109/tap.2004.840516
+12146	General formulas for 2-D leaky-wave antennas	10.1109/tap.2005.856315
+12467	Analysis and Design of Transmitarray Antennas	10.1007/978-3-031-01541-0
+15621	The Fundamental Physics of Directive Beaming at Microwave and Optical Frequencies and the Role of Leaky Waves	10.1109/jproc.2010.2103530
+19163	Liquid Crystal polymer (LCP): a new organic material for the development of multilayer dual-frequency/dual-polarization 	10.1109/lawp.2004.841626
+19331	A novel flat lens horn antenna designed based on zero refraction principle of metamaterials	10.1007/s00339-006-3820-9
+20182	Study on on-Chip Antenna Design Based on Metamaterial-Inspired and Substrate-Integrated Waveguide Properties for Millime	10.1007/s10762-020-00753-8
+20343	Liquid crystal tunable microstrip patch antenna	10.1049/el:20081995
+20640	Liquid-Crystal High-Frequency Microwave Technology: Materials and Characterization	10.1002/admt.201800447
+20868	Novel Polarization-Reconfigurable Converter Based on Multilayer Frequency-Selective Surfaces	10.1109/jproc.2015.2437611
+21786	Low Profile, Broadside Radiating, Electrically Small Huygens Source Antennas	10.1109/access.2015.2505726
+22705	High-isolation antenna array using SIW and realized with a graphene layer for sub-terahertz wireless applications	10.1038/s41598-021-87712-y
+22899	Microwave Liquid Crystal Technology	10.3390/cryst8090355
+23831	Low-Cost Phased-Array Antenna Using Compact Tunable Phase Shifters Based on Ferroelectric Ceramics	10.1109/tmtt.2010.2103092
+26411	Wide angle impedance matching metamaterials for waveguide-fed phased-array antennas	10.1049/iet-map.2009.0543
+27198	High isolation metamaterial-based dual-band MIMO antenna for 5G millimeter-wave applications	10.1016/j.aeue.2022.154470
+27635	Low-DC Voltage-Controlled Steering-Antenna Radome Utilizing Tunable Active Metamaterial	10.1109/tmtt.2011.2171981
+27771	Study on High Gain Circular Waveguide Array Antenna with Metamaterial Structure	10.2528/pier05121101
+28503	Beam Tilting Antenna Using Integrated Metamaterial Loading	10.1109/tap.2014.2308516
+28597	High-Gain Metasurface in Polyimide On-Chip Antenna Based on CRLH-TL for Sub-Terahertz Integrated Circuits	10.1038/s41598-020-61099-8
+28962	Metamaterials and Their Application in the Performance Enhancement of Reconfigurable Antennas: A Review	10.3390/mi14020349
+29244	A steerable leaky-wave antenna using a tunable impedance ground plane	10.1109/lawp.2002.807788
+30329	A Dual Circularly Polarized Horn Antenna in Ku-Band Based on Chiral Metamaterial	10.1109/tap.2014.2301841
+30467	Beam-Squinting Reduction of Leaky-Wave Antennas Using Huygens Metasurfaces	10.1109/tap.2015.2389240
+31678	Tunable liquid crystal phase shifter for microwave frequencies	10.1049/el.2009.1168
+31696	Progress of liquid crystal polyester (LCP) for 5G application	10.1016/j.aiepr.2020.10.005
+33795	A 3-D-Printed Wideband Circularly Polarized Parallel-Plate Luneburg Lens Antenna	10.1109/tap.2019.2955222
+34797	RCS Reduction on Patterned Graphene-Based Transparent Flexible Metasurface Absorber	10.1109/tap.2022.3232744
+35006	Liquid Crystal-Based Enclosed Coplanar Waveguide Phase Shifter for 54-66 GHz Applications	10.3390/cryst9120650
+38956	Scan Blindness Free Phased Array Design Using PBG Materials	10.1109/tap.2004.832516
+39209	Review of Soft and Hard Horn Antennas, Including Metamaterial-Based Hybrid-Mode Horns	10.1109/map.2010.5525564
+41209	Pseudo-Traveling-Wave Resonator With Magnetically Tunable Phase Gradient of Fields and Its Applications to Beam-Steering	10.1109/tmtt.2012.2207737
+41736	Dual-band transmission polarization converter based on planar-dipole pair frequency selective surface	10.1038/s41598-018-22092-4
+42311	A New Low Cost Leaky Wave Coplanar Waveguide Continuous Transverse Stub Antenna Array Using Metamaterial-Based Phase Shi	10.1109/tap.2013.2257649
+43641	Electrically Controllable Composite Right/Left-Handed Leaky-Wave Antenna Using Liquid Crystals in PCB Technology	10.1109/tcpmt.2017.2680469
+43967	Improving microwave antenna gain and bandwidth with phase compensation metasurface	10.1063/1.4923195
+45380	A Novel Reflective Surface With Polarization Rotation Characteristic	10.1109/lawp.2013.2276004
+45416	A Multifunctional Frequency-Selective Polarization Converter for Broadband Backward-Scattering Reduction	10.1109/tap.2020.3030966
+46244	Fabry-Perot Resonator Antenna	10.1007/s10762-009-9605-4
+46578	Near-Zero-Index Metamaterial Lens Combined With AMC Metasurface for High-Directivity Low-Profile Antennas	10.1109/tap.2014.2302845
+47094	Antennas and Propagation for Wireless Communication Systems 3e	10.1002/9781119332206
+47245	Tunable inverted-microstrip phase shifter device using nematic liquid crystals	10.1109/mwsym.2002.1011632
+48164	Nonlinear Power-Dependent Impedance Surface	10.1109/tap.2015.2399513
+48509	Machine learning assisted metamaterial-based reconfigurable antenna for low-cost portable electronic devices	10.1038/s41598-022-16678-2
+48562	A metamaterial-inspired, electrically small rectenna for high-efficiency, low power harvesting and scavenging at the glo	10.1063/1.3637045
+48575	A Low-Profile High-Gain Substrate-Integrated Waveguide Slot Antenna Enabled by an Ultrathin Anisotropic Zero-Index Metam	10.1109/tap.2013.2294354
+48585	Electrically Small, Single-Substrate Huygens Dipole Rectenna for Ultracompact Wireless Power Transfer Applications	10.1109/tap.2020.3004987
+48818	Pattern Reconfigurable Metasurface Antenna for Electromagnetic Torso Imaging	10.1109/tap.2019.2916576
+48912	A METAMATERIAL-BASED E-PLANE HORN ANTENNA	10.2528/pier09050606
+48914	Directive metamaterial-based subwavelength resonant cavity antennas - Applications for beam steering	10.1016/j.crhy.2009.01.004
+49238	All-Metal 3-D Frequency-Selective Surface With Versatile Dual-Band Polarization Conversion	10.1109/tap.2020.2975270
+49629	Multi-Target Concurrent Vital Sign and Location Detection Using Metamaterial-Integrated Self-Injection-Locked Quadrature	10.1109/tmtt.2019.2931834
+49867	Antenna on Chip (AoC) Design Using Metasurface and SIW Technologies for THz Wireless Applications	10.3390/electronics10091120
+49913	Polarization-Insensitive Cross-Polarization Converter	10.1109/tap.2021.3060087
+50921	Rectifying Metasurface With High Efficiency at Low Power for 2.45 GHz Band	10.1109/lawp.2020.3027833
+51261	Modeling, Synthesis and Characterization of a Millimeter-Wave Multilayer Microstrip Liquid Crystal Phase Shifter	10.1143/jjap.36.4409
+51363	1D-Leaky Wave Antenna Employing Parallel-Plate Waveguide Loaded With PRS and HIS	10.1109/tap.2011.2163756
+51394	Planar Multilayer Structure for Broadband Broad-Angle RCS Reduction	10.1109/tap.2016.2535164
+51440	Design of Wideband Leaky-Wave Antenna Using Sinusoidally Modulated Impedance Surface Based on the Holography Theory	10.1109/lawp.2018.2866712
+53197	Design of a wide-gain-bandwidth metasurface antenna at terahertz frequency	10.1063/1.4984274
+53649	Packaging of MMICs in multilayer LCP substrates	10.1109/lmwc.2006.877130
+53651	Reconfigurable Nested Ring-Split Ring Transmitarray Unit Cell Employing the Element Rotation Method by Microfluidics	10.1109/tap.2014.2387424
+53671	Beam-Deflection Using Gradient Refractive-Index Media for 60-GHz End-Fire Antenna	10.1109/tap.2015.2438396
+54058	Discrete-dipole approximation model for control and optimization of a holographic metamaterial antenna.	10.1364/ao.53.005791
+54149	Material advancement in technological development for the 5G wireless communications	10.1515/ntrev-2020-0054
+54382	Broadband low-scattering metasurface using a combination of phase cancellation and absorption mechanisms.	10.1364/oe.27.023368
+54398	Design and fabrication of a 2D-isotropic flexible ultra-thin metasurface for ambient electromagnetic energy harvesting	10.1063/1.5083876
+55333	A $K_{u}$ -Band Dual Polarization Hybrid-Mode Horn Antenna Enabled by Printed-Circuit-Board Metasurfaces	10.1109/tap.2012.2227448
+55786	Electronically reconfigurable metamaterial for compact directive cavity antennas	10.1049/el:20071181
+56223	Tunable Liquid Crystal Filter in Nonradiative Dielectric Waveguide Technology at 60 GHz	10.1109/lmwc.2018.2884152
+57029	24 GHz substrate integrated waveguide (SIW) rectenna for energy harvesting and wireless power transmission	10.1109/mwsym.2013.6697772
+57447	Passive Phase Shifter for W-Band Applications using Liquid Crystals	10.1109/eumc.2006.281317
+57948	Multiband, frequency reconfigurable, and metamaterial antennas design techniques: Present and future research directions	10.1002/itl2.19
+58796	Tunable composite right/left-handed leaky wave antenna based on a rectangular waveguide using liquid crystals	10.1109/mwsym.2010.5518096
+58892	Millimeter-wave radar phenomenology of power lines and a polarimetric detection algorithm	10.1109/8.817656
+59430	Efficient complementary metamaterial element for waveguide-fed metasurface antennas.	10.1364/oe.24.028686
+59738	Application of metasurfaces in the design of performance-enhanced low-profile antennas	10.1051/epjam/2018008
+59760	Analysis, Design, and Implementation of a New Extremely Ultrathin 2-D-Isotropic Flexible Energy Harvester Using Symmetri	10.1109/tmtt.2020.2982386
+60804	Improvement of Gain and Elevation Tilt Angle Using Metamaterial Loading for Millimeter-Wave Applications	10.1109/lawp.2015.2449235
+61707	A Near-Zero Refractive Index Meta-Surface Structure for Antenna Performance Improvement	10.3390/ma6115058
+62845	Gigabit per Second Data Transfer in High-Gain Metamaterial Structures at 60 GHz	10.1109/tap.2009.2029277
+63194	Transmitarray Antennas	10.1007/978-3-319-62773-1_6
+63750	Investigation of Circularly Polarized Patch Antenna With Chiral Metamaterial	10.1109/lawp.2013.2286191
+64773	Liquid Crystal Leaky-Wave Antennas With Dispersion Sensitivity Enhancement	10.1109/tcpmt.2017.2683529
+64807	Beam-Splitting Condition in a Broadside Symmetric Leaky-Wave Antenna of Finite Length	10.1109/lawp.2008.2002906
+64903	High figure-of-merit compact phase shifters based on liquid crystal material for 1-10 GHz applications	10.7567/jjap.56.011701
+65791	Microfluidically Polarization-Switchable Metasurfaced Antenna	10.1109/lawp.2018.2872108
+66360	Fully integrated automotive radar sensor with versatile resolution	10.1109/22.971650
+67151	Electrically Small Huygens Antenna-Based Fully-Integrated Wireless Power Transfer and Communication System	10.1109/access.2019.2903545
+67658	Electrical characterisation of liquid crystals at millimetre wavelengths using frequency selective surfaces	10.1049/el.2012.1061
+67660	Linear-to-Circular Polarization Transmission Converter Exploiting Meandered Metallic Slots	10.1109/lawp.2022.3188063
+68113	Circuit Modeling of 3-D Cells to Design Versatile Full-Metal Polarizers	10.1109/tmtt.2019.2898828
+68248	Liquid-Crystal-Embedded Aperture-Coupled Microstrip Antenna for 5G Applications	10.1109/lawp.2020.3014715
+68336	An Algorithm for Power Line Detection and Warning Based on a Millimeter-Wave Radar Video	10.1109/tip.2011.2155079
+69771	On the design of a 3D LTE antenna for automotive applications based on MID technology
+69797	Liquid-crystal varactors with fast switching times for microwave applications	10.1049/el:20080161
+71144	Wideband Beam-Steerable Flat Reflectors via Transformation Optics	10.1109/lawp.2011.2176461
+71715	Design of rotational dielectric dome with linear array feed for wide-angle multibeam antenna applications	10.1002/ecjb.20254
+71854	Extending the scanning angle of a phased array antenna by using a null-space medium	10.1038/srep06832
+72959	Multibeam Bidirectional Wideband/Wide-Scanning-Angle Holographic Leaky-Wave Antenna	10.1109/lawp.2019.2920953
+74452	Design of Low-Profile Metamaterial-Loaded Substrate Integrated Waveguide Horn Antenna and Its Array Applications	10.1109/tap.2017.2700231
+74916	A Compact Wideband High-Gain Metasurface-Lens-Corrected Conical Horn Antenna	10.1109/lawp.2019.2894037
+74936	Absorptive Coding Metasurface With Ultrawideband Backscattering Reduction	10.1109/lawp.2020.2995206
+74938	Wideband Leaky-Wave Antennas Loaded With Gradient Metasurface for Fixed-Beam Radiations With Customized Tilting Angles	10.1109/tap.2019.2940542
+75135	Subwavelength metamaterial-based resonant cavities fed by multiple sources for high directivity	10.1002/mop.24485
+75627	TM surface-wave power combining by a planar active-lens amplifier	10.1109/22.681200
+76365	A Review of Reconfigurable Leaky-Wave Antennas	10.1109/access.2021.3093775
+78988	Antenna and Array Technologies for Future Wireless Ecosystems	10.1002/9781119813910
+79393	Enhanced directivity of ultra-thin metamaterial-based cavity antenna fed by multisource	10.1049/el.2009.0641
+79394	Design and simulation of metamaterial-based hybrid-mode horn antennas	10.1049/el:20082639
+80138	Design of liquid crystal based coplanar waveguide tunable phase shifter with no floating electrodes for 60-90 GHz applic	10.1109/eumc.2016.7824526
+80172	Reconfigurable Millimeter-Wave Components Based on Liquid Crystal Technology for Smart Applications	10.3390/cryst10050346
+81363	Bandwidth of Gain in Metasurface Antennas	10.1109/tap.2017.2694769
+81524	Terahertz MIMO antenna array for future generation of wireless applications	10.1515/freq-2023-0203
+83727	Frequency-Reconfigurable Slot Antenna Enabled by Thin Anisotropic Double Layer Metasurfaces	10.1109/tap.2016.2526081
+83736	A UWB Antipodal Vivaldi Antenna with High Gain using Metasurface and Notches	10.1016/j.aeue.2022.154473
+84431	High gain and broadband circularly polarized antenna using metasurface and CPW fed L-shaped aperture	10.1016/j.aeue.2022.154109
+84650	Liquid Crystal Polymer (LCP): The ultimate solution for low-cost RF flexible electronics and antennas	10.1109/aps.2007.4395848
+84658	Analog-type millimeter-wave phase shifters based on MEMS tunable high-impedance surface and dielectric rod waveguide	10.1017/s1759078711000821
+84672	Frequency-selective microwave polarization rotator using substrate-integrated waveguide cavities	10.1088/1674-1056/23/3/034101
+84681	Spatial power amplifier using a passive and active TEM waveguide concept	10.1109/tmtt.2003.808698
+84900	Broadband 3D-Printed Polarizer Based on Metallic Transverse Electro-Magnetic Unit-Cells	10.1109/tap.2022.3145435
+84904	W-band characterization of finite ground coplanar transmission lines on liquid crystal polymer (LCP) substrates	10.1109/ectc.2003.1216522
+84922	Broadband and Tunable RCS Reduction using High-order Reflections and Salisbury-type Absorption Mechanisms	10.1038/s41598-019-45501-8
+85582	Inhomogeneous Metasurfaces With Engineered Dispersion for Broadband Hybrid-Mode Horn Antennas	10.1109/tap.2013.2272673
+85713	Recent developments of metamaterials/metasurfaces for RCS reduction	10.1051/epjam/2019008
+86538	Extraordinary Directive Emission and Scanning from an Array of Radiation Sources with Hyperuniform Disorder	10.1103/physrevapplied.15.014062
+86641	RF MEMS High-Impedance Tuneable Metamaterials for Millimeter-Wave Beam Steering	10.1109/memsys.2009.4805528
+87314	Fast and Accurate MoM Analysis of Periodic Arrays of Multilayered Stacked Rectangular Patches With Application to the De	10.1109/tap.2015.2416753
+87325	A circularly polarized slot antenna for high gain applications	10.1016/j.aeue.2014.05.018
+87526	Thin microwave phase-shifting surface lens antenna made of square elements	10.1049/el.2010.3442
+88125	In Situ Optimization of Metamaterial-Inspired Loop Antennas	10.1109/lawp.2010.2043409
+88297	A High-Directive Patch Antenna Based on All-Dielectric Near-Zero-Index Metamaterial Superstrates	10.1163/156939310791958680
+88963	A REVIEW OF METASURFACE-ASSISTED RCS REDUCTION TECHNIQUES	10.2528/pierb21081401
+89250	Electronic beam steering of an active metamaterial-based directive subwavelength cavity	10.1049/ic.2007.1380
+89976	60 GHz Optimised Nickel-free Gold-plated Enclosed Coplanar Waveguide Liquid Crystal Phase Shifter	10.1109/imws-amp49156.2020.9199680
+90041	Analysis of conical quasi-TEM horn with a hard corrugated section	10.1109/tap.2003.817564
+90191	Fast and Miniaturized Phase Shifter With Excellent Figure of Merit Based on Liquid Crystal and Nanowire-Filled Membrane 	10.1109/jmw.2021.3131648
+90994	Ultrawideband Antipodal Tapered Slot Antenna With Gradient Refractive Index Metamaterial Lens	10.1109/lawp.2019.2950676
+90996	Zero Index Metamaterial for Designing High-Gain Patch Antenna	10.1155/2013/215681
+91090	A Comprehensive Review of Metamaterials/Metasurface-Based MIMO Antenna Array for 5G Millimeter-Wave Applications	10.1007/s10948-022-06408-0
+92510	Design of an isolation improved MIMO antenna using metasurface based absorber for wireless applications	10.1016/j.ijleo.2022.168963
+92620	A Meander-Line Circular Polarizer Optimized for Oblique Incidence	10.1109/tap.2015.2487517
+92817	Arbitrary Beam Shaping Using 1-D Impedance Surfaces Supporting Leaky Waves	10.1109/tap.2015.2414436
+92985	Constructing the phase converters consisting of arbitrary number of translucent surfaces	10.1109/8.366360
+93106	Differential Probe Fed Liquid Crystal-Based Frequency Tunable Circular Ring Patch Antenna	10.1109/access.2017.2786870
+93893	Demonstration of an Octave-Bandwidth Negligible-Loss Metamaterial Horn Antenna for Satellite Applications	10.1109/tap.2012.2227660
+93975	Frequency Scanning Conformal Sensor Based on SIW Metamaterial Antenna	10.1109/jsen.2021.3075556
+93985	Short-Length and High-Aperture-Efficiency Horn Antenna Using Low-Loss Bulk Anisotropic Metamaterial	10.1109/lawp.2015.2416005
+94659	Axially Modulated Cylindrical Metasurface Leaky-Wave Antennas	10.1109/lawp.2017.2777819
+95019	Low Refractive Metamaterials for Gain Enhancement of Horn Antenna	10.1007/s10762-008-9449-3
+95847	Ultra-thin tunable microwave absorber using liquid crystals	10.1049/el:20082191
+96765	Two-dimensional full-hemisphere frequency scanning array based on metamaterial leaky wave antennas and feed networks	10.1109/mwsym.2016.7540433
+97159	An Optically Transparent Hybrid Mechanism Metasurface for Wideband, Wide-Angle and Omnidirectional Scattering Suppressio	10.1109/tap.2022.3217883
+97716	A Horn Antenna Covered with a 3D-Printed Metasurface for Gain Enhancement	10.3390/electronics10020119
+97782	Optically Transparent Metasurface Radome for RCS Reduction and Gain Enhancement of Multifunctional Antennas	10.1109/tap.2022.3215247
+98778	High temperature dielectric stability of liquid crystal polymer at mm-wave frequencies	10.1109/lmwc.2005.855369
+98784	A Single-Layer Vialess Wideband Reflective Polarization Rotator Utilizing Perforated Holes	10.1109/lawp.2020.3022088
+98798	Analysis of Large-Scale Phased Antenna Array With Generalized Transition Matrix	10.1109/tap.2013.2279481
+99206	General Formulas for the Beam Properties of 1-D Bidirectional Leaky-Wave Antennas	10.1109/tap.2019.2906014
+101522	Analysis of microstrip antennas using neural networks	10.1109/20.582522
+101853	Compact tunable Ka-band phase shifter based on liquid crystals	10.1109/mwsym.2010.5517405
+101962	A Directive Resonator Antenna Using Degenerate Band Edge Crystals	10.1109/tap.2009.2013451
+102173	Liquid-Based Reconfigurable Antenna Technology: Recent Developments, Challenges and Future	10.3390/s21030827
+102275	Novel artificial reactive impedance surface for miniaturized wideband planar antenna design: concept and characterizatio	10.1109/aps.2003.1219261
+102388	High FoM liquid crystal based microstrip phase shifter for phased array antennas
+102397	Optimization of 1-D Unidirectional Leaky-Wave Antennas Based on Partially Reflecting Surfaces	10.1109/tap.2022.3177568
+103181	Application of Micro-Genetic Algorithm to the Design of Matched High Gain Patch Antenna with Zero-Refractive-Index Metam	10.1163/156939310791586025
+103421	Reconfigurable Radiation Pattern of Planar Antenna Using Metamaterial for 5G Applications	10.3390/ma13030582
+104214	Design, fabrication and testing of a modulated metasurface antenna at 300 GHz	10.23919/eucap.2017.7928611
+104240	Metasurface inspired wideband high isolation THz MIMO antenna for nano communication including 6G applications and liqui	10.1016/j.nancom.2022.100421
+104281	Efficient Leaky-Lens Antenna at 60 GHz Based on a Substrate-Integrated-Holey Metasurface	10.1109/tap.2020.2998865
+105408	Wideband diffusion metabsorber for perfect scattering field reduction	10.1364/prj.457810
+105458	Frequency tunable S-band resonator using nematic liquid crystal	10.1049/el.2012.1366
+105610	3D Printing Conformal K-band Lens Antenna for a Smart Parking Space Detection System	10.1109/tim.2020.2988137
+105699	Layer-by-layer stereolithography of three-dimensional antennas	10.1109/aps.2005.1551302
+106669	Multi-Target Continuous-Wave Vital Sign Radar using 24 GHz Metamaterial Leaky Wave Antennas	10.1109/imbioc.2019.8777736
+106779	Reconfigurable metamaterial structure for 5G beam tilting antenna applications	10.1080/17455030.2020.1720933
+106891	Epsilon near zero metasurface for ultrawideband antenna gain enhancement and radar cross section reduction	10.1016/j.aeue.2020.153167
+107795	Compact near zero index metasurface lens with high aperture efficiency for antenna radiation characteristic enhancement	10.1049/iet-map.2018.6142
+107806	Dynamically Reconfigurable High Impedance and Frequency Selective Metasurfaces Using Piezoelectric Actuators	10.1109/tap.2016.2617372
+107826	Scalable, Dual-Band Metasurface Array for Electromagnetic Energy Harvesting and Wireless Power Transfer	10.3390/mi13101712
+107860	Self-Sustained Rigid Fully Metallic Metasurfaces to Enhance Gain of Shortened Horn Antennas	10.1109/access.2022.3194850
+109051	Radiation from modulated surface wave structures - I	10.1109/irecon.1957.1150574
+109520	77 GHz FM-CW Radar for FODs detection
+109535	Space-qualified Additive Manufacturing and its Application to Active Antenna Harmonic Filters	10.1109/imfw49589.2021.9642306
+109540	Metallic 3D printed Ka-band pyramidal horn using binder jetting	10.1109/lamc.2016.7851297
+111634	End-Fire Surface Wave Antenna With Metasurface Coating	10.1109/access.2018.2827199
+111637	Broadband radar cross section reduction by an absorptive metasurface based on a magnetic absorbing material.	10.1364/oe.440785
+111657	High Performance On-Chip Array Antenna Based on Metasurface Feeding Structure for Terahertz Integrated Circuits	10.1109/irmmw-thz.2019.8874127
+113150	Highly efficient dipole antenna with planar meta-surface	10.1049/el:20071591
+113187	Wideband PCB-to-Connectors Impedance Adapters for Liquid Crystal-based Low-loss Phase Shifters	10.23919/eumc48046.2021.9337967
+113451	Size reduction of a liquid crystal-based, frequency adjustable patch antenna
+115673	High Gain and Enhanced Isolation MIMO antenna with FSS and Metasurface	10.1016/j.ijleo.2023.170982
+115677	Metasurface-Assisted Broadband Compact Dual-Polarized Dipole Antenna for RF Energy Harvesting	10.1109/lawp.2023.3269307
+116844	Compact phase shifter based on highly anisotropic liquid crystals for microwave frequency	10.1049/el.2013.3742
+116857	Investigation of the S-PIN Diodes for Silicon Monolithic Antennas With Reconfigurable Aperture	10.1109/tmtt.2010.2045523
+117144	Efficient Spectral Domain MoM for the Design of Circularly Polarized Reflectarray Antennas Made of Split Rings	10.1109/tap.2018.2888956
+117190	A broadband circularly polarized cavity-backed Archimedean spiral array antenna for C-band applications	10.1016/j.aeue.2017.08.052
+117444	Novel Design of a High-gain and Wideband Fabry-Pérot Cavity Antenna Using a Tapered AMC Substrate	10.1007/s10762-008-9451-9
+117469	Tunable electric-LC resonators using liquid crystal	10.1109/aps.2013.6710852
+117473	Tunable Ka-band waveguide resonators and a small band band-pass filter based on liquid crystals	10.1109/eumc.2014.6986439
+118490	Millimeter-Wave Antenna Using Two-Sectioned Metamaterial Medium	10.1109/lawp.2015.2486620
+118534	A broadband metamaterial superstrate based MIMO antenna array for sub-6 GHz wireless applications	10.1016/j.aeue.2023.155015
+119966	Miniaturized Polarization-Insensitive Rectifying Metasurface for Powering Internet of Things Devices	10.1109/lawp.2023.3254815
+121013	Microwave scattering-absorption properties of a lightweight all-dielectric coding metamaterial based on TiO2/CNTs	10.1364/ol.382112
+121238	A Surface Wave Holographic Antenna for Broadside Radiation Excited by a Traveling Wave Patch Array	10.1109/tap.2010.2090461
+121357	Low-loss tunable dielectrics for millimeter-wave phase shifter: from material modelling to device prototyping	10.1088/1757-899x/892/1/012057
+121688	A two-dimensional millimeter wave phase scanned lens utilizing analog electromagnetic crystal (EMXT) waveguide phase shi	10.1109/tap.2004.840549
+121790	Beamwidth Control of an Impulse Radiating Antenna Using a Liquid Metal Reflector	10.1109/lawp.2019.2894397
+122059	Temperature Characterization of Liquid Crystal Dielectric Image Line Phase Shifter for Millimeter-Wave Applications	10.3390/cryst11010063
+124759	Design of a Transmission-Type Polarization-Insensitive and Angularly Stable Polarization Rotator by Using Characteristic	10.1109/tap.2022.3227459
+125349	Bandwidth Enhancement of a Single-Feed Circularly Polarized Antenna Using a Metasurface
+125741	Electromagnetic coupling shielding in compact MIMO antenna using symmetric T-shaped metamaterial structure for 5G commun	10.1016/j.optlastec.2023.110046
+125977	Cavity-based linear polarizer immune to the polarization direction of an incident plane wave	10.1364/ol.41.000424
+127993	Random Forest Regression for Predicting Metamaterial Antenna Parameters	10.1109/iciee49813.2020.9276899
+128006	Dielectric Resonator Antenna Loaded with Reconfigurable Plasma Metamaterial Polarization Converter	10.1007/s11468-019-00996-9
+128034	Holey Metasurface Prism for the Reduction of the Dispersion of Gap Waveguide Leaky-Wave Antennas	10.1109/lawp.2019.2943812
+129229	Analysis of Wideband Multilayered Sinusoidally Modulated Metasurface	10.1109/lawp.2015.2514241
+129233	Curvature Modeling in Design of Circumferentially Modulated Cylindrical Metasurface LWA	10.1109/lawp.2016.2618763
+129254	Multifunctional Transparent Electromagnetic Surface Based on Solar Cell for Backscattering Reduction	10.1109/tap.2019.2911196
+129264	Dual-band high-gain microstrip antenna with a reflective focusing metasurface for linear and circular polarizations	10.1016/j.aeue.2022.154413
+130830	A Liquid-Crystal, Tunable, Ultra-Thin Fabry-Perot Resonator in Ka Band	10.1109/lawp.2009.2025150
+130995	Single layered swastika-shaped flexible linear-to-circular polarizer using textiles for S-band application	10.1002/mmce.21463
+131082	Leaky-Wave Antennas Based on Capacitively Tuned Modulated Reactance Surfaces	10.1109/lawp.2015.2469103
+131136	A Novel Interdigital Capacitances (IDCs) Based Linear-Cross Reflective Type Polarization Converter for X- and Ku-Band Ap	10.1109/incap52216.2021.9726295
+131343	Superdirective antenna with passive resonant reflector	10.1029/90rs01217
+131434	Optimized Periodic MoM for the Analysis and Design of Dual Polarization Multilayered Reflectarray Antennas Made of Dipol	10.1109/tap.2017.2702700
+131584	Liquid Crystal-Filled 60 GHz Coaxially Structured Phase Shifter Design and Simulation with Enhanced Figure of Merit by N	10.3390/electronics13030626
+131613	Holographic Design of Beam-Switchable Leaky-Wave Antenna	10.1109/lawp.2019.2950382
+131648	2-D Ray-Tracing Model for Multilayer Dielectric Dome Arrays With Inner Reflections	10.1109/ojap.2024.3365039
+132836	Metamaterial-Based, Vertically Polarized, Miniaturized Beam-Steering Antenna for Reconfigurable Sub-6 GHz Applications	10.1109/lawp.2022.3188548
+133027	High-Low-Epsilon Biaxial Anisotropic Lens for Enhanced Gain and Aperture Efficiency of a Linearly Polarized Antenna	10.1109/tap.2020.2983787
+133106	Recent Advancements in Millimeter-Wave Antennas and Arrays: From Compact Wearable Designs to Beam-Steering Technologies	10.3390/electronics14132705
+134325	Frequency reconfigurable slot antenna using metasurface	10.1109/eucap.2014.6902346
+134328	Design and analysis of a frequency reconfigurable antenna using metasurface for wireless applications	10.1109/iciiecs.2015.7193145
+134357	Experimental Validation of a Wideband Metasurface for Wide-Angle Scanning Leaky-Wave Antennas	10.1109/tap.2017.2735454
+134522	Flexible Meta-Patch Rectenna Array for Energizing Low-Power Wearable Medical Sensors	10.1109/access.2024.3452316
+134697	High-efficiency cross and linear-to-circular polarization converters based on novel frequency selective surfaces	10.1002/mop.31906
+135511	Metamaterials-Based Antenna for 5G and Beyond	10.4018/978-1-6684-8287-2.ch001
+136001	An All-Metal, 3-D-Printed CubeSat Feed Horn: An assessment of performance conducted at 118.7503 GHz using a robotic ante	10.1109/map.2017.2655574
+136599	A novel modularized folded highly compact LTCC Butler matrix	10.1109/mwsym.2008.4632926
+136608	Graphene-based wideband absorbing screen with radar cross section reduction	10.1109/isape.2016.7834047
+136612	Fast-Switching Microwave Phase Shifter of Coplanar Waveguide Using Ferroelectric Liquid Crystal	10.1143/jjap.46.l519
+136770	Continuously tunable W-band phase shifter based on liquid crystals and MEMS technology	10.23919/eumc.2011.6101741
+136813	Calculation of external aperture admittance and radiation pattern of a narrow slot cut across an edge of a sectoral cyli	10.1109/8.318645
+138050	Creating a Gain Enhancement Technique for a Conical Horn Antenna by Adding a Wire Medium Structure at the Aperture	10.5515/jkiees.2016.16.2.134
+138402	A Multilayered Metamaterial-Inspired Miniaturized Dynamically Tunable Antenna	10.1109/tap.2015.2398124
+139807	Ultrawideband Radar Cross-Section Reduction by a Metasurface Based on Defect Lattices and Multiwave Destructive Interfer	10.1103/physrevapplied.11.044088
+139882	Overcome the Limitations of Performance Parameters of On-Chip Antennas Based on Metasurface and Coupled Feeding Approach	10.1109/apmc46564.2019.9038524
+141451	Tunable band-pass filter based on Liquid Crystal
+141582	Multi-Functional Antennas Based on Meta-Surfaces	10.1109/tap.2012.2194836
+141881	2-D truncated periodic leaky-wave antennas with reactive impedance surface ground planes	10.1109/aps.2006.1710440
+141928	Compact directive antennas with a wire-medium artificial lens	10.1002/mop.20503
+142123	Low-Profile Planar Dielectric Polarizer Using High-Dielectric-Constant Material and Anisotropic Antireflection Layers	10.1109/tap.2021.3090847
+142347	Design Optimization of Reconfigurable Liquid Crystal Patch Antenna	10.3390/ma14040932
+142382	Phase Shifting Surface (PSS) and Phase and Amplitude Shifting Surface (PASS) for Microwave Applications	10.20381/ruor-4464
+142444	Patch antenna adjustable in frequency using liquid crystal	10.1109/eumc.2003.177573
+143886	Fundamentals of horn antennas with low cross-polarization levels for radioastronomy and satellite communications	10.1088/1748-0221/14/08/r08001
+144102	A Zero Index Based Meta-Lens Loaded Wideband Directive Antenna Combined With Reactive Impedance Surface	10.1109/access.2018.2835652
+144106	Rectenna Designs for RF Energy Harvesting System: a Review	10.15866/irecap.v6i2.8736
+144270	Novel Pattern Reconfigurable Epsilon-Near-Zero (ENZ) Antenna for Intelligent IoT Communication Applications	10.1109/jiot.2024.3382506
+145945	RCS reduction of composite transparent flexible coding metasurface combined phase cancellation and absorption.	10.1364/oe.494548
+145950	Ultra-Thinned Metasurface-Embedded Smartphone Antenna-in-Package for Millimeter-Wave 5G/6G Coverage Enhancement	10.1109/tap.2023.3301733
+145970	Reconfigurable Antennas for RF Energy Harvesting Application: Current Trends, Challenges, and Solutions from Design Pers	10.3390/electronics12122723
+145971	Dual-function flexible metasurface for absorption and polarization conversion and its application for radar cross sectio	10.1063/5.0074581
+146275	A novel broadband linear-cross and linear-circular reflective polarizer based on interdigital capacitance loaded dipole 	10.1002/mmce.23226
+146563	A directive dual-band and dual-polarized antenna with zero index metamaterial	10.1002/mop.23855
+147698	ON THE CHOICE OF OPTIMAL TOPOLOGY OF A REFLECTING MODULE BASED UPON THE CIRCULAR-DISK MICROSTRIP STRUCTURE	10.1615/telecomradeng.v73.i19.20
+147947	Liquid crystal-based tunable CRLH-transmission line for leaky wave antenna applications at Ka-Band	10.1017/s1759078714000294
+148128	Microstrip antennas on a cylindrical surface	10.1049/pbew028g_ch22
+148155	Design of a continuously tunable W-band phase shifter in dielectric waveguide topology	10.1109/mwsym.2017.8058991
+148290	Ka-band frequency tunable patch antenna	10.1109/aps.2012.6348462
+148536	Tunable microstrip patch antenna based on liquid crystals	10.1109/diped.2016.7772222
+148584	Power transmission enhancement by means of planar meta-surfaces	10.1088/1464-4258/9/9/s05
+148823	A printed leaky-wave antenna with a sinusoidally modulated surface reactance	10.1109/aps.2009.5171767
+149654	Floquet Modal Analysis to Modelize and Study 2-D Planar Almost Periodic Structures in Finite and Infinite Extent with Co	10.2528/pierb14111602
+150203	A negative index metamaterial lens for antenna gain enhancement	10.1109/isanp.2017.8228814
+150352	Metamaterial physical property utilized antenna radiation pattern deflection for angular coverage and isolation enhancem	10.1016/j.radphyschem.2023.110998
+150367	Experimental demonstration of metamaterials application for mitigating scan blindness in phased array antennas	10.1051/epjam/2016010
+150389	A Compact Multimode Antenna Design Based on Metasurface for Wideband Applications	10.1109/tap.2024.3408472
+150749	Artificial neural network based metasurface inspired planar frequency reconfigurable antenna for wireless applications	10.1002/mmce.22793
+150823	A Photonically-Excited Leaky-Wave Antenna Array at E-Band for 1-D Beam Steering	10.3390/app10103474
+152352	A low profile circularly polarized metasurface-based ultra-wideband 4x4 MIMO antenna for 5G NR band FR2 frequencies	10.1016/j.aeue.2024.155282
+154291	Advanced characterization of a W-band phase shifter based on liquid crystals and MEMS technology	10.1017/s1759078712000311
+154293	Electrically Tunable Open-Stub Bandpass Filters Based on Nematic Liquid Crystals	10.1103/physrevapplied.8.064012
+154413	Improving transmission efficiency of Cassegrain antenna	10.1016/j.ijleo.2015.02.068
+154563	Continuously tuneable liquid crystal based stripline phase shifter realised in LTCC technology	10.1109/eumc.2015.7345999
+154574	An anisotropic impedance surface for dual-band linear-to-circular transmission polarization convertor	10.1109/iwat.2013.6518296
+154730	Modeling and PCB Implementation of Standing Leaky-Wave Antennas Incorporating Edge Reflection for Broadside Radiation En	10.1109/tap.2015.2509502
+154758	Flat-Topped Radiation Pattern Synthesis of a Conformal Leaky-Wave Holographic Antenna	10.1109/tap.2023.3255556
+154856	A UTD-OM technique to design slot arrays on a perfectly conducting paraboloid	10.1109/tap.2005.846791
+155216	A 3D wideband package solution using MCM-D BCB technology for tile TR module	10.1109/eumc.2005.1610234
+156792	Noncontact Vital Sign Detection using 24GHz Two-Dimensional Frequency Scanning Metamaterial Leaky Wave Antenna Array	10.1109/mwsym.2018.8439418
+156804	Super-Regenerative Oscillator Integrated Metamaterial Leaky Wave Antenna for Multi-Target Vital Sign and Motion Detectio	10.1109/jerm.2021.3119992
+156835	A Comprehensive Study on Next-Generation Electromagnetics Devices and Techniques for Internet of Everything (IoE)	10.3390/electronics11203341
+156852	A high gain patch antenna based PN zero permeability metamaterial	10.1002/mop.28261
+157173	CPW-fed dual-element metamaterial inspired multiband antenna using simple FSS for gain enhancement	10.1016/j.ijleo.2023.171313
+157302	The Evolution From Metal Horns to Metahorns: The development of EM horns from their inception to the present day	10.1109/map.2019.2920098
+158192	Dirac leaky wave antenna for millimetre-wave applications	10.1049/iet-map.2020.0047
+158961	Bandwidth Behavior and Improvement of Miniature Cavity Antennas With Broadside Radiation Pattern Using a Metasurface	10.1109/tap.2015.2405074
+159082	Efficiency improvement and cross-polarization reduction of single-fed frequency-scan leaky wave microstrip antennas by u	10.1016/j.aeue.2019.153057
+159161	A 3-D-Printed Ultrawideband and Ultralow-Scattering Water-Based Metasurface	10.1109/tap.2023.3237362
+161053	A reconfigurable microfluidic transmitarray unit cell
+161359	Wideband Circular Polarized Binomial Antenna Array for L-Band Radar	10.1007/978-981-13-1906-8_29
+161413	Metal 3D-Printing of Waveguide Components and Antennas: Guidelines and New Perspectives	10.5772/intechopen.106690
+161956	Rethinking Figure-of-Merits of Liquid Crystals Shielded Coplanar Waveguide Phase Shifters at 60 GHz	10.3390/j4030034
+162154	Equivalent Strip Width for Cylindrical Wire for Mesh Reflector Antennas: Experiments, Waveguide, and Plane-Wave Simulati	10.1109/tap.2006.882171
+162463	A Dual-Beam Leaky-Wave Antenna Based on Squarely Modulated Reactance Surface	10.3390/app10030962
+162490	Liquid-crystal-based floating-electrode-free coplanar waveguide phase shifter with an additional liquid-crystal layer fo	10.1088/1361-6463/ac38e1
+164011	Wirelessly Powered Light and Temperature Sensors Facilitated by Electrically Small Omnidirectional and Huygens Dipole An	10.3390/s19091998
+164047	Microwave scattering-absorption properties of a lightweight all-dielectric coding metamaterial based on TiO2/CNTs	10.1364/ol.382112
+164147	Design of a Circular Polarized Horn Antenna with an Anisotropic Metamaterial Slab	10.1515/freq-2012-0136
+164547	Study on Millimeter-Wave Vivaldi Rectenna and Arrays with High Conversion Efficiency	10.1155/2016/1897283
+166290	3D Conductive Polymer Printed Metasurface Antenna for Fresnel Focusing	10.3390/designs3030046
+166450	Novel Metasurface based Microstrip Antenna Design for Gain Enhancement RF Harvesting	10.36244/icj.2023.1.1
+166455	A novel 24 GHz circularly polarised metasurface rectenna	10.1049/mia2.12336
+166473	Janus Metasurface for Super Radome with Asymmetric Diffusion and Absorption	10.1002/adom.202302061
+166510	Enhancing 5G propagation into vehicles and buildings using optically transparent and polarisation insensitive metasurfac	10.1038/s41598-024-51447-3
+166810	Realizing a Flat UWB 2-D Reflector Designed Using Transformation Optics	10.1109/tap.2014.2309173
+166839	Broadband polarization rotator for arbitrary angles with enhanced substrate integrated waveguide cavities	10.1002/mmce.21407
+166865	A reflective multilayer polarization converter with switchable frequency band	10.1063/1.5133152
+167951	A novel broadband l inear-cross and l inear-circular reflective polarizer based on interdigital capacitance loaded dipol	10.1002/mmce.23226
+168529	Single-layer absorption-diffusion-integrated metasurface for high-performance radar cross section reduction using hybrid	10.1063/5.0084668
+168659	Improved High-Frequency Performance of Microstrip-Line-Type Liquid Crystal Phase Shifter	10.7567/jjap.52.091701
+168684	A hybrid PO-higher-order hierarchical MoM formulation using curvilinear geometry modeling	10.1109/aps.2003.1220130
+168946	60 GHz Reflection Type Phase Shifter based on liquid crystal	10.1109/rws.2010.5434253
+169161	Millimetre-wave beam steerable leaky-wave antenna for 5G systems	10.1049/cp.2018.0361
+169237	Combination of a full-wave method and ray tracing for radiation pattern simulations of antennas on vehicle roofs
+169391	Antenna beam forming using holographic artificial impedance surface	10.1109/antem.2014.6887730
+169436	Evolution of Microwave Nematic Liquid Crystal Mixtures and Development of Continuously Tuneable Micro- and Millimetre Wa	10.1080/15421406.2015.1025645
+169918	A millimeter-wave quasi-optical grid phase shifter using liquid crystal	10.1587/elex.7.67
+170127	Design and Experimental Demonstration of Impedance-Matched Circular-Polarization-Selective Surfaces with Spin-Selective 	10.1103/physrevapplied.13.014009
+171245	2-D Multibeam Leaky-Wave Antenna Based on Modified Luneburg Lens	10.1109/lawp.2024.3358816
+171982	Gain enhancement of the ultra-wideband tapered slot antenna using broadband gradient refractive index metamaterial	10.1002/mmce.21191
+172053	A Low-Coupling Broadband MIMO Array Antenna Design for Ku-Band Based on Metamaterials	10.26866/jees.2024.6.r.256
+172074	A Performance Comparison of a Ku-Band Conical Horn with an Inserted Cone-Sphere with Horns with an Integrated Dielectric	10.1109/map.2011.6138438
+172248	Multiband and high gain meandered metamaterial THz MIMO antenna for highspeed wireless communication applications	10.1007/s11082-023-05115-x
+174463	Comparison study of 4×4 Butler matrices in microstrip technologies for Ka-band	10.1016/j.aeue.2020.153248
+174486	Fully Metallic Glide-Symmetric Leaky-Wave Antenna at Kₐ-Band With Lens-Augmented Scanning	10.1109/tap.2022.3146855
+174575	An inverted F-shaped slotted broadband metasurface-based circularly polarized patch antenna for 5G application	10.1016/j.aeue.2024.155507
+174616	Design of dual-band single-layer metasurfaces for millimeter-wave 5G communication systems	10.1063/5.0062064
+174715	A Compact Polarization-Insensitive Rectenna With Harmonic Suppression for Wireless Power Transfer	10.1109/lawp.2023.3319317
+175046	Reconfigurable Design of mmWave Liquid-Crystal Frequency Selective Surface at Ka-Band	10.1109/temc.2022.3193995
+176862	Metamaterial inspired superstrate loaded miniaturized quad port MIMO antenna for 5G C-band applications	10.1016/j.optcom.2024.131123
+176883	Methods for improving the tuning efficiency of liquid crystal based tunable phase shifters
+177197	An investigation of the dynamic beam-steering capability of a liquid-crystal-enabled leaky-wave antenna designed for 5G 	10.1063/5.0055138
+177434	Integrated radiation and scattering performance of a multifunctional artificial electromagnetic surface	10.1364/oe.25.030001
+178000	A nematic liquid crystal tunable patch antenna	10.1109/eucap.2014.6902162
+178255	Modulated Reactance Surfaces With Several Modulation Indices for Multibeam Leaky-Wave Antenna Design	10.1109/tap.2020.2996910
+178663	Transpolarizing Surfaces and Potential Applications	10.1109/eumc.2008.4751443
+180459	A novel miniaturized metamaterial lens antenna	10.1002/mmce.22219
+180769	The synthesis of a pixelated metamaterial cross-polarizer using the binary wind-driven optimization algorithm	10.1007/s00542-022-05386-6
+180849	Noncontact Multi-Target Vital Sign Detection using Self-Injection-Locked Radar Sensor based on Metamaterial Leaky Wave A	10.1109/mwsym.2019.8700861
+181045	Chiral metamaterial based circularly polarized microstrip antennas	10.1109/apwc.2011.6046812
+181057	Design and characterization of a tunable DNG metamaterial superstrate for small beam steering antennas	10.1007/s00339-011-6252-0
+183419	Passive electromagnetic decoupling in an active metasurface of dipoles	10.1016/j.photonics.2018.10.001
+183424	A novel approach to low profile scanning antenna design using reconfigurable metasurfaces	10.1109/radar.2014.7060393
+183452	Frequency-reconfigurable slot antenna with wide-tuning range using metasurface	10.1002/mop.29116
+183467	Low profile and broadband circularly polarized metasurface antenna based on nonuniform array	10.1016/j.aeue.2022.154386
+183499	Controlling Gain Enhancement Using a Reconfigurable Metasurface Layer	10.1109/atee52255.2021.9425037
+183516	Optimization based design of a wideband near zero refractive index metasurface for gain improvement of planar antennas i	10.1007/s11082-020-02661-6
+183757	Reconfigurable Metasurface with Multiple Functionalities of Frequency-Selective Rasorber, Frequency-Selective Surface, A	10.1002/admt.202400966
+184095	Wideband polarization converters based on miniaturized-element frequency selective surfaces	10.1109/usnc-ursi.2015.7303379
+184733	Scan blindness mitigation using photonic bandgap structure in phased arrays	10.1117/12.323147
+186417	Edge-On Backscattering Enhancement Based on Quasi-Superdirective Reradiation	10.1109/lawp.2014.2368171
+186445	Liquid crystal based phase shifters in 60 GHz band
+186722	Tunable millimetre-wave phase shifting surfaces using piezoelectric actuators	10.1049/iet-map.2013.0670
+187163	Influence of design liquid crystal-based devices on the agility capability	10.1109/mwsym.2005.1517084
+187380	Reflectarray with logarithmic spiral lattice of elementary antennas on its aperture	10.1016/j.aeue.2016.04.020
+187393	Parametric study on effect of solar-cell position on the performance of transparent DRA transmitarray	10.1016/j.aeue.2016.01.006
+187477	A low profile electronically-steerable artificial-impedance-surface antenna	10.1109/iceaa.2014.6903901
+188048	Monopole Antenna Radiation Pattern Control via 3-D-Printed Dielectrics	10.1109/tap.2017.2712808
+188176	Multiple Reflections Method for Diaphragms Polarizers Development	10.1109/picst54195.2021.9772197
+189227	A Switched Beamforming Network for 5G Modern Wireless Communications Applications.	10.1016/j.promfg.2019.02.282
+189846	Two-layered optimized metamaterial antenna with high gain and wide bandwidth for 5G mm-Wave applications	10.1016/j.aeue.2024.155545
+189892	Noncontact vital-sign radar sensor using metamaterial-based scanning leaky-wave antenna	10.1109/mwsym.2016.7540008
+189909	Programmable leaky-wave antenna with periodic J-shaped metamaterial patches	10.1049/el.2015.0206
+190210	Wideband high gain differential Vivaldi antenna design based on exponential spoof surface plasmon polaritons metamateria	10.1016/j.aeue.2023.154603
+190215	Blind spot mitigation in phased array antenna using metamaterials	10.1109/radar.2014.7060390
+190270	Recent Development of Non-Contact Multi-Target Vital Sign Detection and Location Tracking Based on Metamaterial Leaky Wa	10.3390/s21113619
+190283	Wideband Function Reconfigurable Metamaterial for RCS Reduction	10.1109/tap.2023.3313185
+190361	Diamagneto-dielectric anisotropic wide angle impedance matching layers for active phased arrays	10.2528/pierb16062801
+190468	Directivity enhancement of circularly polarized microstrip antennas by chiral metamaterial covers	10.1587/elex.9.117
+190551	Radar Cross Section Reduction Metamaterials: A Review of Principles, Design Methods, and Applications Beyond	10.1109/maes.2025.3526134
+193042	Designing a Metasurface-based Tag Antenna for Wearable Vital Sign Sensors	10.1109/mwsym.2019.8700933
+193128	Design and Realization of a Low Cross-Polarization Conical Horn With Thin Metasurface Walls	10.1109/tap.2020.2975253
+193177	A metasurface based close-proximity two-port circularly polarized MIMO antenna for mid-band sub-6 GHz 5G applications	10.1016/j.aeue.2024.155379
+193258	Complete Open-Stopband Suppression Using Sinusoidally Modulated Anisotropic Metasurfaces	10.1109/tap.2023.3312596
+193332	Metasurface-Enhanced Bio-Sensing Radar for Advanced Health Monitoring	10.1109/ap-s/inc-usnc-ursi52054.2024.10685945
+193688	Planar Dual-Band Linear to Circular Polarization Converter using Radial-Shape Multi-Layer FSS	10.1109/apusncursinrsm.2018.8608738
+193728	A linear-to-circular polarization converter based on I-shaped circular frequency selective surfaces	10.1088/1674-1056/26/9/094201
+194293	Thin high-impedance metamaterial substrate and its use in low profile antennas suitable for system integration	10.1109/ectc.2009.5074100
+194295	Numerical and experimental investigation of horn antenna with embedded ENZ metamaterial lens	10.1109/icecom.2007.4544450
+196305	Novel miniaturized arrow linked figure of eight square loop FSS-based multiband linear-circular and linear-cross reflect	10.1017/s1759078722000976
+196448	Liquida-Sky - A tunable liquid crystal filter for space applications	10.1109/apwc.2013.6624872
+196577	Liquid crystal based phase shifter in a parallel-plate dielectric waveguide topology at V-band	10.23919/eumic.2017.8230731
+196976	Beam Steering Cuboid Antenna Array for L Band RADAR	10.1007/978-981-13-1906-8_50
+197218	Liquid-crystal-based amplitude tuner and tunable SIW filter fabricated in LTCC technology	10.1017/s1759078718000600
+197220	Quasi-Periodic Array Modeling Using Reduced Basis From Elemental Array	10.1109/jmmct.2017.2780623
+197285	Fabry-Perot Cavity Antennas	10.1007/978-3-319-62773-1_7
+197321	Low-Cost inhomogeneous material for Low-RCS reflectarray antenna implementation	10.1016/j.aeue.2022.154182
+197671	3D Printing of Ka band Orthomode Transducers	10.1109/imws-amp.2018.8457143
+200168	Metamaterial split-ring resonators applied as reduced-size four-port antenna array for MIMO applications	10.1016/j.aeue.2022.154338
+200180	Printed Compact Lens Antenna for UHF Band Applications	10.2528/pierc15112702
+200276	Analysis of Metasurface Unit Cell Geometry on Wideband THz Antenna Design	10.1109/aic57670.2023.10263844
+200331	Optimization of metamaterial WAIM for planar arrays	10.1109/usnc-ursi.2013.6715392
+200573	2020 14th European Conference on Antennas and Propagation (EuCAP)	10.23919/eucap48036.2020
+200689	Capacitively Loaded Loop-Based Antennas with Reconfigurable Radiation Patterns	10.1155/2015/523198
+200972	New steerable antenna with controllable metamaterial	10.23919/eumc.2012.6459398
+200999	Low-profile frequency agile directive antenna based on an active metasurface	10.1002/mop.26290
+203656	Metasurface based low profile reconfigurable antenna	10.1109/iccsp.2017.8286770
+203908	Transparent and Ultra-Thin Flexible Checkerboard Metasurface for Radar-Infrared Bi-Stealth	10.3390/s24051531
+204002	Transparent antenna with RCS tunability based on graphene and metasurface in S band	10.1063/5.0219746
+204224	Low-Profile Epsilon-Near-Zero (ENZ) Cavity Antenna Array for Wide-Angle Beam Scanning	10.1109/lawp.2024.3382290
+204357	Tunable frequency selective surface based on IDC-loaded electric-LC resonator incorporated with liquid crystal	10.1109/comite.2017.7932364
+206952	Axial ratio improvement of an Archimedean spiral antenna over a radial AMC reflector	10.1007/s00339-012-7401-9
+206973	A novel IMSL tunable phase shifter for HMSIW-LWA-fed rectangular patches based on nematic liquid crystal	10.1007/s00339-017-1081-4
+207231	Design and analysis of 6CB nematic liquid crystal-based rectangular patch antenna for S-band and C-band applications	10.1515/zna-2020-0144
+207398	Reflection of radar signals from multiple phase-modulated surfaces	10.1049/iet-rsn:20060078
+207414	Tunable liquid-crystal millimeter-wave bandpass filter using periodical structure	10.1109/rws.2014.6830078
+207428	A Microwave Liquid Crystal Tunable Waveguide Filter Tuned by a Static Magnetic Field	10.1109/lmwt.2024.3358082
+207443	New tunable coplanar microwave phase shifter with nematic crystal liquid	10.1109/idt.2008.4802470
+207756	Performance Limits of Liquid Crystals Coplanar Phase Shifters beyond 60 GHz due to Fabrication	10.1109/contesa50436.2020.9302865
+207948	RF characteristics of spaceborne antenna mesh reflecting surfaces: Application of periodic method of moments	10.1002/mop.21171
+208104	Radar cross-section reduction by polarization rotation	10.1002/mop.4650080616
+208115	A liquid-metal reconfigurable Yagi-Uda monopole array	10.1109/mwsym.2013.6697779
+208231	Design and performance of TEM horn antenna with low-frequency compensation	10.1109/ceem.2003.238004
+208251	An electromagnetic wave attenuation superposition structure for thin-layer plasma	10.1088/2058-6272/ac4a28
+208520	Millimeter-wave imaging of foreign object debris (FOD) based on two-dimensional approach	10.1109/cama.2015.7428122
+208566	Conformal Antennas on Liquid Crystalline Polymer Substrates for Consumer Applications	10.1109/apmc.2007.4554986
+209159	High Figure of Merit Liquid Crystal Phase Shifter for Ku-Band	10.1109/lmwt.2023.3293816
+211598	Improved Dipper-Throated Optimization for Forecasting Metamaterial Design Bandwidth for Engineering Applications	10.3390/biomimetics8020241
+211638	A coplanar wideband antenna based on metamaterial refractive surface	10.1007/s00339-015-9524-2
+211644	Design of a GPS L1 rectenna by using a metamaterial-inspired eclectically small antenna	10.1109/aps.2011.5996468
+211844	Metamaterial Adaptive Frequency Switch Rectifier Circuit for Wireless Power Transfer System	10.1109/tie.2022.3220908
+211960	Dual-Beam Antenna Using Routing of Electromagnetic Waves by Single-Epsilon-High Anisotropic Medium at 28 GHz	10.1109/tap.2019.2938793
+212028	A Wideband Circularly Polarized Antenna Based on Anisotropic Metamaterial	10.1109/tap.2022.3225157
+212123	Design and Analysis of a Wideband Low-Scattering Endfire Antenna Using a Moth Tail-Inspired Metamaterial Absorber and a 	10.1109/tap.2020.2967310
+212339	Performance enhancement of antipodal Vivaldi antenna array using metamaterial for 38 GHz band of 5G applications	10.1016/j.optmat.2022.112811
+212390	Dual-band beam tilting antenna with low profile negative refractive index metamaterial	10.1049/iet-map.2018.5268
+212403	Reconfigurable Metamaterial Structure at Millimeter Wave Frequency Range	10.11591/ijece.v7i6.pp2942-2949
+215318	Mechanically reconfigurable antenna based on novel metasurface for frequency tuning-range improvement	10.1109/icmmt.2016.7762390
+215418	Dispersion-engineered wideband low-profile metasurface antennas	10.1631/fitee.1900473
+215585	Printed Metasurface Leaky Wave Antennas Based on Penetrable Aperture Field Synthesis	10.1109/tap.2023.3262349
+215633	A Dual-Band Metasurface Reflector Using Ring Resonator With Interdigital Capacitor	10.1109/access.2021.3073870
+215659	Performance Improvement of Antenna Using Metasurface: An Overview	10.2528/pierb23050503
+216184	Polarization rotator of arbitrary angle based on simple slot-array	10.1063/1.4939582
+216193	A High-Performance Rectenna for Wireless Power Transfer in CubeSats	10.1109/lawp.2020.3027504
+218165	Leaky-wave antennas realized by using artificial surfaces	10.1109/aps.2003.1219427
+218785	Liquid crystal based tunable composite right/left-handed leaky-wave antenna for Ka-Band applications
+219039	Tunable hairpin resonator based on liquid crystal	10.1109/antemursi.2009.4805086
+219460	Frequency-tunable patch array using highly anisotropic liquid crystal	10.1109/aps.2014.6905158
+219513	Multi-Beam Leaky-Wave Antenna: Design, Analysis, and Experiments	10.1080/02726343.2011.568918
+219959	Reflector antennas with mesh surfaces: contact or no contact at wire intersections?	10.1109/aps.1989.134665
+220084	Design and Development of a High-Gain Broadband Balanced Antipodal Vivaldi Antenna Using a 3D-Printed Shaped Dielectric 	10.1109/access.2024.3390685
+220354	A Variable Phase Shifter Using a Movable Waffle Iron Metal Plate and Its Applications to Phased Array Antennas	10.1093/ietcom/e91-b.6.1773
+220464	Towards 76-81 GHz Scalable Phase Shifting by Folded Dual-strip Shielded Coplanar Waveguide with Liquid Crystals	10.33166/aetic.2021.04.002
+220473	Ferroelectric- and liquid crystal- tunable microwave phase shifters	10.1109/eumc.2003.177757
+220719	Electromagnetic and mechanical analyses of a 3D-printed ka-band integrated twist and orthomode transducer	10.1109/imws-amp.2019.8880125
+220875	Microstrip Leaky Wave Antenna Performance on a Curved Surface	10.1109/aps.2006.1711568
+220946	High frequency performance extending to millimeter-waves in inverted-microstrip-line-type LC phase shifter	10.1117/12.2008619
+221247	Broadband Linear to Circular Polarizer Based on Multilayer Frequency-Selective Surface	10.1155/2023/8624191
+221380	FDTD analysis and experiment of Fabry-Perot cavities at 60 GHz
+221389	Gain enhancement of circularly polarized Fabry-Perot resonator antenna using simple superstrate	10.1016/j.aeue.2023.154650
+224362	Design of high-gain SIW and HMSIW H-plane horn antenna using metamaterial	10.1017/s1759078714000920
+224367	Dirac Leaky Wave Antennas	10.1109/mmwatt.2018.8661250
+224515	Hand-gesture sensing Doppler radar with metamaterial-based leaky-wave antennas	10.1109/icmim.2017.7918853
+224756	Metamaterial lenses for monostatic and bistatic 77 GHz radar systems	10.1017/s1759078722001337
+228339	Metasurface: Enhancing gain of antenna and energy harvesting system design	10.1002/mmce.22053
+228355	Tuning operating frequency of antenna by using metasurfaces	10.1109/scopes.2016.7955811
+228513	Analysis and Design of Checkerboard Leaky-Wave Antennas With Low Radar Cross Section	10.1109/ojap.2020.2974630
+228614	Gain enhancement for patch antenna loading with slotted parasite antenna based on metasurface super substrate	10.1063/5.0149215
+228800	Low cross polarized leaf shaped broadband antenna with metasurface as superstrate for sub 6 GHz 5 G Applications	10.1016/j.ijleo.2023.170858
+228825	Reducing out-of-band radar cross-section of metasurface-based radome composites via beam-scattering mechanism	10.1016/j.matdes.2024.113150
+229284	A linear to circular polarizer based on frequency selective surface operating 30GHz applications	10.1109/antem.2016.7550113
+230025	Metamaterial hybrid mode horn antennas	10.1109/aps.2009.5171949
+231566	Parallel-plates-based Dirac Leaky Wave Antennas	10.1049/mia2.12202
+232657	Tunable loaded line phase shifters for microwave applications	10.1109/mwsym.2011.5973569
+232803	Tapered Unit Cell Control of a Sinusoidally Modulated Reactance Surface Antenna	10.1109/lawp.2018.2878859
+233151	Bandwidth analysis of highly-directive planar radiators based on partially-reflecting surfaces	10.1109/eucap.2006.4584719
+233167	Design of MEMS reconfigurable patch antennas via a planar model approach	10.1109/aps.2007.4396716
+233546	A MATLAB Interface for Analyzing Conformal Arrays Composed of Polarized Heterogeneous Elements [EM Programmer's Notebook	10.1109/map.2011.6138445
+233603	Advanced Broadband 2nd-Level-Interconnects for LTCC Multi-Chip-Modules
+233994	71-86 GHz antenna-MMIC interface using stacked patch configuration	10.1049/el.2010.0709
+234310	Etude de resonateurs de perot-fabry et d'antennes imprimees en ondes millimetriques. Conception d'antennes a faisceau ga
+234438	Development of molded liquid crystal polymer surface mount packages for millimeter wave applications	10.1109/epep.2005.1563728
+234512	Electrically steerable leaky-wave antenna capable of both forward and backward radiation based on liquid crystal	10.1109/apmc.2015.7413163
+234596	Quasi-optical power amplifier using TEM waveguide concept	10.1109/mwsym.2001.967264
+234599	A Polarization- and Frequency-Reconfigurable Transparent Liquid Antenna	10.1109/lawp.2024.3387666
+234656	Polyphase Golay Complementary Arrays: The Possible Sizes and New Constructions	10.1109/tit.2023.3313574
+235131	3 BOYUTLU YAZICI TEKNOLOJİSİ İLE BİR MİKROŞERİT YAMA ANTENİN MALİYET ETKİN ÜRETİMİ	10.21923/jesd.520455
+235146	Planar Polarization-Rotation Pattern Manipulation Surfaces With Patch-Microstrip Line-Patch Structure Under Different In	10.1109/tap.2023.3325206
+235248	Frequency Beam Scanning and Gain Enhancement properties of PBG Antennas
+235433	The Low-Attenuation Endfire Leaky-Wave State on an Optically Transparent Lossy Film	10.1016/j.eng.2024.09.014
+235470	Will ‘liquid-crystal-based floating-electrode-free coplanar waveguide phase shifter with an additional liquid-crystal la
+238368	Gain Enhancement of Millimeter Wave Antenna by Ultra-thin Radial Phase Gradient Metasurface for 5G Applications	10.1080/03772063.2023.2191998
+238379	WiFi Energy-Harvesting Antenna Inspired by the Resonant Magnetic Dipole Metamaterial	10.3390/s22176523
+238593	Large area subwavelength cavity antenna with planar metamaterials	10.1063/1.5089666
+238613	A metamaterial Fabry-Perot MIMO antenna with circular polarization for 5G and satellite communication	10.1016/j.measurement.2025.119942
+238696	Design and Investigation of Metamaterial Antenna for Wireless Communication	10.1109/iceca58529.2023.10395476
+238835	Sidelobe canceling on a reconfigurable holographic metamaterial antenna	10.1109/iceaa.2014.6903968
+239117	Optimization and Performance of Metamaterial- Based Electromagnetic Scattering Sheet for Coverage Improvement in 28 GHz 	10.1109/access.2024.3355958
+239181	Automatic Design of Pixelated Near-Zero Refractive Index Metamaterials Based on Elite-Preserving Genetic Algorithm Optim	10.1016/j.rinp.2023.106461
+239198	High-isolation Compact MIMO Antenna with Distributed Metamaterial Loading	10.2528/pierm24060507
+239227	Design of 77 GHz half-shorted horn antenna with metamaterial lens	10.1002/mop.30625
+241387	A 2 × 2 MIMO-Antenna Array Based on Photonic Band Gap for Terahertz Applications	10.1109/incap52216.2021.9726488
+243196	Antenna reconfiguration using metasurfaces
+243223	Reconfigurability Mechanisms With Scanning Rate Control for Omega-Bianisotropic Huygens’ Metasurface Leaky-Wave Antennas	10.1109/access.2019.2953779
+243234	Accurate and Robust Characterization of Metasurface-Enabled Frequency Reconfigurable Antennas by Radially Homogeneous Mo	10.1109/access.2019.2938804
+243361	Electro-Mechanically Tunable Meta-Surfaces for Beam-Steered Antennas from mm-Wave to THz	10.23919/eucap48036.2020.9135334
+243529	2-D Circularly Polarized Printed Metasurface Leaky-Wave Antennas on a Conformal Aperture	10.1109/lawp.2023.3301547
+243660	Wideband low reflection backward scattering with an inter-band transparent window by phase tailoring of a frequency-sele	10.1088/1361-6463/ac2111
+243685	High-efficiency electromagnetic energy harvesting using double-elliptical metasurface resonators	10.1371/journal.pone.0291354
+243703	Design of High Gain Metasurface Antenna Using Hybrid African Vulture’s Optimization and Capuchin Search Algorithm for RF	10.1007/s11277-023-10583-1
+243714	A Novel Circular Reconfigurable Metasurface-Based Compact UWB Hybrid Coupler for Ku-Band Applications	10.1109/access.2022.3228110
+244344	Frequency-Coded Spherical Retroreflector for Wide-Angle Indoor Localization Tag Landmarks	10.1109/iwmts51331.2021.9486810
+244422	Design of filtering tunable liquid crystal phase shifter based on coplanar waveguide and split-ring resonators	10.1080/02678292.2019.1613691
+244450	A Novel Split-Ring Resonator and Voltage Multiplier based Rectenna Design for 900 MHz Energy Harvesting Applications	10.13164/re.2018.0711
+244496	Bifunctional co-design of liquid crystal phase shifter and band-stop filter	10.1088/1361-6463/ab31b8
+247264	High gain metamaterial loaded antipodal tapered slot antenna over 20-40 GHz for imaging applications	10.1016/j.aeue.2022.154117
+247833	A beam steerable plane dielectric lens antenna
+247853	Design and simulation reconfigurable liquid crystal patch antennas on foam substrate	10.5897/jcems.9000007
+248044	Hybrid phase compensation method for ultrathin folded transmitarray antenna	10.1016/j.aeue.2022.154446
+248046	Inflatable Tensioned Membrane Waveguide Antenna Array for Space Applications	10.1007/978-94-015-9514-8_2
+248148	A rigorous analysis of tapered slot antennas on dielectric substrates	10.1049/cp:19970255
+248211	Radiation pattern of a planar electromagnetically coupled coaxial dipole array mounted over a finite metallic reflected 	10.1109/tap.2003.811485
+248257	Analog type millimeter wave phase shifters based on MEMS tunable high-impedance surface in rectangular metal waveguide	10.1109/mwsym.2010.5515937
+248357	Liquid crystal based tunable spurline filters with notch frequencies at 50 and 85 GHz	10.1002/mop.31034
+248806	A design for an electronically-steerable holographic antenna with polarization control	10.1109/aps.2015.7305490
+248808	Profiled dielectric loaded horns
+248829	Low-profile embedded design of endfire scanning arrays with coordinate transformations	10.1063/1.3294647
+248854	From passive to active radar reflectors and beyond	10.1109/cama49227.2021.9703473
+249032	Effect of resistivity of ITO thin film when used in transparent checkerboard surfaces for RCS reduction	10.1109/piers-fall.2017.8293185
+249174	Determination of the scattering matrix of large periodic antenna arrays	10.1109/eucap.2016.7481534
+249296	Millimetre Wave Phase Shifters Based on a Metal Waveguide with a MEMS-Based High-Impedance Surface	10.1109/eumc.2006.281351
+249438	Artificial dielectric enabled antennas for high frequency radiation from integrated circuits	10.23919/eucap.2017.7928187
+249655	Electromechanical Coupling Optimization Design of Large Reflector Antennas with Truss Support Structures	10.3724/sp.j.1146.2008.01780
+249712	Antenna Analysis Techniques	10.1002/9780470178775.ch3
+250034	Efficient Full-Wave Method of Moments Analysis and Design Methodology for Radial Line Planar Antennas	10.1109/tap.2011.2143687
+250280	Broadband Linear to Circular Reflection Polarization Converter	10.1109/apusncursinrsm.2019.8888804
+250396	Gain Enhancement of Horn Antenna Using Meta Surface Lens	10.7716/aem.v7i4.614
+250503	Tunable RF Filters Based on Liquid Crystal for Space Applications	10.3390/cryst10060455
+250504	Wideband Transmissive Polarization Rotator With In-Band Notches Enabling Multiband Operation	10.1109/access.2021.3066638
+250577	The Evolution of Printed Lens and Transmitarray Antennas: Navigating representative past, present, and future designs an	10.1109/map.2024.3398564
+250590	Electrically tunable liquid crystal phase shifter with excellent phase shift capability per wavelength based on opposed 	10.1088/1361-6463/ac8127
+250943	Measurement of polarized nano-material (PNM) for microwave applications	10.1109/mwsym.2008.4633084
+250950	Liquid crystal-based reconfigurable antenna for 5G millimeter-wave	10.1038/s41598-024-67714-2
+251002	Modeling of Camouflage Grass and the Calculation of its Electromagnetic Scattering Characteristics	10.1109/access.2020.2977771
+251071	A Flexible Bi-Stable Composite Antenna with Reconfigurable Performance and Light-Responsive Behavior	10.3390/polym15061585
+251399	Magnetically tuned SIW patch antenna based on nematic liquid crystal for 5G applications and satellite communication sys	10.1017/s1759078723000302
+251452	Design of Microfluidic Reflectarray Elements for Multi-Reconfiguration Using Liquid Metal	10.1109/ojap.2022.3166232
+254585	Refractive index reconfigurable metamaterial structure at 28 GHz frequency range	10.1109/apmc.2017.8251707
+254607	A zero index metamaterial lens for gain enhancement of patch antenna and H-plane horn antenna	10.1109/ieee-iws.2013.6616849
+254931	Compact MIMO antenna arrays using metamaterial hybridization band gaps
+255186	Simulations and experiments on higher resonant modes of cubic high dielectric resonator metamaterial	10.1049/el.2010.8795
+255188	A wideband zero index metamaterial lens for directive emission based on Z-shaped meta-atom	10.1109/gsmm.2012.6314088
+255240	Reconfigurable beam-steerable leaky-wave antenna loaded with metamaterial apertures using liquid crystal-based delay lin	10.1364/oe.464811
+255393	Horn Antennas Loaded with Metamaterial for UWB Applications
+255522	Through Wall Imaging Radar Antenna with a Focus on Opening New Research Avenues	10.14429/dsj.71.16592
+255575	Dual-band periodic beam scanning antenna using eighth mode substrate integrated waveguide based metamaterial transmissio	10.1088/1361-6463/aa6660
+255589	Enhancing 5G Patch Array Antenna Gain Using DNG Metamaterial
+255800	DNG metamaterial loaded dual wideband MIMO antenna with mitigated mutual coupling for 5G n257/n258/n260/n261 NR networks	10.1016/j.aeue.2025.155775
+255903	Wireless Power Transfer (WPT) Enabled IoT Sensors Based on Ultra-Thin Electrically Small Antennas	10.23919/eucap51087.2021.9411495
+255997	3-D Printed Antennas with Dielectric Lens for Free-Space Constitutive Parameters Measurement	10.37934/sijese.1.1.125
+256099	Photonics-based all-dielectric horn antenna for millimeter waves in 5G and 6G applications	10.1063/5.0181328
+260336	Gain Improvement of A Metasurface for U-slot Microstrip Patch Antenna Array at 5.8 GHz
+260351	Design of frequency reconfigurable antenna based on metasurface	10.1109/iaeac.2017.8054320
+260871	Two-dimensional broadband and wide angle scanning multi-beam antenna based on leaky-wave metasurface	10.1002/mmce.22922
+260897	Design of Electromagnetic Transparent Antennas Based on Drude Metasurface for High-Band Compatibility	10.1109/tap.2024.3399880
+260914	In-Vehicle Multiple Passengers Respiration Monitoring Based on Surface-Circuit Metasurface Tags Using Time-Division FMCW	10.1109/jiot.2023.3315312
+261085	Amplitude and Frequency Modulated Leaky Wave Antenna for Reconfigurable Intelligent Radiation	10.1109/tap.2024.3354038
+261592	Reconfigurable Polarization Converter Printed on Single Substrate Layer Frequency Selective Surface	10.1109/imarc45935.2019.9118663
+262588	Complement pattern on metamaterial antenna for reducing mutual coupling in MIMO systems
+262643	Metamaterial-based phased array for directional beam steering	10.1002/mop.24709
+262650	Steerable and tunable "EBG resonator antennas" using smart metamaterials	10.1109/aps.2006.1710544
+265673	A Novel Multiband Coaxial Feed System with Low Cross-Polar Radiation	10.1049/ic.2007.1577
+265728	Hybrid SFX/MLayAIM method for the analysis and optimization of large reflectarrays and planar arrays with metallic lense
+265795	Leaky wave circularly polarized antennas based on surface impedance modulation
+266178	Optimal receive polarizations with the constraint of polarization tracks in the presence of interference and noise	10.1109/naecon.1997.622752
+266323	Accurate Analysis of Meanderline Polarizers With Finite Thicknesses Using Mode Matching	10.1109/tap.2008.2005548
+266455	An analysis of mutual coupling on doubly curved convex surfaces	10.1109/aps.2001.959733
+266481	BICGSTAB-FFT Method of Moments with NURBS for Analysis of Planar Generic Layouts Embedded in Large Multilayer Structures	10.3390/electronics9091476
+266784	Ray analysis of a class of nondevelopable satellite launch vehicles	10.1049/el:19880015
+266910	Dielectric slab Rotman lens	10.1109/lmwc.2005.847706
+266911	Early warning radar antennas	10.1109/irecon.1958.1150709
+267201	Multiband Circular Polarizer Based on Fission Transmission of Linearly Polarized Wave forX-Band Applications	10.1155/2016/4293089
+267462	Development of LCP surface mount package with a bandpass feedthrough at K-band	10.1109/mwsym.2008.4633111
+267524	Liquid crystal-reconfigurable conformal monopole antennas structures for microwave applications	10.5897/jetr11.080
+267766	On the Near-Field Spherical Wave Formation in Resonant Leaky-Wave Antennas: Application to Small Lens Design	10.1109/tap.2021.3137238
+267818	Symmetry Implications of a 60 GHz Inverted Microstrip Line Phase Shifter with Nematic Liquid Crystals in Diverse Packagi	10.3390/sym16070798
+267920	Tri-layer linearly-polarized discrete lens antenna operating in X-band, design & characterization	10.1016/j.aeue.2018.01.032
+268177	Reflectivity of Antenna Reflectors at Frequency Range 110 - 350 GHZ	10.1109/eucap11527.2006.9235123
+268284	A liquid crystal leaky-wave antenna with fixed-frequency beam scanning and open-stop-band suppression	10.1080/02678292.2022.2037767
+268909	Printed Leaky Wave Antennas	10.1002/9780470973370.ch13
+268933	Comparison of the Measurement Accuracy of Material Sample Specular Reflection Coefficient for Two Types of Measuring Fac	10.1109/rsemw52378.2021.9494032
+269074	Simulation of Electromagnetic Performance on Mesh Reflector Antennas: Three-Dimensional Mesh Structures With Lumped Boun	10.1109/tap.2015.2459133
+269629	Assessing Vulnerabilities in Line Length Parameterization and the Per-Unit-Length Paradigm for Phase Modulation and Figu	10.3390/sym16101261
+269700	Tunable SIW bandpass filter-combined microstrip antenna based on liquid crystals	10.1016/j.ijhydene.2016.06.181
+269744	76.5 GHz Millimeter-Wave Radar for Foreign Object Debris Detection on Airport Runways
+269864	Feasibility of Additively Manufactured Tunable Liquid Crystal Loaded Dielectric Waveguides	10.1109/lmwc.2021.3082700
+270050	Phase Shifting Enhancement of a Substrate-Integrated Waveguide Phase Shifter Based on Liquid Crystal	10.3390/app13042504
+270385	Modeling, Characterization, and Machine Learning Algorithm for Rectangular Choke Horn Antennas	10.1109/access.2024.3394790
+272760	Experimental investigation on the radiation pattern of a horn antenna loaded by a wire medium	10.1109/aps.2013.6711138
+273643	Far field wireless power transfer for IoT applications enabled by an ultra-compact and highly-efficient Huygens rectenna	10.1109/wptc48563.2020.9295632
+273734	Metamaterial Loaded Elliptical Ring Structured Mimo Antenna 1799	10.35940/ijeat.f8457.088619
+274007	A high gain dual circularly polarized metamaterial Loaded antenna for X-band applications	10.1016/j.aeue.2025.155843
+274049	Profiled hard metamaterial horns for multi-beam reflectors	10.1109/aps.2010.5561050
+274134	Low Side Lobe Tapered Slot Antenna with High Gain Using Gradient Refractive Index Metamaterial for Ultra Wideband Applic	10.7716/aem.v6i4.575
+274175	Non-Contact Vital Sign Monitoring With a Metamaterial Surface	10.1109/imbioc52515.2022.9790159
+274340	Metamaterial assisted antenna array for reduction of sidelobe level	10.1109/icmmt.2012.6230428
+274539	Design of a 5.8 GHZ rectenna by using metamaterial inspired small antenna	10.1109/icmcs.2016.7905670
+274601	A metamaterial with applications in broad band antennas used in radio astronomy and satellite communications	10.1088/1748-0221/17/06/p06041
+274606	Compact Base Station Antennas Using Metamaterials	10.2528/pierc12073007
+274929	A Silicon-based On-chip Antenna Operating at 77GHz	10.1109/piers-fall48861.2019.9021682
+274945	High-Directivity Antenna Array Based on Artificial Electromagnetic Metamaterials with Low Refractive Index	10.1155/2015/294598
+275195	Beam-Steering in Metamaterials Enhancing Gain of Patch Array Antenna Using Phase Shifters for 5G Application	10.1109/eurocon.2019.8861926
+279469	Finite-element Adaptive Meshing Statistics of Liquid Crystal Coaxial Phase Shifters for mmW Electronics and THz Photonic	10.4302/plp.v16i3.1275
+280386	Dispersion reduced SIW leaky-wave antenna by loading metasurface prism	10.1109/iwat.2018.8379174
+280387	Aperture efficiency improvement using metasurface	10.1109/eucap.2016.7481562
+280425	An Optically Transparent Metasurface-Based Resonant Cavity Fed by Patch Antenna for Improved Gain	10.3390/ma12233805
+280564	A Novel Frequency Reconfigurable Slot Antenna using Metasurface	10.1109/incap.2018.8770888
+280567	High-Gain Multi-Layer Antenna Using Metasurface for Application in Terahertz Communication Systems	10.35840/2631-5041/1707
+280600	Compact and Reconfigurable Leaky Wave Antenna Based on a Tunable Substrate Integrated Embedded Metasurface	10.1109/ieeeconf35879.2020.9329475
+280666	A Low-Profile Planar Surface-Wave Antenna With Metasurface for Endfire Radiation	10.1109/lawp.2020.3035239
+280681	Reconfigurable Leaky-wave Antennas with Independent Control of the Leakage Constant and Radiation Angle	10.23919/eucap48036.2020.9135392
+280704	Design of Low Profile and Wideband End-Fire Antenna Using Metasurface	10.1109/access.2020.2972690
+280831	A Metasurface-Enhanced Substrate-Integrated Waveguide Antenna	10.1109/access.2024.3394698
+280891	Sparse Metasurfaces for Scattering Cross Section Reduction of Arbitrarily Shaped Metallic Bodies	10.1021/acsaelm.3c00111
+281014	Experimental Investigations on Enhanced GPR Detection Assisted by Broadband Metasurfaces	10.1109/tim.2024.3385811
+281113	Gain improvement of conformal circularly polarized Fabry-Perot resonator antenna based on metasurface	10.1016/j.aeue.2024.155552
+281141	A Frequency-Tunable Dielectric Resonator Antenna With Rotatable Anisotropic Metasurface	10.1109/lawp.2023.3327076
+281167	A Transparent and Flexible Polarization Conversion Electromagnetic Scatterer	10.1109/lawp.2024.3480140
+281228	A Compact, Broadband, Radar-Infrared Multispectral Stealth Antenna Based on Dual-Functional Polarization Conversion Meta	10.1109/tap.2025.3575299
+281287	Dynamic Resistance Loading Technology-Based Metasurface Design With Co-Regulated Band-Notch Frequency of Radiation	10.1109/tmtt.2025.3546018
+281320	Single-feed, dual-polarized transmissive metasurface antenna for 5G applications	10.1016/j.aeue.2024.155652
+281994	Tunable Frequency Selective Surface (FSS) based on LC Material for mmWave Communications	10.23919/isap47258.2021.9614366
+282142	Passive FSS based polarization converter integrated microstrip antenna	10.1002/mmce.22982
+282159	Antenna Performance Improvement Techniques for Energy Harvesting: A Review Study	10.14569/ijacsa.2017.080114
+283280	Hexagonal hard metamaterial hybrid-mode horn with applications in multibeam reflector antennas	10.1109/aps.2009.5171950
+285402	Investigation of reflection properties of reactive impedance substrates	10.1109/ccece.2005.1557353
+286613	Antenna Design for Beyond 5G	10.4018/979-8-3693-2599-5.ch004
+286877	Design of a planar meta-surface based on dipoles and wires for antenna applications
+287265	Enhanced Pointing Gimbal Mechanisms for Next Generation Communication Antennas
+287379	Polarization Reconfigurable Antennas Using a Liquid Metal Switching Mechanism	10.1109/apusncursinrsm.2017.8072250
+287415	Variable-reflection-angle meta-surface using double-layered patch-type FSS	10.1587/comex.2016xbl0101
+287418	Design and fabrication considerations for a 250 GHz liquid crystal phase shifter	10.1109/irmmw-thz.2014.6956330
+287530	Compact and Fast Response Phase Shifter Based on Liquid Crystal	10.1109/icmmt52847.2021.9618295
+287619	Design of Full-Metal Polarizing Screen Based on Circuit Modeling	10.1109/mwsym.2018.8439694
+287625	Using symmetries and equivalent moments in improving the efficiency of the subdomain multilevel approach	10.1109/lawp.2005.848379
+287653	Novel indoor bistatic measurement facility for full-scattering characterisation of surfaces at oblique incidence	10.1080/09205071.2014.943351
+288169	Reconfigurable Leaky Wave Antenna Based On Embedded Liquid Crystal	10.23919/usnc-ursinrsm51531.2021.9336440
+288188	A Compact Contactless Coaxial VHF Rotary Joint for Surveillance Radar	10.1109/lmwc.2018.2881541
+288200	Analysis and design of a quasi-optical monopulse antenna at sub-millimeter wavelengths
+288239	Fundamental Properties of Novel Design Microstrip Line Type of Liquid Crystal Phase Shifter in Microwave Region	10.7567/jjap.51.044104
+288249	Wide-angle monostatic RCS enhancement using symmetrical periodic structures	10.1080/09205071.2021.1927201
+288543	Tuneable hollow waveguide devices for space applications based on liquid crystal	10.1109/imoc.2015.7369046
+288616	Synthesis and Optimization of Almost Periodic Antennas Using Floquet Modal Analysis and MoM-GEC Method	10.4236/jemaa.2019.111001
+288878	A compact formula for the array factor of planar phased arrays with polygonal shape and skewed grid	10.1109/lawp.2002.806760
+289272	HYBRIDIZATION OF GENERALIZED PO AND MOM-GEC METHOD FOR ELECTROMAGNETIC STUDY OF COMPLEX STRUCTURES: APPLICATION TO REFLE	10.2528/pierm15092203
+289550	Development of W-band horn antennas using 3D printing technologies	10.1109/aps.2016.7696298
+289702	A tunable wideband microstrip bandstop filter based on liquid crystal materials	10.1109/iccps.2014.7062370
+289949	Design of a transparent LC based reconfigurable antenna	10.1109/apmc.2016.7931422
+289992	Electromagnetic simulations via parallel computing: an application using scale changing technique for modeling of passiv	10.1109/aps.2008.4620031
+290016	Highly anisotropic LC material with low dielectric loss for the application of tunable notch filters	10.1080/09205071.2019.1591308
+290273	Mapping Reconfigurable Antennas Using Graphs	10.1109/ahs.2008.51
+290817	Analysis of Conformal Antenna Arrays Using Cylindrical Periodic Green’s Function and RWG Basis Function	10.1109/tap.2023.3348877
+291005	An optically semi-transparent liquid antenna with slot-coupled feeding for future wireless communication systems	10.1016/j.aeue.2023.155047
+291148	Analyses of voluminous metallic antenna covered with dielectric layer	10.1109/aps.2001.960137
+291310	Side lobe level reduction in horn antennas using graphene	10.1109/iraniancee.2016.7585838
+291375	A Frequency Reconfigurable Phased-Array Front-End with Enhanced Image-Rejection and High-Resolution LO Phase Shifter for	10.1109/rfic61187.2024.10599955
+291376	Design and Validation of Reflective Electromagnetic Surfaces with Switching Capability for K-Band Polarizer Applications	10.1109/iwat64079.2025.10931216
+291452	A New Synthesis Method to Design Broadband Continuously Tunable Phase Shifters Based on Coupled Line With Low Phase Erro	10.1109/tmtt.2024.3484988
+291675	MEMS based waveguide phase shifters for phased arrays in automotive radar applications
+291710	An X-band beam-scanning reflectarray antenna stimulated using a spoof surface plasmon polaritons based low profile endfi	10.1016/j.aeue.2024.155380
+292052	Ultralow-Voltage Frequency Tunning of Liquid Crystal-Based GHz Antenna via Nanoscratching Method	10.1002/admt.202301859
+292448	Synthesis of Broadband Oversized Smooth-Walled Horn for High-Power Millimeter Wave	10.1109/tmtt.2020.2995720
+293933	Highly Efficient Broadband Pyramidal Horn Antenna With Integrated H-Plane Power Division	10.1109/tap.2021.3111276
+296251	Impedance analysis of extremely low-profile antennas using metamaterial substrates	10.1109/pimrc.2010.5672068
+296252	Optimum design of antennas using metamaterials with the efficient global optimization (EGO) algorithm	10.1117/12.851794
+296269	Broadband metamaterial-enabled hybrid-mode horn antennas	10.1109/aps.2010.5561659
+296270	Metamaterial Lens for Monopulse Beamforming with a 77-GHz Long-Range Radar	10.23919/eumc50147.2022.9784199
+296344	Multi-Target Concurrent Vital Sign and Location Detection using Super-regenerative Oscillator-Based Metamaterial Pulsed 	10.1109/ims37962.2022.9865608
+296355	Enhancing Frequency-Scanning Leaky-Wave Antenna Design Base-metamaterial for Millimeter-wave application	10.1109/icmac54080.2021.9678247
+296490	A Dual Band Eight Port MIMO Antenna with EBG Metamaterial for V2X Application	10.2528/pierb24012802
+296872	A novel leaky-wave antenna based on 1-bit coding metamaterial	10.1109/apcap.2017.8420432
+296936	Impact of the coupling effect and the configuration on a compact rectenna array	10.1088/1757-899x/67/1/012009
+296977	A multi-layered metamaterial inspired dynamically tunable antenna	10.1109/aps.2013.6711126
+297164	Multi-Target Motion Detection Radar Sensor using 24GHz Metamaterial Leaky Wave Antennas	10.1109/icmim.2019.8726668
+297245	A simple configuration of beam steering substrate integrated waveguide aperture antenna loaded with metamaterials	10.1002/mop.33158
+297465	Broadband metamaterial soft-surface horn antennas	10.1109/aps.2010.5561053
+297508	Metamaterial-inspired GPS L1 rectennas	10.1109/iwat.2012.6178644
+297554	Fast Leaky-Wave Antenna With Enhanced Frequency Scanning Rate by Dispersive Metamaterial Waveguide	10.1109/lawp.2024.3400271
+297601	Functionalized Metamaterials Enable Frequency and Polarization Agility in a Miniaturized Lightweight Antenna Package	10.1002/aelm.201500295
+297642	Dual-band beam scanning filtering antenna using dual-eighth mode substrate integrated waveguide-based metamaterial struc	10.1002/mmce.21562
+297803	High-power and low-profile metamaterials for reflectarray based on -negative layer in X-band	10.1049/el.2019.3315
+297865	Metasurface-Inspired UWB Antenna for Electromagnetic Energy Harvesting Systems	10.1109/iceem58740.2023.10319626
+298095	Performance Comparison of Pyramidal Horns Loaded with Metal Baffle or with Metamaterial	10.2528/pierc09090907
+298186	Cross Polarization Discrimination Enhancement of a Dual Linear Polarization Antenna Using Metamaterials	10.1109/uksim.2016.14
+304516	A low-profile frequency reconfigurable metasurface patch antenna	10.1109/apusncursinrsm.2017.8072730
+304704	Metasurface-inspired Antenna in Cavity for GNSS Applications	10.1049/cp.2018.0586
+304769	Wide-Incidence Angle and Polarisation Insensitive Transparent Metasurface for 5G Outdoor to Indoor Coverage Enhancement	10.1109/ap-s/usnc-ursi47032.2022.9886313
+304784	Extending the Scanning Angle of a Phased-Array Antenna Using a Thin Radome of Curved Metasurface	10.1002/pssr.201900624
+304822	Enhancement of Gain and Reduction of Backward Radiation Using Metasurface Antenna for Energy Harvesting Applications	10.18280/ts.390241
+304859	SWITCHABLE ACTIVE METASURFACE FOR DUAL BAND GAIN ENHANCEMENT	10.2528/pierm22051201
+304967	Dynamically Tunable Electromagnetic Stealth Metasurface	10.1109/piers55526.2022.9793060
+305073	A shorting post loaded symmetric non-uniform metasurface antenna for broadband circular polarization	10.1016/j.aeue.2024.155416
+305297	A dual-band antireflection metasurface for air-ground impedance matching in ground penetrating radar	10.1088/1402-4896/acbbb1
+305304	Absorptive metasurface with optical transparency for broadband RCS reduction.	10.1364/oe.524600
+305395	Fractal-based compact quad-port THz MIMO antenna with ultra-wideband and high isolation for 6G and TWPAN applications	10.1038/s41598-025-19595-2
+305421	A double-layer dual-polarized metasurface transmitarray antenna with low profile	10.1016/j.aeue.2024.155248
+305435	Compact Frequency-Reconfigurable Slot Patch Antenna with Gain Enhancement via Metasurface Integration	10.1016/j.ijleo.2025.172389
+305442	Enhanced 2-port MIMO antenna with composite two-step metasurface for 77 GHz Vehicle-to-Everything applications	10.1016/j.aeue.2024.155404
+305535	Using a metasurface to enhance the radiation efficiency of subterahertz antennas printed on thick substrates	10.1038/s41598-024-69296-5
+305685	Study on Novel Radar Absorbing Grilles of Aircraft Engine Inlet Based on Metasurface Design Theory	10.3390/aerospace11120998
+305733	Characteristic mode inspired compact broadband circularly polarized non-uniform metasurface antenna for sub-7 GHz applic	10.1016/j.aeue.2025.155939
+306350	140 GHz Linear to Circular Polarization Convertor Based on Modified Cross Slot Frequency Selective Surface with High Sel	10.1049/cp.2018.0436
+306376	A broad-band linear-to-circular transmission polarizer based on frequency selective surfaces	10.23919/eucap.2017.7928065
+306676	Automotive RADAR Planar Antenna Optimization Based on Conformal Transformation Optics	10.23919/eucap57121.2023.10133336
+306834	A dual layer wideband angular stable frequency selective surface for linear to circular and circular to linear polarizat	10.1038/s41598-025-96363-2
+307148	DC-pass filter design with notch filters superposition for CPW rectenna at low power level	10.1088/1757-899x/120/1/012008
+307835	Steerable ultra-thin directive antenna from a metamaterial-based subwavelength cavity	10.1109/iwat.2007.370072
+311820	Developments in Antenna Analysis and Design: Volume 1	10.1049/sbew543f
+312108	Metamaterial Antennas for Wireless Communication Systems	10.4018/979-8-3693-2599-5.ch002
+313294	A square dual polarization metahorn design	10.1109/aps.2011.5996464
+313299	Near-field measurement of a planar meta-surface illuminated by dipole antennas	10.1109/lapc.2008.4516906
+313345	Radar Cross-Section of Ceramic Corner Reflectors in the W-Band Fabricated With the LCM-Method	10.1109/jrfid.2023.3265079
+313414	Single layer anisotropic impedance surface for linear to circular polarization conversion in Reflect mode
+313661	Review of Recent Advances in the Leaky-Wave Analysis of 2-D Leaky-Wave Antennas	10.23919/eucap48036.2020.9135563
+313695	Dual frequency leaky-wave antenna analysis and design	10.1049/ic.2007.0968
+313785	Efficient analysis of arrays of compact metallic elements devoted to satellite SAR
+313846	Broadband RCS reduction of microstrip antenna in the THz Band	10.1007/s11082-021-03063-y
+313879	Meta-surfaces and antennas' radiation characteristics enhancement: planar microstrip and microstrip-based quasi-aperture	10.1049/iet-map.2014.0117
+318638	Metamaterial beam scanning leaky-wave antenna based on quarter mode substrate integrated waveguide structure*	10.1088/1674-1056/26/2/024102
+318682	Single-layer near-zero refractive index metamaterial lens based on non-complete periodic arrays.	10.1364/oe.475299
+318764	Multifunctional and multispectral polarization converter and checkerboard metasurface design with low infrared emissivit	10.1364/oe.531408
+318807	A Novel 5G Antenna Design using Metamaterial	10.1016/j.aeue.2025.155974
+318938	Innovative Seatbelt-Integrated Metasurface Radar for Enhanced In-Car Healthcare Monitoring	10.3390/s24237494
+319171	Design of a dual linear polarization antenna using split ring resonators at X-band	10.5194/ars-15-259-2017
+319214	Isolation enhancement of MIMO system using metamaterial zeroth-order resonant antennas
+319278	Characterization and Reduction of Bistatic Radar Cross Section of Hollow Cylindrical Cavity	10.23919/usnc-ursi52669.2022.9887379
+319318	Beamforming bow-tie antenna for millimeter-wave applications using metamaterial lens	10.1109/aps.2015.7304513
+319431	Size reduction of a conical horn antenna loaded by multi-layer metamaterial lens	10.1049/mia2.12255
+319433	Design of frequency reconfigurable planar antenna using artificial neural network	10.1017/s1759078721001434
+319605	Horn antenna with integrated metamaterial for beam steering	10.1088/1742-6596/1902/1/012068
+319623	Flat Lens Antenna using Gap Waveguide Technology at Millimeter Waves	10.1109/metamaterials52332.2021.9577146
+319631	A gain enhanced 60 GHz CMOS antenna-on-chip using off-chip Mu near zero metamaterial lens	10.1109/apcap.2015.7374402
+319639	Design of High Gain Lens Antenna by Using 100% Transmitting Metamaterials	10.2528/pierc18060203
+319676	High gain patch antenna with broadband metamaterial lens	10.1109/gsmm.2012.6314010
+319787	Electrically Small Huygens Dipole Rectennas for Wireless Power Transfer Applications	10.1109/csrswtc52801.2021.9631634
+319806	Ultrathin Metamaterial-Inspired Huygens Dipole Antenna and Rectenna Arrays for Wireless Power Transfer Enabled IoT Appli	10.23919/eucap53622.2022.9769662
+319816	Reduction of SLL in a square horn antenna in presence of metamaterial surfaces by using of particle swarm optimization	10.1109/iraniancee.2016.7585592
+319930	A metamaterial pyramidal horn antenna for high power applications	10.1109/usnc-ursi-nrsm.2014.6927972
+320037	Dual metamaterials substrate integrated leaky-wave structures for antenna applications	10.23919/eumc.2012.6459253
+320182	Design of resonator rectenna using metamaterials for wireless power transmission	10.1109/ecticon.2016.7561363
+320240	Prediction of Bandwidth of Metamaterial Antenna Using Pearson Kernel-Based Techniques	10.32604/cmc.2024.046403
+320434	High-directivity antenna using reconfigurable near-zero index metamaterial superstrates	10.1109/aps.2014.6905099
+320531	Wirelessly Powered IoT Sensor Facilitated by A Planar Electrically Small Huygens Rectenna	10.1109/ieeeconf35879.2020.9329954
+321004	Implementation of RF Energy Harvesting System with Efficiency Improvement by Using Metamaterials	10.1109/iceast52143.2021.9426284
+321047	Evolution and Move toward Fifth-Generation Antenna	10.5772/intechopen.74554
+326548	Design of 5CB liquid crystal antenna for tunable microwave frequency applications	10.1080/02678292.2023.2280644
+328907	A Compact Antenna Based on Metasurface for WLAN Band
+328919	Broadband circularly polarized reflectarray antenna using metasurface polarizer
+328965	Bistatic RCS of a One-Dimensional Metasurface Leaky-Wave Antenna	10.1109/apusncursinrsm.2019.8889042
+328966	Continuous Leaky-wave Scanning Using Gap Waveguide and Gradient Metasurface	10.1109/ieee-iws.2019.8803987
+328974	Axial and circumferential modulation on cylindrical metasurfaces	10.1109/apusncursinrsm.2017.8072182
+329044	Metasurface leaky-wave antennas: A comparison between slot and patch implementation	10.1109/eucap.2014.6901999
+329306	An ambient energy harvester using metasurface	10.1109/isemc.2018.8394077
+329453	Metasurfaces for Far-Field Radiation Pattern Correction of Antennas under Dielectric Seamed-Radomes	10.3390/ma15020665
+329530	An Innovative and Simple Impedance Matching Network Using Stacks of Metasurface Sheets to Suppress the Mismatch Between 	10.23919/eucap51087.2021.9411395
+329644	Cavity Backed Metasurface Antenna for High Power Applications	10.1109/usnc-ursi52151.2023.10237860
+329651	An Open-Ended Rectangular Waveguide Antenna with Metasurface at Ka-band	10.23919/eucap51087.2021.9411144
+329665	Reconfigurable Coaxial Metasurface Radar Absorber Using Varactor Diode Tuning	10.1109/usnc-ursi52151.2023.10238029
+329834	An anisotropic broadband coding metasurface based on ultralight graphene-assembled film	10.1002/mop.33872
+329934	Polarization-Controllable Dual-Band Antennas Using Nonbianisotropic Complementary Split Ring Resonator-Loaded Metasurfac	10.1109/tap.2020.3008062
+330071	Excitation of circularly polarized wave via single-feed metasurface-integrated compact antenna for internet of things	10.1016/j.aeue.2024.155196
+330128	60 GHz FMCW Millimeter Wave Radar Assisted With Dual-Layer Wideband Flexible Metasurface for Accurate Wrist Pulse Monito	10.1109/lsens.2024.3365851
+330168	Dual-Band, Dual Independently-Tunable Near-Field Focus Metasurface for Advanced Radar Bio-Sensor	10.1109/iwat64079.2025.10931221
+330295	Reconfigurable Metasurface Based on Shape Memory Alloy Actuators for Ultra-Wideband RCS Reduction	10.1002/adom.202502901
+330335	A Metasurface Glass for Energy Saving and 5G Mobile Communication Signal Enhancement.	10.1002/smll.202408598
+330701	Deformable Transparent Metasurface With Multipolarization Absorptive Characteristics for RCS Reduction	10.1109/tap.2024.3505547
+330857	Design of a metasurface loaded with RF varactor and PIN diode integration dual-band reconfigurable antenna for bluetooth	10.1088/1402-4896/adac15
+331501	Low profile superstrate using transformation optics for semicircular radiation pattern of antenna	10.1007/s00339-017-0787-7
+331895	An Electrically Tunable Leaky-Wave Antenna Based on Slotted Metagratings Using Liquid Crystal	10.1109/csrswtc52801.2021.9631644
+332093	A Novel High-Gain Rectenna for Wireless Power Transmission (WPT) Applications	10.1002/dac.70112
+332211	A Novel Wideband Coplanar Waveguide (CPW) Fed Antenna for Energy Harvesting at 2.45 GHz †	10.3390/engproc2021012054
+332342	DIPOLE ANTENNA WITH HORN WAVEGUIDE FOR ENERGY HARVESTING IN DTV SYSTEMS	10.2528/pierm22040101
+333050	Simulations and experiments with metamaterial flat antenna lens using cubic high dielectric resonators	10.1109/iwat.2009.4906878
+336159	Miniaturized Patch Metamaterial Antenna for 5G 3.5 GHz Band	10.1007/978-3-031-26254-8_90
+336208	Planar Electromagnetic Bandgap Structures and Applications	10.32657/10356/4902
+336516	Low-profile inductive metasurface for surface wave excitation in L-band: design, manufacture and electromagnetic infrare	10.7716/aem.v11i2.1832
+337613	Application of Vilenkin's additional theorem in the analysis of spherical antennas and periodic structures	10.1109/eucap.2006.4584606
+338246	Modern Printed-Circuit Antennas	10.5772/intechopen.77513
+340358	Overview of metallic small-size Fabry-Perot cavity antennas for space applications
+340500	High gain and steerable Bull's eye millimetre wave antenna	10.1109/aps.2015.7305410
+340760	An anisotropic PRS for squinting the radiation pattern with gain improvement of MIMO system	10.1016/j.aeue.2024.155150
+340897	A Steerable Series-fed Phased Array Architecture Using Tunable PRI/NRI Phase Shifters	10.1109/iwat.2008.4511296
+341047	Wideband and high-efficiency radiation from chip with artificial dielectric superstrates	10.1109/eucap.2016.7481751
+341109	Trident-shaped monopole antenna withp-methoxy-benzylidene-p-n-butyl aniline (MBBA) nematic liquid crystal (NLC) for C- a	10.1515/zna-2023-0069
+345478	Wire Medium Structure for Gain Enhancement of Conical Horn Antenna	10.1109/ieecon.2018.8712340
+346645	Beam Deflection Reconfigurable Antenna Based on Metamaterial	10.1109/ieeeconf35879.2020.9329786
+346680	Directive Beam-Steering Patch Antenna Using Adjustable Metamaterial Superstrate	10.1007/978-981-287-990-5_15
+347079	Complementary Folded Line Metamaterial Loaded MIMO Antenna for S-band Applications	10.2528/pierc24060604
+347086	Electromagnetic metamaterial-inspired wideband millimeter-wave antenna for 5G communication	10.1016/j.matpr.2023.03.464
+347097	Design of a reconfigurable radiation pattern metamaterial-inspired monopole antenna	10.1109/mms.2014.7088993
+347162	Series Feeding Network Based on Metamaterial Compensation Lines	10.1109/jmmct.2017.2756082
+347225	Spatially modulated metamaterial array for transmit (SMMArT)	10.1109/radar.2016.7485276
+347226	Design and fabrication of a W-band linear array of planar antennas and study for the enhancement of its radiation proper	10.1109/icmcs.2014.6911390
+347265	Wideband RCS Reduction Based on Polarization Rotation Reflective Metasurface	10.1109/apmc47863.2020.9331614
+347303	Gain enhancement of circular waveguide antennas using near-zero index metamaterials	10.1002/mop.31839
+347600	Optimizing Antenna Gain With a Metamaterial Filter
+347641	Circular polarized small antenna based metamaterial coplanar-waveguide (CPW) transmission line
+347735	A W-band Zero Refractive Index Metamaterial for Side Lobe Reduction of Antenna	10.1109/icmmt52847.2021.9618247
+347773	Semicircular beam-scanning metamaterial antenna with magnetic slot feed	10.1109/aps.2013.6711377
+347997	Reconfigurable Electrically Small Huygens Dipole Antenna with Full Space Radiation Coverage	10.1109/ap-s/usnc-ursi47032.2022.9886862
+348015	Conical horn antennas with enhanced functionalities through the use of metamaterial concepts	10.1109/eucap.2014.6901686
+348024	3D integrated high gain rectenna in package with metamaterial superstrates for high efficiency wireless power transfer a	10.1109/ectc32696.2021.00213
+348132	Dual-band slot antenna using CPW feed line and metasurface
+348246	Study of the new MACKEY III with one-layered structure	10.1109/isap62502.2024.10846108
+348460	Broadband Low-loss Metamaterial-Enabled Horn Antennas	10.1201/9781315364438-2
+348526	Low-Cost Metamaterial-Based Reconfigurable Antenna with Even-Odd Mode Pattern Control Method	10.1109/icmmt58241.2023.10276552
+348603	An Anisotropic Metamaterial Cover Layer for Scan Range Enhancement of Patch-Antenna Phased Arrays in Both Principal Plan	10.1109/ojap.2025.3548005
+348745	Directivity enhancement based on anisotropic zero refraction index metamaterials	10.1109/apmc.2012.6421661
+348978	Dielectric Resonator Antenna Loaded with Metamaterial Polarizer for Circular Polarization	10.1109/nrsc.2019.8734608
+349295	Metamaterials Reconfigurable Multiband Antenna	10.1166/asem.2019.2460
+349323	A Review of Techniques to Design Tunable Antenna Covered with Metamaterial	10.1007/978-981-15-2926-9_2
+349354	Highlights of Antenna Innovations (1974-2024): New developments over recent decades	10.1109/map.2025.3530414
+349381	Pyramidal horn antenna design loaded by metamaterial for performance enhancement	10.1109/nemo.2015.7414989
+349641	Metasurface frequency reconfigurable antenna optimizes using neural network algorithm for wireless applications	10.1515/freq-2023-0417
+349644	Radar Cross Section Reduction Techniques using Metamaterials	10.35940/ijitee.i1016.0789s19
+349791	Decoupling technique of patch antenna arrays with shared substrate by suppressing near-field magnetic coupling using mag	10.1088/1674-1056/26/4/047301
+349844	Solution for Overcoming Interference - Radiation Pattern Reconfigurable Antennas	10.1109/iceaa.2018.8520410
+350055	REDUCING THE CROSS-POLARIZATION PATTERN IN A DUAL-POLARIZED ANTENNA USING SPIRAL AND SPLIT RING RESONATORS	10.31272/jeasd.26.6.4
+350128	Frequency-reconfigurable variode enabled metasurface reflector loaded antenna	10.1088/1402-4896/ad0531
+350242	Printed multiple input multiple output antennas powered by passive metamaterial and defected ground for diverse sixth ge	10.1038/s41598-025-07208-x
+361048	Mutual coupling reduction between neighboring strip dipole antennas using confocal elliptical metasurfaces
+361104	Multilayered Axially Modulated Cylindrical Metasurfaces	10.1109/apusncursinrsm.2018.8608887
+361122	A broadband soft horn antenna with inhomogeneous metasurface coatings	10.1109/aps.2012.6348436
+361142	Bistatic RCS reduction characteristics of flat and curved metasurfaces	10.1109/isanp.2017.8228991
+361164	Design of a modulated dielectric metasurface antenna	10.1109/lapc.2015.7366115
+361216	Transmission Enhancement by Antireflective Metasurface for Ground Penetrating Radar Applications	10.1109/metamaterials.2019.8900906
+361251	Metasurface waveguides applied to matched feeds for reflector antennas	10.23919/eucap.2017.7928750
+361580	An Integrated, Broadband Circularly-Polarized Millimeter-Wave Metasurface-Based Transmit-Array
+361646	Conformal Radome Design Based on Metasurface Technology with Printed Elements	10.1109/comcas52219.2021.9629094
+361656	Design of a Slotted Substrate Integrated Waveguide Antenna using a Metasurface	10.1109/metamaterials52332.2021.9577164
+361731	Novel High Efficiency Wireless Energy Harvesting System Based on Metasurface	10.1109/iws49314.2020.9360163
+361732	Complete Open-Stopband Suppression for Anisotropic Modulated Metasurfaces Scanning Through Broadside	10.1109/metamaterials54993.2022.9920840
+361794	The modeling of metawaveguide for using as a slot antenna array	10.1016/j.aeue.2019.07.009
+361805	Huygens’-metasurface-assisted Reconfigurable Leaky-Wave Antennas with Dynamically-Controlled Radiation Patterns	10.1109/metamaterials49557.2020.9285068
+361823	Efficient Antenna Optimization Using a Hybrid of Evolutionary Programing and Particle Swarm Optimization	10.48550/arxiv.2205.05759
+361910	Frequency Reconfigurable Based Antenna Utilizing Coding Meta-Surface for Future 5G Applications	10.1109/metamaterials.2019.8900901
+361965	3D Tempered Glass-Covered Metasurface Antenna-in-Package Enabling Reliable 5G/6G Smartphone Beam Coverage	10.1109/isap53582.2022.9998731
+362086	Wideband slot antenna array with gain stability based on metasurface	10.1016/j.aeue.2024.155433
+362131	Broadband low-profile and Low-RCS circular polarization metasurface antenna based on hybrid mechanism with characteristi	10.1016/j.aeue.2025.156043
+362158	A Sub-Terahertz Metasurface On-Chip Antenna	10.1109/apcap59480.2023.10470155
+362198	A Switchable Polarization Convertor based on Active Metasurface using Varactor Diode	10.23919/aces-china52398.2021.9581848
+362212	TEM-Wave Excited Single-Layer Printed Metasurface Leaky-Wave Antennas	10.1109/lawp.2024.3376149
+362240	Design Methodology of Single-Layer Dual-Band Metasurfaces for Leaky-Wave Antennas	10.1109/tap.2022.3195510
+362304	Folded Parallel Plate Waveguide Launcher for Surface Wave Antennas at Ku-Band	10.23919/eucap57121.2023.10133698
+362354	A Sub-Terahertz Broadband Metasurface-Inspired On-Chip Stacked Patch Antenna	10.1109/lawp.2025.3543257
+362423	A 2.5D Broadband Non-Reciprocal Metasurface Based on Aperture-Coupled Feed Structures	10.1109/access.2023.3316715
+362445	Pattern-Reconfigurable Metasurface-Antenna Array for Functional Brain Imaging Applications	10.23919/eucap51087.2021.9411500
+362461	Low-profile inductive metasurface for surface wave excitation in L-band	10.1109/ap-s/usnc-ursi47032.2022.9886303
+362527	Optically Transparent CP Coding Metasurface for Low Backscattering and RCS Reduction	10.1109/imws-amp57814.2023.10381342
+362706	Design and simulation for triple-band metasurface slot antenna	10.1063/5.0157399
+362765	Wideband Circularly Polarized Inverted Cup Shaped Hybrid Dielectric-resonator Antenna Over an Asymmetric Jerusalem Cross	10.2528/pierl25010105
+362829	Decoupling of Antipodal Vivaldi Antenna Array with Polarization Conversion Metasurface	10.1109/piers62282.2024.10618386
+362856	A Dual-Band, Polarization-Insensitive, Flexible Rectifying Metasurface for RF Energy Harvesting	10.1109/icmmt61774.2024.10672239
+362859	Diffusive metasurfaces based on transverse magnetized ferrite for reduction of radar cross section.	10.1364/oe.522462
+362915	A Wide-Angle and Polarization-Insensitive Rectifying Metasurface for 5.8 GHz RF Energy Harvesting	10.3390/mi16060611
+362943	A novel dual-function, dual-band, and dual-polarized metasurface-based carpet cloak with low radar cross section	10.1063/5.0268231
+363036	Multi-Radar Near-Field System Employing Multi-Band Non-Interleaved Metasurface for Enhanced Bio-Sensing	10.23919/eucap63536.2025.10999774
+363060	High Performance Millimeter-Wave Antenna Arrays Facilitated by Multifunctional High Dielectric Constant Layer-Mimic Meta	10.1109/tap.2025.3610700
+363092	Aperture-Shared Dual-Band Digital Leaky-Wave Antenna for Intelligent Radiation Control	10.1109/ap-s/inc-usnc-ursi52054.2024.10686511
+363161	Dual-band switchable reconfigurable metasurface reflector/absorber and its application for radar cross section reduction	10.1088/1402-4896/adeccb
+363178	Miniaturized Bandpass Filter Design Utilizing Substrate-Integrated Metasurface in Coupled Dipole-Antenna Array With Harm	10.1109/tap.2025.3567835
+363378	Pattern reconfigurable antenna with circular polarization characteristics using transmissive coding metasurface	10.1016/j.aeue.2025.155795
+364004	Meta-Gaps for Mechanically Reconfigurable Phased Arrays	10.23919/eumc54642.2022.9924498
+364307	Low-Profile Omnidirectional and Wide-Angle Beam Scanning Antenna Array Based on Epsilon-Near-Zero and Fabry-Perot Co-Res	10.3390/electronics14102012
+364395	Planar lens antenna based on low-pass frequency selective surfaces
+364655	A Linear to Circular Polarization Converter Based on Substrate Integrated Waveguide Cavities	10.1109/csqrwc.2019.8799325
+364780	On the Placement of Particle Containing Cylindrical Cavities in a Grounded Dielectric Substrate to Change the Impedance 	10.1109/apusncursinrsm.2019.8888877
+364811	Dielectric Properties of Liquid Crystal Polymer Substrates in the Region from 90 to 140 GHz	10.3390/cryst12020170
+365375	Antenna Arrays Design Based on Hyperuniform Disordered Structure	10.1109/aces-china56081.2022.10065274
+365451	A slotted metagratings leaky-wave antenna with theoretical analysis	10.1088/1402-4896/ad0b4c
+366137	Meta-rectenna array for electromagnetic energy harvesting	10.1016/j.rineng.2025.106167
+366812	Directive metamaterial antenna using high impedance surface	10.1109/icmmt.2004.1411571
+372288	AESA Applications by New Technologies Evolution: Invited Paper	10.1109/past43306.2019.9020749
+372703	Developments in Antenna Analysis and Design: Volume 2	10.1049/sbew543g
+372929	Antennas and Propagation	10.3390/books978-3-0365-1827-5
+373776	Frequency selective lens antenna	10.1049/el:20070087
+374432	Reconfigurable tunable microwave devices using liquid crystal.
+374764	Antennas in Cognitive Radio Systems for 5G Networks: Challenges and Review	10.1201/9781351021746-11
+377061	Study of Small-Size Stacked Fabry-Perot Cavities for Focal Array Applications
+377066	Compact metallic self-polarizing Fabry-Perot cavity antennas with small lateral size
+377170	High Directive Cavity Antenna Based on 1D LHM-RHM Resonator	10.2529/piers061220224149
+377217	Subwavelength resonant cavities fed by microstrip patch array	10.1109/iwat.2009.4906902
+377302	Mm-wave low-profile reflection polarizer	10.1109/imws3.2011.6061870
+377398	Novel reconfigurable leaky-wave aperture with tunable directivity	10.1109/aps.2005.1551571
+377492	A Method of Side-lobe Suppression for Reactance Modulated Antennas	10.23919/eucap48036.2020.9136067
+377536	Thin magneto-dielectric coatings for hybrid-mode horn antennas	10.1109/aps.2010.5561665
+377578	Antennes quasi-optiques reconfigurables à grande ouverture aux fréquences millimétriques
+377692	Printed Periodic Structures in Support to 5G Network Antennas	10.1007/978-3-030-87605-0_4
+377757	Design of a dual-frequency highly-directive planar antenna with meta-surfaces	10.1109/lapc.2010.5666172
+377760	Fast MBF approach for reflectarrays analysis	10.1109/eucap.2014.6902352
+377810	Localization of buried object using Backpropagation Nueral Network	10.1109/aps.2012.6349192
+377974	Width-modulated microstrip line unit cell: A quasi-periodic combinational sequence for holographic array applications
+378066	On the use of external MATLAB-based optimization with full-wave simulation to design resonant cavity antennas (Special s	10.1109/compem.2017.7912855
+378100	Circularly-Polarized Double-Curvature Conformal Leaky-Wave Antenna Based on Holographic Principle	10.23919/eumc61614.2024.10732330
+378178	Leveraging Symmetry in the Analysis of Mirror-Symmetric Multilayered Periodic Structures With Application to LP-to-CP Co	10.1109/tap.2023.3285364
+378198	Reconfigurable THz Fixed-Frequency Beamscanning Through a Liquid-Crystal-Loaded Leaky Waveguide Operating in Its Fundame	10.1109/access.2023.3306950
+378201	Multifunction Applications of Filtering Dielectric Resonator Antenna Based on Liquid Crystal	10.3390/s24010115
+383969	The optimum designing method for wide bandwidth meander-line circular polarizer	10.1109/isape.2000.894711
+385766	Angular Localization of Wideband Sources using a single port metamaterial receive Antenna	10.23919/eucap53622.2022.9769481
+385795	Electric Beam-Steering Metamaterial Leaky-Wave Antenna	10.1109/iceaa.2019.8879060
+385809	Metamaterial loaded on horn antennas for DVB-T application	10.1109/lapc.2011.6113965
+385899	A Broadband Metamaterial Aperture Antenna with Focused Beam	10.1109/icmmt58241.2023.10277580
+385927	Enhanced Bow-Tie Antenna Array With Composite Reflector and Metamaterial Lens for GPR	10.1002/mop.70477
+385948	Spatially modulated metamaterial array for transmit (SMMArT) and slow-leaky-wave antennas	10.1109/array.2016.7832580
+385972	VARIABLE RADIATION PATTERN FROM CO-AXIAL PROBE FED RECTANGULAR PATCH ANTENNA USING METAMATERIALS	10.15623/ijret.2015.0408046
+385987	SRR Metamaterial Lens Design	10.21597/jist.458554
+385989	A Binary Metamaterial for Planar Antennas	10.1109/incit60207.2023.10413000
+386148	Reducing Antenna Leakage in Quasi-Monostatic Satellite Radar Using Planar Metamaterials	10.3390/aerospace11121037
+386166	Design and development of ultra-broadband THz metamaterial MIMO antenna with efficient diversity parameters optimized wi	10.1038/s41598-026-40351-7
+386252	Multifunctional Antenna-Filter/Polarization Converting-Antenna Metamaterial Featuring Wideband Tx/PC/Rx Behavior	10.1109/tap.2025.3637596
+386344	Optimization of High-Performance Microstrip Antenna Design Through Machine Learning-Enhanced Parameter Sweeping Techniqu	10.1109/iccpct65132.2025.11176481
+386392	Broadband high gain and low RCS metamaterial patch antenna
+386418	A Slot Array Cavity Backed SIW Metamaterial Antenna for Satellite Applications	10.2528/pierb24101702
+386449	Design Of Printed MIMO Antenna With Metamaterial Matching Network For LTE Mobile Handset Application
+386546	Photodiode-coupled active metamaterial antenna with boosted radiation efficiency	10.1109/aps.2013.6711298
+386552	Compact lens antenna with high-directivity based on zero-index metamaterials	10.1109/apmc.2015.7411685
+386578	Frequency scanning antenna arrays with metamaterial based phased shifters	10.2298/fuee1903449b
+386704	Development of a Metalens for Radio Wave Ground-Penetrating Radars	10.3390/app13020911
+386713	All-Metal Metamaterial Based Leaky Wave Antenna with High Power Capacity and Fixed Frequency Beam Scanning	10.1109/iceict61637.2024.10670768
+386731	Gain enhancement of telemetry antenna using metamaterial	10.1109/iaim.2017.8402634
+386786	Multi-target Vital Sign Detection Using Metamaterial Leaky Wave Antenna-Integrated Super-Regenerative Oscillator	10.1109/rfit52905.2021.9565286
+387017	Air and Metal Vias Combined Metamaterial-Based Lens for Radiation Performance Enhancement of Short-Pulse Tapered Slot An	10.3390/electronics10222845
+387104	Design of Miniature Planar Antennas for 5G Systems	10.11648/j.awcn.20210701.11
+387505	Low-Cost Small B5G Antenna of a Metamaterial Toughening the LoS Signal in Indoor Propagation	10.1109/ictc58733.2023.10392531
+387735	Modeling a tunable plate in a leaky wave antennaa).	10.1121/10.0039553
+387749	Electrically Small Huygens Dipole Array for 5G Wireless Power Transfer Enabled IoT Applications	10.23919/isap47053.2021.9391183
+387800	A Metamaterial Antenna with Programmable Spatial and Transient Radiation Beams by Using Monolithically Integrated RF-MEM	10.1541/ieejsmas.138.106
+388171	A smart antenna based on metamaterial	10.1109/aps.2015.7305539
+388189	Simulation and experiment study of horn antenna loaded with ENZ metamaterial	10.1109/isape.2016.7833947
+388414	A 77-GHz Quasi-Monopulse Tracking Radar with Metamaterial Lens and Transceiver Feeds	10.23919/eumc61614.2024.10732521
+388709	Wirelessly Powered Internet-of-Things Sensors Facilitated by an Electrically Small Egyptian Axe Dipole Rectenna	10.1109/apmc46564.2019.9038497
+388810	Metal metamaterials: The core of electrically-fed antenna multi-performance optimization	10.15302/frontphys.2026.055301
+388823	INVESTIGATION OF THE INFLUENCE OF THE METAMATERIAL PYRAMIDAL HORN INTEGRATED INTO THE CONSTRUCTION ON THE DIRECTIONAL DI	10.36622/vstu.2020.16.5.016
+389013	Influence of metamaterial surface impedance on patch antenna coupling	10.1109/metamaterials.2016.7746483
+389023	Frequency agile metamaterial-based directive cavity antennas	10.1109/ursigass.2011.6050683
+389190	Design of planar wideband surface-wave excited substrate integrated waveguide horn antenna loaded with metamaterials	10.1002/mop.33559
+389258	Wide Beam Steering by Leaky Wave Antenna with Liquid Crystal-based Phasing Structure and Metamaterial-based Radiating Ap	10.1109/ap-s/usnc-ursi47032.2022.9886736
+389341	Experimental investigation on ultra-low power metamaterial for back-scatter communication through ice	10.1049/ell2.70110
+389416	A novel metamaterial power divider optimized by artificial neural network	10.1063/5.0142569
+389448	Bilayer split-ring chiral metamaterial based reconfigurable antenna for polarization conversion	10.1515/freq-2020-0182
+389685	Metamaterial enhanced phased-array antenna	10.1109/iceaa.2013.6632416
+389744	Closely Spaced Miniaturized MIMO Antenna for X and Ku Band Applications Using Metamaterial	10.2528/pierm24040903
+389861	Metamaterial antennas for 5G and beyond	10.1049/pbte093e_ch3
+389875	Metamaterial-based Fabry-Pérot leaky wave antennas: low profile, high directivity, frequency agility and beam steering	10.1088/1757-899x/44/1/012013
+389908	A High Gain Patch Antenna Based on Zero Refractive Index Metamaterials	10.1109/isemc48616.2019.8986059
+389963	Design of multi-beam antennas with Mu and Epsilon-Near-Zero metamaterials	10.1109/isape.2012.6408928
+390203	RF Metamaterials for Foliage Penetration (FOPEN) Application	10.21236/ada572490
+390418	Multibeam antennas with customized elevation angles based on near-field magnetic field coupling of metamaterials	10.1088/1361-6463/ac8c4f
+390449	Analysis and optimization of electromagnetic scattering characteristics of two-dimensional metal airfoil covered with me	10.1088/1742-6596/1633/1/012019
+390605	Compact 8-port MIMO Antenna for Hot-spot Applications Based on Embedded Double-negative Metamaterial Split Ring Resonato	10.2528/pierm24082704
+390884	Design of a novel rectenna array based on metamaterials with embedded diodes for low power harvesting	10.1109/cama.2016.7815741
+390901	Beam-tilting antenna with metamaterial loading	10.1109/piers.2016.7735763
+390932	A Circularly-Polarized Zero Beam-Squinting Leaky-Wave Antenna Using NRI-TL Metamaterials with Increased Gain	10.23919/eucap51087.2021.9410913
+390972	Dual-band ambient energy harvesting systems based on metamaterials for self-powered indoorwireless sensor nodes	10.1017/s1759078721001641
+391073	Review of Metamaterial-Based Antennas: Shaping the Future of 5G Mobile Communication	10.1109/icosec61587.2024.10722757
+392955	Reconceiving Impedance Matching and Mismatching to Mitigate Bias-Drift in Insertion Loss of Liquid Crystal Phase Delay L	10.4302/plp.v17i1.1333
+408378	A CPW-fed dual-band high gain antenna using metasurface
+408384	Wideband circularly polarized metasurface backed aperture antenna
+408618	Design of Millimetre Wave Phase Shifting Periodic Metasurfaces	10.1049/cp.2018.0414
+408677	Flexible low-scattering metasurface utilizing randomly distributed elements of variable sizes	10.1109/iwem.2016.7504882
+408734	Monostatic RCS reduction characteristics of flat and curved metasurfaces	10.1109/compem.2017.7912785
+408871	On the use of a metasurface prism in gap-waveguide technology to reduce the dispersion of leaky-wave antennas	10.1049/cp.2018.0775
+409175	A compact dual-band patch antenna enabled by complementary split ring resonator loaded metasurfaces	10.1109/piers.2016.7735226
+409270	Mutual Coupling Reduction of Closely E/H-coupled MIMO Antennas through Metasurfaces
+409303	Ultra-wideband low radar cross-section metasurface and its application on waveguide slot antenna array	10.1088/1674-1056/27/11/114101
+409359	Enhancing Performance of a 60 GHz Patch Antenna Using Multilayer 2D Metasurfaces	10.1007/978-981-15-6259-4_13
+409373	Circular Polarization of MACKEY Q-Type	10.1109/isap53582.2022.9998756
+409401	Comparison of a slotted SIW antenna covered with metasurface vs. a traditional array	10.1109/iwat54881.2022.9811063
+409471	THz Leaky-Wave Antenna Beam Steering With Low Loss Dynamic Tuning	10.1109/ieeeconf35879.2020.9330438
+409525	A Miniaturized Frequency-reconfigurable Rat-race Coupler Based on Metasurface	10.1109/imws-amp49156.2020.9199659
+409573	Dual-Polarized SIW-Based Metasurface Leaky-Wave Antenna	10.1109/metamaterials54993.2022.9920718
+409605	Metasurface Reflective Polarization Converter Based Dual-Band Circularly and Linearly Polarized Antenna	10.1109/ap-s/usnc-ursi47032.2022.9886594
+409672	Highly Unidirectional Slot Antenna Using Transmissive and Reflective Metasurfaces for WLAN and WiMAX Applications	10.23919/apmc.2018.8617393
+409695	Meta-waveguide analysis and implementation for using as a slot array antenna	10.1017/s1759078719001132
+409735	Substrate-Superstrate Leaky-Wave Antenna with Interleaved Metasurfaces for Directivity Improvement	10.23919/eumc.2019.8910840
+409758	Implementation of Magnetoelectric Dipoles in Metasurfaces for 5G Applications	10.1109/ojap.2022.3217339
+409781	Optically Transparent Metasurface-Based Wideband Antenna for mmWave 5G Mobile Devices	10.23919/apmc55665.2022.9999824
+409786	Compact Reconfigurable Antennas	10.1002/9781119535096.ch6
+409854	METASURFACE INCORPORATED FREQUENCY RECONFIGURABLE PLANAR ANTENNA FOR WIRELESS APPLICATIONS	10.2528/pierc21052703
+409865	Frequency-reconfigurable dielectric resonator antenna using metasurface	10.1017/s1759078721001215
+410022	A Low Profile Wideband Circularly Polarized Patch Antenna Using Metasurface	10.2528/pierc24041401
+410046	A Partially Grounded Wideband Metasurface-Based Circularly Polarized Patch Antenna With Enhanced Gain	10.46620/ursiemts25/ksue4595
+410112	A Phase Gradient Metasurface Antenna Working at 5G Band for Electric Power Communication Network	10.1007/978-981-16-6554-7_160
+410135	W-Band Phase Shifter Based on Metasurface with Built-In PIN Diodes	10.1134/s1062873823705123
+410268	A Transparent X-Band Leaky-Wave Antenna With a Sector Pattern for On-Glass Applications	10.1109/lawp.2024.3471993
+410284	Broadband Energy Harvesting Metasurface Covering WiFi band with Wide-Angle Incidence	10.1109/isap57493.2023.10388729
+410341	Tuneable millimetre-wave leaky wave antenna based on Air-bridged Schottky diodes	10.23919/eucap57121.2023.10132984
+410388	Polarisation Insensitive Transparent Metasurface with Dual pass band and Dual stop band for Wide-Incidence Angle Coverag	10.1109/isap53582.2022.9998581
+410557	Frequency agility of dielectric resonator using top-loaded rotatable anisotropic metasurface	10.1002/mop.33869
+410577	An Ultrawideband Low-Scattering Antenna With Hybrid-Mechanism Microfluidic Metasurface	10.1109/tap.2025.3595892
+410598	Experimental Validation of a Reconfigurable Coaxial Metasurface Radar Absorber Using Varactor Diode Tuning	10.1109/metamaterials58257.2023.10289133
+410607	Reconfigurable RCS Reduction based on Broadband Metasurface Absorber	10.1109/csrswtc60855.2023.10427454
+410643	Polarization Reconfigurable Antennas	10.1002/9781119535096.ch4
+410737	Reflecting/Absorbing Dual-Mode Textile Metasurface with AI-Driven Parametric Studies	10.23919/eucap60739.2024.10501409
+410787	Design of Frequency Reconfigurable Antenna Based on Metasurface	10.1109/iccc54389.2021.9674400
+410809	Surface Wave Suppression for Improved Isolation and Bore-Sight Gain Based on Dipole Moment Conversion	10.1109/tap.2022.3211339
+410937	5G/6G wave efficient window glass utilising surface mount passive metasurface for enhancing microwave transmission	10.1049/mia2.12546
+410993	A Single-fed Broadband Circularly Polarized Antenna Based on Rotating Metasurface	10.2528/pierc24061201
+411006	Synergistically Optimized Vivaldi Array with SSPP Decoupling and Metasurface Gain Enhancement	10.2528/pierl26011004
+411053	A circularly polarized 12-port MIMO antenna with an integrated diagonal Split-ring Metasurface for Sub-6 GHz wireless sy	10.1016/j.aeue.2026.156271
+411094	Design, Fabrication and Measurements of a Single-Layer X-Band Miniaturized Patch Antenna with Metasurface for 0.5U and 1	10.21272/jnep.17(3).03002
+411194	A Leaky-Wave Beam Scanning Antenna with PIN Diodes	10.1109/iceict61637.2024.10670736
+411195	The Evolution of Antenna Technology: Artificial impedance surfaces	10.1109/map.2024.3405340
+411214	A Dual-Band, Wide-Angle, Polarization Insensitive Metasurface-Based RF Energy Harvester	10.1109/ap-s/inc-usnc-ursi52054.2024.10686263
+411234	Transparent Metasurface to Improve Transmission Through Glass for mm-Wave Arrays in Phones	10.1109/lawp.2024.3525389
+411242	Substrate size impact on the radiation pattern of a sub-THz printed antenna	10.24425/ijet.2026.157900
+411400	Design and Analysis of a L-Band Metasurface Based Bandpass Filter for GPS Application	10.1109/upcon62832.2024.10983749
+411432	An On-Body Flexible Wireless Energy Harvesting Metasurface Operating in 5.8 GHz Band	10.1109/ap-s/inc-usnc-ursi52054.2024.10685907
+411576	Highly Penetrative Chest-Worn Metasurface for Multi-Angle RADAR-Based Vital Sign Monitoring	10.1109/embc58623.2025.11254369
+411647	All-Angle Scanning Leaky-Wave Antennas and Surface-Wave Routing by Reconfigurable Metasurfaces
+411716	Simultaneously Enhancing Radiation and Aperture Efficiencies of Leaky Wave Antennas Using Discrete Metasurfaces	10.1109/tap.2025.3571590
+411887	Conformal high-efficiency ultra-thin flexible rectifying metasurface with a simple structure.	10.1364/oe.543264
+411923	Design of Simple Dual-Band RF Energy Harvester Using CSRR Metasurface for Low-Power Devices	10.1109/tmtt.2025.3580804
+411995	Enhanced gain and isolation of a novel flexible polyimide terahertz antenna based on metasurface integration for next-ge	10.1007/s40042-025-01531-2
+412477	Compact H-Plane CLAF-SIW Horn Antenna With Phase Front Correction	10.1109/access.2025.3585567
+412665	RFGlass: Optically Transparent Transmissive Metasurface for Coverage Expansion	10.1109/mcom.001.2400250
+412684	A Frequency-Agile Filtering Metasurface Antenna with Single, Dual, and Wideband Reconfigurability	10.1109/icmoce64100.2025.11077033
+413111	Omnidirectional Horizontal-Polarized Antenna with Low-Loss Epsilon-Near-Zero Feeding Network	10.1109/apmc60911.2024.10867734
+413813	Split-ring Resonator Antennas Closely Arranged for High-speed MIMO Communication
+413957	Wideband polarization rotator based on frequency selective surfaces	10.1109/iceaa.2016.7731414
+413963	Enhanced Beam Scanning Angle using Radome Design for Phased Array Antennas	10.1109/apmc46564.2019.9038474
+413999	Characterization of Nematic Liquid Crystal using Complementary FSS in D-band	10.1109/ap-s/usnc-ursi47032.2022.9886671
+414279	A high power polarization converter based on rectangular aperture frequency selective surface	10.1109/ivec.2017.8289596
+414333	A Integrated Design for Structure and EM Stealth of Microsatellite	10.1109/icmmt52847.2021.9618612
+414359	Planar Lens Antenna with Enhanced Directivity Based on Miniaturized Element Frequency Selective Surface	10.1109/iceict.2019.8846417
+414435	A Machine Learning-Based Approach for Antenna Design Using Class_Reg Algorithm Optimized Using Genetic Algorithm	10.22214/ijraset.2021.39097
+414468	Wearable Vital Sign Sensing Radar Antenna with Moving Clutter Immunity	10.1109/rfit49453.2020.9226235
+414511	A Smart Monitoring Patients For Remote Quarantine Using Disposable RFID Wristband Tag Technology	10.1109/apace62360.2024.10877377
+414992	A New Beam-Scanning Mechanism for Leaky Wave Antenna Based on Metagratings	10.1109/iceict51264.2020.9334298
+415151	A new leaky wave antenna using wire-loaded metagratings: The theoretical analysis and implementation	10.1002/dac.5162
+415218	A novel Wideband Frequency-Selective Polarization Converter for Reducing Backward-Scattering	10.1109/iccem60619.2024.10558807
+415464	Hyperuniform Radiation-Scattering Meta-Device for Scattering Suppression at Grazing Incidence	10.1109/lawp.2025.3555995
+415488	Hexagonal-shaped Frequency Selective Surface Based Cross-Polarization Converter for Ultra-wide and Narrow Band Applicati	10.1016/j.fraope.2025.100347
+417138	Metamaterial-based dual-band circularly-polarised antenna for GNSS application
+417481	Utilization of metamaterials for wide angle impedance matching (WAIM) in phased array antennas	10.1109/aps.2009.5172272
+417832	Bidimensional phase-varying metamaterial for steering beam antenna	10.1117/12.724568
+417858	High-Gain Fabry-Pérot Cavity Antenna with Planar Metamaterial Superstrate for Wibro Base Station Antennas	10.5515/kjkiees.2008.19.12.1367
+422763	A metamaterial ring with applications in broad band antennas used in radio astronomy and satellite communications	10.1088/1748-0221/17/06/p06041
+424393	DESIGN ISSUES OF DOPPLER RADAR FOR HEART RATE SENSING - A SYSTEMATIC REVIEW	10.4015/s1016237220500386
+425821	A Multifuntional Frequency-selective Polarization Converter for broadband backward-scattering reduction	10.48550/arxiv.1911.10018
+425984	A New Fuzzy Controlled Antenna Network Proposal for Small Satellite Applications	10.32604/cmc.2022.023453
+426126	Pattern reconfigurable metamaterial antenna for 5G base station network
+426493	Fully-metallic, Low-dispersive, Leaky-wave Fed Lens Antenna for 60 GHz Base Station Applications	10.1109/metamaterials.2018.8534136
+426952	Frequency Reconfigurable Near-Zero Refractive Index Material for Antenna Gain Enhancement Applications	10.1590/2179-10742022v21i2259409
+427755	A High-Isolated CPW-Fed Multi-Band Metamaterial Inspired MIMO Antenna for Wireless Applications	10.1007/978-981-15-8597-5_19-1
+427840	On the use of metasurface prism in gap-waveguide technology to reduce the dispersion of leaky-wave antennas	10.1049/cp.2018.0775
+429466	19th International Conference on Applied Electromagnetics and Communications	10.1109/icecom.2007.4544493
+430314	Wireless Power Transfer for 6G Network Using Monolithic Components on GaN	10.30564/jeisr.v3i1.3549
+430963	A Compact Negative Index Metamaterial-Inspired 2 × 2 MIMO Antenna with Enhanced Isolation for Wi-Fi 7 Applications	10.1007/978-981-13-0261-9_59-1
+430981	Wideband Isolation and Gain Enhancement of Sub-6 GHz MIMO Antenna Using an Asymmetric Epsilon Negative Metasurface Refle	10.1007/978-981-97-6714-4_21
+431438	Novel Broad Band FSS Dual-Layer Circular Polarizer Based on Quarter Wave Plate	10.18178/ijiee.2016.6.1.591
+431584	Radar Cross-Section Reducing Metamaterials	10.1002/9781394167074.ch16
+431993	Metamaterial for Future Generation Wireless Communications	10.1201/9781003358152-3
+432066	Advancements in Edible Antennas	10.4018/979-8-3693-8799-3.ch013
+432127	A novel wideband, high-performance slot-free CPW-fed antenna with a double-layer PBG structure featuring quasi-periodic 	10.1016/j.sciaf.2025.e02906
+432278	Developments In Antenna Analysis And Design
+432705	RETRACTED ARTICLE: A metamaterial-based superstrate inspired circularly polarised MIMO antenna with enhanced gain and ba	10.1007/s11082-023-05305-7
+432848	Consideration of MACKEY Q type miniaturized with two short-circuit plates	10.1587/comex.2022xbl0186
+433388	Analysis and design of new electronically reconfigurable periodic leaky-wave antennas	10.31428/10317/5345
+434516	Design of a Wideband Right-Angle CPWG-to-Waveguide Transition for Ku-Band Applications	10.1109/lmwt.2024.3518843
+434528	Dual-band Polarizing Screen Based on Self-Supported Metallic Structures	10.23919/eucap48036.2020.9135241
+435464	Wide Band Single-Pole Circularly-Polarized Fabry-Perot Antenna
+435784	Conformal Modulated Reactance Surface Synthesis for Leaky-Wave Radiation	10.1109/aps/ursi47566.2021.9704366
+435819	Rectifying Surface Implemented with a Coupled Array	10.1109/rws45077.2020.9050125
+435850	Measurements of the radiation performance of a planar meta-surface based on dipoles and wires	10.1049/ic.2007.1396
+436107	Circuital Analysis of Full-Metal Polarisers Based on 3D Unit-Cells	10.23919/eumc.2018.8541502
+436175	Reconfigurable Bowtie Antenna Using a Nematic Liquid Crystal	10.1109/cama57522.2023.10352709
+436283	Efficient dispersion analysis of 2-D high-gain Leaky-Wave Antennas
+436396	Technologies et concepts nouveaux d'antennes planaires pour systèmes de communication : structures passives et actives	10.1016/s0151-9638(10)70020-x
+436507	Reflection phase characteristics of a uniform 1-D EBG superstrate for tri-band directivity enhancement
+436711	Synthetic-function analysis of large printed structures	10.1109/aps.2003.1219418
+436742	Monostatic superscattering in cylindrical structures	10.1109/comcas.2013.6685257
+436750	Application of the NUFFT to the analysis and synthesis of aperiodic arrays	10.1109/iceaa.2017.8065345
+436798	Comparison between ray tracing and ray launching semianalytical methods for computing the radiation characteristics of a	10.1002/mop.28764
+436813	Quasi periodicity in moiré patterns and a numerical approximation method of dual weaves	10.1109/aps.2015.7305199
+436849	Meta-surfaces for antenna applications	10.1049/ic.2007.1447
+436995	Additive Manufacturing and Liquid Crystals for New Millimeter-Wave Devices	10.1109/lamc.2018.8699025
+437015	New Beamwidth Formulas for 1-D Leaky-wave Antennas: A Review	10.1109/piers-spring46901.2019.9017418
+437123	Characterization and Comparison of Formulas for Optimizing Broadside Radiation and Null Beams in 2D Leaky-Wave Antennas	10.1017/s1759078724001338
+437126	Dielectric Bull-Eye Leaky Wave Antenna with Broadside Radiation Pattern	10.23919/eucap57121.2023.10133169
+437263	Control of Surface Reflection Phase by Multiple Embedded Width-Modulated Microstrip Resonators
+437297	Tailoring the radiation pattern of patch antennas by using soft/hard surfaces
+437363	Enhanced Integral Equation analysis of multilayered periodic structures useful for the design of reflectarray antennas	10.1109/iceaa.2015.7297080
+437551	Comparison between Specialized Quadrature Rules for Method of Moments with NURBS Modelling Applied to Periodic Multilaye	10.3390/electronics9122043
+438126	Analysis of the EM coupling between satellite antennas
+446598	On the Utility of 3D Printing for the Design of Meanderline Polarizers	10.1109/apwc52648.2021.9539856
+446681	Analysis of scattering characteristics for strip grating sandwiched between multi-dielectric layers under oblique incide	10.1109/icmmt.2010.5525054
+447947	A Numerically Stable Polygon-Based Parameter-Topology Hybrid Optimization for Efficient Antenna Design	10.1109/lawp.2025.3592809
+448931	Advertisement display screen based on metamaterial satellite antenna
+448957	Metamaterial-Inspired Decoupling of MIMO Antennas for Wireless Systems	10.12720/jcm.21.2.226-232
+449032	Dual-band omnidirectional circularly polarized wave antenna using metamaterial
+449080	Design and Implementation of Metamaterial Loaded Planar Antenna for 5G Applications	10.56726/irjmets89025
+449161	The future of automotive radar - Leveraging metamaterial antennas and intelligent algorithms	10.1007/978-3-658-21194-3_113
+449344	Experimental Validation of Metamaterial-Engineered Decoupling in Ultra-Compact MIMO Antennas with Enhanced Electromagnet	10.1016/j.ijleo.2026.172712
+449753	Metamaterial-based feed antenna with dual-polarized elliptical radiation beam	10.1109/apcap.2017.8420482
+449924	Metamaterial patch antenna radiation pattern agility	10.1007/s00339-013-8037-0
+450060	Bandwidth enhancement of a horn antenna at X-band by using metamaterials	10.1109/isfee.2016.7803153
+450120	Agile radiation pattern control of metamaterial microstrip antenna	10.1007/s00339-016-0640-4
+450411	Literature Review on Multiband, High Gain Antenna Design for Terahertz Applications	10.1109/eleco64362.2024.10847155
+450534	Electrically Small Circularly Polarized Rectenna with High Power Conversion Efficiency for Powering IoT-Based Health Car	10.1109/mapcon65020.2025.11426660
+450577	Understanding the behavior of miniaturized metamaterial-based dipole antennas in leaky wave regime	10.1007/s00339-011-6656-x
+450596	Rectifier integrated triple-band microwave absorber for efficient wireless power transmission	10.1080/02726343.2025.2495126
+450617	Exploring Metamaterial Applications in the Design of Beam Steering Antennas	10.46610/jorfmct.2024.v01i01.002
+450746	A metamaterial-enabled design enhancing decades-old short backfire antenna technology for space applications	10.1038/s41467-018-08032-w
+450870	Research on a Frequency Tuning Method using Metamaterials for Microwave Patch Antennas	10.1109/aiars63200.2024.00183
+451056	The Role of Metamaterials in Advancing Wireless Communications Through Signal Enhancement and Energy Reduction	10.21070/acopen.10.2025.12852
+451363	Multirange antenna of circular polarisation with metamaterial
+451562	Miniaturized double-frequency circular-polarization metamaterial microstrip antenna
+452082	Control of radiation on Metamaterial Leaky Wave Antennas with wing-shaped structures	10.1109/aps.2012.6349276
+452153	Design of Left-Handed Material Microstrip Antenna	10.23919/aces48530.2019.9060441
+452259	Beam scannable 4×4 patch array antenna using tunable metamaterial phase shifters	10.1109/metamaterials.2014.6948557
+452372	Recent Development of Super-Regenerative Oscillator (SRO)-Based Vital Sign Radar Sensors	10.1109/imbioc52515.2022.9790113
+452444	A Method of Using Polarization Converters to Reduce Antenna Mutual Coupling	10.23919/aces-china66523.2025.11332578
+452495	A Low Loss Broadband Metamaterial Based High Gain W-band Flat Lens Antenna for Radar Application	10.1109/indicon.2017.8487489
+452599	Frequency Reconfigurable Antenna using Advanced Materials: A Study	10.1109/icaeca63854.2025.11012343
+452664	New active reflector antenna made of computer-controlled metamaterial	10.1117/12.2630879
+452819	Composite wave-absorbing structure combining thin plasma and metasurface	10.1088/2058-6272/aca13e
+452931	Performance Analysis of Routing Data Packets Energy Efficient in WSN Communication using LEACH Algorithm	10.1109/icssas66150.2025.11081081
+453022	A Wideband and Wide-Scanning Phased Array Antenna With Mushroom-shaped Metasurface for RF Energy Harvesting and Wireless	10.1109/apcap62011.2024.10881131
+453598	HALF-WAVE DIPOLE WITH AN ACTIVE REFLECTOR BASED ON OPTO-CONTROLLED METAMATERIAL	10.36622/vstu.2021.17.4.010
+453771	High-gain metamaterial for satellite antenna applications
+453805	Metamaterial satellite antenna and satellite receiving system
+454066	On the design of metamaterial inspired wideband slotted MIMO antenna for 5G applications	10.1080/21681724.2025.2531347
+454333	An initial study for designing VHF compact antennas using the planar metamaterial waveguide for distributed array to an 
+454527	A Circularly-Polarized Horn Antenna with Tunable Handedness Using Chiral Metamaterial Loading	10.1109/apusncursinrsm.2018.8609263
+454602	Metamaterial-Inspired Meandered Leaky-Wave Antenna with Fast Beam Scanning	10.1109/ieeeconf35879.2020.9330349
+454701	Predictive modeling of far-field pattern of a metamaterial antenna	10.1109/metamaterials.2014.6948556
+454719	Metamaterial Antennae: Functionalized Metamaterials Enable Frequency and Polarization Agility in a Miniaturized Lightwei	10.1002/aelm.201670008
+454776	Design and simulation of a S-band high gain antenna with metamaterial lens	10.1109/csqrwc.2011.6037009
+455011	Computer controlled active antenna with metamaterial	10.1117/12.2669189
+455184	Metamaterial Integrated Radar Sensors for Location Tracking and Vital Sign Detection	10.1109/rfit49453.2020.9226169
+455213	Beam Steering Microstrip Antenna Using an Agile Spherical Cap Metamaterial Lens	10.1007/s11664-021-08952-2
+455436	A Method for Improving the Detection Range of the 60-GHz Radar With a Metamaterial Radome	10.1109/trs.2023.3334244
+455566	Square-slotted THz metamaterial-inspired MIMO antenna design optimized with machine learning for TWPAN networks and next	10.1038/s41598-026-41207-w
+455745	Dual-band shared-aperture high-gain metamaterial lens antenna	10.1117/12.3088336
+455848	Design and Performance Analysis of Reconfigurable Metamaterial Antenna for Wireless Applications	10.48175/ijetir-9203
+455984	MCML-BF: A Metal-Column Embedded Microstrip Line Transmission Structure with Bias Feeders for Beam-Scanning Leakage Ante	10.3390/s24113467
+456779	A Metamaterial-Inspired Broadband Two-Element MIMO Antenna with Self-Isolation for 5G New Radios N77, N78, and N79	10.1080/03772063.2026.2621222
+456949	Circularly Polarized MACKEY with Improved Axial Ratio	10.1109/iwem52897.2022.9993575
+457145	Flat Hyperbolic Lens antenna in Gap Waveguide at 300 GHz	10.1109/metamaterials54993.2022.9920765
+457337	Investigation of Beam Scanning Characteristics for 29.5 GHz Metamaterials Leaky-wave Antenna Using Variable Capacitance	10.1109/gsmm53818.2022.9792343
+457511	A High-Performance Microstrip Antenna Loaded with a Negative Refractive Index Metamaterial Lens	10.1109/icmmt61774.2024.10671633
+457512	Metamaterial-based compact cylindrical base station antennas	10.1109/aps.2013.6710798
+457648	Antenna Efficiency Optimization Using Advanced Materials and Structures	10.71465/ajame.273
+457663	Wireless transfer of power by a 35-GHz metamaterial split-ring resonator rectenna
+457931	Wide Band Gain Enhancement of a mm Wave Conical Horn Antenna with a Metamaterial Lens	10.23919/eleco54474.2021.9677804
+458067	Single-layer dipole antenna with large angle beam deflection and frequency scanning capability	10.1002/mmce.23445
+458111	Comparison of a New Anisotropic Metamaterial Cover Layer with a Conventional Dielectric-Slab for Wide-Angle Scan-Range E	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266733
+458154	A Novel Design of Non-Uniform Limited Scan Array Based on Tri-Polarized Metamaterial Element	10.1109/access.2025.3587747
+458167	Implementation of a PN junction rectifying diode in a metasurface for efficient electromagnetic energy harvesting	10.1109/cleoe-eqec.2017.8087653
+458192	On Maximum Received Power in Rectenna Structures	10.1109/piers59004.2023.10221466
+458384	Metamaterial Antenna Designs for Next-Generation Wireless Communication Systems	10.1109/icoeit63558.2025.11211689
+458405	Performance of 5G Antennas for Wireless Image Transfer Using Software-Defined Radio Platform	10.1109/mapcon65020.2025.11425991
+458565	Metamaterial-based Antenna Design for Compact IoT Devices	10.1109/icoeca68095.2026.11485223
+458569	Metamaterial Antennas for 5G & Beyond: A Comprehensive Review of Advances, Challenges and Future Directions*	10.1109/ihcsp63227.2024.10959886
+458649	High-gain metamaterial antenna
+458754	Frequency reconfigurable metamaterial resonant antenna
+459027	Design of a Metamaterial-Based Low-Profile Antenna Mounted on LEO/Cube Satellites
+459068	A Compact Metamaterial Based Circular Polarization Antenna For Wireless Applications
+459246	Cross polarization discrimination enhancement of a dual circular polarization antenna array using metamaterials	10.5013/ijssst.a.17.35.18
+459264	Design and Assessment of the Performance of a Bidirectional Metamaterial Spacer in a Compact Multiple-Antenna System
+459267	Sequential Rotational Array Antenna to Enhance the Gain of a New Compact Metamaterial Circular Polarization Radiator
+459384	Half-Duplex/Full-Duplex MU-mMIMO: Metamaterial-Based Large-Scale Array & Hybrid Beamforming Design	10.1007/978-3-032-09195-6
+459565	Contribution of metamaterials to improvement of scan performance and reconfigurability of phased array antennas	10.1109/radar.2014.7060392
+459856	Antenna Miniaturization Techniques for IoT Applications	10.71465/ajame.79
+459921	Sidelobe Suppression for Metamaterial Phased Array Antenna Using Irregular Subarrays Design Method	10.1109/icmmt65948.2025.11189000
+460335	Frequency Agile Bilayer Metamaterials for Radar Cross-Section Reduction	10.1007/s11664-024-11394-1
+460341	Enhanced Frequency-Beam Scan by a Metamaterial ULWA With Multiple Lorentz Resonances	10.1002/mop.70657
+460348	Active Metamaterial Antenna with Programmable Functionality for 5G and IoT communications	10.1109/icmmt49418.2020.9386443
+460521	RCS Reduction Analysis of Helicopter's Strong Scattering Sources Covered with Absorbing Materials	10.1109/iccem60619.2024.10559062
+460649	Design and Analysis of Metamaterial Based Broadband U-Shaped Microstrip Patch Antenna Array for 6G Applications	10.1109/conit65521.2025.11167088
+461359	Metamaterial dual-polarization radio-frequency base station antenna
+461635	High-gain Dual Band MIMO Antenna Using Metamaterial Surface for Bluetooth, Wi-Fi and 5G Applications	10.2528/pierc25120901
+462057	Hyperbolic Lens Antenna in Groove Gap Waveguide Technology at Sub-millimeter waves	10.1109/irmmw-thz50927.2022.9896070
+462066	Open Resonator Antenna Filled with Metamaterials	10.1109/isap53582.2022.9998815
+462284	Design of Low-Index Metamaterial Lens Used for Wideband Circular Polarization Antenna	10.2528/pierl17032001
+462308	Design of Zero Index Metamaterial Lens for Gain Enhancement of the Antenna array	10.33130/ajct.2020v06i03.005
+462328	Experimental Investigation of Large Area Subwavelength Cavity Antennas With Planar Metamaterials	10.3389/fmats.2022.865128
+462379	BEAM STEERING RECONFIGURABLE COMPACT ANTENNA BASED ON HYBRIDIZATION BETWEEN SPLIT RING RESONATORS	10.2528/pierm20021004
+462514	Millimeter-Wave Metantennas for 5G Wireless Communications (Invited)	10.1109/apmc46564.2019.9038738
+462621	Special issue on advanced multifunctional antenna technologies for 5G and beyond	10.1002/mop.33010
+462869	Millimeter-Wave Wideband Beam-Scanning Leakage Antenna Based on Liquid Crystal	10.1109/eei63073.2024.10696335
+463036	Multi-band Rectenna Based on Metamaterial	10.1109/ic2em63689.2025.11100525
+463053	Hybrid RF-Energy Harvester Untuk Aplikasi Perangkat Cerdas IoT Konsumsi Daya Rendah	10.31289/jite.v6i1.7271
+463231	SIDE-LOBE SUPPRESSION FOR THE THIRD HARMONIC RESONANCE OF PLANAR DIPOLE ANTENNAS USING HIGH REFRACTIVE INDEX METAMATERIA	10.2528/pierl19052902
+463338	A Comprehensive Review on Frequency Reconfigurable Antennas for 4G, 5G and sub-6 GHz Systems with Emerging Techniques	10.37256/jeee.5120269368
+463371	Millimeter-Wave Antennas: A Comprehensive State-of-the-Art Review of Design Approaches, Operating Bands, Challenges, and	10.1029/2026rs008662
+463423	60 GHz Printed Yagi-Uda Beam-Deflector Integrated Refractive Index Metamaterial	10.1109/mi-sta57575.2023.10169758
+463475	Characterization of background sky noise and system temperature in BURT observations of 3C 433 with nanotechnology-enhan	10.56053/10.2.501
+464743	Radar Cross Section Reduction Based on Disordered Metasurface	10.1109/iceaa61917.2024.10701818
+464872	5.25 GHz Metamaterial Lens for Beam Focusing Applications	10.1109/usnc-ursi52151.2023.10238328
+465114	ANN Model for CPW-Fed Metamaterial Inspired Antennas	10.1109/icinvents64613.2025.11401597
+465287	A High-Q Ultra-Wideband Metamaterial Antenna	10.1109/icmmt61774.2024.10672130
+465406	Optically transparent metasurface for wideband and wide-angle RCS reduction by combining photonic spin Hall effect and d	10.1088/2040-8986/ae729e
+465480	State of the Art of In-Body Radar Detection Applications and Future Challenges: A Review	10.1109/jsen.2026.3681549
+465546	Broadband anisotropic metamaterials for antenna applications	10.1201/9781315364438-1
+465569	Dielectric-Loaded Horn Antenna Design and Simulation Using the Metamaterial Method	10.3390/electronics13061089
+465648	A Circularly Polarised Zero Beam-Squinting Leaky-Wave Antenna With Increased Gain Using NRI-TL Metamaterials	10.1049/mia2.70032
+509858	Optimized Flange Designs for a Multigap-Waveguide Liquid Crystal Phase Shifter at Ka-Band	10.23919/eumc65286.2025.11235296
+517727	Design of a metasurface covered slotted waveguide antenna	10.1049/cp.2018.0659
+517744	Broadband circularly polarized antenna using with metasurface
+517779	Performance Analysis of Patch Antenna Using Slot Shaped Metasurface
+517810	Enhanced Performanced Of Circular Polarized Antenna By Using Metasurface
+517811	Circularly-Polarized Metasurface Antenna in Cavity for GNSS Applications
+517983	Broadband Circularly-Polarized Metasurface-Based Array Antenna with Ultra-wideband Low-RCS Performance
+518402	Circular Metasurfaces for Curvilinear Radiating Elements	10.1109/comcas44984.2019.8958176
+518412	Radiation of Forward and Backward Leaky Waves in Sinusoidally-Modulated Metasurfaces	10.1109/apusncursinrsm.2019.8889168
+518652	Pattern reconfigurable Cpw uwb antenna for wireless application using ferrite based EBG metasurface	10.1109/iciinfs.2016.8263026
+518746	Band tuning of a waveguide antenna using a reflective metasurface	10.1002/mop.30500
+518775	A wide-angle scanning leaky-wave antenna loaded with a wideband metasurface	10.1109/aps.2015.7304936
+519016	Multibeam leaky-wave antenna using slot and metasurface	10.1002/mop.25587
+519208	Omnidirectional metasurface 2-D leaky-wave antennas with full polarization reconfigurability	10.1109/imws-amp.2017.8247340
+519283	Frequency-Reconfigurable Slot Antenna Using Metasurface	10.1109/icmmt.2018.8563550
+519476	Low-profile single-feed highly-directive antennas based on cavity-excited metasurfaces	10.1109/aps.2016.7696356
+519864	Implementation of Modified Circular Split Ring as an Alternative Metasurface to Improve Directivity of a Small Transceiv	10.17485/ijst/2017/v10i3/110634
+520836	Applications of metasurfaces in antennas design	10.5353/th_b5699947
+520903	Low-RCS Slot Array Antenna Using a Hybrid Metasurface
+520931	Patch Antenna Miniaturization Utilizing Metasurface Superstrate
+521000	Dual-polarized Patch Antenna Array with Metasurface for Base Station Applications
+521001	Fractal and Metasurface Based Low Profile Circularly Polarized Microstrip Antenna	10.2139/ssrn.3565324
+521367	A Metasurface Inspired Terahertz Antenna for Multiband Applications	10.1007/978-981-15-8366-7_45
+521403	Two-dimensional arraying of unbalanced MACKEY	10.1109/isap53582.2022.9998773
+521480	Corrections to “Substrate Integrated Waveguide Leaky-Wave Antenna With Wide Bandwidth via Prism Coupling” [Jun 18 3110-3	10.1109/tmtt.2018.2883052
+521670	Evanescent Mode Resonance in Metasurface Antenna On Metal Surface	10.1109/ivec.2019.8744935
+521703	Directivity of Antenna Enhanced by Using Metasurface Structure	10.1109/ucmmt49983.2020.9296050
+521780	Wideband RCS Reduction of Antenna Using Graphene-Based Absorptive/Transmissive Metasurface	10.1109/apcap56600.2022.10069826
+521837	A Fixed-Frequency Reconfigurable Holographic Leaky-Wave Antenna for Dynamically-Controlled Radiation Patterns	10.1109/metamaterials49557.2020.9285151
+521958	Realization of Low Scattering for a High-Gain Planar Antenna Using an Artificial Dual-Layer Metasurface	10.1109/dasa51403.2020.9317154
+521972	Dual-Polarized Rectifying Metasurface for 2.45GHz Band	10.1109/apcap47827.2019.9472002
+522015	A Conductor-Backed Coplanar Waveguide Leaky-Wave Antenna with Metasurface	10.1109/apmc47863.2020.9331618
+522088	Frequency Reconfigurable Wire Antennas through Conformal Metasurfaces	10.1109/metamaterials52332.2021.9577114
+522166	Broadband tunable RCS reduction using a single-layer active metasurface	10.1109/icmmt45702.2019.8992227
+522204	End-fire Hybrid Metasurface Antenna for mm- Wave Application	10.1109/isape54070.2021.9752822
+522216	Implementation of Low-Dispersive Leaky-Wave Antennas by Loading Metasurface Prism	10.1109/ucmmt49983.2020.9296031
+522341	A Dual Band Frequency Reconfigurable Metasurface Antenna	10.4018/978-1-7998-6471-4.ch013
+522747	Potentials of Metasurface Technology on Antennas and Propagation	10.1109/icvee50212.2020.9243298
+522856	A wide Bandwidth Pyramidal Horn Antenna with Enhanced Gain Using Metasurface layer	10.21271/zjpas.33.6.6
+522940	A high-gain circularly polarized antenna based on metasurface with loaded short-circuited cylinder	10.1080/09205071.2025.2530646
+522977	A Metasurface-based Low-profile Circularly Polarized Antenna with Double-wide Beam for Global Navigation Satellite Syste	10.2528/pierc24032001
+522978	SADEA-tuned Broadband Circularly Polarized Metasurface-inspired Monopole Antenna for Next-generation Wireless Applicatio	10.2528/pierc25071701
+523148	A Method for Reducing the Size of MACKEY II Antenna Using Slits	10.1109/iwat54881.2022.9811006
+523288	MACKEY type H with One-Side Short-Circuit Structure for Further Miniaturization	10.1109/iwem52897.2022.9993519
+523512	A Dual-Band Glass-Based Transmissive Metasurface for Improving RF Transmission through Window	10.1109/sceecs61402.2024.10482281
+523559	A Single-Layer Metasurface Structure for Forward-to-Backward Scanning Applications	10.1109/usnc-ursi52151.2023.10237892
+523649	Characterization of m x n metasurface for bandwidth extension of patch antennas	10.1109/isap62502.2024.10846763
+523703	Frequency-Reconfigurable Metasurface Antenna With a Wide Tuning Range	10.1109/apcap62011.2024.10881549
+523781	Wide-angle Beam-steering with Electronically-scanned Leaky Wave Antenna	10.1109/ap-s/usnc-ursi47032.2022.9886712
+523802	Leaky wave-based HIS-inspired Antenna supported by negative permeability for millimeter-Wave Applications	10.1109/southeastcon45413.2021.9401871
+523876	Geometry-Driven Performance of Unit Cells in Multiband Reflective Metasurfaces: A Comparative Study	10.1109/rfm67034.2025.11284353
+523885	Wideband High Gain Shortened Conical Horn Antenna with Fully Metallic Phase Graded Metasurface lens for Millimeter-Wave 	10.1109/ap-s/inc-usnc-ursi52054.2024.10686771
+523929	Dual-Polar Antenna Sidelobe Reduction Through Metasurfaces	10.1109/itc-egypt61547.2024.10620523
+524000	A Wideband Polarization-Insensitive Metasuraface Absorber For Harvesting RF Energy & Wireless Power Transmission	10.1109/mapcon61407.2024.10923520
+524050	A Single-Layer Efficient Dual-Band Polarization-Insensitive Rectifying Metasurface	10.1109/ucmmt67044.2025.11286950
+524238	Metasurface-Based Low-Dispersive Leaky-Wave Antenna	10.1109/usnc-ursi52151.2023.10237453
+524253	Evaluation of Glass Metasurface Using Commercialized 5G mmWave Small Cell and Phone	10.1109/isap62502.2024.10846078
+524324	Experimental Validation of Enhanced GPR Signals by A Broadband Metasurface	10.1088/1742-6596/2651/1/012042
+524336	Dual-band, scalable, polarization insensitive metasurface for radio frequency energy harvesting	10.1080/09205071.2025.2505746
+524344	Hexagonal Resonator-Based Metasurface for 24 GHz Microwave Applications	10.1109/apmc60911.2024.10867270
+524398	Design of a transparent chessboard metasurface with low infrared emissivity and broadband RCS reduction	10.1109/aces-china62474.2024.10699507
+524492	An Antenna With A Sectoral Radiation Pattern Based On A Modulated Metasurface Ground Plane	10.1109/mapcon61407.2024.10922955
+524514	Compact IoT Wireless Charging System with Impedance Matching Elimination	10.1109/rfit60557.2024.10812403
+524561	Metasurface-Based Aperture-Coupled Antenna for Millimeter-Wave Applications	10.1109/piers-spring66516.2025.11276288
+524608	A Wideband Metasurface Waveguide Antenna with Low Sidelobe Levels at Ka Band	10.1109/ucmmt67044.2025.11286765
+524761	Hollow Rectangular Waveguide-fed Holographic Beamforming Antenna Additively Manufactured (3D Printed) with Conductive Po
+525231	A frequency reconfigurable antireflection metasurface for GPR	10.1088/1402-4896/ad8e12
+525282	Rectennas of electromagnetic power harvesting systems from the surrounding space	10.30837/rt.2023.4.215.09
+525316	Recent Development and Application of Millimeter-Wave Leaky-Wave Antennas	10.1109/apcap59480.2023.10470089
+525357	Method of characteristic modes	10.18127/j03209601-202403-02
+525535	A low-cost dual-band metasurface-based circularly polarized patch antenna with enhanced gain	10.1016/j.aeue.2025.156159
+525636	Compact Gap-Coupled Circularly Polarized Broadband Metasurface Antenna Based on Characteristic Mode Analysis	10.2528/pierl25102202
+525662	Gain and bandwidth enhancement of dual-polarized Fabry-Perot cavity antenna with hexagonally arranged metasurface	10.1080/02726343.2025.2584126
+525689	Single-layer Wideband Circularly Polarized Metasurface Antenna with Stepped Stubs Based on Characteristic Mode Analysis	10.2528/pierl25100101
+525701	Compact metasurface loaded diversity integrated circularly polarized 4-port MIMO antenna designed for X-band application	10.1080/09205071.2026.2647254
+525705	Dual-circularly Polarized Miniaturized Metasurface-loaded Rhombic Loop Broadband Antenna for Sub-6 GHz 5G RFEH Applicati	10.2528/pierm25010104
+525758	High-isolation X-Band circularly polarized MIMO antenna with multi-band metasurface for In-out band RCS reduction and ve	10.1080/00207217.2026.2630815
+525793	A Prototypical Metasurface Dual-Band Radar Antenna Design	10.1364/cleo_at.2024.jtu2a.158
+525883	Composite metasurface for surface wave radar enhancement	10.1109/radar58436.2024.10994105
+525969	Study of 1D Arrayed MACKEY with a Modified Power Supply Method	10.1109/isap57493.2023.10388646
+526035	Reduction of out-of-band radar cross section for the metasurface-based radome mediated by the scattering cancellation me	10.7498/aps.75.20260204
+526050	Conformal Ka-band metasurface antenna for airborne communications platforms	10.1109/cama65664.2025.11335182
+526134	Metasurface 2-D Leaky-Wave Antennas Fed by Multiple Sources	10.1109/iwat57058.2023.10171790
+526142	Metasurface Loaded Conformal Load-bearing Antenna Structure for Defence Aircraft	10.1109/space63117.2024.10667818
+526194	THz Radiation-Scattering Controlled Metasurfaces Enabling Backscatter Authentication of RFID Tags via Reader-Side ANN	10.1109/csrswtc67757.2025.11384484
+526199	Design of metasurface radome with large angle stability in Ku-band	10.1109/sceecs57921.2023.10061826
+526311	A High-Gain Terahertz Metasurface-Inspired On-Chip Cavity-Backed Microstrip Antenna	10.1109/imws-amp66175.2025.11136263
+526457	Design of Multiband Rectenna for IoT Wireless Power Transfer System	10.1109/apcap62011.2024.10881069
+526530	Fixed-Frequency Reconfigurable Leaky-Wave Antennas with Simplified Biasing
+526537	A tunable metasurface absorber based on phase cancellation and absorption for broadband RCS reduction	10.23919/aces-china66523.2025.11333199
+526552	Design of Drude Metasurface Antennas for High-Band Compatibility	10.1109/iceaa61917.2024.10701987
+526632	Integrated Multilayer Sandwich-Type Tunable Absorbing Composites for Wideband Radar Cross Section Control	10.1109/lawp.2026.3658940
+526720	Wideband RCS reduction based on metasurfaces of patterned resistive film	10.1109/iws65943.2025.11177965
+526746	A Low-Profile Broadband Frequency Reconfigurable Patch Antenna Based on Metasurface	10.1109/isape62431.2024.10840630
+526830	A Dual-Band, Polarization Insensitive Rectifying Surface for RF Energy Harvesting	10.1109/mapcon58678.2023.10463858
+526844	A Compact Dual-Circular Polarization Antenna Based on SIW Cavity-Backed Structure and Bilayer Anisotropic Metasurface fo	10.1109/isemc68048.2025.11291878
+526888	Dual-Band Transparent Metasurface for Enhanced Performance of 5G mm-Wave and Sub-6 GHz Mobile Phone Antennas	10.1109/lawp.2026.3672201
+526903	A Broadband and Ultra-Deep RCS Reduction Metasurface Based on Graphene-Assembled Films	10.23919/aces-china66523.2025.11332708
+526945	A Metasurface Integrated Patch Antenna for 2.4 GHz Wireless Applications	10.1109/iceeict62016.2024.10534335
+527100	Analysis of Influence of Dielectric Coating on Transmission Array Antenna	10.1109/icece63871.2024.10976847
+527263	NLoS Radar Sensing for Breathing Rate Estimation in Indoor Environments: An Experimental Study	10.1109/radarconf2559087.2025.11205069
+527277	A Kind of Beam-Scanning Antenna With Amplitude and Phase Control Based on SIW	10.1109/mape62875.2024.10813819
+527288	Broadband Low-Profile and Flexible Metasurface for Enhancing Signal Transmission Through Glass Curtain Walls	10.1109/iws65943.2025.11177889
+527311	Localizing Radiation for Radiation Pattern Manipulation of Monopole Antennas With Finite-Sized Ground Planes	10.23919/eucap63536.2025.10999378
+527325	Validation of the DTU ETC Scattering Test Facility for Radar Cross Section Measurements	10.23919/eucap60739.2024.10501503
+527402	Discrete Metasurface-Based Leaky Wave Antenna: Simultaneously Enhancing Radiation and Aperture Efficiencies	10.1109/ap-s/inc-usnc-ursi52054.2024.10686321
+527416	Computational Study of Integrated Phased Array Antenna and Radome Structured with Huygens Metasurface	10.1109/icmtae66890.2025.11428037
+527477	Huygens' Metasurface Based Leaky Wave Antenna for K-Band Applications	10.1109/wams64402.2025.11158499
+527527	Optimized Radiation Control of Electromagnetic Band-Gap Resonator Antennas Using Single-Layer Near-Zero Refractive Index	10.1109/ap-s/cnc-usnc-ursi55537.2025.11265975
+527572	Dual-Polarized Reconfigurable Metasurface for Leaky-Wave Antenna Design Using Air-Bridged Schottky Diode Technology	10.23919/eucap60739.2024.10501141
+527697	A COMPACT FREQUENCY RECONFIGURABLE METASURFACE ANTENNA BASED ON ROTATIONAL TUNING FOR MILLIMETER-WAVE APPLICATIONS	10.17780/ksujes.1685162
+527839	Dual-spectrum transparent random encoding metasurface for scattering reduction and electromagnetic shielding.	10.1364/oe.584559
+527849	Design of a Contactless AF-SIW Horn Antenna with Compact Size and Enhanced Directivity	10.23919/eucap63536.2025.10999573
+527898	Dual-Band Rectifying Metasurface for Energy Harvesting With Second-Order Response	10.1109/lawp.2026.3657819
+528001	Air-Filled High-Efficiency W-Band Metasurface Antennas Using the Microcoaxial Additive Manufacturing Process	10.1109/tap.2025.3576983
+528026	Broadband extreme scattering reduction in a graphene-based transparent and flexible metasurface	10.1109/iceict61637.2024.10670744
+528074	Application of Rogers Radix DLP Resin to Metasurface Antenna Fabrication	10.1002/mop.70215
+528082	Metasurface Embedded Microwave Absorbing Composites on Curved Surfaces for Radar Cross Section Reduction	10.1109/access.2025.3620844
+528180	MetaPolar: A Low-Cost, Passive, mmWave Radar-Readable Metasurface Road Sign	10.1145/3774906.3800464
+528183	RCS Reduction Technology Based on Visible-Infrared Transparent Checkerboard Metasurface	10.1109/lpt.2025.3610873
+528306	Wideband Sub-Terahertz Horn Antenna With Parasitic Dipole for Metasurface Feeding Network	10.1109/tap.2025.3590573
+528437	Optically Transparent Wide-Angle Metasurface for 5G Outdoor-to-Indoor Signal Enhancement	10.1109/lawp.2026.3676691
+528647	Design and Investigation of a Metasurface-Enabled Broadband Impedance Matching for Efficient GPR Signal Transmission	10.1109/trs.2026.3662295
+528763	Metasurface Design on Low-Emissivity Glass via a Physically Constrained Search Method	10.3390/electronics14193882
+528802	A 58% PCE 2.3-GHz RF Power Harvester With RF-Domain Two-Way Authentication and Tunable EM Signature	10.1109/tcsi.2026.3652918
+528933	Highly Sensitive Control Study of PD Archimedean Antenna Based on Rotating Unit Reflective Metasurface	10.3390/mi17030363
+528988	Omnidirectional Hemisphere Radiation Coverage Control and Back-Radiation Suppression by Using Self-Dual Metasurface and 	10.1109/tap.2025.3644005
+529146	Design and analysis of an asymmetrical star-shaped fractal antenna with meta-surface integration at 5.2 GHz	10.11591/eei.v14i6.10163
+529378	Metasurface Reflector Loaded Directional Reconfigurable UWB Antenna for V2X and Automotive Radar	10.1002/dac.70432
+529388	Novel Airfoil-Shaped Radar-Absorbing Inlet Grilles on Aircraft Incorporating Metasurfaces: Multidisciplinary Design and 	10.3390/s25144525
+529505	Metasurface-Assisted Ultra-Wideband Radar for High-Sensitivity Non-Contact Respiratory Detection	10.1109/access.2026.3696799
+529539	ANISOTROPIC IMPEDANCE CYLINDRICAL METASURFACE FOR SELFADAPTIVE CANCELLATION OF SCATTERING WAVES WITH ANY POLARIZATION	10.18522/2311-3103-2023-6-258-267
+530086	Envisioning design of compact planar circularly polarized metasurface antenna for futuristic mid-band 6G wireless cellul	10.1080/1448837x.2025.2609015
+530654	A Compact 5.8 GHz High-Efficiency Rectifying Metasurface	10.23919/aces-china66523.2025.11333261
+530773	Design of Circular Polarization Radiation Pattern Reconfigurable Rectenna for IoT Devices	10.1109/imws-amp66175.2025.11136576
+530905	Liquid Crystal Reconfigurable Leaky-Wave Antenna with Huygens' Metasurface and Gap Waveguide	10.23919/eucap63536.2025.10999433
+530986	High-Gain Beam-Scanning Leaky-Wave Antenna Based on Low-Loss Programmable Metasurface	10.1109/ucmmt67044.2025.11287347
+531233	An Adaptive Impedance Loading Technology Based Radiation-Stealth Phased Array Design with Co-Regulation of Band-Notch Fr	10.23919/aces-china66523.2025.11332834
+531357	A Dual Frequency Metasurface for UAV Wireless Power Transfer	10.1109/iwsa67946.2025.11405657
+531414	An Ultralow Profile Large Spaced Phased Array With Grating Lobe Suppression Capability by Exciting Leaky Wave Waveguide	10.1109/tap.2025.3575944
+531491	An Ultrawideband and Highly Efficient Rectifying Metasurface Array for Wireless Power Beaming	10.1109/mapcon65020.2025.11426566
+531518	Pancharatnam-Berry Metasurface-Based Printed Leaky Wave Antenna With Flexible Control of Leaky Wave Radiation	10.1109/tap.2025.3564694
+531711	Absorptive-Diffusive Metasurface for Ultrawideband Backscattering Reduction	10.1002/adem.202500898
+533552	Dual-Polarized and High-Aperture-Efficiency Millimeter-Wave Epsilon-Near-Zero (ENZ) Antenna-in-Package Array Based on Si	10.1109/tcpmt.2026.3699398
+533745	A High-Gain Horn Antenna Array With Shared Aperture Operating in Epsilon-Near-Zero (ENZ) Mode	10.1109/lawp.2025.3640730
+533777	Two-dimensional Low-Sidelobe Millimeter-wave On-chip Antenna Array Based on ENZ-Evanescent Hybrid Modes	10.1109/icmmt61774.2024.10671726
+534615	BANDWIDTH-ENHANCEMENT OF LOW PROFILE FREQUENCY SELECTIVE SURFACE DUAL LAYER CIRCULAR POLARIZER
+534758	Dual-Tuned Wideband Parasitically Loaded with Split-Ring Resonator Corner-Truncated Antenna for Sub-6 GHz Applications	10.2528/pierb26020205
+535128	Assessment of MFE-Based Multiport Waveguide Crossing for Use with Low-Cost, Low-Loss Dielectric Interconnects in Millime	10.23919/eucap60739.2024.10501262
+535259	Characteristic Modes Theory Exploitation for the Design of Transmission-Type Polarization Converters	10.23919/eucap57121.2023.10133196
+535530	A Radiation Pattern-Reconfigurable Patch Antenna with Tunable CSRR based on Liquid Metal and 3-D Printed Microfluidics	10.1109/aces-china56081.2022.10065137
+535676	Comment on “Circular-to-linear polarization converter based on composite via-coupled patch frequency selective surfaces”	10.1007/s00339-020-03607-1
+535693	A Linear to Circular Polarization Converter Based on Split-Rectangular Ring Frequency Selective Surface	10.1109/mape53743.2022.9935243
+535763	A circular polarization converter based on in-linked loop antenna frequency selective surface	10.1007/s00340-018-6997-7
+535976	High-Isolation Yagi-Uda Antenna Array Using Split-Ring Resonators for Practical Backscatter System	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266818
+536162	Ultra-Thin Planar Reflection-Less Lens Based on Miniaturized-Element Frequency Selective Surfaces for a 230 GHz Polarime	10.1109/usnc-ursi52151.2023.10237758
+536791	A Novel Wideband Electromagnetic Band Gap Structure for Circular Polarization Conversion
+537253	A Multifunctional Luneburg Lens Reflector Based on 3D Printing	10.1109/iccem60619.2024.10558971
+537449	A New 1-D Periodic Leaky-Wave Antenna Based on Slots Metagratings with Beam-Scanning Control	10.1109/csrswtc50769.2020.9372580
+537758	Beam Steering MIMO Antenna Design for Sub-6 THz Wireless Communication Systems	10.1109/wispnet64060.2025.11004971
+538072	Planar Reflection-Less Lens Based on Miniaturized-Element Frequency Selective Surfaces for Automotive Radar Applications	10.23919/usnc-ursinrsm60317.2024.10464653
+538092	Privacy-Preserving Seat Detection with FSS-Modulated Backscatter and mmWave Radar	10.23919/eurad65285.2025.11233918
+538672	A Tunable Metagratings Leaky-Wave Antenna Based on Liquid Crystal	10.3390/s26072191
+543479	Enhanced-Directivity EBG-Metamaterial Antennas for Space Applications
+544366	Planar horn antenna: Application of periodic stacked subwavelength hole array with metamaterials proprieties	10.1109/mms.2009.5409783
+544546	Controllable metamaterials: applications to base station antenna	10.1049/ic:20060389
+545093	A Dual-Band Asymmetrical Metamaterial Antenna for Orthogonal Radiation Patterns	10.5762/kais.2009.10.9.2246
+545162	Metamaterial-Based Patch Antennas and Adaptive Rectifying Circuits for High Power Rectenna Applications	10.21236/ada435786
+562788	A novel broadband circularly polarization microstrip antenna based on negative refraction circuit
+564077	An Orbital Angular Momentum Feed for 34-Meter Beam Waveguide Antennas
+565451	A W-band power divider realized by metallic gap waveguide technology with polarization conversion	10.1109/apcap.2017.8420732
+570401	Enhanced Leaky-Lens Antenna at V-band Using Substrate-Integrated-Holey Metasurface	10.1109/iceaa52647.2021.9539840
+570450	Radar Cross Section Reduction Using Metasurfaces	10.1201/9781003599111-3
+571263	Design of a dichroic surface for dual-frequency radioastronomical observations	10.1002/(sici)1098-2760(19990120)20:2<126::aid-mop13>3.3.co;2-9
+571387	Low-prole circularly polarized Fabry-Perot cavity antenna,Microwave and Optical Technology Letters
+571423	Compact metallic antenna solutions for linear and circular polarization operation	10.1109/ibcast.2014.6778184
+571509	Radiation performance of pure metallic waveguide-fed compact Fabry-Perot antennas for space applications	10.1002/mop.22703
+571519	Matrice de Butler compacte, formateur de faisceaux bidimensionnel planaire et antenne plane comportant une telle matrice
+571526	An FDTD method for reflectarray cells simulation including coupling with surrounding cells and wave incidence
+571543	Antenne Pillbox multi-faisceaux reconfigurable pour radar automobile à courte portée et à longue portée en ondes millimé
+571552	Antenne multifaisceaux réalisée avec un formateur de faisceaux à lentille à retard continu en guide d’onde à plaques par
+571566	Excitation d'une Unique Onde de Fuite dans une Antenne Fabry- Perot Permettant la Génération de Polarisation Circulaire 
+571629	Synthesizing radiation patterns of binary leaky-wave antenna	10.1109/iwat.2018.8379188
+572457	Circularly Polarized Metasurfing Antenna
+572545	Refractive Index Engineering in 3D Printed Dielectric Substrates for Beam Steering	10.1109/apusncursinrsm.2018.8608379
+572590	Modulated Reactance Surface Synthesis for Ideal 1-D Leaky-Wave Radiation	10.1109/ieeeconf35879.2020.9330048
+572800	Full-Metal Antennas Based on Magnified 3D Discrete Lenses for Narrow and Wide Field-of-View	10.1109/array58370.2024.10880315
+572972	Capacitively tuned sinusoidally modulated leaky wave antennas	10.1109/aps.2016.7695750
+573012	Printed Reduced Graphene Oxide based Broadband Radar Absorber with Hybrid absorption	10.1109/cama49227.2021.9703651
+573133	Steerable millimetre-wave plasmonic antenna with elliptical slots	10.1109/eucap.2014.6901930
+573299	Conical Beam Conformal Holographic Leaky-Wave Antenna with Horizontal Polarization	10.1109/gemic71240.2026.11516373
+573660	Beam scanning leaky wave antenna based on liquid crystals with gesture-controlled system	10.1080/02678292.2023.2230934
+573884	Reflector surface model investigation and evaluation
+573965	A dual band complementary circular polarization selective structure
+574043	Design and Optimization of a Wideband Circular Polarization Selective Structure
+574109	Directivité d'une structure antenne-matériau à BIP/cavité Fabry Pérot
+574111	Editorial Special Article Collection on Antennas and Propagation for Space Applications	10.1109/tap.2025.3597125
+574135	Progress in the Research on Reflector Surface Modelling in the Antenna Center of Excellence
+574239	ELECTRICALLY-TUNABLE REFLECTARRAYS FOR MILLIMEТER WAVES BASED ON LIQUID-CRYSTAL-LOADED HIGH-IMPEDANCE SURFACES	10.59043/9785604953914_11
+574279	Semianalytic Analysis of a RIS Based on an Infinite 2D Array of Minimum Scattering Planar Antennas with Variable Reactan	10.46620/ursiemts25/aues4801
+575047	Radiation Calculation of Wedge-shaped Leaky-Wave Antenna	10.1109/aps/ursi47566.2021.9704522
+575122	Optimum Design of 1-D Leaky-Wave Antennas based on Partially Reflecting Sheets	10.1109/ap-s/usnc-ursi47032.2022.9886255
+575217	A beam steerable 62GHz hexagonal inhomogeneous DNG superstate	10.1109/aemc.2015.7509209
+575263	Backscatter reduction of long thin bodies by surface impedance modulation	10.1109/aps.2016.7696390
+575320	Study of materials and manufacturing technologies for an antenna distribution network in Ka band	10.1109/aps.2016.7696247
+575495	Numerical advances in the full-wave analysis of periodic multilayered structures with application to reflectarray antenn	10.1109/cem.2017.7991858
+575620	Scattering of a Width-Modulated Microstrip Line for an Arbitrary Angle of Incidence
+575666	Accurate Formulas for the Beamwidth of 1-D Bidirectional Leaky-Wave Antennas
+575844	Investigations of Wideband Microstrip Unit Cell Topologies at 28 GHz for Flat Lens Antenna Applications	10.1109/apusncursinrsm.2019.8889213
+575950	Optimum Gain Conditions for 1-D Unidirectional Leaky-Wave Antennas	10.1109/aps/ursi47566.2021.9704721
+576157	Width-Modulated Microstrip Line Unit Cell: A Basic Element for Dispersion Engineered Surfaces for Reflectarray and Holog
+576181	Enhanced MoM for the analysis of multilayered periodic structures containing dipoles with application to the design of r
+576314	Multiband Reflection and Transmission mode Linear to Circular Polarizer integrated Microstrip Patch Antenna	10.1109/apsym50265.2020.9350727
+576379	Standardized Design Technique of PPS-Based 90° Linear Polarization Converters by Means of Coupler Theory	10.1109/tap.2021.3137495
+576385	Fundamental Limits of Characteristic Mode Slopes	10.48550/arxiv.2504.10644
+576417	All-angle All Polarization Broadband ‘Corona’ Scatterer	10.21203/rs.3.rs-2320383/v1
+576501	Improvements in the MoM analysis of 3-D planar multilayered periodic structures used in the design of wideband reflectar
+577098	Geometric Design and Acoustic Performance of Dihedral Focusing Retroreflectors	10.2139/ssrn.5355600
+578251	New possibilities of diffractional antennas for car radar	10.1109/icr.2001.984801
+582774	Design of reconfigurable radiation pattern metamaterial-inspired monopole antenna	10.1109/mms.2014.7088993
+583080	Beam and Frequency Agility Enhancement of a Microstrip Antenna through the Use of Metamaterials
+583533	Wireless Low Power Transmission by microwaves in ISM Band
+584271	Improved Performance of a Rectenna Array for Wireless Low Power Transportation
+586145	Six-port Technology for Passive Millimeter-wave Identification Systems	10.23919/eumc58039.2023.10290595
+586179	An Efficient Compact Dual-Band Metasurface RF Energy Harvester
+586251	Reconfigurable On-Chip Waveguide-fed cELC-based Metasurface Antenna
+588502	Electromagnetic materials for performance enhancement of RF radomes	10.70675/cb248dabz6b82z49bbz8aedz1818c5f3ca3d
+589253	Metasurface-based solutions for stealth over VHF-UHF bands : tunable absorption and Doppler cloaking
+589433	Antenne GNSS métasurface à polarisation circulaire à deux accès en cavité
+590147	Antenne MIMO intégrée et reconfigurable dans la bande millimétrique pour application Wi-Fi à 60 GHz
+591099	Contactless AF-SIW phase shifters based on periodic structures at mmWaves	10.1016/j.aeue.2024.155320
+591711	Etude et caractérisation du canal de propagation indoor à 60 GHz hors visibilité directe	10.70675/b02bf1b6zd3b6z462aza943z8deb995370c8
+608481	A Design of X-band Dual-circular Polarizer
+608571	X-band high power microwave TE11 mode circular polarizer	10.3788/hplpb20112307.1909
+608709	20/30GHz compact dual band circular polarizer for satellite feed systems
+609486	A Broadband Reflective Polarization Converter Based on the Metallic Grating	10.1109/ucmmt47867.2019.9008313
+609849	An ISGW-based Millimeter-wave Leaky Wave Antenna With Miniaturization and Large Scanning Angle	10.1109/iws61525.2024.10713715
+610053	Analysis of Scattering Characteristics for Strip Grating Sandwiched between Two Dielectric Layers under Oblique Incidenc	10.1007/s10762-010-9622-3
+610071	Simple Broadband Circular Polarizer in Oversized Waveguide	10.1007/s10762-015-0213-1
+610243	Design of a 3:1 Wideband Circular Polarizer with Multilayered Meanderline Using Hybrid Method	10.5515/kjkiees.2015.26.8.730

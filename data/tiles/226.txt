@@ -1,0 +1,1259 @@
+1425	Advances in photonic packet switching: an overview	10.1109/35.819900
+2078	Optical Packet and Burst Switching Technologies for the Future Photonic Internet	10.1109/jlt.2006.886060
+4149	Synergies of Electrochemical Metallization and Valance Change in All-Inorganic Perovskite Quantum Dots for Resistive Swi	10.1002/adma.201800327
+4464	Software Defined Optical Networks (SDONs): A Comprehensive Survey	10.1109/comst.2016.2586999
+5355	Photonic packet switches: architectures and experimental implementations	10.1109/5.333744
+6102	HyperX	10.1145/1654059.1654101
+9313	Architectural considerations for photonic IP router based upon optical code correlation	10.1109/50.908749
+9995	Photonic IP routing	10.1109/68.806889
+10785	Multi-log2N networks and their applications in high-speed electronic and photonic switching systems	10.1109/26.61445
+14016	SiP-ML: high-bandwidth optical network interconnects for machine learning training	10.1145/3452296.3472900
+15859	Wavelength routing-based photonic packet buffers and their applications in photonic packet switching systems	10.1109/50.721060
+16015	Low-Complexity Multiple Access Protocols for Wavelength-Division Multiplexed Photonic Networks	10.1109/49.221206
+16540	Optical path cross-connect node architectures for photonic transport network	10.1109/50.511671
+17213	Cascadable excitability in microrings.	10.1364/oe.20.020292
+18667	Photonic Packet Switching: An Overview
+19765	A Bioinspired Stretchable Sensory-Neuromorphic System	10.1002/adma.202104690
+21066	All-optical address recognition and self-routingin a 250 Gbit/s packet-switched network	10.1049/el:19940881
+21631	Nonblocking Electronic and Photonic Switching Fabrics	10.1007/b137691
+21897	A generalized framework for analyzing time-space switched optical networks	10.1109/infcom.2001.916700
+21934	Infrared-Sensitive Memory Based on Direct-Grown MoS2-Upconversion-Nanoparticle Heterostructure	10.1002/adma.201803563
+24428	Design of photonic rearrangeable networks with zero first-order switching-element-crosstalk	10.1109/26.935167
+24432	Photonics for switching and routing	10.1109/ecoc.2006.4800968
+27251	Photonic terabit routers: The IRIS project	10.1364/ofc.2010.othp3
+27711	High-Performance Nonvolatile Organic Photonic Transistor Memory Devices using Conjugated Rod-Coil Materials as a Floatin	10.1002/adma.202002638
+29581	Optically Disaggregated Data Centers With Minimal Remote Memory Latency: Technologies, Architectures, and Resource Alloc	10.1364/jocn.10.00a270
+29586	SiP-ML	10.1145/3452296.3472900
+31500	Advances in Transport Network Technologies: Photonic Networks, ATM, and SDH
+34725	Flexfly: Enabling a Reconfigurable Dragonfly through Silicon Photonics	10.1109/sc.2016.14
+34861	Scalable WDM access network architecture based on photonic slot routing	10.1109/90.759310
+36078	A photonic knockout switch for high-speed packet networks	10.1109/49.7831
+36724	Full optical encoders/decoders for photonic IP routers	10.1109/jlt.2004.824384
+36778	Optical Switching Networks	10.1017/cbo9780511619731
+38072	The double-layer network architecture for photonic switching	10.1109/50.317538
+38597	SDN-Enabled Sliceable BVT Based on Multicarrier Technology for Multiflow Rate/Distance and Grid Adaptation	10.1109/jlt.2015.2510082
+40281	2/spl times/2 buffered switch fabrics for traffic routing, merging, and shaping in photonic cell networks	10.1109/50.552116
+40832	An optical fiber network oracle for NP-complete problems	10.1038/lsa.2014.28
+41017	Bipartite graph design principle for photonic switching systems	10.1109/glocom.1988.25975
+41028	2 2 Buffered Switch Fabrics for Traffic Routing , Merging , and Shaping in Photonic Cell Networks	10.1109/50.552116
+41037	Fiber delay lines optical buffer for ATM photonic switching applications	10.1109/infcom.1993.253273
+42616	PetaStar: a petabit photonic packet switch	10.1109/jsac.2003.815678
+44291	Pre-allocation media access control protocols for multiple access WDM photonic networks	10.1145/144179.144289
+44304	Ultrafast photonic label switch for asynchronous packets of variable length	10.1109/infcom.2002.1019279
+45847	A scalable photonic computer solving the subset sum problem	10.1126/sciadv.aay5853
+46013	Optically processed self-routing, synchronization, and contention resolution for 1-D and 2-D photonic switching architec	10.1109/3.199315
+46746	Multilevel photonic transistor memory devices using conjugated/insulated polymer blend electrets.	10.1021/acsami.9b14628
+48604	Reconfigurable Network Systems and Software-Defined Networking	10.1109/jproc.2015.2435732
+49975	A new wavelength-routed photonic packet buffer combining traveling delay lines with delay-line loops	10.1109/50.939787
+49998	Topological design and dimensioning of Agile All-Photonic Networks	10.1016/j.comnet.2005.05.023
+51045	The Agile All-Photonic Network: An architectural outline
+52182	40 Gbit/s interface, optical code based photonic packet switch prototype	10.1109/ofc.2003.316019
+52233	High-speed buffer management for 40 gb/s-based photonic packet switches	10.1109/tnet.2005.863450
+52315	Rethinking the physical layer of data center networks of the next decade	10.1145/2500098.2500105
+54540	Multi-hop, 40 Gbit/s variable length photonic packet routing based on multi-wavelength label switching, waveband routing	10.1109/ofc.2002.1036316
+54550	Demonstration of a deflection routing 2*2 photonic switch for computer interconnects	10.1109/68.122351
+55461	Intra-Node Contention in Dynamic Photonic Networks	10.1109/jlt.2010.2101048
+55602	A Solution-Processed All-Perovskite Memory with Dual-Band Light Response and Tri-Mode Operation	10.1002/adfm.202110975
+55801	Optical Path Cross-Connect Node Architecture with High Modularity for Photonic Transport Networks
+55960	Invited Article: Quantum memristors in quantum photonics	10.1063/1.5036596
+57711	Quantum Memristors in Quantum Photonics	10.1063/1.5036596
+58097	Energy-Efficient and Bandwidth-Reconfigurable Photonic Networks for High-Performance Computing (HPC) Systems	10.1109/jstqe.2010.2051419
+59918	Large-capacity optical path cross-connect system for WDM photonic transport network	10.1109/49.725194
+59920	Optical path cross-connect systems for photonic transport networks	10.1109/glocom.1993.318036
+61376	Photonic fast packet switching	10.1109/35.186362
+61378	Single and double distributed optical amplifier fiber bus networks with wavelength-division multiplexing for photonic se	10.1109/50.664053
+61380	Effect of wavelength and waveband grooming on all-optical networks with single layer photonic switching	10.1109/ofc.2002.1036514
+61424	Label Stacking in Photonic Packet-Switched Networks With Spectral Amplitude Code Labels	10.1109/jlt.2006.888265
+62855	Photonic Packet Switching: Architecture and Performance
+62859	Photonic ATM switch using frequency-routing-type time-division interconnection network	10.1049/el:19931184
+62948	Demonstration of ultrafast all-optical packet routing	10.1049/el:19970494
+62957	The Machine	10.1145/2768405.2768406
+66187	Scheduling with Machine-Learning-Based Flow Detection for Packet-Switched Optical Data Center Networks	10.1364/jocn.10.000365
+66283	Photoelectric Logic and In Situ Memory Transistors with Stepped Floating Gates of Perovskite Quantum Dots	10.1021/acsnano.1c08945
+67805	Capacity allocation and contention resolution in a photonic slot routing all-optical WDM mesh network	10.1109/50.908704
+69431	Nonblocking photonic switch networks	10.1109/49.7826
+69457	Design of a medium access control protocol for a WDMA/TDMA photonic ring network	10.1109/glocom.1998.775746
+69459	Photonic 2X2 Packet Switch with Input Buffers	10.1049/el:19930194
+71267	Photonic packet WDM ring networks architecture and performance	10.1109/mcom.2002.1047002
+73204	Photonic transport network OAM technologies	10.1109/35.556491
+73248	Photonic Combinatorial Network for Contention Management in 160 Gb/s-Interconnection Networks Based on All-Optical 2$\,\	10.1109/jstqe.2007.897573
+75129	Self-clocked optical control of a self-routed photonic switch	10.1109/50.32367
+78630	Bridge-and-roll demonstration in GRIPhoN (globally reconfigurable intelligent photonic network)	10.1364/nfoec.2010.ntha1
+78948	Photo-/Thermal-Responsive Field-Effect Transistor upon Blending Polymeric Semiconductor with Hexaarylbiimidazole toward 	10.1002/adma.201902576
+79439	An algorithm for loopless deflection in photonic packet-switched networks	10.1109/icc.2002.997348
+81034	A large-scale photonic node architecture that utilizes interconnected OXC subsystems.	10.1364/oe.21.000478
+81116	Disaggregated and optically interconnected memory: when will it be cost effective?
+81688	Traffic scheduling in a photonic packet switching system with QoS guarantee	10.1109/50.736594
+81715	Contention resolution using multi-stage fiber delay line buffer in a photonic packet switch	10.1109/icc.2002.997360
+84045	Modified dilated Benes networks for photonic switching	10.1109/26.780462
+86650	Photonic packet switching and optical label swapping
+86670	Key building blocks for high-capacity WDM photonic transport networks	10.1109/49.725196
+86707	RAPID: reconfigurable and scalable all-photonic interconnect for distributed shared memory multiprocessors	10.1109/jlt.2004.833249
+88527	Passive filterless core networks based on advanced modulation and electrical compensation technologies	10.1007/s11235-013-9725-y
+89294	Priority-based wavelength assignment algorithm for burst switched photonic networks	10.1109/ofc.2002.1036704
+89323	Performance modeling for all-optical photonic switches based on the vertical stacking of banyan network structures	10.1109/jsac.2005.851754
+91383	Future Scenarios for Software-Defined Metro and Access Networks and Software-Defined Photonics	10.3390/photonics4010001
+91507	High-Performance All-Inorganic Perovskite-Quantum-Dot-Based Flexible Organic Phototransistor Memory with Architecture De	10.1002/aelm.201900864
+92043	Self-routing photonic switching with optically processed control	10.1117/12.55589
+92364	Photonic 2×2 packet switch with input buffers	10.1049/el:19930194
+92476	BLOCON	10.1145/1999946.1999960
+94410	Synergy of Photonic Technologies and Software-Defined Networking in the Hyperconnectivity Era	10.1109/jlt.2019.2918958
+95042	Large-Capacity Photonic Packet Switch Prototype Using Wavelength Routing Techniques
+95096	A petabit photonic packet switch (P/sup 3/S)	10.1109/infcom.2003.1208727
+97449	Highly Efficient Photo-Induced Recovery Conferred Using Charge-Transfer Supramolecular Electrets in Bistable Photonic Tr	10.1002/adfm.202102174
+97497	Novel Authentic and Ultrafast Organic Photorecorders Enhanced by AIE-Active Polymer Electrets via Interlayer Charge Reco	10.1002/adfm.202101288
+98067	Blazenet: a packet-switched wide-area network with photonic data path	10.1109/26.57474
+98096	PHOTONIC NETWORKING USING OPTICAL ADD DROP MULTIPLEXERS AND OPTICAL CROSS-CONNECTS
+98118	Photonic transport network architecture and OA&M technologies to create large-scale robust networks	10.1109/49.725173
+100247	Large-scale photonic node architecture that utilizes interconnected small scale optical cross-connect sub-systems	10.1364/eceoc.2012.we.3.d.3
+101255	Demonstration of photonic packet-switched ring network with optically transparent nodes	10.1109/68.324692
+101283	The Photonic TeraStream: enabling next generation applications through intelligent optical networking at iGRID2002	10.1016/s0167-739x(03)00069-4
+101471	CBOSS: Bringing Traffic Engineering Inside Data Center Networks	10.1364/jocn.10.00b117
+104064	Digital twins for electro-physical, chemical, and photonic processes	10.1016/j.cirp.2023.05.007
+104648	Challenges for the Next-Generation Internet and the Role of IP over Photonic Networks
+104657	Photonic IP routing using optical codes: 10 Gbit/s optical packet transfer experiment	10.1109/ofc.2000.868342
+104739	Predeployment of resources in agile photonic networks	10.1109/jlt.2004.833283
+104760	A New Control Algorithm for Wide-Sense Nonblocking Multiplane Photonic Banyan-Type Switching Fabrics with Zero Crosstalk	10.1109/jsac-ocn.2008.029707
+104897	Optical Label Recognition Using Tree-Structure Self-Routing Circuits Consisting of Asymmetric X-Junctions	10.1093/ietele/e90-c.12.2270
+104922	FeatherWeight	10.1145/2155620.2155633
+108273	Performance Analysis of a Photonic Single-Hop ATM Switch Architecutre, with Tunable Transmitters and Fixed Frequency Rec	10.1016/s0166-5316(98)00003-0
+108277	Demonstration of photonic fast packet switching at 700 Mbit/s data rate	10.1049/el:19910494
+108300	Photonic access node using optical code-based label processing and its applications to optical data networking	10.1109/50.956127
+108335	Differentiated contention resolution for QoS in photonic packet-switched networks	10.1109/icc.2004.1312780
+112083	Switching Node Consideration from the Aspect of Transmission Characteristics in Wavelength Assignment Photonic Network (
+112087	Performance assessment of a photonic ATM switch based on a wavelength-controlled fiber loop buffer	10.1109/ofc.1996.907683
+112118	Photonic ATM switch based on a multiwavelength fiber-loop buffer	10.1364/ofc.1995.wj4
+112170	Photonic packet routing based on multiwavelength label switch using multisection fiber Bragg gratings	10.1117/12.475118
+112213	Hybrid Link/Path-Based Design for Translucent Photonic Network Dimensioning	10.1109/jlt.2007.905224
+116057	A passive photonic loop architecture employing wavelength-division multiplexing	10.1109/glocom.1988.26086
+116093	Photonic packet routing based on multi-wavelength label switch using fiber bragg gratings
+116131	LambdaStream - a Data Transport Protocol for Streaming Network-intensive Applications over Photonic Networks
+116217	Label Recognition with Wavelength-Selective Collinear Acoustooptic Switches for Photonic Label Routers	10.1143/jjap.44.4449
+119330	Architecture and Performance Studies of 3D-Hyper-FleX-LION for Reconfigurable All-to-All HPC Networks	10.1109/sc41405.2020.00030
+119553	On Routing, Wavelength, Network Coding Assignment, and Protection Configuration Problem in Optical-Processing-Enabled Ne	10.1109/tnsm.2023.3283880
+119623	Tin Oxide Nanorod Array-Based Photonic Memristors with Multilevel Resistance States Driven by Optoelectronic Stimuli.	10.1021/acsami.2c22362
+120361	Photonic multiple-access networks: Topologies	10.1002/j.1538-7305.1989.tb00312.x
+120440	An ultrafast photonic ATM switch based on bit-interleave multiplexing	10.1109/50.536965
+120444	Scalable WDM network architecture based on photonic slot routing and switched delay lines	10.1109/infcom.1997.644537
+120737	Realizing fast photoinduced recovery with polyfluorene-block-poly(vinylphenyl oxadiazole) block copolymers as electret i	10.1002/pol.20210393
+120821	Performance analysis of a photonic single-hop ATM switch architecture, with tunable transmitters and fixed frequency rec	10.1016/s0166-5316(98)00003-0
+120976	MPLambdaS demonstration employing photonic routers (256x256 OLSPs) to integrate optical and IP networks
+121138	Dual-Wavelength Thulium Fluoride Fiber Laser Based on SMF-TMSIF-SMF Interferometer as Potential Source for Microwave Gen	10.1109/jqe.2018.2812922
+121152	Filterless and Semi-Filterless Solutions in a Metro-HAUL Network Architecture	10.1109/icton.2018.8473651
+124253	New trends in photonic switching and optical networking architectures for data centers and computing systems [Invited]	10.1364/jocn.484577
+125799	Disaggregated and optically interconnected memory: when will it be cost\n effective?	10.48550/arxiv.1503.01416
+125848	BiGNoC: Accelerating Big Data Computing with Application-Specific Photonic Network-on-Chip Architectures	10.1109/tpds.2018.2833876
+128568	Hybrid Photonic NoC Based on Non-Blocking Photonic Switch and Light-Weight Electronic Router	10.1109/smc.2015.23
+128905	Biomass-Derived Degradable Poly(azomethine)s for Flexible Bistable Photonic Transistor Memories	10.1021/acssuschemeng.2c00396
+129874	Photonic ATM switching with semiconductor laser amplifier gates	10.1049/el:19920915
+129894	Broadcast-and-select photonic ATM switch with frequency division multiplexed output buffers	10.1109/50.633508
+133223	A case for server-scale photonic connectivity	10.1145/3696348.3696856
+133665	Photonic Network Vision 2020-Toward Smart Photonic Cloud	10.1109/jlt.2014.2324651
+134003	A multilevel vertical photonic memory transistor based on organic semiconductor/inorganic perovskite quantum dot blends	10.1039/c9tc06622e
+135046	The photonic ring: Algorithms for optimized node arrangements	10.1080/01468039308204219
+135059	A prototype broadcast-and-select photonic ATM switch with a WDM output buffer	10.1109/50.736586
+135205	Strictly nonblocking f-cast photonic networks	10.1109/tnet.2008.918098
+135708	Re-designing Dedicated Protection in Transparent WDM Optical Networks with XOR Network Coding	10.1109/rtuwo.2018.8587873
+138928	Flexible optical cross-connects for high bit rate elastic photonic transport networks [Invited]	10.1364/jocn.8.00a126
+140517	Design and performance of a broadcast-and-select photonic packet switching architecture
+140523	Photonic packet and all-optical label switching technologies and techniques	10.1109/ofc.2002.1036362
+140538	A new packet routing strategy for ultra-fast photonic networks	10.1109/glocom.1998.775944
+141399	Asymmetric noise sensitivity of pulse trains in an excitable microlaser with delayed optical feedback	10.1103/physreva.96.043863
+141439	2D materials-memristive devices nexus: From status quo to Impending applications	10.1016/j.pmatsci.2025.101471
+145053	Exploiting Process Variations to Secure Photonic NoC Architectures From Snooping Attacks	10.1109/tcad.2020.3014184
+145197	Liquid Crystalline Rylenediimides with Highly Order Smectic Layer Structure as a Floating Gate for Multiband Photorespon	10.1002/aelm.202100798
+145507	Self-Vernier Effect-Assisted Optical Fiber Sensor Based on Microwave Photonics and Its Machine Learning Analysis	10.1109/jlt.2022.3227247
+145509	Photonic Gateway accommodating all types of wavelength paths for digital-coherent and IM-DD user terminals in all-photon	10.1364/jocn.503093
+146594	Free-space photonic switching architectures based on extended generalized shuffle networks.	10.1364/ao.31.007471
+146615	Demonstration of frequency-routing type photonic ATM switch (FRONTIERNET) prototype
+146616	40-Gbit/s broadcast-and-select photonic ATM switch prototype with FDM output buffers
+146620	Photonic ATM-switching matrix based on wavelength routing	10.1117/12.147931
+146630	Ultra-fast photonic packet switching with optical control.	10.1364/oe.1.000126
+146633	Experiments on photonic cell switching with an optical input buffer	10.1049/el:19940710
+146652	Scheduling switching element (SE) disjoint connections in stage-controlled photonic banyans	10.1109/26.747821
+146668	Scheduling Algorithm with Consideration to Void Space Reduction in Photonic Packet Switch
+146833	Wavelength-Division-Multiplex Photonic Routers with Collinear Acoustooptic Processing for Optical Label Matching in Spec	10.1143/jjap.45.4625
+147209	Experiments on photonic cell switchingwith an optical input buffer	10.1049/el:19940710
+147492	Resource allocation for dynamic routing in WDM networks	10.1117/12.360402
+151167	ROADM-Node Architectures for Reconfigurable Photonic Networks	10.1016/b978-0-12-396960-6.00015-8
+151732	Novel Application of Phosphorescent Material for Non-Volatile Flash Photomemory and Artificial Photonic Synapse	10.1002/adfm.202206040
+151838	Improving the performance of photonic transistor memory devices using conjugated block copolymers as a floating gate	10.1039/d0tc05326k
+153126	A Two-Level Process for Diagnosing Crosstalk in Photonic Dilated Benes Networks	10.1006/jpdc.1996.1284
+153268	Optical loop memory for photonic switching application	10.1364/jon.6.000341
+153281	A Packet-Based Photonic Label Switching Router for a Multirate All-Optical CDMA-Based GMPLS Switch	10.1109/jstqe.2007.897672
+153289	Crosstalk-free conjugate networks for optical multicast switching	10.1109/jlt.2006.882249
+153742	Flexible bandwidth provision and scheduling in a packet switch with an optical core	10.1364/jon.4.000260
+153939	Time-aware Energy Conservation in IP-over-WDM Networks	10.1364/ps.2010.ptub2
+157373	Resilience-throughput-power trade-off in future 5G photonic networks	10.1007/s11107-019-00842-2
+158127	Pulse-timing symmetry breaking in an excitable optical system with delay.	10.1103/physreve.103.012210
+158225	Accelerating Artificial Intelligence with Silicon Photonics	10.1364/ofc.2020.w3a.3
+158384	Silicon Photonic Flex-LIONS for Reconfigurable Multi-GPU Systems	10.1109/jlt.2021.3052713
+158658	Photonic Gateway and Protocol-Independent End-to-End Optical-Connection Provisioning in All-Photonic Metro-Access Conver	10.1109/jphot.2023.3262215
+158722	SRCC: Sub-RTT Congestion Control for Lossless Datacenter Networks	10.1109/tii.2024.3495759
+159862	A Tree LAN with Collision Avoidance: Photonic Switch Design and Simulated Performance	10.1016/0169-7552(89)90002-0
+159956	Photonic header replacement for packet switching	10.1049/el:19931015
+159972	Inter-network interface for photonic transport networks and SDH transport networks	10.1109/glocom.1997.638448
+159977	Ultrafast photonic ATM (ULPHA) switch and a video distribution experiment	10.1109/50.541203
+159979	Photonic slot routing: a cost-effective approach to designing all-optical access and metro networks	10.1109/35.965376
+159980	Delay analyses of wavelength reservation methods for high-speed burst transfer in photonic networks	10.1109/apcc.1999.824589
+159988	A photonic front-end processor in a WDM ATM multicast switch	10.1109/50.827497
+159993	Photonic transport networks based on optical paths	10.1002/dac.4500080606
+159997	Design and performance analysis of preallocation protocols for WDM photonic networks	10.1117/12.141074
+160015	40-Gb/s packet-selective photonic add/drop multiplexer based on optical-code label header processing	10.1109/jlt.2004.836777
+160019	All-Optical Holographic Label Processing for Photonic Packet Switching	10.1007/s10043-004-0126-z
+160086	A High-Degree Photonic Cross-Connect for Transparent Networking, Flexible Provisioning & Capacity Growth	10.1109/ecoc.2006.4800924
+160185	Recognition of Wavelength-Division-Multiplexed Time-Series Optical Coded Labels Using Collinear Acoustooptic Devices wit	10.1143/jjap.46.4602
+160220	AT&T's Photonic Network	10.1109/ofc.2008.4528262
+164599	PINE: An Energy Efficient Flexibly Interconnected Photonic Data Center Architecture for Extreme Scalability	10.1109/oic.2018.8422036
+164932	Photonic components for future fiber access networks	10.1109/jsac.2010.100816
+165113	Implication of inter-node and intra-node contention in creating large throughput photonic networks
+167316	Photonic slot routing in all-optical WDM mesh networks	10.1109/glocom.1999.830018
+167333	Large scale photonic transport network design based on optical paths	10.1109/glocom.1996.594382
+167347	Towards photonic networking: Experimental demonstration of a reconfigurable survivable WDM ring network	10.1109/glocom.1996.594380
+167361	Performance Comparison of OTDM and OBS Scheduling for Agile All-Photonic Network
+167363	More Than 10 Gbps Photonic Packet-Switched Networks Using WDM-Based Packet Compression
+167719	Simultaneous buffering of ATM packets in a multiwavelength optical-fiber-loop memory	10.1364/ofc.1994.thd2
+172892	Scaling photonic packet switches to a large number of ports	10.1109/ico-ip.2011.5953706
+172895	IP offloading over multi-granular photonic switching technologies	10.1109/ecoc.2010.5621446
+173081	Scaling-out Data Centers Using Photonics Technologies	10.1364/iprsn.2014.jm4b.5
+173760	Optimized management of ultra-wideband photonics switching systems assisted by machine learning.	10.1364/oe.442194
+173914	Scalable and programmable three-dimensional photonic processor	10.1103/physrevapplied.20.044041
+175490	Paired block line codes for pure photonic networks	10.1049/el:19890179
+175604	System Functionalities and Architectures in Photonic Packet Switching	10.1007/978-1-4471-0979-2_27
+175641	The potential of photonic networks	10.1109/35.335996
+175650	A universal analytic model for photonic Banyan networks	10.1109/26.725315
+176345	BER measurements infrequency-division-multiplexed optical loopbuffer at data rate of 2.5 Gbit/s	10.1049/el:19941254
+182406	Modulation-Adaptive Link-Disjoint Path Selection Model for 1 + 1 Protected Elastic Optical Networks	10.1109/access.2019.2901018
+182471	Equalization of pulse timings in an excitable microlaser system with delay	10.1103/physrevresearch.2.023012
+182806	Efficient Intra-Rack Resource Disaggregation for HPC Using Co-Packaged DWDM Photonics	10.1109/cluster52292.2023.00021
+182859	High-Performance Phototransistor Memory with an Ultrahigh Memory Ratio Conferred Using Hydrogen-Bonded Supramolecular El	10.1021/acsami.2c22501
+182866	Photonic network coding and partial protection in optical-processing-enabled network: two for a tango	10.1007/s11082-022-03628-5
+182899	Programmable Photonic Solver for Computationally Complex Problems	10.1021/acsphotonics.3c01164
+184461	Integrating Task Duplication in Optimal Task Scheduling With Communication Delays	10.1109/tpds.2020.2989767
+184675	Performance Evaluation of Photonic Networks Under Dynamic Traffic Conditions	10.1007/978-0-387-35398-2_2
+184709	Improvements on performance of photonic packet switching nodes by priority assignment and buffer sharing	10.1109/icc.2000.853791
+184732	Photonic architectures for distributed shared memory multiprocessors	10.1109/mppoi.1994.336630
+184770	A general construction for nonblocking crosstalk-free photonic switching networks	10.1109/icppw.2001.951965
+184793	Multi-Stage Fiber Delay Line Buffer in Photonic Packet Switch for Asynchronously Arriving Variable-Length Packets	10.1093/ietcom/e88-b.1.258
+184802	A novel photonic label switching based on optical code division multiplexing	10.1109/ictel.2003.1191483
+184804	Highly reliable optical bidirectional path switched ring networks applicable to photonic IP networks	10.1109/jlt.2003.808785
+184823	Benefit of Implementing Novel Optical Buffers in an Asynchronous Photonic Packet Switch
+184865	Cutting-Edge Technologies on Broadband and Scalable Photonic-Network-Packet switched networks based on all-optical label	10.1007/s10043-004-0106-3
+185841	Optical-fiber-loop memory for multi wavelength packet buffering in ATM switching applications	10.1364/ofc.1993.tue3
+185947	A simplified optical star network using distributed channel controllers	10.1109/50.336067
+190868	Optimal Power Efficient Photonic SWMR Buses	10.1109/siphotonics.2015.11
+191301	40Gbit/s-class-λ-tunable WDM/TDM-PON using λ-selectable B-Tx and 4 x M cyclic AWG router for flexible photonic aggregati	10.1364/oe.21.000463
+192450	SEECHIP: A Scalable and Energy-Efficient Chiplet-based GPU Architecture Using Photonic Links	10.1145/3605573.3605626
+192671	Photonic device programmability in support of autonomous optical networks	10.1364/jocn.521947
+192887	Unitary control of partially coherent waves. I. Absorption	10.1103/physrevb.110.035430
+192925	Unitary control of partially coherent waves. II. Transmission or reflection	10.1103/physrevb.110.035431
+194436	Photonic rearrangeable networks with zero switching-element crosstalk	10.1109/infcom.1999.749300
+194438	Latency Hiding Strategies Of Pre-allocation Based Media Access Protocols For WDM Photonic Networks	10.1109/simsym.1993.639068
+194448	IP/OTN cost model and photonic equipment cost forecast: IST Lion project
+194465	Prioritized Buffer Management in Photonic Packet Switches for DiffServ Assured Forwarding	10.1007/978-0-387-35670-9_15
+194523	A Burst-Switched Photonic Network Testbed: Its Architecture, Protocols and Experiments	10.1093/ietcom/e88-b.10.3864
+194632	Performance evaluation of the Data Vortex photonic switch	10.1109/jsac-ocn.2007.021505
+194653	Wavelength selectable switches and future photonic network applications	10.1109/ps.2009.5307841
+194683	Demonstration of all-photonic spectral label-switching for optical MPLS networks	10.1109/lpt.2006.870188
+194697	A Modified Photonic Switch Architecture based on Fiber Loop Memory	10.1109/indcon.2006.302784
+194719	Analysis of Optical Processing for Recognition of BPSK Optical Codes Using Collinear Acoustooptic Switches for Photonic 	10.1093/ietele/e90-c.2.334
+194726	An Overview of Photonic Packet Switching Architectures	10.1080/02564602.2006.11657928
+195187	Automatic Management of N × N Photonic Switch Powered by Machine Learning in Software-Defined Optical Transport	10.1109/ojcoms.2021.3085678
+195229	Photonic packet routing based on multi-wavelength label switching using fiber Bragg gratings
+195234	AT&T's Photonic Network	10.1109/ofc.2008.4528262
+201219	PreFAM: Understanding the Impact of Prefetching in Fabric-Attached Memory Architectures	10.1145/3422575.3422804
+201771	Bandwidth and routing assignment for virtual machine migration in photonic cloud networks	10.1049/cp.2013.1293
+202254	SDN enabled flexible optical data center network with dynamic bandwidth allocation based on photonic integrated waveleng	10.1364/oe.388759
+202726	Optical networking in future-land: from optical-bypass-enabled to optical-processing-enabled paradigm	10.1007/s11082-023-05123-x
+202730	Network-service Technology Enabled by the All-Photonics Network	10.53829/ntr202110fa1
+205098	Multicast - Capable Access Nodes for Slotted Photonic Ring Networks
+205106	Acknowledgement techniques of random access based media access protocols for a WDM photonic environment	10.1016/0140-3664(93)90061-v
+205123	80G to 10G bit/s variable rate photonic packet routing based on multi-wavelength label switch	10.1109/ecoc.2001.989641
+205124	Composite optical/electrical buffer configuration for photonic ATM switching systems	10.1049/el:19970938
+205159	Quantification of wavelength contention in photonic networks with reach variation	10.1109/ofc.2002.1036187
+205162	Tree-type photonic switching networks	10.1109/65.372619
+205173	Merging electronics and photonics towards the terabit/s ATM switching	10.1109/glocom.1996.586005
+205181	Strictly and wide-sense nonblocking photonic switching systems under crosstalk constraint	10.1109/infcom.1998.659645
+205962	Wide-Sense Nonblocking Multiplane Photonic Banyan-Type Switching Fabrics With Zero Crosstalk	10.1109/icc.2006.255203
+205983	ONC3: All-Optical NoC Based on Cube-Connected Cycles with Quasi-DOR Algorithm	10.1109/dsd.2012.94
+206439	RETRACTED ARTICLE: Wavelength assignment in optical fiber with intelligent optimization and assignment scheme for static	10.1007/s11082-022-03880-9
+206483	Memory Devices: Synergies of Electrochemical Metallization and Valance Change in All-Inorganic Perovskite Quantum Dots f	10.1002/adma.201870207
+208440	Erratum: Linear analysis of coupled lattices [Phys. Rev. ST Accel. Beams2, 074001 (1999)]	10.1103/physrevstab.3.059901
+212574	Q-Learning Based Bi-Objective Deadlock-Free Routing Optimization for Optical NoCs	10.1109/nocarc57472.2022.9911373
+212711	Multiband Photoresponding Field-Effect Transistor Memory Using Conjugated Block Copolymers with Pendent Isoindigo Coils 	10.1002/aelm.202100655
+213201	Dynamically reconfigurable photonic resources for optically connected data center networks	10.1364/ofc.2012.otu1b.2
+213226	Software-defined photonic network-on-chip	10.1109/icend.2014.6991365
+213386	Simultaneous Optical Path-Setup for Reconfigurable Photonic Networks in Tiled CMPs	10.1109/hpcc.2014.80
+214267	Disaggregated optical-layer switching for optically composable disaggregated computing [Invited]	10.1364/jocn.471132
+214435	Prediction Modeling for Application-Specific Communication Architecture Design of Optical NoC	10.1145/3520241
+216816	Photonic ATM.Switching Network	10.1007/978-3-642-76023-5_60
+216858	Photonic switching for ATM networks	10.1109/iss.1990.765721
+216875	Photonic multiple-access networks: Routing and multiplexing	10.1002/j.1538-7305.1989.tb00313.x
+216969	Photonic CDMA Networking with Spectrally Pseudo-Orthogonal Coded Fiber Bragg Gratings
+216975	Performance Analyses of Wavelength Reservation Methods for High-Speed Data Transfer in Photonic Netw
+216987	Graph-Theoretic Models for Photonic Networks	10.1109/fdmpp.1992.588638
+216990	Optically transparent nodes for photonic packet-switched ring networks	10.1049/el:19930279
+216996	Photonic variable length packet routing based on multi-wavelength label switch using multi-section fiber Bragg gratings 	10.1364/bgpp.2001.jw4
+217024	Analysis of space-time tradeoffs in photonic switching networks	10.1109/infcom.1996.493381
+217047	Large-scale WDM star-based photonic ATM switches	10.1109/50.736585
+217097	A space dilated lightwave network - a new approach	10.1109/ictel.2003.1191685
+217148	Performance Analysis of Multi-Fiber Synchronous Photonic Share-per-link Packet Switches	10.1109/lcn.2005.104
+217315	The Photonic Bottleneck	10.1109/ofc.2007.4348681
+217821	Composite optical/electrical buffer configurationfor photonic ATM switching systems	10.1049/el:19970938
+218407	Electrophotonic computer networks with strictly nonblocking and self-routing functions	10.1364/ao.35.001309
+225946	Efficient photonic coding: a considered revision	10.1145/2018536.2018540
+225948	DCAF - A Directly Connected Arbitration-Free Photonic Crossbar for Energy-Efficient High Performance Computing	10.1109/ipdps.2012.105
+226024	OutageDetection and dynamic re-provisioning in GRIPhoN - A globally reconfigurable intelligent photonic network	10.1364/nfoec.2012.nm2f.5
+226403	Non-preemptive offline multi-job mapping for a photonic network on a chip	10.1016/j.nancom.2016.09.004
+226417	Low Latency Parallel Schedulers for Photonic Integrated Optical Switch Architectures in Data Centre Networks	10.1109/ecoc.2017.8345961
+226556	MCF-SMF Hybrid Low-Latency Circuit-Switched Optical Network for Disaggregated Data Centers	10.1109/jlt.2019.2920354
+226737	GPUOPT	10.1145/3416850
+226861	SL-Hyper-FleX: a cognitive and flexible-bandwidth optical datacom network by self-supervised learning [Invited]	10.1364/jocn.439801
+226864	Machine-learning-aided cognitive reconfiguration for flexible-bandwidth HPC and data center networks [Invited]	10.1364/jocn.412360
+226945	In-Line Protocol-Independent Control and Management Method in End-to-End Optical Connections via Photonic Gateway	10.1109/ecoc52684.2021.9606043
+227305	Flumen: Dynamic Processing in the Photonic Interconnect	10.1145/3579371.3589110
+227307	Electret Molecular Configuration Induced Programmable Photonic Memory for Advanced Logic Operation and Data Encryption	10.1002/adfm.202213341
+227351	Sustained Flexible Photonic Transistor Memories Based on Fully Natural Floating Gate Electrets.	10.1021/acsami.3c05981
+227701	Photonic WDM switches architecture for multi-band optical networks	10.1364/jocn.522806
+230188	Link-based photonic path performance prediction and control
+230201	Architectural analysis, feasibility study and first experimental results for a photonic ATM switching module
+230212	Design Implementation of a Gigabit ATM Photonic Switching Matrix	10.3233/jhs-1995-4407
+230220	Experimental demonstration of composite packet switching on a WDM photonic slot routing network	10.1109/ofc.2001.927514
+230234	An architecture for a photonic fast packet switching fabric	10.1109/glocom.1991.188565
+230262	Nonregenerative photonic dual bus with optical amplifiers	10.1109/68.212706
+230269	A new nonblocking network for photonic switching	10.1109/glocom.1996.587674
+230295	Design, modelling and implementation of the ATMOS project fibre delay line photonic switching matrix	10.1007/bf00306220
+230298	A new architecture of photonic ATM switches	10.1109/35.210397
+230309	Photonic packet switching device for WDM-based optical ring networks	10.1117/12.161512
+230310	Photonic packet switching using cascaded semiconductor optical amplifier gates	10.1364/ofc.1992.wh3
+230317	AN AGILE ALL-PHOTONIC NETWORK
+230384	A wide-band photonic packet injection control module for optical packet switching routers	10.1109/lpt.2005.859165
+230539	Design considerations for photonic routers supporting application-driven bandwidth reservations at sub-wavelength granul	10.1109/broadnets.2006.4374333
+230688	Scheduling in overlaid star all-photonic networks with large propagation delays	10.1007/s11107-008-0150-1
+231475	Optimal 2×1 multi-stage optical packet multiplexer	10.1109/glocom.1997.632608
+231814	A hierarchical cluster-based optical network-on-chip	10.1109/icfcc.2010.5497641
+239684	Flexgrid technologies enabling BRAS centralization in MANs	10.1364/jocn.8.000a64
+240323	Lambda switched future photonic network development	10.1364/ofc.2012.ow4a.4
+240475	Hybrid photonic Ethernet switch for datacenters	10.1364/ofc.2014.m3e.6
+240591	CPNoC: An Energy-Efficient Photonic Network-on-Chip	10.1109/waina.2013.34
+240868	Priority-aware scheduling for packet-switched optical networks in datacenter	10.23919/ondm.2017.7958540
+241305	Experimental Evaluation of an On-line RSA Algorithm for SDN-Controlled Optical Metro Networks with VCSEL-based S-BVTs	10.23919/ondm48393.2020.9133014
+241510	Experimental Demonstration of a Photonic Frame Based Packet-Switched Optical Network for Data Centers	10.1109/jlt.2019.2956729
+241551	Network Coding in Photonicland: Three Commandments for Future-proof Optical Core Networks	10.1109/mttw53539.2021.9607182
+242355	Energy-Efficient Integrated Electro-Optic Memristors	10.1021/acs.nanolett.4c04567
+245147	ATM Photonic Switching Node Architecture Based on Frequency Switching Techniques	10.1007/978-3-642-76023-5_61
+245302	Photonic Architectures for Performing Perfect Shuffle on a Time-Division Multiplexed Signal	10.1117/12.963372
+245350	Performance Monitoring in Photonic Networks in support of MPL(ambda)S
+245368	Perspective on Photonic Multi-Protocol Label Switching - Comparisons of WDM-based and OC (Optical Code)-based Approaches
+245369	A Modular Tbit/s TDM-WDM Photonic ATM Switch Using Optical Output Buffers (Special Issue on Photonic Switching Technolog
+245440	Letter: Design and implementation of a fiber delay line optical buffer for multi gigabit photonic switching fabrics	10.1002/ett.4460070111
+245448	A smart photonic ATM switch architecture with compression strategy	10.1109/50.914479
+245479	OMNInet: a metropolitan 10 Gb/s DWDM photonic switched network trial
+245510	Demonstration of an in-band auxiliary channel for path trace in photonic networks	10.1109/ofc.2005.192707
+245516	Experiments on optical link capacity adjustment for photonic IX	10.1049/cp:20050450
+245606	Resource Sharing for QoS in Agile All Photonic Networks
+245651	Simulation results of dymanically reconfigurable broadband photonic access networks (BB Photonics)	10.1049/cp:20060334
+245867	All-optical packet-switched interconnection network based on modular photonic digital processing	10.1049/iet-com:20070430
+246013	Reconfigurable and adaptive photonic networks for high-performance computing systems.	10.1364/ao.48.000e13
+246185	Convergence of Mobile and Stationary Next-Generation Networks
+246430	Modeling and Optimization of Optical Communication Networks	10.1002/9781119839569
+246504	On Energy Efficiency of Networks for Composable Datacentre Infrastructures	10.1109/icton.2018.8473843
+246841	Efficient photonic coding	10.1145/2018536.2018540
+247181	Virtual Edge Architecture with Optical Bandwidth Resource Control	10.1587/transcom.2015cct0001
+247286	Outage Detection and Dynamic Re-Provisioning in GRIPhoN - a Globally Reconfigurable Intelligent Photonic Network	10.1364/nfoec.2012.nm2f.5
+247567	Disaggregated Computing, the Basis of IOWN	10.53829/ntr202107fa7
+255034	Quantum hyper-computing by means of evanescent photons	10.1088/1742-6596/1251/1/012010
+256306	Automatic Fast Failure Restoration on Software-Defined Optical Switch Controller with NETCONF/RESTCONF for All-Photonics	10.1587/comex.2022xbl0116
+256959	40Gbit/s-class-λ-tunable WDM/TDM-PON using tunable B-Tx and cyclic AWG router for flexible photonic aggregation networks	10.1364/eceoc.2012.tu.4.b.3
+257322	Flexible and cost-effective optical metro network with photonic-sub-lambda aggregation capability
+257500	Dual-mode routing approach for photonic network on chip platforms	10.1007/s11227-016-1620-3
+257702	Online multi-application mapping in photonic Network-on-Chip with mesh topology	10.1016/j.osn.2017.04.002
+257726	Self-driving Reconfiguration of Data Center Networks by Deep Reinforcement Learning and Silicon Photonic Flex-LION Switc	10.1109/ipc47351.2020.9252244
+257909	Parallel Modular Scheduler Design for Clos Switches in Optical Data Center Networks	10.1109/jlt.2019.2963160
+258208	Design and control of highly spectrally efficient photonic networks enabled by fiber-granular routing on overlaid ring-s	10.1364/jocn.428571
+258577	Distributed Deep Learning Training Using Silicon Photonic Switched Architectures	10.1063/5.0070711
+258715	New Photonic Gateway to Handle Digital-Coherent and IM-DD User Terminals and Enable Turn-back Connections in Metro/Acces	10.23919/ofc49934.2023.10116885
+259020	Networking Experiments in the Keio Future Photonic Network Open Laboratory with Field-installed Hollow-Core Optical Fibe	10.1109/icccn61486.2024.10637616
+262796	A Packet Scheduling Algorithm for the 2×2 Photonic Packet Switch with FDL Buffers
+262800	A Large Capacity Photonic ATM Switch Based on Wavelength Division Multiplexing Technology
+262804	Photonic packet switching using all-optical header processing and storage of header information
+262812	Demand Assign Wavelength Division Multiple Access (DA-WDMA) Hybrid Optical Local Area Network Using Optical Add-Drop Mul
+262845	Feasibility demonstration of a 2.5-Gbit/s 16 X 16 ATM photonic switching matrix	10.1364/ofc.1993.wd2
+262891	Analysis of multicasting in photonic transport networks	10.1109/icbc.1996.887811
+262905	Simulation of fast packet-switched photonic networks for interprocessor communication	10.1109/simsym.1991.151472
+262912	Photonic Fast Packet Switch with Gain	10.1364/phs.1991.tha2
+262918	System design and evaluation of a large modular photonic ATM switch	10.1002/ett.4460070610
+262935	WASPNET - a wavelength switched photonic network for telecommunication transport	10.1049/ic:19980318
+262943	Coupled reservation protocols for hierarchical single-hop photonic networks	10.1049/ip-com:19971349
+262947	Switching Latency Impact on Star-Coupled WDM Photonic Network Pre-Allocation Protocol Performance	10.3233/jhs-1992-1402
+262988	Multi-dimensional optical code processing in MPLS photonic routers	10.1109/ofc.2006.215371
+263115	Routing of MPLS Flows over an Agile All-Photonic Star Network
+263141	First design of dynamically reconfigurable broadband photonic access networks (BB Photonics)
+263157	Recent advances on node technologies in photonic networks	10.1109/ps.2007.4300730
+263426	A TDM Solution for All-Photonic Overlaid-Star Networks	10.1109/ciss.2006.286407
+264752	Simulation results of dynamically reconfigurable broadband photonic access networks (BB photonics)	10.1049/cp:20060334
+264757	Impact of Energy Efficient Schmes on Virtualized TWDM PONs	10.1364/acp.2013.af3g.1
+265356	Photonic switch fabrics in data center/high-performance computing networks	10.1016/b978-0-323-91224-2.00003-5
+265949	High-bandwidth light inputting multilevel photoelectric memory based on thin-film transistor with a floating gate of CsP	10.1088/1361-6528/abc6e0
+265954	Exploring the Charge-Trapping Behavior of Self-Assembled Sugar-based Block Copolymers with a Pendent Design in Photoassi	10.1021/acsapm.2c02214
+269408	Multipulse phase resetting curves	10.1103/physreve.88.042902
+275310	Dynamic Elastic and Scalable Photonic Infrastructures and Network Architectures	10.1109/icton.2011.5970834
+275358	Recognition of Optical Layered Binary Phase Shift Keying Labels Using Coherent Acoustooptic Processor for Hierarchical P	10.1143/jjap.49.07hb14
+276304	Analyzing Nonblocking Switching Networks using Linear Programming (Duality)	10.1109/infcom.2010.5462100
+276519	Future-Proof Photonic Switched Optical Networks for Metropolitan Access	10.1109/sopo.2012.6270544
+276615	Towards widespread SDN adoption: Need for synergy between photonics and SDN within the data center	10.1109/phosst.2013.6614478
+276841	Photonic and signal processing techniques for short range high capacity intra- and inter-datacenter connectivity	10.1364/ofc.2016.tu2j.1
+277494	Initiatives Concerning All-Photonics-Network-related Technologies Based on IOWN	10.53829/ntr202005fa1
+277697	Optical Proof of Work
+278327	LLM: Realizing Low-Latency Memory by Exploiting Embedded Silicon Photonics for Irregular Workloads	10.1007/978-3-031-07312-0_3
+278993	All-Optical Techniques Enabling Packet Switching with Label Processing and Label Rewriting	10.26636/jtit.2009.1.909
+279273	Photonic switched networking for data centers and advanced computing systems	10.1364/ofc.2024.m2g.1
+279381	Towards Scalable GPU System with Silicon Photonic Chiplet	10.23919/date58400.2024.10546733
+283149	Ultrafast Photonic Packet Switch with Optical Output Buffer	10.1007/978-3-642-76023-5_59
+283181	An experimental photonic ATM switching system using an InP semiconductor optical switch	10.1109/glocom.1990.116757
+283235	Photonic wavelength-division and time-division hybrid switching networks for large line-capacity broadband switching sys	10.1109/glocom.1988.25974
+283385	Photonic transport networks: why, how and when?
+283391	A Perspective on Photonic Multi-Protocol Label Switching
+283408	Collisionless Multiple Access Protocols for Wavelength Division Multiplexed Star-Coupled Photonic Ne
+283411	Traffic management in photonic packet switching nodes by priority assignment and selective discarding	10.1016/s0140-3664(01)00354-1
+283414	Envisaged IP Over Photonic Networks of the Year 2010 : Cutting-edge Technologies on Photonic Backbone Networks
+283418	TDM-Based WDM Access Protocols: A Comparison of Reservation and Preallocation Strategies for a Photonic Star-Coupled Con
+283427	Frequency-channel selector with multi-output ports for photonic ATM switches	10.1049/cp:19971477
+283430	10 Gbit/s packet-selective photonic label-based ADM experiment	10.1109/ecoc.2001.989103
+283451	WDM routing in photonic packet switch	10.1109/leos.2000.890658
+283461	Routing and time-slot assignment in photonic circuit switching networks	10.1109/glocom.2002.1189132
+283484	System approach for a photonic multidimensional switching technique	10.1109/icc.1993.397469
+283500	Hypermedia photonic information network based on WDM-SCM broadcast and select switching	10.1109/leos.1996.571780
+283513	Photonic access network architecture	10.1109/glocom.1991.188455
+283514	A photonic WDM packet switch with reduced complexity due to wavelength converters	10.1364/ps.1995.pwe2
+283524	Photonic fast packet switching at 700 Mb/s	10.1364/ofc.1991.wd3
+283599	A Nation-Wide Photonic Network Architecture with Dynamic Bandwidth Allocation for Packet-Based Next Generation Networks
+283605	Crosstalk-free permutation in photonic rearrangeable networks built on a combination of horizontal expansion and vertica
+283699	Parallel routing algorithms for nonblocking electronic and photonic multistage switching networks	10.1109/ipdps.2004.1303182
+283710	Packet scheduling for WDM fiber delay line buffers in photonic packet switches	10.1117/12.475303
+283753	All-optical router with PPM header processing in high speed photonic packet switching networks
+283781	NEDO Project on Photonic Network Technologies ---Development of an OBS Node Prototype and Key Devices	10.1109/ofc.2007.4348647
+283826	Evolution of photonic network technologies	10.1117/12.691480
+283924	Time for a change in electronic and photonic switching	10.1109/icton.2008.4598391
+283943	Tutorial: The core photonic networks-where are things heading?
+283999	A Synchronous All-optical 160 Gb/s Photonic Interconnection Network	10.1109/ofc.2007.4348350
+284107	A reliable routing protocol for agile All-Photonic Network	10.1109/ccece.2008.4564601
+284129	All-optical router with pulse-position modulation header processing in high-speed photonic packet switching networks	10.1049/iet-com:20070505
+284427	Low-latency photonic packet switches with large number of ports	10.1364/ofc.2012.oth1g.3
+284678	Synthesis of ABCBA-type miktoarm H-shaped copolymers with poly(3-hexylthiophene) segments and their application to intri	10.1039/d3tc00690e
+284694	Proceedings. First International Conference on Broadband Networks	10.1109/broadnets.2004.87
+284902	Performance analysis of prioritized buffer management in photonic packet switches for DiffServ assured forwarding	10.1117/12.475306
+285782	Feasibility demonstration of a 2.5-Gbit/s 16 × 16 ATM photonic switching matrix	10.1364/ofc.1993.wd2
+286322	Multistimuli-Responsive Plasticity Transitions of a Phototransistor Conferred by Using Thermoresponsive Polyfluorene Blo	10.1021/acsapm.2c01592
+299337	Phosphorus: Distributed Control Plane Approach for Photonic Grids
+299521	MCP-RWA: A novel algorithm for QoT-guaranteed online provisioning in Photonic Networks	10.1109/icumt.2010.5676645
+299681	Low-latency photonic packet switches with a large number of ports	10.1364/ofc.2012.oth1g.3
+299781	A study in photonic switched networks considering link failure and ingress buffering	10.1109/sarnof.2011.5876438
+299865	Nanoscale photonic network for solution searching and decision making problems	10.1587/transcom.e96.b.2724
+300214	40Gb/s pure photonic packet switch for datacenters	10.1364/ofc.2015.tu2h.4
+300544	Towards advanced high capacity and highly scalable software defined optical transmission	10.1109/icton.2017.8024879
+301121	A Survey on All-Optical IP Convergence Optical Transport Networks	10.1109/icicn.2019.8834956
+301295	Photonic Memory Disaggregation in Datacenters	10.1364/psc.2020.psw1f.5
+301322	Highly Efficient Photo-Induced Recovery Conferred Using Charge-Transfer Supramolecular Electrets in Bistable Photonic Tr	10.1002/adfm.202170299
+301570	Stigmergic electronic gates and networks	10.1007/s10825-021-01799-0
+301625	Study on Open All-Photonic Network in IOWN Global Forum	10.53829/ntr202205fa2
+301940	High-bandwidth light inputting multilevel photoelectric memory based on thin-film transistor with a floating gate of CsP	10.1088/1361-6528/abc6e0
+301994	Photonic Gateway for Direct and Protocol-Independent End-to-End User Connections	10.1364/ofc.2021.w6a.37
+302398	Demonstration of In-Service Protocol-independent End-to-End Optical Path Control and Restoration in All-Photonics Networ	10.1364/ofc.2022.w3g.4
+302999	Reconfigurable integrated photonic processor for NP-complete problems	10.1117/1.ap.6.5.056011
+303590	When Light Bends to the Collective Will: A Theory and Vision for Adaptive Photonic Scale-up Domains	10.1145/3772356.3772395
+303716	Multi-Band Optical Networking: Recent Advances toward IOWN All-Photonics Network	10.23919/transcom.2024cei0011
+303826	AI Networking Challenges - A System Perspective	10.1109/jstqe.2025.3570941
+307813	40 Gbit/s optical time-division cell multiplexer for a photonic ATM switch	10.1049/el:19901220
+307821	A photonic approach to ATM switching	10.1109/glocom.1989.64252
+307935	Frame synchronization in a photonic network of time multiplexed space switches via a feedback scheme	10.1109/26.57475
+308097	Routing Strategies for Photonic Networks under Dynamic Traffic Conditions
+308103	Performance Evaluation of a New Photonic ATM Switching Architecture Based on WDM
+308120	Photonic Packet Switching : An Overview (Joint Special Issue on Photonics in Switching : Systems and Devices)
+308132	Photonic Lattice Type Self-Routing Switching Network	10.1007/978-3-642-76023-5_64
+308136	20 Gbit/s photonic ATM switching with differential packet receiver	10.1049/el:19961200
+308183	Development of photonic MPLS router	10.1109/ecoc.2001.988859
+308191	Modified Benes networks for photonic switching	10.1117/12.446593
+308206	Design of photonic ATM switch and a rack-mounted prototype	10.1109/icc.1997.594999
+308214	Optimum nonblocking networks for photonic switching	10.1109/2944.902152
+308233	Electro-photonic devices for gigabit networks	10.1109/80.167002
+308235	Tandem architecture for photonic packet switches	10.1109/jcn.1999.6596944
+308243	Ultrafast Photonic Asynchronous Transfer Mode Switch Based upon Parallel Signal Processing	10.1007/s10043-994-0059-6
+308257	A photonic ATM backbone network	10.1109/icc.1994.368886
+308259	A performance study of photonic local area network topologies	10.1109/mascot.1994.284443
+308267	Photonics applications in switching: An ATM optical node	10.1080/01468039408202229
+308287	Fanout, Replication, and Buffer Sizing for a Class of Self-Routing Packet-Switched Multistage Photonic Switch Fabrics	10.1364/ps.1995.pthc4
+308290	Evaluation of the time-domain approach for crosstalk-free communication in photonic switches	10.1117/12.227831
+308298	Photonic microsystems based on artificial retinas	10.1117/12.248494
+308301	A graph-coloring scheme for scheduling cell transmissions and its photonic implementation	10.1109/tcomm.1994.583420
+308346	Technical Improvements in Photonic Networks for Constructing Next-generation Networks
+308379	Photonic Slot Routing	10.1007/978-1-4615-0341-5_8
+308493	A 10 Gb/s Firewall System for Network Security in Photonic Era	10.1093/ietcom/e88-b.5.1914
+308518	Cyclic crossbar network for photonic switching	10.1364/jon.3.000839
+308527	A photonic container switched transport network to support long-haul traffic at the core	10.1109/icbn.2005.1589605
+308703	Design of an agile all-photonic network	10.1117/12.751911
+308795	Packet switched networks with photonic code processing	10.1117/12.707768
+308902	Recent progress and future prospects for advanced photonic network	10.1109/ps.2008.4804194
+309377	Feasibility Demonstrations of Hyper-Media Photonic Information Networks Using Prototype WDM Broadcast-and-Select Local N
+309672	Network Function Programmability and Software-Defined Synthetic Optical Networks for Data Centres and Future Internet	10.1364/ps.2014.pm4c.3
+310442	Reliable User Datagram Protocol as a Solution to Latencies in Network Games	10.3390/electronics7110295
+310578	40 Gbit/s optial time-division cell multiplexer for a photonic ATM switch	10.1049/el:19901220
+310582	Novel optical packet header decoding via cross-correlation	10.1364/ps.2001.pthd5
+311002	20 Gbit/s photonic ATM switching with differentialpacket receiver	10.1049/el:19961200
+311161	Numerical Investigation of Optical Burst Switching	10.26552/com.c.2008.2.20-24
+313044	General laws of the propagation of few-cycle optical pulses with orbital angular momentum in free space	10.1103/physreva.102.033522
+322274	Photonic Packet Switching	10.1016/b978-0-12-374092-2.50020-5
+322452	Photonic technologies for new generation network	10.1109/icton.2011.5970768
+322521	A Parallel Self-Routing Rearrangeable Nonblocking Multi-$\log_{2}N$ Photonic Switching Network	10.1109/tnet.2009.2036173
+322602	On the optimality of packet-oriented scheduling in photonic switches with delay lines	10.3934/naco.2011.1.727
+322748	AT&Ts photonic backbone design options	10.1364/nfoec.2010.nthf3
+323168	Next generation photonic node architecture using software-defined universal transceivers	10.1364/ofc.2014.th1i.3
+323309	Influence of topological connectivity for transport in optical networks with amplified photonic switches	10.1109/icton.2014.6876470
+323374	Wavelength router for energy efficient photonic aggregation with large-scale λ-tunable WDM/TDM-PON	10.1109/apcc.2012.6388160
+323432	CineGrid, high quality media streaming and processing on advanced photonic networks	10.1016/j.future.2015.07.011
+323630	Photonic Timeslot Interchangers with a Reduced Number of Feed-forward Fiber Delay Lines	10.1016/j.procs.2014.07.030
+323991	Cross-Chip: Low power processor-to-memory nanophotonic interconnect architecture	10.1109/igcc.2015.7393679
+324207	Photonic Network	10.1201/9781315214672-7
+324349	Scalable architecture and low-latency scheduling schemes for next generation photonic datacenters	10.1109/icc.2016.7511040
+324933	Photonic Gateway and Related Optical Access Technologies to Achieve the All-Photonics Network	10.53829/ntr202104fa5
+324971	R&D of Innovative Optical Transmission Line Technologies	10.53829/ntr202104fa4
+325103	Fault-Tolerant Traffic-Aware Routing Algorithm for 3-D Photonic Networks-on-Chip	10.1109/mcsoc.2019.00032
+325690	Extraction of AMCC Signal Superposed by SOA-Integrated EA-DFB Laser for In-Service Monitoring in All-Photonics Network	10.1109/jlt.2022.3187462
+325784	Demonstration of an SDN-enabled VCSEL-based Photonic System for Spectral/Spatial Connectivity in Disaggregated Optical M	10.1364/ofc.2021.m1b.1
+325929	Machine Learning Driven Model for Software Management of Photonics Switching Systems	10.1109/globecom46510.2021.9685878
+326290	Field demonstration of novel architecture supporting DWDM data transmission and fiber path services in metro/access-inte	10.1049/icp.2023.2062
+326678	Scalable Low-Latency Inter-FPGA Networks	10.1109/ipdps53621.2022.00031
+326775	Chip-to-chip photonic connectivity in multi-accelerator servers for ML	10.48550/arxiv.2501.18169
+326781	Port-Agnostic Path Establishment with Point-to-Multipoint Control of Remote User Terminals for Metro/Access-Integrated A	10.1364/ofc.2024.w1j.3
+327715	Photonic Rails in ML Datacenters	10.1145/3772356.3772414
+327967	Network data sharing: a governance framework for ensuring data sovereignty and privacy compliance	10.1364/jocn.559523
+328049	Effect of Thickness and Halide Composition on the Resistive Switching and Photonic Synapse Properties of Methylammonium 	10.1016/j.jallcom.2025.178787
+333407	Design of Photonic Rearrangeable Networks with
+333411	Traffic engineering techniques in the photonic networks
+333413	A Photonic ATM Switch Architecture for WDM Optical Networks
+333423	Experimental Analysis on GMPLS-Based Photonic Switching Networks
+333439	Objective function for planning and evaluating a WDM-based photonic network
+333442	Internetworking Based on Wavelength Assignment Photonic Switching System (WAPS)
+333458	Performance Analysis of Wavelength Assignment Method for High-Speed Data Transfer in Photonic Networks
+333487	A 160 Gbit/s throughput photonic switch for fast packet switching systems	10.1364/ps.1997.pwb3
+333541	Photonic packet processor using a new correlation technique	10.1049/el:19941029
+333544	Photonic variable length packet routing based on multi-wavelength label switch using multisection fiber Bragg gratings a	10.1364/oaa.2001.jw4
+333566	55 Gbit/s × 2 ch TDM-WDM demultiplexing experiments in a large capacity photonic ATM switch	10.1049/el:19960670
+333574	FDM optical-loop buffer and its applications to a photonic ATM switch: FrontierNet	10.1364/ofc.1995.wj3
+333604	Receiver allocation in photonic bus networks	10.1109/icc.1992.268000
+333611	Toward realizing a tera-bit per second throughput photonic transport system for bandwidth abundant multimedia communicat	10.1109/ofc.1999.768130
+333620	Photonic ATM switch using a frequency-routing-type time-division interconnection network (FRONTIERNET) with FDM output b	10.1364/ofc.1994.thd3
+333646	Simplified photonic bus and ring networks using a headend controller	10.1109/infcom.1994.337609
+333654	Deflection routing-compatible wavelength assignment for contention resolution in burst-switched photonic networks	10.1117/12.482433
+333668	Optical path restoration schemes and cross-connect architectures for photonic transport networks	10.1109/glocom.1998.775938
+333674	Bringing Photonics to Broadband Switching	10.1002/j.1538-7305.1994.tb00622.x
+333709	Photonic switching architectures with logic cells	10.1117/12.511806
+333720	Photonic ATM switch using vertical-to-surface transmission electro-photonic devices (VSTEPs)	10.1002/ecjb.4420751003
+333756	Photonic slot routing in optical transport networks [Book Review]	10.1109/mnet.2003.1220678
+333782	Demonstration of Fast Restoration for Distributed Control Plane on Photonic Network
+334018	Priority-based wavelength assignment for burst photonic networks with limited wavelength conversion	10.1117/12.519914
+334167	Delay Performance Analysis for an Agile All-Photonic Star Network	10.1007/11753810_31
+334333	Simulation of All-Optical Routing Employing PPM-based Header Processing in Photonic Packet Switched Core Network	10.1109/cce.2006.350855
+334376	Lower-Bound on Blocking Probability of General Banyan-based Photonic Switches with Zero First-Order Switching-Element-Cr	10.1109/apcc.2005.1554071
+334715	Crosstalk-Free Widesense Nonblocking Multicast Photonic Switching Networks	10.1109/glocom.2008.ecp.507
+335569	Photonic Frame Based Packet Switching Optical Network	10.1109/ecoc.2018.8535297
+335620	Multihop Frontiernet using generalised perfect shuffleinterconnection topology	10.1049/el:19950734
+336103	On the benefits of elastic spectrum management in multi-hour filterless metro networks	10.23919/ondm.2018.8396128
+336268	Functional Memristors: Optically Modulated Threshold Switching in Core-Shell Quantum Dot Based Memristive Device (Adv. F	10.1002/adfm.202070105
+336277	Node redundancy in optical burst and packet switched networks	10.1109/icton.2005.1505745
+336361	Strategy for KDDI’s next generation network	10.1109/icton.2008.4598627
+336816	Photonic packet processor using a new correlationtechnique	10.1049/el:19941029
+336977	AgileDC: A Novel Optical Data Center Network Architecture	10.1109/iccnc.2018.8390286
+337453	Tutorial on the peformance of WDM optical networks	10.1364/ona.1998.ov2
+338050	Flexible optical interconnects for efficient resource utilization and distributed machine learning training in disaggreg	10.1117/12.2615686
+338092	Multiple Access Interference Limits the Capacity Performance of Hybrid WDM-OCDMA System	10.1364/photonics.2016.w3a.85
+339893	Optically connected and reconfigurable GPU architecture for optimized peer-to-peer access	10.1145/3240302.3240418
+342891	Partial Synchrony for Free? New Upper Bounds for Byzantine Agreement	10.1137/1.9781611978322.144
+346034	Subject Reassembly and Subjective Membrane: Philosophical Reflection on Education in the Neural Network Era	10.31992/0869-3617-2025-34-6-136-151
+350341	Silicon Photonic Switch-Enabled Server Regrouping Using Bandwidth Steering for Distributed Deep Learning Training	10.1364/ofc.2021.th5h.3
+350679	A Parallel Algorithm and Scalable Architecture for Routing in Beneš Networks	10.1109/infocom52122.2024.10621315
+351262	On Network Design and Planning 2.0 for Optical-computing-enabled Networks	10.48550/arxiv.2402.11618
+352000	Photonic Network Node Technology for Transparent Path Accommodation	10.53829/ntr201108fa3
+352226	Photonic Network Technologies for New Generation Network	10.1587/transcom.e94.b.868
+352274	An ontology for RF and photonic-assisted cognitive radio networks	10.1109/milcom.2011.6127529
+352459	Link capacity requirements for a ROADM-based Hypercube Photonic Network
+352460	Proposition of a Hybrid Topology for Photonic Switched Optical Networks	10.14209/sbrt.2012.151
+352667	An efficient wavelength path assignment method for hypercube photonic networks	10.1364/eceoc.2012.tu.4.d.6
+353240	Photonic integrated circuits for avionics network access and backbone network interface WDM LAN applications	10.1109/avfop.2014.6999456
+353398	Performance of WDM networks with photonic switching and resource distribution planning	10.1109/noc-oci.2013.6582896
+353411	The High Level Architecture (HLA) on Photonic Torus: Hardware and Software Co-design	10.1109/eurosim.2013.97
+354155	Flow design in photonic data transport network	10.15439/2015f148
+354435	Design and implementation of photonic frame wrapper for photonic packet switching in data centers	10.1109/oecc.2017.8115020
+354879	Energy-Efficient Photonic Architectures for Large-Scale Data Analytics
+354997	Towards the next generation of brain/machine interface	10.1117/12.2539894
+355507	SDN-Enabled Reconfigurable Optical Data Center Networks Based on Nanoseconds WDM Photonics Integrated Switches	10.1109/icton.2019.8840293
+355528	Field-Effect Transistors: Photo-/Thermal-Responsive Field-Effect Transistor upon Blending Polymeric Semiconductor with H	10.1002/adma.201970315
+355996	“Digitalizing” Optical Layer for The Green Computing Continuum As The Future Digital Infrastructure	10.1364/ofc.2022.th1g.6
+356174	Digital Twins in the Future Networking: A Use Case in IOWN	10.1109/wf-iot54382.2022.10152260
+356663	First-Passage-Time Analysis of the Pulse-Timing Statistics in a Two-Section Semiconductor Laser under Excitable and Nois	10.3390/photonics9110860
+356927	Transparent and Fast Reconfigurable Optical Network with Edge Computing Nodes for Beyond 5G applications	10.1109/csndsp54353.2022.9907904
+357611	Multichannel non-blocking system area network with direct channels	10.25209/2079-3316-2022-13-4-47-76
+358842	Thermal Modeling of Silicon Photonic Waveguides	10.1109/smacd65553.2025.11092117
+359033	Harvest: Adaptive Photonic Switching Schedules for Collective Communication in Scale-up Domains	10.48550/arxiv.2602.09188
+359111	Photonic gateway architecture extension and guard time-free initial connection method with point-to-multipoint remote co	10.1364/jocn.533180
+360268	Solving perfect matchings by frequency-grouped multi-photon events using a silicon chip	10.1038/s41467-025-58711-8
+366786	Feedback scheme for frame synchronisation in photonic network of time-multiplexed space switches	10.1049/el:19890481
+366789	Analysis and simulation of photonic switch networks	10.1117/12.20681
+366837	A novel distributed photonic switch	10.1109/iss.1990.761778
+366977	Blazelan: a photonic local-area network for distributed and parallel processing	10.1109/glocom.1989.64109
+367190	Photonic ATM switching technologies
+367237	Packet Switching Photonic Network Switch Design and Routing Algorithm
+367239	Simulation Study of Delay Problems on Star-Coupled WDM Photonic Network
+367254	A Multichannel Broadband Ring Network Using Photonic Packet Switching Devices
+367276	Wavelength-Related Channel Administration and Wavelength Dilation in Photonic Networks
+367297	Q(N 5/6) Time Complexity of Fault Diagnosis Algorithms in NXN Dilated Blocking Photonic Switching Networks
+367307	PHOTONIC BUFFER ARCHITECTURE TO SUPPORT PRIORITIZED BUFFERMANAGEMENT FOR ASYNCHRONOUSLY ARRIVING VARIABLE LENGTH PACKETS
+367354	Ultrafast photonic data networks	10.1109/leos.1996.571562
+367365	Scalable approach to high performance ATM switching by the interconnection of free-space photonic crossbar modules	10.1049/el:19960828
+367369	A new wavelength-routed photonic packet buffer combining parallel delay-lines with delay-line loops	10.1109/apcc.1999.824569
+367381	Q factor measurements of photonic ATM switch with four-channel FDM output buffer at 2.5 and 10 Gbit/s	10.1049/el:19961078
+367400	Learning-automata-based MAC protocols for photonic LANs	10.1109/icon.2000.875834
+367404	Optically self-clocked and self-routing photonic bit switch using pulse-interval encoding	10.1088/0963-9659/2/5/002
+367442	Modified double crossbar photonic switching networks	10.1109/melcon.1998.699317
+367445	Failure restoration in photonic transport networks using optical paths	10.1109/ofc.1996.908238
+367449	Ultrafast photonic self-routing	10.1049/cp:19971419
+367474	Photonic access system based on wavelength domain techniques for ATM gigabit switching applications	10.1109/icc.1993.397471
+367495	An efficient media access protocol for packet-switched wavelength-division multiplexed photonic networks	10.1023/a:1009059013707
+367498	Ultrafast all-optical cell expander for photonic asynchronous transfer-mode networks	10.1364/ofc.1991.tun2
+367521	Telecom Networks Going Photonic: Reconciling Transparency with Scalability	10.1364/ps.1995.pwd2
+367524	Photonic Packet Switch Based On VSTEP Two-Dimensional Array	10.1364/phs.1991.tha1
+367547	Ultrafast all-optical photonic packet switching	10.1117/12.161320
+367574	Addendum to "Hierarchical Scalable Photonic Architectures for High-Performance Processor Interconnection"	10.1109/12.293268
+367595	New photonic asynchronous-transfer-mode switch with optical signal processing and code-division multiple access	10.1117/1.601989
+367606	Control injection schemes for photonic switching architectures	10.1364/phs.1991.thc2
+367675	Photonic packet router for 40-Gbit/s 16-bit burst optical packets
+367683	B-12-3 Solving Reordering in Deflection Routing Burst Photonic Networks
+367698	The optimal testing in photonic switching networks using tabulation methodology	10.1016/s0020-0255(02)00248-7
+367870	Router-OXC cooperation for fault recovery employing GMPLS control plane for photonic IX	10.1109/ofc.2006.215632
+367871	All-optical packet switching using a photonic passive multiple encoder/decoder	10.1109/wfopc.2005.1462118
+367927	Contention prediction and evaluation in photonic packet switched systems	10.1109/wocn.2006.1666655
+367943	An ultra-fast photonic ring network employing Optical Packet Compression-Time Division Multiplexing (OPC-TDM) scheme	10.1007/s002020100079
+367975	Packet scheduling scheme for a 3-stage Clos-network photonic switch	10.1109/icc.2003.1204592
+368005	Parallel and pipeline processing for prioritized buffer management in photonic packet switches	10.1109/hpsr.2004.1303454
+368030	Crosstalk-free photonic switching networks	10.1109/hpsr.2005.1503193
+368062	The optimization issues in an agile all-photonic backbone network	10.1117/12.575552
+368064	Agile all-photonic networks	10.1109/leos.2003.1251718
+368073	A class of self-routing strictly nonblocking photonic switching networks	10.1109/glocom.2004.1378111
+368125	Photonic Slot Routing in Optical Transport Networks	10.1007/978-1-4615-0317-0
+368135	Fast-Unreserved Failure Restoration for Meshed Intelligent Photonic Networks	10.1023/b:pnet.0000031621.48212.4d
+368162	The benefits of reconfigurable photonic networks
+368169	A SURVIVABLE METROPOLITAN AGILE ALL-PHOTONIC NETWORK
+368174	Bandwith allocation and scheduling in photonic networks
+368613	Frame-based bandwidth allocation for agile all-photonic networks	10.20381/ruor-13096
+368631	Digital photonics for optical network nodes
+368755	Study of Impact of Photonic Switch Speed on Transport Networks	10.1109/ofc.2007.4348521
+368795	An FDL-Based Photonic Switching Node for a Data Vortex Optical Packet Switched Interconnection Network	10.1109/ecoc.2006.4801331
+368810	Wavelength dependence of waveguide-type optical circuit for recognition of optical QPSK labels in photonic router	10.1109/oecc.2009.5214561
+368842	Design of a of a survivable multi-wavelength photonic access network	10.1109/accessnets.2007.4447123
+368857	Demonstration of IP based control and management for a reconfigurable photonic access network	10.1109/icton.2008.4598755
+368894	Low crosstalk improved dilated benes networks for photonic switching	10.1049/iet-opt:20050070
+369029	The Agile All-Photonic Network: Architectures, algorithms, and protocols	10.1109/ssd.2008.4632854
+369223	A robust and scalable photonic network architecture based on a layered Hypercube topology
+369306	40 Gb/s buffered 2×2 optical packet switching using photonic integrated circuits	10.1364/cleo.2009.cmjj6
+369531	Optical-router-based dynamically reconfigurable photonic access network	10.1364/jon.8.000051
+369538	Deploying agile photonic networks over reconfigurable optical networks	10.1109/iscc.2009.5202335
+370187	The Multiple Path Protection of DWDM Backbone Optical Networks	10.6688/jise.2009.25.3.5
+370464	Programmable Optical Transmission Systems in the Hyperconnectivity Era: A Synergy of Photonic Technologies and Software-	10.1364/networks.2018.new3f.2
+370573	Analysis of Deflection Routing in All-Optical Packet Switched Irregular Networks	10.1364/ps.1999.59
+370850	Parallel Distributed Schedulers for Scalable Photonic Integrated Packet Switching	10.1109/ps.2018.8751281
+371009	Control-channel-based modular switching technique for packet transport over DWDM networks	10.1117/12.402554
+371124	Switched delay lines using multiple-length delay lines in optical network
+371243	3D-Hyper-FleX-LION: A Flat and Reconfigurable Hyper-X Network for Datacenters	10.1364/psc.2020.psw1f.3
+371416	Starring: a multihop light-wave architecture with simple routing strategies	10.1117/12.201280
+371455	Passive optical networks for the subscriber loop	10.1364/ofc.1989.wk1
+372048	Q factor measurements of photonic ATM switchwith four-channel FDM output buffer at 2.5 and 10 Gbit/s	10.1049/el:19961078
+372129	55 Gbit/s × 2 ch TDM-WDM demultiplexing experimentsin a large capacity photonic ATM switch	10.1049/el:19960670
+372133	Advances toward Optical Subwavelength Switching	10.1002/0471478342.ch6
+372326	OPENFLOW/SDN FOR METRO/BACKBONE OPTICAL NETWORKS LEI LIU, HONGX I A NG GUO, AND TA K EH IRO T SU R I TA N I	10.1201/b16521-21
+373406	Role of WDM optical interconnections in a distributed shared-memory multiprocessor	10.1117/12.147093
+373569	The \-scheduler: a multiwavelength scheduling switch
+373588	Photonic-Frame-Based TCP proxy architecture in optically interconnected data center networks	10.1016/j.comnet.2018.09.019
+373881	Scalable optical network based on folded bus architecture	10.1117/12.261240
+373901	Transmission analysis of a space-division opticalstar network with deflection routing	10.1049/el:19960185
+374696	Experimental Validation of Effect of the Power-Saving Standby Mode on the Backup Path	10.1364/oecc_ps.2013.mq2_5
+374775	Transparency in optical networks
+375417	An On-demand Photonic Ising Machine with Simplified Hamiltonian Calculation by Phase-encoding and Intensity Detection	10.21203/rs.3.rs-2032951/v2
+375940	Broadcast-oriented wireless network-on-chip : fundamentals and feasibility	10.5821/dissertation-2117-96388
+390948	Type II Excitability with Quantum Dot Lasers: Canards, Bistabilities and More	10.1109/cleoe-eqec.2019.8871440
+391425	A parallel self-routing rearrangeable nonblocking multi-log2 N photonic switching network	10.1145/1816262.1816277
+391604	Reconfigurable all-photonic inter-rack interconnect for data-centers	10.1364/fio.2017.jw4a.57
+391717	Integrated photonic traveling salesman problem probabilistic solver with polynomial calculation time complexity	10.35848/1347-4065/ac55e2
+392198	Transient Analysis of Photonic Networks
+392647	Photonics as a means to implement intra-rack resource disaggregation	10.1117/12.2607317
+394132	Link Aggregation in a Multi-wavelength Reconfigurable Photonic Access Network	10.1364/anic.2010.awc4
+394755	The Photonics Advancements in the Emerging Zettabyte Network Architecture	10.1109/hoti.2010.31
+395183	Scaling photonic packet switches	10.1109/icton.2012.6253938
+395198	Next generation photonic network elements -multigranularity switching and rate flexible transponders	10.1364/ofc.2010.otum5
+395208	Reliable and Efficient Photonic Network Architecture Based on a Hierarchical Hypercube Network Topology	10.53829/ntr201011rp1
+395412	Scalable Photonic Interconnection Network With Multiple-Layer Configuration for Warehouse-Scale Networks	10.1364/jocn.3.000a12
+395434	Photonic technologies for new generation network	10.1109/netwks.2010.5624949
+395483	Multi-Layer Hypercube Photonic Network Architecture for Intra-Datacenter Network	10.1587/transcom.e94.b.910
+395591	Green Packet Optical Transport Networks (P-OTNs) Based on Photonic PBB-TE Switches and Minimized EEE Overhead	10.1109/jlt.2012.2183576
+395764	Emerging Function Concept Applied to Photonic Packet Switching Network
+395782	OpenFlow-based dynamic wavelength path control for future photonic networks
+396250	Load balancing with minimal flow remapping for the Agile All-Photonic Network	10.1109/ssd.2012.6197901
+396464	Photonic network vision 2020 - Smart photonic networking, synthetic transport platform, and scale-free photonics	10.1109/glocomw.2013.6825163
+396583	Heterogeneous Photonic Network-on-Chip with Dynamic Bandwidth Allocation	10.1109/socc.2014.6948936
+396602	An Improved Control Algorithm for a Class of Photonics Timeslot Interchanger
+396801	Photonic Network Architectures II: Wavelength Arbitration and Routing	10.1007/978-1-4419-9335-9_6
+396880	Ad-hoc photonic network based on movable and deployable ICT resource unit to meet rapidly changing service demands	10.1364/ofc.2015.m2a.1
+397083	Ruteo y Asignación de Longitud de Onda: Comparación de Algoritmos Genéticos y Templado Simulado	10.4067/s0718-07642014000400003
+397164	Flow-centric computing leveraged by photonic circuit switching for the post-moore era	10.1109/nocs.2016.7579339
+397270	Photonic Interconnection Networks for Applications in Heterogeneous Utility Computing Systems	10.7916/d82806pv
+397777	Bringing minimal routing back to HPC through silicon photonics: a study of "flexfly" architectures with the structural s	10.1145/3073763.3073775
+398223	Express Data Center Interconnection using a Photonic Cross Connect	10.1364/ofc.2019.m2c.1
+398240	Integrated Photonic Networks for Data Centers - the ARPA-e ENLITENED Program	10.1364/networks.2017.new2b.5
+398345	Dense Space Division Multiplexing (DSDM) Photonic-node Platform Technology	10.53829/ntr201706fa3
+399235	Scaling Edge Computing through S-BVT and Pb/s Switching Devices in Large Dense Urban Metro Networks	10.1109/icton51198.2020.9203512
+399317	Assessment of Node- and Link- Level Blocking and Creating Cost-Effective Networks in the Era of Large Bandwidth Services	10.1587/transcom.2018ebp3140
+400186	Performance Evaluation of Data-DrivenTechniques for Softwarized and AgnosticManagement of N×N Photonic Switch	10.1364/osac.428567
+400234	Scalable System and Silicon Architectures to Handle the Workloads of the Post-Moore Era	10.1145/3372780.3378166
+400405	Network Design Technologies Supporting the All-Photonics Network	10.53829/ntr202005fa5
+400430	New Trends in Photonic Switching and Optical Network Architecture for Data Centre and Computing Systems	10.48550/arxiv.2209.08873
+400801	Simulation Model of Photonic Switch for Optical Packet Switching Networks	10.1109/elconrus54750.2022.9755481
+400837	Demonstration of Real-Time Jitter Buffered Architecture for Motion Control in All-Photonics Network	10.1109/globecom48099.2022.10001573
+401049	Photonic Network Coding and Partial Protection for Optical Core Networks: Two for a Tango
+401081	An All-Photonics Network Management System
+401504	Leveraging Programmability of Photonic Devices Towards Agile and Autonomous Optical Networks	10.1109/imoc57131.2023.10379783
+401927	A pragmatic approach for designing transparent WDM optical networks with multi-objectives
+402043	Intra-node High-performance Computing Network Architecture with Fast Optical Switch Fabrics	10.23919/oecc/psc53152.2022.9850165
+402073	Photonic networks with nanoseconds switching and control for distributed machine learning systems	10.1109/oecc56963.2023.10209812
+402161	SOA-Based Optical Networks with Sub-Microsecond Control Plane for Low-Latency Applications	10.1109/icton59386.2023.10207247
+402536	Exploring Performance Metrics and Scalability Challenges in a Three-Tiered Multi-Granular 10 Pb/s SDM/UWB Optical Node	10.23919/ondm65745.2025.11029375
+402588	Designing Data-Aware Network-on-Chip for Performance	10.1109/isvlsi54635.2022.00096
+402860	Memlumor: a luminescent memory device for photonic neuromorphic computing
+403202	Resilient Routing for SDM-EON as a Crucial Enabler for the Future Networks	10.5753/reic.2023.3440
+403418	A Low-Power Consumption Metro Optical Network using Two-Node Cooperative Node Architecture	10.23919/icetccom67395.2025.11416818
+404197	Metro/access converged all-photonics networks with remote control and management technologies accommodating various type	10.1364/jocn.550891
+404335	Photonic Interconnect for Next-Generation AI Systems	10.1109/iedm50572.2025.11353715
+405530	Phase and Amplitude Encoding for all Optical Kernel Methods with a Photonic Lantern	10.1109/cleo/europe-eqec65582.2025.11110916
+405855	Edge coloring bipartite multigraphs for dynamically configuring optical switches	10.1364/jocn.559454
+406439	Short-circuiting Rings for Low-Latency AllReduce	10.48550/arxiv.2510.03491
+417056	Multiwavelength photonic networks
+417573	Evolution of the generalized parallel delta networks towards a photonic switching environment	10.1109/infcom.1990.91263
+417927	Photonic ATM Switching Systems	10.1109/leosst.1992.697409
+417965	Q-Factor-Based Level Design for Photonic ATM Switches
+417985	Comparative evaluation of photonic atm switch architectures
+418001	A BROADBAND-RING NETWORK USING PHOTONIC PACKET SWITCHING DEVICES
+418006	Photonic, Modulation Format Independent, Packet-Header Replacement
+418008	Nonblocking photonic switching networks under crosstalk contraints
+418032	Photonic Label Switch Supporting Asynchronous and Variable-Length Packets
+418046	A new Structure of Optical Buffer and 2×622MB/S ATM Photonic Switching System
+418060	An optical fiber traveling-type buffer memory for photonic atm switching networks
+418071	Performance of a medium access control protocol for a WDMA/TDMA photonic ring network
+418085	An All-Optically Controlled Photonic Packet Switching Device of Optical Slotted Ring Networks
+418092	Networking Technology Convergence in the Photonic Age-TINA Vision on IP Control and Management
+418117	Performance Analysis of a Photonic Single-Hop ATM Switch Architecture with Bursty and Correlated Arrivals
+418119	Media Access Protocol Impact on a WDMA Passive Star Photonic Network with Distributed Shared Memory System
+418142	An Ultra-High-Speed ATM Switch Architecture using Data-Driven Self-Bit-Synchronization Technique Suitable for Photonic S
+418147	Optical Wave-Band Switching Scheme and Its Wave-Band Design Method( Photonic IP Network Technologies for Next Generation
+418148	Photonic Fast Packet Switching Research is in its infancy, but wavelength-, time-, code-, and space- division approaches
+418206	56 byte optical cell selection at 55 Gbit/s in bit-interleave multiplexing photonic ATM switch	10.1049/el:19951219
+418230	On prioritization and optimal buffer management in photonic packet switching nodes	10.1109/ofc.2000.868592
+418243	Demonstration of 250 Gb/s all-optical routing control of a photonic crossbar switch	10.1007/978-1-4899-1039-4_6
+418252	Extended Generalized Shuffle Networks	10.1364/optcomp.1993.jtuc.1
+418268	Packet-selective Photonic Add/Drop Multiplexer and Its Application to Ultrahigh-speed Optical Data Networkings in LAN an	10.1007/978-0-387-35491-0_11
+418292	Applying two-stage photonic crossconnects to time-division multiplexed switch networks	10.1049/el:19930836
+418337	A two-by-two photonic switch for computer interconnects	10.1364/ofc.1992.wh8
+418355	Photonic packet switching with optically processed control	10.1117/12.177337
+418357	New architecture of time-division and wavelength-division hybrid photonic ATM switch	10.1109/leos.1997.645561
+418375	Optical cross-connect system using photonic switch matrices	10.1364/ofc.1994.thi2
+418376	Fast packet switching architecture based on time-division multiplexing a photonic space-division fabric	10.1117/12.134931
+418392	Architecture for self-clocked self-routing photonic bit switching	10.1109/leos.1993.379227
+418394	Optical input buffers for the HiPower photonic ATM switch-analysis and experiments	10.1109/50.541205
+418399	Novel photonic switching network using optical frequency division shared-medium switching	10.1117/12.147948
+418413	Multiprocessor Architectures using Partitioned Optical Passive Star Interconnection Networks	10.1364/optcomp.1995.omb3
+418419	A non-blocking architecture of wavelength division multiplexing photonic switching network	10.1109/glocom.1995.502795
+418420	Upgradable photonic slot routing networks to cope with increasing capacity demands	10.1117/12.360386
+418429	Photonic transport networks based on wavelength division multiplexing technologies	10.1098/rsta.2000.0646
+418439	A study of GMPLS control architecture in photonic IP networks	10.1109/hpsr.2002.1024223
+418440	Ultrafast photonic ATM switch based on time-division broadcast-and-select network	10.1109/glocom.1991.188567
+418455	Diagnosing crosstalk-faulty switches in photonic networks	10.1109/reldis.1996.559708
+418456	Photonic Time-Multiplexed Permutation Switching using the Dilated Slipped Banyan Network	10.1364/phs.1991.we6
+418462	A photonic fast packet switch for high-speed intra-node routing: architecture and delay analysis	10.1109/glocom.1991.188574
+418502	A large capacity photonic ATM switch for wavelength division multiplexing networks	10.1109/icccn.1995.540153
+418518	Experiment on photonic ATM switches with WDM output buffers	10.1364/ps.1995.ptha2
+418527	Towards terabit/s TDM photonic systems	10.1049/cp:19971521
+418563	Multihop 2 x 2 photonic packet switch with header reinsertion	10.1364/ofc.1994.thn1
+418591	Large-scale passive photonic switch architecture	10.1109/southc.1994.498145
+418624	A class of packet-switched extended generalized shuffle networks	10.1364/oam.1992.wv4
+418627	Experimental implementations of multiwavelength photonic packet switches	10.1109/milcom.1995.483701
+418671	Design and analysis of a hierarchical scalable photonic architecture	10.1109/hpdc.1993.263831
+418675	The Photonic Technologies Impact on the Next Generation Network	10.1023/a:1011281824599
+418686	Bandwidth limits in all-optical multihop photonic packet-switched networks	10.1364/ofc.1994.wm10
+418697	Photonic Ring and Bus Networks with Reduced Station Hardware	10.3233/jhs-1995-4106
+418706	A NON-BLOCKING ARCHITECTURE FOR A WAVELENGTH DIVISION MULTIPLEXING PHOTONIC SWITCHING NETWORK	10.1002/(sici)1520-6424(199808)81:8<59::aid-ecja7>3.0.co;2-z
+418710	Photonic switching implementations of 2-input, 2-output switching nodes based on 2-D and 3-D crossover networks	10.1117/12.25851
+418792	Photonic Packet Switching Based on Optical Label Processing
+418887	Parallel and Pipeline Processing for Output-Buffer Management in Photonic Packet Switches
+418893	Analysis of Container Formation and Delays in the Centrally Scheduled Photonic Burst Switch
+418932	Envisaged IP Over Photonic Networks of the Year 2010 (3) : Technology Advancement of Photonic Access Network
+418951	Field trial of GMPLS-based 40-Gbit/s wavelength protection by photonic crossconnect with chromatic dispersion compensati
+418952	Diagnosing crosstalk faults algorithm design and analysis in a class of dilated re-arrangeable photonic switching networ	10.1016/s0020-0255(03)00187-7
+419029	Pre-deployment of OEOs in agile photonic networks	10.1109/ofc.2003.1247546
+419057	A Threshold-Based Matching Algorithm for Photonic Clos Network Switches	10.1007/11557654_22
+419338	A case for the global access to large distributed data sets using data webs employing photonic data services	10.1109/mass.2003.1194837
+419398	Photonic MPLS Internetworking using an Optical Code Label Stack	10.1023/b:pnet.0000041243.06672.5f
+419519	Θ(N(superscript 5/6)) Time Complexity of Fault Diagnosis Algorithms in N×N Dilated Blocking Photonic Switching Networks	10.6688/jise.2003.19.4.5
+419592	Key Technologies of Service-oriented Photonic Grid
+419656	Variable Sized Packet Routing in a Complete 12 × 12 Photonic Network
+419657	Service delivery aspects in a reconfigurable photonic access network
+419707	Time-slotted scheduling for agile all-photonics networks: Performance and complexity
+419742	Quasi-Dynamic Multi-Layered Photonic Network Design Considering Different Service Holding Times
+419784	Service Blocking Probability in Core Photonic Networks with Optical Channel Switching and Alternate Wavelength Path Rout
+419905	Variable sized packet routing in a complete 12/spl times/12 photonic network	10.1109/ofc.2006.216026
+419955	All-Optical Signal Processing in Photonic Label Switching Routers	10.1364/oaa.2005.sub1
+420059	Design issues for edge nodes in agile all-photonic networks	10.1109/hpsr.2006.1709683
+420063	P2K-1 Acoustooptic Processing for Recognition of Optical Binary-Phase-Shift-Keying Codes for Photonic Routers	10.1109/ultsym.2006.459
+420117	Applications of wavelength division multiplexed photonic components in local area networks	10.1109/icton.2005.1505808
+420140	Label recognition using collinear acoustooptic devices in WDM photonic router	10.1002/eej.20453
+420149	Feedback Control System for Scheduling of Wide-Area All-Photonic Networks	10.1109/iscc.2007.4381624
+420176	Low-crossover Extended Generalized Shuffle Network for Photonic Switching Applications	10.1109/hpsr.2007.4281257
+420263	Photonic grid: an important infrastructure for next-generation optical network	10.1117/12.635717
+420303	Intelligent Photonic Network System Based on Optical Cross Connect and Overlay Model	10.1109/apcc.2005.1554103
+420347	A Novel Photonic Container Switched Architecture and Scheduler to Design the Core Transport Network	10.1109/tc.2007.1061
+420380	Comparison of Techniques to Mitigate Wavelength Contention in a Photonic Network with Frequent Optical Path Setups	10.1093/ietcom/e89-b.4.1214
+420402	Lightpath tracing in photonic networks	10.1109/wocc.2005.1553733
+420454	StarPlane: an Application Controlled Photonic Network
+420587	A Centrally-Scheduled Photonic Container Switched Architecture For The Core Transport Network
+420593	Optical and higher layer performance monitoring in photonic networks: Progress and challenges
+420893	A novel photonic switch architecture based on optical codes for optical burst switched networks	10.1109/broadnets.2008.4769054
+420934	System design and evaluation of a large photonic switch based on optical codes for optical burst switched networks	10.1109/ants.2009.5409892
+421184	Intelligent and Reliable Photonic Cross-Connect System Based on Overlay Model	10.1109/jlt.2007.895541
+421217	Ultrabroadband photonic Internet: data mining approach to security aspects	10.1117/12.838261
+421236	Nonblocking photonic switching for P2P self-organized optical concurrent communications network using pseudo-random numb	10.1117/12.699321
+421741	Innovative architectures for OPS/OBS advanced photonic networks	10.1109/imoc.2009.5427498
+422623	Shared Memory Access Method for a λ Computing Environment	10.1007/0-387-23178-1_25
+423401	Progress toward an Open, SDN-controlled Photonic Network	10.1364/ofc.2018.m2e.1
+423484	Nonblocking omega network and its topological equivalence with Benes network	10.1117/12.174529
+424310	Searching for Optimisation	10.26481/spe.20220525fp
+425053	Scaling the Next Generation Broadband Access Networks with Super-PON	10.1364/networks.2019.net2d.1
+425086	Gates and wavelength converters for ATM optical switching	10.1364/oaa.1993.sue1
+425987	SHARP	10.1145/3185383
+426139	Design Trade-offs for reliable On-Chip Wireless Interconnects in NoC Platforms
+426376	56 byte optical cell selection at 55 Gbit/s in bit-interleavemultiplexing photonic ATM switch	10.1049/el:19951219
+426472	Proceedings. 13th Symposium on High Performance Interconnects	10.1109/conect.2005.2
+426553	Whiteboxes in Optical Networks: an operator’s viewpoint	10.1364/sppcom.2019.spm4e.1
+427135	Comparative Study of Network Cost and Power Consumption between a 100-Gb/s-Based Single-Line-Rate Network and a 100-G&40	10.1587/transcom.e97.b.1295
+427748	80G to 10Gbit/s variable rate photonic packet routing based on multi-wavelength label switch	10.1109/ecoc.2001.989641
+427876	Scalable approach to high performance ATM switchingby theinterconnection of free-space photonic crossbar modules	10.1049/el:19960828
+428077	Proceedings. 2004 12th IEEE International Conference on Networks (ICON 2004) (IEEE Cat. No.04EX955)	10.1109/icon.2004.1409061
+428103	Natural Computing and Its Implementation with Optical Systems	10.2184/lsj.43.6_353
+428681	Multidomain WDM network structures for large-scale reconfigurable partitionable parallel computer architecture	10.1117/12.141073
+428737	Optical ATM switching techniques	10.1364/ofc.1993.wd1
+429146	Optically transparent multiple access networks employing incoherent spectral codes	10.6100/ir635228
+429229	A packet scheduling algorithm for the 2x2 photonic packet switch with FDL buffers
+429420	The Evolution of SONET/SDH Over WDM	10.1364/opn.14.3.000032
+429514	Integration of QoS provisioning in home and access networks	10.1364/anic.2010.awb6
+430036	Performance of highly connected photonic switching lossless metro-access optical networks	10.1117/1.oe.57.3.036108
+430075	OFC/NFOEC 2013: the future of optical communications [Conference Preview]	10.1109/mcom.2013.6461181
+430341	Transmission, Processing, and All-Optical Routing for Ultra-High Capacity Data Center Networking (Second Edition)	10.1088/978-0-7503-5849-1
+430697	Advance Resource Reservation in High Speed Communication Networks: A Survey	10.1080/02564602.2003.11417089
+431272	Broadband Electronic Switching	10.1364/phs.1989.osd66
+431327	Progress in the Development of IOWN Technology	10.53829/ntr202205fa1
+431959	I -, Q -, and I/Q -simultaneously bifurcated photonic Ising machines with Kerr nonlinearity	10.1364/oe.578292
+432747	Road to IOWN at NTT EAST	10.53829/ntr202309fa2
+432896	APN-controller Technology for IOWN Service Provision and Expansion	10.53829/ntr202401fa7
+464115	Power saving design and applicability of wide-area photonic aggregation using λ-tunable WDM/TDM-PON
+464689	Leveraging Digital Twins for All-Photonics Networks-as-a-Service: Enabling Innovation and Efficiency (Tutorial)	10.1109/ecoc66593.2025.11263257
+466275	Greedy Learning in a Large Scale Photonic Network
+466422	SDN-controlled Photonic System Architectures for Tb/s MAN Connectivity
+467080	Securing Silicon Photonic NoCs Against Hardware Attacks	10.1007/978-3-030-69131-8_15
+467307	paraDOX™: A New Photonic Switching Architecture	10.1109/siphotonics68911.2026.11520751
+467903	Resilient Routing for SDM-EON as a Crucial Enabler for the New Traffic Generation	10.5753/sbrc_estendido.2023.813
+468914	A Novel First Random Fit (FRF): Dispersion Aware Approach using Heuristic and ILP in Elastic Optical Network (EON)	10.1109/lanman58293.2023.10189423
+468973	Guest Editorial for the Special Section on Emerging Computational Paradigms	10.1109/tetc.2018.2851313
+469232	Concept and Technology Challenges of Photonic Sub-Lambda Transport Network
+469662	Pseudo-halide buried interface engineering for high-mobility 2D tin perovskite transistors exhibiting enhanced photonic 	10.1016/j.nanoen.2026.111811
+469824	Decomposition Scheme for Flow Design in Photonic Data Transport Networks	10.1007/978-3-319-44354-6_7
+470125	Optical Networks Perspectives to Support Future Connectivity	10.1109/omn/sbfotoniopc58971.2023.10230960
+470662	The method for constructing fault-tolerant photonic switches for high-performance computing systems	10.1088/1742-6596/2091/1/012032
+471168	Scalable System and Silicon Architectures to Handle the Workloads of the Post-Moore Era	10.1145/3439706.3446894
+474201	GMPLS-enabled routing applied to energy photonic networks
+474355	Advance Performance Monitoring Techniques for Future Photonic Network
+474421	Photonic node and network control technologies -- Past, Present and Future
+474507	Development of large-capacity photonic networks using hierarchical optical path
+474732	Lightpath survivability with QoT guarantees: Key issues in wavelength-routed photonic networks	10.5220/0003033201650168
+475942	Proposal and Evaluation of Photonic Switching Architectures for High-Capacity Optical Access Networks	10.1109/aict.2010.39
+476726	Integrated-Optic Circuits for Recognition of Photonic Routing Labels	10.5772/7147
+476875	Switching in photonic interconnection networks
+477068	A Scalable Multi-layer Hypercube Photonic Network Architecture
+477104	Smart Network Architecture based on photonic Internet technology
+477155	BT-4-5 Prospects and Challenges of Multi-Granular Photonic Networks
+477335	A study on energy-efficient network architecture for future photonic networks
+477751	Improvement of Dynamic Traffic Grooming using Lightpath Lifetime Prolongation in Photonics Networks
+478330	Scaling photonic packet switches to a large port-count	10.1364/iont.2012.ith1a.2
+478961	Data Vortex photonic network with non-crossing control links layout	10.1117/12.888806
+479746	Scalable and energy efficient next generation photonic networks
+479917	Dynamic load-balancing for wide-area photonic aggregation access network
+480089	Towards an Optimal Photonic Network: Optimising Performance, Cost and Flexibility
+480393	Development of hierarchical photonic network design algorithms and cross-connect switch architectures
+480421	Dynamic Configuration Method of IP/Photonic Layered Network with Cooperated Optical Cross-Connect Nodes
+480458	Statistical and Simulation Analysis of Photonic Packet Switching Networks - The Emerging Functions Concept
+481462	Design of bandwidth abundant photonic networks that utilize flexible/multi-granular optical path routing	10.1109/oecc.2012.6276153
+481759	Optical loop memory for photonic switching application - An improved version	10.1109/mspct.2013.6782101
+481952	Contribution to future metropolitan access network planning considering link failures in photonic switched networks	10.1007/s11107-012-0379-6
+481996	Load balancing for QoS in Agile All-Photonic Networks	10.1109/ccece.2012.6334815
+482222	BI-5-1 Photonic Network Vision 2020
+482476	B-12-11 Proposal of a Photonic Sub-Lambda Transport Network
+482571	Extending Contemporary Network Modeling towards the Photonic Layer
+482635	Low Power Idle電力特性を考慮した省電力指向パス再割り当て手法のJapan Photonic Networksにおける特性評価
+482809	Apparatus and method for scalable photonic packet architecture using Pic switch
+482821	Reconfigurable Multi-layer and Multi-granular Photonic Transport Network Design
+482911	B-12-11 光パッシブデバイスを活用したPhotonic Sub-Lambdaトランスポートネットワークの提案(B-12.フォトニックネットワーク,一般セッション)
+483363	Examination of Power Saving-oriented Path Reallocation Utilizing Advantage of Low Power Idle in Japan Photonic Networks
+483788	Content-Centric Optical Networking: Opportunities and Challenges for Photonic Networks and Devices	10.1364/networks.2014.nt4c.4
+485115	Title: Photonic networking for the cloud intensive solutions
+485466	Photonic Sub-Lambdaトランスポートネットワークにおける上りバースト信号の送信方向切り替えによる低遅延化方式の評価 (フォトニックネットワーク)
+485511	SNAP-Driven Updates of Physical Layer to Improve Performances of Photonic Networks
+485682	An Integrated Radio-over-fiber and Passive-optical-network for Bidirectional Photonic Accesses
+485814	Throughput fairness evaluation with dynamic-load-balancing in photonic aggregated λ-Tunable WDM/TDM-PON
+486024	Spectral Efficiency Enhancement Using Distance and Hop Count Adaptive Subcarrier-Multiplexed Signals in Photonic Network
+486062	Evaluations of the method of latency reduction based on changing the route of uplink burst transmission for the Photonic
+486124	Chapter 10 Photonic Pattern Recognition and Intelligent Processing	10.1201/9781315373072-11
+486620	Crosstalk freeness of Concatenated Modified Plus-Minus 2i photonic switching network	10.1109/ict4m.2014.7020661
+486646	Photonic Interfacing with Large Scale Natural and Bioengineered Neuronal Networks	10.1364/brain.2015.brm2b.2
+487281	(Invited) Resistance switching in silicon-rich silica: electronic, structural and photonic perspectives	10.1149/ma2017-02/28/1219
+487989	Cyber Photonic Platform: Automatizing the Physical Layer for Total Network Automation
+488167	METHOD FOR STABILIZATION AND RECONFIGURATION OF A TRANSPARENT PHOTONIC NETWORK BACKGROUND OF THE INVENTION
+488176	Virtualization of Photonic Layer, and VICTORIES Project -- Dynamic Optical Path Network as A Grand Challenge
+488196	Spectrally Efficient Photonic Networks Utilizing Distance and Hop Count Adaptive Subcarrier-Multiplexed Signals
+489182	Photonic Switch	10.1201/9781315214672-8
+489433	Impact of the Excited State on the Dynamics of Spin-Polarized Quantum-Dot Vertical Cavity Surface Emitting Lasers	10.1109/cleoe-eqec.2019.8871932
+489737	PIUMA: Programmable Integrated Unified Memory Architecture
+490432	Leveraging Photonic Flexibility in Multi-Layer Resilient Networks	10.1364/ofc.2020.m2d.5
+490847	Towards physical impairment aware software-defined partially disaggregated networks	10.1049/cp.2019.1113
+491398	An intelligent and integrated architecture for data centers with distributed photonic switching	10.1109/imoc.2017.8121165
+492202	Softwarized and Autonomous Management of Photonic Switching Systems Using Machine Learning
+492587	Machine Learning Assisted Model of QoT Penalties for Photonics Switching Systems	10.1364/psc.2021.m2a.3
+492721	Experimental Assessment of Photonic Integrated Switches Based Optical Data Center Networks with Virtual Network Slice Se	10.1109/icocn.2019.8934002
+492858	Power-aware Dynamic Allocation-control Technology for Maximizing Power Efficiency in a Photonic Disaggregated Computer	10.53829/ntr202107fa10
+493728	Photonic Firewall Placement for Static Services in All-Optical Networks	10.1145/3474198.3478261
+493974	Low-voltage organic field-effect transistors photonic memory with solution-processed blocking dielectric layer and photo	10.1117/12.2573432
+494192	Three Commandments for Applying (Photonic) Network Coding To Optical Core Networks
+494244	Photonically Interconnected Federated Edge-Computing Networks Using Fast Reconfigurable SOA-based OADMs
+494399	Power-saving Aware SDM Photonic Node with the Throughput Scalable to over Peta bit	10.23919/oecc/psc53152.2022.9850034
+494597	Autonomous Control Model for C+L Multi-band Photonic Switch System using Machine Learning	10.1364/acpc.2021.t4a.163
+494598	Power-saving Aware Optical Path Assignment for over-Peta-bit-throughput SDM Photonic Node	10.1364/ofc.2021.w1f.3
+495569	Multi-labeled Random-forest Enabled Softwarized Management for Photonics Switching Systems	10.1109/acp55869.2022.10089124
+495575	A Scalable Distributed Radix Sorter for FPGA Clusters using High-Bandwidth Memory Networks	10.1109/fccm53951.2022.9786210
+495791	Computational Intelligence in Photonics Technology and Optical Networks: A Survey and Future Perspectives	10.1109/citisia50690.2020.9371775
+495880	Evolution of Optical Network as Infrastructure of New Society	10.23919/oecc/psc53152.2022.9849910
+496230	Special Section Guest Editorial: Hybrid Photonic/X Neurointerfaces	10.1117/1.nph.9.3.032201
+496587	Spectrum-Efficient Service Provisioning in Elastic Optical Networks with Photonic Firewalls	10.1109/icocn53177.2021.9563749
+497006	Applicability of a new generation of photonic devices in backbone network scenarios	10.1109/icop56156.2022.9911726
+497323	Scalable Hardware Acceleration of Graph Processing with Photonic Interconnects	10.1109/psc57974.2023.10297264
+497838	An Energy Efficient Resource Provisioning Scheme For Joint all Photonic and Wireless Networks	10.1109/icabcd54961.2022.9856229
+497872	Biomaterial-based Nonvolatile Photonic Memristor	10.21203/rs.3.rs-798594/v1
+499189	Optical Transmission Technology for Practical Implementation of the All-Photonics Network	10.53829/ntr202301fa1
+499892	A Reconfigurable Photonic Processor for NP-complete Problems	10.48550/arxiv.2308.14156
+499905	Scalability Study of All-Photonics Metro/ Access Network With Simultaneous Reception of Wavelength-Multiplexed Control a	10.1109/jphot.2024.3461803
+500174	PRACO: A Photonic Residue-Number Architecture for Collective Operations	10.1109/icrc64395.2024.10936997
+500351	Silicon Photonic Accelerated Memory Pooling for Efficient Compute Resource Allocation	10.1109/hoti66940.2025.00022
+500629	Dammann grating-enabled spatial-temporal photonic Ising machine for large-scale combinatorial optimization problems	10.1103/hc5s-pwcd
+501184	Autonomous Blocking Method Addressing Rogue User Terminals by Exploiting Photonic Gateway in Metro/Access Converged All-	10.1364/ofc.2025.w2a.50
+501354	Evolution of All Photonics Network Toward 2030s ~ from Device Technology to Network Architecture ~	10.23919/oecc/psc62146.2025.11109527
+503297	New Challenges for the Semiconductor Ecosystem	10.1109/edr.2025.3638339
+503688	Discussion on Computer Development Course and New Computer	10.26855/acc.2023.06.016
+504053	Spatial photonic Ising machines for tracking material phase transformations	10.1117/12.3079565
+504152	A multi-channel spatial photonic Ising machine for the 102400-spin 0-1 knapsack problem solving	10.1364/ol.600327
+504593	Reconfigurable Photonics and Flexible AI Systems	10.1364/ofc.2024.m3d.4
+504719	Photonic Integrated Wavelength Distribution Node for Optical Metro-Access Networks	10.1364/ofc.2026.tu2e.4
+505151	Security layers for neuromorphic photonic accelerators	10.56367/oag-047-11815
+505191	IOWN, Photonics Technology Enables Next Generation Sustainable ICT Infrastructure	10.1109/vlsitsa60681.2024.10546461
+505876	Emerging 2D Materials for Beyond von Neumann Computing: A Perspective
+505877	In-network stable radix sorter using many FPGAs with high-bandwidth photonics [Invited]	10.1364/jocn.530695
+507048	Photonic-Assisted Disaggregated Memory Systems for High-Bandwidth Cloud Computing	10.1109/ictp67998.2026.11485171
+507052	Wavelength-decoupled photonic memristor for neuromorphic systems	10.1088/1361-6463/ae6e4e
+507490	COMPREHENSIVE COMPARISON OF PHOTONIC AND TRADITIONAL ELECTRONIC CPUS	10.47526/2024-3/2524-0080.11
+507633	A 590-Nanosecond 757-Gbps FPGA Lossy Compressed Network	10.1109/tpds.2026.3659817
+507742	Photonic-Aware Routing in Hybrid Networks-on-Chip via Decentralized Deep Reinforcement Learning	10.3390/ai7020065
+507817	Solution-processable and photo-programmable logic gate realized by organic non-volatile floating-gate photomemory.	10.1039/d5mh00036j
+507965	A Fully Reconfigurable Silicon Photonic Processor for Solving Different NP-Complete Problems	10.1109/jlt.2025.3582078
+508185	DyPNet-MSC: Dynamic Bandwidth Allocation in Photonic Network-on-Wafer GPU Architectures	10.1109/ispass69572.2026.00035
+508768	Mimosa-inspired self-powered triboelectric-photonic organic transistor memory for mechano-optical sensing and adaptive p	10.1016/j.mser.2026.101214
+509174	3D Photonic-Electronic Computing	10.1109/ipc65510.2025.11282256
+509436	Extended Photonic Gateway Architecture for Port-Agnostic Accomodation of Dual-Fiber and Single-Fiber User Terminals in M	10.1109/ecoc66593.2025.11263293
+509623	Photonic Switching and Computing in Future AI and Data Systems	10.23919/oecc/psc62146.2025.11109413
+510107	Geo-Replicated File Systems at Near-Local Speeds: Evaluating DAOS on the All-Photonic Network	10.1109/ccgridw65158.2025.00037
+510345	A Spontaneous Symmetry Breaking Machine -- A Theory for a Novel Type of Spontaneous Symmetry Breaking in a Unique Dissip
+511129	Leveraging Digital Twin Technologies: All-Photonics Networks-as-a-Service for Data Center Xchange in the Era of AI [Invi	10.48550/arxiv.2601.10153
+511459	Photonic Rails in ML Datacenters with Opus	10.48550/arxiv.2602.12521
+512020	Coupled integrated photonic quantum memristors using a single photon source made of a colour center
+512453	To Reconfigure or Not to Reconfigure: Optimizing All-to-All Collectives in Circuit-Switched Photonic Interconnects	10.48550/arxiv.2602.10468
+512629	Control of interacting spin-pulse waveforms in an oscillator-less photonic Ising machine and its similarity to the AM mo	10.1364/oe.586849
+528960	Self-organized metasurface enabling negative photoconductance and memristive behavior via van der Waals interaction	10.1063/5.0321260
+543953	Photonic Packet Switch Using Optical Buffer Memories	10.1364/phs.1989.ps237
+544214	Spatial Extension of Multistage Interconnection Networks	10.1364/phs.1989.ofswdo170
+544256	Self-synchronizing pulse-interval technique for optical routing control in a photonic switch	10.1364/oam.1988.mr2
+544355	A broadband access network based on optical signal processing: the photonic highway	10.1109/infcom.1990.91354
+544637	Optical Parallel Processor for Control of Photonic Switching Networks	10.1364/phs.1989.sc280
+544892	2D Optical Trimmed Inverse Augmented Data Manipulator Networks	10.1364/optcomp.1989.tuc1
+545057	Photonic Batcher-Banyan switch architecture with optical control	10.1364/oam.1990.thy28
+545063	Optical self-routing through a three-structured space-division photonic switch using pulse-interval binary encoding	10.1364/oam.1989.my4
+545509	PHOTONIC NETWORK MANAGEMENT
+545545	Evolution of Photonic Networks.	10.1541/ieejjournal.121.598
+545554	Photonic Networks and IP over WDM
+545560	Photonic Networking: Architectures
+545564	Photonic Packet Switching Networks
+545578	基于Photonic Slot Routing的波分复用网络的协议与结构
+545579	WDM and photonic networks : NOC 2000
+545617	Capability of Photonic Packet Switching
+545618	Study on packet-based photonic networks
+545630	A study on photonic Network Architecture
+545638	Architectural Issues Of Photonic Networks	10.1109/leosst.1991.665254
+545656	ATM Photonic Switching Experimental System
+545700	Optical Buffer Memory for Photonic ATM System
+545703	Gigabit photonic Internet -- state of the art
+545705	Performance of photonic slot routing networks	10.1090/dimacs/046/16
+545713	Advances in photonic packet switching systems
+545724	次世代ネットワークビジョンDoPN (Data over Photonic Network)
+545801	Terabit Photonic Networks Using OADM and OXC Nodes	10.7567/ssdm.2000.e-7-1
+545815	Photonic switching in multi-wavelength ATM networks
+545828	The Principles and Key Issues of Photonic IP Router
+545840	Next Generation IP-Based Photonic Transport Networks
+545845	WDM-based large scale photonic ATM switching systems	10.1109/cleo.1997.603016
+545885	Photonic networks and network control through charging
+545900	Large-Capacity Photonic ATM Switch Using FDM Techniques
+545942	A Photonic ATM Switch Using Traveling-Type Optical Buffer
+545993	Photonic Header Replacement Using 3-bit Synchronization code
+546003	Time slots assignment in circuit switching photonic networks
+546051	Photonic Fast Packet Switching Using Optically Processed Control
+546065	Photonic networks: Ultra-fast photonic packet routing technology
+546111	시분할 하이브리드 WDM 광 ATM 스위치 ( TDM With WDM Hybrid Photonic ATM Switch )
+546124	THE ARCHITECTURE OF PHOTONIC PACKET SWITCHING BASED ON WDM NETWORKS
+546209	A New Type of Optical Buffer and 2x622Mb/s ATM Photonic Switching System
+546228	An architecture of parallel photonic/electronic packet switching networks
+546240	Photonic ATM Switch Architecture with an Arrayed Waveguide Grating Router
+546242	B-10-118 All-optical Packet Selector Processing for Photonic Network Node
+546260	Photonic network packet routing method and packet routers photonic network
+546270	Study on Switch Capacity in Bit-Interleave Multiplexing Photonic ATM Switch
+546392	Photonic Networking UsingOptical Add Drop Multiplexers and Optical Cross-Connects V
+546411	Bidirectionally Accessible Passive Loop Architectures for Reliable Photonic Networks
+546437	Photonic slot routing: a scalable solution for transparent optical transport networks
+546438	Analysis of Crosstalk Generated in Synchronization Module of Photonic Packet Switches	10.1142/9789812776280_0037
+546485	SB-13-5 Photonic Packet Switch Architecture for Asynchronous and Variable-Length Packets
+546491	Performance Analysis of a Photonic Switch Architecture Supporting Variable Length Packets
+546509	A Demonstration of Rapid and Wide Range Wavelength Cel Switching for Photonic ATM Switches
+546526	PROTOCOLS FOR WDM NETWORK BASED ON PHOTONIC SLOT ROUTING AND THE CORRESPONDING ARCHITECTURE
+546542	Study on Ultrafast Photonic ATM Switches using Optical Short Pulses(短光パルスを用いた超高速光ATMスイッチの研究)	10.11501/3130624
+546570	Performance analysis of photonic packet-switched ring network with optically transparent nodes
+546571	Performance Analysis of a Photonic Single-HopATM Switch Architecturewith Bursty and Correlated
+546592	코히어런트 3-비트 코드를 이용한 광 ATM 셀동기 ( Synchronization of Photonic ATM Cell Using Coherent 3-Bit Code )
+546612	Composite packet switching method and system with a transmission photonic slot routing using Wdm
+546678	Delay and output cell level variation of 16-tapped optical cell buffer for 320Gbit/s photonic ATM switch
+546683	Detection And Self-routing Selection Of 25-Gbit/s 4-bit Optical Cells In An Ultrafast Photonic ATM Switch	10.1109/leosst.1992.697410
+546691	광 패킷 스위치를 위한 새로운 완전 광 헤더 검출 방법 ( Novel All-Optical Header Detection Method for a Photonic Packet Switch )
+546724	B-10-101 A deflection routing-compatible wavelength assignment algorithm for burst switched photonic networks
+546745	파장분할다중 광 ATM 스위치 시스템을 위한 새로운 구조의 광 출력버퍼 ( A Novel Optical Output Buffer for WDM Photonic ATM Switching System )
+546814	충돌제어 기능을 갖는 광 패킷 스위칭 시스템의 구현 ( Realization of a Photonic Packet Switching System with Contention Resolution Capability )
+546817	출력 버퍼 메모리를 갖는 광 패킷 교환 시스템의 성능 평가 ( Performance Evaluation of Photonic Packet Switching System with Output Buffer Memory 
+546857	개선된 시분할-파장분할 하이브리드 광 ATM 교환기 ( New Compact Architecture of Time - Division and Wavelength - Division Hybrid Photonic ATM	10.1109/leos.1997.645561
+546876	시분할공간스위치를 이용한 파장분할 / 시분할광스위칭 시스템의 구조 ( An Architecture of Photonic WDM / TDM Switching System Employing A Time-Slotted S
+546879	A Nonblocking $Multi-Log_2N$ Multiconnection Network : Theoretical Characterization and Design Example for a Photonic Sw
+546885	대용량 시분할-파장분할 하이브리드 광 ATM 스위치 구조 ( Architecture of Time-Division & Wavelength-Division Hybrid Photonic ATM Switch with la
+546892	시분할-파장분할 방식이 혼합된 라우팅 구조를 가지는 대용량 광 ATM 스위치 ( Large capacity Photonic ATM switch with mixed routing structure using TDM a
+546914	다중합 방식의 대용량 공간-파장분할 혼합형 광 ATM 스위치 ( A Very Large Scale Space and Wavelength-Division Hybrid Photonic ATM Switch Based on
+546916	어레이 파장 가변 광수신기를 갖는 WDM 통신망의 성능분석에 관한 연구 ( A Study on the Performance Analysis of WDM Networks with Array Wavelength Tuna
+546954	Switching Element-Disjoint Multicast Scheduling for Avoiding Crosstalk in Photonic Banyan-Type Switching Networks (Part 
+546957	Wavelength Path Network Management Scheme for Multimedia Photonic Network (Special Section of Letters Selected from the 
+546959	다단계 파장 라우팅을 이용한 초대용량 시간-파장분할 혼합형 광 ATM 스위치 ( An Ultra-High Capacity Time and Wavelength-Division Hybrid Photonic ATM Swi
+546968	넌블럭킹 Multi-Log2N 다중접속망 : 이론적 특성 및 광 교환시스템을 위한 설계예 ( A Nonblocking Multi-Log2N Multiconnection Network : Theoretical Char
+546969	Reliability consideration in WDM empowered IP networks Combined COST 266 and COST 267 workshop Optical Signal Processing
+547007	Signal self-thresholding using wavelength-division-multiplexed differential transmission for photonic ATM switches	10.1049/el:19930896
+547015	Experimental High-Speed Optical Cell Selector for Photonic ATM Switch	10.1364/ps.1997.pfb1
+547017	Header identification technology in photonic packet-switching system	10.1109/apcc.1999.824603
+547018	Research and realization of photonic switching matrix	10.1109/apcc.1999.824607
+547025	Variable Optical Delay Line for Frame Synchronizer in Photonic ATM Switching System	10.1364/ps.1993.pma4.1
+547026	Optically-Processed Self-Routing for 1D and 2D Photonic Switching Architectures	10.1364/ps.1993.paps12
+547034	Photonic ATM Cross-Connect Node Based on Cell Aggregation and Compression	10.1364/ps.1993.paps17
+547084	Frame-based exhaustive matching (FEM) scheme for photonic packet switch	10.1109/leos.2002.1134073
+547127	All Optical Multihop Architectures for Photonic Packet Switching	10.1007/978-1-4471-0979-2_30
+547172	Photonic packet-switching experiments in a 2 x 2 switching node incorporating a fiber-loop buffer	10.1117/12.147913
+547200	Prototype of frequency-routing type photonic ATM switch (FRONTIERNET) with cascaded optical buffers	10.1049/el:19970324
+547224	Experimental demonstration of photonic contention resolution	10.1364/ofc.1993.wd3
+547265	An ultra-high capacity time- and wavelength-division hybrid photonic ATM switch based on multi-stage wavelength routing	10.1109/leos.1998.739517
+547268	Design of Scalable Fault Tolerant Photonic Asynchronous Transfer Mode (PHOATM) Switch	10.1515/joc.1998.19.5.190
+547276	Optical buffer in an asynchronous transfer mode photonic switching system	10.1117/1.600688
+547301	An efficient and fully-scalable architecture applied to bufferless photonic nodes with DiffServ	10.1109/ecoc.2001.989101
+547337	Research and achievement for ATM photonic switching system	10.1109/apcc.1999.824596
+547346	Binary electro-optic node for self-routed photonic packet switching	10.1117/12.636850
+547365	A self-routing switch element for photonic generalized shuffle networks	10.1109/melcon.1994.381031
+547419	Present and Future of Photonic Switching	10.1364/ps.1993.fdswds168
+547443	Ultra-fast Photonic Packet Switching with Optically Processed Control	10.1364/ps.1995.ptha3
+547460	New architecture for selfrouting photonic ATM switching with self-synchronization and optically processed control	10.1002/mop.4650070216
+547497	New architecture for self-routing photonic switching with self-synchronization and optical processing	10.1109/issse.1995.498061
+547537	Multimedia communication and its impact on photonic networking	10.1109/leosst.1997.619118
+547556	All-optical HIPPIs using photonic switches and optical buffer memories	10.1117/12.406416
+547568	High-speed burst-mode photonic packet communication technologies	10.1364/ps.1999.56
+547621	Routing strategies in photonic networks for multiprocessor systems	10.1109/milcom.1993.408503
+547635	A photonic ATM switch based on wavelength routing	10.1109/tencon.1999.818695
+547642	Compact interconnection networks for photonics.	10.1364/ao.32.005002
+547657	On the Performance Benefits of WDM and Wavelength Conversion in Photonic Packet Switching Nodes 10.14209/jcis.2000.1	10.14209/jcis.2000.1
+547688	Photonic architecture for scheduling cell-transmission in asynchronous transfer-mode switches	10.1364/ofc.1992.tuj5
+547704	Photonic fast packet switching	10.1364/ofc.1994.thd4
+547710	Fault-tolerant switches for photonic networks	10.1117/12.174995
+547733	Optical cell compressor using semiconductor optical amplifier as gate in TDM/WDM photonic ATM switching systems	10.1109/cleoe.2000.910253
+547745	High-Capacity Photonic Space-Division Switching System	10.1364/ps.1993.pmd1.1
+547753	Layered structure and network management for multiwavelength photonic transport networks	10.1117/12.290393
+547767	Evolutionary multi-Gb/s photonic access networks	10.1049/ic:20000621
+547782	Um Estudo de Função de Custo Mínimo para ASON Sobre Redes Fotônicas DWDM	10.14209/sbrt.2001.05700234
+547799	Transparent terabit photonic imaging networks	10.1117/12.238906
+547810	A WDM implementation of optically transparent photonic ATM switches	10.1109/leos.1994.586978
+547850	WD&MMT switching networks in combination with photonic and electronic switching technique	10.1109/icc.1991.162432
+547859	All-Optical Output Shared Buffer for Wavelength-Division-Multiplexing Photonic Switching System	10.1143/jjap.41.l192
+547891	WDM Networking: Lessons from ACTS OPEN Field Trials	10.1109/cleoe.1998.719139
+547930	A multihop 2/spl times/2 all-optical photonic packet switch	10.1109/icc.1994.368883
+547975	Design of a photonic code-division switch based on the simultaneous capacity prime code	10.1002/1098-2760(20010320)28:6<381::aid-mop1047>3.0.co;2-s
+547995	Asynchronous transfer mode architecture using photonic devices	10.1109/melcon.1994.381117
+548009	Photonic ring for video delivery and SONET protection	10.1364/ofc.1994.fd5
+548017	Low-latency photonic network using ultrashort-pulse transmissions and time-domain processing	10.1117/12.300907
+548050	34-Mb/s TDM photonic switching system	10.1117/12.50037
+548138	Electronic and photonic switching in the ATM era	10.1049/cp:19971256
+548174	Variable mux/demux time division photonic switching network using optical time jumper	10.1002/ecja.1036
+548175	Metropolitan area network using photonic switching.	10.20381/ruor-14956
+548205	New ATM photonic wavelength-division switching block with optical buffer	10.1117/12.252056
+548206	Scalability Issues in WDM All-Optical Networks	10.1109/cleoe.1996.562411
+548212	Optical routing control using coherent pattern-matching circuit for photonic self-routing switch	10.1109/infcom.1992.263589
+548228	New network architectures based on the emerging advanced photonic infrastructure	10.1109/icton.1999.781833
+548258	Diagnosing cross talk faults in dilated omega photonic network	10.1117/12.312838
+548303	Next-generation photonic networks	10.1117/12.467615
+548323	Research about photonic techniques in parallel architectures (Investigação de técnicas fotônicas de chaveamento aplicada	10.11606/t.76.1998.tde-01062009-113900
+548325	Photonic access concentrator for ATM gigabit switching fabrics	10.1109/50.482034
+548358	Architecture and Analysis of Fast Packet Switches Based on Time-Multiplexed Photonic Fabrics	10.3233/jhs-1993-2203
+548363	Novel photonic ATM switching architecture based on free-space optical interconnect	10.1117/12.384405
+548383	Planning of Transport Networks based on Photonic and Electronic Cross-Connection	10.1023/a:1010092507949
+548405	Intelligent optical networking with photonic cross connections	10.1117/12.482420
+548474	Hierarchical photonic LANs using spectral folding	10.3233/hsn-2001-203
+548556	12 Chapter - Photonic Packet Switching	10.1016/b978-155860655-5/50014-9
+548660	OTDM and WDM for Large-Scale Photonic Networks	10.1016/b978-012225263-1/50004-1
+548675	New Photonic System for Optical Packet Switching
+548677	Flexible Metro WDM Network with Photonic Domains
+548733	Noise analysis of photonic packet switching systems
+548902	Resilient Photonic Networking Considering Multiple Failures
+548962	Wavelength Contention Mitigation Methodes for Photonic Network
+549031	A Study on Wavelength Use Rate Equalization for Photonic Networks
+549097	A Photonic Packet Switch for Wavelength-Division Multiplexed Networks
+549173	Scheduling Algorithm with Void Space Reduction in Photonic Packet Switch
+549204	B-6-59 QoS Aware Multi Transport Plane Network for Mobile Photonic Network
+549223	Study of signal processing and wavelength path control in photonic networks
+549224	The Network Architecture for Giants-Photonic Networks over several 10s Tbps
+549250	Submission for Photonic Network Communications, Special Issue on Ip-over-wdm
+549291	A Study of Hop Limit Monitoring and Wavelength Routing in WDM Photonic Networks
+549302	A study on the Bandwidth Range Expansion for Photonic Network with Burst Switch
+549319	An OSNR-Optimal Photonic Network Model with Dispersive and Nonlinear Constraints
+549334	Improving CoS-oriented Wavelength Assignment for Burst Switched Photonic Networks
+549346	Fundamental restoration experiment for photonic networks with reliability options
+549357	B-7-113 Dynamic Resource Relocation System for Photonic & Adaptive Mobile Networks
+549476	A Parallel and Pipeline Algorithm for Output-Buffer Management in Photonic Packet Switches
+549503	Real-time data allocation with dynamic replacement in burst photonic networks (フォトニックネットワーク)
+549540	Application of single flux quantum technology to a next-generation photonic packet switch core	10.1016/j.physc.2003.12.092
+549547	B-10-57 Priority-based Wavelength Assignment for Burst Photonic Networks with Sparse Conversion
+549578	On Packet Scheduling Algorithm for WDM-based Photonic Packet Switch with Fiber Delay Line Buffers
+549601	On A Class of Two Dilated Blocking Networks Concatenated Re-Arrangeable Photonic Switching Networks
+549629	Promotion of next-generation photonic network protocol standardization by Photonic Internet Lab (PIL)
+549686	Prioritized Buffer Management in Photonic Packet Switches for Synchronously Arriving Fixed-length Packets
+549689	Self-routing in a photonic packet switched Manhattan Street Network based on all-optical label recognition
+549781	A Photonic Container Switched OBS Architecture with Non-preemptive Centralized Scheduler for the Core Transport Network
+549856	Effect of Scheduling on performance of a Photonic Packet Switch with multiple groups of Partially Shared Buffer and Wave
+549886	Structure of the Dense Wavelength Division Multiplexing Photonic Packet Switching Network Based on Single Direction Netw
+549895	An Efficient Approach to Analyzing the Blocking Behavior of Photonic Switching Network Built on the Vertical Stacking of
+549896	Special Issue on Photonic IP Network Technologies for Next Generation Broadband Access( Photonic IP Network Technologies
+550059	Optical code correlation-based processing: a potential technology for photonic networking	10.1109/cleopr.2003.1276945
+550076	Towards Peta-Bit Photonic Networks	10.1007/11576235_3
+550105	Basic Photonic Slot Routing Architecture	10.1007/978-1-4615-0317-0_2
+550231	Packet-selective photonic add/drop mulitplexer at 40Gb/s using optical-code label	10.1117/12.533325
+550243	An Aware-QoS Network Resource Parallel Scheduling Scheme in OBS-Based Photonic Grid	10.1109/coinngncon.2006.4454480
+550362	Multi-hop, 40Gbit/s variable length photonic packet routing based on multi-wavelength label switching	10.1117/12.529157
+550475	LightLabel: a management tool for photonic networks	10.1109/leos.2005.1548057
+550579	Performance Analysis of Photonic Packet Switching Employing Multiple Groups of Partially Shared Buffering	10.1515/joc.2003.24.2.68
+550672	Optical local area networks using uncooled photonic components	10.1109/icton.2003.1263182
+550676	Inband crosstalk analysis of wavelength-routing-based photonic packet buffers	10.1109/lpt.2003.816122
+550731	Design of a photonic circuit switching network	10.1117/12.481066
+550811	Efficient update scheme in photonic router	10.1109/incc.2004.1366590
+550826	All-optical devices and signal processing for all photonic network	10.1117/12.637163
+550896	A 4-colorable mapping for a class of crosstalkfree permutations in dilated networks for photonic switching	10.1109/contel.2005.185941
+550944	Ethernet over photonic packets: convergence model and performance assessment	10.1109/imoc.2003.1242707
+551221	Autonomic control of photonic networks based on absolute wavelength management	10.1117/12.467617
+551409	Routing and time-slot assignment algorithms and connection management in photonic circuit switched networks	10.14711/thesis-b922617
+551492	Metro WDM network with photonic domains
+551604	Photonic Network Systems for Digital Convergence
+551610	Fast restoration for photonic networks using OTN
+551815	Traffic Modeling for Agile All-Photonic Network Dimensioning
+551855	Design and implementation of a burst-switched photonic network
+551890	Real-Time Allocation Scheme in Burst Switching Photonic Network
+552020	A Novel Design of Photonic Switches in Optical Burst Switching Networks
+552047	Packet switched networks with photonic code processing - art. no. 63431O
+552127	Applicability of ROADM for Metro/Regional Agile Photonic Transport Networks
+552242	Recent Progress on Photonic Network Control Plane Technologies and Future Trends
+552245	Comparison of delay characteristics in Photonic LANs with /without star couplers
+552252	Analisis Performansi Photonic Packet Switch pada Aplikasi Penjadwalan Paket Data
+552294	Photonic Layer Transport Architecture for the Optimization of Metropolitan Networks
+552304	Development of Photonic Switch Fabric for Optical Label Switch Router based on WAPS
+552306	B-7-4 A Dynamic Routing Algorithm for Photonic Networks based on Traffic Prediction
+552310	Provision of metro ethernet services using a reconfigurable photonic access network
+552393	COMPARISON OF VARIOUS PHOTONIC PACKET SWITCH ARCHITECTUES UNDER RANDOM AND BURSTY TRAFFIC
+552397	B-16-13 Proposal and demonstration of distributed lambda-IX using photonic cross-connects
+552691	Novel photonic packet WDM ring networks with tunable transmitters and fixed receivers using multi-token protocol
+552767	A Wavelength Assignment Method Using a Circular Wavelength-list for Distributed Lightpath Establishment in Photonic Netw
+552776	Method and system for formatting and framing of optical control and data bursts in WDM-based photonic burst-switched net
+552777	Buffer Management based on a Parallel and Pipeline Mechanism to Support 128 � 128 Photonic Packet Switches with 40 Gbps 
+552814	A Burst-Switched Photonic Network Testbed : Its Architecture, Protocols and Experiments( Next Generation Photonic Networ
+552851	A proposal of photonic network using wavelength routing with wavelength conversion and TDMA with time slot assignment ta
+552904	A study on fiber auto discovery for Photonic Cross Connect systems	10.1109/oeccacoft.2008.4610403
+552958	All-Optical Label Switching Routers for Scalable High-Performance Photonic Internet	10.1109/ps.2006.4350148
+553258	Design Issues of Terabit Capacity Photonic Network in Broadband Services Era	10.1109/cleopr.2005.1569883
+553807	2×2 photonic node for all-optical packet switching networks	10.1109/chinacom.2006.344687
+553877	Control Algorithm for Multi-Plane Photonic Banyan-Type Switching Fabric with and without First Order Crosstalk	10.1109/icton.2007.4296032
+553883	Traffic protection in agile all-photonic networks	10.1117/12.572059
+553980	Pair controlled photonic switch fabric architecture	10.1117/12.628552
+554057	Configurational design of a pair-controlled photonic switch fabric for both-way communications	10.1117/1.2395921
+554210	Optical code label and its applications to photonic networkings: An approach to optical grid	10.1002/ecja.20241
+554211	Novel architecture of multi-granularity OXC combining static and dynamic photonic switching	10.1117/12.636649
+554281	Simulation study of an optical burst switched agile all-photonic network	10.20381/ruor-18487
+554304	The design of an electro-optic control circuit for photonic packet switching applications	10.1109/afrcon.2007.4401449
+554531	Integrated Parallel Photonic Packet-switch
+554730	2x2Photonic Node ForAll-Optical Packet Switching Networks
+554978	Architectural study of reconfigurable photonic Networks on Chip (NoC)
+555127	Real-time allocation scheme in burst switched photonic network (フォトニックネットワーク)
+555454	Fast Power Equalization for the Photonic Packet Switching using Laser Diode Optical Amplifiers
+555481	Equipment Protection for High Availability of Control and Data Planes in Photonic Cross-Connect
+555830	Recognition of Optical Layered BPSK Labels Using Acoustooptic Processor for Hierarchical Photonic Routing ��������������
+555843	Japan's Photonic Network Research Initiative towards Wide-area Terabit-LAN Environment -- Introduction of Lambda Access,
+555854	BS-12-1 CONCEPT OF DYNAMIC-SHARED ALLOCATION WITH CLEARING BUFFER METHOD FOR REAL-TIME MODE IN BURST SWITCHED PHOTONIC N
+555879	ANALISIS PERFORMANSI ARSITEKTUR PHOTONIC SWITCH MENDUKUNG PANJANG PAKET VARIABEL DENGAN ALGORITMA KONTROL BUFFER “PERFOR
+556086	Photonics in Switching: introduction to the feature issue	10.1364/jon.6.001244
+556156	Waveguide-type optical circuit for multi-bit address recognition of optical QPSK labels in photonic router	10.1109/leos.2008.4688679
+556182	A new pair-controlled photonic switch matrix	10.1109/ps.2008.4804236
+556185	Expectations for photonic broad-band access	10.1109/inow.2008.4634460
+556330	Commercial realization of an all optical mesh network: Extending the photonic layer to the end-user	10.1109/oecc.2009.5222723
+556341	All-Optical Combinatorial Network based on SOAs for Packet Contention Resolution in a 2 × 2 Photonic Node	10.1109/ofc.2007.4348765
+556433	Theoretical and Experimental Study of Statistical Decision Method for Link Capacity Adjustment in Photonic IX	10.1109/ofc.2007.4348733
+556717	Performance Evaluation of Advanced WDM Networks with Optical Codes and Photonic Switching	10.1109/imoc.2007.4404242
+556814	P5F-1 Recognition of Layer-Structured Optical Labels Using Collinear Acoustooptic Processor without Time Gating for Phot	10.1109/ultsym.2007.582
+556899	Recognition of Wavelength-multiplexed Labels with Acoustooptic Waveguide Circuit for Hierarchical Photonic Routing	10.2529/piers080903204711
+556932	Metamorphic photonic network systems based on autonomous wavelength management	10.1364/jon.6.001301
+557273	Photonic 2×2 switching node for 160 Gb/s interconnection networks	10.1117/12.746106
+557289	Call for Papers: Photonics in Switching	10.1364/jon.5.0000iv
+557682	A Fault-Tolerant Path Calculation Algorithm in Photonic Networks
+557962	A Loopless Deflection Routing Algorithm For Photonic Packet Switched Networks
+557997	IST ALPHA project: Architectures for flexible Photonic Home and Access networks
+558277	Express lanes modification to the data vortex photonic all-optical path interconnection network
+558311	Analysis of Network Throughput and Link Failure Impact in Photonic Switched Metro-Access Networks	10.14209/sbrt.2009.57691
+558621	The design of an electro-optic control interface for photonic packet switching applications with contention resolution c
+558801	Thb @bullet Optical Network Planning and Applications Thb1 @bullet 8:30 A.m. Packet Delay Variance and Bandwidth Allocat
+558960	The challenge of controlling Zero Touch photonics with GMPLS	10.1117/12.851432
+559239	Recognition of optical layered BPSK labels using collinear double-stage acoustooptic processor for hierarchical photonic	10.1109/ultsym.2009.5441988
+559294	Real-time Data Allocation using Dynamic-Shared Method in Burst Photonic Network	10.1109/ipgc.2008.4781468
+559750	Real-Time Data Allocation Scheme Based on Dynamic Replacement in Burst Photonic Networks	10.1109/icccn.2009.5235353
+559835	Optical Switching Networks: Photonic slot routing	10.1017/cbo9780511619731.009
+564630	Photonics for Deep Learning and Neural Computing	10.1109/jstqe.2018.2881528
+565514	Intelligent Data Flow Management Based on Optical Label Switching Technology for Photonic Transport Network	10.1109/ukrmico43733.2018.9047547
+568484	INVITED PAPER Joint Special Issue on Photonics in Switching: Systems and Devices ParaBIT: Parallel Optical Interconnecti
+584763	MIMS: Towards a Message Interface based Memory System	10.1007/s11390-014-1428-7
+597907	ARR-PTQ: Adaptive Round Robin with Predictive Time Quantum Scheduling	10.1109/iccca66364.2025.11325271

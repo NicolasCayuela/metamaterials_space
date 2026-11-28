@@ -1,0 +1,846 @@
+308	Metamaterials: Physics and Engineering Explorations
+2635	Transformation optics and metamaterials	10.3367/ufne.0181.201101e.0059
+2946	Metamaterials: Theory, Design, and Applications	10.1007/978-1-4419-0573-4
+3888	Waves in Metamaterials
+3930	A perfect metamaterial polarization rotator	10.1063/1.4826536
+4043	Transformation Optics and Subwavelength Control of Light	10.1126/science.1220600
+7369	Highly flexible broadband terahertz metamaterial quarter-wave plate	10.1002/lpor.201300205
+11047	FDTD Modeling of Metamaterials: Theory and Applications
+11275	Broadband terahertz half-wave plate based on anisotropic polarization conversion metamaterials	10.1364/ome.7.000977
+11296	Optofluidic waveguide as a transformation optics device for lightwave bending and manipulation	10.1038/ncomms1662
+13041	The failure of perfectly matched layers, and towards their redemption by adiabatic absorbers.	10.1364/oe.16.011376
+13256	Overview on metamaterial: History, types and applications	10.1016/j.matpr.2021.11.423
+14304	Active terahertz beam steering based on mechanical deformation of liquid crystal elastomer metasurface	10.1038/s41377-022-01046-6
+14982	An ultrathin terahertz quarter-wave plate using planar babinet-inverted metasurface.	10.1364/oe.23.011114
+15022	Compact circular polarizer based on chiral twisted double split-ring resonator	10.1063/1.4794940
+17255	Metamaterials: How the subject started	10.1016/j.metmat.2007.02.001
+19717	A composite-metamaterial-based terahertz-wave polarization rotator with an ultrathin thickness, an excellent conversion 	10.1063/1.4774300
+19866	Dual-band polarization angle independent 90° polarization rotator using twisted electric-field-coupled resonators	10.1063/1.4863227
+24140	Electromagnetic wave scatterings by anisotropic metamaterials: Generalized4×4transfer-matrix method	10.1103/physrevb.77.094201
+28495	Ultra-Broadband Linear Polarization Conversion via Diode-Like Asymmetric Transmission with Composite Metamaterial for Te	10.1007/s11468-016-0365-4
+31654	Ray Optics at a Deep-Subwavelength Scale: A Transformation Optics Approach	10.1021/nl801942x
+33981	Antireflection-assisted all-dielectric terahertz metamaterial polarization converter	10.1063/1.5042784
+41775	Waveguides Composed of Metafilms/Metasurfaces: The Two-Dimensional Equivalent of Metamaterials	10.1109/lawp.2009.2018123
+41963	Polynomial formulation of reflection and transmission by stratified planar structures	10.1364/josaa.8.001697
+43305	Plane-wave scattering by self-complementary metasurfaces in terms of electromagnetic duality and Babinet's principle	10.1103/physrevb.88.205138
+45053	Electromagnetic characterization of bianisotropic metasurfaces on refractive substrates: General theoretical framework	10.1002/andp.201600015
+46111	Designing Perturbative Metamaterials from Discrete Models: From Veselago lenses to topological insulators	10.48550/arxiv.1612.02362
+46285	Electromagnetic wave propagation in the wire medium: a complex medium with long thin inclusions	10.1016/s0165-2125(01)00095-6
+47557	Functional Metamaterials and Metadevices	10.1007/978-3-319-66044-8
+48007	Transverse photon spin of bulk electromagnetic waves in bianisotropic media	10.1038/s41566-019-0521-4
+48526	Multi-bandgaps metamaterial plate design using complex mass-beam resonator	10.1016/j.ijmecsci.2022.107742
+50658	Optimal non-dissipative discontinuous Galerkin methods for Maxwell's equations in Drude metamaterials	10.1016/j.camwa.2017.02.018
+51175	A graphical user interface (GUI) for plane-wave scattering from a conducting, dielectric, or chiral sphere	10.1109/map.2004.1388838
+52843	Ultra-wide band reflective metamaterial wave plates for terahertz waves	10.1209/0295-5075/117/37007
+52982	Waveguiding by a locally resonant metasurface	10.1103/physrevb.92.115422
+57886	Broadband asymmetric transmission and multi-band 90° polarization rotator of linearly polarized wave based on multi-laye	10.1016/j.optcom.2015.04.043
+59896	Design and Measurement of Anisotropic Metamaterials that Exhibit Negative Refraction
+60408	Anomalous axial propagation in helicoidal bianisotropic media	10.1016/s0030-4018(98)00420-9
+63212	Thin capacitive meshes on a dielectric boundary: theory and experiment	10.1364/ao.28.003498
+66291	Effective Medium Theory	10.1201/b21590-3
+68729	Bandgap merging and backward wave propagation in inertial amplification metamaterials	10.1016/j.ijmecsci.2023.108319
+75593	Optical Theorem and Forward Scattering Sum Rule for Periodic Structures	10.1109/tap.2012.2201113
+76468	Metamaterials : Characteristics , Process and Applications
+80699	Linear polarization to left/right-handed circular polarization conversion using ultrathin planar chiral metamaterials	10.1007/s00339-017-1167-z
+80808	Off-resonance and in-resonance metamaterial design for a high-transmission terahertz-wave quarter-wave plate.	10.1364/ol.43.002977
+81440	Line Waves Existing at Junctions of Dual-Impedance Metasurfaces	10.1021/acsphotonics.1c00344
+85521	Retrieving the effective parameters of metamaterials from the single interface scattering problem	10.1063/1.3478241
+85689	Terahertz polarization mode conversion in compound metasurface	10.1063/1.4994156
+85733	Perfectly matched layers in negative index metamaterials and plasmas	10.1051/proc/201550006
+86607	METHODOLOGICAL NOTES: On the problem of the effective parameters of metamaterials
+87116	Surface Radiation Conditions	10.1093/imamat/41.1.21
+87559	Bianisotropic and bi-isotropic media and applications
+88294	Averaging for superconvergence: Verification and application of 2D edge elements to Maxwell’s equations in metamaterials	10.1016/j.cma.2012.11.008
+89230	Homogenization of structured electromagnetic materials and metamaterials	10.1016/j.jmatprotec.2006.03.023
+91882	Creating electromagnetic cavities using transformation optics	10.1088/1367-2630/14/3/033007
+92962	Transformation of the polarization of electromagnetic waves by helical radiators	10.1134/s1064226907080037
+93796	Strong group-velocity dispersion compensation with phase-engineered sheet metamaterials	10.1103/physrevb.89.115123
+94838	Designing whispering gallery modes via transformation optics	10.1109/omn.2016.7565881
+95004	Analysis of spiral metamaterials by use of group theory	10.1016/j.metmat.2008.10.002
+95361	On-demand terahertz surface wave generation with microelectromechanical-system-based metasurface	10.1364/optica.444999
+96774	Terahertz polarization converter based on all-dielectric high birefringence metamaterial with elliptical air holes	10.1016/j.optcom.2018.02.012
+98952	Two-scale homogenization to determine effective parameters of thin metallic-structured films	10.1098/rspa.2016.0068
+101264	Refocusing of backscattered microwaves in target detection by using LHM flat lens.	10.1364/oe.15.003312
+101578	Non-stationary Electromagnetics	10.1201/b13058
+103259	Dual-band cross polarization converter in bi-layered complementary chiral metamaterial	10.1080/09500340.2015.1111454
+104305	Classification of Bianisotropic Metasurfaces from Reflectance and Transmittance Measurements	10.1021/acsphotonics.2c00940
+106674	Dual-band Circular Polarizer Based on Simultaneous Anisotropy and Chirality in Planar Metamaterial	10.1038/s41598-017-17976-w
+108231	Metamaterials : A Personal View
+110463	A Fabrication Strategy for Reconfigurable Millimeter-Scale Metamaterials	10.1002/adfm.202103428
+110872	Scaling two-dimensional photonic crystals for transformation optics.	10.1364/oe.19.016821
+114486	DB Boundary Based on Resonant Metamaterial Inclusions
+114629	Tailoring Metamaterial Microstructures to Realize Broadband Polarization Modulation of Terahertz Waves	10.1109/jstqe.2016.2641581
+116044	Metamaterials: What are they? What are they good for?
+119843	Terahertz polarization modulator based on metasurface	10.1088/2040-8978/17/10/105107
+119871	Resonant metasurface with tunable asymmetric reflection	10.1063/1.5046948
+120234	Efficient Wide-Band Large-Angle Refraction and Splitting of a Terahertz Beam by Low-Index 3D-Printed Bilayer Metagrating	10.1103/physrevapplied.14.014064
+121240	Closed-form expression for the scattering coefficients at an interface between two periodic media	10.1063/1.3565970
+126364	Periodic Green functions for 2D magneto-electric quadrupolar arrays: explicitly satisfying the optical theorem	10.1088/2040-8986/aa7f57
+131058	Total omnidirectional reflection by sub-wavelength gradient metallic gratings	10.1209/0295-5075/114/34003
+131387	Short dipole as a receiver: effective aperture shapes and streamlines of the Poynting vector	10.1049/ip-map:20020388
+131498	Parametric study of the absorption cross section for a moderately conducting thin cylinder	10.1364/ao.34.002822
+131668	Dispersion-Compensated Terahertz Ultra-Broadband Quarter and Half Wave Plates in a Dielectric-Metal Hybrid Metadevice	10.1002/adom.202302696
+132847	Hybrid design and prototyping of metamaterials and metasurfaces	10.1080/17452759.2022.2101009
+132856	Metamaterials and Wave Control	10.1002/9781118762080
+138049	Design and analysis of a broadband terahertz polarization converter with significant asymmetric transmission enhancement	10.1016/j.optcom.2019.124901
+138279	Optimality of T-coercivity for scalar interface problems between dielectrics and metamaterials
+138315	Volume Integral Formulation for the Calculation of Material Independent Modes of Dielectric Scatterers	10.1109/tap.2018.2816604
+138362	Theory and application of coding metamaterials	10.3788/co.20171001.0001b
+140449	Comparative Analysis of Guided Modal Properties of Double-Positive and Double-Negative Metamaterial Slab Waveguides
+142191	Acoustic superscatterer and its multilayer realization	10.1007/s00339-010-5609-0
+142558	Ellipsoidal Topology, Orientation Diversity and Correlation Length in Bianisotropic Composite Mediums	10.1078/1434-8411-00037
+143617	Analytical solution for electromagnetic scattering from a sphere of uniaxial left-handed material	10.1631/jzus.2006.a0099
+143990	A literature survey of mathematical study of metamaterials
+147235	Benoit Mandelbrot: A Life in Many Dimensions	10.1142/8238#t=toc
+148002	Theoretical analysis of the waveguide propagation of electromagnetic waves in dielectric smoothly-irregular integrated s	10.1134/s0030400x08100123
+150346	Maximizing electro-momentum coupling in generalized 2D Willis Metamaterials	10.1016/j.eml.2023.101981
+150380	Volume integral equations for scattering from anisotropic diffraction gratings	10.1002/mma.2585
+152453	Research progress of terahertz wave dynamic control of digital coded metasurfaces	10.1016/j.optlaseng.2023.107977
+153698	Influence of pitch on attenuation and handedness of axial propagation modes in helicoidal bianisotropic mediums	10.1016/0030-4018(94)90452-9
+154043	High aspect ratio metamaterials and their applications	10.1016/j.sna.2022.113376
+154702	Temporal Behavior of Plane Waves Within an ${N}$ -Layer Structure by the Ray-Series Method	10.1109/tap.2019.2940563
+156880	Manipulate light polarizations with metamaterials: From microwave to visible	10.1007/s11467-010-0005-y
+156933	Time-Dispersive Behavior as a Feature of Critical-Contrast Media	10.1137/18m1187167
+157097	E-B Eigenmode Formulation for the Analysis of Lossy and Evanescent Modes in Periodic Structures and Metamaterials	10.1109/cefc.2016.7816224
+161273	Homogenization of ultrathin metallo-dielectric structures leading to transmission conditions at an equivalent interface	10.1364/josab.33.000947
+161442	Analytical solution for electromagnetic scattering from a sphere of uniaxial left-handed material	10.1631/jzus.2006.a0099
+161565	Design and measurement of a thin and light absorbing material for space applications	10.1007/s00339-013-8097-1
+161973	FRACTIONAL DUALITY IN HOMOGENEOUS BI-ISOTROPIC MEDIUM	10.2528/pier07090701
+162385	CONCISE SPECTRAL FORMALISM IN THE ELECTROMAGNETICS OF BIANISOTROPIC MEDIA	10.2528/pier99061404
+164491	Wave Propagation in Metamaterial using Multiscale Resonators by Creating Local Anisotropy
+166859	Superradiant Scattering Limit for Arrays of Subwavelength Scatterers	10.1103/physrevapplied.18.054063
+167202	SPECIAL ISSUE ON METAMATERIAL STRUCTURES, PHENOMENA, AND APPLICATIONS	10.1109/tmtt.2004.824314
+171746	Computational Studies of Tailored Negative-Index Metamaterials and Microdevices	10.1142/9789814287197_0013
+171757	View on the history of electromagnetics of metamaterials: Evolution of the congress series of complex media	10.1016/j.photonics.2014.03.004
+171857	Practical realization of perfect electromagnetic conductor (PEMC) boundaries using ferrites, magnet-less non-reciprocal 
+172271	A Numerical Investigation of Metamaterial Antireflection Coatings
+172353	PIT-like effect in asymmetric and symmetric C-shaped metamaterials	10.1016/j.optmat.2012.11.021
+174595	Manipulation of sub-terahertz waves using digital coding metasurfaces based on liquid crystals.	10.1364/oe.486146
+178848	Scattering and mode conversion by a screen-like inhomogeneity inside a dielectric slab waveguide	10.1109/22.275261
+180489	Efficient energy transfer through a bifilar metamaterial line connecting microwave waveguides	10.1063/1.4974957
+180605	Additively manufactured metasurfaces and metamaterials: Designs, fabrications, and applications from microwave to photon	10.1063/5.0241299
+180750	A flexible U-shaped metamaterial terahertz quarter-wave plate with corner design	10.1016/j.optlastec.2024.110834
+180912	Introduction to Metamaterials and the Global Frontier Program for Extreme Wave Control	10.3938/phit.24.017
+181023	Launching and controlling Gaussian beams from point sources via planar transformation media	10.1103/physrevb.97.075105
+181052	Transformation optics for surface phenomena: Engineering the Goos-Hänchen effect	10.1103/physrevb.95.035427
+185298	Transformation Wave Physics	10.1201/9781315364742
+187384	Green’s function, lattice sums and rayleigh’s identity for a dynamic scattering problem	10.1007/978-1-4612-1678-0_8
+190321	An Intelligent Design System for Tailored Metamaterial Properties	10.1016/j.ijmecsci.2024.109595
+193159	Broadband terahertz wavefront modulation based on flexible metasurface	10.1016/j.optcom.2021.127840
+193455	Scattering of electromagnetic waves by many thin cylinders: Theory and computational modeling	10.1016/j.optcom.2012.06.017
+194929	Achieving perfect imaging beyond passive and active obstacles by a transformed bilayer lens	10.1103/physrevb.79.161101
+196142	Scattering and absorption of a complex source point beam by a grounded lossy dielectric slab with a superstrate	10.1088/2040-8978/16/10/105712
+197039	On the theory of propagation of electromagnetic waves in a waveguide with a multiperiodically modulated dielectric filli	10.1016/s0378-4371(97)89483-6
+197913	Achieving perfect imaging beyond passive and active obstacles by a transformed bilayer lens	10.1103/physrevb.79.161101
+200354	Chiral metamaterial design using optimized pixelated inclusions with genetic algorithm	10.1117/1.oe.54.3.035106
+200596	Conformal Volumetric Grayscale Metamaterials	10.1002/adma.202204688
+200657	Numerical investigation and possible realization of metamaterial-based DB boundary surface
+200665	Exact Imaging by an Elliptic Lens	10.1109/lawp.2011.2159470
+200727	Perfect terahertz-wave polarization rotator using dual Fabry-Perot-like cavity resonance metamaterial	10.1007/s00339-019-2794-3
+200823	Control of the near magnetic field pattern uniformity inside metamaterial-inspired volumetric resonators	10.1016/j.photonics.2021.100989
+203620	Surface waves at microwave frequencies excited on a zigzag metasurface	10.1103/physrevb.86.125144
+203837	A terahertz wideband linear-to-circular polarization converter based on meandering-structured metasurface	10.1016/j.optcom.2023.129876
+203839	High-temperature flexible metasurface with broadband microwave polarization rotation and low infrared emissivity	10.1016/j.optlastec.2023.109630
+203843	Broadband metasurface based on metallic stereo split-ring structure for full-space terahertz beam deflection and focusin	10.1016/j.mtcomm.2023.107523
+204960	CAD of one-layer frequency selected surfaces with metamaterials properties	10.1016/j.jeurceramsoc.2005.09.084
+204962	CONTRA-DIRECTIONAL INTERACTION IN A NRD WAVEGUIDE COUPLER WITH A METAMATERIAL SLAB
+207047	Optical circuits from anisotropic films	10.1103/physrevb.79.094203
+207802	Adaptation of Babinet's Principle for Complementary Antennas in a Dielectric Half-Space	10.1109/lawp.2018.2890085
+211769	Metamaterials: Critique and Alternatives, by B.A. Munk	10.1080/00107510903298206
+212365	Huygens principle for random metamaterial without coupling	10.1364/josab.474423
+212789	Superposition of Gaussian packets in smoothly heterogeneous bianisotropic media	10.1080/09205071.2017.1356244
+215392	Broadband terahertz multi-beam splitters with uniform power distribution based on coding metasurfaces	10.1016/j.optmat.2022.112228
+215568	Tunable linear-to-circular terahertz polarization convertor enabled by a plasmonic nanocomposite metasurface.	10.1364/oe.507293
+216806	Homogenization of metamaterials using full-wave simulations	10.1016/j.metmat.2008.07.002
+217983	Electric Metamaterials	10.1007/978-1-4419-1151-3_4
+217988	A tunable Fabry-Perot filter (λ/18) based on all-dielectric metamaterials	10.1016/j.optcom.2017.12.082
+219764	Scattering by objects with electric contrast
+220336	Analysis of Absorbing Characteristics of One-Layer EM-Absorber Using CIP Method	10.1093/ietele/e89-c.1.51
+224019	Non-foster elements - new path towards broadband ENZ and MNZ metamaterials
+224021	Broadband Asymmetric Transmission in Quasiperiodic-metamaterials Based on High Entropy Alloys Ribbon	10.1016/j.jallcom.2023.169349
+224157	MEMS tunable metamaterials surfaces and their applications
+224163	A miniaturized and wide-angle 3D metamaterial for reflective polarization conversion	10.1016/j.optmat.2022.113017
+224678	Active non-Foster Metamaterials: From Intriguing Background Physics to Real-world Application
+224750	Broadband terahertz polarization conversion using a planar toroidal metamaterial	10.1063/5.0112004
+224863	Metamaterials, Metasurfaces and Applications	10.1142/9789813270305_0003
+227047	Time-Modulated Patch Antennas With Tunable and Nonreciprocal Polarization Response	10.1109/access.2022.3179493
+228563	On the uniqueness of virtual substrate for metasurface in a dielectric half-space	10.1007/s11432-020-3230-4
+233098	Electromagnetic Waves on Partially Finite Periodic Arrays of Lossless or Lossy Penetrable Spheres	10.1093/ietcom/e91-b.6.1819
+233625	MUTUAL CONVERSION OF TM_MN AND TE_MN WAVES BY PERIODIC AND APERIODIC WAVEGUIDE FILTERS COMPOSED OF DENSE METAL-STRIP GRA	10.2528/pierb11041802
+233985	Thick metal-dielectric window	10.1049/el:20010958
+238270	Transformation optics and infrared metamaterials for optical devices	10.1007/s00339-012-7350-3
+238422	Integrated Zero-Index Metamaterials
+238618	Application of Space-and Time-Modulated Dispersion Engineered Metamaterials to Signal Processing and MagnetlessNONRECIPR
+238657	Transmission Phase Characterizations of Metamaterial Covers for Antenna Application	10.2528/pierl10123101
+238658	Broadband Terahertz Half-Wave Plate With Multi-Layered Metamaterials Designed via Quantum Engineering	10.1109/jlt.2021.3074371
+239016	The Gartner Hype Cycle for metamaterials	10.1109/metamaterials.2014.6948573
+239379	Localization of a stationary electromagnetic field using a plane metamaterial boundary	10.3367/ufnr.0181.201111c.1171
+239519	Hybrid Newmark-conformal FDTD modeling of thin spoof plasmonic metamaterials	10.1016/j.jcp.2018.09.050
+241048	General Mapping Between Complex Spatial and Temporal Frequencies by Analytical Continuation	10.1109/tap.2021.3061262
+243774	Mechanically Reconfigurable Polarization Converter for Terahertz Waves	10.1109/tthz.2024.3387654
+245128	Field propagation of a metallic grid slab that acts as a metamaterial	10.1016/j.physleta.2005.12.086
+245133	Scattering and reflection properties of low-epsilon metamaterials shells and bends
+245220	Tunable Talbot imaging distance using an array of beam-steered metamaterial leaky-wave antennas	10.1063/1.3213382
+247753	Multifunctional metasurfaces for terahertz polarization controller	10.7498/aps.65.080702
+248589	Eigenvalues analysis for EM waves in anisotropic materials and its applications for unidirectional transmission and unid	10.1016/j.optcom.2017.06.062
+249094	Modélisation large bande de métamatériaux bianisotropes et de surfaces structurées
+250177	Focusing effect measurements of artificial dielectric multilayer lens with metal rectangular chips for terahertz wave ba	10.1007/s00339-013-8074-8
+251175	Simple wave solutions for the Maxwell equations in bianisotropic, nonlinear media, with application to oblique incidence	10.1016/s0165-2125(00)00039-1
+254685	Metamaterials Manufacturing: Pathway to Industrial Competitiveness
+254925	Recent advances on metamaterials
+254945	Scalar transmission problems between dielectrics and metamaterials: T-coercivity for the Discontinuous Galerkin approach
+255754	Broadband metamaterial polarizers with high extinction ratio for high-precision terahertz spectroscopic polarimetry	10.1063/5.0228119
+259670	High efficient bi-functional metasurface with linear polarization conversion and asymmetric transmission for terahertz r	10.1088/2040-8986/ad8c5f
+260331	Terahertz lenses based on nonuniform metasurfaces	10.1016/j.optcom.2014.11.044
+260654	Analysis and synthesis of bianisotropic metasurfaces by using analytical approach based on equivalent parameters	10.1063/1.5011039
+261673	Silicon micromachined high-contrast artificial dielectrics for millimeter-wave transformation optics antennas	10.1109/apusncursinrsm.2017.8073028
+262570	Field-transforming metamaterials
+262573	Different Approaches to the Design of Metamaterials
+262581	Modal interactions in resonant metamaterial slabs with losses	10.1016/j.metmat.2008.09.002
+262585	On reflection from interfaces with some spatially dispersive metamaterials	10.1016/j.jmmm.2005.10.159
+262594	Gaussian Beam Interactions with Double-Negative (DNG) Metamaterials	10.1002/0471744751.ch4
+262640	Large finite-difference time domain simulations of a left-handed metamaterial lens with wires and resonators	10.1063/1.2798252
+264182	Comment: Analytical investigation of electromagnetic waves in bianisotropic media	10.1049/ip-map:20020300
+265354	Towards Experimental Realization of DB Metamaterial Layer
+265707	Mathematical models for scattering and generation of plane wave packets on layered cubically polarisable structures
+267029	Natural Mode Series Expansion of Transient Transmission Field Through an N-Layer Structure	10.1109/tap.2021.3060077
+267323	Calculation of effective material parameters by field averaging over lattices with non-negligible unit cell size	10.1007/s00339-012-7382-8
+269269	Metal iris influence on guided-mode diffraction	10.1364/josaa.23.001333
+269758	Surface boundary conditions for lossy dielectrics to model electromagnetic wave propagation in tunnels
+272784	Deflection Angle of Photon Through Dark Matter by Black Holes/Wormholes Using the Gauss-Bonnet Theorem	10.20944/preprints201903.0186.v1
+273484	Computational studies of the electromagnetic properties of metamaterials and applications
+273996	Research and design of non-Foster active metamaterials
+274503	Addendum: Multiscale metallic metamaterials.	10.1038/nmat4882
+274582	Categorizing Metamaterials by using Equivalent Dielectric Approach	10.1109/apusncursinrsm.2019.8889000
+274774	Research Advance in Smart Metamaterials
+274780	APL special topic: Time modulated metamaterials	10.1063/5.0178275
+274903	Semi-analytic impedance modeling of three-dimensional photonic and metamaterial structures.	10.1364/josaa.30.002034
+280953	Line-wave waveguide engineering using Hermitian and non-Hermitian metasurfaces	10.1038/s41598-024-56049-7
+283129	On effective material parameters of metamaterials
+284645	SCANNING THE ISSUE Metamaterials : Fundamentals and Applications in the MicrowaveandOpticalRegimes
+287302	Are Higher-Order Theories and Layer-wise Zig-ZagTheories Necessary for N-Layer Composite Laminates	10.3970/cmes.2015.107.155
+291127	Perfectly anisotropic impedance boundary	10.1049/iet-map:20060074
+291210	Computer Algebra Tools for Geometrization of Maxwell’s Equations	10.1134/s0361768823020111
+291312	On the computation of complex modes in lossless shielded asymmetric coplanar waveguides	10.1109/22.477851
+296866	Chiral SRR Metasurfaces for Circular Polarisation Conversion	10.1109/mms.2018.8611834
+297110	Metamaterials: wave propagation control
+297111	Composite Metamaterials: Types and Synthesis	10.1016/b978-0-12-803581-8.11750-3
+297693	Dielectric Metamaterials	10.1016/c2016-0-04639-9
+297695	Mathematical modeling of metamaterials
+298291	Meta-atoms: From Metamaterials to Metachips	10.34133/research.0587
+304951	Extension of Babinet Principle to Complementary Metallic Elements on the Interface of Different Substrates	10.1109/lmwc.2022.3173794
+305428	Multiband laser stealth and long wave infrared stealth compatible metasurface based on Ge2Sb2Te5	10.1016/j.optcom.2024.130596
+306474	Analogy of the interior Schwarzschild metric from transformation optics.	10.1364/oe.484691
+307748	Metamaterials: Lost in space	10.1038/nphoton.2007.264
+307749	Historical Notes on Metamaterials	10.1201/9781420054262.pt1
+307761	Electromagnetic Behavior of Representative Metamaterial Structures	10.3938/jkps.53.558
+307766	Electrically controllable metamaterials based on two-dimensional wire media
+307767	Metamaterials: A Rich Opportunity for Discovery or an Overhyped Gravy Train!
+307772	Anisotropic Metamaterial in Planar Technology: Phenomena, Model, and Particle Resonances
+307775	Systematic Topological Design of Metamaterials: Scalar and Vectorial 3D Metamaterials and their Realisation
+307783	Metamaterials: Ideal focus	10.1038/459504a
+307823	Applications of metamaterials in the GHz frequency domain	10.1109/aps.2007.4395703
+309641	8th International Congress on Advanced Electromagnetic Materials in Microwaves and Optics Metamaterials 2014	10.1109/map.2013.6735518
+312824	Analytical study of mismatched complementary media	10.1364/josab.33.001820
+313002	Study on single-mode transmission in non-radiative dielectric waveguide	10.1002/jnm.3235
+314154	Electromagnetic fields near plasmonic wedges	10.1364/ol.37.001667
+317757	Reflection and transmission of plane waves by layered periodic media	10.1007/bf00411599
+318814	3D printed spatially variant anisotropic metamaterials
+318824	Metamaterials Analysis, Modeling, and Design in the Point Dipole Approximation
+318829	Propagation through metamaterial temporal slabs: transmission, reflection and special cases
+318834	Novel metamaterials and their applications in subwavelength waveguides, imanging and modulation
+319210	Bloch-mode analysis for unambiguous retrieval of metamaterial effective parameters
+319549	Brief introduction to metamaterials
+319551	Metamaterials: Classes, Properties and Applications
+319560	Anisotropic metamaterials with simultaneous attenuation and amplification
+319571	Model of the interaction of point source electromagnetic fields with metamaterials
+319599	Designing scattering-free isotropic index profiles using phase-amplitude equations	10.1103/physreva.97.053818
+319760	Fast and Accurate Analysis of Three-Dimensional Structures Involving Near-Zero-Index Materials	10.1109/iceaa.2019.8879249
+319959	Perturbation Theory in the Design of Degenerate Dielectric Metamaterial Resonators.
+320150	From artificial engineered materials to metamaterials: 10th anniversary of the Rome workshops on “Metamaterials and Spec	10.1109/metamaterials.2013.6808955
+320364	Efficient spectral domain Green's function analysis of novel metamaterial bandgap guiding structures
+320387	From complex media to metamaterials: Early history of the congress series	10.1109/metamaterials.2013.6808954
+320518	Terahertz wideband wave plates designed by stacking multilayered metasurface with different geometries	10.1002/mop.33801
+320715	Metamaterials: Types, applications, development, and future scope
+328954	Broadband terahertz linear polarization rotation and linear-to-circular polarization conversion using metasurfaces	10.1364/sensors.2018.seth4e.2
+329495	Single-Layered Metasurfaces as Spectrally Tunable Terahertz Half- and Quarter-Waveplates	10.1109/cleoe-eqec.2019.8872264
+329610	Fully 3D-printed spring metasurface loaded with dielectric substrate	10.1016/j.aeue.2022.154224
+329793	Waves guided by metasurfaces with non-local impedance boundary conditions	10.1080/17455030.2022.2043568
+330883	s ] 2 1 O ct 2 01 1 Covariant Description of Transformation Optics in Linear and Nonlinear Media
+332984	Transmission and reflection properties of composite metamaterials in free space
+332987	Electromagnetic Metamaterials - From Photonic Crystals to Negative Index Composites
+332989	Wave propagation in metamaterial structures and retrieval of homogenization parameters
+333002	Virtual Antenna Method as Applied to the Study of the Scattering by 2-dimensional Non-linear Metamaterials
+333004	A Theorem for the Re∞ection and Transmission of Electromagnetic Waves from a Slab Made of Common Materials and Metamater
+333016	Electromagnetists and Metamaterialists Meet In Central Asa	10.1109/map.2006.277164
+333064	Antenna applications of negative refraction parabolic lens of subwavelength hole arrays	10.1109/iwat.2009.4906911
+333247	Manipulate light polarizations by metamaterials: From microwave to optics	10.1109/meta.2008.4723541
+333258	Numerical studies of the interaction of time-modulated multi-gigabit sequences with metamaterial structures at millimete	10.1002/jnm.606
+336161	An Introduction to Metamaterials and Waves in Composites	10.1121/1.3672699
+336703	Problèmes d'interface en présence de métamatériaux : modélisation, analyse et simulations	10.70675/9d0ebbedzef9fz4ef3za06eza4b6a061329f
+336760	7th International Congress on Advanced Electromagnetic Materials in Microwaves and Optics Metamaterials 2013	10.1109/map.2013.6474527
+338571	Orthogonal anisotropy in 2D PBG structures and metamaterials
+339241	Effective properties of periodic plate-array metacylinders	10.1103/physrevb.108.214105
+339537	On the Constitutive Tensors for Bianisotropic Media
+339552	Multi-polarisability polyadics and spatial dispersion of bianisotropic and complex composite media.
+339609	A novel millimeter wave super lens using split-ring resonator and complementary split-ring resonator	10.1109/icimw.2009.5324769
+340504	The Terahertz Controlled Duplex Isolator: Physical Grounds and Numerical Experiment	10.1155/2016/1468508
+344694	Magnetically Implicit Single-Field FDTD Scheme Based on the Newmark-Beta Method	10.1109/tmag.2023.3304383
+345798	The scattering by a conducting sphere of an electromagnetic surface wave travelling along a duct	10.1098/rspa.1978.0007
+346546	Metamaterial Resonators: Theory and Applications
+346558	Fast light propagating waveguide composed of heterogeneous metamaterials	10.1016/j.ijleo.2022.169326
+346630	Multiple Re-Reflections and Focusing of Waves by a Metamaterial Layer	10.1007/s11182-016-0900-y
+347061	Development and Application of Metamaterials	10.1541/ieejjournal.130.98
+347062	Magnetoelectric resonant metamaterial scatterers
+347069	A model for the effective dielectric permittivity of Metamaterials
+347179	Metamaterials: What Is Out There and What Is about to Come	10.1017/9781316104262.002
+347479	Flexible Metamaterial Quarter-Wave Plate and Its Application in Blocking the Backward Reflection of Terahertz Waves	10.3390/nano13071279
+347598	Metamaterials: fundamentals and applications VI
+347601	Metamaterial: Materials with Exceptional Properties
+347615	THEORETICAL ANALYSIS OF THE EFFECTIVE PARAMETERS OF ROD METAMATERIALS
+347650	Theoretical, Computational, and Experimental Studies of a Metamaterial-Enhanced Resistive Wall Amplifier
+347672	Metamaterials Congress Series: Origins and history	10.1109/metamaterials.2016.7746400
+348148	Conditional stability in metamaterials: Experiments, modeling, and 3D design	10.1016/j.eml.2025.102393
+348158	An overview of sum rules and physical limitations for passive metamaterial structures
+348199	Numerical Solution For Maxwells Equation In Metamaterials By Homotopy Analysis Method	10.22436/jmcs.03.02.14
+348236	Simple in-front-of-class experiments for metamaterial education	10.1109/metamaterials.2016.7746460
+348664	BIANISOTROPIC MATERIALS OPTIMIZED FOR STRONG INTERACTIONS WITH ELECTROMAGNETIC FIELDS
+348683	Near-isotropic negative refraction simulation in metamaterials using geometrical optics and scattering matrix parameters
+349157	Coupling games in metamaterials
+349159	Optimal Design of Planar Metamaterials
+349161	Chapter 2 Active and Tunable Metamaterials
+349199	Mathematical analysis of subwavelength metamaterials: sensors, waveguides and biomimicry	10.3929/ethz-b-000489864
+349230	View from... ICAM Metamaterial Workshop 2011: Keep it simple	10.1038/nphoton.2011.118
+349343	Modern Trends in Metamaterial Applications	10.1155/2012/514270
+349426	Subwavelength Microwave Imaging System using a Negative Index Metamaterial Lens	10.32548/rs.2022.007
+349438	A negative refractive index metamaterial wave plate for millimetre-wave applications	10.1117/12.926931
+349740	Application of Attribute Information of Voxel-Based 3D Data Format FAV for Metamaterials Structure Design	10.2352/issn.2169-4451.2019.35.109
+350098	Ultra-wideband efficient polarization conversion of terahertz wave in a planar metamaterial	10.1088/1361-6463/ac76f4
+350106	Diffraction of Electromagnetic Waves by Nanoobjects With Internal Structure	10.1109/tap.2018.2871246
+361040	Terahertz Broadband Polarization Converter Based on Anisotropic Metasurface	10.3788/cjl201845.0314001
+361637	Exciting the Edge Mode in a Dual Metasurface PTD Symmetric Waveguide	10.1109/ams48904.2020.9059541
+362105	Dirac semimetal-enabled multi-bit coding metasurface for dynamic manipulation of terahertz beams	10.1016/j.cap.2023.11.013
+362422	Complementary Electromagnetic Metasurfaces in a Dual Dielectric Half-Space	10.1109/lpt.2023.3261873
+362484	Line-Wave Waveguides: Design Procedure and Performance Comparison	10.23919/eucap57121.2023.10133060
+362528	Terahertz focusing metalens of reflectionless meta-atoms with negative refractive indices.	10.1364/ao.420836
+362802	Coupled line waves in parallel-plate metasurface waveguides	10.1557/s43579-024-00519-6
+364604	Surface wave direction control on curved surfaces	10.1088/1361-6463/abbbb6
+366622	Research Trends in Metamaterials
+366627	Volumetric single negative metamaterials
+366630	Dispersion and Losses in Metamaterial DNG
+366632	Radiation in planar anisotropic metamaterials
+366653	Multiple omnidirectional resonances in a metamaterial sandwich	10.1016/j.physleta.2008.04.024
+366655	May metamaterials be described by effective material parameters
+366668	Double Negative Metamaterials in Dielectric Waveguide Configurations
+366687	Dispersive leaky-mode propagation in metamaterial nonradiative dielectric waveguides	10.1109/aps.2007.4396064
+366702	Figure-of-Merit Analysis of Resonant Particles for Construction of Practical Metamaterials	10.1049/ic.2007.1412
+366706	Subwavelength Guiding of Electromagnetic Energy in Structures based on Anisotropic SNG metamaterials
+366711	Electromagnetic characteristics of dielectric cylinder covered lossless negative refraction metamaterial
+366712	Anisotropic Metamaterial Made of Paired Coupled Conductors. Particle Resonances, Phenomena and Properties
+366714	Electromagnetic scattering of metallic sphere covered by double-negative metamaterials based on Mie series
+366723	特別論文 Microwave Applications of Metamaterial Structures (MW・OPE・MWP企画セッション 超精密周期構造がもたらす新機能の発現--マイクロ波・フォトニック結晶とメタマテリアルの開発現
+366725	Hertzian dipole excitation of higher order resonant modes in electrically small nested metamaterial shells: source and s
+370391	9th International Congress on Advanced Electromagnetic Materials in Microwaves and Optics Metamaterials 2015	10.1109/map.2014.6931693
+371572	Calculating corner singularities by boundary integral equations	10.1364/josaa.34.000961
+373707	Planar Anisotropic Resonance-Cone Metamaterials	10.1002/0471744751.ch6
+375395	Metamaterials-by-Design: introduction and paradigm	10.1016/b978-0-32-399985-4.00007-6
+375909	Rapid-transfer matrix method for analyzing electromagnetic properties of uniaxial/biaxial bianisotropic media	10.7498/aps.73.20241346
+376854	Tunable Transmissive Metagratings Using Single-Layer Cylindrical Plasma Discharges	10.1109/lawp.2025.3592822
+377607	Artificial bi-anisotropic electromagnetic crystals
+385535	Advanced metamaterials for engineers	10.1080/00107514.2024.2427742
+385595	Everything you always Wanted to know about metamaterials - but were afraid to ask
+385601	Dual-beam fishbone metamaterials: Toward amplitude-independent directional response	10.1016/j.euromechsol.2025.105923
+385649	Gradient index metamaterial with arbitrary loss factors in RHM and LHM media : The case of constant impedance throughout
+386368	Emerging frontiers in metamaterials	10.1016/j.jmat.2024.100961
+386479	Metamaterials: The First Ten Years [From the Guest Editor's Desk]	10.1109/mmm.2011.2181602
+386512	Guest Editorial: Special Cluster on Metamaterials	10.1109/lawp.2012.2183989
+386735	Transformation optofluidics: control of light propagation in a chip	10.1117/12.2541992
+387292	he Foldy-Lax approximation for the full electromagnetic waves and application to the electromagnetic metamaterials
+387324	Introduction to the Special Issue on Metamaterials	10.1109/jstqe.2010.2044000
+387569	INTERACTION OF A SINE WAVE WITH AN ARTIFICIAL NEGATIVE PERMITTIVITY MEDIUM USING NONSTANDARD FDTD	10.2528/pierl19021503
+387805	Electromagnetic metamaterials and metasurfaces: historical overview, characterization, and the effect of length scales	10.1016/b978-0-08-102403-4.00006-2
+387931	Electromagnetic wave propagation in gradient index metamaterials, plasmonic systems and optical fiber networks	10.12681/eadd/38785
+387998	Metamaterials with Gain
+388009	Properties and Applications of Lossy Metamaterials
+388021	Study and Optimization of Fishnet Metamaterial Structures
+388029	How feasible are effective material parameters for metamaterials
+388094	Topological derivative multiscale approach for the design of broadband epsilon-near-zero metamaterials	10.1016/j.jcp.2025.114594
+388098	RETRIEVAL OF EFFECTIVE PARAMETERS OF METAMATERIALS FOR ACCELERATOR AND VACUUM ELECTRON DEVICE APPLICATIONS
+388106	General equation for directed Electromagnetic Pulse Propagation in 1D metamaterial: Projecting Operators Method
+388115	Non-Asymptotic Homogenization of Electromagnetic Metamaterials via Discrete Hodge Operators with Trefftz Calibration
+388125	A length-independent method to retrieve the effective parameters of materials and determine the interactions in metamate
+388207	Control of electromagnetic waves in metamaterials: From microwaves to optics	10.1109/msmw.2013.6621992
+388893	Analogy to Debye model in metamaterials: Resonant frequency shifting due to coupling	10.1016/j.optlastec.2023.110377
+388908	A Microelectromechanical Switch with Metamaterial Contacts, Part I: Concepts and Technology
+388958	Title Wave dynamics by a plane wave on a half-space metamaterial made of plasmonic nanospheres : A discrete Wiener-Hopf 	10.1364/josab.28.002174
+389009	Forward scattering properties of periodic metamaterials	10.1109/eucap.2012.6206204
+389027	Scattering of light from metamaterial gratings with finite length.	10.1364/ao.51.003470
+389661	A Novel Criss-Cross Shape Metamaterial
+389664	Metallodielectric broadband metamaterials	10.1117/2.1201201.004027
+389673	Active non-Foster Metamaterials - State of the Art
+389680	Micro-architectured Metamaterials: Design and Analysis
+389702	On electromagnetic characterization of nanostructured metamaterials
+389712	Dimer and polymer metamaterials with both electric and magnetic coupling
+389767	A New Theorem Concerning Scattering of Electromagnetic Waves in Multilayered Metamaterial Spherical Structures
+389855	Development of Metamaterial Industry in China: Analysis and Suggestions	10.15302/j-sscae-2025.03.025
+390106	Microwave Focusing Within Arbitrary Refractive Index Media Using Left-Handed Metamaterial Lenses	10.2528/pierm15072807
+390220	Optical components based on multi-refractive-index metamaterials	10.1088/1361-6463/ab4843
+390437	3-D Metamaterial Based Terahertz Planoconcave Lenses for Linearly and Circularly Polarized Waves	10.2528/pierb22101305
+390509	Progression of Metamaterials: Brief Classification
+390510	Metamaterials: Classifications and Characteristics	10.1016/b978-0-12-815732-9.00088-7
+390511	Calculation of Imaging Properties of Metamaterials
+390518	Novel Packaging Design by Appling Metamaterial Structures
+390579	Multi-region matrix interpolation for dynamic analysis of geometrically perturbed metamaterials	10.1016/j.ymssp.2026.114233
+390595	Identifying the Experimental and Theoretical Effective Characteristics of Nonaligned Anisotropic Metamaterials
+390770	An New Leapforg-ADI-FDTD Method for Lorentzian Media	10.1109/isape62431.2024.10840402
+402196	An FDTD method for multiterm modified Lorentz media and comparisons with existing schemes	10.1002/mop.33908
+403586	A novel frequency-dependent lattice Boltzmann model with a single force term for electromagnetic wave propagation in dis	10.1038/s41598-023-38175-w
+408375	Thermal Tuning of a Microwave Water-Based Metasurface
+409385	Wide band flexible terahertz metasurface wave plate	10.23919/acess.2018.8669360
+409447	Coupled Line Waves in Parallel-Plate Waveguides Formed by Metasurface Junctions	10.1109/ap-s/usnc-ursi47032.2022.9886678
+409928	Tunable terahertz all-dielectric linear-to-circular polarization conversion metasurface	10.37190/oa220406
+410474	Dynamically control in a stretchable terahertz metasurface fabricated via 3d aerosol jet printing	10.1088/1361-6463/ae23db
+410927	A high-efficiency wideband tunable polarization conversion metasurface assisted by the localized surface plasmon resonan	10.7498/aps.71.20220288
+410973	Wideband Water-Based Switchable Metasurface Absorber/Reflector	10.1016/j.optcom.2024.130983
+411359	Multimodal Effective Permittivity Model for Metasurfaces Embedded in Layered Media
+412379	Impact of Courant number on the results of numerical simulating of signal propagation in non-dispersive homogeneous medi	10.19110/1994-5655-2024-5-73-83
+412972	Corrigendum to “On the Huygens principle for bianisotropic mediums with symmetric permittivity and permeability dyadics”	10.1016/j.physleta.2017.01.033
+413656	Métamatériaux pour les ondes à la surface de l'eau	10.70675/ca3c5be0z4e9cz4753zb479zefbba3d57909
+413745	Rapid-Transfer Matrix Method for Analysis of Electromagnetic Properties of Uniaxial/Biaxial Biaxially Anisotropic Media	10.7498/aps.73.20241346
+417055	Multilayer metamaterial isolator
+417062	Transformation Design and Metamaterials
+417066	EM Design and Applications of Metamaterials
+417074	FDTD Analysis of Lattice Structure Metamaterials
+417088	Generalized field transformations using metamaterials
+417092	Modal interactions in lossy dielectric metamaterial slabs
+417100	Metamaterials, Part 1: Electrical and Magnetic Metamaterials
+417115	Performance Analysis of Metamaterials With Two-dimensional Isotropy
+417116	Metamaterial effective material parameters: Are two tensors enough?
+417129	Wave Propagation in Plane-Parallel Metamaterial and Constitutive Relations	10.1142/9789812702869_0015
+417131	A vision of metamaterials in Europe: the Network of Excellence METAMORPHOSE
+417155	Scattering Analysis of Graded Porous Metamaterials using Effective Permittivity Functions
+417170	ASSESSING THE PHYSICAL LIMITATIONS OF SYNTHESIZED METAMATERIALS THROUGH RIGOROUS NUMERICAL MODELING
+417179	A review of size and geometrical factors influencing resonant frequencies in metamaterials Invited papers
+417195	Application of the Finite-Difference Frequency-Domain Method to the Extraction of the Effective Parameters of Metamateri
+417445	On the determination of the effective permittivity of metamaterials: a spectral FDTD approach	10.1109/aps.2005.1552007
+419244	Field mathematics for electromagnetics, photonics, and materials science	10.1117/3.581869
+426200	Modeling of MetaMaterials	10.1109/mmet.2004.1396970
+426206	Metamaterial bends microwaves into beam	10.1038/news021118-13
+426546	A design of dual-band 90° polarization rotator using twisted electric-field-coupled resonators	10.1109/mape.2013.6689828
+428245	14th International Conference on Mathematical Methods in Electromagnetic Theory, MMET*12	10.1109/map.2012.6348131
+429346	Freeform grayscale electromagnetic metamaterials	10.1364/flatoptics.2021.jw4d.1
+430787	The concept of multi-scale metamaterials
+430833	Continuum Description of Extended Mass-in-Mass Metamaterial Models	10.1007/978-3-031-26186-2_35
+430877	3-Bit Compact Wide-angle Coding Metasurface for Manipulating Terahertz Beam Steering	10.1080/03772063.2025.2550575
+430986	Modelos teóricos y aplicaciones tecnológicas de materiales convencionales y metamateriales sometidos a campos electromag
+432621	Functional Metamaterials and Metadevices by Xingcun Colin Tong	10.1557/mrs.2019.34
+433692	Interface problems with metamaterials : modelling, analysis and simulations
+433792	Electrodynamics of bianisotropic composites
+433806	A comment on “Rayleigh formula for bianisotropic mixtures”	10.1002/(sici)1098-2760(19960805)12:5<307::aid-mop17>3.0.co;2-5
+433813	Homogenization of the susceptibility kernel for bianisotropic media
+433831	FIRST-ORDER SPATIAL DISPERSION AND MAXWELL GARNETT MODELING OF BIANISOTROPIC MEDIA
+433836	Comments on “Onsager-Casimir Principle and Reciprocity Relations for Bianisotropic Media”	10.1002/mop.10071
+433839	Plane wave propagation and polarization properties in transversely bianisotropic uniaxial medium
+434259	Periodically modulated ferromagnetic waveguide claddings with perpendicular magnetic anisotropy for enhanced mode conver
+434313	Temporal Mode Conversion in a Waveguide by Fast Motion of its Plates	10.1364/cleo_fs.2024.ftu4r.1
+435468	Conical propagation of electromagnetic waves through an array of cylindrical inclusions	10.1016/s0921-4526(03)00488-5
+435483	Introduction to the Special Issue	10.1109/tthz.2013.2285790
+437191	Analytical modeling of non-symmetric and non-uniform compound gratings	10.1109/eumc.2016.7824287
+446354	Focus: Left-Handed Materials Debate Heats Up
+447074	Design of Metamaterials
+448676	Metamaterials 2023 Cover Page	10.1109/metamaterials58257.2023.10289372
+448688	Metamaterial effective parameters
+448692	Studies of metamaterial structures
+448701	Multiscale analysis of metamaterials
+448702	Design and Analysis of Metamaterials
+448711	Exploiting duality using metamaterials
+448729	Preface of the “Metamaterials”	10.1063/1.5012312
+448742	Metamaterial with high negative permeability
+448764	Multilayer metamaterials and their applications
+448771	The road ahead for electromagnetic metamaterials
+448777	Signal Conversion in Radio Optics of Metamaterials
+448791	Playing with building blocks for metamaterial design
+448807	Artificial reflecting structures based on metamaterials
+448817	Space-time metamaterials for next-generation applications	10.1117/12.3105864
+448818	Extension of theMultipole Approach to RandomMetamaterials
+448830	Effective properties of metamaterials using inverse methods
+448848	Homogenizing metamaterials by the plane wave expansion method
+448888	Frequency-Dependent Homogenization: Application to Metamaterials
+448890	University of Birmingham Broadband near-zero index metamaterials
+448900	METAMATERIAL-BASED ACCELERATING , BENDING AND FOCUSING STRUCTURES
+448918	Investigations into homogenization of electromagnetic metamaterials
+448921	3 D isotropic metamaterial design using smart transformation optics
+448922	Numerical Calculation of Spatially Variant Anisotropic Metamaterial
+448924	Asymptotics for metamaterial cavities and their effect on scattering
+448928	Numerical calculation of spatially variant anisotropic metamaterials
+448959	Electromagnetic metamaterials: homogenization and effective properties	10.1142/9789813228696_0001
+448960	Towards broadband ultra-low permeability in non-resonant metamaterials
+448991	Bloch-Wave-Based Effective Media for Complex One-Dimensional Metamaterials
+448998	Theoretical Modeling and Electromagnetic Response of Complex Metamaterials
+449008	Modelling of metamaterials: numerical methods and homogenization techniques
+449012	Analysis of surface waves in metamaterials based on dipole radiation sources
+449023	New Fabrication Method of Metamaterial Resonator by Self-Organization Method	10.3850/978-981-09-4609-8_100
+449049	i fi cation of asymmetric transmission in continuous omega-shaped metamaterials
+449082	Metamaterials as artificial electromagnetic boundaries in experi- mental geometries
+449089	Omnidir ectional Radiation by Arbitrary Sources Embedded in Zero Index Metamaterials
+449096	Metamaterial Mediated Energy Exchange between Wave and Beam in the High-Power regime
+449119	Anisotropic metamaterials for microwave antennas and infrared nanostructured thin films
+449123	Invited Oral) Effect of the surface region in the extraction of metamaterial parameters
+449136	Pattern-less Electromagnetic Wave Manipulation by Active Control of Tunable Metamaterials
+449153	Comprehensive circuit-theoretical method for analyzing hybridization modes in metamaterials
+449207	Determiner of the Effective Medium Parameters of the Metamaterial in One-Dimensional AB Structure
+449229	From Active Metamaterials to Transformation Electromagnetics: AMULET from the academic's perspective
+449312	[JSAP-OSA Joint Symposia 2016 Invited Talk] Fabrication of Planar Metamaterials for Transmission and Absorption Control
+449396	First light-bending calculator designed with metamaterials	10.1016/s0262-4079(14)60122-6
+449584	Numerical Method to Study Three-Dimensional Metamaterial Composites	10.1109/metamaterials.2019.8900943
+449609	Efficient integral equation analysis of scattering by a metamaterial grating assisted slab	10.1109/metamaterials.2016.7746403
+450249	A terahertz-wave subwavelength polarization rotator based on metamaterials	10.1117/12.929406
+451050	Nonmagnetic metamaterial landscapes for guided electromagnetic waves	10.1117/12.2238502
+451158	Types of Metamaterials	10.1016/b978-0-12-813896-0.00001-8
+451161	High-permeability metamaterial
+451165	Tunable and Memory Metamaterials
+451167	Preparing method of metamaterials
+451173	Highly Non-Linear RF Metamaterials
+451180	Metamaterial Electromagnetic Effects
+451213	Bianisotropy Compensation in Metamaterials
+451232	A metamaterial structure with high tunability
+451234	Metamaterials: What They Are and How They Work
+451288	Developing an Algorithm for Visualizing Metamaterials
+451301	Anomalous linear phenomena of anisotropic metamaterial	10.3788/hplpb20102208.1795
+451325	A unified FDTD approach in electromagnetics metamaterials	10.1201/b20012-20
+451386	Two-dimensional gradient-index metamaterial with sawtooth profile
+451389	Optical Slow-Wave Metamaterials and Their Tunability/Applications
+451411	Electromagnetism in multicoaxial negative-index metamaterial cables
+451419	The first observation of the superscattering effect of metamaterials
+451432	Exact numerical modelling for finite samples of discrete metamaterials
+451455	Plasmonic metasurfaces and dynamic beam-steering at terahertz frequencies
+451458	METAMATERIAL IS BEST SUITED FOR FINDING BENEFICIAL RESULT FOR OUR PURPOSE
+451479	THz gradient index lens using metamaterial based on hexagonal mesh structure
+451486	Visualization of three-dimensional bi-isotropic metamaterial parameter space
+451515	Design and fabrication of metamaterial occurring Brewster phenomenon in TE wave
+451532	Analysis of correlation characteristics of randomized lattice metamaterial model	10.1117/12.3089654
+451551	Ultra-narrow bandwidth filters based on highly dispersive metamaterial basic cells
+451611	THz (Terahertz) planar lens antenna matched with near-zero refractive index metamaterial
+451668	Simulation of hyperdimensional waveguide models demonstrates new approach in metamaterial design	10.1557/mrs.2011.181
+451692	(Invited Oral) Meta-Wire, meta-surface, and meta-volume: dimensional considerations of metamaterials
+451770	Tricking Light: Newly invented metamaterials can modify waves, creating optical illusions and useful technologies.	10.1038/scientificamerican1122-42
+451807	Exploring metamaterial horizons: New concepts and geometrical tools for the description of advanced electromagnetic phen
+451814	On the use of plate-type metamaterials to experimentally highlight a non-delayed propagation in Density Near Zero metama
+451841	Some analytical techniques for partial differential equations on periodic structures and their applications to the study
+451900	Correction to “Spectrally-Accurate Analysis of EM Scattering by Material and Metamaterial, Isotropic or Anisotropic, Rad	10.1109/tap.2022.3225141
+452227	Handbook of Nano-Metamaterials	10.1007/978-981-13-0261-9
+452274	Metamaterials, transformation optics and its applications	10.1109/ieecon.2014.6925963
+452631	Wideband Asymmetric Transmission and Energy Selection Metamaterial for Linearly Polarized Wave	10.1109/piers-fall48861.2019.9021329
+452675	Dual Layer Spiral Planar Shaped Metamaterial Structure for Circular Polarization	10.1109/piers-spring66516.2025.11276820
+452779	Research progress of terahertz programmable metamaterials and applications in single-pixel imaging	10.12265/j.cjors.2021166
+452886	Aperture Eigenoscillations of a Plane Junction of a Circular Waveguide with a Set of Rectangular Waveguides	10.1109/ukrmw58013.2022.10037032
+452968	Terahertz Metasurfaces Research Progress and Applications	10.5220/0013828800004708
+453590	Blast Mitigation Through the Operation of Steering the Incoming Wave by the Use of Active Metamaterial Structure	10.1007/978-981-10-7170-6_20
+453613	Metamaterials（超材料）与天然材料的融合
+453623	Physics in metamaterials	10.1541/ieejjournal.137.346
+453628	An introduction to Metamaterials
+453642	The future of metamaterials research
+453651	Wave attenuation in metamaterial beams
+453663	Metamaterial to Boost Net Speed, Cut Power	10.12968/s0047-9624(23)60293-7
+453665	NOVEL METAMATERIAL SURFACES FROM PERFECTLY
+453669	Design of Metamaterials for Mass Diffusion
+453678	Metamaterial properties and sources of noise
+453698	The Novel Study of Metamaterial and Its Aspects
+453705	Study of Metamaterials on Physics and Engineering
+453723	On the validity of metamaterials as effective media
+453725	Analysis of broadband near zero index metamaterials
+453727	Computational Methods for Analysis of Metamaterials
+453733	Wave Propagation in Biaxial Anisotropic Metamaterials
+453737	Electromagnetic metamaterials have divergent functions
+453754	Research and their applications of active metamaterials
+453764	Broadband Transparency of Graded Anisotropic Metamaterial
+453785	Modelization and spectral characterization of Metamaterials
+453800	The Extraordinary Features and Capabilities of Metamaterials
+453881	EXPERIMENTS WITH METAMATERIAL-BASED METALLIC ACCELERATING STRUCTURES
+453882	Electrically tunable metamaterials operating under normal incidences
+453927	Treating the scattering problem at an interface between two metamaterials
+453996	Quarter-Wavelength Resonator Metamaterial Modeling via Wave Finite Element Method	10.26678/abcm.cobem2021.cob2021-2330
+454007	RADIATION CONDITION FOR A NON SMOOTH INTERFACE BETWEEN DIELECTRIC AND METAMATERIAL
+454029	Editorial: DSNP Dissertation Award 2025 - Pushing the limits of active metamaterials	10.1103/physreve.113.030001
+454041	THE COMPUTATION DYNAMICS OF ELECTROMAGNETIC RADIATION IN 3 D DISPERSIVE METAMATERIALS
+454060	Limiting Amplitude Principle for Maxwell's Equations at the Interface of a Metamaterial
+454076	Four different sign combinations of density and modulus exhibited by a single metamaterial
+454093	Forming the Electromagnetic Distortion in Metamaterial and its Application to Imaging Method
+454117	Mathematical Modeling for scalar sscalar interface problems between dielectric and metamaterial
+454151	DETERMINATION OF EFFECTIVE PARAMETERS OF METAMATERIALS WITH SPHERICAL INCLUSION AT GHz FREQUENCIES
+454163	Modeling and characterization challenges of multiple dynamics materials (also known as metamaterials)
+454292	Matrix methods for calculating multilayer planar metamaterials characteristics in the presence of chirality and spatial 	10.18469/ikt.2017.15.3.02
+454295	Extraordinary transmission and geometrically-induced modes for metamaterials: from underlying physics to technological a
+454315	PROFESSOR PAO'S INFLUENCE ON RESEARCH IN COUPLED FIELD PROBLEMS, CHIRALITY AND ACOUSTIC AND ELECTROMAGNETIC METAMATERIAL	10.1142/9789814340724_0012
+454328	A multiscale semi-analytical approach towards plane wave analysis of local resonance metamaterials, by Ashwin Sridhar (E
+454347	Design of metamaterials: Preface	10.1016/j.mechrescom.2022.104036
+454491	All-angle left-handed metamaterial and active flat lensing in the ultraviolet	10.1364/cleo_qels.2013.qtu1a.3
+454722	Distribution of Intrinsic Hybrid Modes in a Waveguide Structure Based on a Gradient Bianisotropic Metamaterial	10.1109/fareastcon.2018.8602805
+454803	Discontinuous Galerkin Methods for Metamaterials	10.1007/978-3-642-33789-5_4
+455253	Utilizing Metamaterial Characteristic to Enhance the Tunability of Liquid Crystal	10.1109/imws-amp53428.2021.9643912
+455703	Design of nanophotonic elements with transformation optics	10.1117/12.2009025
+456151	Tunable Metamaterials	10.1126/science.325_1473f
+456162	Bringing Gain in Metamaterials
+456169	Metamaterials Analysis and Design
+456184	Simulation of multilayer metamaterials
+456203	Three-dimensional stereo filter metamaterial
+456224	Tuning interaction between metamaterial elements
+456239	Fabrication of metamaterial by lamination technique
+456246	Frequency splitting of a multi-layered metamaterial
+456251	Chiral Metamaterials for a Robust Waveguiding Scheme
+456261	A resonant particle for a volumetric DNG metamaterial
+456263	Determining the Effective Parameters of Metamaterials
+456278	Developments in Metamaterials and Transformation Optics
+456295	Propagación de ondas electromagnéticas en metamateriales
+456302	Subwavelength metamaterial for communications and sensing
+456426	RECENT ADVANCES ON MULTISCALE ENGINEERED METAMATERIALS AND STRUCTURES	10.1016/j.mechrescom.2023.104159
+456468	Single interface between a bulk metamaterial and a homogeneous half space
+456511	INTERFACE PROBLEMS BETWEEN DIELECTRICS AND METAMATERIALS IN ELECTROMAGNETISM
+456513	Coupling coefficients of a thin-film waveguide grating based on metamaterial
+456549	Design and Numerical Simulation of a Near-zero Refractive-index Metamaterial Unit
+456605	Electromagnetic Field Application of electron - light - wave analogy into metamaterials
+456622	12 40 v 1 [ qu an tph ] 4 A pr 2 01 3 Transformation optics for cavity array metamaterials
+456630	Hybrid electromagnetic resonances coupling in all- dielectric double-negative metamaterials
+456680	Analytical treatment of the scattering problem at the interface between two periodic metamaterials
+456703	Transmission characteristics of zero-index metamaterials embedded with elliptic dielectric cylinders
+456708	On enhancing the field in the vicinity of a metamaterial wedge with use of an auxiliary dielectric tip
+456778	Analytical and approximate treatment of the scattering problem at the interface between two periodic metamaterials
+456781	Development and Experiment of Metamaterial Loaded Compact 324 MHz/3 MW Klystron Power System for CSNS Proton Linac	10.1016/j.nima.2026.171313
+456886	An Invitation to Metamaterials: Theory and Applications	10.1007/978-3-031-82942-0
+457263	Improved Huygens’ Principle for Metamaterial	10.3390/cryst13121619
+457270	An Introduction to Yasuura’s Method of Modal Expansion for Solving the Problem of Diffraction by a Periodic Structure Si	10.1115/1.861677_ch24
+457287	A study of Poisson-type Equations with Sign Changing Parameters in Fully Asymmetric Configurations	10.54254/2753-8818/2025.20339
+457298	Dual-band asymmetric transmission and cross-polarization conversion of linearly polarized wave using multi-layered metam	10.1109/imws-amp.2016.7588357
+457557	Spacetime Discontinuous Galerkin FEM: Spectral Response	10.1088/1742-6596/548/1/012065
+458644	Quo vadis, metamaterials?
+458646	The future of metamaterials
+458667	Hard sell for metamaterials in the UK	10.1557/mrs.2019.216
+458696	Nearly Isotropic Inhomogeneous Metamaterials	10.1201/b21590-9
+458727	All spectrum identities for periodic metamaterials
+458747	Realization of D'B' boundary in terms of metamaterial
+458748	Equivalence of Reciprocities in Complex Metamaterials
+458749	Simulation of Metamaterials Negative Refractive Index	10.12816/0053513
+458768	Homogenization of metamaterials with spatial dispersion
+458769	Substrate-free dissipative reconfigurable metamaterials	10.26226/morressier.5f5f8e69aa777f8ba5bd6090
+458781	Assigning Effective Parameters to Amorphous Metamaterials
+458810	NanoDays - Metamaterials, Transformation Optics and Cloaking
+458811	Surface Electromagnetic Waves on Bianisotropic Metamaterials
+458818	Nonuniform metamaterial for deflecting electromagnetic waves
+458819	Physical Realization of Anisotropic Fluid-Like Metamaterials
+458853	Fabrication techniques towards large area metamaterial devices ऀð
+458860	ENERGY FLOW ANALYSIS APPLIED TO DYNAMIC BEHAVIOR OF METAMATERIALS	10.26678/abcm.conem2018.con18-1403
+458906	Triangular Metamaterials with Distinct Electric and Magnetic Responses
+458911	Experimental studies of the electromagnetic properties of metamaterials
+458978	Emission of electromagnetic radiation in transformation-optical metamaterials
+459009	UAPO solution for the field diffracted by a metamaterial layer with PEC backing
+459024	Actively tunable Fanoresonances based on colossal magnetoresistance metamaterials
+459054	Magnetically controllable wave molding with magnetic metamaterials and metasurfaces
+459056	The Features of Waveguides from Hyperbolic Metamaterials and Topological Insulators
+459094	Electromagnetic wave propagation in alternating material-metamaterial layered structures
+459300	A general polarization ray-tracing algorithm for arbitrarily-oriented lossy bianisotropic metamaterials with meta-bounda	10.1364/oe.601236
+459333	FDTD Modelling of Lorentzian DNG metamaterials using Approximate-Decoupling Method Based on the Unconditionally-Stable C
+459355	Optical properties on demand (1): Reconfigurable metamaterials and metadevices	10.1109/iceaa.2014.6903836
+460426	Acoustic bianisotropy in effective fluids of finite domain	10.1121/1.5068073
+460670	An Accurate and Efficient Method of Lines Formulation for Electromagnetic Wave Propagation in Time-Varying Media	10.1109/mi-sta68962.2026.11511292
+461100	A mathematical metamaterial	10.1038/nphys2893
+461101	Novel Ideas in Metamaterials
+461102	Applications of Metamaterials	10.1016/b978-0-12-815732-9.00089-9
+461115	Persistent Tuning of Metamaterials
+461129	From metamaterials to metamaterialogy	10.1016/j.matt.2026.102718
+461154	Nonlocal Transformation-Optics Metamaterials
+461195	Numerical investigation of ε-negative metamaterial
+461196	Analysis and Design of Open Periodic Metamaterials
+461200	Nonreciprocal Metamaterials and Their Applications
+461244	Exploiting Metamaterials: Fundamentals and Applications
+461270	Electromagnetic Properties of Materials and Metamaterials
+461343	Non-uniform metamaterial capable of diverging electromagnetic wave
+461403	Numerical modelling of time-dependent metamaterials with the FDTD method
+461423	Resonant phenomena in a periodic array of slits filled with a metamaterial
+461424	University of Birmingham Metamaterial filter for the near-visible spectrum
+461427	Method and device for obtaining metamaterial refractive index distribution
+461431	Theory, fabrication and applications of metamaterials composed of cylinders
+461435	WITHDRAWN: Multiscale Methods for Engineering Double Negative Metamaterials	10.1016/j.metmat.2013.05.003
+461457	Bianisotropy and spatial dispertion in metamaterials near optical frequencies
+461465	Title Educating students on metamaterials-The story of the EUProMeta Permalink
+461536	Efficient integral equation approach for periodic multilayered metamaterial structures
+461539	Propagation of TE Oscillating Guided Modes in a Taper Slab Waveguide with Metamaterials	10.3788/lop55.041302
+461571	Anomalies of Sub-Diffractive Guided-Wave Propagation along 1 Metamaterial Nanocomponents 2
+461574	A metamaterial transmission/reflection method based on bi-directional coupling compensation
+461593	Generalized homogenization theory and inverse design of periodic electromagnetic metamaterials
+461650	実効屈折率可変メタマテリアルによるテラヘルツビームステアリング Terahertz Beam Steering Utilizing Effective Index-Tunable Metamaterial
+461694	Achieving PMC boundary conditions through metamaterials with extreme values of permittivity and permeability
+461742	Desmostración experimental device for the refusal to the microwave frequency oriented teaching refraction metamaterials.
+461773	Abstract Submitted for the DPP09 Meeting of The American Physical Society Electron Beam Coupling to Electrical Metamater
+461827	Design of metamaterials using transformation physics	10.4172/2321-6212-c8-034
+462231	Arbitrary angle waveguide bends based on zero-index metamaterials	10.1007/s00339-014-8591-0
+462323	Multiscale optimization for electromagenetic metamaterial based on high contrast homogenization method	10.1299/jsmedsd.2021.31.1112
+462581	Finite-Element Analysis of Evanescent Modes in Circular Waveguides With Periodic and Metamaterial Walls	10.1109/tap.2025.3638820
+463014	Light with finite rotation: an attempt for a theoretical description	10.1117/12.2319872
+463628	Free Space Metamaterials
+463638	The rapid pace of metamaterials
+463677	Editorial : the applications of metamaterials
+463727	Metamaterials, Surface Waves, and Their Applications
+463728	Omnidirectional electric field response metamaterial
+463789	Sum rules and physical limitations for passive metamaterials
+463822	Section III: Applications: Effective Properties of Metamaterials	10.1201/9781315365008-10
+463842	Dynamic Dyadic Green Function Formalism for Uniaxial Metamaterials
+464017	Metamaterial activities at microwave and optical frequencies at “Roma Tre” University
+464041	MODELLING OF PERIODIC METAMATERIALS WITH FRE- QUENCY DEPENDENT NEGATIVE MODULUS AND MASS
+464066	Innovation in Materials Science: Electromagnetic Metamaterials Summary	10.2172/1055757
+464104	Behavior analysis of metamaterials with the FDTD method and the Lorentz model for dispersive media
+464134	Metamaterial Lens for Improved Transverse Resolution of mm-wave Diagnostics, applied to ECE at DIII-D
+464250	ANALISIS DISTRIBUSI MEDAN DAN RELASI DISPERSI PADA ANTARMUKA GRADASI METAMATERIAL MENGGUNAKAN ASYMPTOTIC ITERATION METHO
+464276	Metamaterials for surface waves	10.1051/iesc/2010mpcm02005
+464282	Math & technology: Materials' light tricks may soon extend to doing mathematics: Metamaterials could provide fast patter	10.1002/scin.5591850311
+464347	A Metamaterial for Next Generation Particle Accelerators An experiment reveals the potential of custom-engineered metama
+464778	Editorial: Theory and Applications of Electromagnetic Metamaterials	10.3389/fphy.2021.717484
+465144	Design and implementation of photonic metamaterials	10.4995/thesis/10251/16465
+465341	Enhanced transmission through sub-wavelength aperture in specific frequency band by using topology optimized metamateria	10.1364/oe.402137
+509966	The Transfer Matrix Method (TMM): Technical Bottlenecks and Industrial Evolution in 1D Wave Physics
+518392	Reflection efficiency of terahertz metasurface	10.1109/iceaa.2016.7731566
+519139	Active Metasurface Devices for Terahertz Wave Front Modulation	10.1109/cleoe-eqec.2019.8872615
+521105	Magnetically Active Terahertz Beam Steering Based on Phase Gradient Metasurface with Liquid Crystal-Enhanced Cavity Mode	10.2139/ssrn.4178975
+521682	Terahertz quarter wave plate design based on metasurface	10.1109/icmmt45702.2019.8992403
+521774	Investigation of surface waves on anisotropic self-complementary metasurfaces	10.23919/eucap48036.2020.9135656
+522005	Metasurface homogenization based on contravariant tensor averaging in smooth field approximation	10.1364/josab.380169
+522418	Flat Ultrathin Metasurface Parabolic Reflector for THz Applications	10.2172/1493535
+522957	Equivalent Circuit Analysis of Stacked Metasurface Absorber for Broadband Measurement of Field Distributions	10.46620/ursigass.2023.2648.uzkl4327
+523682	Parallel-Plate Waveguide Formed by Time-Varying Impenetrable Metasurfaces	10.1109/apcap62011.2024.10882062
+523724	Systematically designed broadband terahertz metasurfaces	10.1117/12.2589637
+525346	Controlled Brewster Effect in the Scattering of Electromagnetic Waves on Pseudo-Rotating Lattices of Dielectric Resonato	10.20535/radap.2023.94.5-12
+525574	Moiré-Enabled Continuously Tunable Beam Steering in Cascaded All-Dielectric Terahertz Metasurfaces	10.1016/j.physleta.2026.131414
+525657	Polarization- and mode-multiplexed programmable liquid crystal metasurface for terahertz tri-band beam scanning	10.1364/prj.600596
+526481	Low-Voltage-Driven Liquid Crystal Metasurface for Sub-Terahertz Phase Manipulation	10.1109/ucmmt67044.2025.11287624
+527531	Polarization-multiplexed dual-band terahertz beam switching based on magneto-dielectric metasurfaces	10.1088/1361-6463/ad55fe
+529075	Flexible terahertz metasurfaces with ultra-large incident angle tolerance and mechanical adaptability	10.15302/frontphys.2026.085203
+530054	Design and implementation of quad-band microwave devices using the negative refractive index transmission-line technique
+530156	Negative refraction of far-infrared radiation in quartz	10.1364/opn.22.12.000042
+531277	About copying a free-space electromagnetic field by an invisible object	10.1364/josab.421853
+532264	Elimination of polarization degeneracy circularly symmetric bianisotropic: a decoupled case
+532329	Instability of the electromagnetic surface waves supported by the bianisotropic column in dielectric medium
+532405	Reply to the “Comment on ‘Transfer Matrix Method for General Bianisotropic Layers’: Correction of Explicit Formulations”	10.2528/pierc26032301
+533313	Fourier modal method for gratings with chiral, nonreciprocal and bianisotropic materials	10.1103/vk22-qhrk
+534307	Topological Effects in Transformation Optics
+534332	Covariant Transformation Optics of Linear Materials
+534401	A Relativistic Interpretation of Nonlinear Transformation Optics
+534578	Complex Resonances and Bandgaps of Split-Ring Resonator Arrays with Polygonal Sub-Structure	10.2139/ssrn.4281763
+543117	Metamaterials in Review	10.1126/science.305.5685.749a
+543118	Multipole metamaterials	10.1142/9789814355285_0003
+543121	Metamaterials extend range	10.1016/s1369-7021(08)70116-0
+543131	A Brief Review of Metamaterials
+543138	Metamaterials: Mission invisible	10.1038/nchina.2007.66
+543139	Synthesis of Novel Metamaterials
+543150	The Inward Wave in the Metamaterial
+543171	Enhanced substrate using metamaterials
+543177	A Negative-Index Metamaterial Unit Cell
+543188	Science and applications of metamaterials
+543195	Metamaterials as Field-transforming Media
+543203	Experimental studies ofbinary metamaterials
+543211	Bounds on metamaterials: theoretical results
+543214	Multilayer Anisotropic Metamaterial Structure
+543215	Bounds on metamaterials: experimental results
+543216	Telaah teoritis elektromagnetika metamaterial
+543218	Wave Interaction WithTessellated Metamaterials
+543219	Novel Metamaterials and Potential Applications
+543221	Physical bounds on scattering by metamaterials
+543237	A review on metamaterial activities at LEMA-EPFL
+543239	Study of Electromagnetic Metamaterials Modulator
+543253	Footprint Analysis - The Example of Metamaterials
+543254	A New Idea of Designing Metamaterials' Structures
+543265	H-Guides Dispersion and Losses in Metamaterial DNG
+543289	Sandia's Metamaterials Science & Technology Program.
+543300	1702 Analyses of planar metamaterials by periodic FMM	10.1299/jsmecmd.2009.22.454
+543343	Designing metamaterials with negative material parameters	10.1201/9781420068764.ch3
+543353	METAMORPHOSE European Doctoral Programmes on Metamaterials
+543355	Aspects of metamaterial structures : theory and simulation
+543360	Multilayer Anisotropic Metamaterial Structure Applications
+543368	Merging and Crossing Modes in Double Negative Metamaterials
+543379	Transforming Light and Cloaking with Photonic Metamaterials
+543383	Metamaterials / Métamatériaux Metamaterials and invisibility
+543388	Properties of complex electromagnetic media and metamaterials
+543396	Dispersion-Engineered Metamaterial Devices for Impulse-Regime
+543397	Controlling electric fields spatially by graded metamaterials
+543405	S ep 2 00 5 Bounds for the refractive indices of metamaterials
+543407	Propagating and Localized Surface Waves in Metamaterial Stacks
+543433	Metamaterials: A Natural Way to the New Electromagnetic Phenomena
+543441	propagation properties of Asymmetric Metamaterial Slab Wave-guides
+543445	Exact modelling of a finite sample of metamaterial (invited paper)
+543458	Existence of limits for electromagnetic parameters of metamaterials
+543464	Tools for metamaterials applications from GHz to optical frequencies
+543466	A Cross-Indexed Bibliography for Metamaterial Technology (1968-2006)
+543472	Guided Modes in a Metamaterial Slab Formed by Crossed Metallic Wires
+543509	Tightly Coupled Planar Metallic Pairs as Metamaterial Basic Constituents
+543552	Modeling of a Variable Focal Length Flat Lens Using Left Handed Metamaterials
+543580	UAPO-based diffracted field from non-planar junctions of DNG metamaterial slabs
+543604	UPML absorbing boundary condition for truncating the boundary of DNG metamaterials	10.2529/piers061005215319
+543605	Reflection and transmission characteristics of layered bianisotropic metamaterials
+543609	Composite Metal-Semiconductor Metamaterials with Negative Permittivity and No Loss
+543622	Design and Characterization of Quantization Control of Doped Negative Metamaterials
+543624	Thin Metamaterials with PMC Characteristics using Capacitance Grid with Metal Plate
+543632	Parametric models for retrieving effective parameters of planar metamaterial samples
+543655	Quasi-static modelling of metamaterials composed of periodic 3-D conductor arrangements
+543663	Effects of Supporting Dielectric on Characteristics of Converging-wave of Metamaterials
+543678	Characteristic of guided modes in a slab waveguide of uniaxially anisotropic metamaterial
+543751	Lecture 11, Part 2: Glass dielectrics for microelectronics and energy applications - Metamaterials
+543756	Analysis for Negative Refraction Properties in L Loaded and C Loaded Transmission-line Metamaterial
+543786	A theoretical warning for users of frequency-domain numerical simulators in the presence of metamaterials
+543791	Investigation of periodic multilayered metamaterial structures by the modernized translation matrix method	10.1109/isape.2003.1276803
+543798	Quasi-static Waves on Resonant Elements in Non-chiral Periodic Media and Metamaterials: a Historical Survey
+543836	Resonance scattering of electromagnetic wave by the layer of metamaterial with periodic boundaries or with grating
+543843	Analysis on the Interaction Between Gaussian Beam and Double-negative Metamaterials Based on Shift Operator in FDTD
+543875	Lecture 11, Part 1: Glass dielectrics for microelectronics and energy applications - Dielectric properties and metamater
+543939	Symposium Latsis 2005 at EPFL Negative refraction: from microwaves to optics	10.1109/map.2004.1388846
+544311	Emulating metamaterial anisotropy by tapered waveguides	10.1364/cleo.2009.jthc2
+545899	Numerical Methods for Analyzing Periodic Metamaterials.
+546587	FDTD Analysis on the Interaction between Electromagnetic Wave and Double-Negative Metamaterials
+552829	COMPLETE ANALYSIS OF THE ELECTROMAGNETIC SCATTERING IN ARBITRARY DIELECTRIC WAVEGUIDES: APPLICATION TO MICROWAVE AND PHO
+562513	Experimental Observation of Cavity Formation in Composite Metamaterials References and Links
+562804	Numerical Dispersion and Stability of an Extended FDTD Method Applied to Negative Refractive Index Media Modeling
+562821	Planar meta-material having negative permittivity, negative permeability, and negative refractive index, planar meta-mat
+562908	On a special bianisotropic medium
+562917	Shock structure in bianisotropic media
+562974	Nonreciprocity and Spatial Dispersion in Bianisotropic Media
+562993	The dispersion and Fresnel coefficients for a bianisotropic medium	10.1201/9781420068764.axb
+562994	B The dispersion and Fresnel coeﬃcients for a bianisotropic medium	10.1201/9781420068764-18
+563056	Reciprocity principle in bianisotropic composite media ( Microscopic approach )
+563123	Electromagnetic surface waves on a boundary of bianisotropic magnetoactive omega composites	10.1109/sibcon.1999.771695
+563172	Methods of lines for planar integrated structures with chiral layers, Proceedings of BIANISOTROPICS'98
+563417	Investigation of periodic and quasi-periodic layered artificial structure (bianisotropic-isotropic layers)	10.1109/mmet.2004.1397069
+566404	Schon wieder Metamaterialien	10.1002/piuz.201690025
+566490	Mathematical manipulation with metamaterials
+566511	Bi-anisotropic homogenization of metamaterials	10.13140/rg.2.2.18665.44642
+566522	Broadband low-loss metamaterial-enabled devices
+566989	Proprietà modali e caratteristiche radiative di substrati metamateriali
+567071	3D modeling of metamaterials and effective analysis
+567124	Note on the derivation of the Huygens principle for the bianisotropic medium
+567150	The metamaterial emerging technology : the Network of Excellence METAMORPHOSE
+567154	Mimicking the Cosmological Redshift with Time Dependent Transformation Optics
+567280	A Novel Two-Dimensional Negative Index Metamaterial Suitable for Planar Processing
+567318	Homogenization of metamaterials through the singular analysis of scattering spectra
+567325	Efficient Band Structure Computation for Irregular Thin-walled Split-Ring Resonator	10.2139/ssrn.5863326
+567421	Scattering Suppression by a Near-Zero-Index Metamaterial of Periodic Dielectric Spheres
+567621	Metamaterial-based Dielectric Elastomers for Enhanced Energy Harvesting
+567711	Plate-based metamaterial to achieve zero-density and super-coupling effect
+567714	I-CAMP 2010 Australia Tuesday June 22 Yuri Kivshar Nonlinear and tunable metamaterials Lecture II	10.4016/18817.01
+567963	Study on Lubrication Film Thickness Measurement Method Applying Metal-Insulator-Metal Metamaterial Structure
+568372	Double-wire fully-metallic metamaterial for broadband three-dimensional meta-lenses based on multimodal Bloch analysis
+569402	Reflective metasurfaces for broadband terahertz linear-to-circular polarization conversion and circular dichroism spectr
+570720	ESM_File_Fig6 from A tunable electromagnetic metagrating	10.6084/m9.figshare.21670736
+570721	ESM_File_Fig7 from A tunable electromagnetic metagrating	10.6084/m9.figshare.21670730
+570723	Readme_updated from A tunable electromagnetic metagrating	10.6084/m9.figshare.21670727
+571086	Wiring Up Displacement Currents	10.1103/physics.5.52
+571182	Miniaturised double periodic arrays exhibiting strong bianisotropy
+571192	WITHDRAWN: Layer homogenization of a 2D periodic array of scatterers	10.1016/j.metmat.2013.05.001
+571248	Coordinate Transformation Concept: Transformation of Electromagnetic Sources	10.1016/b978-1-78548-197-0.50002-0
+571954	Electromagnetic Field Distributions in Complex Dielectric Structures	10.1007/978-94-009-1665-4_14
+573418	A perspective on meta-boundaries	10.48550/arxiv.2211.00903
+573633	Manipulating light by rotating optical axes
+573951	Guided wave properties in Lorentz type resonant layer structures
+574072	Two-dimentional electromagnetic crystals formed by complex-shaped and loaded wires
+575223	A novel method for the analysis of dispersion in cascaded periodic surfaces	10.1109/aps.2011.5996583
+576190	Microstrip circuit analog to illustrate extraordinary transmission through compound diffraction gratings	10.23919/eumc.2009.5296070
+576380	Analytical modeling of compound metallic reflection gratings	10.1109/aps.2011.5996648
+582818	On the spectral theory and limiting amplitude principle for Maxwells equations at the interface of a metamaterial
+585367	Limitations on the effective parameters of resonant and low loss negative refractive index metamaterials
+608548	A Magnetic Field Tunable Lens of Left-Handed Material
+608815	The mechanism of negative permeability derived from law of electromagnetic induction

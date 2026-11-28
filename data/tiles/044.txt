@@ -1,0 +1,954 @@
+2597	Terahertz wireless communications based on photonics technologies.	10.1364/oe.21.023736
+4174	TeraHertz Photonics for Wireless Communications	10.1109/jlt.2014.2355137
+4904	Terahertz Communications: Challenges in the Next Decade	10.1109/tthz.2021.3128677
+5460	Fourier-space Diffractive Deep Neural Network.	10.1103/physrevlett.123.023901
+5775	A Prospective Look: Key Enabling Technologies, Applications and Open Research Topics in 6G Networks	10.1109/access.2020.3019590
+8373	Novel Ring Resonator-Based Integrated Photonic Beamformer for Broadband Phased Array Receive Antennas-Part I: Design and	10.1109/jlt.2009.2029705
+9093	Photonic beamformer for phased array antennas using a fiber grating prism	10.1109/68.553105
+10141	Novel Ring Resonator-Based Integrated Photonic Beamformer for Broadband Phased Array Receive Antennas-Part II: Experimen	10.1109/jlt.2009.2032137
+12681	0.4 THz Photonic-Wireless Link With 106 Gb/s Single Channel Bitrate	10.1109/jlt.2017.2776320
+13819	In situ optical backpropagation training of diffractive optical neural networks	10.1364/prj.389553
+15291	160 Gbit/s photonics wireless transmission in the 300-500 GHz band	10.1063/1.4960136
+17386	Integrated photonic metasystem for image classifications at telecommunication wavelength	10.1038/s41467-022-29856-7
+18673	Photonic wideband array antennas	10.1109/8.410214
+19767	Wireless THz link with optoelectronic transmitter and receiver	10.1364/optica.6.001063
+20401	Optical machine learning with incoherent light and a single-pixel detector	10.1364/ol.44.005186
+21205	ACDC: A Structured Efficient Linear Layer	10.48550/arxiv.1511.05946
+22518	G/T and noise figure of active array antennas	10.1109/8.214619
+23049	Silicon integrated microwave photonic beamformer	10.1364/optica.391521
+26460	THz and Photonic Seamless Communications	10.1109/jlt.2019.2897042
+27276	100 Gb/s Multicarrier THz Wireless Transmission System With High Frequency Stability Based on A Gain-Switched Laser Comb	10.1109/jphot.2015.2438437
+30024	Photonic terahertz-wave generation using antenna-integrated uni-travelling-carrier photodiode	10.1049/el:20031195
+31955	Intelligent optoelectronic processor for orbital angular momentum spectrum measurement	10.1186/s43074-022-00079-9
+32458	2 × 300 Gbit/s Line Rate PS-64QAM-OFDM THz Photonic-Wireless Transmission	10.1109/jlt.2020.2995702
+32985	26.8-m THz wireless transmission of probabilistic shaping 16-QAM-OFDM signals	10.1063/5.0003998
+34099	Millimeter-Wave and Terahertz-Wave Applications Enabled by Photonics	10.1109/jqe.2015.2506992
+34580	All-optical image transportation through a multimode fibre using a miniaturized diffractive neural network on the distal	10.1038/s41566-025-01621-4
+35807	Massively parallel universal linear transformations using a wavelength-multiplexed diffractive optical network	10.1117/1.ap.5.1.016003
+36791	Live Streaming of Uncompressed HD and 4K Videos Using Terahertz Wireless Links	10.1109/access.2018.2873986
+39305	260 Gbit/s photonic-wireless link in the THz band	10.1109/ipcon.2016.7830951
+39331	120 Gb/s Wireless Terahertz-Wave Signal Delivery by 375 GHz-500 GHz Multi-Carrier in a 2 × 2 MIMO System	10.1109/jlt.2018.2862356
+39357	Optical multi-task learning using multi-wavelength diffractive deep neural networks	10.1515/nanoph-2022-0615
+40904	Tbit/s Multi-Dimensional Multiplexing THz-Over-Fiber for 6G Wireless Communication	10.1109/jlt.2021.3093628
+41594	Photonic generation for multichannel THz wireless communication.	10.1364/oe.22.023465
+47690	Live Streaming of the Uncompressed HD and 4K Videos Using Terahertz Wireless Links	10.1109/access.2018.2873986
+47892	Integrated 6-bit photonic true-time-delay unit for lightweight 3-6 GHz radar beamformer	10.1109/mwsym.1992.188075
+47996	Numerical method for designing approximate cloaks with arbitrary shapes	10.1103/physreve.78.036608
+51785	Photonic True-Time Delay Beamforming Using a Switch-Controlled Wavelength-Dependent Recirculating Loop	10.1109/jlt.2016.2583918
+53148	Real-time demonstration of 103.125-Gbps fiber-THz-fiber 2 × 2 MIMO transparent transmission at 360-430 GHz based on phot	10.1364/ol.448064
+54261	132-Gb/s Photonics-Aided Single-Carrier Wireless Terahertz-Wave Signal Transmission at 450GHz Enabled by 64QAM Modulatio	10.1364/ofc.2019.m4f.4
+54314	Broadband photon-assisted terahertz communication and sensing	10.1109/jlt.2023.3252821
+55395	Photonic Beamsteering of a Millimeter-Wave Array With 10-Gb/s Data Transmission	10.1109/lpt.2014.2326332
+56835	Terahertz band: Lighting up next-generation wireless communications	10.23919/jcc.2021.05.010
+56836	Photonics-Aided Terahertz-Wave Wireless Communication	10.1109/jlt.2022.3161878
+58131	THz photonic wireless links with 16-QAM modulation in the 375-450 GHz band.	10.1364/oe.24.023777
+60882	Photonic Beamformer Receiver With Multiple Beam Capabilities	10.1109/lpt.2010.2083646
+61554	Probabilistically Shaped 16QAM Signal Transmission in a Photonics-aided Wireless Terahertz-Wave System	10.1364/ofc.2018.m4j.7
+62227	Cascadable all-optical NAND gates using diffractive networks	10.1038/s41598-022-11331-4
+62371	Integrated High-Resolution Radar and Long-Distance Communication Based-on Photonic in Terahertz Band	10.1109/jlt.2022.3143849
+64048	Analysis of non-iterative phase retrieval based on machine learning	10.1007/s10043-019-00574-8
+64063	Long-range High-Speed THz-Wireless Transmission in the 300 GHz Band	10.1109/iwmts49292.2020.9166263
+64452	Photonic True-Time Delay Beamforming Based on Superstructured Fiber Bragg Gratings With Linearly Increasing Equivalent C	10.1109/jlt.2008.929421
+66158	Automatic Monitor-Based Tuning of an RF Silicon Photonic 1X4 Asymmetric Binary Tree True-Time-Delay Beamforming Network	10.1109/jlt.2018.2873199
+67415	Design Considerations of Photonic THz Communications for 6G Networks	10.1109/mwc.001.2100002
+69494	A 32-element 8-bit photonic true-time-delay system based on a 288 x 288 3-D MEMS optical switch	10.1109/lpt.2003.811348
+69542	Submicrosecond Scan-Angle Switching Photonic Beamformer With Flat RF Response in the C and X Bands	10.1109/jlt.2008.927150
+70465	Nonlinear encoding in diffractive information processing using linear optical materials	10.1038/s41377-024-01529-8
+70949	True Time Delay Optical Beamforming Network Based on Hybrid Inp-Silicon Nitride Integration	10.1109/jlt.2021.3089881
+71458	Fiber-THz-Fiber Link for THz Signal Transmission	10.1109/jphot.2018.2809433
+72554	Photonic Terahertz Wireless Communication: Towards the Goal of High-Speed Kilometer-Level Transmission	10.1109/jlt.2023.3329351
+75372	Wireless sub-THz communication system with high data rate enabled by RF photonics and active MMIC technology	10.1109/ipcon.2014.6995424
+76809	Building 5G Millimeter-Wave Wireless Infrastructure: Wide-Scan Focal-Plane Arrays With Broadband Optical Beamforming	10.1109/map.2019.2895662
+77297	Photonic 60-GHz maximum directivity beam former for smart antennas in mobile broad-band communications	10.1109/lpt.2002.1022007
+78662	Photonics-Based Millimeter-Wave Band Remote Beamforming of Array-Antenna Integrated With Photodiode Using Variable Optic	10.1109/jlt.2018.2821185
+78881	Photonics, fiber and THz wireless communication	10.1364/opn.28.3.000024
+78971	Highly Tunable Heterodyne Sub-THz Wireless Link Entirely Based on Optoelectronics	10.1109/tthz.2021.3064188
+79514	Photonic Crystal Fiber Beamformer for Multiple $X$ -Band Phased-Array Antenna Transmissions	10.1109/lpt.2008.916907
+81017	System integration and radiation pattern measurements of a phased array antenna employing an integrated photonic beamfor	10.1364/ao.51.000789
+81041	Breakthroughs in Photonics 2013: THz Communications Based on Photonics	10.1109/jphot.2014.2309643
+81674	Phased-array antenna, maximum-compression, reversible photonic beam former with ternary designs and multiple wavelengths	10.1364/ao.36.000983
+82920	Diffractive deep neural networks: Theories, optimization, and applications	10.1063/5.0191977
+83215	6G Indoor Network Enabled by Photonics- and Electronics-Based sub-THz Technology	10.1109/jlt.2021.3113898
+83268	Millimeter- and THz-wave photonics towards 100-Gbit/s wireless transmission	10.1109/photonics.2010.5698921
+83564	Photonic Beamforming for 5G and Beyond: A Review of True Time Delay Devices Enabling Ultra-Wideband Beamforming for mmWa	10.1109/access.2022.3188992
+83606	Coherent Wireless Link at 300 GHz With 160 Gbit/s Enabled by a Photonic Transmitter	10.1109/jlt.2022.3160096
+84038	Practical photonic beamforming	10.1109/mwp.1999.819701
+84450	Neural network based 3D tracking with a graphene transparent focal stack imaging system	10.1038/s41467-021-22696-x
+86069	Photonics-aided 2 × 2 MIMO wireless terahertz-wave signal transmission system with optical polarization multiplexing	10.1364/oe.25.033236
+86242	Ultrabroadband high-resolution silicon RF-photonic beamformer	10.1038/s41467-024-45743-9
+86267	Photonic THz Communications Based on Radio-Over-Fiber Technology for 6G Mobile Network: Design and Opportunity	10.1109/jstqe.2023.3308899
+86268	Single-carrier 220-Gbit/s sub-THz wireless transmission over 214 m using a photonics-based system.	10.1364/ol.527593
+88597	Photonic true time delay beamforming technique with ultra-fast beam scanning.	10.1364/oe.25.014524
+88744	Cost-Effective Photonics-Based THz Wireless Transmission Using PAM-N Signals in the 0.3 THz Band	10.1109/jlt.2020.3032613
+88773	A 300-GHz Wireless Link Employing a Photonic Transmitter and an Active Electronic Receiver With a Transmission Bandwidth	10.1109/tthz.2020.2977331
+92084	Photonic switched true time delay beam forming network integrated on silica waveguide circuits	10.1109/mwsym.1995.406096
+93719	Classification and reconstruction of spatially overlapping phase images using diffractive optical networks	10.1038/s41598-022-12020-y
+94238	On-chip microwave photonic beamformer circuits operating with phase modulation and direct detection.	10.1364/oe.22.017079
+94331	THz Wireless Transmission Systems Based on Photonic Generation of Highly Pure Beat-Notes	10.1109/jphot.2016.2600345
+94465	124.8-Gbit/s PS-256QAM Signal Wireless Delivery Over 104 m in a Photonics-Aided Terahertz-Wave System	10.1109/tthz.2022.3164356
+94592	THz Communications and the Demonstration in the ThoR-Backhaul Link	10.1109/tthz.2024.3415480
+96666	A demonstration of improved constraints on primordial gravitational waves with delensing	10.1103/physrevd.103.022004
+96698	Deep-Learning Electron Diffractive Imaging.	10.1103/physrevlett.130.016101
+96998	Broadband 1×8 Optical Beamforming Network Based on Anti-resonant Microring Delay Lines	10.1109/jlt.2022.3175768
+97273	Photonic True-Time-Delay Beamformer for a Phased Array Antenna Receiver based on Self-Heterodyne Detection	10.1109/jlt.2016.2620146
+97306	Developing an integrated photonic system with a simple beamforming architecture for phased-array antennas.	10.1364/ao.56.0000b5
+97510	Photonics-Assisted Terahertz-Wave Beam Steering and Its Application in Secured Wireless Communication	10.3390/photonics9010009
+100297	High-definition television transmission at 600 GHz combining THz photonics hotspot and high-sensitivity heterodyne recei	10.1049/el.2013.3796
+104015	Photonics based frequency hopping spread spectrum system for secure terahertz communications.	10.1364/oe.459939
+104119	Demonstration of a Photonics-Aided 4600-m Wireless Transmission System in the Sub-THz Band	10.1109/jlt.2024.3438156
+106413	A 300-GHz Transmitter Front End With -4.1-dBm Peak Output Power for Sub-THz Communication Using 130-nm SiGe BiCMOS Techn	10.1109/tmtt.2021.3103574
+108289	A photonic implementation of a wide-band nulling system for phased arrays	10.1109/68.669402
+108408	Wideband Antenna Patterns and Impulse Response of Broadband RF Phased Arrays With RF and Photonic Beamforming	10.1109/tap.2006.888441
+108657	Design and optimization of optical passive elements using artificialneural networks	10.1364/josab.36.000999
+110971	Integrated Photonic ${\rm K}_{\rm u}$ -Band Beamformer Chip With Continuous Amplitude and Delay Control	10.1109/lpt.2013.2257723
+110980	Conformal Wideband Optically Addressed Transmitting Phased Array With Photonic Receiver	10.1109/jlt.2014.2317191
+111142	Optical Beamforming Network for Multi-Beam Operation With Continuous Angle Selection	10.1109/lpt.2018.2889411
+112648	Single-channel 240-Gbit/s sub-THz wireless communications using ultra-low phase noise receiver	10.1587/elex.20.20230584
+114257	Complex-valued universal linear transformations and image encryption using spatially incoherent diffractive networks	10.1117/1.apn.3.1.016010
+114734	High-Speed Coherent Transmission Using Advanced Photonics in Terahertz Bands	10.1587/transele.e98.c.1071
+115416	Photonics-assisted 320 GHz THz-band 50 Gbit/s Signal Outdoor Wireless Communication over 850 Meters	10.23919/ofc49934.2023.10117032
+119488	Efficient Photonic Beamforming System Incorporating a Unique Featured Tunable Chirped Fiber Bragg Grating for Applicatio	10.1109/tmtt.2019.2961889
+119654	4.6-km D-Band Photonic-Assisted Terahertz Wireless Communication Employing SIMO and MRC Technology	10.1109/tmtt.2024.3400272
+123800	Application of Microwave Photonics Components for Ultrawideband Antenna Array Beamforming	10.1007/978-3-319-46301-8_58
+124107	IEEE 802.15.3d-Compliant Waveforms for Terahertz Wireless Communications	10.1109/jlt.2021.3113310
+125070	Novel photonic true-time-delay beamformer based on the free-spectral-range periodicity of arrayed waveguide gratings and	10.1109/lpt.2002.803323
+128380	42.13 Gbit/S 16qam-OFDM Photonics-Wireless Transmission in 75-110 GHz Band	10.2528/pier12013006
+128921	Beyond 300-Gbps/λ photonics-aided THz-over-fiber transmission employing MIMO single-carrier frequency-domain equalizer.	10.1364/ol.485425
+129889	Photonic true time delay for high-frequency phased array systems	10.1109/68.265909
+132605	Multimode diffractive optical neural network	10.1117/1.apn.3.2.026007
+133484	Fast Optical Beamforming Architectures for Satellite-Based Applications	10.1155/2012/385409
+134128	Fourier-Optics Based Opto-Electronic Architectures for Simultaneous Multi-Band, Multi-Beam, and Wideband Transmit and Re	10.1109/access.2023.3244063
+135432	Dimensioning of a multibeam coherent photonic beamformer fed by a phased array antenna	10.1364/oe.26.006158
+137907	C-DONN: compact diffractive optical neural network with deep learning regression.	10.1364/oe.490072
+138605	Photonic Generation and De-Chirping of Broadband THz Linear-Frequency-Modulated Signals	10.1109/lpt.2019.2911539
+139305	Integrated Terahertz High-Speed Data Communication and High-Resolution Radar Sensing System Based-on Photonics	10.1109/ecoc52684.2021.9606102
+139385	Photonics-assisted THz wireless transmission with air interface user rate of 1-Tbps at 330-500 GHz band	10.1007/s11432-022-3830-9
+141171	Photonic Assisted Beam Steering for Millimeter-Wave and THz Antennas	10.1109/cama.2018.8530567
+141369	Terahertz wireless communication in a 560-GHz band using a Kerr micro-resonator soliton comb	10.1364/optcon.491729
+141503	Optical Frequency Tuning for Coherent THz Wireless Signals	10.1109/jlt.2018.2846031
+143723	Partially Coherent Diffractive Optical Neural Network	10.1364/optica.531919
+144413	Ring resonator-based broadband photonic beam former for phased array antennas	10.3990/1.9789036530781
+145001	Analysis of Photonics-Based RF Beamforming With Large Instantaneous Bandwidth	10.1109/jlt.2017.2762419
+145002	High-Performance Beamforming Network Based on Si-Photonics Phase Shifters for Wideband Communications and Radar Applicat	10.1109/jstqe.2020.2995292
+145402	High-Speed and Long-Distance Photonics-Aided Terahertz Wireless Communication	10.1109/jlt.2023.3251976
+146638	Photonic Architectures for Broadband Adaptive Nulling with Linear and Conformal Phased Array Antennas	10.1080/014680300244413
+146832	ASKAP photonic requirements	10.1109/mwp.2008.4666635
+147273	A superheterodyne 300 GHz wireless link for ultra-fast terahertz communication systems	10.1017/s1759078720000495
+147439	Dual-Band THz Photonic Pulses Enabling Synthetic mm-Scale Range Resolution	10.1109/lpt.2018.2868774
+151201	Highly Scalable Adaptive Photonic Beamformer Using a Single Mode to Multimode Optical Combiner	10.1109/lmwc.2013.2247746
+151278	A Multi-Channel Multi-Bit Programmable Photonic Beamformer Based on Cascaded DWDM	10.1109/jphot.2014.2344007
+151764	Coherent terahertz wireless communication using dual-parallel MZM-based silicon photonic integrated circuits.	10.1364/oe.446516
+156587	Comment on All-optical machine learning using diffractive deep neural networks
+156605	Pulmonary Nodule Detection and Classification Using All-Optical Deep Diffractive Neural Network	10.3390/life13051148
+156919	Frequency comb measurements for 6G terahertz nano/microphotonics and metamaterials	10.1515/nanoph-2023-0869
+157351	Implementation of Digital Chaotic Encryption in THz Wireless Communication	10.1364/ofc.2022.m3c.4
+158417	Integrated Wavelength-Tuned Optical mm-Wave Beamformer With Doubled Delay Resolution	10.1109/jlt.2020.2972012
+158449	Seamless Convergence Between Terahertz Radios and Optical Fiber Communication Toward 7G Systems	10.1109/jstqe.2023.3311793
+158709	510-Gbps 322-GHz Photonics-Aided Terahertz Wireless Transmission System With MIMO Embedded Adaptive Phase Recovery Equal	10.1109/tmtt.2024.3496292
+163756	An optimized optical diffractive deep neural network with OReLU function based on genetic algorithm	10.1016/j.optlastec.2022.109104
+163802	Unitary learning for diffractive deep neural network	10.1016/j.optlaseng.2020.106499
+164595	104-m Terahertz-Wave Wireless Transmission Employing 124.8-Gbit/s PS-256QAM Signal	10.1364/ofc.2022.m3c.3
+165196	Broadband True Time Delay Microwave Photonic Beamformer for Phased Array Antennas
+165606	Demonstration of 4096QAM THz MIMO wireless delivery employing one-bit delta-sigma modulation.	10.1364/ol.477155
+165674	Novel Phase and CFO Estimation DSP for Photonics-Based Sub-Thz Communication	10.1109/jlt.2022.3142347
+165880	Two-Dimensional Phased-Array Receiver Based on Integrated Silicon True Time Delay Lines	10.1109/tmtt.2022.3214482
+165989	Ultra-Wideband Photonic Frequency-Hopping Waveform Generator Enabled by Optical Injection Locking for Secure Terahertz W	10.1109/jlt.2024.3414150
+165994	Incoherent Optical Beamformer for ARoF Fronthaul in Mm-Wave 5G/6G Networks	10.1109/jlt.2022.3221861
+166060	200-m Photonics-Aided Terahertz Wireless Transmission of 253-Gbit/s DP-OFDM Signals Utilizing Multidimensional Nonlinear	10.1109/jlt.2024.3448303
+166854	Dual-Band Wireless Fronthaul Using a FSS-Based Focal-Point/Cassegrain Antenna Assisted by an Optical Midhaul	10.1109/access.2019.2934428
+167301	Design and characterization of millimeter-wave antenna for integrated photonic transmitter	10.1109/apmc.2000.925722
+167324	Wavelength-multiplexed photonic beam-former architecture for microwave phased arrays	10.1002/mop.4650100206
+167730	3.5 Gbit/s OOK THz signal delivery over 88 cm free-space at 441.504 GHz	10.1002/mop.31176
+171554	Space-Time Projection Enabled Ultrafast All-Optical Diffractive Neural Network	10.1002/lpor.202301367
+173449	300 GHz Optoelectronic Transmitter Combining Integrated Photonics and Electronic Multipliers for Wireless Communication	10.3390/photonics6020035
+173569	300-GHz-band wireless communication using a low phase noise photonic source	10.1017/s175907872000029x
+173625	Multi-Beamforming Provided by Dual-Wavelength True Time Delay PIC and Multicore Fiber	10.1109/jlt.2020.2994536
+173677	Low loss silicon nitride 1×4 microwave photonic beamforming chip.	10.1364/oe.469322
+173739	Deep learning in optics and photonics for statistical inference, computing, and inverse design	10.1364/aop.450345
+173756	Air-Filled SIW Remote Antenna Unit With True Time Delay Optical Beamforming for mmWave-Over-Fiber Systems	10.1109/jlt.2022.3187555
+173916	Wireless transmission of a 200-m PS-64QAM THz-wave signal using a likelihood-based selection radius-directed equalizer.	10.1364/ol.465696
+174126	Photonics-aided exceeding 200-Gb/s wireless data transmission over outdoor long-range 2 × 2 MIMO THz links at 300 GHz.	10.1364/oe.534985
+175610	Photonic true-time delay beamformer for broadband wireless access networks at 40 GHz band	10.1109/mwsym.2002.1012246
+175897	True time delay photonic beamforming: A review	10.1109/comcas.2009.5385935
+177401	Miniaturized 122 GHz short range radar sensor with antenna-in-package (AiP) and dielectric lens	10.1109/eucap.2014.6901858
+180231	A Space-efficient Optical Computing Chip Based on Diffractive Neural Network	10.1364/cleo_si.2022.sf1c.1
+180233	Exploiting optical degrees of freedom for information multiplexing in diffractive neural networks	10.1038/s41377-022-00903-8
+180269	Hyperparameter tuning of optical neural network classifiers for high-order Gaussian beams.	10.1364/oe.451729
+181902	Implementing a Novel Highly Scalable Adaptive Photonic Beamformer using “Blind” Guided Accelerated Random Search	10.1109/jlt.2014.2309691
+182608	Demonstration of Real-time 125.516 Gbit/s Transparent Fiber-THz-Fiber Link Transmission at 360 GHz ∼ 430 GHz based on Ph	10.1364/ofc.2022.m3c.2
+182820	Single-lane 200 Gbit/s photonic wireless transmission of multicarrier 64-QAM signals at 300 GHz over 30 m	10.3788/col202321.023901
+182933	Optical Interconnects for Future Advanced Antenna Systems: Architectures, Requirements and Technologies	10.1109/jlt.2021.3113999
+182982	Photonic Integrated Circuit for Optical Phase Control of 1 × 4 Terahertz Phased Arrays	10.3390/photonics9120902
+183003	Integrated Optical Tunable Delay Line and Microwave Photonic Beamforming Chip: A Review	10.1002/lpor.202400663
+183101	300 GHz photonic-wireless transmission with aggregated 1.034 Tbit/s data rate over 100 m wireless distance	10.1364/ofc.2024.m2f.1
+183671	Metasurface-Based Diffractive Optical Networks With Dual-Channel Complex Amplitude Modulation	10.1109/jlt.2024.3420794
+185593	Design and Optimization of Photonics-Based Beamforming Networks for Ultra-Wide mmWave-Band Antenna Arrays	10.5772/intechopen.80899
+186169	Automatic Delay Tuning of a Novel Ring Resonator-Based Photonic Beamformer for a Transmit Phased Array Antenna	10.1109/jlt.2019.2926621
+190798	An experimental study of the feasibility of phase-based video magnification for damage detection and localisation in ope	10.1111/str.12380
+190841	Photonic Beamformer Model Based on Analog Fiber-Optic Links’ Components	10.1088/1742-6596/737/1/012002
+190884	Real-Time Sub-THz Link Enabled Purely by Optoelectronics: 90-310 GHz Seamless Operation	10.1109/lpt.2023.3235932
+191552	Experimental Study of Photonic Based Radar for FOD Detection Systems Using 90 GHz-Band	10.1007/978-4-431-56423-2_13
+192049	Photonics-aided THz-wireless transmission over 400 m at 335 GHz	10.1007/s11431-022-2225-8
+192210	Photonics 60 GBaud PDM-16QAM fiber-wireless 2 × 2 MIMO delivery at THz-band	10.3788/col202321.073901
+192435	A Novel RF to Millimeter Waves Frequency Translation Scheme for Ultra-Wideband Beamformers Supporting the Sub-6 GHz Band	10.1109/tap.2022.3210698
+192652	Terahertz Signal Transparent Relay and Switching Using Photonic Technology	10.1109/jlt.2023.3325277
+194370	Broadband nulling for conformal phased array antennas using photonic processing	10.1109/mwp.2000.889774
+194387	Analog vector modulation-based widely tunable frequency photonic beamformer for phased-array antennas	10.1109/22.618465
+194534	Wideband RF beamforming: the Rotman lens vs. photonic beamforming	10.1109/aps.2005.1551925
+194689	Opto-VLSI-based photonic true-time delay architecture for broadband adaptive nulling in phased array antennas.	10.1364/oe.17.004773
+195185	Efficient true-time-delay adaptive array processing	10.1117/12.257233
+197375	A reconfigurable, liquid-metal-based low-pass filter with reversible tuning	10.1109/ieee-iws.2013.6616802
+197553	Wideband Single-Sideband Time Modulator Based on Practical 2-bit Switched-Type Phase Shifter	10.1109/tmtt.2023.3309371
+201114	Multichannel 200GHz 40Gb/s wireless communication system using photonic signal generation	10.1109/mwp.2014.6994574
+201767	Flexible true-time-delay beamforming in a photonics-based RF broadband signals generator	10.1049/cp.2013.1536
+202204	Pilot-Tone Assisted 16-QAM Photonic Wireless Bridge Operating At 250 GHz	10.1109/jlt.2021.3053616
+202394	Millimeter wave beamforming receivers using a Si-based OBFN for 5G wireless communication systems	10.1016/j.optcom.2018.08.031
+202681	Demonstration of photonics-aided terahertz wireless transmission system with using silicon photonics circuit.	10.1364/oe.398460
+202926	Private communication with photonic terahertz chaos	10.1117/1.ap.6.6.066004
+203100	Ultra-fast photonic frequency hopping driven by reflection-type transversal filter laser for anti-jamming terahertz comm	10.1364/ol.562583
+203106	Diffractive Neural Network on a 3D Photonic Device for Spatial Mode Bases Mapping	10.1002/lpor.202400634
+203660	Complex Deep Learning with Quantum Optics	10.3390/quantum1010011
+205378	Analysis of signal to noise ratio in photonic beamformers	10.1109/aero.2006.1655823
+205716	Integrated microwave photonics for 5G	10.1364/cleo_at.2018.jth3d.2
+206214	Uncompressed HD and Ultra-HD Video Streaming Using Terahertz Wireless Communications	10.1109/gsmm.2018.8439548
+211189	Scientific Computing with Diffractive Optical Neural Networks	10.1002/aisy.202300536
+211248	Design and analysis of a diffractive optical filter for use in an optoelectronic error-diffusion neural network.	10.1364/ao.38.003077
+212531	Design and Experiment Results of High-Speed Wireless Link Using Sub-terahertz Wave Generated by Photonics-Based Technolo	10.4218/etrij.13.1912.0017
+212558	Cost-effective photonics-based THz wireless delivery system using a directly modulated DFB-LD	10.1016/j.optcom.2021.126969
+213302	THz photonics-wireless transmission of 160 Gbit/s bitrate
+214841	PACE: Pacing Operator Learning to Accurate Optical Field Simulation for Complicated Photonic Devices	10.48550/arxiv.2411.03527
+214908	Net 562.5-Gbps/$\lambda$ 2 × 2 MIMO Optical Wireless Transmission System at 322 GHz With Sampling Frequency Offset Compe	10.1109/jlt.2025.3549846
+216989	Novel photonically controlled antenna for MMW communications	10.1109/mwp.2000.889796
+217009	Coplanar phased array antenna with optical feeder and photonic bandgap structure	10.1109/mwp.1999.819708
+217095	Multibeam photonic beamformer based on optical filters	10.1049/el:20061369
+217374	Photonic dual RF beam reception of an X band phased array antenna using a photonic crystal fiber-based true-time-delay b	10.1364/ao.47.006448
+223636	An improved all-optical diffractive deep neural network with less parameters for gesture recognition	10.1016/j.jvcir.2022.103688
+223666	Parallelized and Cascadable Optical Logic Operations by Few-Layer Diffractive Optical Neural Network	10.3390/photonics10050503
+223695	Express Wavenet - a low parameter optical neural network with random shift wavelet pattern	10.1016/j.optcom.2020.126709
+226022	Investigation of Analog Photonics Based Broadband Beamforming System for Receiving Antenna Array	10.1007/978-3-319-10353-2_60
+226062	Broadband photonic terahertz-wave emitter integrating UTC-PD and novel planar antenna	10.1117/12.2015523
+226154	300-GHz-band wireless communications with high-power photonic sources	10.1109/ursigass.2014.6929496
+226415	Model of Photonic Beamformer for Microwave Phased Array Antenna	10.1007/978-3-319-67380-6_44
+226421	300 GHz quadrature phase shift keying and QAM16 56 Gbps wireless data links using silicon photonics photodiodes	10.1049/el.2019.1242
+226429	A photonics-assisted beamformer for K-band RF antenna arrays	10.1109/mwp.2017.8168645
+226778	Photonic generation of terahertz dual-chirp waveforms ranging from 364 to 392 GHz.	10.1364/oe.422407
+226950	Photonics-Aided Terahertz-Wave Wireless Communication Employing Advanced Post-Equalizer	10.1109/lpt.2022.3211429
+227091	Photonic-Enabled Beam Switching Mm-Wave Antenna Array	10.1109/jlt.2021.3124092
+227851	Photonic Terahertz Chaos Enabling High-Precision and Unambiguous Ranging	10.1002/lpor.202400667
+230224	Photonic integrated beamformer for phased-array antennas	10.1109/ecoc.1998.732757
+230349	An InP-based photonic integrated beamformer for phased-array antennas	10.1364/ipr.2004.ifb2
+231737	Development of a Broadband and Squint-Free Ku-Band Phased Array Antenna System for Airborne Satellite Communications	10.5772/28399
+232209	Integrated diffractive optical neural network with space-time interleaving	10.3788/col202321.091301
+232374	Photonic Tightly Coupled Array	10.1109/tmtt.2017.2787552
+234315	Terahertz Communications for 5G and Beyond	10.1007/978-3-319-63967-3_16
+234853	35 GHz Active Aperture	10.1109/mwsym.1981.1129995
+237923	Optical Diffractive Convolutional Neural Networks Implemented in an All-Optical Way	10.3390/s23125749
+238604	Airborne Radar for sUAS Sense and Avoid	10.1109/dasc43569.2019.9081656
+239608	Mobile 6G Communications at THz Frequencies Enabled by Leaky-wave Antenna Beam Steering	10.23919/eumc58039.2023.10290642
+239742	Photonics-enabled 1.04-Tbit/s Aggregated Data-rate in the 600-GHz-band	10.1109/apmc57107.2023.10439923
+240380	Active integrated photonic antenna array	10.1109/apwc.2012.6324933
+240414	Conformal ultra-wideband optically addressed transmitting phased array and photonic receiver systems	10.1109/mwp.2013.6724060
+240452	Photonic approach to beam steering of phased array antenna
+240812	A W-band photonic array	10.1109/aps.2014.6904451
+240946	Novel Compressed Digital Radio Fronthaul over Photonically-Generated THz Wireless Bridge	10.1364/ofc.2020.th2a.42
+241061	Wideband Beam Steering Concept for Terahertz Time-Domain Spectroscopy: Theoretical Considerations	10.3390/s20195568
+241274	Design of Reconfigurable Multiple-Beam Array Feed Network Based on Millimeter-Wave Photonics Beamformers	10.5772/intechopen.89076
+241474	Demonstration of Highly Steerable Beamforming System Incorporating a Waveguide of Spatially Distributed Fiber Bragg Grat	10.1109/spin.2019.8711766
+241582	104 Meters Photonics-Aided Terahertz Wireless Transmission Without Terahertz Amplifier	10.1109/lpt.2022.3185302
+241970	Photonically-driven Schottky diode based 0.3 THz heterodyne receiver.	10.1364/oe.471102
+242071	Photonic THz-ISAC demonstration with simultaneous 120Gbit/s communication and 2.5mm sensing resolution	10.1049/icp.2023.2658
+242164	Bridging the Complexity Gap in Tb/S-Achieving THz-Band Baseband Processing	10.1109/mwc.014.2300472
+242316	Effects of Variable Linewidth Laser and Variable Linewidth Shape Laser on Coherent FMCW LiDAR	10.1364/optcon.491729
+242463	151.5-GHz Sub-THz Signal Reception and Downconversion Using All-Optical Technology	10.1364/ofc.2024.th3f.1
+242523	Broadband Beam-Scanning Phased Array Based on Microwave Photonics	10.3390/electronics13071278
+242596	Cost-Effective and Energy-Efficient Photonics-Based Frequency Hopping by Single Wavelength-Tunable Laser for Secure THz 	10.3390/photonics12010076
+242878	Demonstration of 200-m Wireless Transmission in Photonics-Aided Terahertz 2 × 2 MIMO System Utilizing MRC Technology for	10.1109/tmtt.2024.3507832
+245393	System design and performance of a wideband photonic array antenna	10.1117/12.177410
+245403	Photonics for phased array radars	10.1117/12.218520
+245785	Noise considerations for wideband true time delay photonic beamformers	10.1109/radar.2008.4720852
+245812	Photonic Beamforming in Ultra-Wideband Phased Antenna Arrays: Present State and Perspectives	10.1109/uwbus.2006.307188
+246657	Component-level simulation of optical beamforming systems	10.1117/12.436043
+246878	Ultra-fast Photonic THz Frequency Hopping Driven by Reflection-type Transversal Filter Laser for Anti-jamming Terahertz 	10.1364/ol.562583
+249679	A compact branch-line coupler with harmonic suppression using novel circular-shaped resonators for medical imaging syste	10.1007/s41939-023-00362-7
+254040	Noise reduction and mask removal neural network for X-ray single-particle imaging	10.1107/s1600576721012371
+254087	High-frame-rate reconfigurable diffractive neural network based on superpixels.	10.1364/ol.498712
+254104	A method to improve the computational performance of nonlinear all-optical diffractive deep neural network model	10.1080/15599612.2023.2209624
+254140	LightRidge: An End-to-end Agile Design Framework for Diffractive Optical Neural Networks	10.1145/3623278.3624757
+254159	A physics-informed deep learning liquid crystal camera with data-driven diffractive guidance	10.1038/s44172-024-00191-7
+256100	Design and characterization of a photonic integrated circuit for beam forming in 5G wireless networks	10.1109/mwp.2017.8168634
+257149	TeraHertz photonics for communications	10.1364/ofc.2014.th4h.1
+257424	Coherent photonic true-time-delay beamforming system for a phased array antenna receiver	10.1109/icton.2016.7550663
+257453	Power budget analysis and optimization of photonic beamforming concepts for terahertz transmitters	10.1109/gemic.2016.7461542
+257843	Experimental Demonstration of 5 Gbps Data Transmission Using Long Subwavelength Fiber at 140 GHz	10.1109/rws.2019.8714284
+258426	All-Photonic Heterodyne sub-THz Wireless Transmission at 80 GHz, 120 GHz and 160 GHz Carrier Frequencies	10.1109/irmmw-thz46771.2020.9370506
+258521	Multi-Beam Microwave Photonic Beamforming Based on Self-Coherent Detection of a WDM Signal	10.1109/jlt.2022.3171222
+258714	Transparent Relay and Switching of THz-wave Signals in 285-GHz Band Using Photonic Technology	10.23919/ofc49934.2023.10116707
+258716	Ultra-Stable Tunable THz System for 6G Communication Based on Photonics	10.23919/eumc58039.2023.10290656
+259009	Prospects and Technologies for Mobile Terahertz 6G Communications	10.23919/ofc49934.2023.10116444
+260977	Metasurface-Based Optical Logic Operators Driven by Diffractive Neural Networks (Adv. Mater. 9/2024)	10.1002/adma.202470071
+262997	Photonic multiple beam forming systems for broadband RF antenna arrays	10.1109/leosst.2005.1528039
+263729	Impact de la variabilité climatique sur l'hydrologie du bassin amazonien	10.1364/oe.499472
+265106	Configurable Photonic True-Time Delay Line Based On Cascaded Linearly Chirped Fiber Bragg Grating	10.1109/mwp.2018.8552867
+267806	Planar antennas on silicon for millimeterwave emitters	10.1109/smic.2001.942366
+269459	Optical Phased Array Using Multi Dither Heterodyning Technique for Receiving Optical Beam Former	10.1587/transcom.2016atp0006
+273108	Learning spectral initialization for phase retrieval via deep neural networks.	10.1364/ao.445085
+273120	Polarization and wavelength routers based on diffractive neural network	10.1007/s12200-024-00126-2
+274898	High accuracy single-layer free-space diffractive neuromorphic classifiers for spatially incoherent light.	10.1364/oe.455007
+275207	On-chip, CMOS-compatible, hardware-compressive integrated photonic beamformer based on WDM	10.1109/mwp.2013.6724014
+275362	Photonics-enabled Millimetre-wave Phased-Array Antenna with True Time Delay Beam-steering	10.23919/eumc48046.2021.9338128
+275725	0.36 THz photonic terahertz-wave generation by simple optical frequency comb	10.1016/j.yofte.2021.102581
+276128	Wideband multi-beam photonics-based RF beamformer	10.1109/array.2010.5613310
+276748	2-Dimensional beam steering by 2 × 3 photonic antenna using millimeter-wave Radio over Fiber	10.1109/mwp.2013.6724037
+276749	Broadband photonic terahertz-wave emitter based on planar-antenna-integrated UTC-PD	10.1117/12.2023009
+276835	Integrated photonic array-antennas in RoF system for MMW-RF antenna beam steering	10.1109/mwp.2015.7356658
+276905	Photonic true-time delay beamforming system for a phased array antenna receiver	10.1109/imoc.2015.7369095
+276966	Enhancing the Visibility of Small Unmanned Aerial Vehicles	10.1016/j.promfg.2015.07.143
+277070	Comparison of RF Photonics-Based Beamformers for Super-Wide Bandwidth Phased Array Antennas	10.1088/1757-899x/198/1/012010
+277532	Design of an Integrated-Photonics RF Beamformer for Multi-Beam Satellite Synthetic Aperture Radar	10.23919/mwp48676.2020.9314435
+277676	Terahertz and Photonics Seamless Short-Distance Links for Future Mobile Networks	10.1029/2020rs007156
+277719	PS-64QAM-OFDM THz Photonic-Wireless Transmission with 2×300 Gbit/s Line Rate	10.1364/cleo_si.2020.stu4l.5
+278191	Timing-Jitter Tolerant Nyquist Pulse for Terahertz Communications	10.36227/techrxiv.15088575.v1
+278203	Power Angular Measurements and Ray Tracing Simulations at Sub-THz Frequencies in Corridor	10.1109/wcnc51071.2022.9771733
+278319	Aggregated 1.059 Tbit/s photonic-wireless transmission at 350 GHz over 10 meters	10.1364/oecc.2021.t5a.3
+278508	Wireless Signal Transmission at the 2 and 3 THz-Band Enabled by Photonics-Based Transmitter and Hot Electron Bolometer M	10.1109/jstqe.2023.3287150
+278633	Demonstration of Real-time Photonics-assisted mm- Wave Communication based on Ka-band Large-scale Phased-array Antenna a	10.1364/ofc.2022.m3z.12
+279094	Modelling and next-value prediction of beam propagation from grating structures using a simplified transformer model.	10.1364/oe.531050
+279155	400-Gbit/s Net Rate DP-OFDM Signals Fiber-THz -Fiber Seamless Transmission Employing Hybrid Time-Frequency-Polarization 	10.1109/jlt.2024.3389811
+279275	40-GHz Bandwidth Envelope Detector Used in 0.3-THz IM/DD System for 4096-QAM DSM Signal Transmission	10.1364/ofc.2024.th3f.2
+279280	Experimental Characterization of a WR3-Coupled Photodiode Transmitter for High-Speed Terahertz Wireless Communication	10.1109/mwp62612.2024.10736276
+279435	Photonic Frequency Hopping and De-Hopping System by Ultra-Fast Wavelength Tunable Laser for Secure Terahertz Wireless Co	10.1109/jlt.2025.3597805
+279602	100 Gbit/s and Beyond IEEE 802.15.3d Channelization Compatible THz Communications Enabled by a Broadband MUTC Photodiode	10.1109/tthz.2025.3541824
+281363	Wide Range and High Resolution True Time Delay Unit for Phased Array Antenna	10.1109/acp.2018.8596111
+281502	Coupling Enhanced Diffractive Deep Neural Network with Structural Nonlinearity	10.1002/adpr.202500038
+281779	A Reconfigurable Filtering Circulator/Isolator With Continuously Controllable Center Frequency and Insertion Phase	10.1109/lmwt.2025.3557918
+283457	New array capabilities by photonic beamforming	10.1109/mwsym.1998.700627
+283496	Photonic in-phase/quadrature beam-forming network for phased array antenna applications	10.1117/12.134049
+283531	Recent progress in dispersion-based photonic beamforming	10.1109/mwp.2000.889770
+283790	Fast Switching and Wideband Photonic Beamformer with Flat RF Response and Squintless Scan Performance	10.1109/ofc.2007.4348949
+283793	A compact and fast photonic true-time-delay beamformer with integrated spot-size converters	10.1364/ipra.2006.imf5
+285802	The advantages of microwave photonic beamforming in broadband APAA	10.1109/eiconrus.2018.8317426
+286120	Wireless Transmission at 0.3 THz Using Direct THz-to-Optical Conversion at the Receiver	10.1109/ecoc.2018.8535490
+286280	Substrate-guided wave optical true-time-delay feeding network for phased-array antenna steering	10.1117/12.382170
+286343	System-Theoretical Modeling and Analysis of Phase Control in a Photonically Steered Terahertz Phased Array Transmitter	10.1109/iwmts.2018.8454691
+286415	Analysis of quantum scattering characteristics for a cone illuminated with multiphoton in the remote sensing scene	10.1016/j.rinp.2022.106138
+287606	Analysis of the PM and AM associated with the natural eigenfrequencies of spinning metallic and dielectric cylinders ill	10.1049/cp:20040879
+295637	Role of spatial coherence in diffractive optical neural networks.	10.1364/oe.523619
+295676	Optical Diffusion Models for Image Generation	10.48550/arxiv.2407.10897
+295724	Fault tolerance and noise immunity in freespace diffractive optical neural networks	10.1088/2631-8695/ac4832
+295761	Physics-aware Complex-valued Adversarial Machine Learning in Reconfigurable Diffractive All-optical Neural Network	10.48550/arxiv.2203.06055
+295767	Only-train-electrical-to-optical-conversion (OTEOC): simple diffractive neural networks with optical readout.	10.1364/oe.462370
+295806	Automating multi-task learning on optical neural networks with weight sharing and physical rotation	10.1038/s41598-025-97262-2
+298018	26.8 m 350 GHz Wireless Transmission of Beyond 100 Gbit/s Supported by THz Photonics
+298050	Integrated 1.58 cm range Resolution Radar and 60 Gbit/s 50m Wireless Communication Based-on Photonics technology in Tera	10.1364/ofc.2022.th3g.4
+298517	Eavesdropping Avoid Terahertz-Wave Frequency Hopping Spread Spectrum FSK System Driven by Ultra-Fast Wavelength Tunable 	10.1109/mwp62612.2024.10736295
+298671	Mobile Terahertz 6G Communications Enabled by Integrated Photonic-Assisted Beam Steering Antennas	10.1109/ecoc52684.2021.9605939
+299394	Low-loss and programmable integrated photonic beamformer for electronically-steered broadband phased array antennas	10.1109/pho.2011.6110463
+299680	Photonic technologies for antenna beamforming	10.1364/ofc.2011.otha6
+300225	Photonic front-end for the next-generation of space SAR applications	10.1117/12.2599928
+300308	Linewidth tolerance for THz communication systems using phase estimation algorithm	10.1109/mwp.2016.7791290
+300518	Photonic generation and distribution of coherent multiband THz wireless signals	10.23919/eucap.2017.7928250
+300629	Multiphysics design methodology for photonic-based phased array antennas	10.1002/mop.28225
+300714	Beyond 100 Gbit/s wireless connectivity enabled by THz photonics	10.1109/icton.2017.8024975
+300736	High efficiency UTC photodiodes as photonic emitters for 300 GHz high spectral efficiency wireless communications	10.23919/eucap.2017.7928278
+300807	Configurable photonic true-time delay network and its application in multi-beamforming	10.1088/1612-202x/ab570a
+300815	High Bitrate Data Transmission Using Polypropylene Fiber in Terahertz Frequency Range	10.1109/iwat.2019.8730612
+300859	Photonic-Assisted mm-Wave and THz Wireless Transmission towards 100 Gbit/s Data Rate	10.1515/freq-2017-0147
+301011	A Photonic Beamforming Network Based on Phase Shifters for Microwave Wide-Band Applications	10.1109/icton.2019.8840507
+301273	Probabilistic shaping-assisted bit-energy efficient THz photonic wireless transmission	10.1049/cp.2019.0997
+301360	ROF-OFDM system within terahertz-wave frequency range from 350GHz to 510GHz	10.1117/12.2513693
+301364	60 Gbit/s PAM-4 wireless transmission in the 310 GHz band with nonlinearity tolerant signal processing	10.1016/j.optcom.2021.126988
+301563	Experimental Investigations on Upstream Transmission Performances in Future-proof THz-band Indoor Network Based on Photo	10.1016/j.yofte.2021.102622
+301586	Instantaneous microwave-photonic spatial-spectral channelization via k-space imaging.	10.1364/oe.427280
+301641	Carrierless I-Q Mixing for Terahertz Communications	10.1109/irmmw-thz50927.2022.9895872
+301877	Demonstration of 144-Gbps Photonics-Assisted THz Wireless Transmission at 500 GHz Enabled by Joint DBN Equalizer	10.3390/mi13101617
+301900	Closed-form model and analysis for the enhancement effect of a rectangular plate in the scattering characteristics of mu	10.1364/oe.457778
+301997	Demonstration of 60 Gbps 135 GHz Terahertz Signal Transmission over 4600-m Wireless Distance with Photonics-aided Techno	10.1109/oecc56963.2023.10209581
+302004	300-GHz-band Wireless Link Using Photonics-based Ultralow-noise Transmitter and Receiver	10.23919/ofc49934.2023.10116279
+302009	140 Gbit/s Wireless Sub-THz Communication Using Ultra-Low Phase Noise Light Source	10.1109/irmmw-thz57677.2023.10298961
+302077	140 Gbps Photonics-Aided THz Wireless Communication Around 400 GHz Band Based on Artificial Neural Network Equalizer	10.1109/acp55869.2022.10089032
+302114	Packaging of an Amplifier Module for Sub-THz Wireless Transmission Based on Photonics	10.26866/jees.2023.6.r.192
+302201	Photonic Beamforming Incorporating Ring Resonator Based on Silicon-on-Insulator Waveguide Technology	10.1007/s12633-022-01684-w
+302572	Bridging the complexity gap in Tbps-achieving THz-band baseband processing	10.48550/arxiv.2309.16027
+302614	Experimental demonstration of uncompressed 4K video transmission over directly modulated distributed feedback laser-base	10.4218/etrij.2021-0329
+302645	Fiber-terahertz-fiber bridge system in the 355-GHz band using a simple optical frequency comb and a photonics-enabled re	10.1364/ol.486850
+302813	Photonic-wireless Communication and Sensing in the Terahertz Band	10.23919/ofc49934.2023.10116645
+303337	Equivalent Sampling Frequency Offset in Transceivers: Minimization and Compensation for Broadband Photonics-Aided THz Wi	10.1109/tthz.2025.3598698
+303410	Equivalent Photoconductive Time-Domain Sampling for Monitoring High-Speed Terahertz Communication Signals	10.1109/jlt.2024.3372382
+303695	Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integrated sensing and communication	10.1038/s41467-025-62854-z
+303704	System Performance Characteristics of Photonics Enabled THz Wireless Link With White and Flicker FM Noise Laser	10.1109/jlt.2025.3530500
+305609	A dynamically reconfigurable all-optical neural network based on a hybrid graphene metasurface array	10.1364/optcon.511737
+308178	Photonic true time delay beamformer demonstrator for a radio astronomical array antenna	10.1109/mwp.2000.889791
+308211	Photonic phased-array antenna system based on detector-switched optical blass matrix true-time delay steering and hetero	10.1117/12.406340
+308215	Photonic beamforming technologies for advanced military and commercial SATCOM antennas	10.1109/aero.1999.789781
+308710	Photonic Generation of Sub-Terahertz Noises and Its Application to Spectroscopy Measurement	10.1109/eumc.2008.4751466
+308893	Simultaneous dual RF beam reception of an X-band phased array antenna utilizing highly dispersive photonic crystal fiber	10.1364/aoe.2008.saj2
+309290	Integrated photonic beamformer employing continuously tunable ring resonator-based delays in CMOS-compatible LPCVD waveg	10.1117/12.803719
+309294	Wavelength-compensated photonic multibeam-forming system for two-dimensional wideband radio-frequency phased-array anten	10.1364/ao.48.0000e1
+310248	Experimental Validation of a Phase Control Concept for Photonically Steered Terahertz Phased Array Transmitters at Micro	10.1109/iwmts.2018.8454685
+310948	6G-oriented ultra-wideband fiber-THz-fiber seamless converged communication system: architecture, key techniques and ver	10.1360/ssi-2022-0152
+311332	Dynamically reconfigurable all-optical neural network based on a hybrid graphene metasurface array	10.1364/optcon.511737
+312347	Design of Terahertz Radio over Fiber - Beyond 4G	10.1109/wrap.2013.6917658
+312515	Relief-Surface-Based On-Chip Hybrid Diffraction Neural Network Enabled by Authentic All-Optical Fully Connected Architec	10.1021/acsphotonics.4c01342
+317738	Computer-free computational imaging: optical computing for seeing through random media	10.1038/s41377-022-00725-8
+317740	Coherence Awareness in Diffractive Neural Networks	10.1002/lpor.202401299
+317751	Complex-valued Reconfigurable Diffractive Optical Neural Networks using Cost-effective Spatial Light Modulators	10.1364/cleo_at.2022.jth3b.56
+317875	Reconfigurable binary diffractive optical neural network based on chalcogenide phase change material Ge2Sb2Se4Te1.	10.1364/oe.539235
+317912	Space-variant interconnections based on diffractive optical elements for neural networks: architectures and cross-talk r	10.1364/ao.37.000889
+317934	Digitized Phase-Change Material Heterostack for Transmissive Diffractive Optical Neural Network	10.1002/adpr.202400201
+317935	Solving computer vision tasks with diffractive neural networks	10.1117/12.2545609
+317940	Minimalist Optical Neural Computing: Optical Diffractive Neural Network by 2-level Quantized Pixel-Wise Optical Encoding	10.1002/lpor.202402303
+320954	Non-Volatile Reconfigurable Optical Digital Diffractive Neural Network Based on Phase Change Material	10.1109/jphot.2024.3508052
+321559	Integrated photodiode feeds for conformal UWB phased array antenna	10.1109/mwp.2016.7791317
+321845	Hybrid Photonic Beamforming for 5G Downlink Millimeter Wave MIMO Communication	10.1109/conecct50063.2020.9198561
+321847	Photonic-technique-based highly steerable beamforming system incorporating a prism of super Gaussian apodized tunable ch	10.1364/ao.383460
+323230	Photonic feedback control for radar antennas	10.1109/tywrrs.2012.6381105
+324086	Photonic-Based Beamforming System for Sub-THz Wireless Communications
+324279	Group Delay-Based Wideband Photonic Receive-Mode Radio-Frequency Beamforming	10.1109/jlt.2020.3005900
+324519	Broadband Continuously Tuneable Delay Microwave Photonic Beamformer for Phased Array Antennas	10.23919/eumic.2019.8909572
+324609	2D mm-Wave Beam Steering via Optical True-Time Delay and Leaky-Wave Antennas	10.23919/gemic.2019.8698162
+324722	Beamforming with Photonic Integrated Circuits for Millimeter Wave Communications and Phased Arrays	10.1109/piers-spring46901.2019.9017430
+324941	Fast Three-dimensional Terahertz Imaging with Continuous-wave Photomixing	10.1109/irmmw-thz50926.2021.9567535
+324956	Experimental demonstration of a microwave photonic link using an optically phased antenna array for a millimeter wave ba	10.1364/ao.414069
+325132	Integrated silicon photonic true-time delay beam-former for wide-band phased-array antenna	10.1109/ectc32862.2020.00038
+325314	Demonstration of 470 GHz Bandwidth Wireless Transmitter Based on Photo-mixer for Simultaneous Transmission of Photonics-	10.1364/ofc.2021.m3j.2
+325343	Antenna Phased Array Beamforming at 26 GHz Using Optical True Time-Delay	10.1109/csndsp49049.2020.9249587
+325785	32 GBd, 109 Gbit/s probabilistically shaped THz wireless transmission using PIN-PD based photonic upconversion	10.1049/icp.2023.2531
+325808	Spectrally Efficient Direct-Detection THz Communication System Enabled by Twin Single-Sideband Modulation and Polarizati	10.1109/acp55869.2022.10088517
+326315	Performance Analysis of Multicarrier Modulation Waveforms for Terahertz Wireless Communication	10.1109/icocn59242.2023.10236228
+326338	Purely photonic wireless link at 120 GHz carrier frequency enabled by heterodyne detection with a photoconductive antenn	10.1117/12.2649256
+326492	Photonic Delay Processing With Centralized Etalon Cascade for Radio Beamsteering in Simplified 2 × 5 Phased-Array Radio 	10.1109/jlt.2022.3188355
+326540	Photonic integrated cmos-compatible true time delay based broadband beamformer	10.1007/s11082-023-05492-3
+326644	Array-Beamspace Mapping for Planar Two-Dimensional Beam-Forming	10.1109/access.2023.3297974
+326886	Photonic Generation of Crossed-Dual-Chirp THz LFM Signal by Single Tunable Laser	10.1109/lpt.2025.3594261
+327253	Generation and Detection of FM-CW Signals in All-Photonic THz Radar Systems	10.1109/irmmw-thz60956.2024.10697786
+327399	Experimental Investigation of All-Optical Sub-THz Wavelength Conversion for 6G Communication Systems	10.1109/access.2024.3460671
+327641	Photonically Assisted 2D Transmit Array Using Fourier-Based Beamformer	10.1109/array58370.2024.10880415
+327782	An Active Integrated Broadband Multi-Beamformer Using Optical True-Time Delay Induced Blass Matrix	10.1109/jlt.2025.3526668
+327795	Integrated deceptive sensing and secure communication scheme based on RSC-OFDM in a photonics-assisted 100 GHz millimete	10.1364/ol.545917
+327865	Photonic Generation of Joint Amplitude-Frequency Modulated Waveform for THz Integrated Sensing and Communication	10.1002/mop.70216
+328311	105-Gb/s Photonics-Aided THz Communication With FPGA-Based Low-Complexity Resampling and Equalization	10.1109/tmtt.2025.3605607
+333526	Microwave photonics for broadband wireless access	10.1117/12.347925
+333551	Fiber-optic control of a time-steered millimeter-wave transmit array	10.1109/mwp.1999.819703
+333567	Photonic beamformer with flexible interface for phased array antennas	10.1109/leos.2001.969065
+333626	Photonic true time delay module for high-frequency broadband phased array antenna	10.1117/12.428030
+333716	Broadband efficient adaptive method for true-time-delay array processing	10.1109/aero.1998.685835
+333856	Experimental demonstration of a 3-bit photonic beamformer at the mm-band in transmission and receiving modes	10.1109/mwp.2004.1396903
+334468	RF-to-RF characterization of a phased array receive antenna steering system using a novel ring resonator-based integrate
+334744	Photonic wideband phased array: an optical time steered antenna based on a new true time delay unit	10.6092/unina/fedoa/756
+334915	Wide-band nulling system for antenna array based on a photonic microwave filter and optical delay lines	10.1016/j.optcom.2009.06.060
+336069	Beamforming Using Linear Antenna Arrays for Photonic Applications	10.1109/iintec.2018.8695273
+336811	Photonic integrated beamformer for a phased array antenna	10.1109/ecoc.1998.732757
+336850	Automatic Monitor-Based Tuning of RF Silicon Photonic True-Time-Delay Beamforming Networks	10.1109/mwsym.2018.8439395
+338041	Steering and Shaping of Multiple Beams with a Spatial Light Modulator based Beamformer	10.1109/mwp.2018.8552916
+338169	Silicon Nitride Integrated Optical Beamforming Network for Millimeter Wave Photonics Systems	10.23919/eumc.2018.8541583
+339915	A 194-214-GHz Single-Sideband Mixer With Vertical and Inline Transitions Suitable for Linear Array Applications	10.1109/lmwt.2023.3287878
+345747	Phase smoothing for diffractive deep neural networks	10.1016/j.optcom.2024.130267
+345800	Miniature on-chip diffractive optical neural network design	10.1364/cleo_at.2023.jw2a.135
+345866	Posture Recognition Based on the Improved Optical Diffractive Neural Network	10.1109/iceict51264.2020.9334358
+346014	Multitask Learning by Multiwave Optical Diffractive Network	10.1155/2020/9748380
+346016	All-Optical Nonlinear Diffractive Deep Network for Ultrafast Image Denoising	10.1109/cvpr52734.2025.02628
+346068	Aided diagnosis of thyroid nodules based on an all-optical diffraction neural network	10.21037/qims-23-98
+350633	Photonic Terahertz for 6G Communication	10.3390/s26051575
+350689	Experimental Demonstration of Terahertz-Wave Signal Generation for 6G Communication Systems	10.3390/opt6030034
+350866	Characterization of Photonic-Assisted Free-Space Sub-THz Data Transmission	10.1109/irmmw-thz57677.2023.10299393
+351173	A Fully Integrated 0.48 THz FMCW Radar Sensor in a SiGe Technology	10.1109/jmw.2025.3553681
+353351	Photonic controlled multiple beamformer based on spatial and wavelength division multiplexing	10.1109/array.2013.6731915
+353599	Photonic techniques for sub-Terahertz wireless data transmission	10.1364/networks.2015.net1d.1
+353623	Investigation of Key Components of Photonic Beamforming System for Receiving Antenna Array	10.1007/978-3-319-23126-6_61
+353652	Convergence of photonics and electronics for Terahertz wireless communications	10.1109/noc.2016.7507005
+353669	Architecture and modeling of a novel optical beamforming network suitable for microwave photonics implementation	10.1109/mixdes.2014.6872233
+353670	Photonics-enabled terahertz communications towards terabit/s	10.1109/mwp.2015.7356684
+353731	A novel photonic beam-space receiver for multi-function radar	10.1117/12.2222555
+353734	Performance evaluation of RF beamforming based on a wideband antenna array and photonic true time delay	10.1109/icocn.2015.7203723
+354100	Advanced photonics technology for 1-THz wireless communication	10.1109/oecc.2017.8114934
+354533	700 GHz terahertz wave beam combination by optical phase control	10.7567/1347-4065/ab26aa
+354537	THz PAM-4 signal generation by a modulator driven by binary scheme with different driving voltages	10.1016/j.yofte.2020.102360
+354659	Modular and smooth introduction of photonics in high-throughput communication satellites - perspective of project BEACON	10.1117/12.2536180
+355207	Pulse Shaping for IEEE 802.15.3d Standard Compliant Terahertz Communications	10.1109/iwmts49292.2020.9166430
+355438	Dual-Wavelength Integrated K-Band Multi-Beamformer Operating over 1-km 7-Core Multicore Fiber	10.1364/ofc.2020.m4i.4
+355552	Demonstration of 600-GHz Wave Beam Forming by Arrayed Light Sources With Arrayed Photomixers	10.1109/lpt.2021.3124826
+355953	Mitigating the Nonlinearity of Radio-over-Fiber Terahertz Systems	10.1109/irmmw-thz50927.2022.9895862
+356016	An Antenna Array for Photonic Beam Switching in mm-Wave Wireless Communications	10.23919/eucap51087.2021.9410948
+356254	Microwave photonics beamforming for 5G	10.1117/12.2620415
+356562	Free-Space Transmissions in the Upper- and Lower-THz Bands Assisted with Photonics	10.1109/ecoc52684.2021.9606170
+356604	Robust Real-time 4K-UHD Videos Streaming Transmission through Photonic-based Terahertz Wireless Communication System	10.1109/edtm55494.2023.10103088
+356605	Photonic Generation of Barker-code Phase-Coded Terahertz Signals	10.1109/irmmw-thz50926.2021.9567054
+356844	Performance Improvement of True Time Delay Based Centralized Beamforming Control With the Modulation Instability Phenome	10.1109/jlt.2023.3331052
+356881	Quantum Noise Secured Terahertz Communications	10.1109/jstqe.2022.3218848
+357001	Channel Characterization at Sub-THz Band with Measurements and Ray Tracing in Indoor Case	10.1109/icoin56518.2023.10048904
+357166	Laser Linewidth Tolerance for Multiple Modulation Formats in Photonics-Assisted THz Wireless System at 320 GHz	10.1109/acp/ipoc63121.2024.10809719
+357295	Photonic integrated circuit model for phased antenna array beam steering	10.1117/12.2681208
+357524	Tunable Distributed Feedback Laser Based Frequency Hopping in Terahertz Communications	10.1109/arftg56062.2023.10148889
+357554	Characterising the Photonic-Assisted Coherent Free-Space Link of Sub-THz Data Transmission	10.1109/access.2023.3332485
+357598	Photonic Beamforming for EO and Telecom Applications	10.1109/mms55062.2022.9825527
+357771	Simplified independent triple-sideband signal generation and transmission scheme based on one I/Q modulator at 0.3-THz.	10.1364/oe.484980
+357773	Real-time MRI lungs images revealing using Hybrid feedforward Deep Neural Network and Convolutional Neural Network	10.3233/ida-237436
+357844	Photonics-empowered Terahertz Wireless Communications	10.1109/icecom58258.2023.10367950
+357856	Field Trial on Photonic THz Real-Time Transmission of 50Gbit/s Over 1km Wireless Link	10.1109/cleo-pr60912.2024.10706261
+357875	120 Gbps PDM-16QAM Signal Outdoor Transmission over 850 Meters 2×2 MIMO Wireless Link at 300 GHz	10.1364/ofc.2025.w4f.2
+357927	200-Gbit/s sub-terahertz communications with I/Q receiver based on Fermi-level managed barrier diodes	10.1109/irmmw-thz60956.2024.10697835
+357945	Self-Heterodyne Detection with SiC Fermi-Level Managed Barrier Diode at 300-GHz Band	10.1109/irmmw-thz60956.2024.10697864
+357972	Impacts of Phase Noise on M-ary QAM THz Wireless Communications	10.1109/ogc66041.2025.11262056
+358136	Design and analysis of photonic beam forming system using ring resonator for 1×4 phase array antenna in Ka-Band	10.1117/12.2648280
+358165	Continuous Phase Modulation Proposal for Photonics-Wireless Sub-THz Transmissions	10.1109/access.2024.3431275
+358651	Demonstration of Photonic Sub-THz ISAC System with Real-Time 251.03-Gbps Communication Rate and Offline 2.5-cm Sensing R	10.1109/icocn63276.2024.10648485
+358721	Aggregated 0.3 Tbit/s link using Photonics-transmitter and micromachined flat array antenna over 315-410 GHz	10.23919/eumc61614.2024.10732246
+358749	A Physics-Informed Neural Network as a Digital Twin of Optically Turbid Media	10.1002/aisy.202400574
+358865	Photonic Chirp Spread Spectrum THz-ISAC: Constraints and Design Considerations	10.1109/tmtt.2025.3615239
+358902	Point-to-multipoint beam-steering terahertz communications using a photonics-based leaky-wave transmit antenna	10.1017/s1759078724000679
+359159	Photonic Frequency Hopping Driven by High-Speed Wavelength Tunable Laser for Secure Terahertz-wave Communication	10.1364/ofc.2024.w4a.3
+359262	Experimental Demonstration of a THz-to-Photonics Converter Facilitated by Electronic IQ Mixer and Polarization-Multiplex	10.1364/ol.588758
+359301	Optically-Controlled THz Beam Stabilization for Wideband Wireless Communications	10.1109/mwp62612.2024.10736272
+359328	Real-time demonstration of photonics-based THz wireless fronthaul integrated with fiber-optic mobile fronthaul	10.1002/mop.34094
+359345	Experimental Characterization of Photodiode Transmitters for Probabilistically Shaped High-Speed THz Wireless Transmissi	10.1109/jlt.2025.3596696
+359622	Multi-Dimensional Reconfigurable, Physically Composable Hybrid Diffractive Optical Neural Network	10.48550/arxiv.2411.05748
+359643	Neural Network Embedded With Maximum Likelihood Phase Retrieval for Photonics-Aided Wireless Transmission System at 0.33	10.1109/tmtt.2025.3644157
+364179	Non-Reciprocal RF Co-Designed Filtering Phase Shifters With Continuously Tunable Phase Shift	10.23919/eumc58039.2023.10290329
+364244	A 1.2-1.25-GHz Multifunctional Filtering Circulator With Flexible Frequency, Phase, and SIC Control and Its Application 	10.1109/tmtt.2025.3616028
+367242	Photonic True Time Delay Beamformer for a 20 Element L-Band Phased Array,
+367364	RF photonics for simultaneous multiple TTD beamforming for 2-D antenna arrays	10.1109/mwp.2002.981810
+367546	Birefringent photonic integrated circuit for beam forming network of independently steerable multibeam antenna	10.1109/leos.2000.890714
+367627	E&F White conference on Radio Frequency Interference Mitigation Strategies
+368367	Ultra-broadband Photonic Antenna System with Microwave Photonic Combination	10.1109/apmc.2007.4554726
+369141	A novel photonic Rotman-lens design for radar phased array antennas	10.1109/comcas.2009.5386028
+370735	Optical beam forming and steering for phased array antenna	10.1117/12.210531
+371487	Integrated MicroPhotonic Broadband Smart Antenna Beamformer	10.1109/delta.2004.10028
+371526	Video broadcast using an optically controlled serially fed phased-array antenna	10.1117/12.259012
+372034	Broadband photonic integrated multi-RF beamformer for K-band applications	10.1049/cp.2019.0775
+372701	Indoor Ground Testing of a Small UAS Sense and Avoid Airborne Doppler Radar
+372862	Dual-Wavelength Differential Diffractive Network for All-Optical Object Classification (Laser Photonics Rev. 19(16)/2025	10.1002/lpor.202570065
+373636	Miniaturised photonic front-end for the next generation of space SAR applications	10.1117/12.2599928
+374760	Microwave Photonic Antenna for Fiber Radio Application	10.1109/ogc.2018.8529927
+376669	Robust occlusion-aware orbital angular momentum feature extraction via all-optical diffractive processing systems.	10.1364/oe.564283
+380387	Amplitude Phase Algorithm for SAR Signal Processing	10.1109/cicsyn.2009.27
+384355	Diffractive Neural Network
+384424	Class-specific differential detection improves the inference accuracy of diffractive optical neural networks	10.1117/12.2567467
+384455	In situ optical backpropagation training of diffractive optical neural networks: publisher’s note	10.1364/prj.401673
+384481	Denoising in Mode Conversion by Utilizing Diffractive Deep Neural Networks Optimized with Reinforcement Learning	10.1364/ofc.2024.w2b.13
+384501	Diffractive neural networks for mode-sorting with flexible detection regions	10.1016/j.optlastec.2025.114544
+384533	Piston Sensing for Sparse Aperture Systems via All-Optical Diffractive Neural Network	10.1109/jphot.2023.3319629
+384670	Diffraction casting	10.1117/1.ap.6.5.056005
+384675	Diffractive Neural Network Enabled Spectral Object Detection	10.3390/rs17193381
+390647	Photonic array-antenna in millimeter-wave band by wavelength division multiplexed radio over fiber	10.1364/oecc_ps.2013.thp3_3
+390667	Non-linear impairments of 300 GHz MPAs for THz communications	10.1109/irmmw-thz50927.2022.9895996
+390817	Fast 3D positioning based on a simplified THz photonic stereo ISAR system.	10.1364/ao.505914
+391483	THz Communications Enabled by Photonics	10.1109/ecoc.2018.8535274
+391547	240 GHz Terahertz-Wave Emitter Based on MUTC-PD Integrated with a Planar Antenna	10.1109/acp/ipoc63121.2024.10809402
+391607	Advances in Photonics Assisted Terahertz Wireless Communication System	10.1109/icocn53177.2021.9563907
+391744	Silicon integrated broadband optical multibeamformer combining both transmission and reception	10.1117/12.3044650
+391825	Photonic Terahertz Wireless Communication Enabled by a Blazed Grating for Frequency-Selective Beam Separation	10.3390/photonics12121212
+391882	Free-Space Calibration for a 5G Antenna Array	10.23919/eucap57121.2023.10133037
+392021	Phase control in photonically steered phased array transmitters by optical homodyne detection	10.1109/eumc.2016.7824538
+392419	Photonics-based Terahertz Integrated Communication and Localization for D-band	10.1109/irmmw-thz60956.2024.10697696
+395575	Dynamic array beamforming by photonic feedback sensor network	10.1109/eucap.2012.6206698
+396024	Wideband photonic radiofrequency beamforming network employing a broadband optical source sliced by a wavelength selecti	10.1364/cleo_si.2013.cm3g.8
+396067	Ultra-high speed terahertz communications empowered by photonics	10.1109/benmas.2014.7529458
+396969	Demonstration of an X band photonic beamformer using fiber-optic dispersion	10.1109/radar.2016.8059289
+397811	Features of photonic beamformer model based on DWDM approach and fiber dispersion	10.1109/icatt.2017.7972619
+398199	PHOTONIC GENERATION OF TERAHERTZ WAVES FOR COMMUNICATIONS AND SENSING	10.5220/0004785000430048
+398206	THz Photonics for Future Smart Wireless	10.1364/acpc.2017.s4e.3
+398660	Dual-wavelength photonic beamformer for OFDM and single-carrier broadband wireless operating over 1-km 7-core fiber fron	10.1117/12.2545749
+398875	Configurable Beam-Steering Network for Phase Array Antennas- Part I: Proposed Configurable Photonic True Time Delay Line
+399519	Techniques for phase noise mitigation in photonic THz wireless systems
+399614	Photonic-assisted Wideband RF Beamformer on InP Membrane on Silicon Platform	10.1364/oecc.2021.w4c.3
+399734	100 Gbit/s 350 GHz Photonic-Wireless Transmission	10.1109/ucmmt49983.2020.9296114
+400292	Photonic beamforming for communications satellites	10.1109/ipc47351.2020.9252340
+400333	Scalable Integrated Photonics Beamforming Circuits	10.1364/acpc.2020.t3e.2
+400341	High-precision broadband silicon photonics beamformer	10.1109/mwp54208.2022.9997698
+400406	Real-Time Photonics-Aided MMW Mobile Communication Based on Integrated 256-Element Phased Array Antenna	10.1109/acp55869.2022.10088986
+400412	Photonics-Based 300 GHz Band Wireless Terahertz Link using 10Gbps Directly-Modulated Monolithically-Integrated Novel Dua	10.1364/ofc.2022.tu2i.4
+400445	A photonic beamformer based on integrated optical delay line	10.1117/12.2587489
+400787	Cavity-Backed Broadband Microstrip Antenna Array for Photonic Beam Steering at W Band	10.23919/eucap53622.2022.9769419
+401805	Electro-Optic beamforming in seamless wireless-to-photonic receiver arrays	10.36227/techrxiv.19084652.v1
+401973	All-Photonic THz Radar System Using Modulator-Based Optical Comb Source and Electro-Optic Detection	10.1109/cleo/europe-eqec65582.2025.11111113
+402138	Sub-Thz Wireless Transmission with Photonic-Assisted Two-Dimensional Beamformer Using Optical Butler Matrix Circuits	10.1109/ecoc66593.2025.11262928
+402146	Continuous Phase Modulations for Sub-THz Wireless Communications	10.23919/ursigass57860.2023.10265666
+402176	Photonics-based D-band terahertz wireless communication system	10.1109/iscit57293.2023.10376131
+402291	Photonic Stepped-Frequency Intensity Modulated Comb Terahertz Radar	10.1109/jmw.2025.3544017
+402500	80-Gb/s Fiber-Terahertz System in 300-GHz Band using Stable Optical Frequency Comb Generation	10.1109/cleo/europe-eqec57999.2023.10232338
+402946	TERAHERTZ COMMUNICATION SYSTEMS FOR HIGH-DEFINITION AND ULTRA-HIGH-DEFINITION TELEVISION TRANSMISSION	10.20535/2411-2976.12022.4-13
+403080	Electronic-Photonic Integrated Microwave Beamforming Chip for Broadband RF Applications	10.1364/ofc.2025.m4d.6
+403098	Beamforming demonstration of Hybrid Photonic Integrated Circuit based on a Blass Matrix for Radar receivers	10.1364/ofc.2024.m4j.7
+403114	RF Phase Arrays for the Millimeter/Terahertz Range Enabled by Photonics	10.1109/icmmts62835.2025.10926032
+403121	Photonics-enabled millimeter-wave phase arrays based on dielectric rod antennas	10.1109/ipc60965.2024.10799706
+403167	Observation of Doppler Shift in All-Photonic FM-CW Radar System in the THz-band	10.1109/irmmw-thz61557.2025.11320099
+403276	Demonstration of Efficient Uplink Configuration using Optical Carrier Sharing in Photonic-based THz Communications	10.1109/oecc54135.2024.10975363
+403753	Photonic-Assisted True Time Delay Beamforming With Spatial Anti-Interference Capability	10.1109/tmtt.2025.3549474
+403825	Quantifying Phase Noise Tolerance for Single-Carrier M-QAM Terahertz Wireless Communications With Advantages of Photonic	10.1109/jlt.2026.3652308
+404023	Integrated optical beam-forming network based on silicon arrayed waveguide grating	10.1117/12.3048122
+404098	Highly Secure Photonics-Based Terahertz Frequency Hopping System for Jamming Avoidance With Ultra-Fast Hopping-Rate	10.1109/jlt.2025.3629379
+404279	Photonic Terahertz Integrated Sensing and Communication (ISAC) Systems	10.1364/ofc.2025.w4f.6
+404282	Photonic-Assisted THz Wideband Frequency Hopping and Secure Communication Based on Optical Injection Locking	10.1364/cleo_at.2024.jtu2a.68
+404381	Adaptive Optical Thinned Antenna Array Controlled by an Integrated Photonic Processor	10.1109/lpt.2024.3427413
+404583	An Experiment on 5G Open-RAN Platform with Sub-THz Backhauling	10.1109/wcnc57260.2024.10571291
+404654	Reconfigurable Optical Beam Forming Network for Telecom Payloads	10.1109/icton62926.2024.10647596
+404965	Research on Tbps and Kilometer-Range Transmission of Terahertz Signals	10.3390/mi16070828
+405075	CHORD: Composable Hybrid Optical Reconfigurable Diffractive Framework For Optical Neural Network	10.1109/dac63849.2025.11133168
+405267	Optical Multibeam Beamforming Network Based on a Universal Linear Optical Crossbar Circuit Architecture	10.1109/jlt.2025.3642541
+405429	Demonstration of 104-GBaud/λ Digital Subcarrier Multiplexing 317-GHz THz Signal Wireless Delivery Based on Photonics-aid	10.1364/ofc.2026.m4h.1
+405451	Integrated Ultra-Broadband Microwave Photonic Multi-Beamformer for Fast and Multi-Band Beam Steering	10.1109/ecoc66593.2025.11263308
+405762	120 Gbit/s PDM-16QAM terahertz signal over 850 m using 2 × 2 MIMO links and advanced DSPs.	10.1364/ol.567762
+405881	High-Speed 1 THz Photonic Continuous Wave Phase-Sensitive Radar with Micrometer Precision	10.1007/s10762-025-01095-z
+406103	BIRC: Beamspace Interference Rejection With Beam Selection for Uplink Massive-MIMO at mmWave	10.1109/ojcoms.2025.3625731
+406182	Polarization-Multiplexed Optical Neural Network for Simultaneous Amplitude Reconstruction and Edge Detection	10.1109/icsip65915.2025.11171571
+406437	Photonic-Assisted Frequency-Independent Beam Steering for Wideband Terahertz Wireless Applications	10.1109/jlt.2025.3619585
+406443	Broadband Phased Array Receiver Based on Microwave photonics Channelization	10.1364/prj.575025
+406528	Low Complexity and Spectrally Efficient Photonic Hybrid Beamforming for 5G/6G Millimeter-Wave Systems	10.1109/access.2025.3607304
+406547	Large-capacity long-distance photonics-aided terahertz wireless communication system: key techniques and experimental de	10.1007/s11432-025-4604-4
+406889	Real-time integrated 1.74 cm range resolution and 16.14 Gbps bidirectional wireless communication in photonic-assisted t	10.1364/ol.577101
+411691	Nanopackaging for FutureG Solutions	10.1109/mnano.2024.3358691
+411997	ReDON: Recurrent Diffractive Optical Neural Processor with Reconfigurable Self-Modulated Nonlinearity	10.48550/arxiv.2602.23616
+413653	Multiport Multifunctional RF Signal-Routing Networks Using Spatiotemporally Modulated Resonator Arrays	10.1109/tmtt.2025.3609557
+418086	A WIDE BAND MICROWAVE/PHOTONIC DISTRIBUTION NETWORK FOR AN X-BAND ACTIVE PHASED ARRAY ANTENNA
+418216	Demonstration of RF photonic beam forming using the BEAMTAP algorithm	10.1364/oc.2001.otub5
+418248	Photonically controlled phased arrays	10.1117/12.330383
+418317	Photonically controlled airborne SATCOM array designed for the SHF band	10.1117/12.292741
+418449	Photonic wideband beamformer for multibeam arrays	10.1109/aps.1998.690769
+418450	Dynamic null steering for broadband phased array antennas via photonic processing	10.1117/12.317668
+418452	A photonic true time delay processor for Global Positioning System (GPS) null steering	10.1109/aero.1998.685839
+418649	Photonic true-time-delays based on multiplexed substrate-guided wave propagation for phased array antenna applications	10.1117/12.257242
+419081	Photonic beam steering in phased-array antennas	10.1109/mwp.2003.1422940
+419120	Photonic beamformer for broadband access networks at the millimeter-wave band	10.1109/aps.2002.1018281
+419147	Comments on "Improvement of broadband feedforward amplifier using photonic bandgap"	10.1109/lmwc.2002.803131
+419866	Photonic Beamformer with True Time Delay and Phase Control for Large Antenna Arrays	10.1109/leos.2006.279175
+420074	An optimum photonic system drives a phased array antenna	10.1002/mop.21757
+420089	Integrated broadband microphotonic beamformer for adaptive nulling in smart antennas	10.1117/12.696371
+420337	Design and realization of a Bragg grating prism on planar integrated optical waveguides for wideband photonic true time-	10.20381/ruor-18409
+420376	Integrated MicroPhotonic Beamformer for Broadband Adaptive Nulling in Smart Antennas	10.1109/wamicon.2006.351937
+423182	A Prospective Look: Key Enabling Technologies, Applications and Open\n Research Topics in 6G Networks	10.48550/arxiv.2004.06049
+423469	Development of a Broadband Integrated Microwave Photonic Beamformer for 5G applications	10.1109/ps.2018.8751266
+423784	Analog Signal Splitting and Amplification for Optically-Controlled Phased-Array Antennas	10.1364/oaa.1997.sd5
+423788	Terahertz wireless communication at 560-GHz band using Kerr micro-resonator soliton comb	10.48550/arxiv.2301.10489
+423961	Enhanced Accessibility of 350 GHz 100 Gbit/s 16-QAM Photonic Wireless Link	10.1109/ucmmt45316.2018.9015657
+424477	Resource Allocation in Future Terahertz Networks
+424619	Opto-microwave, Butler matrixes based front-end for a multi-beam large direct radiating array antenna	10.1117/12.2304244
+426672	Photonic Wireless Terahertz Wave System for Space Exploration	10.1109/irmmw-thz.2018.8510280
+427378	Wavelength division multiplexing delay broadcasting true-time-delay architecture for an active wideband phased-array rad	10.1117/12.283945
+428780	A New Approach for Computationally Efficient and Reliable Carrier Integer Ambiguity Resolution in GPS/INS	10.13140/rg.2.1.1268.2080
+429388	260 Gbit/s photonic-wireless link in the THz band: Postdeadline Paper
+429428	High-Power Photonic Phased Array Antennas	10.1109/ipcon.2018.8527142
+433240	A physics informed neural network as a digital twin of scattering media	10.36227/techrxiv.171441566.64799811/v1
+433631	Acousto-optically controlled beamsteering techniques for MMIC-based phased array antennas	10.17918/00007347
+433691	STRATEGIES OF TECHNOLOGICAL DEVELOPMENT OF HARDWARE OF INFOCOMMUNICATION RADIO NETWORKS	10.31649/1999-9941-2023-56-1-83-91
+435172	Deep learning for high-quality imaging and accurate classification of cells through Anderson localizing optical fiber	10.1117/12.2578621
+446656	Index-Matching Two-Photon Polymerization for Enhancing Machining Accuracy of Diffractive Neural Networks	10.3390/photonics12050473
+447231	Error Calibration for On-Chip Diffractive Optical Neural Networks with Low-Rank Adaptation	10.1364/cleo_si.2024.sm3m.1
+447251	Integration of Diffractive Optical Neural Networks with Electronic Neural Networks	10.1364/cleo_si.2020.sth4m.2
+447294	Physics-aware-trained diffractive deep neural networks	10.1117/12.2675468
+447396	Deep Learning Coherent Diffractive Imaging
+447398	All-optical classification of real biomedical cell images using a diffractive neural network: a simulation study	10.1364/ol.593231
+447423	Restoration of motion-blurred numeral image using a complex-amplitude diffractive processor.	10.1364/ol.532666
+447461	DSCR-Net: A Diffractive Sensing and Complex-Valued Reconstruction Network for Compressive Sensing	10.1109/iscas45731.2020.9181225
+447499	Unitary Learning for Deep Diffractive Neural Network
+447533	Can the success of digital super-resolution networks be transferred to passive all-optical systems?	10.1515/nanoph-2025-0294
+447579	Optical Phase Dropout in Diffractive Deep Neural Network	10.1364/ol.428761
+447600	Digitized Phase Change Material Heterostack for Diffractive Optical Neural Network
+447664	Object Classification using Deep Neural Networks from Coded Diffraction Patterns	10.1109/stsiva53688.2021.9591996
+447707	Polarization-multiplexed diffractive neural networks for multi-task classification based on liquid crystals.	10.1364/ol.571548
+447749	Performing optical logic operations on linear polarization modes using diffractive deep neural networks	10.1103/physrevapplied.21.064025
+447791	Structural Vibration Monitoring with Diffractive Optical Processors	10.1126/sciadv.aea1712
+464350	Simulation testbed for RF-photonic beamforming networks	10.1117/12.2181495
+464935	Reconfigurable Terahertz Photonics for Ultra-High-Speed Wireless Backhaul	10.1109/optima67660.2025.11380336
+465286	Photonics-aided 240-Gbit/s terahertz transmission over 200-m 2 × 2 MIMO links at 300 GHz enabled by non-uniform signalin	10.3788/col202624.033901
+465726	Reconfigurable Microwave Multi-Beamforming Based on Optical Switching and Distributing Network	10.3390/photonics11010065
+466926	Trellis Shaping for Nonlinearity Mitigation in 64QAM Photonic THz Communication System	10.1109/acp/ipoc63121.2024.10809956
+466933	Ultra-broadband THz photonic wireless transmission	10.1109/oecc.2018.8729955
+466970	First Demonstration of Terahertz FMCW Using a Single Wavelength-Tunable Laser	10.23919/oecc/psc62146.2025.11111208
+467184	Multibeam Optical Beamforming Demonstration of Hybrid Photonic Integrated Circuit Based on a Blass Matrix	10.1364/cleo_si.2024.sm2m.3
+467335	Carrier Conversion from 100-GHz THz Wave to Dual-Wavelength Optical Carrier Injection-Locked to Optical Comb Modes Using	10.1364/cleo_at.2023.jth2a.98
+467401	Terahertz wireless communications - III/V photonics: a basic THz communication technology compatible with fibre-optic ne	10.1051/photon/2017s232
+467564	Toward a Scalable Photonic Tightly Coupled Array for 5G Applications	10.1109/rapid.2018.8508923
+468566	A comprehensive biometric sensing method based on dual-domain electromagnetic signals from microwave photonic ultra-wide	10.1117/12.3077207
+468597	A compact SOI based high-resolution broadband RF beamformer with phase change material aided programmability	10.1088/2515-7647/ae6ffd
+469758	Integrated Multi-Beam Beamformer Enabled by Optical Delay Line-Based Butler Matrix	10.1109/ecoc66593.2025.11263249
+469814	Industrial Photonic Terahertz Radar	10.1364/ais.2024.am2a.1
+469833	An Ultra-Wideband and High-Resolution Microwave Photonic Beamforming Network	10.23919/oecc/psc62146.2025.11111397
+469966	Practical implementation of live uncompressed 4K video transmission at 140 GHz using photonics technologies	10.1109/irmmw-thz.2017.8066871
+469967	Recent research activities and technical challenges for subterahertz band transmission technology based on photonics	10.1117/12.3051120
+470023	A Photonic Transmitter for Beam Switching in mm-wave Wireless Links	10.1109/irmmw-thz46771.2020.9370475
+476258	RF Photonic, In-Situ, Real-Time Phased Array Antenna Calibration System	10.21236/ada532977
+477668	Performance analysis on high directivity photonic emitter in THz wireless communication system
+479037	Photonic-Assisted Reactive-Near-Field Analysis of a 3 dB-Tapered Ka-Band Array Antenna	10.5515/jkiees.2010.10.1.018
+479383	Development of an integrated photonic beamformer for electronically-steered Ku-band phased array antenna	10.1109/avfop.2011.6082117
+480919	RF Photonic Transmission Beyond 100 Gbit/s	10.1364/acpc.2014.ath1f.4
+481378	Integrated photonic antenna array	10.1117/12.2019750
+481398	THz Communications using Photonics and Electronic Devices: the Race to Data-Rate	10.1007/s10762-014-0112-x
+481623	Evaluation on a 60 GHz radio over fiber system employing photonic up conversion and optically beam formed linear array a	10.1109/icton.2013.6602769
+482317	Photonic-assisted ultrafast THz wireless access
+482580	Gbit / s photonic-wireless link in the THz band Postdeadline Paper
+483945	Terahertz wireless communications using photonic and electronic devices	10.1109/icton.2016.7550375
+484074	200 GHz coherent wireless link using photonics-based emission	10.1109/irmmw-thz.2014.6956001
+484231	A dense aperture array with photonic beamforming for radio astronomy	10.1109/iceaa.2014.6903980
+484444	Computational study of frequency steered helical antennas for high power application	10.1109/aps.2016.7696622
+484486	Broadband radar beam forming technology based on silicon photonics on chip integration	10.1109/piers.2016.7734244
+484961	Ultra-wideband RF photonic phased array antenna
+486874	Exploring millimeter and terahertz waves by photonics for communications and measurement	10.1109/icton.2015.7193297
+487101	Photonic beamforming network for multibeam satellite-on-board phased-array antennas	10.1117/12.2308219
+488185	Experimental investigation for laser linewidth tolerance on photonic THz wireless systems using PE algorithms
+488606	Real time transmission of ultra-high bit rate data using photonics based terahertz wireless communication system	10.1109/pn.2017.8090610
+488915	Residual Beam Squint Effect of a Photonic Supported Beam Steering Scheme Based on Continuously Tuneable Mach-Zehnder Int	10.1109/csndsp49049.2020.9249635
+489249	Model of an active optoelectronic switchable element for integrated photonics-based optical beamforming network	10.1109/piers.2017.8262002
+489323	Design and simulation of 3.5 GHz hybrid photonic antenna system for 5G applications	10.1063/5.0004642
+489418	Terahertz and Photonics Seamless Networks	10.1109/gcwkshps45667.2019.9024641
+489744	Design and investigation of configurable photonics true time delay line-based beamsteering network	10.1145/3321289.3321299
+489812	Millimeter- and terahertz-wave technology for communication and radar/imaging applications by photonics technology	10.11605/cp.nmc2017.01018
+489870	Technological developments for millimeter-wave radars	10.20868/upm.thesis.47142
+489940	Photonics-based Terahertz Wireless Communication	10.22648/etri.2019.j.340308
+490462	Getting Beyond 5G: A Feasibility Study for 6G Using On-Chip Wireless THz Systems
+490763	Integrated Microwave Photonic Circuits for Beamforming	10.1109/ipc47351.2020.9252538
+490890	300 GHz-band 50 Gbit/s dual channel link using industrial silicon photonics technology	10.1109/irmmw-thz.2019.8874475
+491292	Nonlinearity-Aware Discrete Multi-Tone Terahertz Wireless Communications Accelerated by Photonics	10.1109/icops37625.2020.9717703
+491670	Demonstration of super-Gaussian apodized linearly chirped fiber Bragg grating for efficient beam steering in Ku-band app	10.1049/iet-opt.2019.0085
+491762	Integrated RF-photonic beamforming circuit using high-contrast grating delay-line waveguides	10.1117/12.2547398
+491764	THz Seamless Networks for Future Mobile Services	10.1109/icops37625.2020.9717661
+491768	Full-duplex Near-infrared Communication via Spatiotemporally-modulated Array Antennas	10.1109/apusncursinrsm.2019.8889068
+491972	Automatic tuning of photonic beamformers: A data-driven approach	10.4233/uuid:8bf73354-7c68-4512-8c2b-a5f060e783f4
+492515	Programmable Integrated Microwave Photonics Beamforming Networks for Millimeter Wave Communications and Phased Arrays	10.1109/avfop.2019.8908201
+492814	Design of Multibeam Forming Network Based on Microwave Photonics	10.1109/iws49314.2020.9360011
+492835	Flexible-rate Photonic-aided Wireless Transmission System at 101-GHz Based on Multi-Band CAP-PAM Modulation	10.1364/oecc.2021.m4b.7
+493017	Terahertz-wave beam control by photonics technology	10.1117/12.2567849
+493904	Integrated Dual-DFB PIC for High-Purity THz Carrier Generation Enabling Ultrafast THz Wireless Communications	10.21203/rs.3.rs-325916/v1
+494402	THz and Photonics Convergence for Future Access Links	10.1109/cleo-pr62338.2022.10432519
+494433	Compact K-band Photonic Beamsteerer Assisted with Weakly-Coupled Multi-Core Fiber	10.1364/ofc.2021.m3j.6
+494600	50 Gbps Demonstration with 300-GHz-Band Photonics-Based Link at ETRI	10.1007/978-3-030-73738-2_49
+494889	Delivery of 335GHz OFDM Terahertz Signal over 400 meters Employing Advanced DSP Algorithms	10.1109/pimrc54779.2022.9977572
+494940	THz photonics-based transmitter using multicore fiber combined with UTC-PD array for high data transmission in 300 GHz b	10.1117/12.2621614
+495111	Research and prospects of integrated optical beamforming network for phased array radar	10.1117/12.2602585
+495446	A New Class of Ultra-Wideband Beamforming Networks for sub-6 GHz Bands	10.1109/past49659.2022.9975044
+496257	Dual-Comb-Based Microwave Photonic Beamforming	10.1109/cleo-pr62338.2022.10432273
+496298	Multi-Dimensional Multiplexed Fiber-Wireless Transmission in the THz Band	10.1109/cleo-pr62338.2022.10432382
+496403	Terahertz Wireless Communications Enabled by Photonics	10.2184/lsj.50.5_243
+496484	Photonics-aided 0.3-THz Wireless Transmission Using DSCM-OFDM Modulation and Heterodyne Detection	10.1109/icocn55511.2022.9900990
+496544	Simple and High-Speed Fiber-Terahertz-Fiber Bridge System in 355-GHz Band using Photonics-Enabled Receiver	10.1364/cleo_si.2023.sth1m.7
+496596	Ultrawideband Microwave Photonic Beamforming Based on Frequency Doubling and Dispersive Delay	10.1364/cleo_si.2023.stu3g.5
+496730	Research of microwave photonic phased array radar based on optical beamforming network	10.1117/12.2626618
+496775	Next-generation mobile communication leveraging cutting-edge photonic technologies (Photonic 6G)	10.54050/prj1820760
+497014	A photonic beamformer for a transmitting phased array antenna using WDM and a programmable photonic processor	10.1117/12.2691103
+497100	THz Communication System at 1.8 THz by Photonics-Based Transmitter and Electronics-based Receiver	10.1109/irmmw-thz57677.2023.10299187
+497116	Beam Steering for Terahertz Time-Domain Spectroscopy Using Optical Ring Resonators	10.1109/irmmw-thz50926.2021.9567221
+497329	First steps into coherent object classification using convolutional deep diffractive neural networks	10.1515/teme-2021-0128
+497464	Multi-beam, WDM-based photonic beamformer with spectrum reuse.	10.1364/ol.506509
+497469	Development for Wide-Band Active Array System with Photonics-Based Optical Transceiver	10.5515/kjkiees.2023.34.2.145
+497748	Photonics-aided 0.3-THz wireless transmission based on digital sub-carrier multiplexing	10.1117/12.2619891
+497841	Photonic true-time delay beamforming assisted by multi-core fiber for 5G wireless communications	10.1117/12.2581495
+498101	30 m 64-QAM multicarrier photonic-wireless communication link in the 300 GHz band	10.1117/12.2656438
+498596	Secure Transmission of 16384QAM DSM 350 GHz THz-wave Signal via Symbol Scrambling	10.1109/icocn67308.2025.11145478
+498819	Dual-wavelength CW lasers injection-locked to optical comb modes for carrier conversion from THz wave to near-infrared l	10.1109/irmmw-thz57677.2023.10299276
+499066	Photonic Generation of 0.1 THz - 0.15 THz Band Based on Train of Radio Frequency Generator	10.1109/wrap59682.2023.10712983
+499074	Demonstrations of THz-band indoor network based on photonics technology	10.1109/pimrc56721.2023.10293940
+499087	Frequency Dependence of the Ohmic Resistance in the Sixth Generation Terahertz Band	10.1109/meditcom64437.2025.11104413
+499161	Hybrid digital-analog beamforming architecture for rapid beam steering based on microwave photonics.	10.1364/ol.561016
+499251	Study on key technologies in EPHC-based beamforming networks for phased array radar	10.1117/12.3074509
+499535	Delay Error Correction Method of Photonic Beamforming Array Antenna Based on Machine Learning	10.1109/mape62875.2024.10813651
+499632	Neural networks for calculation of complex fields from far-field intensities in mesoscopic photonic systems	10.1364/josab.485586
+499933	Improved all photonics diffraction neural network based on multi-channel integrated optical fibers	10.1016/j.isci.2025.112596
+500107	Phase Stabilization of a Terahertz Wave Using Mach-Zehnder Interference Detection	10.3390/electronics12153366
+500247	A lightweight fringe analysis network based on deep learning	10.1117/12.3007623
+500345	Spectrally efficient frequency division multiplexing for improving photonics-aided terahertz wireless transmission capac	10.1364/oe.575764
+500891	Wireless Transmission of 220-GHz Terahertz Signals over 4.6 km Using Photonics-aided Technology	10.1364/ofc.2025.m2j.8
+500899	THz Communication Enabled by Photonics	10.1364/ofc.2024.m2f.3
+501029	Terahertz Signal Transparent Relay and Routing Using Photonic Technology	10.1109/cleo-pr60912.2024.10676821
+501042	Scalable Optical Metasurface for on-Edge Visual Intelligence	10.23919/oecc/psc62146.2025.11109982
+501075	Demonstration of a 270 Gb/s 300 GHz Entropy-Loaded IM/DD $2 \times 2$ MIMO THz Wireless Transmission System	10.1109/ecoc66593.2025.11263141
+501255	Photonic Terahertz Secure Communication with High-dimensional Quantum Noise Cipher	10.1109/acp66871.2025.11350466
+501321	Photonics-Based 300 GHz Transceiver Using SFP+ Module and UTC-PD	10.1109/piers-spring66516.2025.11276832
+501326	Photonics-Enabled Simultaneous Demultiplexing and Down-Conversion of $220 ~\text{Gb} / \mathrm{s}$ Aggregate 300 GHz Ter	10.1109/ecoc66593.2025.11262969
+501344	300-GHz Beam-Steering Wireless Communication Enabled by Tunable Laser & Chromatic Dispersion	10.23919/isap63122.2025.11361958
+501369	Wideband High-Gain Millimeter-Wave MUTC Photodiode Integrated Vivaldi Antenna	10.1109/rfit60557.2024.10812544
+501427	5G NR Signal Transparent Transmission Over a Converged Fiber-THz-Fiber-mmWave System	10.1109/infocomwkshps61880.2024.10620764
+501534	Integrated multibeam beamformers at microwave and millimeter wave frequencies	10.1109/mwp65272.2025.11371808
+501742	Point-to-Multipoint Wireless Communication at 100 GHz with a Photonic Switched-Beam Transmitter	10.23919/eumc65286.2025.11235265
+501821	Optical power splitters achieving Gaussian RF beam profiles	10.1117/12.3002547
+501969	A Silicon Photonic Chip for Simultaneous Microwave and Near-Infrared Dual-Band Beamforming	10.1109/mwp65272.2025.11371844
+501973	Microwave Photonic Beamforming System Based on an On-Chip Multi-Wavelength Laser and Integrated Waveguide Bragg Grating	10.1109/acp/ipoc63121.2024.10809549
+502039	Advanced photonic-assisted antenna array: efficient beam steering system for radar application	10.1117/12.2691273
+502040	100-Gbps Fiber-Terahertz System in 330-GHz Band Using Stable Transmitter and Simple Photonics-Enabled Receiver	10.1109/ims40360.2025.11103914
+502137	Study on optical compensation method for beam squint problem of broadband phased array antenna	10.1117/12.3036243
+502252	Research on target detection for microwave photonics holographic imaging perception system	10.1117/12.3048108
+502272	Nondestructive Inline Evaluation of Wet-Deposited LFP Electrode Films Using an Ultrabroadband Photonic FMCW Radar	10.1109/irmmw-thz61557.2025.11319680
+502307	Self-coherent photonic terahertz link at 300-GHz-band against modulated jamming.	10.1364/ol.581788
+502324	Photonic Frequency-Hopped THz ISAC-Enabled by Electro-Optically Tunable Laser	10.1109/lpt.2026.3681462
+502383	Photonic True-Time Delay Beamforming Applied to Dielectric Resonator Antennas	10.1109/imoc65414.2025.11365626
+502402	Inspection of electrodes in battery production using a multi-channel photonic terahertz radar	10.1117/12.3017467
+502938	Transformer-based acceleration for near-field 3D simulation of optical beams from silicon photonic gratings.	10.1364/ao.587843
+503636	Photonic fully-connected hybrid beamforming using microring weight banks	10.1038/s44172-025-00532-0
+503698	Construction of a beam-forming device using integrated optical delay lines based on silicon-on-insulator technology	10.18127/j00338486-202511-21
+503738	PINN-BPM: An Enhanced Physics-Informed Neural Network Framework of Solving Helmholtz Equation for Light Field Propagatio	10.1109/jlt.2025.3615984
+504261	Demonstration of a 20.4-km 20-Gbps frequency continuously tunable terahertz wireless transmission based on photonic-assi	10.1007/s11431-025-3088-2
+504382	Demonstration of frequency-tunable photonic-aided D-band km-level communications with high reliability	10.1364/ofc.2026.th2a.63
+504434	Integrated Photonics-Assisted THz Beamformer for Fast Beam Steering and 100 Gb/s Wireless Communication	10.1364/cleo_at.2025.aa125_7
+504524	Toward Practical Photonic THz Links: Field Demonstration of Beam Alignment for Real-Time Wireless Fronthaul at 300 GHz	10.1364/ofc.2026.m4h.4
+504776	Terahertz Multi-Beam Generation by Photomixer Arrays Using Fiber Chromatic Dispersion	10.23919/moc65514.2025.11269284
+504786	The Impact of Laser Linewidth on Fiber-THz Multi-Users Broadband Wireless Access Network Employing Digital Subcarrier Mu	10.1109/acp/ipoc63121.2024.10810110
+504820	Real-time Integrated 1.37 Centimetres Range Resolution and 15.5 Gbps Communication in Long-rang Bidirectional Photonic-a	10.1109/ecoc66593.2025.11263106
+504880	Filterless Spectral Efficiency Enhancement in Photonics-Assisted Terahertz Communication System via Twin-SSB Modulation	10.1109/acp66871.2025.11350699
+504900	t-generation mobile communication leveraging cutting-edge photonic technologies (Photonic 6G)	10.54050/prj2122386
+505114	Enumerative Sphere Shaping-PAS Architecture for Reliable Transmission in 64QAM-OFDM 400 GHz Photonic THz Communication S	10.1109/spct68223.2025.11406825
+505256	Photonic THz DSCM Communications With Pilot-Tone-Based Transmitter IQ Impairment Monitoring	10.1109/jlt.2026.3681365
+505258	Design of the 330GHz Ultra-wideband Subharmonic Mixer	10.1109/icops58192.2024.10627661
+505310	1.2-Gbit/s Data-Rate Free-Space Optical Communications with Terahertz Laser	10.1109/irmmw-thz61557.2025.11319663
+505478	Trellis Shaping with Hierarchical Modulation for Nonlinearity Mitigation in Photonic THz Systems	10.3390/electronics15091814
+505500	Shorted Stacked Patch Array for Photonic Beam Steering at mm-Waves	10.23919/eucap60739.2024.10501424
+505606	Photonic classification on a single diffractive layer
+505687	Tuning of Optical Ring Resonators Based OBFNs by Optimization Algorithms	10.1109/adics58448.2024.10533458
+505823	Real-Time Integrated Sensing with 5.08 mm Range Resolution and 15.5 Gbps Bidirectional Wireless Communication over a 270	10.1109/jphot.2026.3695349
+505860	Over-the-Air Noise Figure Measurement of 110-170-GHz Active Integrated Antennas Using Photonic Noise Source	10.1109/tap.2025.3650644
+505909	Fast prediction of a high directivity antenna characterization for future wireless communication based on terahertz phot	10.1088/1742-6596/2696/1/012012
+506118	Surpassing kilometer-scale terahertz wireless communication beyond 300 GHz enabled by hybrid photonic-electronic synergy	10.1038/s41377-026-02321-6
+506129	Quantum Neural Networks for Symbol Recovery in Long-Haul Terahertz Communication Systems	10.1109/twc.2026.3688553
+506426	Photonics-Enabled Simultaneous THz Signal Demultiplexing and Downconversion	10.1109/jlt.2026.3672616
+506641	Federated learning-enabled inverse design of photonic crystals with blockchain-secured collaboration for next-generation	10.1117/12.3108775
+506796	Hetero-integrated optical beam-forming network for broadband microwave photonics receiver	10.1117/12.3075066
+506901	Second-harmonic generation for enhancing the performance of diffractive neural networks
+507079	Reconfigurable magneto-optical diffractive neural network with enhanced optical phase modulation	10.1038/s41598-026-42193-9
+507086	Dynamic task transfer of optical diffractive neural networks based on optical-visual collaborative prompt framework	10.1117/12.3087367
+507123	Analysis of Weather-Related Link Availabilities for Fiber-Integrated THz-Wireless Transmission Systems	10.1109/jlt.2025.3610141
+507288	Minimalist terahertz wireless transceiver in integrated photonics	10.1038/s41467-026-71081-z
+507660	Cost-effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar 	10.1109/tthz.2026.3684329
+507915	TPE-CSM-BPS for Robust Carrier Phase Recovery in 2.2-km 300-GHz Photonics-Aided Terahertz Transmission	10.1109/tthz.2026.3695375
+507968	Reconfigurable 2D Optical Beamformer Based on a Dispersion-Diversity Heterogeneous Multicore Fiber	10.1109/jlt.2026.3658168
+508055	A Comparative Study on THz Communication Systems: Photonics Versus Electronics Approaches	10.1109/ojcoms.2026.3692278
+508201	Terahertz Communication for 5G and beyond: A Comprehensive Review	10.25195/ijci.v52i1.690
+508282	Blass Matrix-Based Optical Beamforming Network for Single- and Multi-Beam Operation on a Silicon Nitride Photonic Integr	10.1109/jlt.2025.3647700
+508466	Convergence of Multidimensional Sensing: A Review of AI-Enhanced Space-Division Multiplexing in Optical Fiber Sensors	10.3390/s26072044
+508834	Recent Research Activities for a Sub-Terahertz Band Indoor Network Based on Photonics Technology	10.1109/acp/ipoc63121.2024.10809605
+508900	310Gbps Integrated Sensing and Communication Dual-Polarization IM/DD Photonic THz System	10.1364/ofc.2026.w4c.4
+508931	Photonic Terahertz Chaotic Integrated Sensing and Communications (Chaotic-ISAC)	10.1109/acp66871.2025.11349835
+508932	Broadband MUTC-PD Based Photonic THz Transmitter for Multiband Wireless Communications	10.1364/ofc.2026.w2a.1
+509110	Field Trials of Photonics 312 GHz Terahertz-wave Signals Transmission over 3 km Wireless Distance	10.1364/ofc.2026.m4h.7
+509131	High-Laser Linewidth-Tolerance Photonics-aided 300 GHz Terahertz Wireless Transmission System	10.1109/ecoc66593.2025.11263007
+509173	Impact of Antenna Misalignment on a 30-km D-Band Photonics-Assisted Wireless Link	10.1364/ofc.2026.th2a.72
+509249	Beyond 100G Photonics-Aided THz Real-Time Transmission Based on Envelope Detection and Low-Complexity FPGA Implementatio	10.1109/acp66871.2025.11350710
+509330	High-Speed Repetitive Generation of THz-Fmcw Signals Enabled by a Single Wavelength Tunable Laser	10.1109/irmmw-thz61557.2025.11319856
+509451	Polarization-Division Multiplexed Terahertz Transmission With a Photonic Dual-Feed 2D Array Antenna	10.23919/moc65514.2025.11269296
+509497	Real-time Integrated 5.08-millimeter Range Resolution and 15.5-Gbps Bidirectional Wireless Communication in Photonic-ass	10.1109/acp66871.2025.11349866
+509534	Photonic Control of Phased Arrays: From Seminal Demonstrations to Future Prospects	10.1109/mwp65272.2025.11371914
+509635	Trilateration-Based Photonic THz Radar for 3D Positioning	10.1109/mwp62612.2024.10736309
+509903	310Gbps Transmission and Centimeter-Level Ranging Photonic THz ISAC System	10.1109/jlt.2026.3694092
+509932	Photonically Assisted 2-D Transmit Array Using Fourier-Optic-Based Beamformer	10.1109/tmtt.2025.3581547
+509945	Photonic-based Multi-Beam Forming and Steering for a Synthetic Aperture Radar Receiver	10.1109/mwp65272.2025.11371809
+510050	Photonic Integrated Continuously Tunable Beamformer for Millimeter Wave Communication	10.1109/wispnet64060.2025.11005299
+510129	Perspective on the potential of 2D materials in programmable diffractive optical networks	10.1088/2040-8986/adc281
+510195	Photonic-assisted Radio Beamformer for High-frequency Wireless Applications	10.23919/isap63122.2025.11362253
+510467	Integrated optical true time delay phased array antenna systems	10.23919/jcc.fa.2023-0267.202505
+510676	Agile Sub-Terahertz to Terahertz Broadband Time-Domain Photonic Channel Sounder	10.1109/wsa65299.2025.11202816
+510991	Demonstration of cost-effective photonic terahertz frequency-division multiplexing by ultra-fast wavelength tunable lase	10.35848/1347-4065/ae4632
+511210	A Transceiver-Shared Photonic Integrated Broadband Multi-Beamformer Based on an Extended Blass Matrix	10.3390/photonics12040379
+511269	Compact photonic neurons using periodic nanohole arrays in metasurfaces	10.1063/5.0291980
+511354	A multi-objective permittivity optimization for object classification at the speed of light	10.1088/2632-2153/ae139b
+511517	Entropy-Loading Enhanced 300 GHz DP-IM/DD Photonic-Assisted THz Wireless Interconnect	10.1109/jlt.2025.3591788
+511660	Toward Robust Sampling Frequency Offset Recovery for Single-Carrier Signals in Photon-Assisted THz Transmission System	10.3390/photonics13040397
+512208	Demonstration of D-band photonic-assisted terahertz IQ-Mixer wireless communication employing LS-MRC technology with ove	10.1364/ol.583004
+512372	Architecture of full-analogue photonic AI for non-standard problem solving	10.3389/fphy.2025.1704910
+512598	All Optical Classification Surpasses Cascaded Diffractive Networks through Dual Wavelength Differential Modulation withi
+512749	Demonstration of an 88-Gbit/s Long-Reach 30.2-km 2 × 2 MIMO Photonic THz Wireless System	10.1109/jlt.2026.3685368
+514210	Optical and Terahertz Wireless Communications for 6G and Beyond	10.1109/acp66871.2025.11350491
+514934	A Highly Flexible Photonic-assisted Phased Array with Broadband Coverage	10.1109/mwp65272.2025.11372000
+515270	Extending the Unambiguous Range of THz - TDS Using Stepped - Frequency Intensity Modulation for Photonic Radar Applicati	10.1109/irmmw-thz61557.2025.11320100
+515466	Subterahertz Photonic Switched-Beam Antenna With Up to 60° Tilt	10.1109/tthz.2025.3594233
+523776	Hybrid Nanoprinted Neural Networks	10.1109/sum60964.2024.10614502
+525262	Decision-making and control with metasurface-based diffractive neural networks	10.48550/arxiv.2212.11278
+528453	Ultra-fast inverse design of an on-chip diffractive optical neural network via two-step decomposition	10.1364/oe.596485
+528458	All-optical three-input one-bit full adder using diffractive deep neural network and geometric phase metasurface	10.1088/1674-1056/ae5c76
+528752	Metasurface-encoded optical neural network wavefront sensing for high-speed adaptive optics
+528938	1-bit Quantized On-chip Hybrid Diffraction Neural Network Enabled by Authentic All-optical Fully-connected Architecture	10.48550/arxiv.2404.07443
+531004	On-chip diffractive optical neural network based on binary metasurfaces.	10.1364/oe.567722
+544934	Deformable mirror-based optical beam-forming systems for phased-array radar	10.1364/oam.1990.fee3
+545926	NEW ARRAY CAPABILITIES BY PHOTONIC BEAMFORMING (INVITED)
+547024	Adaptive beam forming with a photonic delay line	10.1117/12.212706
+547212	System Design and Test Results of a Wideband Photonic Conformal Array	10.1109/leosst.1995.764182
+547401	Photonic differential delay beam forming network for phased-array antennas	10.1109/mwp.2000.889792
+547413	Developments in photonic beam-forming	10.1109/mwp.1998.745648
+547581	Demonstration and analysis of a frequency-agile photonic beamformer	10.1117/12.177326
+547623	Photonically controlled phased-array null steering using wavelets	10.1117/12.354673
+547674	Effects of phase noise from lasers and other sources on photonic RF phased-arrays	10.1117/12.177397
+547796	G/T of solid state and photonic array antennas	10.1109/aps.1992.221993
+547822	Phased-array antenna beam steering with a photonic I-Q beam-forming network	10.1117/12.138435
+548046	Design of photonic true-time-delay networks for radar application	10.1117/12.406404
+548151	True time-delay photonic beamforming with fine steerability and frequency-agility for spaceborne phased-arrays: a proof-	10.1117/12.254046
+548208	Communications performance of a multi-beam multi-carrier photonic beam-forming and beam-steering feed network for Satcom	10.2514/6.1996-1160
+548216	Analysis of a radar beamformer based on a photonic delay line	10.1117/1.601564
+548231	Broadband high-power photodetector arrays for photonically implemented phased-array antenna architectures	10.1117/12.399379
+548278	Optical diffraction effects in a photonic delay line	10.1117/1.601307
+548335	Photonic crossbar switch architecture for phased array beam-forming applications	10.1117/12.277623
+548477	True-time-delay photonic beamformer for an L-band phased array radar	10.1117/12.218521
+549280	A K-band phased array antenna system employing photonic true-time delay module
+550400	Fault-tolerant multibeam photonic beamforming for wideband array antennas	10.1117/12.543178
+550504	Photonic beam forming of mm-wave smart antennas	10.1109/mwp.2003.1422936
+550621	Simulation study of photonic true time-delay techniques using waveguide Bragg grating prism	10.1117/12.566967
+551280	Single sideband modulation scheme employing an equivalent phase shifted fiber Bragg grating for a remotely controlled ph	10.1117/12.628770
+556730	Photonic 2-D beam-former using multi-channel chirped fiber grating and optical delay lines with multiple beams capabilit	10.1109/apmc.2009.5385325
+556781	Photonic true-time delay unit for broadband adaptive nulling in antenna arrays	10.1007/s11082-010-9396-9
+571069	Spatiotemporal light shaping using silicon photonics for 6G communications	10.32657/10356/165280
+574220	Hydration-dynamics engineering in flexible stealth patches: Synergistic regulation for broadband absorption	10.1016/j.actphy.2026.100309
+583129	600 GHz HD-TV transmission combining UTC-PD and heterodyne receiver	10.1109/irmmw-thz.2014.6956123
+584445	Mm-wave photonic-enabled antenna arrays	10.70675/cc8e7192zf908z436czb298zf0b0435f152a
+584726	Evaluation of silicon photonic technology for the development of innovative 40 Gbps wireless link above 200 GHz	10.70675/c4f0c81cz8ebaz4dffz92a5z4f0a5420a87f
+584947	The shape of light: how to measure, control and compute complexity?
+592094	Constellation Design and Detection under Generalized Hardware Impairments
+597701	HoloGraph: All-Optical Graph Learning via Light Diffraction	10.48550/arxiv.2602.07724
+598911	Short-range THz Channel Measurement and Analysis About Diffraction in Indoor Propagation Channels	10.1109/iccet55794.2022.00011
+604153	Real-Time Deep THz Imaging	10.1364/cleo_at.2025.aa113_4
+605030	Monte Carlo Optimization for Real-Time Magnetic Domain Learning in Magneto-Optical Diffractive Deep Neural Networks	10.1051/jeos/2026026
+610858	Scalable Optical Neural Network via Diffractive Coupling
+610891	A diffractive neural network that can be flexibly programmed
+610971	Multi-Wavelength Weighting Strategy of Diffractive Deep Neural Network	10.2139/ssrn.4388387
+610972	All-Optical Diffractive Deep Neural Networks Enabled by Liquid Crystal	10.36463/idw.2025.0068
+611149	Research on Simulation Model of Diffractive Neural Network in Variable Optical Environments	10.12677/mos.2024.133358
+611169	Diffractive Neural Networks for Classification and Reconstruction of Spatial Overlapping Images	10.1016/j.optcom.2025.132764
+611265	An all-optical passive device based on wavelength-adaptive diffractive neural network for dynamic beam shaping	10.1016/j.optlaseng.2026.109703
+611299	Compact diffractive optical neural networks with programmable binary nonlinearity and physics-aware adaptive readout	10.1364/prj.593221
+611307	Reconfigurable diffractive deep neural networks for intensive orbital angular momentum holographic information sharing	10.1016/j.optlastec.2026.114655
+611388	Parallel (de)multiplexing of orbital angular momentum mode and wavelength channels using a multi-wavelength diffractive 	10.1016/j.physleta.2025.131154
+611463	All-Optical Computation of an Arbitrary Linear Transform Using Diffractive Networks	10.1364/cosi.2022.ctu3f.4
+611481	Ultra-Compact Optical Neural Network Chip	10.1364/cleo_si.2024.sm4m.5
+611570	An Optical Satellite Controller Based on Diffractive Deep Neural Network	10.1007/978-3-031-20500-2_4
+611595	Enhancing performance of diffractive optical neural network by tuning spatial coherence of laser	10.1364/ais.2025.jm4a.16
+611596	High-Speed Classification by Optical Information Processing Based on Diffractive Deep Neural Network	10.1364/cleo_at.2024.jth2a.146
+611613	AN-D2NN: Classification of Modes with Amplitude Nonlinear Diffractive Deep Neural Network	10.1109/icocn63276.2024.10648527
+611618	Demonstration of a portable diffractive photon neural network system	10.1109/icocn67308.2025.11145383
+611621	All-Optical Computing of a Group of Linear Transformations Using a Polarization Multiplexed Diffractive Neural Network	10.1364/cleo_si.2023.sm3j.3
+611625	One-Shot Single-Pixel Imaging using Diffractive Neural Network Assisted by Laguerre-Gaussian Modes in Multi-Mode Fiber	10.1364/cleo_si.2025.ss178_4
+611638	Turbulence-resilient all-optical classifier by integrating diffractive deep neural networks with MPLC at the communicati	10.1364/ofc.2026.th2a.28
+611670	Mechanically Programmable Diffractive Neural Networks Based on Pancharatnam-Berry Phase (Adv. Funct. Mater. 9/2026)	10.1002/adfm.73775
+611771	All-optical deep learning	10.1126/science.361.6406.987-b
+611772	Enhancing the Performance of Diffractive Neural Networks with Second-Harmonic Generation	10.1109/cleo/europe-eqec65582.2025.11109094
+611810	Optical Diffractive Neural Networks for Matrix Completion	10.1109/icmmt65948.2025.11187738
+611815	All-optical information processing capacity of diffractive networks	10.1117/12.2594401
+611817	Scan-Free Imaging Based on Optical Diffractive Neural Networks and Electronic Neural Networks	10.1109/icmmt65948.2025.11188951
+611856	Compact high-robustness diffractive neural network chip for water-immersed optical inference	10.3788/col202422.120002
+611857	Chip-scale mode demultiplexer for multimode fibers using an optical diffractive neural network	10.1117/12.3105933
+611863	12-2: Liquid Crystal Based All Optical Diffraction Neural Networks	10.1002/sdtp.17012
+611924	Visualizing and Understanding Optoelectronic Neural Networks via the Orbital Angular Momentum of Light	10.1109/cleo/europe-eqec57999.2023.10231997
+611954	Integration of diffractive optical neural networks with electronic neural networks (Conference Presentation)	10.1117/12.2547200
+612022	Diffraction-based on-chip optical neural network with high computational density	10.1364/jsapo.2024.17p_a25_6
+612027	High-efficiency optical diffractive neural network color router with one-dimensional structure.	10.1364/ol.575140
+612093	Efficient training for the hybrid optical diffractive deep neural network	10.1117/12.2607567
+612170	Optical Full Adder Based on Integrated Diffractive Neural Network	10.3390/mi16060681
+612208	Optical micro-phase-shift dropvolume in a diffractive deep neural network.	10.1364/ol.486384
+612229	Nonlinear Fourier transform receiver based on a time domain diffractive deep neural network.	10.1364/oe.473373
+612241	Research and analysis of image recognition models based on optical diffraction neural networks	10.1117/12.3082970
+612287	Training strategies for diffractive neural network in the mode-sorting applications	10.1117/12.3028325
+612313	Diffractive Neural Networks for High-Throughput Classification of Objects in Microfluidic Systems	10.1002/adpr.202500272
+612337	Fundamental Properties of Optical Diffractive Neural Networks Through Co-Design	10.1117/12.2677537
+612364	On-chip diffractive optical neural network with laser-induced non-volatile reconfigurability	10.1117/12.3087389
+612367	Continuous Real-Time Image Processing by Variable Optical Processor	10.1109/jphot.2026.3669062
+612425	Diffraction casting
+612452	Ultracompact and efficient on-chip diffractive neural networks through physics-constrained dual-optimization	10.1117/12.3084472
+612475	Hybrid structure for enhancing robustness in optical diffractive neural networks without vaccination training	10.2738/foe.2026.0012
+612516	All-Optical Segmentation via Diffractive Neural Networks for Autonomous Driving	10.48550/arxiv.2602.07717
+612647	Robust Diffractive Optical Neuromorphic System Created via Sharpness-Aware and Immune Training	10.3390/photonics13020139
+612788	Pre-training Enables Extraordinary All-optical Image Denoising
+612790	Study of simulation model of diffractive neural network in liquid crystal optical environments	10.1051/epjam/2025009
+612827	Robust class-gated single-pixel diffractive optical neural network with random-aberration-aware training
+612832	Single-pixel image classification via optical compression encoding and all-optical diffraction decoding.	10.1364/oe.581376
+612833	Optical diffractive neural network-based orbital angular momentum mode fixed-base multiplication/division.	10.1364/oe.581948
+612837	Compression Amplitude/Phase Imaging Based on Class-relevant Optoelectronic Autoencoder	10.1109/lc66703.2025.11181433
+612845	Optical Computational Imaging Through Unknown Random Diffusers in Visible Spectrum	10.1002/lpor.202501168
+612876	Research on the Linearly Polarized Optical Mode Recognition Based on Optical Diffractive Neural Network	10.12677/mos.2025.146475
+612898	Few-shot trained single-lens diffractive neural network for all-optical image denoising.	10.1364/oe.575978
+612931	Ghost Classification Using Meta-Decoders and Optical-Electronic Correlations	10.1002/lpor.202502943
+613001	Screening COVID-19 from Chest X-ray Images by Optical Diffractive Neural Network with the Optimized F number	10.1364/prj.513537
+613033	Learning-Based Data Storage [Vision] (Technical Report)	10.48550/arxiv.2206.05778
+613035	Bilayer diffractive neural networks integrated on quartz substrate for handwritten digital recognition	10.1117/12.2641974
+613096	Weighted Space-Variant Local Interconnections Based on Micro-Optic Components: Crosstalk Analysis and Reduction	10.1364/optcomp.1995.othb3

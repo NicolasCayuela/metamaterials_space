@@ -1,0 +1,1107 @@
+1692	Exploiting multimode waveguides for pure fibre-based imaging	10.1038/ncomms2024
+2096	Coherent solid-state LIDAR with silicon photonic optical phased arrays.	10.1364/ol.42.004091
+2804	All-solid-state spatial light modulator with independent phase and amplitude control for three-dimensional LiDAR applica	10.1038/s41565-020-00787-y
+3624	Silicon mode (de)multiplexer enabling high capacity photonic networks-on-chip with a single-wavelength-carrier light.	10.1364/ol.38.001422
+3843	A large-scale microelectromechanical-systems-based silicon photonics LiDAR	10.1038/s41586-022-04415-8
+4509	A universal 3D imaging sensor on a silicon photonics platform	10.1038/s41586-021-03259-y
+4707	A Progress Review on Solid-State LiDAR and Nanophotonics-Based LiDAR Sensors	10.1002/lpor.202100511
+4999	Self-configuring universal linear optical component [Invited]	10.1364/prj.1.000001
+5821	Arbitrarily routed mode-division multiplexed photonic circuits for dense integration	10.1038/s41467-019-11196-8
+7464	Unscrambling light-automatically undoing strong mixing between modes	10.1038/lsa.2017.110
+8962	Device-Level Photonic Memories and Logic Applications Using Phase-Change Materials	10.1002/adma.201802435
+9145	Silicon photonic crystal all-optical logic gates	10.1016/j.physleta.2012.11.034
+9516	A Review and Perspective on Optical Phased Array for Automotive LiDAR	10.1109/jstqe.2020.3022948
+9531	Ultrafast integrable and reconfigurable XNOR, AND, NOR, and NOT photonic logic gate	10.1109/lpt.2006.873570
+9605	Heterogeneous silicon photonics sensing for autonomous cars [Invited]	10.1364/oe.27.003642
+11061	Multistage high-order microring-resonator add-drop filters	10.1364/ol.31.002571
+11770	Design of ultra compact all-optical XOR, XNOR, NAND and OR gates using photonic crystal multi-mode interference waveguid	10.1016/j.optlastec.2012.12.030
+12572	Silicon High-Order Mode (De)Multiplexer on Single Polarization	10.1109/jlt.2018.2878529
+13902	High-power, high-linearity photodiodes	10.1364/optica.3.000328
+14164	Heterogeneous silicon photonics sensing for autonomous cars.	10.1364/oe.27.003642
+14691	Continuously tunable ultra-thin silicon waveguide optical delay line	10.1364/optica.4.000507
+15288	All-optical XOR and OR logic gates based on line and point defects in 2-D photonic crystal	10.1016/j.optlastec.2015.10.013
+15817	Interference based square lattice photonic crystal logic gates working with different wavelengths	10.1016/j.optlastec.2016.01.014
+16303	All-optical NOR and NAND gates based on photonic crystal ring resonator	10.1016/j.optcom.2014.04.076
+16495	Design and performance analysis of SOA-MZI based reversible toffoli and irreversible AND logic gates in a single photoni	10.1007/s11082-016-0711-y
+17585	Coherent LiDAR With an 8,192-Element Optical Phased Array and Driving Laser	10.1109/jstqe.2022.3187707
+18622	A novel 4-channel demultiplexer based on photonic crystal ring resonators	10.1016/j.ijleo.2013.04.117
+19039	Neuromorphic Photonic Memory Devices Using Ultrafast, Non-Volatile Phase-Change Materials	10.1002/adma.202203909
+19497	Chaos-on-a-chip secures data transmission in optical fiber links.	10.1364/oe.18.005188
+20206	Seven-bit reconfigurable optical true time delay line based on silicon integration.	10.1364/oe.22.022707
+21338	All-optical flip-flop circuit composed of coupled two-port resonant tunneling filter in two-dimensional photonic crystal	10.1364/oe.14.001230
+22902	Two-mode PLC-based mode multi/demultiplexer for mode and wavelength division multiplexed transmission.	10.1364/oe.21.025752
+23821	Efficient architectures for exactly realizing optical filters with optimum bandpass designs	10.1109/68.701527
+24133	A Performance Review of 3D TOF Vision Systems in Comparison to Stereo Vision Systems	10.5772/5898
+24740	Photonic logic NOR gate based on two symmetric microring resonators.	10.1364/ol.29.002779
+25358	Photonic crystal based 1-bit full-adder optical circuit by using ring resonators in a nonlinear structure	10.1016/j.photonics.2017.03.001
+25721	An optical demultiplexer based on photonic crystal ring resonators	10.1016/j.ijleo.2016.06.086
+26326	Complete polarization control in multimode fibers with polarization and mode coupling	10.1038/s41377-018-0047-4
+26484	Improved power conversion efficiency in high-performance photodiodes by flip-chip bonding on diamond	10.1364/optica.1.000429
+26488	A novel all optical reversible 4 × 2 encoder based on photonic crystals	10.1016/j.ijleo.2015.05.140
+26655	Advanced Multi-Functional Integrated Photonic Filters Based on Coupled Sagnac Loop Reflectors	10.1109/jlt.2020.3037559
+27692	Reconfigurable all-optical NOT, XOR, and NOR logic gates based on two dimensional photonic crystals	10.1016/j.spmi.2017.12.005
+28506	An All-Optical Digital 2-to-1 Multiplexer Using Photonic Crystal-Based Nonlinear Ring Resonators	10.1007/s11664-019-06947-8
+29017	All-optical half-subtractor with low-time delay based on two-dimensional photonic crystals	10.1016/j.spmi.2017.05.030
+29684	Controlling light propagation in multimode fibers for imaging, spectroscopy and beyond	10.1364/aop.484298
+30447	Electrical programmable multilevel nonvolatile photonic random-access memory	10.1038/s41377-023-01213-3
+30909	Subwavelength grating enabled on-chip ultra-compact optical true time delay line	10.1038/srep30235
+32211	Realization of all-optical NOT and XOR logic gates based on interference effect with high contrast ratio and ultra-compa	10.1007/s11082-018-1654-2
+32452	A new design procedure for all-optical photonic crystal logic gates and functions based on threshold logic	10.1016/j.optcom.2016.03.020
+33177	Low-Loss Continuously Tunable Optical True Time Delay Based on Si3N4 Ring Resonators	10.1109/jstqe.2017.2785962
+33851	Compressive imaging through a multimode fiber.	10.1364/ol.43.005427
+34267	Slow Light in a Semiconductor Waveguide for True-Time Delay Applications in Microwave Photonics	10.1109/lpt.2007.901435
+34698	Demonstration of reconfigurable electro-optical logic with silicon photonic integrated circuits.	10.1364/ol.37.003942
+35689	Wavefront shaping in multimode fibers by transmission matrix engineering	10.1063/1.5136334
+36579	Phase-change materials in electronics and photonics	10.1557/mrs.2019.201
+36918	Design and simulation of all optical decoder based on nonlinear PhCRRs	10.1016/j.ijleo.2017.12.011
+37202	Electronically tunable silicon photonic delay lines.	10.1364/oe.19.011780
+37399	All-optical NOR gate based on nonlinear photonic crystal microring resonators	10.1364/josab.26.001097
+37960	All-optical logic gate computing for high-speed parallel information processing	10.29026/oes.2022.220010
+39241	An all optical 8 to 3 encoder based on photonic crystal OR-gate ring resonators	10.1016/j.optcom.2017.11.036
+39298	All-optical S-R flip flop using 2-D photonic crystal	10.1007/s11082-015-0173-7
+41038	Photonic bandpass filters with high skirt selectivity and stopband attenuation	10.1109/jlt.2002.804018
+42529	Design and analysis of an optical full-adder based on nonlinear photonic crystal ring resonators	10.1016/j.ijleo.2018.07.016
+43241	Realization of all optical logic gates using universal NAND gates on photonic crystal platform	10.1016/j.spmi.2017.05.046
+43532	A review on the techniques for building all-optical photonic crystal logic gates	10.1016/j.optlastec.2018.04.018
+44092	Design and analysis of polarization independent all-optical logic gates in silicon-on-insulator photonic crystal	10.1016/j.optcom.2016.04.037
+44323	All-optical XOR and XNOR operations at86.4 Gb/s using a pair of semiconductor optical amplifier Mach-Zehnder interferome	10.1364/oe.17.019062
+45279	Design and analysis of integrated all-optical $$2\times 4$$ 2 × 4 decoder based on 2D photonic crystals	10.1007/s11107-017-0724-x
+45767	170 GHz Uni-Traveling Carrier Photodiodes for InP-based photonic integrated circuits.	10.1364/oe.20.020090
+46110	Advanced photonic filters based on cascaded Sagnac loop reflector resonators in silicon-on-insulator nanowires	10.1063/1.5025833
+47655	Compact spatial multiplexers for mode division multiplexing.	10.1364/oe.22.031582
+47691	All-optical photonic crystal logic gates using nonlinear directional coupler	10.1016/j.photonics.2017.10.002
+49100	All-optical XOR and XNOR operations at 864 Gb/s using a pair of semiconductor optical amplifier Mach-Zehnder interferome	10.1364/oe.17.019062
+49636	High-speed photodiodes for InP-based photonic integrated circuits.	10.1364/oe.20.009172
+49710	Tunable photonic delay lines in optical fibers	10.1002/lpor.201100038
+49753	Silicon Photonics for Microwave Photonics Applications	10.1109/jlt.2016.2613861
+49997	Pole-zero diagram approach to the design of ring resonator-based filters for photonic applications	10.1109/jlt.2004.824526
+50081	High-speed indoor optical wireless communication system employing a silicon integrated photonic circuit	10.1364/ol.43.003132
+50811	On-chip tunable photonic delay line	10.1063/1.5111164
+51197	Electro-Optic Ripple-Carry Adder in Integrated Silicon Photonics for Optical Computing	10.1109/jstqe.2018.2836955
+51782	Fully Integrated Coherent LiDAR in 3D-Integrated Silicon Photonics/65nm CMOS	10.23919/vlsic.2019.8778154
+52095	Test of mode-division multiplexing and demultiplexing in free-space with diffractive transformation optics.	10.1364/oe.25.007859
+54151	Demonstration of a new optical scanner using silicon photonics integrated circuit.	10.1364/oe.27.002499
+54566	Numerical Investigation of a 160-Gb/s Reconfigurable Photonic Logic Gate Based on Cross-Phase Modulation in Fibers	10.1109/lpt.2007.891977
+55532	Performance analysis of all-optical XOR gate with photonic crystal semiconductor optical amplifier-assisted Mach-Zehnder	10.1016/j.optcom.2017.06.050
+55760	A Review-Unguided Optical Communications: Developments, Technology Evolution, and Challenges	10.3390/electronics12081922
+56251	Light control in a multicore fiber using the memory effect.	10.1364/oe.23.030532
+57206	Optimised square passband fibre Bragg grating filterwith in-band flat group delay response	10.1049/el:19980528
+58109	Realization of All-Optical Logic Gates in a Triangular Triple-Core Photonic Crystal Fiber	10.1109/jlt.2012.2232641
+58178	Single-Pixel Imaging Using Multimode Fiber and Silicon Photonic Phased Array	10.1109/jlt.2020.3008968
+58262	Fully Integrated FMCW LiDAR Optical Engine on a Single Silicon Chip	10.1109/jlt.2022.3145711
+59670	Photonic comb-rooted synthesis of ultra-stable terahertz frequencies	10.1038/s41467-023-36507-y
+61525	Imaging with Multimode Fibers	10.1364/opn.27.1.000024
+62467	Novel low-loss waveguide delay lines using Vernier ring resonators for on-chip multi-λ microwave photonic signal process	10.1002/lpor.201300053
+62475	InP-based waveguide photodiodes heterogeneously integrated on silicon-on-insulator for photonic microwave generation.	10.1364/oe.21.025901
+62541	Gigahertz optical tuning of an on-chip radio frequency photonic delay line	10.1364/optica.4.000418
+62561	Highly Compact and Efficient Four-Mode Multiplexer Based on Pixelated Waveguides	10.1109/lpt.2020.2964308
+63250	Design and analysis of all optical 2 × 4 decoder based on kerr effect and beams interference procedure	10.1007/s11082-021-02987-9
+63955	Reconfigurable design of logic gates based on a two-dimensional photonic crystals waveguide structure	10.1016/j.optcom.2014.07.038
+64589	All Optical Scalable Logic Gates Using Si3N4 Microring Resonators	10.1109/jstqe.2016.2593278
+65551	Compact, flexible and versatile photonic differentiator using silicon Mach-Zehnder interferometers.	10.1364/oe.21.007014
+67361	All-optical photonic crystal logic gates for optical computing: an extensive review	10.1117/1.oe.59.11.110901
+67405	A visible light RGB wavelength demultiplexer based on silicon-nitride multicore PCF	10.1016/j.optlastec.2018.10.016
+68515	Stochastic Collocation with Non-Gaussian Correlated Process Variations: Theory, Algorithms and Applications	10.1109/tcpmt.2018.2889266
+68933	Silicon graphene waveguide tunable broadband microwave photonics phase shifter.	10.1364/oe.22.008094
+69073	Design of all-optical D flip-flop using photonic crystal waveguides for optical computing and networking.	10.1364/ao.400223
+69097	Silicon Integrated Nanophotonic Devices for On-Chip Multi-Mode Interconnects	10.3390/app10186365
+70737	Programmable Photonic Lattice Filters in InGaAsP-InP	10.1109/lpt.2009.2036448
+70854	Ultrashort low-loss Ψ gates for linear optical logic on Si photonics platform	10.1038/s42005-020-0298-2
+70882	Design and analysis of all optical half subtractor in 2D photonic crystal platform	10.1016/j.ijleo.2020.166126
+70955	Fabrication and integration of photonic devices for phase-change memory and neuromorphic computing	10.1088/2631-7990/ad1575
+71494	Design of an ultra-compact graphene-based integrated microphotonic tunable delay line	10.1364/oe.26.004593
+74618	Photonic processing for all-optical logic gates based on semiconductor optical amplifier	10.1117/1.oe.53.11.116102
+74620	A High-Speed Second-Order Photonic Differentiator Based on Two-Stage Silicon Self-Coupled Optical Waveguide	10.1109/jphot.2014.2302806
+75137	Single soliton microcomb combined with optical phased array for parallel FMCW LiDAR	10.1038/s41467-025-56483-9
+75950	Optical scanning endoscope via a single multimode optical fiber	10.29026/oes.2024.230041
+76424	Ultra-broadband nanophotonic phase shifter based on subwavelength metamaterial waveguides	10.1364/prj.373223
+76861	Real-time observation and control of optical chaos	10.1126/sciadv.abc8448
+76907	Millimeter wave photonics with terahertz semiconductor lasers	10.1038/s41467-021-21659-6
+78815	High-Power and High-Linearity Photodetector Modules for Microwave Photonic Applications	10.1109/jlt.2014.2310252
+78891	Robust calibration of multiparameter sensors via machine learning at the single-photon level	10.1103/physrevapplied.15.044003
+78995	High-Fidelity Image Reconstruction through Multimode Fiber via Polarization-Enhanced Parametric Speckle Imaging	10.1002/lpor.202000376
+81008	Ultrafast all-optical temporal differentiators based on CMOS-compatible integrated-waveguide Bragg gratings.	10.1364/oe.19.019514
+81245	Recent advances in integrated optical directed logic operations for high performance optical computing: a review	10.1007/s12200-022-00001-y
+83167	A Survey on Optical Phase-Change Memory: The Promise and Challenges	10.1109/access.2023.3241146
+83331	Reconfigurable photonic full-adder and full-subtractor based on three-input XOR gate and logic minterms	10.1049/el.2012.0493
+83549	Fully Integrated Solid-State LiDAR Transmitter on a Multi-Layer Silicon-Nitride-on-Silicon Photonic Platform	10.1364/ofc.2022.th1e.4
+84092	40 Gbit=s reconfigurable photonic logic gates based on various nonlinearities in single SOA	10.1049/el:20071220
+85588	Causality and passivity: From electromagnetism and network theory to metamaterials	10.1016/j.mechmat.2020.103710
+85952	Generation of logic gates based on a photonic crystal fiber Michelson interferometer	10.1016/j.optcom.2014.02.023
+86065	Stochastic simulation and robust design optimization of integrated photonic filters	10.1515/nanoph-2016-0110
+86157	Free-space optical delay line using space-time wave packets	10.1038/s41467-020-19526-x
+86276	An inversely designed integrated spectrometer with reconfigurable performance and ultra-low power consumption	10.29026/oea.2024.240099
+87621	Controlling 1550-nm light through a multimode fiber using a Hadamard encoding algorithm.	10.1364/oe.27.005570
+88746	Ultra-Compact Mode-Division Multiplexed Photonic Integrated Circuit for Dual Polarizations	10.1109/jlt.2021.3092941
+91098	Cascaded Mach-Zehnder Architectures for Photonic Integrated Delay Lines	10.1109/lpt.2018.2865703
+91468	High performance integrated photonic circuit based on inverse design method	10.29026/oea.2022.210061
+91495	Experimental Demonstration of Indoor Infrared Optical Wireless Communications With a Silicon Photonic Integrated Circuit	10.1109/jlt.2018.2889252
+91523	Broadband continuously tunable microwave photonic delay line based on cascaded silicon microrings.	10.1364/oe.416000
+91588	A Review of Different Techniques Used to Design Photonic Crystal-Based Logic Gates	10.1016/j.ijleo.2023.170794
+91619	Advances in High-Speed, High-Power Photodiodes: From Fundamentals to Applications	10.3390/app14083410
+93911	Edge-guided inverse design of digital metamaterial-based mode multiplexers for high-capacity multi-dimensional optical i	10.1038/s41467-025-57689-7
+94523	Low phase noise THz generation from a fiber-referenced Kerr microresonator soliton comb	10.1038/s42005-022-01100-0
+94534	Combining Four Gaussian Lasers Using Silicon Nitride MMI Slot Waveguide Structure	10.3390/mi13101680
+95440	All-Optical Multiple Logic Gates Based on Spatial Optical Soliton Interactions	10.1109/lpt.2018.2805769
+95973	Using The Kramers-Kronig Transforms To Retrieve The Conductivity From The Effective Complex Permittivity	10.5194/ars-16-23-2018
+97027	An ultra-fast all-optical 2-to-1 digital multiplexer based on photonic crystal ring resonators	10.1007/s11082-022-03781-x
+97076	Coherent self-control of free-space optical beams with integrated silicon photonic meshes	10.1364/prj.428680
+97423	PUSHBROOM HYPERSPECTRAL IMAGING FROM AN UNMANNED AIRCRAFT SYSTEM (UAS) - GEOMETRIC PROCESSINGWORKFLOW AND ACCURACY ASSES	10.5194/isprs-archives-xlii-2-w6-379-2017
+97545	2D photonic crystal hexagonal ring resonator-based all-optical logic gates	10.1016/j.optlastec.2023.109624
+98123	Antenna Pattern Measurements Using Photonic Sensor for Planar Near-Field Measurement at X Band
+98377	High-Sensitivity High-Speed Compressive Spectrometer for Raman Imaging	10.1021/acsphotonics.8b01643
+98458	Degenerate wavelength operation of an ultrafastall-optical ANDgate using four wave mixing in a semiconductor laser ampli	10.1049/el:19941335
+100164	Measuring, processing, and generating partially coherent light with self-configuring optics	10.1038/s41377-024-01622-y
+100287	Realization of all-optical logic gates through three core photonic crystal fiber	10.1016/j.optcom.2012.12.061
+100434	Corrections to “Highly Reconfigurable Microwave Photonic Waveform Generation Based on Time-Wavelength Interleaving” [Dec	10.1109/jphot.2020.3037623
+100541	Silicon Photonics High-Order Distributed Feedback Resonators Filters	10.1109/jqe.2019.2960560
+103750	Terahertz-bandwidth photonic temporal differentiator based on a silicon-on-isolator directional coupler.	10.1364/ol.40.005614
+105251	Digitally tunable dispersion controller using chirped multimode waveguide gratings	10.1364/optica.480376
+108269	Low-threshold photonic band-gap optical logic gates
+109617	Confocal 3D reflectance imaging through multimode fiber without wavefront shaping	10.1364/optica.446178
+110928	An ultra-high-speed photonic temporal differentiator using cascaded SOI microring resonators	10.1088/2040-8978/14/6/065501
+110950	Complementary apodized grating waveguides for tunable optical delay lines.	10.1364/oe.20.019859
+110969	Demonstration of electro-optic half-adder using silicon photonic integrated circuits.	10.1364/oe.22.006958
+111123	Tunable all-optical microwave filter with high tuning efficiency.	10.1364/oe.384823
+112695	160 Gb/s photonic crystal semiconductor optical amplifier-based all-optical logic NAND gate	10.1007/s11107-018-0776-6
+113539	Aberrations of the point spread function of a multimode fiber due to partial mode excitation.	10.1364/oe.24.018501
+114726	Fast surrogate-assisted simulation-driven optimisation of add-drop resonators for integrated photonic circuits	10.1049/iet-map.2014.0120
+114742	O-Band Multimode Interference Coupler Power Combiner Using Slot-Waveguide Structures	10.3390/app12136444
+115365	Two-dimensional scanning of silicon-based focal plane array with field-of-view splicing technology.	10.1364/oe.480280
+115371	A High Performance Silicon Nitride Optical Delay Line With Good Expansibility	10.1109/jlt.2022.3213573
+115430	Neuromorphic Photonics Based on Phase Change Materials	10.3390/nano13111756
+116408	Wideband multi-stage CROW filters with relaxed fabrication tolerances	10.1364/oe.26.004723
+116549	Free-space Communication Links with Transmitting and Receiving Integrated Optical Phased Arrays	10.1364/fio.2018.ftu4e.1
+116658	Novel proposal for all-optical Fredkin logic gate with bacteriorhodopsin-coated microcavity and its applications	10.1117/1.3449114
+116819	Improving the transmission efficiency in eight-channel all optical demultiplexers	10.1007/s11107-019-00830-6
+118863	Design of a 2⨯1 Multiplexer with a Ring Resonator Based on 2D Photonic Crystals	10.1016/j.rio.2023.100375
+119445	Numerical study of carrier reservoir semiconductor optical amplifier-based all-optical XOR logic gate	10.1080/09500340.2021.1885760
+119587	Integrated Multi-Functional Optical Filter Based on a Self-Coupled Microring Resonator Assisted MZI Structure	10.1109/jlt.2020.3037709
+123421	Photonic D-type flip flop based on micro-ring resonator	10.1007/s11082-018-1389-0
+124195	Ultra-Compact and Efficient Integrated Multichannel Mode Multiplexer in Silicon for Few-Mode Fibers	10.1002/lpor.202300460
+124741	Stochastic Polynomial Chaos Expansion Analysis of a Split-Ring Resonator at Terahertz Frequencies	10.1109/tap.2018.2801344
+125834	Three Waveguide Coupled Sagnac Loop Reflectors for Advanced Spectral Engineering	10.1109/jlt.2021.3066256
+126799	Comparison of round- and square-core fibers for sensing, imaging, and spectroscopy.	10.1364/oe.417021
+128899	Spectral shaping based on optical waveguides with advanced Sagnac loop reflectors	10.1117/12.2607902
+129054	J-MISFET Hybrid Dual-Gate Switching Device for Multifunctional Optoelectronic Logic Gate Applications.	10.1021/acsnano.4c01450
+131315	An ultra-compact and high speed all optical OR/NOR gate based on nonlinear PhCRR	10.1016/j.ijleo.2017.03.034
+133607	Obtaining optical logic gates - OR, XOR, AND and logic functions using asymmetric Mach-Zehnder interferometer based on p	10.1016/j.optlastec.2017.07.030
+133637	Investigation on photonic crystal based all-optical clocked D-flip flop	10.1049/iet-opt.2016.0101
+133793	High-Speed Compressive Microscopy of Flowing Cells Using Sinusoidal Illumination Patterns	10.1109/jphot.2016.2644869
+133867	A novel model of all-optical reversible XOR/XNOR logic gate on a single photonic circuit	10.1007/s12648-019-01373-2
+133874	Inverse-designed multi-dimensional silicon photonic transmitters
+133886	High-Dimensional Uncertainty Quantification via Tensor Regression With Rank Determination and Adaptive Sampling	10.1109/tcpmt.2021.3093432
+135247	Programmable photonic filters fabricated with deeply etched waveguides	10.1109/iciprm.2009.5012468
+136745	Optimization and Performance Analysis of All-Optical Compact 4 and 5-Channel Demultiplexers Based on 2D PC Ring Resonato	10.1007/s12633-020-00614-y
+138976	Demonstration of a Silicon Photonic Circuit for Half-Add Operations Using Cascaded Microring Resonators	10.1109/jphot.2016.2639787
+139543	Data Center Four-Channel Multimode Interference Multiplexer Using Silicon Nitride Technology	10.3390/nano14060486
+141014	Active three-dimensional and thermal imaging with a 30-μm pitch 320×256 HgCdTe avalanche photodiode focal plane array	10.1117/1.oe.51.6.061305
+144444	All optical clocked D flip flop for 1.72 Tb/s optical computing	10.1016/j.mejo.2020.104865
+145310	Performance analysis of all optical 2 × 1 multiplexer in 2D photonic crystal structure	10.1515/joc-2021-0235
+147718	Field displacement phenomenon in a rectangular waveguide containing a thin plate of Ω medium	10.1109/75.482063
+150726	Mode junction photonics with a symmetry-breaking arrangement of mode-orthogonal heterostructures.	10.1364/oe.19.025500
+150824	Design of an all-optical compact 2*1 multiplexer based on 2D photonic crystal ring resonators	10.1007/s11082-023-05861-y
+150914	Data encryption with chaotic light in the long wavelength infrared atmospheric window	10.1364/optica.511171
+151360	On-Chip Silicon Two-Mode (De)Multiplexer for OFDM/OQAM Data Transmission Based on Grating-Assisted Coupler	10.1109/jphot.2015.2506339
+151386	All optical 1 to 2 decoder based on photonic crystal ring resonator
+151596	Design Of Clocked Jk Flip Flop Using Air Hole Structured Photonic Crystal	10.31838/jvcs/03.02.02
+151698	Low-Power Active Tunable Microwave Photonic Filter Using Photonic Crystal Nanocavities	10.1109/lpt.2020.3008865
+151805	On-chip optical true time delay lines based on subwavelength grating waveguides.	10.1364/ol.414477
+151981	Multimode-enabled silicon photonic delay lines: break the delay-density limit	10.1038/s41377-025-01820-2
+153171	Directly modulated semiconductor-laser-fed photonic delay line with ferroelectric liquid crystals.	10.1364/ao.37.001407
+153912	New optical four-quadrant phase detector integrated into a photogate array for small and precise 3D cameras	10.1117/12.269749
+157925	Flexible and re-configurable optical three-input XOR logic gate of phase-modulated signals with multicast functionality 	10.1364/oe.24.002299
+158356	Design of two-dimensional photonic crystal based ultra compact optical RS flip-flop	10.1007/s11107-021-00955-7
+160010	A novel proposal for all-optical XOR / XNOR gate using a nonlinear photonic crystal based ring resonator
+165109	Two all-optical logic gates in a single photonic interferometer	10.1016/j.optcom.2015.07.013
+165148	Electro-optic directed XOR logic circuits based on parallel-cascaded micro-ring resonators.	10.1364/oe.23.026342
+165149	Loss-Tolerant Allpass-Based Filter Bank Design Suitable for Integrated Optics	10.1109/jphot.2014.2360301
+165201	Lens-Free Chip-to-Chip Free-Space Laser Communication Link with a Silicon Photonics Optical Phased Array	10.1364/fio.2017.fw5a.3
+165374	A Gain-Enhanced Silicon-Photonic Optical Phased Array with Integrated O-Band Amplifiers for 40-m Ranging and 3D Scan	10.1364/cleo_si.2020.sth3o.7
+165527	Hardware-in-the-Loop Simulations with Umbra Conditions for Spacecraft Rendezvous with PMD Visual Sensors	10.3390/s21041455
+165996	Numerical analysis of All-Optical universal NAND and NOR photonic crystal logic gates by creating holes in silicon mater	10.1016/j.optlastec.2024.112197
+170227	Complex Wavefront Shaping through a Multi-Core Fiber	10.3390/app11093949
+172776	All-optical logic gate using asymmetric 2D photonic crystal MMI for multifunctional operation
+173222	Photonics-based millimeter and terahertz wave generation using a hybrid integrated dual DBR polymer laser	10.1109/mwsym.2016.7540330
+173544	All-optical computing circuits half-subtractor and comparator based on soliton interactions	10.1016/j.ijleo.2020.166079
+173651	Design and analysis of an all-optical NAND logic gate using a photonic crystal semiconductor optical amplifier based on 	10.1016/j.photonics.2022.100992
+173757	Quality Control of Outsourced LiDAR Data Acquired with a UAV: A Case Study	10.3390/rs13030419
+173807	Non-mechanical three-dimensional LiDAR system based on flash and beam-scanning dually modulated photonic crystal lasers	10.1364/optica.472327
+173827	A Review of Silicon Photonics LiDAR	10.1109/cicc53496.2022.9772845
+173881	Guided-mode based arbitrary signal switching through an inverse-designed ultra-compact mode switching device.	10.1364/oe.457842
+174089	Quantized Inverse Design for Photonic Integrated Circuits	10.1021/acsomega.4c10958
+175964	An Overlay Photonic Layer Security Approach Scalable to 100 Gb/s	10.1109/mcom.2008.4597101
+176904	Experimental realization of an optical digital comparator using silicon microring resonators	10.1515/nanoph-2017-0073
+178841	Spatiotemporal focusing through a multimode fiber via time-domain wavefront shaping.	10.1364/oe.412714
+182176	Lossless microwave photonic delay line using a ring resonator with an integrated semiconductor optical amplifier	10.1088/2040-8986/aa6c0a
+182371	From self-organization in relativistic electron bunches to coherent synchrotron light: observation using a photonic time	10.1038/s41598-019-45024-2
+182485	Optimization of Optical Filters based on Integrated Coupled Sagnac Loop Reflectors	10.21203/rs.3.rs-478204/v1
+182584	Scan-less 3D optical sensing/Lidar scheme enabled by wavelength division demultiplexing and position-to-angle conversion	10.1364/oe.409473
+183002	Requirements for next-generation integrated photonic FMCW LiDAR sources	10.1038/s41467-025-62027-y
+186078	Nanophotonics and Machine Learning	10.1007/978-3-031-20473-9
+188155	Simultaneous dual-channel data transmission through a multimode fiber via wavefront shaping	10.1063/5.0171887
+190696	Spectral Shaping Based on Coupled Sagnac Loop Reflectors Formed by a Self-Coupled Wire Waveguide	10.1109/lpt.2021.3088089
+191230	An Ultracompact DP-QPSK Demodulator Based on Multimode Interference and Photonic Crystals	10.1109/jlt.2012.2188277
+191559	Photonic processing and realization of an all-optical digital comparator based on semiconductor optical amplifiers	10.1117/1.oe.54.1.016104
+191574	Stochastic Simulation and Robust Design Optimization of Integrated Photonic Filters	10.1515/nanoph-2016-0110
+192001	Multilevel Switching in Phase-Change Photonic Memory Devices	10.1002/pssr.202100291
+192278	Large-Scale Crosstalk-Corrected Thermo-Optic Phase Shifter Arrays in Silicon Photonics	10.1109/jstqe.2022.3189965
+192500	A novel design of an all-optical D flip-flop based on 2D photonic crystals	10.1002/mop.34006
+192570	Implementation of photonic crystal based optical full adder using ring resonators	10.1016/j.optcom.2024.130828
+195088	Optical Fiber Multiplexing and Emerging Techniques	10.1088/978-1-68174-569-5
+195422	High-Contrast, Flat-Top, Silicon-Photonics Passband Optical Filters with High-Order Phase-Shifted Bragg Gratings	10.1109/ecoc.2018.8535293
+195577	Photonic integration technologies for indoor optical wireless communications	10.1007/s11432-018-9391-1
+195886	Recent advances in thin film filters
+198117	Shaping of amplified beam from a highly multimode Yb-doped fiber using transmission matrix.	10.1364/oe.27.032638
+200347	Edge modes in 2D electromagnetic slab waveguides: analogues of acoustic plasmons	10.1103/PhysRevB.102.045129
+201162	Ultracompact ring resonator microwave photonic filters based on photonic crystal waveguides.	10.1364/ao.52.001218
+201299	Fundamental analyses of fabrication-tolerant high-performance silicon mode (de)multiplexer.	10.1364/oe.457781
+201516	Photonic delay line for broadband optical signals, based on dynamic grating reflectors in fibers	10.1109/ecoc.2010.5621406
+201876	Development of an FMCW LADAR Source Chip using MEMS-Electronic-Photonic Heterogeneous Integration
+201992	Integrated LIDAR with optical phased arrays in silicon photonics
+202094	Two-tier calibrated electro-optic sensing system for intense field characterization of high-power W-band gyrotron.	10.1364/oe.24.010547
+202123	Review of LTCC Technology for Millimeter Waves and Photonics	10.24425/ijet.2020.131886
+202329	All-Optical D-Flip Flop with Multi-Wavelength Operation Based on Photonic Crystal	10.1109/jac-ecc48896.2019.9051118
+202408	PROPOSAL OF A NEW EFFICIENT OR/XOR LOGIC GATES AND ALL-OPTICAL NONLINEAR SWITCH IN 2D PHOTONIC CRYSTAL LATTICES	10.2528/pierc20051501
+202468	All Optical OR/NOR logic gate using the Micro-ring Resonator based Switching Activity	10.1109/upcon47278.2019.8980176
+202743	Application of nonlinear ring resonators for realizing all-optical digital multiplexers	10.1016/j.photonics.2021.100920
+202805	Photonic-layer secure 56 Gb/s PAM4 optical communication based on common noise driven synchronous private temporal phase	10.1364/ol.472489
+202832	Silicon Photonic Integrated Circuit for High-Resolution Multimode Fiber Imaging System	10.1063/5.0137688
+202890	Non-Invasive Delay State Calibration of Silicon Optical Switching Delay Line	10.1109/jlt.2022.3195348
+202904	High-Performance On-Chip Racetrack Resonator Based on GSST-Slot for In-Memory Computing	10.3390/nano13050837
+202929	Phase-Injected Topology Optimization for Scalable and Interferometrically Robust Photonic Integrated Circuits	10.1021/acsphotonics.2c01016
+203095	Design Space Exploration for PCM-based Photonic Memory	10.1145/3583781.3590228
+205095	Microwave photonic crystal multiplexer and its applications	10.1016/s1567-1739(00)00016-x
+205457	Improved Image Segmentation using Photonic Mixer Devices	10.1109/icip.2007.4379519
+206419	Close Range Tracking of an Uncooperative Target in a Sequence of Photonic Mixer Device (PMD) Images	10.3390/robotics7010005
+206431	Indoor Optical Wireless Systems: Design Challenges, Mitigating Techniques and future Prospects	10.1080/02564602.2004.11417136
+209410	On the exploration of structured light transmission through a multimode fiber in a reference-less system	10.1063/5.0172284
+212385	Design and implementation of opto-electro decoder using photonic structure: A new application of Li-fi vis-a-vis optical	10.1016/j.ijleo.2018.10.029
+213318	16-channel O-OFDM demultiplexer in silicon photonics	10.1364/ofc.2014.th3f.2
+213365	Impact of structural asymmetry on the efficiency of triple-core photonic crystal fiber for all-optical logic operation	10.1364/josab.32.001920
+213943	Monolithic transceiver for lens-assisted beam-steering Lidar.	10.1364/ol.438740
+214102	Demonstration of Dual-Mode Photonic Integrated Circuit Based on Inverse-Designed Photonic Components	10.1109/lpt.2021.3116765
+214185	Multibit NOT logic gate enabled by a function programmable optical waveguide.	10.1364/ol.458516
+214358	Demonstration of various optical directed logic operations by using an integrated photonic circuit.	10.1364/ol.423858
+214474	A Novel 8-Channel DWDM demultiplexer on Silicon Photonic Crystal slab: Design and Analysis	10.1016/j.ijleo.2022.168734
+214782	Coaxial transceiving LiDAR based on a silicon photonic optical phased array.	10.1364/ol.525376
+217129	Multiple-quantum-well asymmetric Fabry-Perot modulators for microwave photonic applications	10.1109/22.954803
+218081	Characterization of all-optical Feynman and Fredkin gates utilizing optimized SOANOLM	10.1063/1.5080892
+218714	Design of a four channel green-wavelength multiplexer based on multicore polymer optical fiber	10.1016/j.optlastec.2025.113635
+218837	Optimization methods for integrated and programmable photonics in next-generation classical and quantum smart communicat	10.1364/aop.533504
+219397	RETRACTED ARTICLE: Design, simulation and optimization of an ultracompact all-optical encoder based on 2D-PC	10.1007/s11082-022-04060-5
+221807	Long distance all-optical logic operations through a single multimode fiber empowered by wavefront shaping	10.1364/prj.499523
+224560	On the Existence and Uniqueness of a Solution for Some Frequency-Dependent Partial Differential Equations Coming from th	10.1137/100810071
+225034	Widely Tunable Silicon Photonics Narrow-Linewidth Passband Filter Based on Phase-Shifted Waveguide Bragg Grating	10.1109/mwp.2018.8552899
+225167	Numerical analysis of optical logic gate based on nonlinear optical loop mirror with a photonic crystal fiber	10.1142/s0218863515500198
+225455	Si Photonics FMCW LiDAR Chip with Solid-State Beam Steering by Interleaved Coaxial Optical Phased Array	10.3390/mi14051001
+226161	Compact Si photonic multimode interference-based optical circuit for mode division multiplexing applications	10.1117/1.oe.55.7.076102
+226470	Bandwidth-adaptable silicon photonic differentiator employing a slow light effect.	10.1364/ol.42.001596
+226720	Near-field acoustic manipulation in a confined evanescent Bessel beam	10.1038/s42005-019-0191-z
+226858	An Analysis of RF On-Chip Antennas in Si-Based Integrated Microwave Photonics	10.1109/jphot.2021.3062883
+226904	Chance-Constrained and Yield-Aware Optimization of Photonic ICs With Non-Gaussian Correlated Process Variations	10.1109/tcad.2020.2968582
+226925	Logic gate and optical half-adder designed by photonic crystal based on BPSK signals	10.1016/j.ijleo.2022.168984
+227089	All-Optical Switching and Multiple Logic Gates Based on Hybrid Square-Rectangular Laser	10.1109/jlt.2019.2952384
+227392	A Fully Solid-State Beam Scanner for FMCW LiDAR Application	10.1109/lpt.2023.3246116
+227484	Intelligent Fusion Imaging Photonics for Real-Time Lighting Obstructions	10.3390/s23010323
+227530	A new scheme of 2:1 Photonic Multiplexer and Multiplexer-based NOT, OR, AND logic gates in electro-optic Mach-Zehnder In	10.1016/j.prime.2023.100375
+227765	Ambient light immunity of a frequency-modulated continuous-wave (FMCW) LiDAR chip.	10.1364/oe.515140
+227771	Optimization Methods for Integrated and Programmable Photonics in Next-Generation Classical and Quantum Smart Communicat	10.1364/aop.533504
+227889	Universal photonic processor for spatial mode decomposition	10.1038/s41467-025-63359-5
+230008	Photonic ring counter and differential logic gate using the symmetric self-electrooptic effect device
+231286	Topology optimization framework for designing efficient thermo-optical phase shifters	10.1364/josab.499979
+231520	Tunable Optical Delay Line Based on a Racetrack Resonator with Tunable Coupling and Stable Wavelength	10.3390/app9245483
+231682	Silicon Nitride Photonic Platform for LIDAR Applications	10.1109/group4.2018.8478704
+232011	Photonic integrated circuit with multiple waveguide layers for broadband high-efficient 3D OPA	10.1364/ol.482414
+235690	Real-Time Wavefront Control of Multimode Fibers under Dynamic Perturbation	10.1002/lpor.202400947
+239338	Edge-guided inverse design of digital metamaterial-based mode multiplexers for high-capacity multi-dimensional interconn	10.1038/s41467-025-57689-7
+240818	Unveiling the complex shapes of relativistic electrons bunches, using photonic time-stretch electro-optic sampling	10.1109/phosst.2016.7548779
+240864	Topology-optimized silicon photonic wire mode (de)multiplexer	10.1117/12.2078732
+241206	Efficient light transmission, reception and beam forming in photonic crystal beam steering device in a phased array conf	10.7567/1347-4065/ab24b0
+241875	Broadband plasmonic half-subtractor and digital demultiplexer in pure parallel connections	10.1515/nanoph-2022-0267
+242226	Microring assisted Mach-Zehnder interferometric structure based electro-optic adder for photonic integrated circuits	10.1007/s11082-023-05450-z
+242403	Nonvolatile multilevel adjustable optical switch based on plasmonic slot waveguide and GST segmented structure.	10.1364/oe.520083
+242532	Unitary control of multiport wave transmission	10.1103/physreva.111.023507
+242684	Data-Driven SOA Parameter Discovery and Optimization Using Bayesian Machine Learning With a Parzen Estimator Surrogate	10.1109/jlt.2023.3316353
+243857	Two and Three-Input All-Optical Logic Gates on a Planar Three-Core Photonic Crystal Fiber	10.1016/j.ijleo.2017.10.067
+245459	Photonic security system using spatial codes and remote coded coherent optical communications	10.1117/1.600853
+246326	Simple and reconfigurable all-optical logic gate	10.1016/j.optlastec.2023.110297
+246625	Adaptive reconfiguration and full control of light structures in optical fibers with programmable silicon photonics	10.1364/optica.546823
+247397	Demonstration of an optical directed half-subtracter using integrated silicon photonic circuits	10.1364/ao.57.002564
+249388	Equivalent Representation of Mode Coupling in Two-Dimensional Bulk Waves Using Unitary Matrix with 4 ×4 Elements	10.1143/jjap.40.3505
+251625	Tutorial: How to build and control an all-fiber wavefront modulator using mechanical perturbations	10.1088/2515-7647/ad5774
+255797	Inverse design of photonic crystal fibers for dispersion engineering using neural networks	10.1016/j.optcom.2025.131891
+256034	Cascadable and reconfigurable photonic logic gates based on linear lightwave interference and non-linear phase erasure.	10.1364/oe.18.013600
+256063	All-Optical Logic Gates and Boolean Expressions in a Photonic Mach-Zehnder Interferometer	10.1515/joc-2017-0032
+256104	High Contrast Optical “OR” Logic Gates Using a Photonic Crystal Fiber Modulated by PAM-ASK	10.1515/joc-2013-0158
+256946	Photonic chip based all-optical XOR gate for phase-encoded signals	10.1364/ofc.2011.owg2
+257263	Optical Logic Devices Based on Photonic Crystal	10.5772/34037
+257423	Operation bandwidth optimization of photonic differentiators.	10.1364/oe.23.018925
+257601	Work distribution in a photonic system	10.1103/physreva.94.042305
+257641	Characterization of a photonics E-field sensor as a near-field probe	10.23919/amtap.2017.8123720
+257830	Design of XOR Photonic Gate using Highly Nonlinear Fiber	10.3390/electronics8020215
+257885	On-chip scalable mode-selective converter based on asymmetrical micro-racetrack resonators	10.1515/nanoph-2020-0040
+258006	Design and experimental analysis of multimode interference-based optical splitter for on-chip optical interconnects	10.1117/1.oe.59.10.105102
+258193	Design Of Clocked Hybrid (D/T) Flipflop Through Air Hole Paradigm Photonic Crystal	10.31838/jvcs/03.02.03
+258261	High Performance Optical Filters Using Three Waveguide Coupled Sagnac Loop Reflectors	10.1109/jlt.2021.3066256
+258316	Free-spectral-range-free filters with ultrawide tunability across the S + C + L band	10.1364/prj.420005
+258335	Subpicosecond flat-top pulse shaping using a hybrid plasmonic microring-based temporal differentiator	10.1364/josab.36.001738
+258343	Flat-top interleavers based on single MMIs	10.1117/12.2544784
+258378	3D imaging via silicon-photonics-based LIDAR	10.1117/12.2591284
+258395	Perspective paper: Can machine learning become a universal method of laser photonics?	10.1016/j.yofte.2021.102626
+258735	Z-domain mathematical modeling and performance analysis of ripple ring resonator (RRR) with design of all-optical arithm	10.1016/j.ijleo.2021.166532
+258889	Non-blocking programmable delay line with minimal dead time and tens of picoseconds jitter.	10.1063/5.0056828
+258894	On-Chip Cascaded Bandpass Filter and Wavelength Router Using an Intelligent Algorithm	10.1109/jphot.2021.3100357
+259010	Free Space Optical Communication using Photonic Integration	10.1109/ipc60965.2024.10799851
+259041	Ultra-compact optical full-adder based on directed logic and microring resonators.	10.1364/ao.510590
+259079	High extinction ratio thermo-optic based reconfigurable optical logic gates for programmable PICs	10.1063/5.0086185
+259120	An Integrated Optical Circuit Architecture for Inverse-Designed Silicon Photonic Components	10.3390/s23020626
+259321	Comb-Like Hybrid Plasmonic Ring Resonator for Large and Voltage Tunable Group Delay	10.1109/tnano.2023.3259006
+259736	Integrated bionic LiDAR for adaptive 4D machine vision	10.1038/s41467-025-66529-7
+259787	Silicon Photonics for Inter/Intra-Chip Wireless Communication Using RF On-Chip Antennas	10.1109/jphot.2024.3376368
+262825	High skirt selectivity photonics-based bandpass filters	10.1109/mwp.2002.981828
+262830	Two-dimensional field mapping of microstrip lines with a band pass filter or a photonic bandgap structure by fiber-optic	10.1109/mwp.2000.889825
+262949	Waveguide binary photonic true-time-delay lines using polymer integrated switches and waveguide delays	10.1117/12.259005
+263229	10,000 parallel heterodyne system for instantaneous photonics-based acquisition of near-fields images over microwave dev	10.1109/apmc.2006.4429710
+264624	Convey vector personalities - FPGA acceleration with an openmp-like programming effort?	10.1109/fpl.2012.6339259
+265489	ToF LiDAR for Autonomous Driving	10.1088/978-0-7503-3723-6
+265893	High Q-factor ring resonator nested in Mach-Zehnder interferometer based on Ge2Sb2Te5 phase change material for realizat	10.1088/1402-4896/add396
+268893	Design of a Compact Nonvolatile Four-Input Logic Element Using a Magnetic Tunnel Junction and Metal-Oxide-Semiconductor 	10.7567/jjap.51.04dm02
+270311	Spatially variant deblur and image enhancement in a single multimode fiber imaged by deep learning.	10.1364/ol.469034
+270321	Tapered waveguide design for mode conversion in mode division multiplexing (MDM)	10.1080/02726343.2021.1986783
+270348	Silicon-based wavelength division multiplexer by exploiting mode conversion in asymmetric directional couplers	10.1364/osac.1.000092
+275273	Photonic Integrated Circuit FMCW Lidar On A Chip
+275379	All-optical signal processing using phase-change nanophotonics	10.1109/icton.2017.8024746
+275413	Cascaded subarray design and control method for power efficient, thermal crosstalk optimized optical phased array.	10.1364/oe.499921
+275421	Photonic integrated interference imaging system based on front-end S-shaped microlens array and Con-DDPM.	10.1364/oe.530187
+276403	Large tunable delay of an RF photonic signal with 130 GHz bandwidth using silicon microresonators	10.1364/cleo.2010.cwg3
+276719	Continuous wave sub-THz photonic generation with VCSEL-based optical frequency comb	10.1049/el.2013.1896
+277022	SOA Photonic Integration on MZI Switching Structures inrealizing Optical (XOR, AND, OR) Logic Gates in Optical Networks
+277128	Optimal design and performance study of a low-index-contrast MMI optical coupler	10.1109/ifost.2014.6991110
+277191	High-power MUTC photodetectors for RF photonic links	10.1117/12.2214424
+277771	Space-time-domain observation of high-speed optical beam scanning in a thermo-optic Si photonic crystal slow-light beam 	10.1364/ol.431616
+277999	Reconfigurable unitary transformations of optical beam arrays	10.1364/fio.2022.fm5b.4
+278117	Design of an optical Toffoli gate for reversible logic operation using silicon photonic integrated circuits	10.1117/12.2586644
+278230	Si photonic crystal optical antenna serial array and frequency-modulated continuous-wave light detection and ranging act	10.1063/5.0065131
+278581	A transmitter and receiver for lunar communications on the ANU optical ground station	10.1117/12.2649591
+279482	Monolithically Integrated Silicon Photonic Biaxial FMCW LiDAR for Scalable 3D Sensing	10.1364/ofc.2025.th4a.5
+279557	Toward intelligent electronic-photonic design automation for large-scale photonic integrated circuits: from device inver	10.1117/12.3066105
+283428	Photonic delay line using electrically switched gratings in polymer dispersed liquid crystals	10.1117/1.601978
+283437	Many positional summator functioning on electromagnetic modes closed in a 1D photonic crystal	10.1109/ecoc.2001.989703
+285273	Gain-enabled optical delay readout unit using CMOS-compatible avalanche photodetectors	10.1364/prj.463832
+285647	Electrical Programmable Multi-Level Non-volatile Photonic Random-Access Memory	10.48550/arxiv.2203.13337
+286160	Design of Efficient All Optical Switching Encoder Using XOR gate based on SOA Non Linearity	10.1364/photonics.2016.th3a.27
+288753	Design of a 8-channel demultiplexer with ultra highly quality factor and low crosstalk for DWDM applications	10.1007/s11082-021-03018-3
+289195	Dispersion peculiarities of hybrid modes in a circular waveguide filled by a composite gyroelectromagnetic medium	10.1080/09205071.2017.1285726
+289709	Note: Tunable overlapping half-ring resonator	10.1063/1.4825347
+292398	Tunable mode control through myriad-mode fibers	10.1109/jlt.2021.3057615
+298261	Revolution of optical computing logic gates based on its applications: an extensive survey	10.1117/1.oe.61.11.110901
+298699	Design of compact tunable wavelength division multiplexing photonic phased array switches using nano-electromechanical s	10.1007/s11082-013-9865-z
+299340	A Novel All Optical AND Logic Gate Based on Nonlinear Photonic Crystal	10.1166/sl.2011.1775
+299780	Efficient Light Collection and Direction-of-Arrival Estimation Using a Photonic Integrated Circuit	10.1109/lpt.2012.2191148
+299840	Near-Field Antenna Measurements Using Photonic Sensor of Mach-Zehnder Interferometer	10.1155/2012/470541
+299902	Design and Characteristics of Photonic Crystal based Optical NOT Logic Gate
+299908	TECHNOLOGY Performance Analysis of 2D Photonic Crystal Optical Not Logic Gate
+299942	Bandwidth-tunable optical filters in silicon photonics	10.1364/cleo_si.2012.ctu2a.5
+300089	Photonic integrated circuit on InP for millimeter wave generation	10.1117/12.2036571
+300116	Design, simulation, and fabrication of nano-scale silicon-on-insulator (SOI) integrated photonic phased array switch ele	10.1117/12.2041748
+300237	Exclusive OR circuit for optical signals using combined technology of photonics and electronics	10.1049/el.2013.2616
+300350	Function-transformable photonics integrated devices for intelligent, flexible-grid, multi-rate DWDM optical networks	10.1109/wocc.2014.6839938
+300685	All-optical XOR and OR by Mach-Zehnder Interferometer engineered photonic crystal fibers	10.1016/j.optlastec.2017.03.012
+300919	A Fast Calibration Method for Photonic Mixer Device Solid-State Array Lidars	10.3390/s19040822
+300964	Fully Integrated Stokes Vector Receiver for 400 Gbit/s	10.1364/ofc.2019.tu3e.2
+301495	Multi-Stage Mach-Zehnder Based Continuously Tunable Photonic Delay Line	10.1007/s11277-021-09061-3
+301704	Design of Silicon TE0/TE1 Mode Router Using Mach-Zehnder and Multimode Interferometers	10.31130/ict-ud.2021.128
+301710	Silicon photonics based 1-bit digital comparator using micro-ring resonator structures	10.1117/12.2607285
+301983	A novel design of all logic gates in honeycomb photonic crystal and independent of polarization modes (TE/TM) for optica	10.1016/j.optlaseng.2022.107345
+302117	Temperature response of all-optical XOR logic function based on different semiconductor optical amplifiers	10.1080/09500340.2022.2090630
+302173	Ultraflat bandpass, high extinction, and tunable silicon photonic filters.	10.1364/oe.469864
+302246	A primal-dual data-driven method for computational optical imaging with a photonic lantern	10.1093/pnasnexus/pgae164
+302303	PoBO: A Polynomial Bounding Method for Chance-Constrained Yield-Aware Optimization of Photonic ICs	10.1109/tcad.2021.3137358
+302316	Mode division (de)multiplexer based on transverse mode conversion in photonic crystal using asymmetric directional coupl	10.1364/ao.494224
+302338	Design Consideration, Numerical and Experimental Analyses of Mode-Division-Multiplexed (MDM) Silicon Photonics Integrate	10.3390/s23062965
+302566	Silicon-Integrated 8-Channel 6-bit Tunable Optical True-Time Delay Lines with High Switching Speed and Low Loss	10.1109/mwp58203.2023.10416568
+302669	A Polymorphic Electro-Optic Logic Gate for High-Speed Reconfigurable Computing Circuits	10.1109/isqed57927.2023.10129380
+302695	Kerr effect based optical switching for the assessment of all-optical sequence generator and decoder circuits	10.1515/joc-2023-0116
+302751	Programmable phase change materials and silicon photonics co-integration for photonic memory applications: a systematic 	10.1117/1.jom.4.3.031208
+302947	Silicon-Nanowire-Type Polarization-Diversified CWDM Demultiplexer for Low Polarization Crosstalk	10.3390/nano13162382
+303012	Inverse-Designed Multidimensional-Division-Multiplexing Photonic Circuits for Dense Integration	10.1021/acsphotonics.5c00761
+303234	Compact silicon photonic-lantern mode (de)multiplexer based on tilt slot waveguide.	10.1364/oe.524632
+303412	Photonics Breakthroughs 2024: Multidimensional Integrated (de)Multiplexers for Optical Fiber Communications	10.1109/jphot.2025.3570958
+306768	Spherical Heisenberg flux of magnetic Heisenberg optical ferromagnetic model	10.1142/s0217979224500796
+308635	Ultrafast Waveguide-integrated pin-Photodiodes and Photonic Mixers from GHz to THz Range	10.1049/ic:20070207
+310294	Silicon photonic filters based on cascaded Sagnac loop resonators
+311460	Micro-Ring Resonator based Digital Photonic Half Adder Demonstration	10.1364/fio.2018.jtu2a.80
+311674	Broadband phase shifter based on SiN-MoS2 integrated racetrack resonator	10.1364/ol.490025
+311703	Ultra-Compact LADAR Systems for Next Generation Space Missions
+311875	Extendable neural network and flexible extendable neural network in nanophotonics	10.1016/j.optcom.2021.127671
+312825	Lensless multimode fiber imaging based on wavefront shaping	10.35848/1882-0786/ac19d4
+312871	Focus quality in raster-scan imaging via a multimode fiber.	10.1364/ao.458146
+312997	High contrast multimode fiber imaging based on wavelength modulation.	10.1364/ao.398490
+315189	Binary amplitude phase-only filter with high multiobject discrimination capability	10.1117/1.601755
+318803	Hall sign reversal in certain metamaterials	10.1063/pt.3.3611
+320969	Realistic Photonic Filter Design Based on Allpass Substructures With Waveguide Loss Compensation	10.1109/jlt.2013.2291818
+321116	Motion stage precision prediction for photonic integrated circuit assembly	10.1007/s10845-024-02539-4
+321142	Ultra-Fast All-Optical Symmetry 4×2 Encoder Based on Interface Effect in 2D Photonic Crystal
+321348	Three-dimensional mode-division multiplexing system.	10.1364/oe.488605
+321368	Coherent lidar for ride-hailing autonomous vehicles	10.1117/12.3048194
+321442	Proposed model of all optical reversible and irreversible modules on a single photonic circuit	10.1515/joc-2020-0249
+321621	High performance optical filters based on advanced coupled Sagnac loop waveguide reflector structures	10.1117/12.2584020
+323066	Investigation of a simultaneous multifunctional photonic logic gate based on bidirectional FWM	10.1016/j.optcom.2013.06.029
+323249	Dual vertical slot modulator for millimeter wave photonics	10.1117/12.914425
+323458	All-Optical Logic Gates Based on Phase Difference between Beams in Two-Dimensional Photonic Crystal Waveguides
+323703	Fully Photonic Wireless Link for Transmission of Synchronization Signals	10.13164/re.2016.0018
+323816	Plasmonic Modulators for Microwave Photonics Applications	10.1364/acpc.2017.su1e.2
+323925	Towards an Integrated Photonic LIDAR Chip	10.1364/aio.2015.aiw4c.1
+324088	Ultra-Fast All-Optical Half Subtractor Based on Photonic Crystal Ring Resonators
+324091	Design and Performance Analysis of All-Optical NAND Logic Gate Using 2-D Photonic Crystal	10.1166/asem.2019.2352
+324479	Hybrid Imaging-Based Beam Steering System using a Sparse Photonic Integrated Circuit Outcoupling Array	10.1364/cleo_at.2020.jth2b.25
+324786	An Improved Calibration Method for Photonic Mixer Device Solid-State Array Lidars Based on Electrical Analog Delay	10.3390/s20247329
+324794	Automated logic synthesis for electro-optic computing in integrated photonics	10.1117/12.2510363
+324871	Modeling of polarization-rotation based photonic D flip-flop using a compact micro-ring resonator	10.1109/nusod52207.2021.9541469
+325019	Cascaded Tunable Optical Delay Line based on a Racetrack Resonator with Tunable Coupling and Stable Wavelength	10.3390/app9245483
+325258	Design of photonic crystal OR gate with multi-input processing capability on a single structure	10.1016/j.matpr.2021.04.252
+325391	A Low-Cost High-Resolution Solid-State Lidar With Wavelength Division Multiplexed Components and Interleaved Orthogonal 	10.1109/jlt.2021.3133462
+325477	Application of the TDFA window in true optical time delay systems.	10.1364/oe.463698
+325750	Optical Phased Array for 905-nm LIDAR applications integrated on 300mm Si-Photonic Platform	10.1364/ofc.2022.th1e.5
+325826	Silicon-rich silicon nitride CMOS platform for integrated optical phased arrays	10.1117/12.2578251
+325899	Phase-Change Nanophotonic Circuits With Crossbar Electrodes and Integrated Microheaters	10.1109/led.2022.3218626
+326261	Optical Binary Switched Delay Line based on Low Loss Multimode Waveguide	10.1364/ofc.2022.th1d.2
+326311	Gallium arsenide optical phased array photonic integrated circuit.	10.1364/oe.492556
+326397	Photonic Layer Security in High-Speed Optical Communications	10.1109/jlt.2024.3520900
+326502	Wavefront Sensing and Correction via Compressive Sensing and Advanced Photonic Devices	10.1109/iccworkshops57953.2023.10283690
+326662	Investigation of Modified Uni-Traveling Carrier Photodiode for Cryogenic Microwave Photonic Links	10.1364/optcon.502533
+326927	Implementation of 3-bit asynchronous binary up-down counter using Electro-Optic Effect based Mach-Zehnder Interferometer	10.1109/raeeucci57140.2023.10134003
+327247	Large-Scale Optical Phased Array Based on a Multi-Layer Silicon-Nitride-on-Silicon Photonic Platform	10.1364/ofc.2024.m4b.1
+327299	Continuously tunable silicon waveguide optical switched delay line based on grating-assisted contradirectional coupler.	10.1364/oe.516551
+327438	On-chip silicon photonic micro-ring processor lights up optical image encryption.	10.1364/ol.525962
+327530	“There’s plenty of room at the bottom”: deep brain imaging with holographic endo-microscopy	10.1117/1.nph.11.s1.s11504
+327726	Exploring the Frontier of Integrated Photonic Logic Gates: Breakthrough Designs and Promising Applications	10.3390/technologies13080314
+327754	Programmable on-chip synthesis and reconstruction of partially coherent two-mode optical fields
+327784	A Compact Mode Controller (Switch) Using an Inverse-Designed 2-Mode Y-Junction	10.1109/jlt.2023.3327120
+327869	Advances in Semiconductor Optical Amplifier Technologies for All-Optical Logic Gate Implementations: A Comprehensive Rev	10.3390/nano16030202
+328326	PICBench: Benchmarking LLMs for Photonic Integrated Circuits Design	10.23919/date64628.2025.10992854
+330480	Design and Study of Whole Optical XOR Logic Gate of Two Dimensional Photonic Crystals	10.3788/fgxb20183912.1772
+331187	Parity-Time Symmetry Enabled Band-Pass Filter Featuring High Bandwidth-Tunable Contrast Ratio	10.3390/photonics9060380
+333433	Modeling GaAs/GaAlAs low-threshold photonic bandgap optical logic gates
+333532	Synthesis of direct-coupled-resonators bandpass photonic filters	10.1109/leos.2000.894048
+334059	Photonic Encryption using All Optical Logic	10.2172/918388
+334100	RF Photonics for Lidar Systems : Optically Pre-Amplified Dual-Frequency Lidar-Radar
+334241	Semiconductor optical amplifier based photonic logic devices (Invited Paper)	10.1117/12.603066
+334347	Highly dispersive photonic crystal waveguides and their applications in optical modulators and true-time delay lines	10.1117/12.643080
+334428	Ultra-wideband GCPW-MS-GCPW transitions on Si wafers for microwave photonic components
+334745	Dynamic 3D-Vision	10.5772/4995
+335492	Design and demonstration of a data integrated video sensor	10.1117/12.538712
+336485	On-chip photonic filter design via objective-first algorithm	10.1117/12.2321029
+336797	SiN Integrated Photonics for near-infrared LIDAR	10.1109/icsj.2018.8602596
+336853	PMD and PDL Emulation using Integrated Variable Delay Lines	10.1364/ipr.2003.imc5
+337284	Integration of microcombs with PCMs: Strategies, architectures, and performance	10.1142/s0218863525300038
+337440	New Lidar Reveals Seasonal Temperature Variations in a Mid-latitude Mesopause Region	10.1364/opn.5.12.000023
+337523	Design, Simulation and Analysis of a 4 to 2 Digital Electro-Optic Encoder	10.1109/scored.2018.8710800
+338021	High-Speed Photodiodes for Microwave Photonics	10.1109/ecoc.2018.8535391
+338765	Optical phase-space-time-frequency tomography	10.1364/oe.19.007480
+347294	Understanding propagation and negative refraction in metamaterials through time-domain simulation [Backscatter]	10.1109/mmm.2014.2309378
+347755	Fano resonance and metamaterial cells equivalent circuits	10.1109/ukrmico47782.2019.9165428
+348522	Beyond Green’s Functions: Inverse Helmholtz and “Om” ॐ-Potential Methods for Macroscopic Electromagnetism in Isotropy-Br	10.3390/photonics12070660
+348608	On-chip multi-band mode-division multiplexed optical interconnect using ultra-broadband inverse-designed digital metamat	10.1364/prj.562457
+349968	On-chip mode-division multiplexing link employing bridged subwavelength grating for TM polarization	10.1088/1361-6463/ac2402
+350327	Simultaneous realization of a multifunctional photonic logic gate based on bidirectional FWM	10.1109/pho.2011.6110584
+350761	The principle of signal conversion in photonic telecommunication devices using volumetric Fourier holograms	10.30898/1684-1719.2023.12.12
+351971	Ultra-wideband coplanar microstrip transitions for connectorizing microwave photonic components based on thin polymer an
+352580	90ps tunable true-time delay line based on photonic crystals	10.1364/cleo.2010.ctuhh6
+353009	Optical NOR Logic Gate Based on Dual Circular Photonic Crystal Ring Resonator
+353363	Photonic XOR with inherent loss compensation mechanism for memory cell implementation in a standard nanoscale very large	10.1364/ol.38.001473
+353510	Design and Analysis of All Optical Logic Gates Based On 2-D Photonic Crystals
+353769	All-optical basic gates and XOR gate using SOA based Mach-zehnder Interferometer	10.1109/iccsp.2014.6950065
+354367	Efficient Reversible Multiplexer Design Using proposed All- Optical New Gate	10.9790/2834-1104014551
+354460	Development of Non-Mechanical Beam Steering and LiDAR Based on Photonic Crystal and Si Photonics	10.1109/icton.2019.8840206
+354663	Photonic configurable logic block for digital photonic integrated circuits	10.1049/el.2020.2014
+354835	Nonlinearity effect on dual photonic crystal fiber coupler for generating fully optical logic gates	10.1002/mop.32101
+355315	Investigations with Reversible Feynman Gate and Irreversible Logic Schematics	10.1515/joc-2017-0106
+355425	Si PIC Based on Photonic Crystal for LiDAR Applications	10.1364/ofc.2020.m4h.1
+355476	Photonic-Integrated and Highly-Scalable FMCW LiDAR Concept based on Titled Grating Couplers	10.1109/ecoc52684.2021.9606007
+355582	Efficient and Compact SR-flip Flop Optical Memory Based Photonic Crystals Platform	10.21203/rs.3.rs-210007/v1
+355700	Design of Photonic Filters based on Integrated Coupled Sagnac Loop Reflectors	10.1109/jlt.2020.3037559
+355789	Microring Optical Phase-Shifters With Low Driving-Voltage, Low Insertion Loss, and Small Residual Amplitude Modulation	10.1109/jlt.2021.3098347
+356110	Terahertz signal generation based on a microwave photonic system with add-drop microring resonator	10.1002/mop.32375
+356447	Triply resonant coupled-cavity electro-optic modulators for RF to optical signal conversion.	10.1364/oe.385856
+356587	Photonic Integrated Circuits for Terahertz Communication: The Hybrid Integrated Microwave Photonic approach	10.1364/ofc.2021.f4f.4
+356623	Efficient silicon photonic waveguide switches for chip-scale beam steering applications	10.1109/edtm50988.2021.9421010
+356649	Nonlinear Switching Structure-Based All-Optical Modulus-3 Counter	10.1109/icemce57940.2023.10434059
+356823	Indoor Lidar Plenoptic Array Based on Time-of-Flight Reflection	10.1109/jphot.2022.3215482
+356904	Design and Simulation of SOA based Optical NAND gate for photonics FPGA	10.1109/incet51464.2021.9456174
+356963	Ultra-Fast Tunable Optical Delay Line Based on Cascaded Silicon Microdisk Resonators	10.1109/jphot.2023.3300898
+356976	Broadband Port-Selective Silicon Beam Scanning Device for Free-Space Optical Communication	10.1587/transele.2022oci0001
+357011	1 × 2 Switchable Dual-Mode Optical 90° Hybrid Device Based on Thermo-Optic Phase Shifters and 2 × 2 MMI Couplers on SOI 	10.1109/jphot.2021.3055691
+357200	Design of Integrated All Optical JK Flip Flop using 2D Photonic Crystals	10.21608/jesaun.2024.278058.1320
+357216	SiN-based integrated optical phased array for 2D beam steering at 905nm	10.1109/ipc57732.2023.10360679
+357309	Contribution to the Improvement of the Correlation Filter Method for Modal Analysis with a Spatial Light Modulator	10.1088/1742-6596/2407/1/012013
+357321	Gradient-Based Power Efficient Functional Synthesis for Programmable Photonic Circuits	10.1109/jlt.2024.3400942
+357434	Optimizing the Design of a Silicon-Photonics Interleaver Circuit	10.1109/nrsc57219.2022.9971168
+357435	Rapid-calibration optical tunable delay line on 3-µm-thick SOI photonic platforms.	10.1364/oe.522140
+357454	Research on Photon-Integrated Interferometric Remote Sensing Image Reconstruction Based on Compressed Sensing	10.3390/rs15092478
+357547	Design and simulation of the all-optical XOR logic gate by XPM mechanism using photonic crystal semiconductor optical am	10.1142/s0218863522500138
+357876	Optical Wireless Transmission of 8 Gbps Using Array of Large Grating Couplers on Silicon Photonics for Light Collection	10.1109/ecoc66593.2025.11263125
+357886	Instantaneous Material Classification Using a Polarization-Diverse RMCW LIDAR	10.3390/s24175761
+357936	All-optical logic gates for extreme ultraviolet switching via attosecond four-wave mixing.	10.1364/oe.580232
+358241	High-Speed All-Optical Encoder and Comparator at 120 Gb/s Using a Carrier Reservoir Semiconductor Optical Amplifier	10.3390/nano15090647
+358306	Optimizing of laser source parameters for FMCW automotive LiDARs	10.1117/12.2650030
+358352	Photonic Signal Processing in Phase-Coded Lidar System	10.3390/photonics10050598
+358357	Modelling and optimization of Ge/GaAs uni-travelling carrier photodiodes	10.1038/s41598-025-93960-z
+358389	Distributionally Robust Circuit Design Optimization under Variation Shifts	10.1109/iccad57390.2023.10323948
+358463	10-m in-door high-accuracy distance measurement using Si optical phased array for LiDAR application	10.1117/12.2647676
+358465	Passive Achromatic Phase Shifter Fabricated Using Ultrafast Laser Inscription	10.1109/jlt.2025.3534653
+358850	OWC WDM and Coherent Transmission Using IMOS Surface Grating Coupler for Light Collection	10.1109/jlt.2025.3566966
+359023	On-chip control of the coherence matrix of four-mode partially coherent light: rank, entropy, and modal Stokes parameter
+359093	A large-scale coherent 4D imaging sensor	10.1038/s41586-026-10183-6
+359332	Creation of Low-Loss Dual-Ring Optical Filter via Temporal Coupled Mode Theory and Direct Binary Search Inverse Design	10.3390/photonics12070681
+359476	Reconfigurable Three-Mode Converter for Flexible Mode Division Multiplexing Optical Networks	10.1109/jphot.2024.3428912
+359561	Supermode-Division-(de)Multiplexing With a Multi-Core Silicon Photonic Bus Waveguide	10.1109/jlt.2024.3354811
+359688	Integrated adaptive coherent LiDAR for 4D bionic vision
+359907	Enhanced three-channel dual-polarization silicon photonic balanced receiver for long-range FMCW laser ranging systems	10.1016/j.optlastec.2024.112131
+360193	High-Speed Multimode Fiber Imaging Using Binary-Modulated Silicon Photonics Optical Phased Array	10.1002/lpor.202402206
+367673	Photonic logic NOR gate using two symmetric microring resonators	10.1364/ol.29.002779
+369158	OPTICAL CAD TOOLS FOR MICROWAVE PHOTONIC FILTERS	10.1142/9789814289795_0017
+369236	Microwave Photonic Characterization of High Temperature Superconducting Optoelectronic Devices
+369379	Microwave photonics processing controlling the speed of light in semiconductor waveguides	10.1109/icton.2009.5185046
+369813	Terahertz Photonic Signal Generation Employing InAs/InP Quantum Dash Laser	10.1109/acp.2018.8596128
+371874	InGaAs/InP Modified Uni-Travelling-Carrier Photodiode with a Cliff Layer	10.7274/2r36tx33k81
+372068	Demonstration of digital optical D flip flop based on photonic micro-ring resonator	10.23919/icact.2018.8323855
+372895	3D integrated silicon photonic unit cell with vertical U-turn for scalable optical phase array	10.1364/cleo_si.2018.sm3i.6
+373182	InP-based modulator array antennas at 1.06 μm	10.1109/iciprm.1998.712732
+373599	Efficient Reversible Multiplexer Design Using proposed AllOptical New Gate	10.9790/2834-1104014551
+373862	Reversible full-adder using lithium-niobate based Peres gate	10.1364/photonics.2016.tu5f.2
+374550	Towards Large-Language Model Assisted Layout of Silicon Photonic Integrated Circuits	10.1007/978-3-031-63378-2_72
+375397	Designing all Optical Half Adder Based on Photonic Crystal Ring Resonator	10.21203/rs.3.rs-1284840/v1
+376388	Control the normalized polarization ratio of a focal spot in speckle field formed by non-polarization-maintaining multim	10.1088/2040-8986/ab0eb1
+376599	Advantages of internal reference in holographic shaping ps supercontinuum pulses through multimode optical fibers	10.1364/oe.528043
+376616	Funnelling super-resolution STED microscopy through multimode fibres
+376822	Implementation of optimized binary amplitude phase-only filters in phase-only modulators	10.1117/12.281274
+390626	Gigahertz tuning of on-chip RF photonic delay line	10.1364/cleo_si.2017.sm1o.3
+390776	High-Resolution and Compact Integrated FMCW-LiDAR Chip with 128 Channels of Slow Light Grating Antennas	10.1109/vlsitechnologyandcir46783.2024.10631388
+390904	Optical and THz Integrated Circuits for Mode-Dependent Free-Space Communications	10.1109/jlt.2025.3530275
+391475	Manufacturable Inverse Designed Si Photonic Devices	10.1364/ofc.2025.tu2g.1
+391844	Design of Si-photonics-based logic gates using micro-ring resonator structures	10.1117/12.2541826
+392422	Step-like beam scanning in a slow-light grating beam scanner for a FMCW LIDAR.	10.1364/ol.461112
+392563	Analysis of Photonic Circuit Losses with Machine Learning Techniques
+393974	Tunable photonic RF phase shifter using silicon microring resonator	10.1117/12.847168
+393997	The Research on OCDMA Encoder/Decoder Based on Photonic Crystal Waveguides	10.3788/aos20103010.2879
+394093	On-chip tunable delay lines in silicon photonics	10.1364/laop.2010.wd1
+394120	Integration of a Tunable, Optical Delay Generator in a Silicon Photonics Platform	10.1364/iprsn.2011.iwe5
+394152	Comparison of Cascade, Baseline, and Lattice Architectures for Ultra-Compact RF Photonic Filters on SOI	10.1364/iprsn.2011.imd3
+394200	Potential and limitations of photonic integrated filters	10.1109/ico-ip.2011.5953801
+394572	Advantages and disadvantages of two different photonic logical circuits based on double-slit interferometer	10.1117/12.882112
+394847	Photonic Materials and Devices for RF (mmW) Sensing and Imaging
+394926	DESIGN AND SIMULATION 4-CHANNEL DEMULTIPLEXER BASED ON PHOTONIC CRYSTALS RING RESONATORS
+395102	Optimization of filter architecture for high-order RF-photonic filters on SOI	10.1109/pho.2011.6110598
+395218	Photonic comparator by square-wave synthesis	10.1109/eeei.2010.5662197
+395315	Numerical analysis of operation of metallic electrodes in Fabry-Perot electro-optical modulator of microwave-photonic re	10.1109/icton.2012.6253781
+396000	Demonstration of reconfigurable directed logic in silicon photonic integrated circuits	10.1364/cleo_si.2012.ctu3i.3
+396186	160-Gb/s optical OFDM demultiplexer based on photonic ring resonators	10.1109/noc.2012.6249919
+396304	Reconfigurable Four-Input Photonic Logic Minterms and Maxterms Generation Using SOAs	10.1109/lpt.2012.2191539
+396783	High-Power Integrated Photodetectors for Microwave Photonics Applications	10.1364/iprsn.2014.im4a.5
+396861	High-speed fourth-order photonic differentiator based on silicon self-coupled optical-waveguide resonator	10.1109/group4.2014.6961963
+396865	Silicon-based on-chip electrically tunable phase-shifted waveguide Bragg grating for integrated microwave photonic appli	10.1109/mwp.2016.7791267
+397156	Photonic and or gate by using fiber coupler	10.11113/jt.v74.4715
+397214	A Big-Data Approach to Handle Many Process Variations: Tensor Recovery and Applications
+397247	Implementing All-Optical New Reversible Gate using SOA-MZI Architecture	10.17485/ijst/2016/v9i40/94646
+397459	Integrated photodiodes for microwave photonics applications	10.1109/ipcon.2017.8116023
+397614	Photonic integration for Phased Array Systems	10.1109/ipcon.2015.7323653
+398157	Analysis of an All-Optical Logic Gate Using a Photonic Crystal Fiber Modulated by Pulse Width Modulation	10.1166/asem.2019.2333
+398200	Signal Encryption Opportunities for Photonic Networks	10.1364/networks.2020.netu1b.2
+398261	SCALABLE: Self-Calibrated Adaptive LIDAR Aperture Beamsteering Light Engine	10.1364/cosi.2019.cth2a.5
+398352	Band-pass photonic filter based on a ring resonator assisted with an asymmetric MZI	10.1117/12.2564985
+398734	Performance robustness analysis in machine-assisted design of photonic devices	10.1117/12.2508602
+398836	Design and Simulation of Two-Dimensional Photonic Crystal All-Optical Logic Gates	10.3788/lop56.182301
+398976	Inverse-Designed Optical Interconnect Based on Multimode Photonics and Mode-Division Multiplexing	10.1364/cleo_si.2020.sm4j.1
+399008	WE1.1 - Manipulating Free-space Optical Beams with a Silicon Photonic Mesh (Invited)	10.1109/phosst.2019.8795053
+399082	Advances in MUTC technology (Conference Presentation)	10.1117/12.2546524
+399095	Evolution of Adder and Subtractor Circuit Using Si3N4 Microring Resonator	10.1515/joc-2019-0028
+399263	A Numerical Simulation Design Demonstrated in System Level of 40Gbps Silicon Two-Mode Demultiplexer Using Slot Phase Shi	10.1109/iscit.2019.8905181
+399294	Advanced Integrated Photonic Filters Designed with Coupled Sagnac Loop Reflectors	10.36227/techrxiv.12885479
+399534	Design and Simulation of All Optical Encoder Based on Photonic Crystal Couplers
+399753	An all optical photonic crystal half adder suitable for optical processing applications	10.1515/joc-2020-0261
+399794	Spectral Shaping of Advanced Optical Filters with Integrated Coupled Sagnac Loop Reflectors in a Self-Coupled Nanowire	10.21203/rs.3.rs-441194/v1
+399809	Archimedean spiral waveguide as a phase shifter for Optical Phased Arrays	10.1109/imoc53012.2021.9624783
+399836	Dual-Comb Laser Sources: Active Stabilization of Terahertz Semiconductor Dual-Comb Laser Sources Employing a Phase Locki	10.1002/lpor.202170026
+400216	HYBRID MODELING AND DESIGN OPTIMIZATION OF CHIP LEVEL OF μs LONG OPTICAL DELAYS FOR REALIZATION OF INTEGRATED OPTOELECTR	10.2528/pier21072005
+400532	2 to 4 Digital Optical Line Decoder based on Photonic Micro-Ring Resonators	10.23919/icact48636.2020.9061480
+400554	Robust, ultralow-loss, and broadband light-recycling for a nanophotonic delay line.	10.1364/ol.457213
+400587	Theoretical analysis and experimental study on 3D real time imaging of photonic array	10.1117/12.2623635
+400901	Photonic crystal based design of a 3-bit all-optical parity checker and generator for all-optical computing.	10.1364/ao.476344
+401144	FMCW LiDAR Chip with SLG Beam Scanner	10.1109/cleo-pr62338.2022.10431968
+401161	Real-time imaging of mid-range LiDAR using single-chip beam scanner	10.1364/cleo_at.2022.ath2l.6
+401301	Silicon Photonics Optical Phase Array and Optical Nano-Antenna Array for a Multimode Fiber Imaging System	10.1109/tencon55691.2022.9977605
+401360	On-chip silicon nitride optical phased array as a broadband near-infrared spectrometer	10.1117/12.2647270
+401411	High Density Integration/Multi-Function Assemblies, Photonics, and mm-Wave components	10.1109/ims37962.2022.9865563
+401414	Monolithically Integrated Silicon Photodiodes For Terahertz Electronic-Photonic Integrated Systems	10.1109/irmmw-thz50927.2022.9895657
+401417	An Integrated Tunable Delay Line for Photonic Computing on 45 nm CMOS based Silicon Photonics Platform	10.1109/icee56203.2022.10117665
+401445	E � cient and Compact SR-� ip Flop Optical Memory Based Photonic Crystals Platform	10.21203/rs.3.rs-210007/v1
+401481	Low-Loss Wavelength-Selected Tunable Optical Delay Lines for Microwave Photonic Signal Processing	10.1109/mwp58203.2023.10416638
+401629	Research Paper: Design and Simulation of All Optical Frequency Shift Keying Demodulator by Using Photonic Crystal based 	10.22051/ijap.2021.35417.1199
+401742	Design and analysis of 2 × 1 photonic temporal multiplexer using SOI ring resonator for switching and logical applicatio	10.1117/1.oe.60.9.095102
+401787	Programmable optical switching integrated chip for 4-bit binary true/inverse/complement code conversions based on fluori	10.1364/oe.505459
+401806	Simulation and Numerical Analysis of SOA Based All Optical NAND Gate for High Data Rate Communication	10.4038/jnsfsr.v51i2.11080
+401848	Advanced 3D integration TSV and flip chip technologies evaluation for the packaging of a mobile LiDAR 256 channels beam 	10.1109/ectc51909.2023.00049
+402033	Point Cloud Imaging using Si Photonic Crystal Optical Antenna Serial Array	10.23919/oecc/psc53152.2022.9849890
+402039	Silicon Photonic Tunable Flat-top Filters based on CROW Structures at 2-μm Spectral Range	10.23919/ofc49934.2023.10116544
+402085	High-Speed, Step-Like Optical Beam Scanning Using Si Photonics SLG Beam Scanner for FMCW LiDAR	10.1109/cleo-pr62338.2022.10431929
+402154	Non-Redundant Array of Serpentine Optical Phased Array Beamsteering Tiles for 3-D Computational Lidar Imaging	10.1364/lsc.2022.lstu3c.1
+402282	Dual-Band Photonic Filters With Wide Tunable Range Using Chirped Sampled Gratings	10.1109/lpt.2025.3525549
+402413	Silicon Integrated Adiabatic Asymmetric Taper-Based Mode Multiplexer and Converter	10.1109/lpt.2023.3331116
+402421	GPU Accelerated Simulation of Scene Generation of 3D Photonic Mixer Device Camera	10.17762/ijritcc.v11i9.8341
+402861	INFIERI 2021: Hands-on Lab - LiDAR	10.1088/1748-0221/18/04/c04010
+402970	Flexible Data Rate Allocation Using Non-Orthogonal Multiple Access (NOMA) in a Mode Division Multiplexing (MDM) Optical 	10.3390/s23167259
+403071	Real-time Si photonics nonmechanical FMCW LiDAR with SLG beam scanner and enhanced k-clock sampling	10.1364/cleo_si.2023.sm4p.7
+403119	Experimental Performance Characterization of Optical Multiple-Input-Multiple-Output (MIMO) Processor Using Genetic Algor	10.23919/oecc/psc62146.2025.11109599
+403241	GHz-bandwidth Silicon Photonics Multichannel Filter for Super-Channel Transceiver	10.1109/oecc56963.2023.10209867
+403371	Selecting robust silicon photonic designs after Bayesian optimization without extra simulations.	10.1364/oe.531213
+403374	Design and analysis of Tbps all-optical gray code converter using photonic crystal-semiconductor optical amplifier-Mach-	10.1117/1.oe.62.2.027105
+404329	Low-loss Non-volatile Phase Change Material on Silicon for Neuromorphic Photonics	10.1109/siphotonics60897.2024.10543440
+404363	Ultra-fast, high-response waveguide MUTC photodetector for optical-to-microwave conversion	10.1117/12.3035752
+404613	Integrated polarization-diverse FMCW LiDAR with real-time CFAR for high-reliability long-range detection.	10.1364/oe.587531
+404644	Creation of Low-Loss Triple-Ring Optical Filter via Direct Binary Search Inverse Design	10.3390/s25185895
+404678	Optimal Scanning Pattern for Initial Free-Space Optical-Link Alignment	10.3390/photonics11060540
+404892	Compact SOI Dual-Mode (De)multiplexer Based on the Level Set Method	10.3390/app14010426
+404919	Implementation of universal logic gates using 2:1 photonic multiplexer (MUX) of electro-optic Mach-Zehnder interferomete	10.1007/s12596-023-01642-8
+404930	Frequency encoded Manchester data generation scheme using photonic band gap crystal	10.1007/s12596-025-03016-8
+405132	Optically-reconfigurable integrated optical directed logic computing based on silicon photonics.	10.1364/oe.523683
+405191	End-to-End Physical Design Automation Flow for Yield-Optimized Inverse-Designed Large-Scale Electronic-Photonic Integrat
+405435	Silicon Photonic FMCW LiDAR with Integrated High-Speed Line-Scan Illumination and 2D Coherent Receivers	10.1109/ecoc66593.2025.11263059
+405472	Implementation of logic operations of AND/NAND using cascaded Mach-Zehnder interferometers	10.1117/12.3031099
+405657	High-Performance Wavelength Division Multiplexers Enabled by Co-Optimized Inverse Design
+405759	Simultaneous Enhancement of Viewing Angle and Angular Resolution of Integrated Lidar With Bidirectional Signals and Orth	10.1109/access.2024.3364077
+405905	A reconfigurable grating unit based on a Bragg-grating-assisted Mach-Zehnder interferometer	10.1063/5.0292055
+405925	Practical and Accurate Evaluation of Numerical Aperture and Beam Quality Factor in Photonic Crystal Fibers by Mechanical	10.1109/jphot.2024.3506622
+406016	Realization of Arithmetic Logic Units Using Electro-Optic Microring Resonators in Photonic Circuits	10.1109/access.2025.3528437
+406061	Optical memory and counter using a graphene based hybrid plasmonic temporal integrator	10.1038/s41598-025-88878-5
+406081	Heterodyne detection for optical FMCW LiDAR: tests, analysis, and experimental comparisons between photodetectors and co	10.1117/12.3000056
+406133	A Machine Learning Approach for Efficient Mach-Zehnder Modulator Design	10.37934/araset.64.4.173186
+406199	Design Optimization of Ultra-High-Speed Photonic Devices based on InP Technology using Genetic Algorithms	10.71465/fapm604
+406313	High temperature accelerated degradation modelling and life span prediction of uni-traveling-carrier photodetectors base	10.1088/1402-4896/adeb0a
+406370	Separating partially coherent light
+406526	System trade-offs in a swept source FMCW LiDAR with dispersive OPA beam steering	10.1117/12.3002492
+406548	High-bandwidth nonvolatile optical memory based on MMI-integrated racetrack resonator with embedded ReRAM.	10.1364/oe.575814
+410011	TERACUBE: THz instrument concept for CubeSat	10.5194/epsc2020-350
+412078	Design of 4 * 2 Optical Encoder using Hexagonal Shaped Photonic Crystal Ring Resonator
+418342	Adaptable delay balanced switched photonic control modules for antenna arrays	10.1117/12.283946
+419472	N-bit negative-to-positive programmable photonic differential-group-delay architectures	10.1117/1.2128587
+419666	Photonic field sensors for antenna status detection and dynamic control
+422186	Theoretical Performance of FMCW LiDAR Using Si Photonics and Photonic Crystal Waveguides
+424678	High Power Photodiodes for Microwave Applications	10.1149/ma2014-01/40/1478
+424796	Design and Analysis of All-Optical Universal Logic Gates Using 2D Silicon Photonic Crystal Structures	10.1007/978-981-19-1645-8_1
+424930	Experimental Demonstration of a 12.5 Gb/s Indoor Optical Wireless Communication System with Silicon Integrated Photonic 	10.1364/ofc.2018.m1f.2
+425060	Self-Organized Gold Network-Vanadium Dioxide Hybrid Film for Dynamic Modulation of Visible-to-Near-Infrared Light	10.1002/adpr.202070001
+425330	3-bit Digital Electro-Optic Odd Parity Generator based on Photonic Micro-Ring Resonator	10.1109/icsys47076.2019.8982386
+425504	Electrically Tunable 2×2 Multimode Interference Coupler	10.1063/1.2926870
+425551	High-resolution single-shot ultrafast imaging at ten trillion frames per second	10.48550/arxiv.1807.00685
+426187	Denoising amplification of arbitrary coherent signals using the Talbot effect.
+426250	Investigation on Two Dimensional Photonic Crystal Based All Optical Logic Gates	10.1007/978-981-16-9781-4_14
+426304	Modeling of Small Size and Low Crosstalk Dense Wavelength Division Multiplexing Demultiplexer Based on Photonic Micro Ri	10.1166/jno.2018.2317
+426437	Holographic Laser Radar	10.1364/opn.4.12.000017
+426470	Multi-band MicroPhotonic Tunable Optical Filter	10.1109/delta.2004.10033
+426730	Multimode fibre as a light mode convertor: principles and applications	10.1117/12.928947
+426739	Design of a compact tunable wavelength division multiplexing photonic phased array switch using nano electromechanical s	10.1109/nusod.2013.6633126
+427494	Lumière lente et rapide dans les amplificateurs optiques à semi-conducteurs pour des applications en optique micro-onde 	10.70675/d8612b1dz1b41z48cfz9088zd95edbc8c401
+427511	Over 100 GHz High Power Modified-Uni-Travelling-Carrier Photodiodes for Analog Optic Link	10.18130/v3nv9994x
+428061	Memory Devices: Device-Level Photonic Memories and Logic Applications Using Phase-Change Materials (Adv. Mater. 32/2018)	10.1002/adma.201870238
+428317	All-Optical Flip-Flop Based on Coupled-Mode DBR Laser Diode for Optically Clocked Operation	10.1587/transele.e95.c.218
+428363	Design and Analysis of all Optical Multiplexers using 2D Photonic Crystal
+428606	Ultra-fast Photodiodes under Zero- and Forward-Bias Operations	10.1201/9781351250092-4
+429432	Wavelength Selective Optical Logic	10.1364/opn.3.12.000030
+429642	High-Speed Photodetectors: Self-Biasing and High-Power Behaviour	10.1149/1.3104705
+430394	Large, Wafer-Thin Optical Apertures Leveraging Photonic Integrated Circuits to Replace Telescopes for Communications
+430679	Analysis and optimization of PMD-sensor data for rendezvous applications in space
+431242	Spectral Shaping with Integrated Self-Coupled Sagnac Loop Reflectors	10.31219/osf.io/kbh4v
+431267	Terahertz Semiconductor Dual-Comb Sources with Relative Offset Frequency Cancellation (Laser Photonics Rev. 17(4)/2023)	10.1002/lpor.202370016
+431395	Ultralow Latency Optical Logic Operations with an Ultrasmall Silicon Wire Ψ Gate	10.53829/ntr202010ra1
+432193	Compact Transverse Electric Silicon-on-Insulator Mode Converter for Mode-Division Multiplexer	10.24425/ijet.2022.139878
+432367	Optical Beam Control	10.1002/9781119830429
+432399	Modelling Optical Wireless Communication for In-Body Communications Systems	10.1109/csndsp60683.2024.10636569
+432619	Analysis of 2D Photonic crystal based all optical comparator	10.21203/rs.3.rs-3071186/v1
+432932	Experimental demonstration of a silicon four-mode (de)multiplexer based on cascaded triple-waveguide couplers	10.1364/josab.527911
+432982	Photonic Integrated Circuits for Application in Optical Routing, Computing and Beamforming	10.22215/etd/2021-14338
+433073	Multi-wavelength arbitrary waveform generation through spectro-temporal\n unitary transformations	10.48550/arxiv.1907.02595
+433651	Quality assessment of Aeolus L2A products at Cabo Verde during JATAC and beyond - validation with ground-based lidar obs	10.5194/egusphere-egu23-5631
+433673	Design and Fabrication of On-Chip High Power Optical Phased Arrayed Waveguides
+433688	High-speed and high-photocurrent InP-based uni-traveling-carrier photodiode	10.32657/10356/72531
+434425	A method for single particle tracking through a multimode fiber.	10.1364/oe.470111
+434696	Upper bounds on focusing light through multimode fibers	10.1103/64xd-3cbs
+434762	Design of All-Optical Ternary Inverter and Clocked SR Flip-Flop Based on Polarization Conversion and Rotation in Micro-R	10.3390/photonics12080762
+434857	Compressive endo-microscopy	10.1117/12.2527010
+434887	Dual-mode 1 × 2 optical switch with simultaneous modulation based on inverse design devices	10.1088/2040-8986/ad8504
+435027	Unidirectional Emission in Engineered Slow Light Beam Scanner	10.23919/oecc/psc53152.2022.9850209
+435782	Synthesis of reflection-type phase modulator with constant group time delay using cascading dipoles
+454948	Master oscillator AFC in microwave diagnostics of semiconductors and metamaterials	10.1109/crmico.2014.6959729
+458221	Om-Theory of Macroscopic Electromagnetism: Greener Vibes for Isotropy-Broken Media
+460292	Interaction of acoustic and electromagnetic waves for thermoacoustic imaging and vibration sensing	10.1121/10.0018473
+464498	A Compact Ring Resonator Based Four Channel Multiplexer Developed in AIM Photonics Technology at Albany Nanotech Complex	10.1364/fio.2022.jw4a.61
+464763	Photonic Crystal Devices for Sensing - Focusing on LiDAR Applications -	10.1109/cleo/europe-eqec52157.2021.9541767
+464919	Design of discretely tunable Optical Delay Line on 45 nm SOI GF Fotonix Platform	10.1109/wrap59682.2023.10712868
+465570	PHAROS: An Adaptive Optimization and DRC Correction Tool for Accurate Photonic Design Automation	10.1109/iseda65950.2025.11100932
+466577	Sidelobe reduction for ghost image suppression in silicon photonic OPA-based FMCW LiDAR	10.1117/12.3098310
+466883	Supplementary document for Serpentine optical phased arrays for scalable integrated photonic LIDAR beam steering - 45891	10.6084/m9.figshare.12312359.v2
+466915	Electronically tunable silicon photonic delay lines	10.1109/photonics.2010.5698845
+466964	Unitary linear optical transformations in a reconfigurable platform	10.1364/fio.2020.ftu6d.7
+466995	Integrated Photonic Micro Logic Gate	10.1007/978-3-642-22494-2_1
+467011	Nonmechanical slow-light grating scanner loaded Si photonics FMCW LiDAR	10.1109/icton62926.2024.10647642
+467108	Broadband Design of Silicon Photonics Four-Mode (de)Multiplexer by Wavefront Matching Method	10.1364/iprsn.2020.ith3a.6
+467203	Silicon photonic O-band (de)multiplexers with flat-passband	10.1117/12.2600444
+467299	Robust Design of Silicon Photonic Mach-Zehnder Interferometers Using Bayesian Optimization	10.1109/ipc65510.2025.11282421
+467391	Silicon reconfigurable polarization-selective modulation for on-chip polarization-multiplexed photonic systems	10.1117/12.2642741
+467560	Electronically Reconfigurable Photonic Switches Incorporating Plasmonic Structures and Phase Change Materials (Adv. Sci.	10.1002/advs.202270122
+467594	FMCW LiDAR based on integrated coherent receiver chip	10.1117/12.2690403
+467665	Nonvolatile photonics based on phase change materials: where are the limits?	10.1117/12.3026861
+467675	InGaAs nano-air-channel photodiode with interdigital electrode for mmWave generation	10.1109/irmmw-thz60956.2024.10697747
+467701	Optical Filters With Coupled Sagnac Loop Waveguide Reflectors	10.20944/preprints202102.0601.v1
+467749	High performance optical filters based on advanced coupled Sagnac loop waveguide reflectors	10.31219/osf.io/4g7xq
+467759	3D computational imaging for photonic LiDAR with high noise resilience and photon efficiency	10.1117/12.3063174
+467761	Silicon photonics based digital half-adder using micro-ring resonator structures	10.1117/12.2576479
+468100	An optical scanner based on beam switching method fabricated on silicon photonics circuit	10.1117/12.2309304
+468337	Photonic integrated circuit with multiple waveguide layers for broadband high-efficient on-chip 3-D optical phased array
+468362	RGB wavelength demultiplexer based on PCF/POF structure	10.1117/12.2523959
+468783	High-performance optical 3 bit Gray-code counter using T-flip-flop circuits with GaAlAs directional couplers.	10.1364/ao.563645
+469757	Dynamic optical tuning of an on-chip RF photonic delay line	10.1364/acoft.2016.am5c.3
+469867	Optoelectronic Evolutionary Engine Combining Swarm Intelligence and Photonic Integrated Circuit	10.1364/cleo_si.2025.ss162_5
+470079	Photonic computing using reconfigurable liquid crystal based scattering media	10.1117/12.3028859
+470262	Deep photonic networks for on-chip dispersion control and optimization	10.1117/12.3003132
+470316	Laser modeling for fast design of photonic integrated circuits	10.1117/12.3078442
+470712	Tunable narrow-band single-channel add-drop integrated optical filter with ultrawide FSR	10.1186/s43074-022-00056-2
+470743	Silicon photonic integrated FMCW coherent LIDAR receiving chip	10.1117/12.2622264
+470946	A new scheme of all-optical 2:1 multiplexer (MUX) and MUX-based combinational circuits using nonlinear kerr-type materia	10.1088/2631-8695/ad2579
+474187	Photonic Local Oscillators for Terahertz Radio Astronomy
+474371	All-Optical AND Gate for Optical Processing Based on Photonic Crystals
+474411	All-optical logic gate device based on single photonic crystal micro-ring
+474700	Erratum for ‘Microwave photonic filter with tunability, reconfigurability and bipolar taps’	10.1049/el.2010.9021
+474927	C-3-5 Design of Optical AND Logic Gate Based on Multi-Mode Interference Devices Using Photonic Crystal Waveguides
+475502	True time delays and phase shifters based on slow light technologies for microwave photonics applications	10.1109/icton.2011.5971119
+475508	Active Lattice Filter with nanophotonic FTIR-couplers for integrated photonic channelizer	10.1109/pgc.2010.5705959
+475683	A large bandwidth photonic delay line using passive cascaded silicon-on-insulator microring resonators	10.1088/1674-1056/20/7/074208
+477182	Versatile Coupled-Ring Photonic-IC Filters for Microwave Applications
+477656	All-optical exclusive-OR logic gate structure based on photonic crystal waveguide integration
+478416	Silicon-based photonic ring resonators for optical OFDM demultiplexing	10.1109/group4.2012.6324102
+478540	Arbitrary-order photonic differentiators based on phase-shifted long-period gratings	10.1109/ipcon.2012.6358794
+478575	80 Gb/s photonic temporal differentiator based on cascaded SOI microring resonators	10.1109/group4.2011.6053718
+479779	Design of novel all optical logic gates based on photonic crystal
+479858	Integrated Photonic Circuit Fabrication for Enabling RF Emitter Array
+480054	Demonstration of All-Optical NAND Logic Gate Using Photonic Integrated Circuits
+480303	Designing Optical Beam Filter And Detector Based On Photonic Crystals Structure By FMCW method
+480548	Ultra-Compact Multifunctional All-Optical Logic Gate Based on Asymmetric Photonic Crystals Multi-Mode Interference	10.1166/jctn.2013.3117
+480740	超高速(~300GHz)光偵測器的製造與其在毫米波生物晶片上的應用;The Demonstration of Ultra-High Speed (~300GHz) Near Ballistic Uni-Traveling-Carrier P
+480850	High power and high linearity photodiodes for RF photonics	10.1109/ipcon.2013.6656497
+481048	Ultracompact Onchip Photonic Differentiator Based on Silicon Microdisk Resonator	10.1364/acpc.2013.aw3a.6
+481147	High-order photonic differentiator using on-chip cascaded Mach-Zehnder interferometers	10.1364/ofc.2013.ow3d.6
+481260	High power photodiodes for photonics technology in naval applications	10.1109/avfop.2014.6999452
+481487	Photonic logic gates with simultaneous processing of multiple signals	10.1117/12.974468
+481583	Optical XOR circuit using combined technology of photonics and electronics	10.1117/12.2034007
+481637	Performance on OCDMA Encoder Based on Photonic Crystal	10.4028/www.scientific.net/amm.278-280.1047
+482117	Vectorial E-field sensing using pigtailed photonic probes for aperture-field mapping of antennas	10.1117/12.2073326
+482141	Design of Photonic Phased Array Switches Using Nano Electromechanical Systems on Silicon-on-insulator Integration Platfo	10.20381/ruor-3381
+482390	Photonic crystal all-optical AND conversion logic gate
+482497	A Review on all optical Logic Gate using 2-D Photonic Crystal
+482587	MEMS-Electronic-Photonic Heterogeneous Integrated FMCW Ladar Source
+482659	Design and simulation of All optic NOR gate based on photonic crystals
+482959	A Plasmonic Optical OR Gate Using Gold and Silver Nano Rods in a Photonic Crystal Basis
+484128	Security heads for the light [photonic cryptography]	10.1049/et.2016.1004
+484151	High-power photodetector modules for microwave photonic applications	10.1117/12.2078214
+484185	Photonic-assisted endoscopic analysis of guided W-band pulses	10.1109/cpem.2014.6898389
+484290	Design of a Si-EO polymer hybrid WH/TS encoder with transformation optics based waveguide coupler	10.1109/wrap.2015.7806006
+484914	Microwave photonics in superconductors
+485554	Estimation of Loss in Si Photonic Crystal Beam Steering Device for LiDAR applications
+485736	Transmitter/Receiver Operation of Si Photonic Crystal Beam Steering Device for LiDAR Applications
+486348	Stochastic Optimization of Photonic Circuits by Combined Generalized Polynomial Chaos Model	10.1364/iprsn.2016.jtu4a.9
+486368	Simulation of a silicon photonics C-band and L-band OFDM demultiplexer	10.1364/laop.2014.lm4a.5
+486701	Silicon photonic NAND gate	10.1109/cleopr.2017.8118621
+487163	On-chip photonic integrated circuit structures for millimeter and terahertz wave signal generation	10.1109/mwp.2015.7356702
+487409	High-speed real-time single-pixel microscopy based on Fourier sampling
+487731	Silicon-photonics-based optical phased-array (Invited paper)
+487761	Si photonics WDM LiDAR and investigation of maximum input power
+487813	A LiDAR receiver using Si photonic crystal beam steering device array
+487824	Design and optimization of Photonic Systems for Microwave Applications
+487891	A Consideration on FMCW LiDAR Signal Generated by Photonic Crystal Modulator
+488124	Numerical Simulation of All-Optical NAND Logic Gate Based on 2-D Photonic Crystal using FDTD method
+488161	Image acquired by FMCW-LiDAR using Slow-light Photonic Crystal Modulator based on Si-Photonics Technology	10.7567/ssdm.2019.b-3-02
+488510	Breaking the Fabrication Determined Resolution Limit of Photonic Crystal Wavemeter by Machine Learning	10.1364/cleo_si.2020.sf1j.4
+488546	Ultraflat Bandpass High Extinction Silicon Photonic Filters	10.1364/cleo_si.2020.sth4o.4
+488588	ANZCOP AOS ACOFT SPIE Melbourne 2019 CSLR	10.31219/osf.io/bnjav
+488678	16×25 GHz Optical OFDM Demultiplexer in a 220nm Silicon Photonics Platform using a Parallel-Serial Filter Approach	10.1109/ecoc.2017.8346141
+488683	Advanced multi-functional photonic filters based on integrated cascaded Sagnac loop reflectors	10.1117/12.2540181
+489208	Nonlinear Characteristics of Uni-Traveling Carrier Photodiode With InGaAs/GaAsSb Type-II Multiple Quantum Wells Absorber	10.1109/jlt.2020.2994996
+489221	Three Lowest Optical Modes Simultaneous Generator based on Silicon Multimode interference and Y-Junction Couplers	10.1109/nics48868.2019.9023840
+489239	More Accurate Pose Initialization with Redundant Measurements	10.5220/0007378001460153
+489490	Reconfigurable multiport switch in coupled mode devices	10.1088/1402-4896/abc117
+489605	Photodetection at or below 1 micron wavelengths (Conference Presentation)	10.1117/12.2510627
+489621	An ultrafast all-optical half adder using nonlinear ring resonators in photonic crystal microstructure	10.1007/s11082-020-2233-x
+489622	Efficient light emission and beam forming in Si photonic crystal beam steering device and its phased array configuration	10.1117/12.2509224
+490173	Optimization of a photonic cavity based on iterative search using machine learning (2)
+490233	Design and Simulation of an Optical AND and XOR Gate using Micro Ring Resonator for Photonic FPGA
+490270	FMCW LiDAR Using Free-Space Optical Beam via Si Photonic Crystal Transmission/Reception Optical Antenna
+490351	Optimization of Double Period Photonic Crystal Waveguide for Optical Radar for High-Quality Radiation Beam in Si Photoni
+490441	Multi-Dimensional Photonic Processing by Discrete-Domain Approach	10.1201/9780429436994-8
+490443	Photonic Integrations of Near-Infrared Indoor Optical Wireless Communications	10.1201/9781003000402-5
+490621	CLEO Pacific Rim Conf 2020 Paper 9H Advanced Filters in Silicon Nanowires	10.31219/osf.io/qxjgu
+490678	Self-Reconfigurable Field Programmable Photonic Gate Arrays using First-Order Optimization Techniques	10.1364/cleo_at.2020.jth2b.26
+490824	An All Optical Photonic Crystal Based XOR Gate for BPSK Signals	10.1515/joc-2020-0050
+490954	Directed Logic WDM-Based Scalable Optical Decoder Using Micro-Ring Resonators	10.1109/nusod.2019.8806806
+490977	Indoor near-infrared optical wireless communications with silicon photonic integrated circuits and spatial diversity	10.1117/12.2549101
+491510	Ultra-fast all-optical full-adder based on nonlinear photonic crystal resonant cavities	10.1007/s11107-020-00917-5
+491546	Voltage-Driven Near Field Beam Shifting in an InP Photonic Integrated Circuit	10.1109/jqe.2018.2888849
+492011	Photonic Integrated Circuits Utilizing Nano-Electromechanical Systems on Silicon-on-Insulator Platform for Software Defi	10.20381/ruor-23835
+492127	Two-dimensional Ranging Test of Si Photonics Full-Integrated LiDAR Chip
+492141	A proposed compact photonic crystal-based structure for all-optical decoder
+492218	Serpentine optical phased arrays for scalable integrated photonic lidar beam steering: supplement	10.1364/optica.389006
+492257	Large-scale optical phased array using a low-power multi-pass silicon photonic platform: supplementary material
+492283	A novel proposal for all optical amplitude shift keying demodulator using photonic crystal based nonlinear ring resonato
+492484	Design of Microwave Photonic Delay Chip Based on Hybrid Integration of Silica Waveguide and SOI	10.1109/icmmt52847.2021.9617828
+492563	InP integrated photonic circuit for terahertz spectroscopy up to 4.1 THz bandwidth based on sampled grating lasers	10.1364/cleo_at.2021.atu2t.6
+492774	Towards Integrated RF Photodetector-Antenna Emitters in Silicon Photonics	10.1109/ipc47351.2020.9252253
+492791	Classical Filters in Integrated Waveguides with Coupled Sagnac Loop Reflectors	10.1364/cleo_at.2021.jtu3a.134
+492813	Safety System of Optical Wireless Power Transmission by Suppressing Light Beam Irradiation to Human using Depth Camera	10.23919/moc52031.2021.9598051
+493019	Filter Spectral Shaping with Integrated Coupled Sagnac Loop Reflectors in Self-Coupled Nanowires	10.36227/techrxiv.14445633.v1
+493028	Using nonlinear ring resonators for designing an all optical comparator	10.1515/joc-2021-0091
+493087	A Method for Assessing the Pupil Center Coordinates in Eyetracking with a Free Head Position	10.18287/jbpe21.07.030302
+493115	High-power VCSEL beam scanners for 3D sensing	10.1109/cleo/europe-eqec52157.2021.9542589
+493135	A photoreceiver with an integrated X-band low-noise amplifier	10.51368/1996-0948-2021-6-41-46
+493162	High performance optical filters in silicon nanowires with coupled Sagnac loop reflectors	10.21203/rs.3.rs-469779/v1
+493477	Advanced Three Waveguide Sagnac Loop Reflectors for High Performance Optical Filters	10.31219/osf.io/4zeuk
+493562	Photonic Design of Two Input XOR Gate at 50 Gbps Data Rate	10.37591/jomsd.v4i2.5180
+493906	Vertical-cavity surface-emitting phase shifter	10.1117/12.2577943
+493907	Point source localization with a planar optical phased array compressive sensor	10.1117/12.2594214
+493997	Communications: PhotonicsViews 3/2021	10.1002/phvs.202170311
+494366	Hyperspectral image classification via integrated metasystem	10.1364/cleo_at.2022.jw3b.24
+494505	5 Mbps photonic logic gates based on a pair of micro-ring resonators	10.1364/fio.2021.jtu1a.130
+494624	Frequency Translating Add/Drop Filters based on Electro-Optically Modulated Photonic Molecules	10.1364/fio.2021.ftu6b.4
+494681	Effect of Limited Phase Shift on Single-Pixel Imaging using Carrier-Depletion Silicon Photonic Phased Array	10.1364/cosi.2021.ctu2f.4
+494742	Design of tilted grating coupler array a for photonic-integrated FMCW LiDAR PIC	10.1117/12.2607958
+495019	Implementation and realization of all-optical multiplexer and encoder using SOA	10.1109/icicict54557.2022.9917696
+495036	A proposal for all optical digital multiplexer using photonic crystal-based nonlinear ring resonators	10.1515/joc-2021-0254
+495037	Spectral Shaping Based via IntegratedCoupled Sagnac Loop Reflectors in a Self-Coupled Nanowire	10.20944/preprints202104.0489.v1
+495172	Integrated photonics beamformers and engines for solid-state LiDAR and beyond	10.1117/12.2583083
+495238	Editorial Introduction to JSTQE Special Issue on Machine Learning in Photonic Communication and Measurement Systems	10.1109/jstqe.2022.3191912
+495548	Integrated silicon photonic filters based on nanowire cascaded Sagnac loop resonators	10.21203/rs.3.rs-1001792/v1
+495567	Advanced Integrated Photonic Filters in Silicon Nanowires Designed with Coupled Sagnac Loop Reflectors	10.31219/osf.io/6ujx8
+495583	Performance Variability analysis of Multi-stage Mach-Zehnder based Photonic Integrated Delay Line	10.1109/gcwot53057.2022.9772890
+495686	Four Mode Demultiplexer Based on Branched Silicon Waveguides For Photonics Interconnects	10.1109/atigb56486.2022.9984078
+495717	New all-optical gray code converter circuit using nonlinear switching techniques based micro-ring resonator	10.1109/icrtcst54752.2022.9782032
+495811	Dissipative Kerr soliton photonic terahertz oscillator referenced to a molecule
+495850	Silicon photonic free-space beam steered optical switch using wavelength tuned nanoantennas	10.1117/12.2624480
+495873	Recent Progress on Waveguide-Based Phase-Change Photonic Storage Memory	10.1166/jno.2022.3194
+495874	Photonic nanowires and waveguides for spectral shaping with Sagnac loop reflectors	10.36227/techrxiv.19091273.v1
+495878	Integrated waveguides and nanowires for optical spectral shaping by using Sagnac loop reflectors	10.21203/rs.3.rs-1308584/v1
+495917	Packaging High-Power Photodiodes for Microwave Photonic Applications	10.1109/ectc32696.2021.00049
+496293	Compact Non-Mechanical Three-Dimensional Lidar System Based on Flash and Beam-Scanning Dually Modulated Photonic Crystal	10.2184/lsj.51.4_220
+496315	High NA and Size Reduction in Prism Lens for Silicon Photonics SLG Beam Scanner	10.1109/cleo-pr62338.2022.10432710
+496327	Plasmonics for Microwave Photonics	10.1109/ipc57732.2023.10360520
+496478	Flexible and Highly Scalable Concept for an FMCW LiDAR PIC based on Tilted Grating Couplers	10.1364/ais.2021.jth6a.16
+496517	An Image-free Location Method Using Photonic Integrated Interferometric System	10.1109/acp/poem59049.2023.10369992
+496683	P9 A Design Flow of Combined Logic Circuits with Reconfigurable Electro-optical Logic Gates	10.1109/siphotonics55903.2023.10141939
+496910	Reconfigurable resonator based on five times self-coupled photonic waveguide for versatile functionalities	10.1117/12.2649273
+496942	A frequency-tunable photonic terahertz oscillator referencing to a microresonator frequency comb	10.23919/ursigass57860.2023.10265285
+497018	On the Tunability of Mode Locked Laser Diodes for Use as Local Oscillators in Photonic Terahertz Systems	10.1109/irmmw-thz50927.2022.9895884
+497121	Advances in machine learning-based design for high-volume manufacturing of planar lightwave circuits	10.1109/pn58661.2023.10223024
+497262	Design and Manufacture of Traveling-wave Electro-optic Modulator for X-band LFM Signal Generation	10.9766/kimst.2021.24.6.610
+497355	Cryogen-Free, QCL-Based Free Space THz Communication Link	10.1109/cleo/europe-eqec57999.2023.10231650
+497416	Design and Fabrication of a Test Board Assembly for a Silicon Photonics LIDAR Device	10.1109/eptc59621.2023.10457907
+497482	Advanced Classical Optical Filters with Three Waveguide Coupled Sagnac Loop Reflectors	10.21203/rs.3.rs-424139/v1
+498063	Analysis of the selectivity properties of volumetric holograms in radio-photonic devices	10.30898/1684-1719.2021.11.5
+498551	Subarray Design and Thermal Crosstalk Optimization for Power-Efficient Optical Phased Array	10.1364/cleo_si.2023.sm4p.8
+498556	Universal Optical Logic Gates on a Programmable Silicon Photonic Platform	10.1364/ofc.2024.w3b.3
+498592	Fabrication-tolerant, 2-mode, 4λ multiplexer based on Si waveguides for beyond Tbit/s optical Ethernet	10.23919/ofc49934.2023.10117174
+498669	Integrated Silicon Photonic Phased Arrays for Joint Optical Wire-Less Communications and LiDAR Sensing Applications	10.1109/ecoc66593.2025.11263119
+498839	Corrections to “Photonic Sub-Terahertz IM Links: Comparison Between Double and Single Carrier Modulation”	10.1109/jlt.2023.3254301
+499008	Data-Driven Prediction of Fabrication Variations in Silicon Photonic Devices	10.1109/pn56061.2022.9908358
+499248	Inverse design of a low-loss, compact equal-input 3 × 1 MMI power coupler	10.1117/12.2674794
+499298	Experimental demonstration of a simple free-space loss model for diffuse reflections in guided-mode LiDAR	10.1117/1.oe.63.10.106101
+499365	Modular Adder Design based on Reversible Toffoli CLA	10.1109/iccmc56507.2023.10084302
+499701	Design of Si3N4 microring array for optical pulse differentiation at multiple orders	10.1117/12.2692944
+499711	Non-binary kHz single-pixel imaging with a photonic chip	10.1117/12.3031462
+499744	A graph-driven placement framework for Si photonic circuits	10.1117/12.2650839
+499762	Chip-based microwave-photonic LiDAR for high-speed ranging and velocimetry	10.1117/12.2638112
+499791	On-Chip Double-Fano-Enabled Reconfigurable Optical Notch Filter for Microwave Signal Processing	10.1109/mwp58203.2023.10416599
+499794	Design of Half Adder Using Travelling Wave Semiconductor Optical Amplifier	10.1109/wconf58270.2023.10235226
+500122	Hybrid-index-based array configuration optimization for Michelson interferometric imaging.	10.1364/oe.522773
+500178	Time optimization for simulation of PMD 3D camera	10.18488/76.v11i2.3778
+500289	Construction of a Phase-Locked Loop System Using Holographic Photonics	10.1109/icieam57311.2023.10139030
+500341	Ring core fiber supporting orbital angular momentum for modal multiplexing	10.1117/12.2667522
+500542	A design procedure for all optical photonic crystal ternary inverters	10.1080/02726343.2025.2593463
+500604	Based on time and space phase compensation algorithm for GM-APD photonic coherent lidar detection	10.1016/j.infrared.2025.105775
+500652	Design of Broadband Dispersion Compensation Characteristics of Photonic Crystal Slow-light Waveguide by Lightweight Mach	10.7567/ssdm.2024.e-2-04
+500742	High-Dimensional Spatially Programmable Photonics	10.23919/oecc/psc62146.2025.11110519
+500752	Waveguide Undercut for Increased Efficiency in Integrated Optical Phased Arrays	10.1364/cleo_at.2025.aa129_2
+500767	High-Order Elliptical CROW Filters with Free Spectral Range of Over 52 nm	10.1364/cleo_si.2025.ss187_5
+500807	Integrated Optical Phased Arrays and LiDAR Application in Silicon Photonics	10.1109/acp66871.2025.11350004
+501088	Photonic Layer Encryption in High Speed Optical Communications	10.1364/ofc.2024.m4f.1
+501355	Wide dynamic range photodiodes for microwave photonics and comunication systems	10.15593/2411-4375/2023.8.04
+501453	Photonic Layer Security Transmission of 100 Gbit/sec Over 200 km of Populated Legacy WDM Network	10.23919/ondm65745.2025.11029372
+501612	Development of a Coherent-Detection LiDAR System based on Hybrid SOI-InP Integration	10.1109/icton67126.2025.11125352
+501686	ALL-OPTICAL LOGIC GATE OPERATION WITH A MULTI-CORE NONLINEAR PHOTONIC CRYSTAL FIBER	10.18173/2354-1059.2024-0019
+501783	Design and Analysis of All Optical Adders for Next Generation Processors Using 2D Photonic Crystal	10.1109/sparc61891.2024.10828704
+501812	Thermally Reconfigurable Inverse-Designed Photonic Logic Gate	10.1109/icton67126.2025.11125258
+501815	A Practical Approach to Design Lattice Filters on Silicon Photonics	10.1109/imoc65414.2025.11365875
+501828	N-Port Perfect splitting in rectangular waveguides enabled by evanescent coupling and its potential for analogue computi	10.46620/ursiatrasc24/lzbv7025
+501881	Silicon Photonic Integrated Broadband Continuously Tunable Optical Delay Line	10.1109/piers62282.2024.10618542
+501900	Non-volatile programmable photonic network based on MZI and phase-change materials	10.1109/acp66871.2025.11350506
+501954	Highly stable fiber-based photonic delay line with large and tunable delay.	10.1364/ol.529187
+502054	Continuously Tunable Thin-Film Lithium Niobate Optical Delay Line with 293 ps Tuning Range	10.1088/0256-307x/42/9/090404
+502104	Towards universal polarization handling with silicon-based deep photonic networks	10.1117/12.3003033
+502477	Hidden far-field beam profile artifacts in wide-angle radiometric goniometry.	10.1364/oe.570622
+502720	Programmable Silicon Photonics for Adaptive Reconfiguration and Full Control of Light Structures	10.1364/optica.546823
+502729	Controlled crystallization of thermal evaporated GST-on-SOI for photonic neuromorphic application	10.1063/5.0257237
+502994	AI-Driven Thermal Mapping and Management in 3D Integrated Photonic Circuits	10.4071/001c.147090
+503113	Silicon optical filter with flat passband and high roll-off rate for fine spectrum processing	10.1117/12.3057962
+503375	Photonic Crystal-Based D Flip-Flops for Ultrafast Sequential Circuit Applications	10.1109/icscc66177.2025.11233574
+503433	Integrated coherent LiDAR: Advances in tunability, steering, and parallelization	10.1063/5.0300784
+503457	Enhanced Photonic Transistor Memory Performance Through Morphology-Dependent Scattering Effects and Amplified Spontaneou	10.1002/admt.202500529
+503500	Long-range single-photon 3D imaging method based on multibeam architecture	10.1117/12.3083823
+503646	A Reconfigurable 1x2 Photonic Digital Switch Controlled by an Externally Induced Metasurface	10.3390/photonics12030263
+503907	Reconfigurable on-chip optical wireless switches on SiN-TFLN hybrid platform	10.1038/s41598-025-23309-z
+504123	Author Correction: Requirements for next-generation integrated photonic FMCW LiDAR sources	10.1038/s41467-026-71867-1
+504436	Integrated silicon nitride photonics for light shaping in the life sciences	10.1117/12.3109771
+504461	Fully Reconfigurable Silicon Photonic Notch Filter	10.1109/oecc54135.2024.10975387
+504623	Integrated PN Microheaters for Fast and Efficient Control of Phase-Change Photonic Memory	10.1364/cleo_at.2025.aa120_6
+504664	Broadband Silicon Photonics Mode-Division-Multiplexing Grating Coupler	10.1109/wocc61718.2024.10786072
+504712	Non-Reciprocal Materials for Photonic in-Memory Computing	10.1364/iprsn.2024.itu2b.6
+504757	Photonic Latch Memory Based On Universal Optical Logic Gates	10.1109/siphotonics64386.2025.10985179
+504879	Reconfigurable Silicon Photonic Integrated Circuit-Based Mode Repeater for Multi-Dimensional Free-Space Optical Communic	10.1109/ecoc66593.2025.11263311
+504966	Computing with waves: from perfect splitting to routing and mathematical operations	10.1109/metamaterials62190.2024.10703224
+505166	Feasibility Study of Silicon-Photonic Optical Carrier Transfer System Toward Dissemination of THz Frequency Standard	10.1109/irmmw-thz60956.2024.10697873
+505185	SiN optical phased array directly coupled to a high power 905 nm tapered diode laser.	10.1364/oe.569871
+505295	A wideband silicon photonic duplexer constructed from a deep photonic network of custom Mach-Zehnder interferometers	10.1117/12.3002531
+505302	Accelerating Design and Enabling High-Volume Adoption of Planar Lightwave Circuits Through Machine Learning	10.1109/pn62551.2024.10621835
+505305	Off-chip couplers and optical antennas for new applications of silicon photonics	10.1117/12.3081688
+505373	Cryogenic to Room-Temperature Characterization of Modified Uni-Traveling-Carrier Photodiodes	10.1109/jqe.2026.3678492
+505496	Modeling of the GaAs Optical Waveguide Phase Shifter	10.1109/elcon-mn69838.2026.11417138
+505507	Ultra-compact and fabrication-tolerant multimode photonic jumpers based on dual Bezier curves.	10.1364/ol.523346
+506135	Packaging of 128-Channel Optical Phased Array for LiDAR	10.3390/photonics13010088
+506173	Ultrasmall Four-Channel Multiplexer Designed by Bayesian Direct Binary Search Method	10.1109/lpt.2026.3663414
+506182	Valid real-time radiometric simulations of multi-band infrared scenes in Unreal Engine 5	10.1177/15485129261449276
+506195	Polarization-insensitivity and rapid-calibration optical delay line on 3-μm-thick SOI photonics platform	10.1117/12.3040045
+506488	Ultrafast Tunable Lithium Tantalate Photonic Waveguide Delay Lines	10.1021/acsphotonics.6c00069
+506490	Silicon Photonics Grating Coupler Array for Light Collection in Optical Wireless Communication	10.1109/jlt.2025.3622053
+506531	Spectrum reconstruction of non-uniform sampling interference data via a deep neural network	10.1117/12.3018543
+506536	Scalable all-optical logic gates using cascadable silicon photonic resonator inverter	10.1117/12.3081538
+506569	A Photonic Assisted Visible Light FMCW Lidar System for Large Aperture Phased Array MIMO Based on LEDs	10.23919/eumc65286.2025.11235259
+506766	Fiber-integrated phase-change microsphere system for all-optical modulation and computing	10.1117/12.3079648
+506900	Design of an on-chip optical full-adder for optical directed logic using microring resonators	10.1117/12.3048246
+507744	Physics-Aware Reconfigurable Optical Logic Computing Scheme Through Light Feature Co-Encoding	10.1002/adfm.75209
+507802	Development of new components and subsystems for a free space optical communications module in a silicon photonic platfo	10.1117/12.3080632
+507818	Functional Hybrid Liquid Crystal-Mach-Zehnder Interferometer Platform for High-Contrast Optical Switching and Logic Oper	10.1002/adts.202600005
+507943	Modeling, Optimization, and Performance Evaluation of Fast, Miniaturized 2D Silicon Photonic Crystal n- and p-type Optic	10.1364/ao.584714
+508155	Systematic Design and Demonstration of Multipole, Coupled-Cavity Integrated Photonic Bandpass Filters with High FSR, Hig
+508381	Polarization-Multiplexed Multimode Routing via Subwavelength Pixelated Metastructures	10.1109/jlt.2026.3671045
+508682	Multiagent reinforcement learning for discrete optimization of hole based photonic integrated circuits	10.1117/12.3106930
+508841	Corrections to "Continuous Phase Modulation Proposal for Photonics-Wireless Sub-THz Transmissions"	10.1109/access.2024.3502932
+509152	Narrowband Wavelength Division Multiplexing Enabled by Co-Optimization with Distributed Bragg Gratings	10.1364/cleo_si.2025.ss165_6
+509158	Image-to-Image Computer Vision for Advanced Nanophotonic Fabrication and Design	10.1364/iprsn.2024.iw3b.6
+509188	High-Speed Optical Neural Hardware with Adiabatic Elimination-Based ITO Logic Gates	10.1364/cleo_at.2025.jps100_131
+509231	All-optical Silicon Photonics-based Logic Gate	10.1109/siphotonics60897.2024.10544297
+509232	Extraction of Silicon Photonic Wafer-Scale Process Variability Using ML-Enhanced Algorithm	10.1109/cleo-pr60912.2024.10676454
+509282	Ultra-Compact Inverse-Designed On-Chip Photonic Differentiator	10.1109/acp66871.2025.11350734
+509432	Optical Waveguide Electro-Optic Probe for Field-Calibrated Antenna Measurement	10.1109/cama62287.2024.10986032
+509508	InGaAlAs/InP Integrated Optical Receiver Based on Inverse Design for Fabrication-Friendly and Low Loss	10.1109/icocn67308.2025.11145681
+509575	Electro-optically tunable optical delay on a lithium niobate photonic chip.	10.1364/ol.519479
+509671	Field-Calibrated Integrated Optical Waveguide Electro-Optic Probe With Segmented Electrode	10.1109/tmtt.2025.3587043
+509766	Ultra-compact pixeled silicon waveguide mode multiplexer for dense photonic integration	10.1117/1.oe.65.5.057101
+509775	Fast Prediction of Phase shifters Phase Error Distributions Using Gaussian Processes
+509953	Ultra-high-speed reconfigurable optical logic gates using ITO-based adiabatically coupled waveguides	10.1117/12.3066483
+509973	Design and Study of Passive Optical Logic Element “AND” for Application in Photonic Integrated Circuits	10.1109/ieeeconf64229.2025.10948071
+510034	Sub-gigahertz bandwidth all-optical tunable differentiator with high-energy efficiency based on a micro-ring resonator.	10.1364/ol.510770
+510455	Monostatic FMCW LiDAR sensing in C-band using an integrated InP optical phased array	10.1117/12.3016919
+510463	Design and simulation of a reconfigurable photonic logic circuit on SOI platform	10.1117/12.3072928
+510472	Machine Learning-Driven Analysis and Optimization of Optical Ring Resonator for Integrated Photonic Applications	10.1109/icsses64899.2025.11009889
+510473	Machine-learning enabled characterization of individual ring resonators in integrated photonic lattices
+510585	Multimode interface between optical free-space- and waveguide modes	10.1364/ol.586614
+510607	Flat Emission Silicon Nitride Grating Couplers for Lidar Optical Antennas	10.3390/photonics12030214
+510662	Mach-Zehnder interferometer-enabled optical flip-flop for photonic memory applications	10.1515/joc-2025-0126
+510779	AI-driven optimization of a compact four-channel SiN MMI WDM for efficient O-band data transmission	10.1117/12.3058271
+510856	A Heterogeneously Integrated Photonic-Electronic Architecture for FMCW LiDAR	10.1109/icton67126.2025.11125223
+511071	Low-loss non-volatile 2×2 Mach-Zehnder interferometer optical switch	10.1117/12.3087610
+511184	The Fusion and Prospect of LiDAR and Optical Communication Technology	10.5220/0014347600004918
+511257	Geometric scaling limits of phase-only control in multimode coherent systems
+511310	Recursive Inverse Design Enables Hyper-spectral Photonic Integrated Circuits
+511350	Inverse design of silicon Mach-Zehnder modulators using genetic algorithm for multiobjective optimization in on-chip pho	10.1117/12.3087438
+511752	High-power evanescently coupled waveguide MUTC-PDs for low-phase-noise microwave generation.	10.1364/oe.577735
+511787	Multilevel Photonic Switching in GST-467 for Deep Neural Network Inference
+511859	A Genetic-Algorithm Enhanced Design of a Silicon-Photonics Wavelength Multiplexer/Demultiplexer Circuit	10.1049/ote2.70008
+512132	Structure-Optimized Photonic Phase-Change Memory Achieving High Storage Density and Endurance Towards Reconfigurable Tel	10.3390/photonics12111130
+512136	Non-Volatile FPPGA Implementation of Photonic Systems	10.1364/josab.579429
+512201	Functional Demonstrator of a 256 Channels Beam Steering Device of a Lidar for Autonomous Driving Including Silicon Photo	10.1109/ectc51687.2025.00103
+512309	Integrated Photonics-Based Focusing through Multimode Fibers	10.1021/acsphotonics.5c01814
+512318	Photonic-Aware Cooperative Relay Algorithm for High-Capacity Visible Light Data Transmission Systems	10.1109/iciiet65921.2025.11377730
+512431	A One-Bit Optical Numerical Comparator With High Extinction Ratio Based on Graphene-Silicon Microring Resonators	10.1155/nax2/9995905
+512583	Nonvolatile linear resonant switching for neuromorphic photonics in a PCM-integrated silicon racetrack microresonator	10.1117/12.3081172
+515525	Design of grating coupler with large and flat illumination farfield profile for FMCW flash LIDAR	10.1117/12.3042065
+526878	Photon-Counting Compressed Spatial-Spectral Imaging for 4D Information Retrieval	10.1002/lpor.202500618
+529797	The Effect of Oblique Waveguide on All-Optical Photonic Crystal Logic Gates
+530244	WDM Si Photonic crystal beam scanner for high-throughput parallel 3D sensing	10.1364/cleo_si.2018.sm2b.5
+533885	Design optimization of band-pass filter based on parity-time symmetry coupled-resonant
+538627	First Retrieval of Aerosol Vertical Profile With Passive Remote Sensing: Part 1. Development of Algorithm Theoretical Ba	10.1029/2025jd044332
+543783	A Broadband, Isotropic, Photonic Electric Field Probe for Measurements from 10 kHz to Above 1 GHz | NIST
+544074	Photonic Spatial Logic Operations Using a Beam Scanning Laser Diode	10.1007/978-3-642-76023-5_13
+545176	Designing with fiber-array optics	10.1364/oam.1990.tuii5
+545969	Microwave Photonic Crystal Multiplexer and its Applications	10.1016/s1567-1739(00)00016-x
+546229	Photonic AND Gate Based on Hybrid Integration of GaAs VCSEL and GaAs MISS
+546233	Nonlinear multilayer heterostructures for microwave photonic applications
+546752	Photonic-bandgap-structure device for true-time-delay; applications to ultrawide bandwidth communication systems
+546936	Computer aided design and simulation of an intergrated photonic delay line system for phased array antenna and other mic
+547005	Proposal of novel photonic delay flipflop	10.1049/el:19921041
+547384	Novel photonic filter and receiver based on whispering gallery mode microresonators	10.1109/mwp.2002.1158893
+548538	Photonics logic gates based on SOA
+549692	A Novel Phase Noise Reduction in Oscillator Using PBG(Photonic Band Gap) Structure and Feedforward Circuit
+549738	LOOKING FOR SPEED!! GO OPTICAL COMMUNICATION AND COMPUTING ULTRA-FAST PHOTONIC LOGIC GATES FOR THE FUTURE OPTICAL
+549858	Superconductor - Insulator - Superconductor (SIS) and Hot Electron Bolometer (HEB) pumping with LT-GaAs based photonic l
+551020	Pole-zero diagram approach to the design of coupled ring resonator arrays for photonic applications	10.1117/12.504534
+551043	One-dimensional photonic crystal as a many-positional adder functioning on closed electromagnetic modes	10.1117/12.502165
+551228	Self-consistent physics-based and electromagnetic model travelling-wave semiconductor RF photonic devices	10.1109/edmo.2003.1260022
+551403	Photonic encryption : modeling and functional analysis of all optical logic.	10.2172/920119
+552284	Design of Integrated Photonic RF Phase Shifter Based on Polymer Waveguide and PDLC
+552739	SiC MESFET power amplifier for 3.6GHz-3.8GHz WiMAX application(Session8B: High-Frequency, Photonic and Sensing Devices)
+553971	A unique filter-preserver device for digital photonic circuits	10.1109/tencon.2008.4766690
+554702	Design of Two-Outputs Polymer Photonic RF Phase Shifter
+555745	Indium phosphide based asymmetric Fabry-Perot modulator/detector photonic antennas for bidirectional wireless transmissi
+556389	Photonic Logic Operations with Nonlinear Semiconductor Etalons Exploiting Saturable Absorption in Multiple Quantum Wells	10.1109/leos.2007.4382698
+558692	Simultaneous implementation of photonic OR and AND logic gates for CSRZ-OOK signal using four-wave mixing (FWM) in a hig
+559252	Multi-pixel continuous-wave THz-imaging by electro-optic sampling using a photonic-mixer-device camera	10.1109/cleoe-eqec.2009.5191924
+562481	Electrically Tunable Photonic True-time-delay Line References and Links
+563471	Tunable eletro-optical modulators based on a split-ring resonator.	10.1063/1.2430655
+563894	Machine Learning Helps Photonic Applications
+564666	Imaging Applications of Time-Domain Wavefront Shaping	10.1364/fio.2020.fw5f.3
+564723	Speckle-based super-resolution imaging via a multimode fiber	10.1117/12.2615679
+564731	Multimode Fibers for Quantum-Secure Communication	10.1109/phosst.2018.8456714
+564774	Transmission of Multiple Independent Signals Through a Multimode Fiber Using Optical Wavefront Shaping	10.1364/aoms.2016.aoth1c.3
+564789	Compact Mode-Division Multiplexer Using Inverse Design With Direct Binary Search Method and Thermo-Optic Effect	10.1109/siphotonics64386.2025.10985649
+564801	Investigations of Wavefront Shaping for Improving the Transmission Distance of VCSEL-MMF Based Optical Communication Lin	10.1109/acp/poem59049.2023.10369664
+564860	Wavefront shaping for single fiber fluorescence endoscopy	10.1117/12.2212899
+565231	Non-linear label-free imaging through a multimode graded index optical fibre	10.1051/epjconf/202023804006
+565249	High-contrast and high-stable wavefront shaping multimode fiber imaging	10.1117/12.2575350
+565283	High efficiency multimode to single mode fiber conversion using wavefront shaping	10.1117/12.3000121
+565291	Three-dimensional polymer mode (de)multiplexer with cascaded tapered couplers for on-board optical interconnects.	10.1364/ao.432734
+565425	Focusing supercontinuum laser through multimode optical fibers beyond the fiber facet: overcoming challenges with ps-pul	10.1109/icton62926.2024.10647691
+565555	Towards Multimode-fiber-based Two-photon Endoscopy	10.1109/cleo/europe-eqec52157.2021.9542243
+565671	Superiority of a Square-core Multimode Fiber for Imaging and Spectroscopy	10.1109/cleo/europe-eqec52157.2021.9541719
+565845	Force Sensing in Multimode Fibers via Wavefront-Shaped Focal-Spot Analysis	10.1109/jsen.2025.3623650
+566032	High-speed light focusing through multimode fiber for spot-scanning imaging	10.1117/12.2548288
+566163	Addressing bending sensitivity in multicore fiber lensless endoscopy (Conference Presentation)	10.1117/12.2507952
+566373	Wavefront shaping and deep learning in fiber endoscopy	10.5075/epfl-thesis-10218
+566534	Optical logic gates on photonic crystal platform	10.1016/b978-0-323-91765-0.00003-7
+567260	Applying Simulated Annealing Method to Optimization Problems in Silicon Photonics
+567744	A Consideration on Framerate of Parallel FMCW LiDAR Using Si Photonic Crystal Beam Steering Device
+568122	A LiDAR Receiver using Si Photonic Crystal Beam Steering Device Array (II) --- Evaluation of Radiation Characteristics
+568201	Observation of Beat Signal in Pseudo FMCW LiDAR Setup Using Photonic Crystal Optical Antenna for Transmission and Recept
+568236	Improved Transmission / Reception Characteristics in a Serial Array Configuration of Si Photonic Crystal Beam Steering D
+568454	Microwave photonic structures and their application to measurement of parameters of materials and to creation of functio
+568868	Photonic Crystal-Based 2D Demultiplexer for DWDM Systems	10.1007/978-981-99-2548-3_7
+569751	Asymmetric mode couplers for multimode photonics	10.1117/12.3003579
+570459	Ultra-broadband nanophotonic phase shifter based on subwavelength\n metamaterial waveguides	10.48550/arxiv.1907.07947
+570607	Microring Assisted Mach-ZehnderInterferometric Structure Based Electro-OpticAdder for Photonic Integrated Circuits	10.21203/rs.3.rs-3148876/v1
+578496	Propagation Properties of Waveguide in Three-layer Symmetric Slab Made of Metal-LHM-Metal
+584267	High Repetition-Rate Electro-optic Sampling: Recent Studies Using Photonic Time-Stretch	10.18429/jacow-ibic2017-tu1ab2
+584522	Faster and less phototoxic 3D fluorescence microscopy using a versatile compressed sensing scheme	10.1364/oe.25.013668
+584759	Photonic nanowires for optical spectral filtering based on integrated Sagnac loop reflector resonators
+585959	Spectral Shaping via Coupled Integrated Nanowire Sagnac Loop Reflectors
+586567	Wavefront Shaping and Novelty Fibers for ultrathin two-photon endoscopes
+587470	Controling the Propagation of Light in Multimode Fibers	10.70675/320f5c40zdb89z4791zbdecz74a72e0aacf0
+591455	Learning and avoiding disorder in multimode fibers	10.1103/physrevx.11.021060
+591612	Tailoring the Rotational Memory Effect in Multimode Fibers
+614198	Super-dense point clouds acquired by an ultralight 10 g solid-state single photon LiDAR	10.1038/s41467-025-67346-8
+614585	Electrochemically Exfoliated Amorphous TaIrTe 4 Nanosheets for Bidirectional Optical Neuromorphic Devices	10.1002/smll.73719

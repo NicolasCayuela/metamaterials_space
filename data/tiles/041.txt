@@ -1,0 +1,275 @@
+174	All-optical machine learning using diffractive deep neural networks	10.1126/science.aat8084
+3329	An Overview of Signal Processing Techniques for Terahertz Communications	10.36227/techrxiv.12363359
+5765	Design of task-specific optical systems using broadband diffractive neural networks	10.1038/s41377-019-0223-1
+8854	Analysis of Diffractive Optical Neural Networks and Their Integration with Electronic Neural Networks	10.1109/jstqe.2019.2921376
+9640	Spectrally encoded single-pixel machine vision using diffractive networks	10.1126/sciadv.abd7690
+12616	Diffractive Deep Neural Networks at Visible Wavelengths	10.1016/j.eng.2020.07.032
+13108	Terahertz pulse shaping using diffractive surfaces	10.1038/s41467-020-20268-z
+15438	Class-specific differential detection in diffractive optical neural networks improves inference accuracy	10.1117/1.ap.1.4.046001
+15830	Ensemble learning of diffractive optical networks	10.1038/s41377-020-00446-w
+16266	Misalignment resilient diffractive optical networks	10.1515/nanoph-2020-0291
+16512	Matrix Diffractive Deep Neural Networks Merging Polarization into Meta-Devices	10.1002/lpor.202300903
+26934	Pluggable multitask diffractive neural networks based on cascaded metasurfaces	10.29026/oea.2024.230005
+33548	Scale-, shift- and rotation-invariant diffractive optical networks	10.1021/acsphotonics.0c01583
+40916	The Evolution of Applications, Hardware Design, and Channel Modeling for Terahertz (THz) Band Communications and Sensing	10.1109/jproc.2024.3412828
+43058	All-optical image classification through unknown random diffusers using a single-pixel diffractive network	10.1038/s41377-023-01116-3
+51442	Unidirectional imaging using deep learning-designed materials	10.1126/sciadv.adg1505
+52812	Residual D2NN: training diffractive deep neural networks via learnable light shortcuts.	10.1364/ol.389696
+60724	Multiple-image encryption and hiding with an optical diffractive neural network	10.1016/j.optcom.2020.125476
+63142	Design and modeling of 4-bit slow-wave MEMS phase shifters	10.1109/tmtt.2005.860332
+64912	On-Chip Antenna Integration for Millimeter-Wave Single-Chip FMCW Radar, Providing High Efficiency and Isolation	10.1109/tap.2016.2570228
+65249	Direct electromagnetic information processing with planar diffractive neural network	10.1126/sciadv.ado3937
+65810	All-Dielectric Metasurface Empowered Optical-Electronic Hybrid Neural Networks	10.1002/lpor.202100732
+66964	Real-time multi-task diffractive deep neural networks via hardware-software co-design	10.1038/s41598-021-90221-7
+67167	Design of True Time Delay Millimeter Wave Beamformers for 5G Multibeam Phased Arrays	10.3390/electronics9081331
+72410	Terahertz spoof plasmonic neural network for diffractive information recognition and processing	10.1038/s41467-024-51210-2
+82368	Microstrip Phase Shifter Using Ground-Plane Reconfiguration	10.1109/tmtt.2003.821263
+83791	Diffraction Neural Network for Multi-Source Information of Arrival Sensing	10.1002/lpor.202300202
+88079	Pyramid diffractive optical networks for unidirectional image magnification and demagnification	10.1038/s41377-024-01543-w
+88861	Super-resolution diffractive neural network for all-optical direction of arrival estimation beyond diffraction limits	10.1038/s41377-024-01511-4
+93702	Robust light beam diffractive shaping based on a kind of compact all-optical neural network.	10.1364/oe.419123
+96702	Learning diffractive optical communication around arbitrary opaque occlusions	10.1038/s41467-023-42556-0
+96708	Classification of Metal Handwritten Digits Based on Microwave Diffractive Deep Neural Network	10.1002/adom.202301938
+103100	Optimize Performance of Diffractive Neural Network by Controlling the Fresnel Number	10.1364/prj.474535
+106563	Deep neural networks for classifying complex features in diffraction images.	10.1103/physreve.99.063309
+109273	Optimization and Implementation of Impedance-Matched True-Time-Delay Phase Shifters on Quartz Substrate	10.1109/tmtt.2006.890076
+110331	Physics-Aware Machine Learning and Adversarial Attack in Complex-Valued Reconfigurable Diffractive All-Optical Neural Ne	10.1002/lpor.202200348
+111441	Mobile Terahertz Communication and Sensing Systems: A Future Look	10.1109/mvt.2024.3485258
+132768	Amphibious epidermal area networks for uninterrupted wireless data and power transfer	10.1038/s41467-023-43344-6
+137890	A Broad-Spectrum Diffractive Network via Ensemble Learning	10.1364/ol.440421
+139430	Advanced all-optical classification using orbital-angular-momentum-encoded diffractive networks	10.1117/1.apn.2.6.066006
+143707	A Review of Diffractive Deep Neural Networks	10.1364/josab.497148
+143728	Time-Lapse Image Classification Using a Diffractive Neural Network	10.1002/aisy.202200387
+145523	All dielectric metasurface based diffractive neural networks for 1-bit adder	10.1515/nanoph-2023-0760
+146080	Handwritten Bangla word recognition using negative refraction based shape transformation	10.3233/jifs-169712
+152415	Integrated Polarization, Distance, and Rotation for Multi-DoF Diffractive Processor and Information Encryption	10.1002/adma.202506222
+156627	Physics-aware Differentiable Discrete Codesign for Diffractive Optical Neural Networks	10.1145/3508352.3549378
+156648	Dynamic coherent diffractive imaging with a physics-driven untrained learning method.	10.1364/oe.433507
+157338	Co-Design of Free-Space Metasurface Optical Neuromorphic Classifiers for High Performance	10.1021/acsphotonics.1c00526
+163773	Orthogonality of diffractive deep neural network.	10.1364/ol.449899
+163816	Optical information transfer through random unknown diffusers using electronic encoding and diffractive decoding	10.1117/1.ap.5.4.046009
+166055	Preamble-Free Synchronization Based on Dual-chirp Waveforms for Photonic THz-ISAC	10.1109/jlt.2023.3344788
+171586	Analysis of Diffractive Neural Networks for Seeing Through Random Diffusers	10.1109/jstqe.2022.3194574
+180245	Anti-noise diffractive neural network for constructing an intelligent imaging detector array.	10.1364/oe.405798
+180260	Spatiotemporal diffractive deep neural networks.	10.1364/oe.494999
+196482	Group delay compensation technique for UWB MMIC using composite right/left-handed circuit	10.1109/apmc.2006.4429670
+196883	Development of a Glass Technology Based 79 GHz MIMO Radar Front-End Module for Autonomous Driving	10.1109/eptc47984.2019.9026581
+197098	Ka-band RF MEMS phase shifters for energy starved millimetre-wave radar sensors	10.1109/smicnd.2010.5650746
+199867	Magneto-optical diffractive deep neural network.	10.1364/oe.470513
+199887	Multiscale diffractive U-Net: a robust all-optical deep learning framework modeled with sampling and skip connections.	10.1364/oe.468648
+199907	Multi-directional beam steering using diffractive neural networks.	10.1364/oe.400364
+199955	Integration of Programmable Diffraction with Digital Neural Networks	10.1021/acsphotonics.4c01099
+203153	Integrated Sensing and Communication (ISAC) Transceiver: Hardware Architectures, Enabling Technologies, and Emerging Tre	10.1109/jsteap.2025.3610564
+203442	Beyond Fiber: Toward Terahertz Bandwidth in Free-Space Optical Communication	10.3390/s25072109
+206488	Data augmentation using a generative adversarial network for a high-precision instantaneous microwave frequency measurem	10.1364/ol.471874
+207411	Monolithic Transmit Modules for a Multibeam Ku-Band Phased-Array Antenna	10.1109/euma.1988.333902
+213878	All-optical information-processing capacity of diffractive surfaces	10.1038/s41377-020-00439-9
+215790	Modular Diffractive Neural Networks Using Cascaded Metasurfaces	10.1002/lpor.202500923
+223663	Orthogonality of Diffractive Deep Neural Networks
+223740	All-Optical Diffractive Deep Neural Networks Enabled Laser-Reduced Graphene Oxide Tactile Sensor for Braille Recognition	10.1021/acsaelm.4c00116
+223749	Response to Comment on "All-optical machine learning using diffractive deep neural networks"
+228662	A UAV Based CMOS Ku-Band Metasurface FMCW Radar System for Low-Altitude Snowpack Sensing	10.1109/jmw.2023.3327188
+237737	Broadband Diffractive Neural Networks Enabling Classification of Visible Wavelengths	10.1002/adpr.202300310
+237921	Multi-wavelength diffractive neural network with the weighting method.	10.1364/oe.499840
+237929	Diffractive Neural Networks with Improved Expressive Power for Grayscale Image Classification	10.1364/prj.513845
+237985	Dual-Wavelength Differential Diffractive Network for All-Optical Object Classification	10.1002/lpor.202500433
+238137	Simultaneous Terahertz Imaging With Information and Power Transfer (STIIPT)	10.1109/jstsp.2023.3280343
+242428	W-band photonic-aided mm-wave ISAC system enabled by a shared OFDM signal waveform and a two-stage carrier frequency rec	10.1364/ol.537847
+243691	Leveraging multiplexed metasurfaces for multi-task learning with all-optical diffractive processors	10.1515/nanoph-2024-0483
+248749	Novel Ka-band phase shifters using MEMS capacitive switches	10.1109/wamicon.2010.5461851
+253524	Multiple-view D2NNs array: realizing robust 3D object recognition.	10.1364/ol.432309
+254063	Enhancing three-dimensional beam shaping accuracy through cascaded spatial light modulators using diffractive neural net	10.1117/12.3023102
+254095	Partitionable High-Efficiency Multilayer Diffractive Optical Neural Network	10.3390/s22197110
+254131	Graphene plasmonic spatial light modulator for reconfigurable diffractive optical neural networks.	10.1364/oe.453363
+256168	Graded Neural Networks	10.1142/s2810939225500030
+258178	6G Technologies - Opportunities and Challenges	10.1109/icta50426.2020.9332024
+266878	Flip-chip package with integrated antenna on a polyimide substrate for a 122-GHz bistatic radar IC
+273029	Diffractive Deep-Neural-Network-Based Classifier for Holographic Memory	10.3390/photonics11020145
+273033	An optical diffractive deep neural network with multiple frequency-channels
+273100	Optical authentication scheme based on all-optical neural network.	10.1364/oe.509842
+273116	Development of Fabrication Techniques for Magneto-Optical Diffractive Deep Neural Networks	10.1109/tmag.2023.3281842
+273121	Effects of interlayer reflection and interpixel interaction in diffractive optical neural networks.	10.1364/ol.477605
+273134	A novel nonlinear generalization training framework for hybrid optical diffractive deep neural networks	10.1364/oe.446890
+273156	Tunable Photoinduced Liquid Crystal Retarders for All-Optical Diffractive Deep Neural Networks	10.1021/acsphotonics.4c01284
+277635	Analog radio of fiber link of 2-Gbaud OOK/BPSK radio frequency-orbital angular momentum beam transmission over 19.4 km.	10.1364/oe.415452
+280763	Physics-Guided and Physics-Explainable Recurrent Neural Network for Time Dynamics in Optical Resonances	10.21203/rs.3.rs-879817/v1
+281480	Mechanically Programmable Diffractive Neural Networks Based on Pancharatnam-Berry Phase	10.1002/adfm.202512689
+291489	Development of a PCB-Embedding Technology based-79GHz MIMO Radar Fronted Module for Autonomous Driving	10.1109/eptc56328.2022.10013190
+291528	Ultracompact Single- and Dual-Band FSIW Filters With Wide Stopband Based on Multiple Embedded Hybrid Resonant Modes	10.1109/tmtt.2025.3542777
+295657	Implementation of Large Field-of-View Detection for UWOC Systems Based on a Diffractive Deep Neural Network	10.1109/jphot.2023.3273772
+295678	Optimized storage and cybersecurity in blockchain-assisted wsns through malicious node detection and data enhancement us	10.1007/s41870-025-03000-2
+295696	Multi-functional broadband diffractive neural network with a single spatial light modulator	10.1063/5.0245832
+295714	Late Breaking Results: Physical Adversarial Attacks of Diffractive Deep Neural Networks	10.1109/dac18074.2021.9586204
+295740	Wavefront-aberration-tolerant diffractive deep neural networks using volume holographic optical elements	10.1038/s41598-024-82791-z
+295757	Multi-Task Learning in Diffractive Deep Neural Networks via Hardware-Software Co-design
+296282	Isolation Circuits Based on Metamaterial Transmission Lines for Multiplexers	10.5515/jkiees.2013.13.3.141
+296770	Graphic-processable deep neural network for the efficient prediction of 2D diffractive chiral metamaterials.	10.1364/ao.428581
+297659	ExtremeMETA: High-speed Lightweight Image Segmentation Model by Remodeling Multi-channel Metamaterial Imagers	10.48550/arxiv.2405.17568
+298606	Optical mode manipulation using deep spatial diffractive neural networks.	10.1364/oe.516593
+303116	Metasurface-Based Image Classification Using Diffractive Deep Neural Network	10.3390/nano14221812
+312984	Diffractive deep neural network adjoint assist or (DNA)2: a fast and efficient nonlinear diffractive neural network impl	10.1364/oe.449415
+316313	Two-photon nanolithography of micrometer scale diffractive neural network with cubical diffraction neurons at the visibl	10.3788/col202422.102201
+317958	Ghost diffractive deep neural networks: Optical classifications using light’s second-order coherence	10.1103/physrevapplied.20.054012
+317978	Machine Vision using Diffractive Spectral Encoding
+327803	Polarization-Multiplexing Microwave Diffractive Deep Neural Network Based on Cascaded Metasurfaces	10.1002/adom.202501180
+329829	Flippable multitask diffractive neural networks based on double-sided metasurfaces.	10.1364/ol.555533
+330389	Real-time all-directional 3D recognition and multidistortion correction via prior diffraction neural networks	10.1117/1.ap.7.5.056005
+330406	Broadband Diffraction-Encoded and Electron-Decoded Neural Networks for Single-Pixel Arrival Information Sensing	10.1109/tap.2025.3579141
+345839	Calculation of a binary diffractive optical element to increase the imaging system depth of field in the task of classif	10.1088/1742-6596/1695/1/012133
+345842	Diffractive neural networks with polynomial phase masks for laser beam shaping with quasi-continuous diffractive optical	10.1364/oe.555192
+345885	Joint loss function design in diffractive optical neural network classifiers for high power efficiency.	10.1364/oe.547572
+345938	Optical image conversion and encryption based on structured light illumination and a diffractive neural network.	10.1364/ao.495542
+345973	Physics-aware Roughness Optimization for Diffractive Optical Neural Networks	10.1109/dac56929.2023.10247715
+345994	Gradient method for designing cascaded DOEs and its application in the problem of classifying handwritten digits	10.18287/2412-6179-co-1314
+346009	All-Optical Autoencoder Machine Learning Framework Using Linear Diffractive Processors	10.1002/lpor.202401945
+357143	A Beam-Scannable Photonic THz-ISAC System Based on Risley Prisms	10.1109/acp/poem59049.2023.10368958
+357505	Reinforcement learning-based adaptive beam alignment in a photodiode-integrated array antenna module.	10.1364/ol.502638
+358074	Demonstration of photonics-based D-band integrated localization and communication.	10.1364/ao.516852
+358173	Self-Tunable Metasurface Photoelectric Hybrid Neural Network	10.1002/lpor.202502006
+358420	Simulation of Constant-Envelope THz Integrated Sensing and Communication System Based on Photonics with 2D Positioning	10.1109/acp/ipoc63121.2024.10809603
+359234	Exploring Photonic THz-ISAC Systems With Integrated Waveforms	10.1109/jlt.2025.3615209
+362398	Monolayer directional metasurface for all-optical image classifier doublet.	10.1364/ol.520642
+375154	Standardization of 6G Key Technologies: Thoughts and Suggestions	10.15302/j-sscae-2023.06.003
+375550	Physical layer security for terahertz band communication: emerging technologies and the future trends	10.3724/tst.072-092.2022.12.01
+376423	Misalignment resilient phase-filtered diffractive deep neural networks.	10.1364/oe.558279
+377841	New Hexagonal CORPS-BFN for Multibeam Antenna Applications	10.23919/eucap48036.2020.9135390
+384492	Diffractive neural networks built from spatial light modulators for laser beam shaping in the NIR and VIS	10.1117/12.2692407
+384511	Only frequency domain diffractive deep neural networks.	10.1364/ao.480640
+384531	A Hybrid Optical-Electrical Neural Network for Terahertz Computational Imaging	10.1109/irmmw-thz60956.2024.10697722
+384540	Class-specific differential detection in diffractive optical neural networks (Conference Presentation)	10.1117/12.2544014
+384560	Recurrent diffractive deep neural networks.	10.1364/oe.544350
+384578	Phase-limited quantization-aware training for diffractive deep neural networks.	10.1364/ao.548035
+384598	Coherence- and scattering-universal diffractive neural network for imaging through scattering media	10.1364/prj.551932
+384599	Janus meta-imager: asymmetric image transmission and transformation enabled by diffractive neural networks	10.1186/s43074-025-00223-1
+384613	Optical classification of images at different wavelengths using spectral diffractive neural networks	10.18287/2412-6179-co-1536
+384636	Image authentication method based on Fourier zero-frequency replacement and single-pixel self-calibration imaging by dif	10.1364/oe.525632
+384640	Optical random micro-phase-shift DropConnect in a diffractive deep neural network.	10.1364/ol.454235
+384685	PrivateEye: In-Sensor Privacy Preservation Through Optical Feature Separation	10.1109/wacv61041.2025.00235
+384717	Design of Diffractive Neural Networks for Solving Different Classification Problems at Different Wavelengths	10.3390/photonics11080780
+384753	Dispersion-Engineered Terahertz Spoof Plasmonic Neural Network for Parallel Computing and On-Chip Communication	10.1002/adma.202503584
+384762	Optical-electronic neural network for multi-modality and high-accurate lensless optics design and image reconstruction	10.1117/1.oe.63.1.013102
+384772	Teacher-student learning of generative adversarial network-guided diffractive neural networks for visual tracking and im	10.1117/1.apn.3.6.066010
+384775	Designing robust diffractive neural networks with improved transverse shift tolerance	10.1364/josaa.561906
+384812	Generalized design of diffractive optical elements using neural networks	10.1117/12.567191
+384840	Anti-interference diffractive deep neural networks for multi-object recognition	10.1038/s41377-026-02188-7
+391265	All-Optical Computing for Super-Resolution Direction of Arrival Estimation	10.1109/acp/ipoc63121.2024.10809945
+399754	Computer-Aided Design of an Integrated-Photonic Butler Matrix for a True-Time Delay Millimeter-Wave Antenna Feeder Netwo	10.1109/rsemw52378.2021.9494125
+401135	Terahertz Photonics in Radar and ISAC Applications	10.1109/acp/poem59049.2023.10368967
+403651	Photonics-Assisted mmWave Integrated Sensing and Communication System Enabled by ODDM Waveform	10.1109/tmtt.2025.3648450
+404422	Nondestructive Inspection of Glass-Fiber Reinforced Plastic (GFRP) Composites with Photonic Terahertz Radar	10.1109/irmmw-thz60956.2024.10697841
+411651	Metasurface-based all-optical diffractive convolutional neural networks	10.1063/5.0323145
+411879	Nonreciprocal image encryption/decryption based on diffraction neural network	10.1117/12.3054590
+437544	Advanced training methods for experimentally robust nanoprinted diffractive neural networks	10.1117/12.3036013
+444845	Diffractive Deep Neural Network for Microwave Imaging Based on a Multi-Layer Transmitarray Antenna	10.23919/aces-china60289.2023.10249573
+445043	Training techniques for robust laser beam shaping with diffractive neural networks	10.1117/12.3041210
+447237	Broadband Diffractive Neural Networks	10.1364/cleo_si.2020.sm3f.7
+447259	Improving the Inference Accuracy of Diffractive Optical Neural Networks using Class-Specific Differential Detection	10.1364/cleo_si.2020.sm1e.3
+447285	Increasing Depth of Field of Tilted Diffractive Lens in Image Classification Task	10.1109/fareastcon50210.2020.9271110
+447316	Impact of common fabrication errors on the performance of diffractive neural networks	10.1117/12.2642249
+447382	Diffractive Deep Neural Network Motivating High-Performance Optical Information Encryption	10.1364/ol.557721
+447388	A Diffractive Neural Network with Weight-Noise-Injection Training
+447401	Quantized THz Diffractive Optics Design via Automatic Differentiation	10.1109/irmmw-thz60956.2024.10697652
+447488	Terahertz optical pattern recognition with rotation and scaling enhanced by a 3D-printed diffractive deep neural network	10.1364/oe.529979
+447492	Research on Handwritten Digit Recognition by Three-layer Diffractive Neural Network	10.7498/aps.71.20220536
+447555	Designing robust diffractive neural networks with improved transverse shift tolerance.	10.1364/josaa.561906
+447590	Design of diffractive neural networks solving different classification problems at different wavelengths	10.3390/photonics11080780
+447728	Advances and progress of diffractive deep neural networks	10.1117/12.2606596
+447740	High-speed all-optical speckle decryption empowered by a physics-informed diffractive neural network	10.1117/1.apn.5.1.016010
+479027	Embedded photonic systems for large array diagnostic and radiated signal integrity	10.1109/array.2013.6731904
+493465	Applications of microsystem technology in digital beamforming SAR system	10.1109/apsar46974.2019.9048488
+496814	Machine-Engineered Active Disorder for Digital Photonics (Advanced Optical Materials 7/2022)	10.1002/adom.202270025
+500475	EVALUATION OF RADIO PATH PARAMETERS OF INFOCOMMUNICATION SYSTEMS 5G/6G	10.31891/2307-5732-2022-315-6-53-60
+504504	Photonics-assisted THz ISAC System Based on A Time-Frequency Efficient SF-LFM-OFDM Waveform	10.1364/ofc.2026.w4c.1
+505362	Diffractive Deep Neural Networks based on Programmable Nonlinear Metasurfaces	10.1109/iceaa61917.2024.10702001
+506989	A Perspective on the Impact of Group Delay Dispersion in Future Terahertz Wireless Systems	10.1109/mcom.002.2400040
+507622	Research on the Application of Terahertz Communication Technology in 5G and Future Networks	10.54254/2755-2721/99/20251750
+507888	Complex-amplitude metasurface-based monolithic integrated diffractive optical neural network	10.1117/12.3091644
+511702	Machine learning-based object classification using mm-wave radar at 77GHz-81GHz	10.1117/12.3041932
+512070	High-Fidelity Terahertz Diffractive Neural Networks via KBNN-Integrated Design	10.1002/lpor.202502611
+512091	Optical integrated sensing and communication (O-ISAC): a unified framework for 6G and AI-Powered intelligent networks	10.1515/joc-2026-0007
+521987	Optical system design using broadband diffractive neural networks	10.1117/12.2568195
+524054	Diffraction Deep Neural Network Based on Huygens' Metasurface for Image Classification	10.1109/icmmt61774.2024.10671658
+524426	Metasurface-driven diffractive deep neural networks for handwritten digit recognition	10.1587/elex.22.20250359
+525140	All dielectric metasurface-based diffractive neural networks all optical computing	10.1117/12.2688132
+526338	5.4 A 140GHz Full-Duplex CMOS Transceiver with Metasurface-Integrated Self-Interference-Cancelling Antenna Supporting 16	10.1109/isscc49663.2026.11408978
+526946	Music recognition based on diffractive neural networks	10.1016/j.isci.2026.115528
+528044	Multifunctional movable-type coding metasurface enabling reconfigurable diffractive neural networks	10.1038/s41377-026-02216-6
+528110	All-dielectric metasurface diffractive neural network for multi-class recognition via binary coding of detection regions	10.1088/1361-6463/ae6350
+528190	Metasurface-Based Wavelength-Multiplexed Diffractive Neural Networks for Multilabel Intelligent Vision	10.1021/acs.nanolett.6c00655
+528810	Metasurface-empowered freely-arrangeable multi-task diffractive neural networks	10.1364/prj.576203
+528850	Location-aware diffractive neural network based on polarization-dependent metasurface	10.1117/12.3086084
+529181	Research on Diffractive Optical Neural Networks Based on 4F Systems and Phase-Type Dielectric Metasurfaces and Applicati	10.1364/optcon.578633
+529376	All-optical object classification using an edge-detecting spin-differential diffractive network.	10.1364/oe.579508
+531764	Planar Diffractive Neural Networks Empowered Communications: A Spatial Modulation Scheme	10.48550/arxiv.2512.00847
+565742	Tutorial: A practical guide to the alignment of defocused spatial light modulators for fast diffractive neural networks
+568721	Supplementary Materials for Metasurface-based all-optical diffractive convolutional neural networks	10.60893/figshare.jap.31743205.v1
+572648	Defect Mode for Periodic Structures With Broadband CPW-to-MS Transitions Fabricated With COC Polymer Substrate and on-Wa	10.1109/irmmw-thz.2019.8874270
+585760	THz links using tube amplifiers and steerable beams for indoor applications	10.1109/irmmw-thz.2019.8874114
+591299	Design of APSK Constellations Approaching the Communication-Sensing Pareto Boundary for ISAC
+591826	Metasurface-empowered freely-arrangeable multi-task diffractive neural networks with weighted training	10.1364/prj.576203
+609406	Integrated diffractive deep neural networks for near-infrared and visible wavelengths	10.1117/12.3079900
+610867	Transfer learning-based diffractive optical neural network	10.1117/12.3109287
+611462	Ensemble Learning of Diffractive Optical Neural Networks	10.1364/cosi.2021.cm6b.2
+611486	All-Optical Orbital Angular Momentum Encoded Diffractive Networks	10.1364/cleo_at.2024.jth2a.82
+611538	Deep Learning-designed Diffractive Neural Networks	10.23919/cleo.2019.8750674
+611543	Diffractive Processors for Structural Vibration Monitoring	10.1364/fio.2025.jtu4a.33
+611547	Saliency Segmentation with Fourier-Space Diffractive Deep Neural Networks	10.1364/cleo_si.2020.sth4m.6
+611549	A Multi-Wavelength Multiplexed Tunable Optical Secret Sharing System Based on D2NN	10.1109/acp/ipoc63121.2024.10810019
+611558	Noise Aware Design Enables Robust Diffractive Deep Neural Network Designs in Visible Wavelengths	10.1109/ipc57732.2023.10360509
+611563	All-Optical Computing for Direction-of-Arrival Estimation Beyond Diffraction Limits	10.1364/cleo_at.2025.jss129_8
+611567	All-optical data class-specific image encryption using diffractive neural networks	10.1364/fio.2023.jm7a.131
+611587	Seeing through unknown, random diffusers using diffractive optical networks	10.1364/cleo_qels.2022.fm4h.7
+611681	Investigating the role of nonlinear layer parameters in the performance of diffractive neural networks	10.1360/csb-2025-5823
+611767	Versatile spectrum processing based on a compact diffractive neural network	10.1117/12.2641691
+611781	Terahertz optical logic calculation based on diffraction neural network	10.1117/12.2619618
+611827	Ensemble learning boosts the inference accuracy of diffractive neural networks	10.1117/12.2593665
+611835	Robust encryption in diffractive-imaging-basedencryption scheme using deep learning	10.37190/oa240309
+611875	Spectrally encoded machine vision using trainable materials	10.1117/12.2580625
+611883	Differential interference contrast phase edging net: an all-optical learning system for edge detection of phase objects	10.3788/col202422.011102
+611919	Tilted-Mode All-Optical Diffractive Deep Neural Networks	10.3390/mi16010008
+611937	Height quantized diffractive deep neural networks	10.1088/1402-4896/adb651
+611942	Diffractive deep neural network-based depth-of-field expansion without image restoration.	10.1364/oe.560507
+611957	Using tilted diffractive optical element with depth map estimation to increase depth of field in the end-to-end imaging 	10.1109/itnt52450.2021.9649304
+611969	Diffractive optical neural networks designed by deep learning (Conference Presentation)	10.1117/12.2525245
+611984	Resampling the Optical Transmission Matrix for Accelerating Training of Diffractive Deep Neural Network	10.1364/ao.529516
+611995	The use of a tilted diffractive optical element with an increased depth of field in the problem of accounting and contro	10.1117/12.2592726
+611998	Tunable grating surfaces with high diffractive efficiency optimized by deep neural networks.	10.1364/ol.470826
+612043	Development of Magneto-Optical Diffractive Deep Neural Network	10.1109/intermagshortpapers58606.2023.10228710
+612051	Role of depth in optical diffractive neural networks.	10.1364/oe.523923
+612077	End-to-end infrared imaging system design with diffractive optical element	10.1117/12.3035460
+612117	Diffractive optical neural networks	10.1117/12.2585708
+612128	Terahertz applications of diffractive optical networks	10.1117/12.2593412
+612132	A Multi-Task Diffractive Neural Network with Interlayer Sequence and Intralayer Rotation Control	10.1109/icse68658.2025.11407895
+612166	Efficient Design Optimization for Diffractive Deep Neural Networks	10.1109/tcad.2024.3432632
+612176	All-optical filtering of nuclear magnetic resonance logging data based on a diffractive neural network.	10.1364/ao.563050
+612209	Development of online learning technique for magneto-optical diffractive deep neural networks	10.1088/1742-6596/3161/1/012042
+612260	The mr-MDA: An Invariant to Shifting, Scaling, and Rotating Variance for 3D Object Recognition Using Diffractive Deep Ne	10.3390/s22207754
+612324	Diffractive imaging by multiple point detectors with learning empowering.	10.1364/ol.576492
+612331	Robust diffractive neural networks for resilient all-optical intelligent imaging detection	10.1117/12.2691204
+612336	Deep-learning optics	10.1117/12.2518571
+612423	Bidirectional Multifunctional Diffractive Deep Neural Network under Multi-order Alignment	10.1109/ogc62429.2024.10738771
+612537	Robustness of parallel subnetwork-filtered diffractive deep neural networks	10.1364/oe.598903
+612542	Optical Diffractive Neural Network Imaging through Double Diffusive Mediums	10.1364/optcon.519748
+612574	A Novel Optical Coherence Tomography Model with Aggregated Channel Attention Up sampling and Diffractive Deep Neural Net	10.1109/icesic67389.2026.11496614
+612603	WDNN: Weighted Diffractive Neural Network for Physical-layer RF Signal Processing	10.1145/3680207.3765240
+612637	Optimized dimension-reduction algorithm on input layer for diffractive neural networks	10.1063/5.0279686
+612652	Noise-robust optical edge detection using diffractive deep neural networks	10.1117/12.3092083
+612661	A New Architecture for High-Channel Color Router Using Optical Diffractive Neural Networks	10.1002/lpor.202502721
+612664	The omnidirectional receiver for UWOC systems based on the diffractive deep neural network
+612670	Small-Data Gesture Recognition Using Bending-Sensitive Graphene Strain Sensors and Diffractive Deep Neural Networks	10.12677/mos.2025.145374
+612679	Highly scalable machine vision enabled with meta-optics-based ultra-wide neural network	10.1186/s43593-026-00127-y
+612690	Diffractive deep neural networks for all-optical machine learning (Conference Presentation)	10.1117/12.2511332
+612738	Optical Model Compression Learning for Galaxy Morphology Classification with Diffractive Deep Neural Networks	10.1364/oe.587209
+612744	Machine learning for the design of two-layer holographic optical elements	10.1117/12.3001349
+612755	Partitionable Diffractive Neural Networks for Multifunctional Optical Operations
+612780	Cooperative optimization of neural-network-based diffraction simulations and benchtop spatial light modulators	10.1117/12.3013482
+612799	Physics-Inspired Diffractive Neural Networks for Zooming Image Edge Detection	10.1002/lpor.202502108
+612805	All-optical diffractive neural networks for three-dimensional gesture recognition	10.1016/j.rio.2026.101041
+612862	Generative Adversarial Optical Networks Using Diffractive Layers for Digit and Action Generation	10.3390/photonics13010094
+612877	Deep Triple Spatial Diffractive Neural Network with Dollmaker Optimization Algorithm for Efficient Credit Card Fraud Det	10.1109/iccsp68173.2026.11539095
+612880	Interleaved diffractive networks for information transfer through random diffusers
+612937	Secure information transmission via hybrid optoelectronic encryption with physically embedded diffractive keys	10.1117/12.3086348
+612965	Alphabetic Image Recognition Based on Multi-channel Diffractive Deep Neural Network	10.1109/piers53385.2021.9694760
+612970	Illumination Angular Spectrum Encoding for Controlling the Functionality of Diffractive Networks	10.48550/arxiv.2601.04825
+612999	AE-D2NN: Autoencoder in Diffractive Neural Network Form	10.1109/piers62282.2024.10618502
+613114	Improved spectral filtering of broadband diffractive neural network by loss function engineering	10.1117/12.3077616

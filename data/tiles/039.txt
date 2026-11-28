@@ -1,0 +1,1468 @@
+27	Flat optics with designer metasurfaces.	10.1038/nmat3839
+177	A review of metasurfaces: physics and applications	10.1088/0034-4885/79/7/076401
+475	High-Efficiency Dielectric Huygens’ Surfaces	10.1002/adom.201400584
+523	Metasurfaces: From microwaves to visible	10.1016/j.physrep.2016.04.004
+658	Dispersionless Phase Discontinuities for Controlling Light Propagation	10.1021/nl303031j
+1215	Experimental demonstration of an acoustic magnifying hyperlens	10.1038/nmat2561
+1999	Principles of electromagnetic waves in metasurfaces	10.1007/s11433-015-5688-1
+2121	Out-of-plane reflection and refraction of light by anisotropic optical antenna metasurfaces with phase discontinuities.	10.1021/nl300204s
+2266	A multiple sphere T-matrix Fortran code for use on parallel computer clusters	10.1016/j.jqsrt.2011.02.019
+2276	Gradient metasurfaces: a review of fundamentals and applications	10.1088/1361-6633/aa8732
+2722	Broadband high-efficiency half-wave plate: a supercell-based plasmonic metasurface approach.	10.1021/acsnano.5b00218
+2952	Wave Propagation in Periodic Structures	10.1007/978-3-319-28179-7_2
+3071	Controlling propagation and coupling of waveguide modes using phase-gradient metasurfaces.	10.1038/nnano.2017.50
+3564	A Review on Metasurface: From Principle to Smart Metadevices	10.3389/fphy.2020.586087
+3602	Invited article: Broadband highly-efficient dielectric metadevices for polarization control	10.1063/1.4949007
+3820	Tunable and reconfigurable metasurfaces and metadevices	10.29026/oea.2018.180009
+4010	Hybrid bilayer plasmonic metasurface efficiently manipulates visible light	10.1126/sciadv.1501168
+4011	Independent phase modulation for quadruplex polarization channels enabled by chirality-assisted geometric-phase metasurf	10.1038/s41467-020-17773-6
+4054	Electromagnetic metasurfaces: physics and applications	10.1364/aop.11.000380
+4076	High performance bianisotropic metasurfaces: asymmetric transmission of light.	10.1103/physrevlett.113.023902
+4220	A discussion on the interpretation and characterization of metafilms/metasurfaces: The two-dimensional equivalent of met	10.1016/j.metmat.2009.08.001
+4388	Wave front engineering from an array of thin aperture antennas.	10.1364/oe.20.015882
+4533	High-efficiency light-wave control with all-dielectric optical Huygens' metasurfaces	10.1002/adom.201400584
+4574	High-Efficiency Metasurfaces: Principles, Realizations, and Applications	10.1002/adom.201800415
+5834	Tunable/Reconfigurable Metasurfaces: Physics and Applications	10.34133/2019/1849272
+5844	Plasmonic metasurfaces for efficient phase control in reflection.	10.1364/oe.21.027438
+6459	Polarization in Electromagnetic Systems
+7194	Perfect imaging without negative refraction	10.1088/1367-2630/11/9/093040
+7735	A Metasurfaces Review: Definitions and Applications	10.3390/app9132727
+7984	Tailor the functionalities of metasurfaces based on a complete phase diagram	10.1103/physrevlett.115.235503
+8795	Continuous angle-tunable birefringence with freeform metasurfaces for arbitrary polarization conversion	10.1126/sciadv.aba3367
+10286	Broadband plasmonic half-wave plates in reflection	10.1364/ol.38.000513
+10322	Subwavelength Optical Engineering with Metasurface Waves	10.1002/adom.201701201
+11787	Recent progress in gradient metasurfaces	10.1364/josab.33.000a21
+13326	A proof of superlensing in the quasistatic regime, and limitations of superlenses in this regime due to anomalous locali	10.1098/rspa.2005.1570
+13861	Spatially and spectrally engineered spin-orbit interaction for achromatic virtual shaping	10.1038/srep09822
+13867	Highly efficient vectorial field manipulation using a transmitted tri-layer metasurface in the terahertz band	10.29026/oea.2023.220012
+13878	Magnifying perfect lens and superlens design by coordinate transformation	10.1103/physrevb.77.035122
+14368	Efficient and broadband quarter-wave plates by gap-plasmon resonators	10.1364/oe.21.002942
+15275	A Flat Lens with Tunable Phase Gradient by Using Random Access Reconfigurable Metamaterial	10.1002/adma.201501943
+15378	Cylindrical superlens by a coordinate transformation	10.1103/physrevb.78.125113
+15779	Near-field lenses in two dimensions	10.1088/0953-8984/14/36/306
+15994	Wave manipulation with designer dielectric metasurfaces.	10.1364/ol.39.006285
+16066	Performance of a negative index of refraction lens	10.1063/1.1728304
+16221	A Tunable Dispersion-Free Terahertz Metadevice with Pancharatnam-Berry-Phase-Enabled Modulation and Polarization Control	10.1002/adma.201502716
+17485	Asymmetric Nanoantennas for Ultrahigh Angle Broadband Visible Light Bending	10.1021/acs.nanolett.7b02952
+17742	Emergent Functionality and Controllability in Few-Layer Metasurfaces	10.1002/adma.201501506
+18610	Broadband and Wide Field-of-view Plasmonic Metasurface-enabled Waveplates	10.1038/srep07511
+19247	Acoustic superlens using membrane-based metamaterials	10.1063/1.4907634
+19317	Broadband achromatic metalens in Terahertz regime	10.1109/irmmw-thz.2019.8874206
+19528	An ultrathin terahertz lens with axial long focal depth based on metasurfaces.	10.1364/oe.21.030030
+20432	Ultra-High-Efficiency Anomalous Refraction with Dielectric Metasurfaces	10.1021/acsphotonics.8b00183
+20448	Large-aperture wide-bandwidth antireflection-coated silicon lenses for millimeter wavelengths.	10.1364/ao.52.008747
+20695	Recent advances on optical metasurfaces	10.1088/2040-8978/16/12/123001
+20973	Traditional and emerging materials for optical metasurfaces	10.1515/nanoph-2016-0032
+21580	Parity-Time Symmetric Nonlocal Metasurfaces: All-Angle Negative Refraction and Volumetric Imaging	10.1103/physrevx.6.041018
+22463	Reaching the efficiency limit of arbitrary polarization transformation with non-orthogonal metasurfaces	10.1038/s41467-024-50560-1
+24384	Coherent control of Snell's law at metasurfaces.	10.1364/oe.22.021051
+24531	Perfect imaging in a homogeneous threedimensional region	10.1364/oe.14.009627
+25757	Controlling the sign of chromatic dispersion in diffractive optics with dielectric metasurfaces: supplementary materials
+26123	Tunable Metasurface Inverse Design for 80% Switching Efficiencies and 144° Angular Deflection	10.1021/acsphotonics.0c00787
+26255	Light scattering by rectangular solids in the discrete-dipole approximation: a new algorithm exploiting the Block-Toepli	10.1364/josaa.7.000593
+27049	Bragg reflectors for cylindrical waves	10.1080/09500349908231310
+27224	Ultra-high-efficiency metamaterial polarizer	10.1364/optica.1.000356
+27290	The rise of electrically tunable metasurfaces	10.1126/sciadv.ado8964
+27933	Manipulating Terahertz Plasmonic Vortex Based on Geometric and Dynamic Phase	10.1002/adom.201801328
+28132	Terahertz metasurface zone plates with arbitrary polarizations to a fixed polarization conversion	10.29026/oes.2022.210014
+28583	An Information Theory-Inspired Strategy for Design of Re-programmable Encrypted Graphene-based Coding Metasurfaces at Te	10.1038/s41598-018-24553-2
+29291	Superscattering of light optimized by a genetic algorithm	10.1063/1.4887475
+29506	High-Efficiency All-Dielectric Huygens Metasurfaces from the Ultraviolet to the Infrared	10.1021/acsphotonics.7b01368
+29656	Perfect imaging with positive refraction in three dimensions	10.1103/physreva.81.011804
+30365	Design of an acoustic superlens using single-phase metamaterials with a star-shaped lattice structure	10.1038/s41598-018-19374-2
+30442	Complete Complex Amplitude Modulation with Electronically Tunable Graphene Plasmonic Metamolecules.	10.1021/acsnano.9b09277
+30483	Arbitrary and Dynamic Poincaré Sphere Polarization Converter with a Time-Varying Metasurface	10.1002/adom.202101915
+30529	Three-dimensional superresolution in metamaterial slab lenses: Experiment and theory	10.1103/physrevb.72.235117
+30915	Beam Steering with Dielectric Metalattices	10.1021/acsphotonics.7b01217
+32031	Far-field imaging device: planar hyperlens with magnification using multi-layer metamaterial.	10.1364/oe.16.021142
+32233	Semiclassical theory of the Hyperlens	10.1364/josaa.24.000a52
+32401	Twisted vector field from an inhomogeneous and anisotropic metamaterial	10.1364/josab.29.000572
+32502	Amplitude modulation of anomalously reflected terahertz beams using all-optical active Pancharatnam-Berry coding metasur	10.1039/c9nr00675c
+32514	Hybrid Dispersion Engineering based on Chiral Metamirror	10.1002/lpor.202200777
+33396	Three-dimensional isotropic perfect lens based on LC-loaded transmission lines	10.1063/1.2185840
+33441	Evolution of photonic metasurfaces: from static to dynamic	10.1364/josab.33.000501
+33574	Inverse-Designed Broadband All-Dielectric Electromagnetic Metadevices	10.1038/s41598-018-19796-y
+34158	Polarization-independent all-silicon dielectric metasurfaces in the terahertz regime	10.1364/prj.6.000024
+34789	Mie-Resonant Membrane Huygens' Metasurfaces	10.1002/adfm.201906851
+35246	A truly hyperbolic elastic metamaterial lens	10.1063/1.4865907
+36020	Classical and generalized geometric phase in electromagnetic metasurfaces	10.3788/pi.2022.r03
+36080	A Physical Explanation of Angle-Independent Reflection and Transmission Properties of Metafilms/Metasurfaces	10.1109/lawp.2009.2033216
+36646	Chirality-Assisted Phase Metasurface for Circular Polarization Preservation and Independent Hologram Imaging in Microwav	10.1109/tmtt.2023.3256527
+38471	Acoustic subwavelength imaging of subsurface objects with acoustic resonant metalens	10.1063/1.4837875
+39007	Wide-band/angle Blazed Surfaces using Multiple Coupled Blazing Resonances	10.1038/srep42286
+40969	Evidence for subwavelength imaging with positive refraction	10.1088/1367-2630/13/3/033016
+41280	Far-field Imaging beyond the Diffraction Limit Using a Single Radar
+41499	Invisible surfaces enabled by the coalescence of anti-reflection and wavefront controllability in ultrathin metasurfaces	10.1038/s41467-021-24763-9
+41524	Empowered Layer Effects and Prominent Properties in Few-Layer Metasurfaces	10.1002/adom.201801477
+41858	The Metasurface: Applying Natural Neighbour Interpolation to Two-to-Many Mapping	10.5281/zenodo.1176701
+41999	Experimental verification of the key properties of a three-dimensional isotropic transmission-line superlens	10.1063/1.2206709
+42498	Diffuse reflection and reciprocity-protected transmission via a random-flip metasurface	10.1126/sciadv.abj0935
+42504	Space and Time Modulations of Light with Metasurfaces: Recent Progress and Future Prospects	10.1021/acsphotonics.1c01833
+43136	Taming the Electromagnetic Boundaries via Metasurfaces: From Theory and Fabrication to Functional Devices	10.1155/2015/204127
+44178	Metasurface optical antireflection coating	10.1063/1.4904827
+45422	Terahertz generations of transmissive deflection, focusing, and orbital angular momentum with polarization conversion	10.1016/j.optlastec.2022.109036
+45906	Near-Field Imaging of Phased Array Metasurfaces.	10.1021/acs.nanolett.5b00692
+46518	Experimental realization of a high-contrast grating based broadband quarter-wave plate.	10.1364/oe.20.027966
+46801	Electromagnetic Metasurfaces	10.1142/9789813228696_0005
+46814	All-dielectric metalens for terahertz wave imaging.	10.1364/oe.26.014132
+47574	Active digital spoof plasmonics	10.1093/nsr/nwz148
+47766	Electromagnetic characterization of substrated metasurfaces	10.1016/j.metmat.2011.08.002
+48753	SMUTHI: A python package for the simulation of light scattering by multiple particles near or between planar interfaces	10.1016/j.jqsrt.2021.107846
+48808	Metasurfaces	10.1117/3.2567289.ch90
+48842	Comment on ‘Perfect imaging without negative refraction’	10.1088/1367-2630/12/5/058001
+49478	Shrinking optical devices	10.1088/1367-2630/11/7/073033
+49863	Versatile metasurface platform for electromagnetic wave tailoring	10.1364/prj.428853
+50918	Angle-selective all-dielectric Huygens’ metasurfaces	10.1088/1361-6463/aa875c
+50926	All-dielectric reflective half-wave plate metasurface based on the anisotropic excitation of electric and magnetic dipol	10.1364/ol.43.000911
+51453	Microwave Vortex-Beam Emitter Based on Spoof Surface Plasmon Polaritons	10.1002/lpor.201600316
+52363	Controlling phase of arbitrary polarizations using both the geometric phase and the propagation phase	10.1103/physrevb.97.245426
+53221	A Comprehensive Multipolar Theory for Periodic Metasurfaces	10.1002/adom.202102059
+54405	Anisotropic programmable metasurface beam splitter based on diode real-time control	10.1016/j.optlaseng.2023.107723
+54418	Free-standing bilayer metasurfaces in the visible	10.1038/s41467-025-58205-7
+55378	Optimal High Efficiency 3D Plasmonic Metasurface Elements Revealed by Lazy Ants	10.1021/acsphotonics.9b00717
+55619	Terahertz structured light: nonparaxial Airy imaging using silicon diffractive optics	10.1038/s41377-022-01007-z
+55670	Broadband and Robust Metalens with Nonlinear Phase Profiles for Efficient Terahertz Wave Control	10.1002/adom.201601084
+56188	Comment on “Left-Handed Materials Do Not Make a Perfect Lens”	10.1103/physrevlett.91.099701
+56555	Acoustic planar hyperlens based on anisotropic density-near-zero metamaterials	10.1063/1.4932097
+57912	3D-printed aberration-free terahertz metalens for ultra-broadband achromatic super-resolution wide-angle imaging with hi	10.1038/s41467-024-55624-w
+57982	Light concentration using hetero-junctions of anisotropic low permittivity metamaterials	10.1038/lsa.2013.70
+58364	Comment on ``Perfect imaging with positive refraction in three dimensions''	10.1103/physreva.82.057801
+59719	A compact half and quarter-wave plate based on bi-layer anisotropic metasurface	10.1088/1361-6463/aa86d6
+59725	Dielectric Resonator Metasurface for Dispersion Engineering	10.1109/tap.2016.2632705
+60282	Optical metamirror: all-dielectric frequency-selective mirror with fully controllable reflection phase	10.1364/josab.33.000a16
+60769	Principles and applications of metasurfaces with phase modulation	10.3969/j.issn.1003-501x.2017.03.001
+61354	Superresolution and enhancement in metamaterials	10.3367/ufne.0179.200909k.1018
+61675	Orthorhombic Materials and Perfect Lenses	10.1023/a:1021675514687
+61969	Terahertz plasmonic Bessel beamformer	10.1063/1.4905445
+62300	A broadband multifocal metalens in the terahertz frequency range	10.1016/j.optcom.2016.03.031
+62691	Antimatched Electromagnetic Metasurfaces for Broadband Arbitrary Phase Manipulation in Reflection	10.1021/acsphotonics.7b01415
+62716	Toroidal-Assisted Generalized Huygens’ Sources for Highly Transmissive Plasmonic Metasurfaces	10.1002/lpor.202100525
+62726	Polarization Detection of Terahertz Waves using All-Silicon Metasurfaces with Tightly Focusing Behavior	10.1002/lpor.202300428
+63274	Spatially variant periodic structures in electromagnetics	10.1098/rsta.2014.0359
+64644	Fine manipulation of terahertz wavesviaall-silicon metasurfaces with an independent amplitude and phase	10.1039/d1nr00376c
+64801	Extraordinary light focusing and Fourier transform properties of gradient-index metalenses	10.1103/physrevb.84.195142
+65396	Intensity-Dependent Metasurface with Digitally Reconfigurable Distribution of Nonlinearity	10.1002/adom.201900792
+65730	Efficient generation of vectorial terahertz beams using surface-wave excited metasurfaces	10.29026/oes.2025.240024
+67539	Reconfigurable broadband infrared circularly polarizing reflectors based on phase changing birefringent metasurfaces.	10.1364/oe.21.001087
+68032	Metasurfaces make it practical	10.1038/nnano.2015.26
+68164	User Guide for the Discrete Dipole Approximation Code DDSCAT 7.1	10.48550/arxiv.1002.1505
+68736	Experimental demonstration of Luneburg lens based on hyperuniform disordered media	10.1063/1.5055295
+68779	Dual-layered metasurfaces for asymmetric focusing	10.1364/prj.387672
+68996	A fast and robust solver for the scattering from a layered periodic structure containing multi-particle inclusions	10.1016/j.jcp.2015.06.005
+69265	Highly Efficient Metasurface Quarter-Wave Plate with Wave Front Engineering	10.1002/adpr.202000154
+69925	Inverse problem of near-field scattering in multilayer media	10.1088/0266-5611/26/12/125013
+70813	Controlling electromagnetic fields at boundaries of arbitrary geometries	10.1103/physreva.94.023820
+71667	Two-Dimensional Maxwell Fisheye for Integrated Optics	10.1103/physrevapplied.10.044059
+72495	Broadband circular polarizer for randomly polarized light in few-layer metasurface	10.1038/s41598-019-38948-2
+73368	Computational Methods for Electromagnetic Phenomena	10.1017/cbo9781139108157
+75473	Improvement of Mishchenko’s T-matrix code for absorbing particles	10.1364/ao.44.003604
+77007	Annihilating optical angular momentum and realizing a meta-waveplate with anomalous functionalities.	10.1364/oe.25.016907
+77031	Beyond dipolar Huygens’ metasurfaces for full-phase coverage and unity transmittance	10.1515/nanoph-2019-0239
+77054	Fundamentals and applications of spin-decoupled Pancharatnam-Berry metasurfaces	10.1007/s12200-021-1220-6
+79729	Large-scale dielectric metasurfaces	10.1038/nmat4338
+79771	The Bouguer-Beer-Lambert Law: Shining Light on the Obscure	10.1002/cphc.202000742
+81386	Metasurfaces: a new look at Maxwell’s equations and new ways to control light	10.3367/ufne.2017.08.038192
+81428	Thermally tunable terahertz vortex beam generator based on an InSb metasurface	10.1364/josab.420928
+81444	Chirality-Assisted Aharonov-Anandan Geometric-Phase Metasurfaces for Spin-Decoupled Phase Modulation	10.1021/acsphotonics.1c00505
+82250	Superlensing using complementary media	10.1016/j.anihpc.2014.01.004
+83734	Aluminum Plasmonic Metasurface Enabling a Wavelength-Insensitive Phase Gradient for Linearly Polarized Visible Light	10.1021/acsphotonics.6b00783
+83740	Spin-Symmetry Breaking Through Metasurface Geometric Phases	10.1103/physrevapplied.12.044042
+83750	Experimental Observation of Linear and Rotational Doppler Shifts from Several Designer Surfaces	10.1038/s41598-019-45516-1
+83764	Full 2π tunable phase modulation using avoided crossing of resonances	10.1038/s41467-022-29721-7
+83796	A Toroidal-Fano-Resonant Metasurface with Optimal Cross-Polarization Efficiency and Switchable Nonlinearity in the Near-	10.1002/adom.202101007
+84247	Broadband highly-efficient dielectric metadevices for polarization control	10.48550/arxiv.1603.05326
+84755	Helicity-Preserving Omnidirectional Plasmonic Mirror	10.1002/adom.201500705
+85414	Opaque perfect lenses	10.1016/j.physb.2006.12.010
+85628	Topology optimization of hyperbolic metamaterials for an optical hyperlens	10.1007/s00158-016-1543-x
+85724	Effective media properties of hyperuniform disordered composite materials	10.1371/journal.pone.0185921
+86363	Polarization-Sensitive Dielectric Membrane Metasurfaces	10.1002/adom.202000555
+86405	Electrically tunable space-time metasurfaces at optical frequencies	10.1038/s41565-024-01728-9
+86410	Mechanically reconfigurable metasurfaces: fabrications and applications	10.1038/s44310-024-00010-z
+87597	Materializing a binary hyperlens design	10.1063/1.3081403
+88123	Nanofocusing of circularly polarized Bessel-type plasmon polaritons with hyperbolic metamaterials	10.1039/c6mh00535g
+88261	Metamaterial lens made of fully printed resonant-type negative-refractive-index transmission lines	10.1063/1.4804602
+88349	Dynamic Control of the Extraordinary Optical Scattering in Semicontinuous 2D Metamaterials	10.1002/adom.201500713
+89012	Liquid Crystal Integrated Dynamic Terahertz Metalenses	10.1002/lpor.202400869
+89504	Phase Conjugating Wire FSS Lens	10.1109/tap.2006.874352
+89951	Opaque perfect lenses	10.1016/j.physb.2006.12.010
+90823	Comprehensive thematic T-matrix reference database: a 2017-2019 update	10.1016/j.jqsrt.2019.106692
+91727	Double split-loop resonators as building blocks of metasurfaces for light manipulation: bending, focusing, and flat-top 	10.1364/josab.33.001411
+91737	Methodologies for On-Demand Dispersion Engineering of Waves in Metasurfaces	10.1002/adom.201801376
+92794	Perfect drain for the Maxwell fish eye lens	10.1088/1367-2630/13/2/023038
+93022	3D phase gradient induced surface wave torsion metastructure for anomalous electromagnetic damage tolerance	10.1016/j.compscitech.2025.111088
+94668	Mechanisms of 2π phase control in dielectric metasurface and transmission enhancement effect.	10.1364/oe.27.023186
+94670	Ultra-broadband and strongly enhanced diffraction with metasurfaces	10.1038/srep10119
+94773	Comment on ‘Reply to comment on “Perfect imaging without negative refraction”’	10.1088/1367-2630/13/2/028001
+94839	Perfect imaging with geodesic waveguides	10.1088/1367-2630/12/12/123023
+95230	Moosh: A Numerical Swiss Army Knife for the Optics of Multilayers in Octave/Matlab	10.5334/jors.100
+95475	3-bit reconfigurable THz metasurface based on structured light illumination for vortex beams and holographic imaging	10.1016/j.optlastec.2023.109951
+95612	Perfect lensing with phase-conjugating surfaces: toward practical realization	10.1088/1367-2630/14/3/035007
+96007	Perfect focusing of scalar wave fields in three dimensions	10.1364/oe.18.007650
+96649	Universal evolution of perfect lenses.	10.1103/physrevlett.106.165503
+97280	Determination of the polarization states of an arbitrary polarized terahertz beam: Vectorial vortex analysis	10.1038/srep09416
+97672	Polarization independent high transmission large numerical aperture laser beam focusing and deflection by dielectric Huy	10.1016/j.optcom.2017.05.031
+97710	MEMS Tunable Metasurfaces Based on Gap Plasmon or Fabry-Pérot Resonances	10.1021/acs.nanolett.2c01692
+97739	Electrically tunable space-time metasurfaces at optical frequencies	10.1117/12.2677496
+97755	Broadband Spin-Selective Wavefront Manipulations Based on Pancharatnam-Berry Coding Metasurfaces	10.1021/acsomega.1c04733
+97760	Experimental Implementation of Achromatic Multiresonant Metasurface for Broadband Pulse Delay	10.1021/acsphotonics.1c00025
+97771	Unidirectional guided-wave-driven metasurfaces for arbitrary wavefront control	10.1038/s41467-024-50287-z
+98073	Construct a polarizing beam splitter by an anisotropic metamaterial slab	10.1007/s00340-007-2596-8
+98398	Twisted bilayer meta-device for on-demand terahertz polarization filtering	10.1364/prj.554358
+98920	Reply to “Comment on ‘Perfect imaging with positive refraction in three dimensions’ ”	10.1103/physreva.82.057802
+99238	Superlensing using complementary media	10.1016/j.anihpc.2014.01.004
+99239	Microwave-Vortex-Beam Generation Based on Spoof-Plasmon Ring Resonators	10.1103/physrevapplied.13.054013
+99871	Realizing full visible spectrum metamaterial half-wave plates with patterned metal nanoarray/insulator/metal film struct	10.1364/oe.22.007465
+99937	An extraordinary directive radiation based on optical antimatter at near infrared.	10.1364/oe.18.025068
+99946	Isotropic Huygens dipoles and multipoles with colloidal particles	10.1103/physrevb.96.180201
+100424	Polarization properties of optical metasurfaces of different symmetries	10.1103/physrevb.91.195401
+100840	A simple transfer-matrix model for metasurface multilayer systems	10.1515/nanoph-2020-0212
+100866	Wavefront shaping with a tunable metasurface: Creating cold spots and coherent perfect absorption at arbitrary frequenci	10.1103/physrevresearch.2.043422
+100896	Terahertz metasurface polarization detection employing vortex pattern recognition	10.1364/prj.506746
+100922	A review of metasurface polarization devices	10.1016/j.optmat.2023.114567
+101505	Completely spin-decoupled geometric phase of a metasurface	10.1364/prj.473698
+102272	Calculations of band diagrams and low frequency dispersion relations of 2D periodic dielectric scatterers using broadban	10.1364/oe.24.000945
+103357	Realistic metamaterial lenses: Limitations imposed by discrete structure	10.1103/physrevb.82.165124
+103823	Reconfigurable metasurfaces with mechanical actuations: towards flexible and tunable photonic devices	10.1088/2040-8986/abcc52
+104089	Light Engineering and Silicon Diffractive Optics Assisted Nonparaxial Terahertz Imaging	10.1002/lpor.202301197
+104242	Complex-Birefringent Dielectric Metasurfaces for Arbitrary Polarization-Pair Transformations	10.1021/acsphotonics.0c01044
+104333	All-metallic high-efficiency generalized Pancharatnam-Berry phase metasurface with chiral meta-atoms	10.1515/nanoph-2021-0811
+104621	Ultracompact waveplates: Approach from metamaterials	10.1063/1.2909500
+104708	Flat lens without optical axis: Theory of imaging.	10.1364/opex.13.010673
+105292	Far field subwavelength imaging of magnetic patterns	10.1063/1.4748974
+105514	BROADBAND CALCULATIONS OF BAND DIAGRAMS IN PERIODIC STRUCTURES USING THE BROADBAND GREEN'S FUNCTION WITH LOW WAVENUMBER 	10.2528/pier15082901
+106151	Universal analytic properties of noise. Introducing the J-Matrix formalism	10.1088/1751-8113/42/36/365202
+106488	Forum Optics: Perfect lenses in focus	10.1038/480042a
+107586	Toward Perfect Optical Diffusers: Dielectric Huygens’ Metasurfaces with Critical Positional Disorder	10.1002/adma.202105868
+107809	Sub-wavelength tight-focusing of terahertz waves by polarization-independent high-numerical-aperture dielectric metalens	10.1364/oe.26.029817
+107814	Multi-Functional Thermal-Mechanical Anisotropic Metasurface with Shape Memory Alloy Actuators	10.2139/ssrn.3992163
+107867	Diatomic terahertz metasurfaces for arbitrary-to-circular polarization conversion.	10.1039/d2nr03483b
+109429	Object-oriented electrodynamic S-matrix code with modern applications	10.1016/j.jcp.2012.03.018
+109518	PyLlama: A stable and versatile Python toolkit for the electromagnetic modelling of multilayered anisotropic media	10.1016/j.cpc.2021.108256
+111499	Experimental realization of ultrasonic retroreflection tweezing via metagratings.	10.1016/j.ultras.2021.106548
+114529	Limitations and potentials of metamaterial lenses	10.1117/1.3578138
+114572	Single-Layered Reflective Metasurface Achieving Simultaneous Spin-Selective Perfect Absorption and Efficient Wavefront M	10.1002/adom.202001663
+115233	Controllable Polarization Rotator with Broadband High Transmission Using All-Dielectric Metasurfaces	10.1002/adts.201900086
+115348	Fine manipulation of terahertz waves via all-silicon metasurfaces with an independent amplitude and phase.	10.1039/d1nr00376c
+115660	Dual-Band Metasurfaces Using Multiple Gap-Surface Plasmon Resonances.	10.1021/acsami.9b15410
+115675	Reconfigurable multifunctional polarization converter based on asymmetric hybridized metasurfaces	10.1016/j.optmat.2021.111953
+115721	Spin-dependent amplitude and phase modulation with multifold interferences via single-layer diatomic all-silicon metasur	10.29026/oes.2025.240025
+118474	University of Birmingham Manipulation of vector beam polarization with geometric metasurfaces
+119835	Supplementary Information for “Angle-multiplexed metasur- faces: encoding independent wavefronts in a single metasurface
+119850	Diffractive interface theory: nonlocal susceptibility approach to the optics of metasurfaces.	10.1364/oe.23.002764
+119931	Molding light with metasurfaces: from far-field to near-field interactions	10.1515/nanoph-2017-0126
+119933	Polarization states synthesizer based on a thermo-optic dielectric metasurface	10.1063/1.5094158
+119955	Multipolar Modeling of Spatially Dispersive Metasurfaces	10.1109/tap.2022.3213907
+121003	Multiple-Scattering $T$-Matrix Simulations for Nanophotonics: Symmetries and Periodic Lattices	10.4208/cicp.oa-2020-0136
+121309	Structural Luneburg lens for broadband ultralong subwavelength focusing	10.1016/j.ymssp.2022.109561
+121485	Geometric limits to geometric optical imaging with infinite, planar, non-absorbing sheets	10.1016/j.optcom.2009.03.036
+121588	Dynamic manipulation of polarization states using anisotropic meta-surface	10.1016/j.optcom.2013.12.043
+121667	T-matrix method for closely adjacent obstacles	10.1016/j.jqsrt.2019.06.001
+122080	Subwavelength imaging with materials of in-principle arbitrarily low index contrast	10.1088/1367-2630/14/2/025001
+123395	Geometric metasurface for multiplexing terahertz plasmonic vortices	10.1063/5.0027950
+124437	Dispersion synthesis with multi-ordered metatronic filters.	10.1364/oe.25.001937
+124531	Arbitrary Achromatic Polarization Control with Reconfigurable Metasurface Systems	10.1002/lpor.202200926
+124566	All-dielectric metasurface for linear-polarization conversion with an arbitrary polarization rotating angle	10.1016/j.optlastec.2022.108762
+124598	Perfect imaging without negative refraction for microwaves
+125497	Genetic algorithm optimization for highly efficient solar thermal absorber based on optical metamaterials	10.1016/j.jqsrt.2021.107712
+126135	Quarter-Wave Plate Based on Dielectric-Enabled Extraordinary Resonant Transmission	10.1109/lpt.2012.2191399
+126192	Perfect imaging: they do not do it with mirrors	10.1088/2040-8978/13/2/024016
+126470	Perfect imaging with planar interfaces	10.1364/josaa.30.002334
+128263	Flexural wave splitting via elastic metagratings based on high-order diffraction theory	10.1016/j.apacoust.2022.109170
+128983	Broadband spin-unlocked metasurfaces for bifunctional wavefront manipulations	10.1063/5.0091051
+129236	Ultrathin planar chiral metasurface for controlling gradient phase discontinuities of circularly polarized waves	10.1088/0022-3727/48/36/365301
+129244	Fully interferometric controllable anomalous refraction efficiency using cross modulation with plasmonic metasurfaces.	10.1364/ol.39.006763
+129262	Broadband transparent terahertz vortex beam generator based on thermally tunable geometric metasurface	10.1016/j.optmat.2021.111574
+129270	Broadband and highly efficient polarization conversion in infrared region using plasmonic metasurfaces	10.1016/j.optmat.2019.109420
+129337	Tunable Terahertz Wavefront Modulation Based on Phase Change Materials Embedded in Metasurface	10.3390/nano12203592
+129348	Interlocking metasurfaces	10.1007/s10853-022-08015-9
+129419	Terahertz multichannel metasurface for simultaneous holograms and grayscale images	10.1016/j.optlastec.2025.112640
+129442	Far-field subwavelength imaging with near-field resonant metalens scanning at microwave frequencies	10.1038/srep11131
+129544	Perfect imaging in the optical domain using dielectric materials
+133012	Frequency-division-multiplexed single-pixel imaging with metamaterials	10.1364/optica.3.000133
+133781	High-Efficiency and Broadband Near-Infrared Bi-Functional Metasurface Based on Rotary Different-Size Silicon Nanobricks	10.3390/nano9121744
+134500	Inverse design broadband achromatic metasurfaces for longwave infrared	10.1016/j.optmat.2024.114923
+134505	Chiral-assisted geometrically phased metasurfaces: manipulating orbital angular momentum for efficient and stable microw	10.1016/j.compositesb.2024.111614
+134681	Realization of deep subwavelength resolution with singular media	10.1038/srep05212
+134981	Experimental demonstration of a light-ray-direction-flipping METATOY based on confocal lenticular arrays	10.1016/j.optcom.2009.07.035
+135963	Frequency dependence and passive drains in fish-eye lenses	10.1103/physreva.86.053817
+137099	Near-field calculation based on the T-matrix method with discrete sources	10.1016/j.jqsrt.2011.05.009
+138067	Polarization scramblers with plasmonic meander-type metamaterials.	10.1364/oe.20.022700
+138197	Experimental demonstration of a three-dimensional acoustic hyperlens for super-resolution imaging	10.1063/5.0047131
+138220	Lens equation for flat lenses made with hyperbolic metamaterials.	10.1364/ol.37.004786
+139771	Broadband metasurfaces enabling arbitrarily large delay-bandwidth products	10.1063/1.4939979
+140032	Twisted bilayer metalens for on-demand terahertz polarization filtering	10.1364/prj.554358
+140874	Subwavelength imaging with a fishnet flat lens	10.1103/physrevb.88.195123
+141359	Chiral-assisted geometric phase metasurfaces: Manipulating orbital angular momentum for efficient and stable microwave a	10.1016/j.compositesb.2024.111614
+141445	Wave Diffraction by Periodic Multilayered Structures
+141847	The properties of isofrequency dependences and the laws of geometrical optics	10.3367/ufnr.0178.200804d.0397
+142306	Metallic stereostructured layer: An approach for broadband polarization state manipulation	10.1063/1.4902405
+144005	Breakthroughs in Photonics 2013: Flat Optics: Wavefronts Control With Huygens' Interfaces	10.1109/jphot.2014.2308194
+144587	Acoustic geometric-phase meta-array	10.1088/1367-2630/ac33f2
+144916	Photonic multitasking enabled with geometric phase	10.1126/science.aaf8391
+145846	Reconfigurable nano-kirigami metasurfaces by pneumatic pressure	10.1364/prj.393333
+145870	All-Silicon Diatomic Terahertz Metasurface with Tailorable Linear Polarization States	10.1002/adom.202201960
+145883	Completely Spin-Decoupled Geometric Phase of Metasurface	10.1364/prj.473698
+145928	Design of Multifunctional Tunable Metasurface Assisted by Elastic Substrate	10.3390/nano12142387
+147337	Plasmonless polarization-selective metasurfaces in the visible range	10.1088/2040-8986/aab1eb
+147626	MEMS-tunable topological bilayer metasurfaces for reconfigurable dual-state phase control	10.1364/optica.529075
+147798	Super-resolution for a point source better thanλ/500 using positive refraction	10.1088/1367-2630/13/12/125009
+148077	Invisible omnidirectional lens for flexural waves in thin elastic plates	10.1088/1361-6463/aa6c98
+149948	Frequency Response Characteristics of a Perfect Lens Partially Masked by a Retarder	10.1080/09500348714550281
+150107	Customizing the Topological Charges of Vortex Modes by Exploiting Symmetry Principles	10.1002/lpor.202100373
+150313	Far-Field Magnification of Subdiffraction Conducting Features Using Metamaterial-Lined Aperture Arrays	10.1109/tap.2018.2829822
+150423	Spiraling Light with Magnetic Metamaterial Quarter-Wave Turbines	10.1038/s41598-017-12143-7
+151931	Chirality-Switching and Reconfigurable Spin-Selective Wavefront by Origami Deformation Metasurface	10.1002/lpor.202300720
+151974	T-matrix representation of optical scattering response: Suggestion for a data format	10.1016/j.jqsrt.2024.109310
+152234	Super-Oscillatory Metalens at Terahertz for Enhanced Focusing with Reduced Side Lobes	10.3390/photonics5040056
+152319	Terahertz Near-Field Metasurfaces: Amplitude-Phase Combined Steering and Electromagnetostatic Dual-Field Superfocusing	10.1002/adom.201901331
+152348	Elastic metasurfaces with tailored initial phase for broadband subwavelength focusing	10.1016/j.ijmecsci.2024.109048
+152454	Self-Powered Intelligent Liquid Crystal Attenuator for Metasurface Real-Time Modulating	10.1016/j.nanoen.2024.109991
+152583	Generalized non-local surface susceptibility model and Fresnel coefficients for the characterization of periodic metafil	10.1016/j.jcp.2014.10.028
+154009	Far-Field Subwavelength Acoustic Computational Imaging with a Single Detector	10.1103/physrevapplied.18.014046
+155453	Subwavelength resolution with three-dimensional isotropic transmission-line lenses	10.1016/j.metmat.2007.09.001
+157737	Photonic Rutherford scattering: A classical and quantum mechanical analogy in ray and wave optics	10.1119/1.4798259
+158936	A multi-functional plasmonic metasurface for anomalous reflection and optical rotation on the basis of anisotropic build	10.1088/1361-6463/aa6fcf
+158957	Highly reflective low-noise etalon-based meta-mirror	10.1103/physrevd.98.082003
+158996	Terahertz vortex beam and focusing manipulation utilizing a notched concave metasurface	10.1016/j.optcom.2022.127997
+159093	Electromagnetic near-field focusing based on metasurfaces	10.1016/j.optcom.2023.130125
+159100	All-graphene geometric terahertz metasurfaces for generating multi-dimensional focused vortex beams	10.1016/j.optlastec.2022.108986
+159138	Recent Advances in Geometric Phase Metasurfaces: Principles and Applications	10.1002/apxr.202400095
+159182	Vertically-Stacked Discrete Plasmonic Meta-Gratings for Broadband Space-Variant Metasurfaces	10.1002/adom.202202717
+161126	Polarization-insensitive unidirectional meta-retroreflector	10.1016/j.optlastec.2022.108497
+161467	Quantifying metarefraction with confocal lenslet arrays	10.1016/j.optcom.2011.06.058
+162473	A Fast Computation Method of Bands and Band Field Solutions of 3D Periodic Structures Using Broadband Green's Function-m	10.2528/pier22080101
+163684	The perfect lens on a finite bandwidth	10.1063/1.3068751
+164134	Multiple-Beam Interference-Enabled Broadband Metamaterial Wave Plates	10.1103/physrevapplied.11.044042
+166291	TE-mode coplanar imaging using weakly anisotropic metasurface.	10.1364/oe.21.017531
+166322	A metasurface with bidirectional hyperbolic surface modes and position-sensing applications	10.1038/s41427-018-0047-0
+166396	Simultaneous Perfect Bending and Polarization Rotation of Electromagnetic Wavefront Using Chiral Gradient Metasurfaces	10.1103/physrevapplied.13.024078
+166563	Energy-efficient dynamic 3D metasurfaces via spatiotemporal jamming interleaved assemblies for tactile interfaces	10.1038/s41467-024-51865-x
+166569	Broadband all-dielectric meta-lenses with terahertz full-Stokes polarization detection behavior.	10.1364/oe.539805
+167214	Experimental realization of breaking diffraction limit by planar negative-index metamaterials in free space	10.1209/epl/i2004-10385-0
+168446	Demonstration of > 2π reflection phase range in optical metasurfaces based on detuned gap-surface plasmon resonators	10.1038/s41598-020-75931-8
+168819	Wave diffraction by semi-infinite periodical structures	10.1007/bf02101397
+169197	Admissible surfaces in progressive addition lenses	10.1364/ol.401927
+169308	Making geometrical optics exact	10.1080/09500340.2014.899646
+171449	Propagation properties of radially and azimuthally polarized chirped-Airy vortex beams through slabs of right-handed mat	10.1364/josab.35.001354
+171802	Bandwidth and resolution of super-resolution imaging with perforated solids	10.1063/1.3676169
+171895	Physics and Engineering of Graded-Index Media	10.1017/9781009282086
+172040	2nd-Order Debye relaxation in electromagnetic metasurfaces for wideband dispersion engineering	10.1038/s41377-025-01813-1
+172207	Planar metal/dielectric single-periodic multilayer ultraviolet flat lens	10.1364/optica.3.000592
+172291	Aperiodic subwavelength Lüneburg lens with nonlinear Kerr effect compensation.	10.1364/oe.19.002257
+172637	Dual-wavelength multifunctional metadevices based on modularization design by using indium-tin-oxide	10.1038/s41598-018-36595-7
+174400	All-dielectric metasurface realizing giant asymmetric transmission for linearly polarized wave	10.1016/j.optcom.2017.08.065
+174433	Coupling-based Huygens' meta-atom utilizing bilayer complementary plasmonic structure for light manipulation.	10.1364/oe.25.016332
+174478	Highly Efficient Focusing of Terahertz Waves with an Ultrathin Superoscillatory Metalens: Experimental Demonstration	10.1002/adpr.202000165
+174572	A multifunctional broadband polarization rotator based on reflective anisotropic metasurface	10.1016/j.physleta.2023.128785
+174584	4f-Less Terahertz Optical Pattern Recognition Enabled by Complex Amplitude Modulating Metasurface Through Laser Direct W	10.1002/adom.202300575
+174630	Investigations of generalized Pancharatnam-Berry phase in all-dielectric metasurfaces	10.1016/j.rinp.2023.106730
+174670	Interference-Assisted Independent Amplitude and Phase Manipulation with Broadband Chiral Meta-Mirror	10.1002/adom.202400312
+174756	Super phase array	10.1088/1367-2630/12/3/033047
+176374	Phase-Controlled Planar Metalenses for High-Resolution Terahertz Focusing	10.3390/photonics8050143
+177093	Aberration-free negative-refractive-index lens	10.1063/1.2174087
+177805	Special Methods of Wave Diffaraction	10.1016/b978-012613760-6/50019-x
+178170	On Babinet’s principle and diffraction associated with an arbitrary particle	10.1364/ol.42.005026
+180567	Breaking the imaging symmetry in negative refraction lenses.	10.1364/oe.20.002581
+180799	Metasurfaces go mainstream	10.1038/s41566-022-01137-1
+182750	All-dielectric metasurface designs for spin-tunable beam splitting via simultaneous manipulation of propagation and geom	10.1364/oe.453505
+183023	Multiresonant metasurfaces for arbitrarily broad bandwidth pulse chirping and dispersion compensation	10.1103/physrevb.107.165408
+183430	Wide-angle wavelength-selective multilayer optical metasurfaces robust to interlayer misalignment	10.1364/josab.30.000027
+183461	All-dielectric metasurface for wavefront control at terahertz frequencies	10.1117/12.2283090
+183581	Manipulation of Longitudinally Inhomogeneous Polarization States Empowered by All-Silicon Metasurfaces	10.1002/adom.202202461
+183584	Quarter-wave plate metasurfaces on electromagnetically thin polyimide substrates	10.1063/1.5132716
+183606	A bi-Layered chiral metasurface as a multi-functional polarization convertor with high incidence angle stability	10.1016/j.optcom.2023.129840
+183633	Reconstructing subwavelength resolution terahertz holographic images.	10.1364/oe.453634
+183664	Optimized Design of Interlocking Metasurfaces	10.1016/j.matdes.2023.112272
+183669	Reprogrammable optical metasurfaces by electromechanical reconfiguration.	10.1364/oe.434321
+186091	More-than-Moore Devices and Integration for Semiconductors	10.1007/978-3-031-21610-7
+187070	Wave diffraction by the junction between resistive and soft-hard half-screens	10.1016/j.ijleo.2016.10.133
+189645	Subdiffraction focusing of total electric fields of terahertz wave	10.1016/j.optcom.2019.124764
+189867	The Talbot effect in a metamaterial	10.1007/s00339-017-1521-1
+190115	Laguerre-Gaussian beam interaction by a metamaterial coated perfect electromagnetic conductor (PEMC) cylinder	10.1007/s11082-022-04501-1
+190636	Metatronics-inspired high-selectivity metasurface filter	10.1515/nanoph-2024-0123
+192523	Terahertz all-silicon metasurfaces with off-axis bifocal characteristics for polarization detection	10.1515/nanoph-2023-0277
+193020	Programmability of ultrathin metasurfaces through curvature	10.1016/j.eml.2022.101620
+193171	Polarization-controlled multifunctional coding metasurface operating in transmission-reflection modes	10.1016/j.ijleo.2021.167288
+193175	Broadband all-metal reflective-mode geometric metasurfaces for visible multi-functional wavefront manipulation	10.1016/j.physb.2023.415097
+193852	Metagrating-Based Terahertz Polarization Beam Splitter Designed by Simplified Modal Method	10.3389/fphy.2020.580781
+194232	Metamaterials and superresolution: From homogenization to rigorous approach	10.1016/j.physb.2006.12.020
+195038	RETRACTED: Hiding multi-level multi-color images in terahertz metasurfaces	10.1364/optica.3.001466
+195355	Analytical Fresnel laws for curved dielectric interfaces	10.1088/2040-8986/ab5c42
+198119	Resolving subwavelength objects with a crossed wire mesh superlens operated in backscattering mode	10.1088/1367-2630/13/5/053004
+198429	Terahertz rectangular DRA for high speed communication applications	10.1080/09720529.2021.1932904
+200162	Electromagnetic Characterization of Metasurfaces
+200163	Gradient metasurfaces: fundamentals and applications
+201373	Near-perfect retroreflection of flexural waves via optimized elastic metagratings	10.1016/j.ijmecsci.2023.108750
+201966	Phenomenological modeling of geometric metasurfaces.	10.1364/oe.24.007120
+202461	Broadband and high-efficiency spin-polarized wave engineering with PB metasurfaces.	10.1364/oe.394658
+202528	Metallic Waveguide Arrays for Metasurface-Like Control with High Simplicity in Design	10.1002/adom.202000605
+202533	Multifunctional terahertz metasurfaces for polarization transformation and wavefront manipulation.	10.1039/d1nr03388c
+202742	Spin-selective corner reflector for retro-reflection and absorption by a circular dichroitic manner	10.1364/prj.422509
+202873	How Thin and Efficient Can a Metasurface Reflector Be? Universal Bounds on Reflection for Any Direction and Polarization	10.1002/adom.202201782
+203610	Metasurfaces for General Control of Reflection and Transmission	10.1142/9789813228696_0006
+203703	Wafer-scale self-assembled 2.5D metasurface for efficient near-field and far-field electromagnetic manipulation	10.1016/j.apsusc.2022.154244
+203779	Terahertz polarimetry with a monolithic metasurface	10.1364/ol.463143
+203941	Mid-infrared cylindrical vector beams enabled by dielectric metasurfaces	10.1063/5.0061825
+203951	Linear-Polarization-Preserving Metasurfaces Based on Identically Spin-Locked Geometric Phase	10.1002/lpor.202200678
+203961	Fast and accurate electromagnetic field calculation for substrate-supported metasurfaces using the discrete dipole appro	10.1515/nanoph-2023-0423
+203989	Metasurface with Directional Controlled Asymmetric Transmissions	10.1002/adpr.202200359
+207399	Fast numerical analysis of dielectric resonators with perturbed rotational symmetry	10.1109/lmwc.2005.852788
+207699	The T-matrix for particle with arbitrary permittivity tensor and parallelization of the computational code	10.1016/j.jqsrt.2012.04.003
+207722	Wave-Shaping Surfaces	10.1103/physics.6.53
+209357	Superlens Enhanced 2-D Microwave Tomography With Contrast Source Inversion Method	10.1109/ojap.2021.3066304
+211073	On the Size of Left-Handed Material Lens for Near-Field Target Detection by Focus Scanning	10.2528/pier08101902
+211838	Exploiting spatiotemporal degrees of freedom for far-field subwavelength focusing using time reversal in fractals	10.1103/physrevb.93.180201
+212084	Electro-mechanical light modulator based on controlling the interaction of light with a metasurface	10.1038/s41598-017-05906-9
+212128	Optimized Wide-Angle Metamaterial Edge Filters: Enhanced Performance with Multi-Layer Designs and Anti-Reflection Coatin	10.3390/photonics11050446
+213523	Broadband quarter-wave plate based on dielectric-embedded plasmonic metasurface	10.1039/c7ra04103a
+215291	Rigorous diffraction interface theory	10.1063/1.4982208
+215308	High-efficiency control of transmitted light with a three-layered plasmonic metasurface	10.1088/0022-3727/49/47/475101
+215345	Metallic metasurface for high efficiency optical phase control in transmission mode.	10.1364/oe.25.015208
+215391	Terahertz vortex beams generated by the ring-arranged multilayer transmissive metasurfaces	10.1016/j.infrared.2022.104441
+215442	Broadband quarter-wave birefringent meta-mirrors for generating sub-diffraction vector fields.	10.1364/ol.44.000110
+215443	All-Dielectric Phase-Gradient Metasurface Performing High-Efficiency Anomalous Transmission in the Near-Infrared Region	10.1186/s11671-021-03616-w
+215482	High-efficiency, broadband, and wide-angle all-dielectric quarter wave plate based on anisotropic electric and magnetic 	10.1364/ao.58.000782
+215519	Terahertz Meta-Holograms Reconstruction Based on Compressed Sensing	10.1109/jphot.2020.3006063
+215689	Dual channel transformation of scalar and vector terahertz beams along the optical path based on dielectric metasurface	10.1515/nanoph-2023-0457
+215704	Agile Free-Form Signal Filtering and Routing with a Chaotic-Cavity-Backed Non-Local Programmable Metasurface	10.1002/advs.202500796
+215714	Polarization-multiplexing metasurfaces for tunable wavefront configurations via Moiré engineering	10.1364/prj.561412
+215759	MEMS-based topological bilayer metasurfaces for reconfigurable dual-state phase control	10.1364/optica.529075
+215884	Metal-free flat lens using negative refraction by nonlinear four-wave mixing	10.1117/12.2060998
+217043	Embedding approach for rapid convergence of plane waves in photonic calculations	10.1103/physrevb.65.115103
+218944	Degenerate Band Edge Crystals and Periodic Assemblies for Antenna Applications	10.1109/iwat.2006.1609062
+219245	Anomalous reflection in the ultra-thin nano-strip antenna induced by incident field and displacement current phase match	10.1364/josab.32.001369
+219491	Tailoring of the subwavelength focus	10.1002/mop.22689
+220150	Generalized Phase Tailoring of Arbitrary Orthogonal Polarizations in Meta-Structure with High-Order Geometric Symmetry	10.1002/advs.202504918
+220685	Circuital model for the spherical geodesic waveguide perfect drain	10.1088/1367-2630/14/8/083033
+221070	Wanget al.Reply	10.1103/physrevlett.114.089302
+221274	The refraction and reflection laws from a complete integral of the eikonal equation and Huygens’ principle	10.1088/2040-8978/17/1/015601
+224260	Evaluation of Selected Metasurfaces’ Sensitivity to Planar Geometry Distortions	10.3390/app10010261
+225470	Photonic terahertz phased array via selective excitation of nonlinear Pancharatnam-Berry elements	10.1038/s41467-025-63127-5
+228309	Spatially dispersive metasurfaces
+228310	Metasurfaces with intertwined conductor patterns
+228479	Theoretical study on generation of radially polarized beam from linearly polarized beam with all-silicon metasurface in 	10.1016/j.optlastec.2020.106763
+228521	Dual non-diffractive terahertz beam generators based on all-dielectric metasurface	10.1007/s12200-020-1098-8
+228528	Highly efficient ultrathin broadband quarter-waveplate based on plasmonic metasurface	10.1016/j.ijleo.2021.166770
+228543	Tunable liquid crystal metasurface with polarization selection characteristic	10.1088/1361-6463/ac7af1
+228604	Design of polarization conversion metasurface for arbitrary polarized wave	10.1016/j.optcom.2023.129529
+228605	High-NA polarization-independent isotropic spatial differential metasurface	10.1016/j.photonics.2023.101107
+228609	Bidirectional multi-mode multiple vortex beams generator based on terahertz metasurface	10.1016/j.optcom.2024.130371
+228618	Design and experimental investigation of interdigitated electrode architecture for tunable liquid crystal-based metasurf	10.1016/j.infrared.2023.104768
+228945	Far-field imaging with a multi-frequency metalens	10.1109/aps.2013.6711374
+228992	Dielectric Optical-Controllable Magnifying Lens by Nonlinear Negative Refraction	10.1038/srep11892
+229016	Liquid-Crystal-Enabled Varifocal Achromatic Metalens	10.1002/lpor.202501901
+231245	Arbitrarily Directional and Tunable Polarization Rotating Effect with Coupled Metal Screens	10.1103/physrevapplied.10.064038
+231889	Multifunctional Metasurfaces	10.1007/978-3-031-02390-3
+231950	Translationally invariant metamirrors for spatial filtering of light beams	10.1103/physreva.102.013517
+232426	Multiple Rotational Doppler Effect Induced by a Single Spinning Meta-Atom	10.1103/physrevapplied.19.044064
+233933	Wave diffraction on a periodic structure with an arbitrary spatial variation of the medium’s properties	10.1134/1.1616060
+234070	Features of the field of a cylindrical wave scattered and focused by an isolated perfect Veselago lens with finite dimen	10.1134/s106422690811003x
+235709	Superlensing enables radio communication and imaging underwater	10.1038/s41598-023-45663-6
+235831	SUBWAVELENGTH-SCALE PLASMON WAVEGUIDES	10.1007/978-1-4020-4333-8_7
+238451	Off-axis characteristic of subwavelength focusing in anisotropic metamaterials	10.1364/josab.29.003103
+238463	Demonstration of Mode-Tunable Vortex Wave Radiation from Pseudo-Traveling Wave Ring Resonators Using Nonreciprocal Metam	10.1109/mwsym.2018.8439494
+238554	Genetically optimized all-dielectric metasurfaces for visible perfect broadband reflectors	10.1016/j.ijleo.2019.01.023
+239224	Highly efficient mid-infrared metasurface based on metallic rods and plate	10.3788/col201614.051101
+239415	Ultimately thin metasurface wave plates	10.1002/andp.201600005
+243192	Tunable multiband metasurfaces based on plasmonic core-shell nanoparticles	10.1364/josab.35.000658
+243235	Metasurfaces: Physics and Applications	10.3390/books978-3-03897-345-4
+243277	Reflectarrays and metasurface reflectors as diffraction gratings
+243476	Rotation mechanics of optical scatters in stretchable metasurfaces	10.1016/j.ijsolstr.2019.12.015
+243484	Huygens’ metasurface: from anomalous refraction to reflection	10.1016/j.optcom.2024.130648
+243647	Tunable Stealth Metasurface via Dual Geometric Phase Modulation	10.1002/adom.202301898
+243708	Extrusion-Based Additive Manufacturing-Driven Design and Testing of the Snapping Interlocking Metasurface Mechanism Shro	10.20944/preprints202310.0712.v1
+243725	Design of Absorption-scattering Integrated Multi-layer Metasurfaces for Large-angle Anomalous Reflection	10.2528/pier25010603
+243763	Full-Stokes polarization detection enabled by a terahertz all-dielectric metasurface	10.1063/5.0208045
+244341	Dynamic switching of coaxial focus based on terahertz meta-lens.	10.1364/ao.421906
+246322	Independently regulating linearly and circularly polarized terahertz wave metasurface	10.1364/ome.519712
+247788	Diffraction of an Electromagnetic Plane Wave by Circular Disk and Circular Hole
+248113	Near-field focusing plates	10.1109/mwsym.2008.4633140
+248236	Multiple drains in generalized Maxwell's fisheye lenses	10.1364/oe.409977
+248639	Localized Green’s Functions for a Two-Dimensional Periodic Material	10.1007/1-4020-2604-8_18
+248743	Millimeter-wave phase conjugation using artificial nonlinear surfaces	10.1063/1.120863
+249931	Sub-terahertz wideband vector beam generator based on superwavelength lattice dielectric grating	10.1016/j.ijleo.2019.162991
+251670	Performance Optimization of the Electrostatic Accelerator for DTT Neutral Beam Injector	10.1109/tps.2022.3169433
+252477	A fast and robust computational method for the ionization cross sections of the driven Schroedinger equation using an O(	10.1016/j.jcp.2015.12.019
+254465	Ultra-compact spot size converter based on digital metamaterials	10.1016/j.optcom.2021.127865
+254565	Tunable MEMS-based metamaterial nanograting coupler for C-band optical communication application	10.1186/s11671-023-03843-3
+255123	Laser Direct Write Fabrication of Meta-Antennas for Electro-Optic Conversion	10.2961/jlmn.2012.03.0013
+255150	Research progress of imaging technologies based on electromagnetic metasurfaces	10.7498/aps.66.144208
+255352	Metamaterials for Computational Imaging
+258077	Prismatic discontinuous Galerkin time domain method with an integrated generalized dispersion model for efficient optica	10.1364/ome.399414
+260330	Improvement of metasurface continuity conditions
+260333	Achromatic metasurface optical components by dispersive phase compensation
+260342	Metasurfaces: a new look at Maxwell's equations and new methods of light control	10.3367/ufnr.2017.08.038192
+260364	Tunable flat lens based on microfluidic reconfigurable metasurface	10.1109/transducers.2015.7181344
+260372	Transparent metasurface with prescribed aperture field	10.1109/apusncursinrsm.2017.8072904
+260392	Tuning optical properties of metasurface via piezoelectric effect	10.1049/iet-opt.2018.5045
+260467	Ultra-dispersive anomalous diffraction from Pancharatnam-Berry metasurfaces	10.1063/1.5036711
+260477	Asymmetric all-dielectric active metasurface for efficient dual reflection modulation	10.1016/j.optcom.2021.127539
+260487	Tunable Metasurfaces: Controlling Light in Space and Time	10.1364/opn.32.7.000034
+260505	Susceptibility synthesis of arbitrary shaped metasurfaces	10.1103/physrevb.106.035110
+260529	Beyond dipole excitation: the performance of quadrupole-based Huygens' metasurface.	10.1364/ol.400874
+260622	Optical magnetic lens: towards actively tunable terahertz optics.	10.1039/d0nr06198k
+260695	Dual-frequency multi-function switchable metasurface	10.1016/j.ijleo.2021.168207
+260699	Vortex beam generator working in terahertz region based on transmissive metasurfaces	10.1016/j.ijleo.2021.167452
+260704	Multifunctional anisotropic coding metasurface with low emissivity and high optical transmittance	10.1016/j.infrared.2021.103845
+260742	Detailed derivation of the generalized Snell-Descartes laws from Fermat's principle.	10.1364/josaa.478123
+260888	Chiral metasurface zone plate for transmission-reflection focusing of circularly polarized terahertz waves.	10.1364/ol.501704
+260915	On-demand multiplexed vortex beams for terahertz polarization detection based on metasurfaces.	10.1039/d3nr03905f
+260926	Do dielectric bilayer metasurfaces behave as a stack of decoupled single-layer metasurfaces?	10.1364/oe.505401
+260964	Shear horizontal wave propagation on a piezoelectric substrate with periodic gradient local resonant metasurfaces	10.1016/j.apm.2024.115733
+261912	Single phonon diode operating on a metagrating surface	10.1103/3pzr-bwj7
+264153	Polarization conversion of free-space light by metasurface-dressed on-chip waveguide	10.1016/j.physleta.2022.128537
+264212	Universal Description of Spherical Aberration Free Lenses Composed of Positive or Negative Index Media
+264342	Telescope resolution using negative refractive index materials	10.1117/12.509060
+265364	Diatomic Metasurface for Efficient Six-Channel Modulation of Jones Matrix (Laser Photonics Rev. 17(8)/2023)	10.1002/lpor.202370040
+267900	Wave channelling in compact multiport waveguides patterned in electromagnetic crystals	10.1016/s0749-6036(03)00005-3
+268048	Focusing of the field of a cylindrical wave by modify ideal Veselago lens	10.1134/s1064226909090022
+269868	Planar hyper-lens with uniform pre-designed magnification factor by homogeneous medium	10.35848/1882-0786/abdca1
+270288	Deformable mirror for wavefront shaping of infrared radiation.	10.1364/ol.43.002062
+273730	METAMATERIAL-BASED LINEAR ACCELERATOR STRUCTURE
+274089	Metamaterials for optical and photonic applications for space: preliminary results	10.1117/12.893110
+274602	Polarization State Manipulation of Electromagnetic Waves with Metamaterials and Its Applications in Nanophotonics	10.5772/66036
+274911	Half-wave plate based on a birefringent metamaterial in the visible range	10.1016/j.optcom.2021.126804
+275089	Variational design method for dipole-based volumetric artificial media.	10.1364/oe.27.006512
+279612	Subwavelength-Resolution Terahertz Hologram with Arbitrary Curved Trajectory and Customized Polarization Structures	10.1002/lpor.202502169
+280316	Analysis of electromagnetic focusing properties of multi-annular nanostructured metasurfaces	10.1016/j.optcom.2016.04.021
+280514	Geometric-Phase Metasurfaces: from Physics to Applications	10.3788/lop56.202408
+280568	Optical beam splitting and asymmetric transmission in bi-layer metagratings	10.3788/col202119.042602
+280593	Efficient mid-infrared linear-to-circular polarization conversion using a nanorod-based metasurface	10.1364/ome.473926
+280671	Electrically Tunable Terahertz Focusing Modulator Enabled by Liquid Crystal Integrated Dielectric Metasurface	10.3390/cryst11050514
+280739	Arbitrary active control of the Pancharatnam-Berry phase in a terahertz metasurface.	10.1364/oe.450117
+280790	Focused vortex and imaging full-space metasurface	10.1016/j.optcom.2023.129318
+280795	Developing and analyzing a FDTD method for simulation of metasurfaces	10.1016/j.cam.2024.116364
+280809	Polychromatic metasurfaces for complete control of phase and polarization in the mid-infrared	10.1038/s41377-023-01257-5
+280835	Semi-analytical model of the optical properties of a metasurface composed of nanofins	10.1364/josab.438125
+280892	Shape dependence of all-dielectric terahertz metasurface.	10.1364/oe.473132
+281051	Single-layer all-dielectric quarter-wave plate and half-wave plate metasurfaces for polarization conversion in the visib	10.1117/1.oe.61.2.025104
+281109	A metasurface for linear-to-circular polarization conversion and sensing based on quasi-BIC	10.1016/j.physe.2024.116128
+281132	On-chip metasurfaces unlock efficient vector terahertz beams	10.29026/oea.2025.250158
+281286	Agile Free-Form Signal Filtering with a Chaotic-Cavity-Backed Non-Local Programmable Metasurface	10.1002/advs.202500796
+281332	Superoscillatory metalens for polarization conversion and broadband tight focusing of terahertz waves	10.1016/j.optmat.2021.111924
+282062	A Magnifying Glass for Virtual Imaging of Subwavelength Resolution by Transformation Optics	10.1002/adma.201801641
+282174	Magnifying Lens with Ultrabroadband Super-Resolution Real Imaging	10.1002/lpor.202200273
+287870	Numerically Efficient Analysis of Array of Plasmonic Nanorods Illuminated by an Obliquely Incident Plane Wave Using the 	10.1166/jctn.2013.2715
+288061	Simultaneous and independent control of phase and polarization in terahertz band for functional integration of multiple 	10.1016/j.optlastec.2022.108064
+288102	Inverse problem for recovering of meta-atom characteristics by transmittance and reflectance of a metafilm	10.3103/s1062873815120151
+289627	Design of bioinspired chirped reflectors using a genetic algorithm	10.1117/12.2258584
+290138	Surface and Leaky Modes of Multilayered Omega Structures	10.1007/978-94-007-1067-2_18
+291637	RCWA4D: Electromagnetic solver for layered structures with incommensurate periodicities	10.1016/j.cpc.2024.109356
+292775	FDTD analysis of meta-screens for sub-wavelength focusing	10.1109/aps.2011.5996801
+295345	Perfect lens tomography	10.1109/icton.2009.5185067
+295377	Focusing properties of a spherical perfect lens with eccentric deformations	10.1364/josab.33.002000
+296527	Tunable optical properties with planar metamaterial lens	10.1080/09500340.2015.1015634
+296840	Metamaterials and imaging with sub-wavelength resolution	10.1109/pgc.2010.5706003
+296898	Generalized tensor FDTD method for sloped dispersive interfaces and thin sheets.	10.1364/oe.27.015812
+297551	Tunable metasurfaces with liquid crystals	10.1117/12.2307515
+300414	Generalized Brewster-Kerker effect in dielectric metasurfaces
+301269	Few-layer metasurfaces with engineered structural symmetry	10.1007/s11433-021-1687-x
+302456	Efficient Full-Vectorial Finite Element Analysis for Circularly Symmetric Waveguides	10.1109/jlt.2022.3160506
+304445	Anomalous reflection focusing metasurface based on a dendritic structure	10.1016/j.physb.2017.08.084
+304504	Huygens’ metasurface made of core-shell spherical nanoparticles	10.1117/12.2320197
+304507	Equivalence of reflection paths of light and Feynman paths in stacked metasurfaces	10.1103/physrevb.102.245108
+304517	Transmission Control of Electromagnetic Waves by Using Quarter-Wave Plate and Half-Wave Plate All-Dielectric Metasurface	10.1155/2017/8215291
+304536	Metasurface-enhanced transparency	10.1364/josab.34.000d42
+304538	Discrete dipole approximation for the simulation of the edge effects on metasurfaces	10.1109/aps.2016.7695762
+304543	Fast Eigensolver for Plasmonic Metasurfaces	10.1364/ome.4.000288
+304594	Beam Manipulation Mechanisms of Dielectric Metasurfaces	10.1021/acsomega.9b00641
+304701	Brewster effect in random and periodic high-refractive-index metasurfaces	10.1016/j.optcom.2022.128597
+304754	Matched coordinates in the framework of polynomial modal methods for complex metasurface modeling.	10.1364/josaa.35.000608
+304810	Metasurfaces for de Broglie waves	10.1103/physrevb.104.245429
+304825	A small-spot-size and polarization-insensitive flat lens employing dielectric metasurface in the terahertz region	10.1016/j.optcom.2019.125083
+304904	Efficient perturbative framework for coupling of radiative and guided modes in nearly periodic surfaces	10.1103/physreva.106.013507
+304934	Multifunctional graphene metasurface to generate and steer vortex waves	10.1186/s11671-019-3189-2
+304949	Fundamental challenges induced by phase modulation inaccuracy and optimization guidelines of geometric phase metasurface	10.1364/oe.437650
+304991	General framework for the frequency shifting of electromagnetic pulses using time-dependent surfaces	10.1103/physrevb.99.201407
+305010	Generalizing Dipolar Model for the Characterization of Substrated Periodic Metasurfaces Under Oblique Illumination	10.1109/tap.2022.3212118
+305090	On the prehistory of optical metasurfaces	10.1051/photon/202311941
+305103	Tunable Anisotropic Electro-Optic Metasurfaces	10.1364/ome.499704
+305145	Terahertz vector Bessel beams based on all-dielectric metasurface	10.1007/s00339-023-06970-x
+305165	Bio-inspired interlocking metasurfaces	10.1088/1748-3190/adadbb
+305213	A Time-Modulated Transparent Nonlinear Active Metasurface for Spatial Frequency Mixing	10.3390/ma15030873
+305243	All-dielectric terahertz metasurfaces for arbitrary linear polarization detection	10.1088/2040-8986/ad078f
+305357	Angle- and Polarization-Tolerant Metasurface Designs Based on the Aperiodic Tiling	10.1002/adom.202500455
+305374	Nano shell impact on Huygens’ metasurface dipolar resonances and optical response	10.1364/josab.424589
+305378	Chirality-Assisted Spin-Decoupled Metasurface Implemented by Simple Geometrical Rotation	10.1002/admt.202401145
+305495	Elimination of reflection losses in gradient metasurface optical elements	10.1063/5.0177947
+305634	Vibration Mitigation in Interlocking Metasurfaces	10.1016/j.matdes.2025.113957
+305648	Terahertz Dielectric Metasurface for Reconfigurable Multifunctional Holographic Dual-Mode Imaging Controlled by Graphene	10.3390/cryst14080713
+305687	Numerical Design of 0.99 Numerical Aperture Planar Metalens for High Spatial Resolution Terahertz Imaging	10.1109/access.2024.3359907
+305774	Terahertz Bessel metalens with an extended non-diffractive length and a high efficiency.	10.1364/ol.504055
+307753	Bilayer metamaterial lens breaks the diffraction limit
+310046	The design of metasurface based operator for conversion of orthogonal polarization	10.1016/j.optcom.2022.128689
+310987	High-performance cross-sandwich Huygens’ metasurface excited by congener quadrupole	10.1016/j.optcom.2022.128369
+313313	Beam splitting with subwavelength resolution using combined metallodielectric films	10.1088/2040-8978/14/1/015103
+313630	Quarter-wavelength nanorod lens based on internal imaging	10.1103/physrevb.85.033105
+318421	The Computed Tomographic Imaging Spectrometer based on metamaterial surface	10.1016/j.optmat.2022.113378
+318470	Metamaterial lens design.	10.1364/josaa.33.002020
+318631	Atomic-engineered gradient tunable solid-state metamaterials	10.1073/pnas.2408974121
+319000	Sub-Diffraction Focusing Using Metamaterial-Based Terahertz Super-Oscillatory Lens	10.3390/app122412770
+319459	Fabrication of THz metalens by ultraviolet femtosecond laser ablation	10.1117/12.3002130
+319963	Author Correction: A guidance to intelligent metamaterials and metamaterials intelligence	10.1038/s41467-025-67597-5
+320505	ParticleScattering: Solving and optimizing multiple-scattering problems in Julia	10.21105/joss.00691
+325147	Band calculations using broadband Green’s functions and the KKR method with applications to magneto-optics and photonic 	10.1364/josab.400824
+326361	Tunable Vector Polarization Transformation Enabled by Meta-Cavity	10.1002/lpor.202500434
+327821	Broadband transmissive polarization rotator by gradiently twisted α -MoO3	10.1063/5.0191145
+328905	Invisible Metasurface-Bound Volumes
+328908	Research Advances of Electromagnetic Properties of Metasurfaces
+328910	Design of a Metasurface with Independent Amplitude and Phase Control
+328968	All-dielectric bianisotropic metasurfaces	10.1109/apusncursinrsm.2017.8072902
+328969	Electromagnetic metasurfaces: introduction	10.1364/josab.33.000em1
+329038	Anomalous scattering-induced circular dichroism in continuously shaped metasurface	10.3969/j.issn.1003-501x.2017.01.009
+329116	Silicon Huygens' metasurfaces at oblique incidence	10.1109/cleoe-eqec.2017.8087655
+329234	Editorial for special issue on advances in metasurface	10.3788/col201816.050001
+329242	Deterministic Approach to Decoupling Amplitude from Phase Via a Single-Layered Metasurface	10.2139/ssrn.4177873
+329247	Switchable dual-function metasurfaces with electromagnetic induction transparency-like and absorption	10.1016/j.ijleo.2022.170343
+329360	Design of Single-Layer Dense Metasurfaces on Irregular Grids Using Discrete Dipole Approximation	10.1109/tap.2022.3184537
+329369	Highly Efficient Polarization Control Based on All-dielectric Metasurfaces	10.1109/access.2022.3161657
+329410	Tuning the phase and amplitude response of plasmonic metasurface etalons.	10.1364/oe.392520
+329415	Non-specular reflection by a planar resonant metasurface
+329449	Multifunctional reflection type anisotropic metasurfaces in terahertz band	10.1364/ome.458836
+329496	Near unity transmission and full phase control with asymmetric Huygens' dielectric metasurfaces for holographic projecti	10.1364/ao.444728
+329561	Enhanced extinction ratios of metasurface polarizers by surface-plasmon interference	10.1364/josab.382875
+329581	Deep-subwavelength gap modes in all-dielectric metasurfaces for high-efficiency and large-angle wavefront bending.	10.1364/oe.455113
+329606	Design of Asymmetric-Structured Metasurfaces for Smart Windows	10.2139/ssrn.4192531
+329608	Diffractive metasurfaces with opposite curvatures of unit cells	10.1016/j.optlastec.2023.109309
+329621	Switchable large-angle beam splitter based on a continuous metasurface in the near-infrared region	10.1016/j.optcom.2024.130397
+329623	Ultra-compact bifunctional transparent meta-device based on bi-layer anisotropic Huygens’ metasurface	10.1016/j.optcom.2023.129348
+329625	Non-local design method of metasurface by the grating diffraction theory enabling efficient wave control	10.1016/j.physleta.2024.130081
+329729	Design and analysis of chiral and achiral metasurfaces with the finite element method.	10.1364/oe.500540
+329811	Dirac bilayer metasurfaces as an inverse Gires-Tournois etalon	10.1103/3dw5-nvdq
+329862	Dynamic Tunable Meta-Lens Based on a Single-Layer Metal Microstructure	10.3390/photonics9120917
+330033	Photoreconfigurable Metasurface for Independent Full-Space Control of Terahertz Waves	10.3390/s25010119
+330046	All-dielectric Cylindrical Metasurfaces for Enhanced Directional Scattering	10.2528/pier24121803
+330048	Analysis of mechanically tunable metasurfaces for identifying multiple strains	10.1016/j.optcom.2023.130201
+330056	Mirror-symmetric multi-OAM vortex beam generation with 1-bit interleaved terahertz metasurfaces	10.1016/j.optlastec.2025.112606
+330076	Switchable multi-wavelength coherent polarization manipulation component based on single-layered hollowed S-shaped metas	10.1016/j.optcom.2024.130330
+330084	Mueller matrix-based calculation model for extracting polarization parameters in full-wave simulation of all-dielectric 	10.1016/j.cjph.2024.06.020
+330260	Longitudinal polarization manipulation based on all-dielectric terahertz metasurfaces.	10.1364/oe.514410
+330369	Reflective multi-layer metasurface based on half-wave plate structure for polarization control in the visible-near-infra	10.1088/1402-4896/ad6f5a
+330502	All-dielectric terahertz metalens with broad incident angle focusing and polarization-insensitive characteristics	10.1016/j.apmt.2025.102600
+330584	Super-resolution imaging in absolute instruments
+330627	Exact Equations for the Back and Effective Focal Lengths of a Plano-Concave Thick Lens	10.3390/opt5040034
+330657	Dynamic adjustable metalens based on a stretchable substrate with a double-layer metal microstructure.	10.1364/ao.483422
+330815	Hyperspectral imaging of microwave metasurfaces with deeply subwavelength resolution	10.1038/s41467-025-59814-y
+331803	Composite Luneburg lenses designed with Hyperuniform disordered structure	10.1109/iceaa.2019.8879373
+335523	Metasurfaces: Contouring with Changing Isovalue
+335723	Comments, with reply, on "A unified mathematical approach to two-port calibration techniques and some applications" by R	10.1109/22.57344
+339130	High-efficiency wavefront control with based on helical metamaterials	10.7498/aps.65.217802
+339839	The superlens as a filter of the spatial spectrum	10.1109/mwsym.2012.6259734
+339882	Inverse Design of 3D-Printable Metalenses with Complementary Dispersion for Terahertz Imaging	10.1021/acsphotonics.5c00366
+339907	The Spherical and Lemon Hyperlens Grids Concept Applied to the DTT Neutral Beam Injector	10.1109/tps.2024.3353349
+339930	Investigation of image magnification properties of hyperlenses formed by a tapered array of metallic wires using a spati	10.1088/2040-8978/14/3/035102
+339971	Cosmology analogy for perfect hyperlens	10.1038/s44310-025-00063-8
+342841	Broadband transmissive polarization rotator by gradiently-twisted $\alpha$-MoO$_3$	10.1063/5.0191145
+345448	Approximate magnifying perfect lens with positive refraction
+345489	Propagation of Bessel Gaussian beam through slabs of right-handed materials and left-handed materials	10.1016/j.ijleo.2019.163884
+346749	Vertically oriented metamaterial broadband linear polariser	10.1049/el.2017.2433
+347072	The development of metasurfaces for manipulating electromagnetic waves
+347367	Left-handed metamaterial coatings for subwavelength-resolution imaging.	10.1364/josaa.29.001992
+347541	Structured light generation by magnetic metamaterial half-wave plates at visible wavelength	10.1088/2040-8986/aa95dc
+347826	Multiple Reflections and the Near-Field Effects on a Metamaterial Quarter-Wave Plate	10.3390/app132111705
+348134	Editorial for the theories and applications of metasurfaces	10.1088/1361-6463/aab3b6
+348178	Metamaterial plane-slab focusing and sub-wavelength imaging-The concept, analysis and characterization
+348496	High-Efficiency Manipulations on Electromagnetic Waves with Metasurfaces	10.3788/aos202141.0123003
+348806	Multi-band metamaterials with a distinguished angular sensitivity	10.1109/irmmw-thz.2015.7327908
+349413	Beam Collimation Using an Anisotropic Metamaterial Slab Without Any Nanometer-Sized Aperture	10.1007/s11468-015-0112-2
+349516	Design of a metallic half-wave plate based on birefringent metamaterial for applications in the visible range	10.1088/1402-4896/adb52b
+349705	Dynamically controlling electromagnetic wave with tunable metasurfaces
+353686	Current status of MMP analysis of photonic structures in layered media	10.1109/ropaces.2016.7465317
+354396	All-angle negative refraction flatlens with a broad bandwidth	10.1016/j.photonics.2017.08.003
+356978	Specular reflection and transmission of electromagnetic waves by disordered metasurfaces	10.1007/978-3-031-24617-3_16
+357843	Advances in Photonic Metasurfaces and Metastructures	10.3390/nano15030153
+358098	Spin-decoupled amplitude and phase control by chiral metasurfaces for four-channel focusing	10.1088/2040-8986/adb3b8
+359620	Bifunctional Electromagnetic Manipulation of Surface Waves Using Metasurfaces Under One Circularly Polarized Incidence	10.3390/photonics12010091
+361101	Three-dimensional metasurfaces	10.1109/aps.2016.7695890
+361150	Metasurface-based half-wave plate	10.1109/aps.2013.6710822
+361186	Synthesis and Applications of Birefringent Metasurfaces
+361193	Efficiency Calculation of Non-Periodic Metasurface Based on Modified Near Field to Far Field Transformation	10.23919/apmc.2018.8617186
+361271	Metasurface diffraction orders analysis	10.1109/aps.2016.7696248
+361324	Ultrathin wave plates based on bi-resonant silicon Huygens' metasurfaces
+361328	Reflection tuning via destructive interference in metasurface	10.3969/j.issn.1003-501x.2017.03.005
+361568	Shaping Green's Functions in Cavities with Tunable Boundary Conditions : From Fundamental Science to Applications	10.70675/e62e9656za939z4159z9a60z5bb8d7ba7db4
+361570	Special Issue on “Metasurfaces: Physics and Applications”	10.3390/app8101727
+361626	Multifunctional Spin-decoupled Metadevices for Efficient Light Manipulation	10.1364/fio.2022.jw5b.66
+361719	Corrigendum to: Dielectric cross-shaped-resonator-based metasurface for vortex beam generation at mid-IR and THz wavelen	10.1515/nanoph-2019-0421
+361764	Reconfigurable semiconductor Mie-resonant meta-optics	10.1117/12.2528259
+361788	Digital Nonlinear Metasurfaces: Intensity-Dependent Metasurface with Digitally Reconfigurable Distribution of Nonlineari	10.1002/adom.201970071
+361812	Understanding of Wood Anomalies in Metallic Gratings From Phase Gradient Metasurfaces	10.3389/fmats.2022.901794
+361816	Wave Chaos in a Cavity of Regular Geometry with Tunable Boundaries
+361841	Design of metasurfaces with decoupled amplitude and phase response for spatial light modulation.	10.1364/ol.478090
+361884	All-dielectric two-dimensional metasurfaces based on electric and magnetic dipolar Mie resonances	10.1209/0295-5075/122/54002
+361893	High efficiency anisotropic dual-band metasurface in the infrared region	10.1117/12.2507698
+361928	Dynamically reconfigurable high-efficiency terahertz metasurface holograms	10.1051/epjam/2020012
+361984	Tunable bilayer dielectric metasurface via stacking magnetic mirrors.	10.1364/oe.458971
+362013	Active Surface with Dynamic Microstructures and Hierarchical Gradient Enabled by in situ Pneumatic Control	10.3390/mi11110992
+362079	Theoretical study of isotropic Huygens particles for metasurfaces	10.70675/4bae6084z7a8dz493fza39cz5ff73dba73d1
+362089	Optimization of plasmonic metasurfaces: A homogenization-based design	10.1016/j.jcp.2023.112553
+362194	X-band multi-layer phase gradient metasurface for high efficiency far field subwavelength imaging	10.1117/12.2653455
+362296	Electronically Controlled Time-Domain Integral Average Depolarizer Based on a Barium Titanate (BTO) Metasurface	10.3390/nano12071228
+362340	Scattering terahertz wave regulation of coded metasurface based on phase change material	10.1088/1402-4896/acecb3
+362372	Dispersion Engineered Nonlocal Metasurfaces with Customizable Wavefront-Selectivity	10.1109/usnc-ursi52151.2023.10238048
+362384	Polarization customization in all-dielectric terahertz polarizers.	10.1364/oe.541877
+362433	Chiral Nonlocal Metasurfaces for Frequency-Selective Wavefront Shaping	10.1109/ap-s/usnc-ursi47032.2022.9886539
+362437	Complex Refraction Metasurfaces for Locally Enhanced Propagation Through Opaque Media	10.1002/lpor.202300867
+362490	Research on Dammann grating metasurface based on Moiré effect	10.1007/s00340-023-08062-3
+362514	Beam-shaped femtosecond laser printing of quasi-capsule-shaped holographic terahertz metasurfaces.	10.1364/ol.516068
+362698	Uniform dipole resonance and suppressed quadrupole resonance for constant transmittivity full phase control plasmonic me	10.1038/s41598-024-83191-z
+362786	Designs of a plasmonic metasurface Gutman lens	10.3788/col202422.123602
+362817	Superluminal synthetic motion with an optical space-time metasurface	10.1117/12.3026893
+362958	Dynamic Modulation of Terahertz Beams Based on Photosensitive Silicon-Gold Composite Metasurfaces	10.1007/s11664-025-11766-1
+362961	Multi-function digital THz-metasurfaces based on phase change materials	10.1364/ome.522362
+362999	Analysis Of THz Unit-structured Grating Metasurface Wave Plate	10.1364/ao.537382
+363010	Polarization-insensitive narrowband reflective wavefront manipulation through all-dielectric anisotropic subwavelength s	10.1016/j.isci.2025.112147
+363062	Three-in-one polarization detector enabled by metasurface	10.1088/1402-4896/ad1eaa
+363126	Anomalous Beam Deflection Enabled by Resonant Polarization States in Nonlocal Phase Gradient Metasurfaces	10.1002/lpor.202501959
+363131	High-Order Rotational Symmetry Induced High-Q Generalized Geometric Phases in Nonlocal Metasurfaces	10.1002/lpor.202502322
+363153	High-Efficiency Multi-Level Beam Switching with Single-Gate Tunable Metasurfaces Based on Graphene	10.1002/adom.202500236
+363184	Generation of terahertz beam with longitudinally varied polarization state via coherent superposition based on metasurfa	10.1364/oe.530340
+363238	Polarization-multiplexing terahertz metasurface zone plate for implementing arbitrary spatial coordinate focusing.	10.1364/oe.550595
+363521	Full-Stokes terahertz meta-detector based on diatomic interference mechanism.	10.1364/oe.574658
+363621	Parametric metasurfaces for amplified upconversion of electromagnetic waves	10.1063/5.0270946
+363674	Multipolar Angular Scattering of Substrated Metasurfaces	10.1103/9cm1-fy6c
+365074	Metagratings for Controlling Diffractive Optical Fields: Physics and Applications	10.3788/aos202141.0823011
+367264	Erratum for ‘Phase-varying metamaterial for compact steerable directive antennas’	10.1049/el:20072020
+367956	Far-field image of Veselago lens
+369795	Polarization-independent metasurfaces with extremely high refractive index and low reflectance in the 0.3-THz waveband f
+370527	Meta-Liquid Crystals: Tunable Meta-Liquid Crystals (Adv. Mater. 8/2016)	10.1002/adma.201670049
+370742	A Stable Imaging Functional for Anisotropic Periodic Media in Electromagnetic Inverse Scattering	10.1137/23m1577080
+371087	Time domain modeling with the generalized dispersive material model	10.1049/sbew540e_ch4
+371130	THz diffractive focusing structures for broadband application	10.4302/plp.v10i3.845
+371159	Transparent phase dielectric metasurfaces	10.1016/b978-0-32-395195-1.00015-6
+372186	Analysis of optical waveguides using the two-dimensional integral equations	10.1109/icton.1999.781879
+372389	Design of a terahertz encoding metalens with adjustable focusing intensity	10.1364/ao.542013
+372545	Analysis of a THz unit-structured grating metasurface wave plate	10.1364/ao.537382
+373659	Realization of the broad angular spectrum of multilayer dielectric gratings based on the leaky mode resonance	10.7498/aps.59.3199
+375075	Modeling of dispersive media in ADI-FDTD method with complex-conjugate pole residue pairs	10.1364/josab.441706
+375585	Simultaneous Transmission and Reflection Terahertz Homodyne Imaging System with Integrated Resonant C-Shaped Metalenses	10.1021/acsphotonics.4c01329
+376301	Parameter Study on Far-Field Sub-Diffraction-Limited Hyperlens	10.1088/0256-307x/25/11/085
+377032	Perfect lenses and corners for flexural waves	10.1016/j.physb.2010.01.010
+377548	Broadband spin-unlocked achromatic meta-devices empowered by hybrid-phase cooperative dispersion engineering	10.1186/s43074-025-00217-z
+377665	Notes on Profile Inversion and Closed Form Formulation of Compact GRIN Lenses	10.1109/ojap.2021.3112780
+377768	Determination of the focusing power of flat lenses using the radiovisor	10.3103/s106833560812004x
+383942	Decartes' Perfect Lens
+384184	Super-resolution imaging method assisted by a left-handed medium slab based on a neural network.	10.1364/oe.498135
+384541	Binary diffractive lens with subwavelength focusing for terahertz imaging	10.3788/col202321.030501
+384800	Source identification of a vibrating plate using phase conjugation and interior boundary element method	10.1177/14613484231205803
+385314	A universal and versatile terahertz field manipulation mechanism by manipulating near-infrared phases with a dislocation	10.1038/s41467-025-61935-3
+385603	Perfect Control of Diffraction Patterns by Near-field Engineering with Metagratings.
+385730	Optofluidics: A Flat Lens with Tunable Phase Gradient by Using Random Access Reconfigurable Metamaterial (Adv. Mater. 32	10.1002/adma.201570212
+386335	Graphene-Based Tunable Metasurface Screen with Fresnel Zone Resonators (FZRs)	10.1109/cobcom55489.2022.9880730
+386374	Acoustically driven photonic metamaterials
+386407	APPLICATION OF NANOSTRUCTURES AND METAMATERIALS IN ACCELERATOR PHYSICS ∗
+386442	Metamaterial antenna integrated to LiNbO3 optical modulator for millimeter-wave-photonic links
+386451	Convention e-Brief 672 Numerical and Experimental Analysis of a Metamaterial-based Acoustic Superlens
+386484	Investigation of All-Dielectric Hugyens' Metasurfaces at Millimeter-Wave Frequencies	10.22215/etd/2019-13610
+386912	Ultrathin Polarizers and Waveplates Made of Metamaterials	10.1002/9783527699940.ch11
+387080	Studies on Novel Hyperlens Concept for Ultrasonic Non Destructive Evaluation	10.1115/qnde2021-76072
+387438	Path Shaping: Shaping 3D Path of Electromagnetic Waves Using Gradient-Refractive-Index Metamaterials (Adv. Sci. 8/2016)	10.1002/advs.201670039
+387446	Optimization of an isotropic metasurface on a substrate	10.22363/2658-4670-2022-30-2-115-126
+387477	Metasurface non-reciprocity engineering	10.1109/ursi-at-rasc.2015.7302843
+387528	Metasurface for polarization and phase manipulation of the electromagnetic wave simultaneously	10.1109/iceaa.2016.7731408
+387594	Far-field high-resolution imaging of conducting obstacles using metamaterial-lined aperture arrays	10.1109/aps.2016.7696042
+387997	Metasurface with pull	10.1038/s41566-018-0333-y
+388405	Randomly controlled metamaterial modulator for dynamic tuning of optical property	10.1109/memsys.2016.7421702
+389107	Subwavelength metamaterial-lined apertures AS far-field imaging devices	10.1109/apusncursinrsm.2017.8072581
+389681	Digital metamaterial bits for simpler optical elements	10.1557/mrs.2014.291
+389698	Highly efficient anomalous reflection by an optical metasurface	10.1117/2.1201309.005068
+389700	Overcoming the Diffraction Limit with Metamaterials	10.3938/phit.21.019
+389782	General point dipole theory for periodic metasurfaces : magnetoelectric scattering lattices coupled to planar photonic s	10.1364/oe.25.021358
+389786	Correction to: A Modified Regression Model for Analysing the Performance of Metamaterial Antenna Using Machine Learning 	10.1007/s11277-024-11474-9
+389856	Electromagnetic Imaging of Dielectric Objects Using Metamaterial Lens Configurations	10.1109/aces53325.2021.00169
+389905	Multipixel Metamaterial Lens Imaging System	10.1109/cama56352.2022.10002547
+390109	Omnidirectional broadband phase modulation by total internal reflection.	10.1364/ol.505024
+390502	Fast Eigensolver for Optical Metasurfaces
+397221	Broadband plasmonic metasurface-enabled quarter waveplates with fence-type grating	10.1117/12.2245964
+400740	Broadband Green's Function-KKR-Multiple Scattering Method for the Calculations of Band Structures in Topological Acousti	10.1109/aps/ursi47566.2021.9704413
+402939	treams -- A T-matrix scattering code for nanophotonic computations
+402977	Ultra-compact and -broadband integrated plasmonic waveplates with high efficiency	10.1007/s00340-022-07932-6
+404167	Terahertz full-space metasurface based on thermally induced phase transition: dynamic wavefront manipulation and multifu	10.1088/1402-4896/ae229e
+404431	Arbitrary independent wavefront shaping at dual frequency with an all-silicon metasurface.	10.1039/d5nr04497a
+404838	Dynamic Polarization Converter Using a Polymer-Based Plasmonic Metasurface	10.1109/access.2024.3499860
+408131	High-Precision Fluidic Kirigami Metasurface for Ultrasonic Holographic Lensing and Haptic Interfacing	10.1016/j.eml.2025.102424
+408357	Diffraction-Free Refracting Metasurfaces
+408363	Retroreflective Binary Huygens' Metasurface
+408367	Applications of Gradient Metasurfaces: A Review
+408369	Metasurface with Phase and Amplitude Modulations
+408370	ll-dielectric metasurface-based roll-angle sensor	10.1016/j.sna.2018.06.058
+408372	The principle and research progress of metasurfaces	10.3788/co.20171005.0523
+408373	Analysis and Design of Curved Metasurface Structures
+408374	Metasurfaces with controlled angular phase dispersion
+408382	Research Process of Transformation Optics Based on Metasurface	10.3788/lop56.202402
+408389	Metasurfaces with interwoven conductor patterns on dielectric substrates
+408405	Boundary conditions for metasurfaces: idealization, materialization, realization
+408410	Full and Independent Manipulation of Co- and Cross-polarized Waves with Metasurface
+408411	A general synthesis method of spherical metasurfaces based on susceptibility tensors
+408414	Polarization Conversion and Splitting by Using Thin Re∞ective Anisotropic Metasurface
+408418	Metasurface susceptibility range dependence on longitudinal phase and polarization angle
+408430	Phase modulation property of metasurfaces based on chiral field interaction and its applications	10.3788/irla201645.0634001
+408443	Phase Conjugation at Normal Incidence of Signal Wave on Active Metasurface with Linear and Nonlinear Huygens Sources
+408458	Wavefront and Polarization Control with Metasurfaces	10.1364/aio.2015.ait4e.2
+408487	Highly Efficient Broadband Polarization Control With All-Dielectric Metasurfaces	10.1364/acoft.2016.am4c.2
+408490	Free-space Optical Mach-Zehnder Modulator based on Two Cascaded Metasurfaces	10.1364/cleo_at.2018.jw2a.93
+408493	Broadband high-efficiency half-wave plate using plasmonic metasurface	10.1364/cleo_qels.2015.ftu1c.6
+408495	Broadband and high-efficiency half-waveplate based on dielectric metasurfaces	10.1117/12.2502606
+408558	Metasurfaces for Extreme Light Manipulation and Wave Control	10.1201/9781315364742-11
+408572	Terahertz Near-field Metasurfaces and Superfocusing	10.1109/irmmw-thz.2019.8874112
+408836	Wave-Field Shaping in Cavities by Tunable Metasurfaces
+409143	Metasurface enhanced AFM cantilevers	10.1117/12.2307099
+409228	Phase Singularities in Moiré Type Metasurfaces	10.23919/piers.2018.8598082
+409246	Reflecting Focusing Dielectric Metasurface	10.1049/cp.2018.0660
+409250	Design and Optimization of Dielectric Metasurface Optics
+409259	Multi-bit All-Dielectric Reflective Metasurface for EM Wave Manipulation
+409265	Design and experimental measurements of single/dual mode tunable metasurfaces	10.1016/j.optmat.2022.112932
+409280	Universal programmable on-chip metasurface building blocks for arbitrary high-order mode manipulation.
+409289	Dual-Wavelength Metasurface with Independent Phase and Amplitude Control Based on Pancharatnam-Berry Phase Manipulation
+409290	Metasurface for Polarization-Independent Asymmetric Transmission of Diffraction Property Using Mixed Cavity-Aperture Arr	10.2139/ssrn.4192961
+409296	Metasurfaces get smart	10.1038/s41566-022-01135-3
+409307	Broadband gradient phase discontinuity all-dielectric metasurface	10.1142/s0217984920501687
+409323	Antenna Model For Metasurface-Assisted Enhancement Of Light-Matter Interaction	10.1364/fio.2019.jw3a.81
+409333	Patterning a hyperbolic metasurface	10.1126/science.359.6378.880-l
+409458	Ultra-thin metasurface exhibiting Pancharatnum Berry geometric phase for efficient manipulation of transmissive waves	10.1109/apcap47827.2019.9472076
+409578	Inverse design of absorptive chiral metasurfaces (Conference Presentation)	10.1117/12.2544522
+409587	Transmission of Electromagnetic Waves through a Subwavelength Slit using a Reconfigurable Phase-Gradient Metasurface	10.1109/iwat48004.2020.1570596748
+409613	Research progress on anomalous deflection of optical metasurfaces	10.37188/ope.20223021.2626
+409889	Reconfigurable Reflectionless Coupling to a Metasurface-Tunable Chaotic Cavity
+410012	2.5D switchable metasurfaces	10.1016/j.optlastec.2023.109122
+410021	Interpolation vector formulas for reflection and refraction of metasurface	10.1063/5.0085702
+410050	Refractive index conjugate all-dielectric cylindrical array metasurface reflection enhancement effect study	10.1016/j.optcom.2023.129694
+410054	Author Correction: A multifunctional ultrathin flexible bianisotropic metasurface with miniaturized cell size	10.1038/s41598-021-99946-x
+410061	Independent adjustment of the transmission amplitude and phase based on the double-sided all-dielectric encoding metasur	10.1016/j.optcom.2022.128181
+410062	WITHDRAWN: Perfect asymmetric transmission for linear polarization in background reflection-free bilayer dielectric meta	10.1016/j.ijleo.2024.171997
+410082	Bilayer Berry Phase Metasurfaces with Linear Polarization Bases	10.1364/flatoptics.2023.fm1f.2
+410083	Broadband amplitude, phase and polarization modulation by geometric phase metasurface	10.1364/cleo_at.2022.jtu3a.49
+410132	Broadband, High-Efficiency Metasurfaces Using Dispersion-Engineered Nanostructures	10.1364/cleo_fs.2024.fm3l.7
+410137	Evanescent-to-Propagating Wave Conversion Using Continuous High-Order Dielectric Metasurfaces	10.1109/icee52715.2021.9544456
+410269	Angle-insensitive Huygens’ metasurfaces of quadrupole modes	10.35848/1882-0786/aca06a
+410434	Optical metasurface composed of multiple antennas with anti-Hermitian coupling in a single layer.	10.1364/ol.421555
+410553	Application of PT-symmetry in metasurfaces for measuring the inclination angle	10.1117/12.2686512
+410567	Three-dimensional dipole momentum analog based on L-shape metasurface	10.1063/5.0142389
+410595	Simultaneous manipulation of spatial fundamental and harmonic electromagnetic waves by microwave nonlinear metasurfaces.	10.1364/oe.497650
+410807	Leaky Cavity Modes in Metasurfaces: A Route to Low-loss Wideband Anomalous Dispersion	10.1364/prj.481821
+410899	Full Poincaré sphere vectorial polarization transformation of terahertz wave based on chiral metasurfaces.	10.1364/oe.569890
+410916	Synergetic full-parametric Aharonov-Anandan and Pancharatnam-Berry phase for arbitrary polarization and wavefront contro	10.1515/nanoph-2025-0357
+410918	Wide-Angle Reflection Suppression of Dielectric Slabs Using Nonlocal Metasurface Coatings	10.1109/tap.2026.3680593
+410967	Accessible, all-polymer metasurfaces: low effort, high Q	10.1117/12.3079663
+410986	Terahertz holographic imaging system utilizing 3D-printed metasurface lenses	10.1016/j.optlaseng.2025.109554
+410989	Realization of Asymmetric Near-field Focusing by Transmissive Janus Metasurface	10.1016/j.physleta.2025.130680
+410992	Broadband angular spectrum analog processors based on all-dielectric metasurfaces	10.1007/s11433-024-2402-x
+411035	A broadband achromatic multi-polarization channels metasurface with negligible-crosstalk focusing in the visible	10.1016/j.optcom.2025.132788
+411078	Antireflective Bilayer Metasurfaces: Towards Zero Reflection	10.1364/flatoptics.2025.fw2a.3
+411087	Rayleigh Anomaly in Analogy of Phase Gradient Dielectric Metasurface Grating Concerning the Height and Periodicity	10.1364/flatoptics.2025.jtu4a.3
+411185	Perfect All-Angle Spatial Differentiators via Asymmetric Grazing-Angle Huygens' Metasurfaces	10.1109/ap-s/inc-usnc-ursi52054.2024.10687300
+411247	Directional Perturbation-Driven Independent Control of Orthogonally Polarized Phases in Metasurfaces.	10.1021/acs.nanolett.5c03429
+411284	Perfect all-angle asymmetric transmission via normal susceptibilities: exact spatial derivative by local meta-atoms and 	10.1364/ome.593272
+411440	Robust terahertz polarization analysis based on a unit-scale polarization-multiplexed metasurface.	10.1364/ol.572982
+411445	Hybrid meshes for the modeling of optical nanostructures with the surface integral equation method.	10.1364/josaa.546221
+411523	Circularly Polarized Multiplexed Terahertz Bessel Beams Generation Based on Chiral Metasurfaces Without C2 Symmetry	10.1109/jlt.2025.3643839
+411729	Multifunctional Graphene Space-Time Coding Metasurface for Terahertz Holographic Imaging	10.1002/adts.202501952
+411752	Design and optimization method of chiral metasurfaces with structural discretization and genetic algorithms	10.1117/12.3039206
+411790	High-directivity multi-level beam switching with single-gate tunable metasurfaces based on graphene	10.1002/adom.202500236
+411863	Spin-multiplexed phase and amplitude manipulations of terahertz waves based on chiral metasurfaces.	10.1039/d5nr01119a
+411935	Analytical modeling of substrate-wave interference in periodic antireflection metasurfaces	10.1364/josab.562497
+411961	Momentum-resolved Floquet spectroscopy on curved-time metasurfaces	10.1364/ao.590160
+412088	Multifunctional processor based on cascaded switchable polarization-multiplexed metasurface	10.1016/j.optlaseng.2024.108691
+412119	Comparative features of wave focusing by generalized Mikaelian lens with positive and negative refractive indexes	10.18127/j00338486-202204-07
+412262	Mapping Local Cascaded Metasurface Pairs to Single Nonlocal Metasurfaces	10.1109/lawp.2024.3496432
+412451	Metalens Enabled Terahertz Imaging for Non-Destructive Measurement	10.1109/jlt.2025.3543484
+412476	Free standing bilayer metasurfaces: a new approach to wavefront control	10.1117/12.3065356
+412528	Investigation of the effects of metal-wire resonators in sub-wavelength array based on time-reversal technique	10.1063/1.4948693
+412648	High-efficiency radiation beyond the critical angle via phase-gradient antireflection metasurfaces	10.1515/nanoph-2024-0545
+412723	The Equivalence of Microlens and Metalens for THz High Spatial-Spectral Resolution Hyperspectral Imaging with a Large Fi	10.1002/adom.202502943
+412829	Generalized Metasurface Design for Polarization Reconstruction in a Single Snapshot	10.1109/jlt.2025.3565909
+414660	Mid-Infrared Nanofocusing Using Fragmented High-Order Transformation Optics	10.1109/tap.2019.2922932
+414794	Comment on “Electromagnetic metagratings for diffraction fields manipulation” [J. Appl. Phys. 138, 120701 (2025)]	10.1063/5.0320239
+415466	Far-Field Ultrasound Imaging with Subwavelength Resolution through Heterogeneous Medium Using Metagrating Illumination	10.1002/admt.202401479
+417671	Design of magnifying oblate cylindrical hyperlens and planar hyperlens using multi-layer metamaterial	10.1109/ipgc.2008.4781355
+423195	Terahertz imaging with compressive sensing
+425187	Discontinuous Galerkin method based on quadrilateral mesh for Maxwell's equations	10.1109/wcacem.2005.1469687
+425703	Modeling and Characterization of Optical Metasurfaces	10.7275/24590103.0
+426018	Independent bandwidth control of a spin-decoupled metasurface enabled by a non-Hermitian topological phase	10.1364/prj.566579
+426649	Fabrication of Dielectric Aperiodic Nanostructured Luneburg Lens in Optical Frequencies	10.1364/qels.2011.qtum2
+427656	The enigma of imaging in the Maxwell fisheye medium
+427728	Bioinspired Multicontrollable Metasurfaces for Electromagnetic Applications	10.1007/978-3-031-39824-7_20
+429244	Nanomechanically reconfigurable all-dielectric metasurfaces for sub-GHz optical modulation
+430901	Robust optimization of multiscale rainbow metamaterials under additive manufacturing defects	10.1016/j.ijmecsci.2025.110687
+430956	Polarization-Independent Transmissive Metasurface Using Pancharatnam-Berry and Resonant Phases in Microwave Band	10.2139/ssrn.4441675
+431631	Metasurfaces and Several Well-Studied Applications	10.1201/9781003439165-5
+431719	Subwavelength imaging	10.1093/oso/9780199215331.003.0005
+432695	Susceptibility Invariance and Duality-Matching Condition for Perpendicular-Motion Metasurface (Adv. Phys. Res. 10/2024)	10.1002/apxr.202470022
+434174	A study on the optimal design of hyperlens using topology optimization	10.1299/jsmecmd.2014.27.238
+434288	Wavelength-scale functional waveguide mode conversion	10.1109/cleopr.2003.1274523
+434389	Geometric Parameter Optimization of Far-Field Hyperlens for Super Resolution	10.1109/sopo.2010.5504234
+434501	Planar hyperlens with homogeneous parameters based on linear optical transformation	10.1209/0295-5075/107/34002
+434932	Tunable metasurface devices based on soft matter	10.1016/bs.semsem.2024.08.002
+434936	Design and Fabrication of Functional Helix-Based Metasurfaces	10.14945/00024355
+435085	Superlensing using complementary media and reflecting complementary media for electromagnetic waves	10.1515/anona-2017-0146
+435535	The resolution of the Maxwell’s fish eye lens	10.1364/acp.2012.af4b.40
+435545	3D imaging with planar dielectric lens	10.1109/cleo.2006.4629168
+436413	Contrôle des ondes de flexion dans les plaques
+436521	Modularized orthogonal-polarization dual-wavelength microcavity based on light curing gradient-composite multi-dimension	10.1016/j.optlastec.2024.112120
+436552	Reflection forbidden and refraction reversed in an artificial crystal	10.1038/d41586-018-05806-6
+436720	Penetration Depth Engineering in Plasmonic Metafilms for Enhanced Reflection and Confinement	10.1364/cleo_qels.2020.ff3e.7
+436763	Terahertz vector bessel beams generated by plasmonic waveguide scattering	10.1109/irmmw-thz.2014.6956331
+438272	The elimination method applied to analyze wave propagation in multilayer media with randomly distributed layer parameter	10.1134/s1064226913110016
+446537	Restoration of evanescent waves in lens obeys Cesáro convergence	10.1088/2399-6528/abd8ea
+446582	Propagation properties of radially and azimuthally polarized chirped Airy-Gaussian vortex beams through slabs of right-h	10.1364/josaa.36.002060
+446825	Negative refractive perfect lens vs Spherical geodesic lens. Perfect Imaging comparative analysis
+447229	Fundamental limits for large-area meta-optics	10.1364/flatoptics.2021.jtu6a.6
+448706	Microdroplets as metamaterial lenses	10.1117/2.1201009.003243
+448858	Metamaterial-based graded-refractive-index slab focusing lens
+449006	Enhancing subwavelength image recognition with resonant metamaterial lenses
+449050	A transmissive metasurface based on active amplifier for amplitude manipulation
+449056	Metamaterial-based polarization scrambler for uniform illumination of laser beam
+449124	Plasmonic metamaterials based optical lenses and their extraordinary imaging properties
+449128	Tunable Metasurfaces for Filtering the Electromagnetic Waves Under Different Excitations
+449156	Metamaterial lens of frequency-dependent focus optimized for highest ECE spatial resolution
+449272	Fantastic Focusing Direction of Luneburg Lens with Gradient Photonic Crystals Structure in Metamaterial Regime
+449355	Review of Terahertz Perfect Vortex Field Based on Metasurface	10.1007/s10773-025-06015-4
+450119	Planar gradient index photonic metamaterials	10.1117/12.886488
+450228	A plasmonic lens based on coordinate transformation	10.1080/09500340.2021.1872725
+450448	Broadband optical metasurfaces and metamaterials	10.1201/9781315364438-8
+450817	Metasurfaces: Theoretical Basis and Application Overview	10.1063/9780735422902_001
+450943	Tunable flexible metasurfaces (Conference Presentation)	10.1117/12.2252042
+451168	Metasurfaces Atop Metamaterials :
+451176	Controlling Waves with Metasurfaces
+451183	Metamaterials for Diffractive Optics
+451201	Roadmap Roadmap on optical metamaterials
+451236	Chapter 2 Coding Metasurfaces and Applications
+451298	Multispectral Metamaterial Detectors for Smart Imaging
+451321	active metasurfaces: metamaterials meet optoelectronics.
+451336	Metamaterials and the New Limits of Subwavelength Focusing
+451410	Beyond phase grating diffusers using locally-resonant metamaterials
+451895	Publisher’s Note: Effect on cross-polarization conversion by the end shape of eSRR in a multilayer metamaterial device	10.1117/1.oe.55.4.049801
+451929	Simons Observatory: Metamaterial Anti-Reflection Coatings for Silicon and Alumina Optics	10.1117/12.2629003
+452107	Tailoring Complex Vector Beams and Pulses with Strongly Anisotropic Metamaterials	10.1109/metamaterials54993.2022.9920778
+452125	All Optical Manipulation of Photonic Metasurfaces in Microfluidic Environments	10.1109/cleoe-eqec.2019.8873161
+452330	Super-directive beam from metamaterials	10.1117/12.887746
+452554	Parametric Image Quality Study of Metamaterial Based Satellite Image Sensors	10.1109/metamaterials58257.2023.10289250
+452747	Design of broadband metasurfaces to manipulate waves with arbitrary polarizations	10.1109/usnc-ursi.2014.6955529
+452965	Light People: Tarik Bourouina	10.1038/s41377-021-00602-w
+453489	Fast calculations of band diagrams of photonic crystals with dense scatterers using T-matrix extractions and multiple sc	10.1364/oe.562498
+453545	Multilayer Metamaterials with Vertical Cavities for High-Efficiency Transmittance with Metallic Components in the Visibl	10.3390/photonics11100956
+453688	Imaging with a metamaterial ＂Im-Perfect＂ lens
+453750	Metasurface Analysis Using Finite Difference Techniques
+453836	Repository A metasurfaces review : Definitions and applications
+453940	Ju l 2 00 5 Three dimensional super-resolution in metamaterial slab lenses
+454037	A Physical Explanation of Angle-Independent Behavior of Metafilms/Metasurfaces | NIST
+454176	Carleton University INVESTIGATION OF ALL-DIELECTRIC HUYGENS’ METASURFACES AT MILLIMETER-WAVE FREQUENCIES
+454465	Metamaterial-enabled localization of electrostatic discharges using time reversal	10.1109/emcsipi49824.2024.10705638
+454502	Integrated Metamaterial Quarter Waveplate for Vertical Emission with Polarization Control	10.1364/cleo_at.2025.jps100_65
+454767	A hyperlens realized by a plasmonic metamaterial	10.1109/meta.2012.6464944
+454821	Electrodynamics of Evanescent Wave in Negative Refractive Index Superlens	10.5772/50025
+454977	Janus Lenses and Their Extraordinary Imaging Properties
+455196	Split-ring-based metamaterial for far-field subwavelength focusing based on time reversal	10.1088/1674-1056/23/6/064101
+455799	Generation of Dark Field Spatial Patterns Using Phase Profile Coded Metasurfaces for Optical Trapping Applications	10.1109/piers62282.2024.10618582
+456049	Designing over and under coupled resonant metamaterial cavities to control reflection mode optical phase characteristics	10.1117/12.2323173
+456175	Wave Manipulation Using Metasurfaces
+456201	Shared-aperture geometric phase metasurfaces	10.1117/2.1201607.006612
+456409	Electrically thin asymmetric chiral metamaterial circular polarizer
+456792	Advanced methods on computational electromagnetics and their application to the study of plasmonics and metamaterials
+456877	[JSAP-OSA Joint Symposia 2017 Invited Talk] A Challenge to Tunable Metamaterial Optical Retarder: Au Nanograting and its
+456881	Scattering and Guiding Problem of Electromagnetic Waves in Inhomogeneous Media by Improved Fourier series Expansion Meth
+456883	Correction to: Investigation of dual-band bandpass filter inspired by a pair of square coupled interlinked asymmetric ta	10.1007/s12034-025-03460-z
+456943	Mimicking liquid crystals with metamaterials	10.1364/cleo_qels.2016.fth3d.7
+457103	Controlling the polarization state of light with metasurfaces via the excitation of plane-wave and focused electron beam	10.1364/cleo_qels.2016.fm3n.6
+457174	Suppression of chromatic aberrations based on a metamaterial with anomalous dispersion	10.1109/aps.2012.6348073
+457237	Perfect compensation of absorption in metamaterials for diffraction-unlimited imaging
+457590	Anomalous refraction of infrared waves through ultrathin all dielectric metasurfaces	10.1117/12.2292471
+457621	Inverting scattered fields for sub-wavelength resolution using negative index metamaterials	10.1117/12.873986
+458153	On the Methods of Further Generalization of Nyquist-Shannon sampling theorem	10.1109/acdsa65407.2025.11166314
+458185	Robust wave transport at subwavelength scale with chiral metamaterials	10.1109/iceaa.2019.8879328
+458622	Editorial: Editors’ showcase: Metamaterials	10.3389/fmats.2023.1182326
+458679	Metamaterials for Wavefront Manipulation
+458722	Active Metasurfaces: Optical Properties on Demand
+459414	Plasmonic metamaterials for optical wavefront control	10.1364/fio.2011.fthi2
+459477	Metamaterial-based light diffuser with deep-subwavelength thickness	10.1109/cleopr.2015.7376139
+459667	Near-field imaging with metamaterial: Deconvolution of an image using SVD	10.1109/metamaterials.2013.6809082
+459836	Space-Time Fresnel Prism for Practical Dynamic Systems	10.1109/metamaterials58257.2023.10289400
+460034	Controlling vector beams with anisotropic metamaterials	10.1117/12.3028571
+460045	High-transmittance all-dielectric Huygens' metasurfaces (presentation video)	10.1117/12.2061444
+460326	Design strategy to improve the transmission efficiency in visible spectrum	10.1117/12.3035798
+461119	Creating bi-functional metasurfaces	10.1117/2.1201407.005517
+461157	Metamaterial composites and super-resolution
+461289	Universal Zero Specular Reflection Curves for MetaMaterials
+461636	Engineering interface singularities with metamaterials: planar optical prism and diffraction grating
+461820	Author Correction: Physical analysis of high refractive index metamaterial-based radiation aggregation engineering of pl	10.1038/s41598-025-93131-0
+461878	Compressive sampling for superresolution using metamaterials	10.1364/cosi.2013.cw3c.5
+461919	Metamaterial based lenses with distinctive imaging properties in forward and backward directions	10.1109/pho.2011.6110522
+461961	Broadband transmissive quarter-wave plate using double-layer metallic structures	10.1109/acp.2018.8595799
+462188	Quadrature & frequency diverse terahertz imaging with metamaterials	10.1109/irmmw-thz.2015.7327620
+462399	Sensing properties of optically controlled metamaterials	10.1117/12.2501238
+462465	Properties of Kummer beams in the structure of metamaterials	10.1117/12.2027832
+463262	Unraveling the electromagnetic interaction of a Bessel pincer light-sheet beam by a metamaterial PEMC sphere	10.3389/fphy.2025.1691928
+463781	Optical Signal Processing With Discrete-Space Metamaterials
+463832	Extreme Wave Manipulation with Parity-Time Symmetric Metasurfaces
+464016	Metamaterial Devices for Wavefront Manipulation from Microwave to Optical Frequencies
+464825	Tunable hybrid metasurfaces for image quality enhancement	10.1109/apusncursinrsm.2017.8072791
+464923	Properties of Bessel beams in the structure containing a layer of metamaterial	10.1117/12.886765
+465279	Few-layer metasurfaces for broadband optical antireflection and highly efficient flat lenses	10.3390/optofluidics2017-04334
+468199	Distinctive Optofluidic Parallel Waveguides	10.1016/j.proeng.2014.11.595
+468590	Tunable quantum plasmonic Talbot effect based on periodic metal nanograting	10.1088/1402-4896/ae535b
+470911	Efficient spin beam splitter based on PB metasurfaces	10.1117/12.3059333
+479823	Active liquid crystal-loaded metasurfaces for photonic applications
+482647	Switching the Response of Metasurfaces in Polarization Standing Waves
+482746	Optimization of nano-photonic devices based on transformation optics method
+483142	Recent progresses on meta-surfaces: from photonic spin-hall effect to high-efficiency SPP couplers
+483998	Tailor the functionalities of metasurfaces based on a complete phase diagram	10.1109/iwem.2016.7504888
+484798	Analyse mathématique et numérique de systèmes d'hydrodynamique compressible et de photonique en coordonnées polaires. (M	10.70675/3240b054z8bdbz43bezac21zc60997375990
+486167	Recent advances on metasurfaces	10.1109/cleopr.2015.7375848
+487694	Electromagnetic Wavefront Manipulation with Metasurfaces
+490667	Photonic Spin Polarizer Using Phase-Cancellation Metasurface	10.23919/cleo.2019.8750406
+491929	High-Order Finite Element Method for High-Fidelity Plasma Modeling	10.1109/icops37625.2020.9717941
+493724	Active and Time-modulated Flat Optics	10.1109/metamaterials52332.2021.9577062
+494126	Optically reconfigurable ferroelectric metasurfaces
+494162	Read Online Metasurface For Characterization Of The Polarization State
+495189	A Discontinuous Galerkin Time Domain Solver with Generalized Dispersion Model and its Application to the Analysis of Thi	10.1109/metamaterials49557.2020.9285073
+497302	Volumetric integro-differential equations in diffraction and eigenvalue problems (r e v i e w)	10.21883/eos.2022.10.54863.3231-22
+499730	Unidirectional Transmission Waveguide with Polarization Locking Based on Metasurface	10.1109/isape62431.2024.10840783
+500286	Multiple Scattering Theory with Broadband Green's Function for Band Diagram of Complex Topological Structure	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266856
+502259	A Scattering-Matrix-Based Field Stitching Technique for Accelerating the Simulation of Large Area Metasurfaces	10.23919/inc-usnc-ursi61303.2024.10632439
+502464	Coupled waveguide model for computing phase and transmission through nanopillar-based metasurfaces.	10.1364/oe.506336
+503889	Effects of gradual deformation of identical and nonidentical, rotated and nonrotated U-shaped subwavelength resonators i	10.1038/s41598-025-88678-x
+505692	Multiple Scattering Theory with Broadband Green's Function for Band Calculations with Non-spherical Scatterers	10.1109/ap-s/inc-usnc-ursi52054.2024.10686689
+505796	Compact multimode vortex-wave radiator enabled by quasi-1D spoof plasmons	10.1088/1674-1056/ae5f85
+505850	Ge2Sb2Te5-Integrated Metasurfaces for Tunable Reconfigurable Terahertz Holography and Orbital Angular Momentum Multiplex	10.1109/ogc66041.2025.11262068
+506041	A broadband quarter-wave plate enabled by a dual-aluminium metastructure with process-realistic SiO2 geometry.	10.1039/d5cp04737d
+511408	Study on thermally tunable wide band achromatic terahertz metalens for multi-mode beam focusing and its application	10.1088/2040-8986/ae4369
+511655	High-Efficiency Meta-Couplers Enabled by Multilayer Gap-Mode Metasurfaces With Enhanced Transmission	10.1109/lpt.2025.3615452
+511710	Geometric metasurface for simultaneously detecting polarization state and incident angle.	10.1364/oe.569512
+511720	Full-channel wavefront manipulation of surface waves with chirality-assisted geometric-phase metasurface
+512729	Overcoming Barriers to Dynamic Phase-Only Modulation in Transmissive Metasurfaces via Diffraction Control.	10.1021/acsnano.5c13223
+514778	Robust Metastructures Using Huygens Congener Dipole Elements	10.23919/piers-fall62445.2025.11394194
+517647	Metasurfaces	10.1016/b978-0-12-813896-0.00005-5
+517658	Metasurface Reflect Unusual Directions
+517666	Multifunctional Reflectionless Metasurfaces
+517671	Wave manipulation with designer metasurfaces	10.17760/d20236572
+517685	modeling and application of nonlinear metasurface
+517699	Highly Efficient, All-Dielectric Huygens Metasurfaces
+517702	Electromagnetic characterization of p - m metasurfaces
+517705	Geometric optical metasurface for polarization control
+517713	Metasurfaces composed of interwoven planar spiral arrays
+517714	Design principles for coupled complementary metasurfaces
+517718	Unit Cell Arrangement Analysis for Focusing Metasurfaces
+517723	Optimal design of all-dielectric 3D gradient metasurfaces
+517724	Versatility of Antireflection using Low- loss Metasurface
+517733	Design of Huygens' Metasurfaces for Refraction and Focusing
+517740	[Illinois] Device Applications of Metafilms and Metasurfaces
+517742	Coherent Control of High-Efficient Beam Bending Metasurfaces
+517743	Universally polarization-insensitive achromatic metasurfaces
+517748	Anomalous Absorption Characteristics of Mushroom Metasurfaces
+517766	2018-00347 - [PostDoc2018-NACHOS] Optimal design of metasurfaces
+517772	Metasurfaces Made of Entwined Spiral Arrays on Ferrite Substrates
+517774	Metasurfaces: New Frontiers in Structured light and Surface Waves
+517790	Syddansk Universitet Random-phase metasurfaces at optical wavelengths
+517802	Numerical approach to spiral wave plate based on moire-type metasurface
+517803	Coherent information processing on metasurfaces at 40 Gbit/s and beyond
+517804	Numerical analysis of a metasurface with an ultra-high extinction ratio
+517816	Electric and magnetic resonances of metasurfaces: impact of randomization
+517817	Synthesis and Analysis of Linear and Nonlinear Bianisotropic Metasurfaces
+517820	Metasurface-based three dimensional sky radiator and auxiliary heat mirror
+517822	All-dielectric Huygens' Metasurfaces for Highly-Efficient Wave manipulation
+517835	Wavelength-selective phase modulation using Fano-resonance-based metasurface
+517845	Study of Bragg Reflection Waveguide Based on Metasurface in Visible Light Band	10.3788/lop55.032301
+517850	Systematic design of perfect metasurface absorbers for ink- printing technology
+517853	Reflective Metasurfaces with an Arbitrary Prescribed Surface Field Distribution
+517854	Scattering design : absorption enhancement and frequency selective metasurfaces
+517857	Development and characterization of an Al-grid metasurface on conformal geometry
+517861	Generation of broadband beam splitter by binary geometrical phase on metasurface
+517862	Local fields and resonances for nonlinear metasurfaces (Conference Presentation)	10.1117/12.2528512
+517864	Loughborough University Institutional Repository Dipole-slot-dipole metasurfaces
+517873	Anisotropic reflective metasurfaces for manipulating radiation beams in reflection
+517879	All-dielectric metasurfaces with full phase control by using only electric response
+517891	Asymmetric Fabry-Perot-inspired subwavelength phase shifters for tunable metasurfaces
+517894	Active focal control of a metasurface lens based on a graphene-metal hybrid structure
+517903	Time-dependent nonlinear metasurfaces and their applications (Conference Presentation)	10.1117/12.2529839
+517919	Title : Three-dimensional vortex array generation with dielectric geometric metasurfaces
+517925	Probing the limits of metasurfaces: theory and (inverse) design (Conference Presentation)	10.1117/12.2534320
+517937	Title Mode-matching metasurfaces : coherent reconstructionand multiplexing of surface waves
+517948	Interference of Light in Multilayer Metasurfaces: Perfect Absorber and Antireflection Coating
+517949	Metasurfaces with Dual-Band, Spatially Overlapped Resonances in the Visible and Near-Infrared
+517957	Supplementary Materials for Multifunctional Interleaved Geometric Phase Dielectric Metasurfaces
+517958	Design and Optimization of a 3-D Plasmonic Huygens Metasurface for Highly-Efficient Flat Optics
+517993	Collective effects in ordered and disordered metasurfaces; applications in light localization and imaging
+518013	Controlling the direction, topological charge, and spectrum of transition radiation with holographic metasurfaces
+518026	Possibility of anomalous refraction of circularly polarized light in moiré type metasurface with anisotropic distortion
+518031	>270° phase shift in aluminum gate tunable conducting oxide metasurfaces for continuous optical beam steering at 1550 nm
+518036	The Equivalent Principle Inspired Tunable Metasurface for Independent Magnitude and Phase Control to Electromagnetic Wav
+518068	Ultrathin , ultra-adaptable metasurface devices revolutionize electromagnetic signal control 2 SPOTLIGHTS Dark Matter Ge
+518077	UNITVERSITY OF CALIFORNIA Los Angeles Non-periodic Metasurfaces for Blazing and Metasurface Assisted Leaky Waveguide A t
+518100	Parallel polarization state generation and measurement with a single metasurface (Conference Presentation) (Withdrawal N	10.1117/12.2290416
+518117	Author Correction: Simultaneous quarter-wave plate and half-mirror operation through a highly flexible single layer anis	10.1038/s41598-018-27269-5
+518127	A controllable high-transmission polarization rotator based on all-dielectric metasurfaces	10.1364/oedi.2019.oth3b.4
+518153	Broadband transparent all-dielectric metasurfaces	10.1364/cleo_qels.2017.ftu3g.3
+518313	Time-modulated Metasurfaces for Dispersionless Wavefront Engineering of Light	10.23919/cleo.2019.8749815
+518325	Control the Wave-front and Polarization of Light Simultaneously with High-efficiency Meta-surfaces	10.23919/cleo.2019.8750615
+518343	Diffractive Interface Theory: nonlocal polarizability approach to the optics of metasurfaces: erratum.	10.1364/oe.25.013834
+518344	Bianisotropic All-dielectric Metasurfaces for Efficient Diffraction of Mid-infrared Electromagnetic Waves	10.1364/cleo_si.2018.sf1j.7
+518394	Independent Phase Modulation of Transmitted and Reflected Light via Alignment-Free Bilayer Metasurface	10.1109/wrap.2017.8468578
+518408	Fourier modal method for efficient modeling of periodically structured metasurfaces with unit cells of arbitrary shape	10.1109/metamaterials.2014.6948678
+518422	Diffraction interface theory: A nonlocal approach to metasurfaces	10.1364/cleo_qels.2015.ftu1c.4
+518519	Chiral Metasurfaces: Direction-Controlled Bifunctional Metasurface Polarizers (Laser Photonics Rev. 12(12)/2018)	10.1002/lpor.201870053
+518529	Eigenmodes degeneracy with Huygens-like all-dielectric metasurface	10.1088/1742-6596/1092/1/012169
+518642	Generalized Vector Laws of Reflection and Refraction of Forward and Backward Waves in the Presence of a Metasurface	10.1007/s11182-016-0888-3
+518708	Metasurfaces with Interleaved Electric and Magnetic Resonances for Broadband Arbitrary Group Delay in Reflection	10.1109/metamaterials.2018.8534076
+518729	Optical metasurfaces based on spheroidal nanoparticles: theory and applications	10.23919/ursi-emts.2019.8931508
+518744	Manipulating wave propagation with geometric metasurfaces: fundamentals and applications	10.1117/12.2071744
+518768	Bilayer metasurfaces integrated with MEMS switches for tunable transmissive IR filters	10.1109/icsens.2017.8234290
+518835	Rotational Doppler Effect of Spinning Metasurface in Radar System	10.1109/apusncursinrsm.2019.8888867
+518875	Demonstration of broadband and wide-angle optical metasurface-based waveplates	10.1109/aps.2014.6904372
+518951	Recent advances in metasurfaces and all-dielectric nanophotonics (Conference Presentation)	10.1117/12.2236270
+519088	Metasurfaces for flat optics	10.1201/9781315153063-9
+519592	Acoustic Pancharatnam-Berry geometric phase for structured sound manipulation.	10.1073/pnas.2527851123
+519677	Multifunctional metasurfaces nanoantennas by gate-tunable materials	10.1109/apusncursinrsm.2017.8072479
+519819	Hight efficient waveplates and microlens arrays designed by metasurface	10.1109/piers.2016.7735225
+519916	Broadband transmissive polarization rotator by gradiently-twisted $α$-MoO$_3$	10.1063/5.0191145
+520137	Near-field Meta-optics
+520203	Spatial Deformation Mechnisim of Meta-Atom Coupling and Scaling
+520348	Highly efficient terahertz metasurface flat lenses (Conference Presentation)	10.1117/12.2266427
+520854	Lambertian scattering metasurfaces for photovoltaics (Conference Presentation)	10.1117/12.2317486
+520859	Multitasking metasurface	10.1016/j.mattod.2018.08.008
+520860	Metasurfaces, Then and Now	10.1201/9781351269766-1
+520861	2.5d Switchable Metasurface	10.2139/ssrn.4234842
+520865	Metasurface Rotates Polarization
+520866	Metasurfaces for wave conversions
+520872	Space-Time Metasurface Reflect Light
+520877	Inverse scattering Design of Metasurfaces
+520896	PostDoc 2018-NACHOS ] Optimal design of metasurfaces
+520915	Terahertz vortex component based on laminated metasurfaces
+520917	Structuring Wavefront via Curving a 3D-Printed Metasurface
+520919	Interlocking Metasurfaces Enabled by Additive Manufacturing	10.2139/ssrn.4179954
+520921	Anomalous reflection of metasurfaces at infrared wavelengths
+520944	Wideband Reflecting Metasurfaces Concentrator at Visible Wavelength	10.2139/ssrn.4068391
+520945	Towards perfect absorption via block copolymer designed metasurfaces
+520954	Optimized 3D metasurface for maximum light deflection at visible range
+520995	Design of metasurfaces in 3D for omnidirectional band gaps: The scalar wave case	10.1016/j.eml.2022.101922
+521003	Gradient Dielectric Metasurfaces: Wavefront Control by Non-discrete Phase Patterns
+521011	Detachable metasurface for converting free boundary to virtually fixed boundary (VFB)
+521016	MIT Open Access Articles Manipulating Smith-Purcell Emission with Babinet Metasurfaces
+521019	Space-Time Non-Separability of Complex Electromagnetic Fields Generated by Metasurfaces
+521020	47.1: Invited Paper: Merging Liquid Crystals and Metasurfaces for Optical Multifunctions	10.1002/sdtp.15203
+521022	A compact WSS integrated by 1-F SPOC with dispersive metasurface and spectral interleaver	10.1049/cp.2019.0772
+521026	Dynamical Wave-Front Shaping and Nonreciprocity with Spatio-Temporal Modulated Metasurfaces	10.1109/icops37625.2020.9717604
+521035	Coherent illumination of time-varying metasurfaces: An approach to control frequency response
+521062	Near-infrared beam deflector with broadband and large deflection angle based on dielectric metasurface	10.37188/ope.20202809.1873
+521065	Polarization beam-splitting metasurfaces analyzed using the finite-difference time-domain software EMTL
+521068	Directive steerable emission from an opened chaotic cavity controlled through a reconfigurable metasurface
+521071	Metasurfaces constituted of a continuously-tuned lattice of coupled nanopillars: inter-coupled metasurfaces
+521114	Supplementary document for Beyond dipole excitation: the performance of quadrupole-based Huygens’ metasurface - 4728864.	10.6084/m9.figshare.12721502.v2
+521159	Physical and Digital methods for tunable metasurfaces James Whitehead A dissertation submitted in partial fulfilment of 
+521174	Polarization rotation measurements via a high-order vector beam generated by a metasurface	10.1364/iprsn.2020.ith2b.6
+521226	Artificial Birefringence with Moving Metasurfaces	10.1364/cleo_at.2021.jtu3a.65
+521235	THz Emitting Nonlinear Metasurface Fresnel Zone Plates	10.1364/cleo_si.2020.sm3f.2
+521312	Aliasurface-Aliasing Based Metasurface	10.1364/cleo_qels.2020.fth4b.1
+521315	All-Dielectric Polarization-Independent Metasurface Using Cross-Shaped Unit cell	10.1364/fio.2018.jw4a.2
+521387	Effect of Substrate Waves on Antireflection Performance of Metasurfaces	10.1109/rapid54472.2022.9911598
+521439	Complex Birefringence with Dielectric Metasurfaces for Unconventional Polarisation Control	10.1364/cleo_at.2018.jw2a.99
+521520	Evanescent-to-Propagating Wave Conversion Using Plasmonic Metasurfaces	10.1109/mmwatt.2018.8661225
+521612	Design of a helicity-preserving metasurface mirror	10.1117/12.2633237
+521686	Near-Field Metasurfaces: Subdiffraction Focusing of Terahertz Waves	10.1109/icmmt45702.2019.8992070
+521731	Dual Structured Terahertz Beam Generators Based on All-Dielectric Metasurfaces	10.1109/icops37625.2020.9717734
+521834	Design of electromagnetic spatial filters exploiting the normal polarization of all-dielectric metasurfaces	10.23919/at-ap-rasc54737.2022.9814291
+521877	Fully reconfigurable 2D active metasurface array	10.1117/12.2582346
+521886	Pseudo-Bianisotropic Coupling Through Coherent Illumination	10.1109/metamaterials54993.2022.9920814
+522053	Metasurfaces as Artificial Crystals for Electromagnetic Polarization Handling	10.3390/cryst10100852
+522083	Tunable and reconfigurable high-index semiconductor meta-optics	10.1117/12.2545075
+522185	Phase-Gradient Metasurfaces for Efficient Conversion of Surface Wave to Propagating Wave	10.23919/eucap48036.2020.9135743
+522222	Optimal Design of Mid-Infrared Reflective Optical Modulators Based on Electrically Tunable Metasurface	10.1109/icee50131.2020.9260883
+522228	Polarization Conversion and Beam Separation Based on All-Dielectric Metasurface	10.1109/aces-china56081.2022.10065237
+522440	TMD-based metasurfaces (Conference Presentation)	10.1117/12.2548936
+522518	Optimal design of SPP-based focusing metasurface optical elements in terahertz frequency	10.1016/j.ijleo.2018.10.072
+522605	Spatially multiplexed metasurfaces for polarization conversion and wavefront steering	10.1117/12.2638222
+522706	Few-layer metasurfaces with arbitrary scattering properties	10.1007/s11433-020-1583-3
+522721	Enhancement of the Transparency and Flatness of Engraved Facets in a Broadband Range by Optimizing Its Engraved Structur	10.20944/preprints202008.0656.v1
+522727	Improving the transmission efficiency of plasmonic and dielectric metasurfaces (Conference Presentation)	10.1117/12.2528330
+522771	A Fishnet Metasurface as an Ultra-Thin Quarter Wave Plate	10.21272/jnep.13(5).05005
+522782	Dispersion and efficiency engineering of metasurfaces	10.5802/crphys.18
+522831	Dynamic plasmon-empowered electrically controlled metasurfaces	10.1117/12.2622039
+522861	Nonlocal metasurfaces	10.1117/12.3028267
+522867	Spin-controlled active geometric metasurfaces.	10.1016/j.scib.2023.07.043
+522868	Nonlocal metasurfaces (Conference Presentation)	10.1117/12.2633638
+522881	Liquid Crystal Embedded Metasurface for Dynamic Phase Modulation
+522884	Working Principle of Tunable Plasmonic Reflect-Array Metasurfaces
+522889	Errata: A Comprehensive Multipolar Theory for Periodic Metasurfaces	10.1002/adom.202402267
+522893	Ultrathin Monolayer Dielectric Metasurface for Polarization Conversion	10.12677/mos.2024.133303
+522905	Flexible Control of Beams Based on Grating Combined with Additive Metasurfaces	10.2139/ssrn.4291618
+522917	Revealing High-Transmittance Metasurfaces via the Bloch-Equivalent Interface Method	10.1016/j.optcom.2025.132410
+522919	Interlocking Metasurfaces: a joining technology for additive.	10.2172/2005411
+522920	54.1: Invited Paper: Liquid Crystal Embedded Metasurface for Dynamic Phase Modulation	10.1002/sdtp.16314
+522924	Ultra-broadband polarization metasurface-based splitter with tunable beam splitting ratio	10.1016/j.optcom.2022.128719
+522932	Infrared all-dielectric bifocal metasurface beam splitter based on the transflective structure	10.1016/j.optcom.2024.130808
+522945	Large angle electromagnetic induced reflection - Like of phase coupled eccentric ring in metasurface	10.1016/j.physb.2023.415165
+522952	Polarization Converters Composed of Metasurfaces with Independent Manipulation of Polarization and Phase	10.14270/ijce2023.b00248.8
+522954	Correction to Vertically-Stacked Discrete Plasmonic Meta-Gratings for Broadband Space-Variant Metasurfaces	10.1002/adom.202402785
+522962	Design of a Liquid Crystal Metasurface with an Orthogonal Wire-Grid Electrode for Millimeter-Wave Applications	10.36463/idw.2024.0139
+522966	Synthesis Lectures on Materials andOptics Multifunctional Metasurfaces: Design Principles and Device Realizations
+523001	Dynamic Relationship between Metasurface Geometric Parameters and Transmission Spectrum: A New Perspective Based on Mult	10.2139/ssrn.4335715
+523078	Upper Bounds on Reflective Metasurfaces	10.1364/cleo_fs.2023.fth3d.1
+523086	Chiral Dielectric Metasurface with Large Circular Dichroism Response Designed by Genetic Algorithm	10.1109/ieeeconf59639.2023.10367421
+523128	Introduction to Metasurfaces for Optical Applications	10.1007/978-981-16-7515-7_1
+523129	Erratum to "Electromagnetic Based Communication Model for Dynamic Metasurface Antennas"	10.1109/twc.2022.3229511
+523154	Dielectric Fourier Metasurfaces for Wide-Angle Reconfigurable Anomalous Refraction	10.1364/noma.2021.noth2d.3
+523206	Creating non-trivial space-time correlation with wavevector-space metasurface	10.1117/12.2592070
+523257	Electrically reconfigurable metasurfaces for optical switching and beam scanning	10.1364/cleo_fs.2023.fm3d.3
+523305	Free-standing Bilayer TiO2 Metasurfaces: A Platform for Versatile Asymmetric Jones Matrix Operation	10.1364/flatoptics.2025.fw2a.1
+523435	Achromatic Metalenses, Time-varying OAM and Near-field Directionality: The Physics and Applications of Electro-Magnetic 	10.1109/apcap59480.2023.10469961
+523468	Reply to Comment on “Fast and accurate electromagnetic field calculation for substrate-supported metasurfaces using the 	10.1515/nanoph-2024-0302
+523504	Transformable Metasurfaces Enabled by Twisting Induced Nonlocality (Advanced Optical Materials 8/2023)	10.1002/adom.202370023
+523524	Collective response in planar random-flip coherent metasurface by modulating multipole moments	10.1063/5.0195735
+523565	Toroidal dipole dielectric metasurfaces for mechanically tunable polarization beam splitting	10.23919/eucap57121.2023.10133452
+523568	Dielectric Interference Metasurface for Five-Channel Terahertz Field Control	10.1109/irmmw-thz57677.2023.10298980
+523609	Low-dispersion Metasurfaces for Wideband Gradient-index (GRIN) Media up to Ka-band	10.23919/usnc-ursi52669.2022.9887514
+523636	Pure Frequency Converter Metasurface Based on Transmissive Temporal Aperiodic Supercells	10.1109/metamaterials52332.2021.9577134
+523654	Tri-Functional Metasurface for Phase, Amplitude, and Luminescence Control
+523669	Breaking the efficiency limit of polarisers with a single-layer metasurface	10.1117/12.2677196
+523742	Symmetry breaking of Pancharatnam-Berry phase using non-axisymmetric meta-atoms
+523904	Exploiting Phase Singularities in Metasurfaces Design	10.1109/piers-spring66516.2025.11276775
+524039	Accounting for substrate-particle interactions in metasurfaces using fast discrete dipole approximation simulations	10.1117/12.2579081
+524061	Morphological dependence of all-dielectric terahertz metasurfaces	10.1109/irmmw-thz57677.2023.10299356
+524517	Dispersion Engineering at Ultrathin Thicknesses: Arbitrarily-Broadband Quadratic Phase Manipulations with Multiresonant 	10.1109/metamaterials58257.2023.10289161
+524565	Full Complex-Amplitude Modulation of Surface Waves Based on Spin-Decoupled Metasurface	10.3390/mi14081511
+524572	Babinet’s meta-apertures for holographic bi-imaging	10.3788/col202321.090501
+524617	Functionally switchable terahertz metasurface under linearly polarized and circularly polarized waves incidence	10.1364/ome.509261
+524633	Multiresonant Metasurfaces for Broadband Quadratic Spectral Phase Manipulations	10.1109/cleo/europe-eqec57999.2023.10232244
+524778	Recurrence Analysis Applied to Ultrasonic Absorptive Coating	10.1088/1742-6596/1977/1/012001
+524881	Logarithmically complex rigorous Fourier space solution to the 1D grating diffraction problem	10.1016/j.cpc.2025.109530
+525020	High-performance mid-wave infrared metasurface for broadband linear-to-circular polarization transformation.	10.1364/oe.574276
+525029	Material losses in Helmholtz equation: from polarisation-loss locking to lossy transmission via passive metasurface	10.1117/12.2645078
+525040	Dual-Wavelength Polarization Modulated Multifunctional Metasurface	10.12677/japc.2025.142017
+525081	The Anomalous Reflection and Refraction of Metasurface in the View of Solar Concentrators	10.1088/1742-6596/2563/1/012028
+525172	Enhancing phase modulation and group delay in reflective Huygens metasurfaces via a Fabry-Perot cavity.	10.1364/oe.534321
+525187	Cross polarization converter with high transmittance and near unity polarization conversion efficiency for visible light	10.1016/j.rinp.2024.107808
+525365	A Versatile Design for a Metasurface Cavity	10.1103/physics.18.s36
+525366	Electro-optically tunable active metasurfaces	10.1117/12.3095951
+525367	Electrically tunable MEMS optical metasurfaces	10.1117/12.3017218
+525369	Wafer-scale topography-decoupled 3D metasurfaces	10.1016/j.device.2026.101118
+525378	Liquid-crystal metasurfaces for active polarization control	10.1117/12.3063908
+525379	Polarization Conversion and Focusing of Metasurface	10.12677/mos.2024.133221
+525394	Research on Tunable Beam Deflection Technology Based on Metasurface	10.1016/j.ijleo.2025.172226
+525396	Multifunctional full-space metasurface with asymmetric transmission	10.1080/02726343.2026.2618255
+525398	Metasurface Manipulation of Vertical Incidence s and p Polarization	10.12677/mos.2024.134384
+525408	Multimodal nonlocal metasurfaces for parallel polarization and sensing	10.1016/j.optlastec.2026.115013
+525415	Superelastic interlocking metasurfaces enabled by additive manufacturing	10.1016/j.mattod.2026.103369
+525445	Multi-functional Janus metasurface for forward focusing and backward absorption	10.1016/j.physleta.2026.131610
+525447	Perfect vortex beam with all-dielectric terahertz metasurface using 3D printing	10.1016/j.optlastec.2025.114490
+525451	Unveiling the diffraction rule of evanescent waves in phase-gradient metasurfaces	10.1103/ljwt-33sg
+525459	Design of a Switchable Absorber/Reflector Metasurface with Two Independent Channels	10.1016/j.physleta.2026.131424
+525473	Optical gain-tunable wideband metasurface device with high electric field enhancement	10.1016/j.optmat.2024.115307
+525489	Multifunctional light field modulations of composite- phase-based diatomic metasurfaces	10.1016/j.photonics.2025.101353
+525511	Generation of dual-channel perfect vortex beams based on 3D-printed terahertz metasurfaces	10.1016/j.physleta.2026.131589
+525513	Experimental demonstration of broadband angular selectivity with single layer metasurfaces	10.1117/12.3099165
+525514	Comparison of vertical and tapered TiO₂ metasurfaces for broadband reflectance suppression	10.1117/12.3098934
+525522	All-in-one modular metasurfaces enabling multiparameter manipulation and function switching	10.1103/38dd-6qfd
+525523	Generalized theory of the parity-reversed diffraction effect in phase-gradient metasurfaces	10.1103/rcq9-clft
+525532	Asymmetric Double-Layer Compact Metasurfaces based on Phase-Progressive Diffractive Networks	10.1016/j.optcom.2025.132376
+525572	Dynamically tunable metasurface waveplate for straightforward detection of elliptical polarization	10.1016/j.optcom.2026.132871
+525584	Spin decoupling in metasurfaces via independent phase control of co and cross-polarized transmission	10.1016/j.optcom.2025.132638
+525595	Active absorption-transmission-integrated metasurface with a dynamic switchable transmission window	10.3788/col202624.043603
+525596	Ultra-broadband reflective geometric metasurface for high-efficiency terahertz vortex beam generation	10.1080/02726343.2026.2641522
+525607	Dual-frequency spin-selective multifunctional coded metasurface based on dispensing printing technology	10.1016/j.apmt.2026.103245
+525612	Author Correction: Analysis of tightly-coupled dipole phased array antennas with metasurface superstrate	10.1038/s41598-023-46861-y
+525613	Polarization-multiplexed all-dielectric metasurfaces for anomalous transmission and airy beam generation	10.1016/j.optcom.2025.131813
+525616	A dual-resonant coupling mechanism to overcome efficiency loss in thin-layer liquid-crystal metasurfaces	10.1016/j.mejo.2025.107039
+525652	A wavefront processing coding metasurface with independent dynamic control of circularly and linearly polarized	10.1016/j.physb.2024.416519
+525658	Bidirectional Quad-Channel Reflective CP-Preserving Metasurface Enabling Independent Near- and Far-Field Control	10.1364/prj.590896
+525698	Dielectric metasurfaces with a full 2π-phase difference in a low transmission region by encircling a phase singular poin	10.1117/12.3055962
+525703	Quarter-wave plate metasurfaces for generating full elliptical polarization vector beams via linear polarization tunabil	10.1016/j.chaos.2026.118574
+525721	Non-reciprocal Electromagnetic Wave Transmission Enabled by Space-Time-Encoded Digitally-Induced Magnetic Huygens’ Metas	10.1016/j.optcom.2025.132487
+525725	Interference Theory of Polarization Conversion in Reflective Metasurfaces: A Rigorous Semianalytical Scattering-Matrix F	10.1021/acsaom.6c00074
+525777	Broadband Back-Excitation Suppressor with On-Chip Asymmetric Metasurface	10.1364/cleo_at.2024.ath1j.1
+525794	Platforms for tunable and active metasurfaces	10.1117/12.3098836
+525860	Cross Talking Compound Metasystems for Asymmetric Control of Diffraction Orders	10.1364/cleo_at.2025.jps100_48
+525874	Corrections to “Shaping the Profile and Dispersion of Waves Guided Between Spatiotemporally Dispersive, Electrically and	10.1109/tap.2026.3688398
+525885	Implementing the Geometric Phase for Designing the Axially Asymmetric Metasurface Element	10.1364/cleo_at.2024.jtu2a.164
+525888	Long-Wave Infrared Broadband Quarter-Wave Plate Based on Silicon Metasurface	10.1109/acp66871.2025.11350514
+525936	Transmissive Metasurface Quarter-Wave Plate for Few-Femtosecond Pulses at Deep Ultraviolet Wavelengths	10.1364/cleo_si.2024.sm2h.6
+525956	Imaging with Deep Sub-Wavelength Resolution using Metasurface	10.1109/mapcon61407.2024.10923374
+526052	Reconfigurable Optoelectronic Metasurfaces	10.1109/irmmw-thz60956.2024.10697871
+526060	MEMS-integrated metasurfaces for dynamic tuning of the propagation properties of spoof surface plasmon polaritons	10.1117/12.3044745
+526083	Evolution of dispersion-engineered metasurfaces: Debye relaxation and folded path concept	10.1038/s41377-025-01890-2
+526237	Reconfigurable Intelligent Metasurfaces Based on Engineered Nonlocality	10.23919/inc-usnc-ursi61303.2024.10632426
+526247	Emerging Trends in Optical Metasurfaces: feature issue introduction	10.1364/ome.591284
+526473	Comment on"Angle insensitive filters based on Fabry-Perot resonance structures"[J. Appl. Phys. 136, 193102 (2024)]
+526674	Spatial Dispersion Engineering using Cascaded Local Metasurfaces	10.23919/eucap63536.2025.10999854
+526783	Dielectric ultrathin terahertz metalens design based on electromagnetically induced transparency	10.1063/5.0331967
+526882	Temporal Interfaces in Time-modulated Metasurface for the excitation of Space-Time Wave Packets	10.1109/metamaterials62190.2024.10703303
+526926	Broadband Low-Loss Unidirectional Reflection On-Chip with Asymmetric Dielectric Metasurface	10.1002/lpor.202500216
+526963	Perovskite-enabled transmission-reflection switchable terahertz metasurface for independently wavefront manipulation	10.1587/elex.22.20250178
+527206	Dynamic phase-only modulation with transmissive metasurfaces	10.1117/12.3063740
+527269	Symmetry breaking of the angular transmittance by a metagrating	10.1117/12.3022200
+527338	MEMS-tunable metasurfaces for dynamic wavefront control	10.1117/12.3098877
+527644	Nonlinear geometric phase metasurfaces for multifunctional optical holography	10.1117/12.3098974
+527856	Antireflection by design in bilayer metasurfaces
+527915	Polarization Modulation and Detection Based on Nonuniform Phase Gradient Metasurfaces	10.1007/s11468-024-02736-0
+528154	Robust meta-surface designs for ultra-high reflectivity in precision interferometry	10.1051/epjconf/202533505015
+528198	Tunable in-plane scanning of focused vector vortex beams via moiré phase engineering in cascaded metasurfaces.	10.1364/ol.579613
+528202	Polarization-selective terahertz vortex zooming via rotational metasurfaces.	10.1364/ol.571528
+528368	Dispersion and polarization control of light with metasurfaces and related applications	10.62564/m4-oy1200
+528420	Efficient Narrowband Wavefront Shaping with Nonlocal Metasurface Based on Generalized Pancharatnam-Berry Phase	10.1002/adom.202502499
+528621	Investigation of tunable structured light using bilayer parity-time symmetry Dammann grating metasurfaces	10.1016/j.optlastec.2025.113136
+528649	Snapshot Based Terahertz Polarization Recognition via Metasurfaces	10.1109/jlt.2024.3451563
+528693	Designing a low-loss high reflectivity mirror for gravitational waves detectors by combining a dielectric metasurface an
+528727	High-Efficiency All-Dielectric Metasurface Polarization Converter for Inter-Satellite Laser Systems	10.1002/mop.70456
+528844	All-silicon terahertz dielectric metasurface with polarization and phase decoupling modulation	10.1088/1367-2630/ae035f
+528934	Advanced metasurfaces: precise modulations of light in space and time domains	10.1117/1.ap.8.1.014003
+528977	Simulations of Brownian thermal noise for arbitrarily shaped metasurfaces	10.1117/12.3099029
+529027	Leveraging Pre-Stress in Interlocking Metasurfaces	10.1115/smasis2025-167645
+529115	Ultra-Fast Fabrication of High-Performance Frequency-Selective Metasurfaces with Various Gaussian Curvatures Using Geome	10.1021/acsami.6c00966
+529128	A Reconfigurable Non-Interleaved Bidirectional Janus Metasurface with Four Scattering Channels	10.1007/s11468-025-03214-x
+529145	Dual-Band Dynamic Coding Metasurface for Terahertz Holographic Encrypted Imaging	10.1109/tps.2025.3639472
+529396	Transmissive metasurface with switchable dual-phase gradients for wavefront manipulation of vortex beams	10.1117/12.3087342
+529398	Dynamic THz Hologram Generation via Temperature-Tunable Aerogel-Spacer Graphene Metasurfaces for Sensing Applications	10.47852/bonviewswt52027122
+529570	Electrically tunable hybrid metal-graphene metasurface for dynamic generation of multiple terahertz vortex beams	10.1007/s11082-026-08860-x
+529694	Metasurface Reflectors Based on Bianisotropic Susceptibilities	10.46620/ursiemts25/imzd2311
+529755	Active metasurfaces for dynamic wavefront modulation in space and time	10.1117/12.3043749
+529853	Terahertz rapid high-resolution imaging via inverse-designed line-focusing metalens	10.1016/j.optlaseng.2025.109586
+529880	Special issue of the Journal of Modern Optics: active and multifunctional metasurfaces	10.1080/09500340.2025.2541332
+529913	Acoustic vortex tunneling through subwavelength channels with topological-pair metasurfaces	10.1103/q8qn-1mcq
+529975	Low-absorption dual-chirality metasurfaces for polarization-frequency multiplexed wavefront manipulation	10.1016/j.cplett.2025.142612
+530031	Jones matrices-based inverse-designed metasurface enabling amplitude and phase modulation for circular polarization	10.1016/j.photonics.2025.101457
+530211	Inverse-Designed Metasurfaces for Spatial Frequency Filtering	10.1364/cleo_fs.2025.ff125_8
+530251	Oseen-Frank-Based Design of an LC-Tuned Metasurface for 2π Phase Modulation in the Telecom Band	10.1364/bicop.2025.ps.7
+530295	Metal-Free Optical-Controllable Lens by Nonlinear Negative Refraction	10.1364/nlo.2015.nf2a.4
+530312	Retraction: Evidence for subwavelength imaging with positive refraction (2011 New J. Phys. 13 033016)	10.1088/1367-2630/18/5/059702
+530391	Theoretical analysis of an axicon with negative refraction for infinite radial imaging.	10.1364/josaa.575039
+530519	Long-distance enhanced fourier transform by hyperbolic gradient-index metalens	10.1109/irmmw-thz.2015.7327447
+531062	Meta-surface extinction theorem: a light-microscopic observation on the interference from meta-atoms.	10.1364/oe.543464
+531249	Reconfigurable terahertz polarization-selective wavefront steering with MoTe2/metal hybrid metasurface.	10.1364/ol.568743
+531334	Modulable device of microwave and terahertz ranges based on hierarchically assembled multiscale structural metasurface	10.1364/prj.550483
+531377	Efficient All-dielectric Terahertz Metasurface with Arbitrary Polarization Selection and Wavefront Shaping Simultaneousl	10.1109/irmmw-thz61557.2025.11319932
+531638	Enhanced dual-mode THz homodyne imaging system with C-shaped metalenses	10.1117/12.3038344
+531718	Unlock a novel dimension of terahertz metalens engineering	10.1364/oe.589612
+531837	Inch-scale Monolithic All-silicon Terahertz Metalens	10.1007/s10762-026-01146-z
+531889	Independently Bandwidth Control of Spin-decoupled Metasurface Enabled by Non-Hermitian Topological Phase	10.1364/prj.566579
+534381	Title Designing Plasmonic Gratings with Transformation Optics
+534860	Using transformation optics to measure optical orbital angular momentum	10.1364/fio.2010.fmb2
+534958	Imaging Properties of Two-Dimensional Microlenses
+536695	Total broadband control of far-field diffraction patterns with metagratings
+537011	Response to “Comment on ‘ Electromagnetic metagratings for diffraction fields manipulation’” [J. Appl. Phys. 138, 120701	10.1063/5.0322433
+537038	Efficient beam splitting using zero-load-impedance metagratings: publisher's note.	10.1364/ol.498293
+537098	Realization of Spatio-spectral Selectivity via Manipulating Radiation Asymmetry in Bilayer Metagratings	10.1364/cleo_fs.2025.ff132_2
+537243	Three-dimensional Hyperuniform Disordered Luneburg Lens with Plasmonic Nanoparticles	10.23919/aces48530.2019.9060572
+537289	Terahertz tight focusing based on low-index metagratings with free phase modulation	10.1109/irmmw-thz50926.2021.9567478
+537839	Electromagnetic Duality Metagratings for Transparency with Minimized Specular Reflection	10.1021/acsphotonics.5c01601
+542783	Numerical research on the focusing characteristics of steady state sound field in finite space by combining finite eleme	10.1177/14613484241233390
+543130	A disordered metamaterial lens
+543676	A model for the influence of granularity in a negative refractive index metamaterial lens
+544207	Optical polarization beam splitting through anisotropic metamaterial slab realized by layered metal-dielectric system	10.1109/aoe.2007.4410740
+544273	3D sub-diffraction imaging by a planar metamaterial lens	10.1109/eumc.2005.1610024
+546868	Electromagnetic wave scattering from a two-dimensional periodic array of dielectric cylinders with applications to photo
+552553	Novel frequency selective surfaces and photonic cavities comprised of reconfigurable plasma elements
+562510	Electro-optical Switching by Liquid-crystal Controlled Metasurfaces References and Links
+562777	Selective Laser Control of S-bend Shape Memory Alloy Micro Actuator with Metasurface
+563128	Projection system for projecting color video images and the associated transformation optics
+563167	An arrangement for projecting an image onto a projection surface and associated transformation optics
+564201	Numerical Study of Negative-Index Superlens for Near-Field Sub-wavelength Imaging
+564794	Can Maxwell's Fish Eye Lens Really Give Perfect Imaging? Part III. A Careful Reconsideration of the "Evidence for Subwav	10.2528/pier15050101
+564855	Acoustic planar magnifying hyperlens	10.1109/ursiap-rasc.2016.7601252
+564872	Design of PSOAM Vortex Antenna Based on Spoof Surface Plasmon Polaritons	10.1109/aces-china56081.2022.10064937
+564937	Retraction: Subwavelength imaging with materials of in-principle arbitrarily low index contrast (2012 New J. Phys. 14 02	10.1088/1367-2630/18/5/059701
+565058	A microwave engineering perspective of the superlens	10.1007/s00339-012-7389-1
+565143	Research on a Super-Resolution Imaging Method Based on a Left-Handed Material Cylindrical Superlens	10.1109/iccem60619.2024.10558992
+565192	Focusing microwaves into subwavelength dimensions with a half-cylindrical hyperlens based on split ring resonators	10.3788/col201412.081602
+565382	Hyperbolic absolute instruments	10.15302/frontphys.2026.022200
+565405	Generating a multi-mode vortex beam based on spoof surface plasmon polaritons.	10.1364/ol.465695
+565433	A spatial filter bank model of the Veselago-Pendry superlens	10.1007/s00339-015-9152-x
+565544	On subwavelength imaging with Maxwell's fish eye lens
+565683	The theoretical and experimental analysis of an elastic hyperlens for far-field subwavelength imaging in a plate	10.1121/1.4708446
+566542	Device Applications of Metafilms and Metasurfaces
+566561	Design of metagratings for manipulating wavefronts
+566667	Metrology of singular metasurfaces
+566805	Metamaterials and optical resolution: the end of Rayleigh limit?
+566931	Analysis and Design of Periodic Metasurfaces for Anomalous Scattering
+566932	Early Attempts on Multifunctional Metasurfaces: The “Merging” Concept	10.1007/978-3-031-02390-3_2
+567017	Optimization and characterization of metasurfaces
+567038	Constructing scattering patterns with metagratings: from theory to design
+567070	Metamaterial devices for free-space optical systems
+567151	Three dimensional extension of displacement vector in moiré type metasurfaces
+567153	Review for "Inverse-designed metasurfaces with facile fabrication parameters"	10.1088/2040-8986/ad33a7/v2/review2
+567244	Metagratings for efficient control of diffraction patterns
+567371	Achromatic metasurfaces: fundamental limits and some solutions
+567404	All-dielectric Cylindrical Homogenized Metasurface for Enhanced Directional Scattering	10.46620/ursiemts25/fdto2201
+567460	Tailoring the Initial Phase of Elastic Metasurfaces for Broadband Subwavelength Focusing	10.2139/ssrn.4620614
+567570	Non-interleaved metasurface for manipulating full circular polarizations in microwave region
+567571	Independent manipulation of orthogonal circular polarizations based on microwave metasurface
+567628	Design of a half-wave plate based on metamaterials in the optical range
+567783	Cyclic group symmetric metasurface for optical spin-dependent beam separation
+567786	REFLECTIONLESS ANOMALOUS REFRACTION OFTHZ BEAMS WITH A MULTI-LAYER METAL-POLYMER HUYGENS'METASURFACE	10.59043/9785604953914_90_2
+567895	Incident angle dependence of anomalous refraction in moiré type metasurfaces with anisotropic deformation
+568022	Abnormal refractions with independent-polarizations enabled by transmissive-type metasurface in microwave region
+568447	Supplementary document for Reflective Terahertz Metalens with Hybrid Phase Design for High-Efficiency Off-Axis Focusing 	10.6084/m9.figshare.30090046.v3
+568493	Dynamic recognition and mirage using neuro-metamaterials: Datasets	10.6084/m9.figshare.19602145
+568538	Mode Coupling Assisted Design of Cross Polarization Converter with High Transmittance and Near Unity Conversion Efficien	10.2139/ssrn.5005233
+568582	Few-Layer Terahertz Metasurfaces for Antireflection, Polarization Conversion & Flat Lens
+568676	Video S2: behavior of the diffracted orders for the quarter waveplate rotation when the metasurface is excited at normal	10.5281/zenodo.5770364
+568695	Video S3: behavior of the diffracted orders for the quarter waveplate rotation when the metasurface is excited at normal	10.5281/zenodo.5770373
+568796	Zoology of Metamaterials III: Metasurfaces	10.1007/978-3-031-82942-0_6
+569103	Novel metasurfaces for manipulating classical waves and observing topological effects	10.14711/thesis-991012656367603412
+569269	Unilateral Asymmetric Radiation in Bilayer Metasurfaces (Adv. Funct. Mater. 28/2025)	10.1002/adfm.70263
+569321	Asymmetric Transmission and Diffraction Engineering in Ultrathin media via Coupled Metasurfaces (Advanced Optical Materi	10.1002/adom.70073
+569455	Mapping Local Cascaded Metasurface Pairs to Single Non-Local Metasurfaces	10.36227/techrxiv.173047882.25453568/v1
+569854	Diffractive Interface Theory: Nonlocal polarizability approach to the optics of metasurfaces	10.48550/arxiv.1408.3155
+569921	Cylindrical Superlens
+569953	Fabrication of terahertz metalenses using femtosecond laser processing	10.1117/12.3029390
+570070	Virtual Superlens	10.6084/m9.figshare.23633757
+570075	On subwavelength imaging of Maxwell's fish eye lens	10.48550/arxiv.1005.4119
+570209	Dielectric Optical-Controlled Magnifying Lens by Nonlinear Negative Refraction	10.48550/arxiv.1411.6325
+570346	High efficient metasurface quarter-wave plate with wavefront engineering	10.48550/arxiv.2011.05116
+570349	Design of Chiral Metasurfaces for Emission Efficiency Using Particle Swarm Optimization	10.26434/chemrxiv-2025-p5pkb
+570613	Multiresonant metasurfaces for arbitrarily-broadband pulse chirping and dispersion compensation	10.48550/arxiv.2303.17214
+570693	Do bilayer metasurfaces behave as a stack of decoupled single-layer metasurfaces?	10.48550/arxiv.2309.14960
+571101	Novel meta-surfaces for wave manipulation
+571116	Chapter 8: Stiff Problems: High Contrast Objects	10.1201/9781315365008-12
+571478	Synthèse indépendante des coefficients de réflexions de la matrice de diffusion d'une méta-surface
+571568	Eschallot: A topology nucleation algorithm for designing stratified, spherically symmetric systems that exhibit complex 	10.1016/j.cpc.2025.109966
+571601	Corrections to “A Millimeter-Wave Frequency-Reconfigurable Fabry-Pérot Cavity Antenna” [Aug 22 1537-1541]	10.1109/lawp.2023.3287756
+571857	Enhanced sub-wavelength focusing by tilted and modified graded index medium	10.1109/ipcon.2014.6995298
+572194	Adiabatic Gradient Index Plasmonics
+572197	Sub-diffraction-limited imaging in the far-field
+572220	Highly Efficient Wave Manipulation with All-Dielectric Huygens’ Surfaces
+572246	Infinite Maxwell fisheye as a complement for an imaging device	10.48550/arxiv.1505.01534
+572374	Three-Dimensional Meta-Atoms for Mid-Wave Infrared Flat Optics	10.1364/flatoptics.2021.ftu4a.6
+572389	Surface wave Maxwell fish eye lens
+572473	Wave-front manipulation in a substrate covered inhomogeneous holey waveguide	10.1109/apcap.2018.8538033
+572479	Towards a practical super phase array	10.1109/metamaterials.2015.7342510
+572809	Gradient magnifier lens with homogeneous isotropic dielectrics for subwavelength super-imaging	10.1109/meta.2012.6464922
+572812	Hyperbolic deflecting lens	10.1364/oe.563989
+573174	Highly efficient blazed gratings based on gradient-comb-like units	10.1063/1.4929651
+573328	On the concept of a generalized law of refraction: A phenomenological model The Article and the Supporting Informations	10.48550/arxiv.2006.06203
+573592	PyLlama: a stable and versatile Python toolkit for the electromagnetic modeling of multilayered anisotropic media	10.48550/arxiv.2012.05945
+573639	Depolarizers for space applications consisting of spatially distributed meander structures with random orientation
+574029	Constructing broadband multifunctional wave plates with stereo-metastructures
+574222	Light beams in designed directions from electrically driven elliptical slit antennas
+574847	Terahertz angular momentum multiplexing on a microchip	10.1109/cleoe-eqec.2017.8087166
+575937	Transmission, magnification and demagnification of microwave near-field distributions by tapered arrays of wires
+576407	The polarization states of light in metastructures	10.1109/piers.2016.7734713
+577278	Wideband reflectors and polarizers implemented with nanopatterened leaky-mode resonant layers
+585073	Dispositif à metasurface
+585081	Metasurface phase and amplitude control
+585530	The Fourier Modal Method with Adaptive Spatial Resolution under conical mounting
+586584	Analytical Fresnel laws at generic curved interfaces
+587479	Designing a low-loss high reflectivity mirror for gravitational waves detectors by combining a dielectric metasurface an
+588711	Functional metasurfaces controlled by Liquid crystals	10.70675/a0c8a07dz0731z4830z8594z387fae6997a6
+589005	The Fourier Modal Method, equipped with Adaptive Spatial Resolution, simplified for shallow gratings
+589352	Dispositif à métasurface
+589499	Métasurface non-réciproque associant une surface périodique à un substrat diélectrique ferrite
+589510	Analyse et modélisation de piliers diélectriques sous-longueur d’onde pour métasurfaces large bande
+589526	Surface à haute impédance à composite solide-liquide pour une métasurface fonctionnant en angle rasant
+589660	Réduction de la diffraction d'un cylindre métallique par une métasurface éparse
+592573	Ingénierie du désordre pour les métasurfaces absorbantes dans l'infrarouge	10.70675/ca240342zb63bz4506za5b7z13255b8c6cc7
+592620	Ondes internes en océanographie et cristaux photoniques : une approche mathématique
+604322	Negative Refraction Makes a Perfect Lens
+604717	Bimodal Vortex Smith-Purcell Radiation	10.1109/ucmmt56896.2022.9994809
+605209	Generating Orbital Angular Momentum Terahertz Radiation Based on Spoof Surface Plasmon	10.1109/icops37625.2020.9717918
+608469	A bowl-shaped left handed material lens
+608507	"Perfect lens" Imaging by Negative Index Media
+608748	Impact of Non-Zero Effective Surface Sources on Negative Index Perfect Lenses	10.5963/jbap0403003
+609009	The Perfect Lenses of Gauss and Maxwell	10.1002/3527608176.ch14
+609029	All-fiber Broadband Circular Polarizer Using Double-helix Chiral Intermediate-period Gratings for Sensing Applications
+609172	A perfect lens design hiding in plain sight for 167 years	10.1117/12.2603634
+609476	Left-handed and right-handed rotation double function circular polarizer	10.1007/bf03033840
+609537	Teaching the behavior of lenses for finite ray heights and angles	10.1364/oam.1990.mv6
+611687	Subwavelength focusing in the far-field using a phase conjugating surface	10.1109/aps.2008.4619219
+611732	Time-Reversal Electromagnetics based Holographic Subwavelength-Focusing (Invited)	10.1109/apcap59480.2023.10470114
+611743	Apparent Shape Manipulation by Light-Field Projection onto a Retroreflective Surface	10.1109/vrw55335.2022.00291
+611928	Exploring conditions required for the subwavelength focusing of sound in the near field of an array of resonators using 	10.1121/10.0011104
+612702	Stand-off explosive detection utilizing low power stimulated emission nuclear quadrupole resonance detection and subwave	10.1117/12.2176444
+613838	Controlled synthesis of THz beams spanning the higher-order Poincar\'e sphere

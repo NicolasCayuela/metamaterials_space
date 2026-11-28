@@ -1,0 +1,1090 @@
+170	k-Wave: MATLAB toolbox for the simulation and reconstruction of photoacoustic wave fields.	10.1117/1.3360308
+2432	Time-domain reconstruction for thermoacoustic tomography in a spherical geometry	10.1109/tmi.2002.801176
+3031	Reconstructions in limited-view thermoacoustic tomography	10.1118/1.1644531
+3781	Reconstruction and time reversal in thermoacoustic tomography in acoustically homogeneous and inhomogeneous media	10.1088/0266-5611/24/5/055006
+3929	Self focusing in inhomogeneous media with time reversal acoustic mirrors	10.1109/ultsym.1989.67072
+5150	Orbital Angular Momentum Waves: Generation, Detection, and Emerging Applications	10.1109/comst.2019.2952453
+6655	k -space propagation models for acoustically heterogeneous media: Application to biomedical photoacoustics	10.1121/1.2717409
+7002	Time-reversed Lamb waves	10.1109/58.710586
+8166	Effects of acoustic waves on stick-slip in granular media and implications for earthquakes	10.1038/nature06440
+9441	Integrated leakage detection and localization model for gas pipelines based on the acoustic wave method	10.1016/j.jlp.2013.11.006
+10904	Communicating Using Spatial Mode Multiplexing: Potentials, Challenges, and Perspectives	10.1109/comst.2019.2915981
+11507	Acoustic Waves in Boreholes	10.1201/9781003418290
+12296	Waveform Inversion with Source Encoding for Breast Sound Speed Reconstruction in Ultrasound Computed Tomography	10.1109/tuffc.2014.006788
+12470	Impact detection in anisotropic materials using a time reversal approach	10.1177/1475921710395815
+13797	From Cosmology to Cold Atoms: Observation of Sakharov Oscillations in Quenched Atomic Superfluids	10.1126/science.1237557
+15482	Frequency Domain Ultrasound Waveform Tomography: Breast Imaging Using a Ring Transducer	10.1088/0031-9155/60/14/5381
+15589	Characteristics of Two-Dimensional Quantum Turbulence in a Compressible Superfluid	10.1103/physrevlett.111.235301
+16220	Automated fatigue damage detection and classification technique for composite structures using Lamb waves and deep autoe	10.1016/j.ymssp.2021.108148
+18420	Machine learning supported acoustic emission technique for leakage detection in pipelines	10.1016/j.ijpvp.2020.104243
+19354	Estimating slowness dispersion from arrays of sonic logging waveforms	10.1190/1.1442322
+19372	Spatially varying optical and acoustic property reconstruction using finite-element-based photoacoustic tomography	10.1364/josaa.23.000878
+19583	Acoustical properties of drill strings	10.1121/1.397488
+19839	Sound-speed and attenuation imaging of breast tissue using waveform tomography of transmission ultrasound data	10.1117/12.708789
+20310	Impedance-Acoustic Tomography	10.1137/080715123
+21534	Geophysics Under Stress: Geomechanical Applications of Seismic and Borehole Acoustic Waves	10.1190/1.9781560802129
+22148	A new leak location method based on leakage acoustic waves for oil and gas pipelines	10.1016/j.jlp.2015.05.006
+22216	Fracture characterization by means of attenuation and generation of tube waves in fractured crystalline rock at Mirror L	10.1029/jb092ib08p07989
+23508	A probabilistic framework for acoustic emission source localization in plate-like structures	10.1088/0964-1726/21/3/035009
+27385	Multipole borehole acoustic waveforms; synthetic logs with beds and borehole washouts	10.1190/1.1442988
+27388	Acoustic wave velocity and permeability evolution during pressure cycles on a thermally cracked granite	10.1016/s1365-1609(00)00034-4
+29574	Experimental studies of seismoelectric conversions in fluid-saturated porous media	10.1029/2000jb900341
+29726	CFT dual of the AdS Dirichlet problem: Fluid/Gravity on cut-off surfaces	10.1007/jhep12(2011)090
+30093	THERMOACOUSTIC TOMOGRAPHY AND THE CIRCULAR RADON TRANSFORM: EXACT INVERSION FORMULA	10.1142/s0218202507002054
+30580	Large and Small Strain Properties of Sands Subjected to Local Void Increase	10.1061/(asce)1090-0241(2002)128:12(1018)
+31080	Image reconstruction in optoacoustic tomography for dispersive acoustic media	10.1364/ol.31.000781
+31432	Distributed fiber sensor and machine learning data analytics for pipeline protection against extrinsic intrusions and in	10.1364/oe.397509
+31808	A new nonlinear elastic time reversal acoustic method for the identification and localisation of stress corrosion cracki	10.1016/j.ijsolstr.2006.10.010
+31810	Photoacoustic tomography in absorbing acoustic media using time reversal	10.1088/0266-5611/26/11/115003
+32694	A focusing MUSIC algorithm for baseline-free Lamb wave damage localization	10.1016/j.ymssp.2021.108242
+34587	High resolution 3D ultrasonic breast imaging by time-domain full waveform inversion	10.1088/1361-6420/ac3b64
+34773	Partial Discharge Localization Inside Transformer Windings via Fiber-Optic Acoustic Sensor Array	10.1109/tpwrd.2018.2880230
+34774	AEnet: Automatic Picking of P-Wave First Arrivals Using Deep Learning	10.1109/tgrs.2020.3010541
+36424	Imaging of human tooth using ultrasound based chirp-coded nonlinear time reversal acoustics.	10.1016/j.ultras.2011.01.008
+36747	Time reversal in acoustics	10.1080/00107519608230338
+37424	P - and S -wave attenuation logs from monopole sonic data	10.1190/1.1444774
+37967	2D and 3D reconstructions in acousto-electric tomography	10.1088/0266-5611/27/5/055013
+38652	Partial Discharge Monitoring in Power Transformers Using Low-Cost Piezoelectric Sensors	10.3390/s16081266
+38816	Parameters controlling sonic velocities in a mixed carbonate-siliciclastics Permian shelf-margin (upper San Andres forma	10.1190/1.1444161
+38850	Theoretical simulation of electroacoustic borehole logging in a fluid-saturated porous formation	10.1121/1.2735809
+39377	Leakage detection in a buried gas pipeline based on distributed optical fiber time-domain acoustic wave signal	10.1016/j.engfailanal.2022.106594
+39730	Monitoring of Distributed Pipeline Systems by Wireless Sensor Networks
+40917	Magnetoacoustic Tomography with Magnetic Induction: Bioimepedance reconstruction through vector source imaging	10.1109/tmi.2013.2239656
+41870	Limits on Data Communication Along the Drillstring Using Acoustic Waves	10.2118/95490-ms
+44047	New leak-localization approaches for gas pipelines using acoustic waves	10.1016/j.measurement.2018.10.052
+44502	Prediction of Concrete Strength with P-, S-, R-Wave Velocities by Support Vector Machine (SVM) and Artificial Neural Net	10.3390/app9194053
+44914	In solid physics equations, accurate and novel soliton wave structures for heating a single crystal of sodium fluoride	10.1142/s0217979223500686
+47967	A dynamic model for fluid flow in open borehole fractures	10.1029/jb094ib06p07567
+48784	Experimental study on the location of an acoustic emission source considering refraction in different media	10.1038/s41598-017-07371-w
+49011	Wave propagation in rocks with elastic-plastic deformations	10.1190/1.1444967
+49674	Effect of Dry-Wet Cycling on the Mechanical Properties of Rocks: A Laboratory-Scale Experimental Study	10.3390/pr6100199
+50556	Breaking of time reversal invariance in nonlinear acoustics.	10.1103/physreve.64.016602
+52458	Nonlinear elastic imaging using reciprocal time reversal and third order symmetry analysis	10.1121/1.4707522
+52811	Nonlinear acoustic time reversal imaging using the scaling subtraction method	10.1088/0022-3727/41/21/215404
+54649	Relating pore fabric geometry to acoustic and permeability anisotropy in Crab Orchard Sandstone: A laboratory study usin	10.1029/2003gl017929
+55653	A convolutional neural network for pipe crack and leak detection in smart water network	10.1177/14759217221080198
+57201	Shear-Velocity Measurement In The Logging-While- Drilling Environment: Modeling And Field Evaluations
+58082	Machine Learning for Deepwater Drilling: Gas-Kick-Alarm Classification Using Pilot-Scale Rig Data with Combined Surface-	10.2118/205365-pa
+58729	Monitoring the width of hydraulic fractures with acoustic waves	10.1190/1.1444306
+59261	Acoustic emission localization in complex dissipative anisotropic structures using a one-channel reciprocal time reversa	10.1121/1.3598458
+59707	An Integrated Sensor With AE and UHF Methods for Partial Discharges Detection in Transformers Based on Oil Valve	10.1109/lsens.2019.2944261
+61823	PIPELINE DEFECT PREDICTION USING SUPPORT VECTOR MACHINES	10.1080/08839510903210589
+64723	Time recompression of dispersive Lamb waves using a time reversal mirror-application to flaw detection in thin plates	10.1109/ultsym.1996.584061
+65515	Detecting and Correcting Pipeline Leaks Before They Become a Big Problem	10.2118/172779-ms
+65766	Localization of Transient Events Threatening Pipeline Integrity by Fiber-Optic Distributed Acoustic Sensing	10.3390/s19153322
+66421	Single-sensor acoustic emission source localization in plate-like structures: a deep learning approach	10.1117/12.2296613
+66960	Monitoring of cracking and healing in an ultra high performance cementitious material using the time reversal technique	10.1016/j.cemconres.2009.01.004
+67244	Evaluation of Different CH 4 -CO 2 Replacement Processes in Hydrate-Bearing Sediments by Measuring P-Wave Velocity	10.3390/en6126242
+67535	Investigation of enhancing coal permeability with high-temperature treatment	10.1016/j.fuel.2020.120082
+70371	Optimal self-calibration of tomographic reconstruction parameters in whole-body small animal optoacoustic imaging	10.1016/j.pacs.2014.09.002
+72200	Deep Learning for Automatic Segmentation of Hybrid Optoacoustic Ultrasound (OPUS) Images	10.1109/tuffc.2020.3022324
+72227	Water Distribution System Monitoring and Decision Support Using a Wireless Sensor Network	10.1109/snpd.2013.97
+75367	Simulation of the converted electric field during acoustoelectric logging	10.1190/1.1817249
+76646	A Dissipative Time Reversal Technique for Photoacoustic Tomography in a Cavity	10.1137/15m1049683
+76652	Wave-velocity dispersion and rock microstructure	10.1016/j.petrol.2019.106466
+76974	Numerical and experimental study on the generation and propagation of negative wave in high-pressure gas pipeline leakag	10.1016/j.jlp.2020.104129
+76982	Detection of Emerging through-Wall Cracks for Pipe Break Early Warning in Water Distribution Systems Using Permanent Aco	10.1007/s11269-020-02560-1
+78023	Acoustic detection and tracking of a pipeline inspection gauge	10.1016/j.petrol.2020.107549
+78384	Nonlinear coda wave interferometry for the global evaluation of damage levels in complex solids	10.1016/j.ultras.2016.09.015
+79638	Finite-element-based photoacoustic tomography in time domain	10.1088/1464-4258/11/8/085301
+81349	Leak localization approaches for gas pipelines using time and velocity differences of acoustic waves	10.1016/j.engfailanal.2019.04.053
+81982	Real-time focusing using an ultrasonic one channel time-reversal mirror coupled to a solid cavity	10.1121/1.1699396
+82049	Investigation on magnetoacoustic signal generation with magnetic induction and its application to electrical conductivit	10.1088/0031-9155/52/16/025
+83654	Photoacoustic Imaging Taking into Account Attenuation	10.1007/978-3-642-22990-9_4
+83658	Acoustic Wave Field Reconstruction From Compressed Measurements With Application in Photoacoustic Tomography	10.1109/tci.2017.2706029
+84446	Experimental demonstration of multiple pulse nonlinear optoacoustic signal generation and control	10.1364/ao.44.000103
+86900	Solitary acoustic waves in weakly ionized gases	10.1016/0375-9601(89)90722-6
+86920	Soliton-soliton collisions in a generalized Zakharov system	10.1103/physreva.44.3932
+87011	Optimal statistical approach to optoacoustic image reconstruction	10.1364/ao.39.005971
+87332	Deep learning approach for delamination identification using animation of Lamb waves	10.1016/j.engappai.2022.105520
+88060	The Prototype of Microwave-Induced Thermo-Acoustic Tomography Imaging by Time Reversal Mirror	10.1163/156939308786390021
+88070	The Quasi-reversibility Method to Numerically Solve an Inverse Source Problem for Hyperbolic Equations	10.1007/s10915-021-01501-3
+88872	Online PD detection on high voltage underground power cables by acoustic emission	10.1016/j.proeng.2012.04.161
+88914	Modeling wave propagation in cracked porous media with penny-shaped inclusions	10.1190/geo2018-0487.1
+89526	Stoneley and flexural modes in pressurized boreholes	10.1029/95jb02504
+89639	A New Method for Fracture Identification Using Array Sonic Tools	10.2118/14397-pa
+89678	Velocity and attenuation anisotropy in reservoir rocks	10.1190/1.1817621
+91246	Nonlinear simultaneous reconstruction of inhomogeneous compressibility and mass density distributions in unidirectional 	10.1088/0031-9155/58/17/6163
+92328	Study on the distributed optical fiber sensing technology for pipeline leakage protection	10.1117/12.694438
+93551	Compressive Strength of Vuggy Oolitic Limestones as a Function of Their Porosity and Sound Propagation
+94649	Water leak location based on improved dual-tree complex wavelet transform with soft thresholding de-noising	10.1016/j.apacoust.2020.107751
+97624	A fracture evaluation by acoustic logging technology in oil-based mud: A case from tight sandstone reservoirs in Keshen 	10.1016/s1876-3804(17)30048-4
+99604	Anomalous sound propagation and slow kinetics in dynamically compressed amorphous carbon.	10.1103/physreve.81.016607
+100239	Early Detection of Coal Spontaneous Combustion by Complex Acoustic Waves in a Concealed Fire Source	10.1021/acsomega.3c00199
+100751	Photoacoustic tomography in a rectangular reflecting cavity	10.1088/0266-5611/29/12/125010
+100788	Deep machine learning for detection of acoustic wave reflections	10.1177/1475921719881642
+100796	Time-domain spectral-element ultrasound waveform tomography using a stochastic quasi-Newton method	10.1117/12.2293299
+102005	High Frequency MASW for Non-Destructive Testing of Pavements-Accelerometer Approach	10.4133/1.2922937
+103642	Initial exploration on potential fire hazards detection from coal spontaneous combustion applied by acoustic wave.	10.1016/j.scitotenv.2023.165475
+104163	Roller-Integrated Acoustic Wave Detection Technique for Rockfill Materials	10.3390/app7111118
+104197	Variable step normalized LMS adaptive filter for leak localization in water-filled plastic pipes	10.1109/tim.2022.3169526
+104862	Stop-pass behavior of acoustic waves in a 1D fractured system	10.1121/1.428292
+104968	Acoustic Signal Classification by Support Vector Machine for Pipe Crack Early Warning in Smart Water Networks	10.1061/(asce)wr.1943-5452.0001570
+105349	Deployment, Monitoring and Optimisation of a Combined Scale/Corrosion Inhibitor within a Subsea Facility in the North Se	10.2118/80214-ms
+106397	Imaging Ultrasound Propagation Using the Westervelt Equation by the Generalized Kudryashov and Modified Kudryashov Metho	10.3390/app122211813
+106527	Time reversal invariance for a nonlinear scatterer exhibiting contact acoustic nonlinearity	10.1016/j.jsv.2017.12.019
+107089	Ultrasonic non destructive testing based on sparse deconvolution	10.1088/1742-6596/353/1/012018
+107110	Coal-Rock Recognition in Top Coal Caving Using Bimodal Deep Learning and Hilbert-Huang Transform	10.1155/2017/3809525
+107743	Acoustic Wave-Based Method of Locating Tubing Leakage for Offshore Gas Wells	10.3390/en11123454
+107757	Localization Method of Multiple Leaks Based on Time-Frequency Analysis and Improved Differential Evolution	10.1109/jsen.2020.3009091
+108583	Data communication along the drill string using acoustic waves	10.1109/icassp.2004.1326975
+108850	Acoustic evidence of mechanical damage surrounding stressed boreholes	10.1190/1.1444116
+110183	Active acoustic damage detection of structural cavities using internal acoustic excitations	10.1177/1475921719835761
+110319	Computational Study of Time Reversal Mirror Technique for Microwave-Induced Thermo-Acoustic Tomography	10.1163/156939308787522555
+110336	Time reversal damage localization in concrete based on two-dimensional meso-scale modeling	10.1177/1475921720918374
+111481	Seismoelectric Fluid/Porous-Medium Interface Response Model and Measurements	10.1007/s11242-011-9869-8
+114892	Physical modelling of a surface-wave survey over a laterally varying granular medium with property contrasts and velocit	10.1093/gji/ggt521
+115550	Predictive models and feature ranking in reservoir geomechanics: A critical review and research guidelines	10.1016/j.jngse.2020.103493
+115562	A Hybrid Leak Localization Approach Using Acoustic Emission for Industrial Pipelines	10.3390/s22103963
+115577	Numerical and experimental study on leakage detection for buried gas pipelines based on distributed optical fiber acoust	10.1088/1361-6501/ac298e
+116344	Exact Series Reconstruction in Photoacoustic Tomography with Circular Integrating Detectors	10.4310/cms.2009.v7.n3.a8
+116480	Intelligent Distributed Acoustic Sensing for In-well Monitoring	10.2118/172197-ms
+116593	Modulation instability and recurrence phenomena in anharmonic lattices	10.1103/physrevb.54.3257
+117324	Relationship between ultrasonic Rayleigh wave propagation and capillary porosity in cement paste with variable water con	10.1016/j.ndteint.2012.12.003
+117489	Sounds of Failure: Passive Acoustic Measurements of Excited Vibrational Modes	10.1103/physrevlett.120.218003
+118005	Chaotic behaviour of nonlinear waves and solitons of perturbed Korteweg - de Vries equation	10.1016/s0034-4877(01)80007-0
+118380	Time Reverse Modeling of Damage Detection in Underwater Concrete Beams Using Piezoelectric Intelligent Modules	10.3390/s20247318
+119771	Pressure and temperature dependence of acoustic wave speeds in bitumen-saturated carbonates: Implications for seismic mo	10.1190/geo2016-0667.1
+119817	Analysis of Propagation and Distribution Characteristics of Leakage Acoustic Waves in Water Supply Pipelines	10.3390/s21165450
+119824	Acoustic emission behavior of granular soils with various ground conditions in drained triaxial compression tests	10.1016/j.sandf.2020.06.002
+120862	Analytical study of excitation and measurement of fluid-solid interface waves	10.1029/2006gl026068
+121114	Multipole acoustic responses of a prestressed formation: An effective medium approach	10.1190/1.1897031
+121166	On the dynamics of soliton solutions for the nonlinear fractional dynamical system: Application in ultrasound imaging	10.1016/j.rinp.2024.107349
+121563	Near-field effects in Green's function retrieval from cross-correlation of elastic fields: Experimental study with appli	10.1121/1.4795771
+123533	Prediction of acoustic wave velocities by incorporating effects of water saturation and effective pressure	10.1016/j.enggeo.2020.105890
+125300	Acoustic waves in pressurized boreholes : A finite difference formulation	10.1029/96jb02724
+125347	Acoustic Wave Propagation in a Borehole Penetrating an Inclined Layered Formation	10.1002/cjg2.831
+125468	Identification of impact force on a thick plate based on the elastodynamic and higher-order time-frequency analysis	10.1243/09544062jmes674
+125623	Sonic velocity and grain contact properties in reservoir sandstones	10.1144/1354-079303-598
+126150	Large-scale evaluation of concrete repair by three-dimensional elastic-wave-based visualization technique	10.1177/1475921713479640
+126263	Structural Damage Identification in Wind Turbine Blades Using Piezoelectric Active Sensing	10.1007/978-1-4419-9716-6_6
+127617	A high amplitude, time reversal acoustic non-contact excitation (trance).	10.1121/1.4809773
+127630	Gradual time reversal in thermo- and photo-acoustic tomography within a resonant cavity	10.1088/0266-5611/31/3/035008
+129170	Acoustic Based Localization of Partial Discharge inside Oil-Filled Transformers	10.1109/access.2022.3177603
+130153	Simulations of optoacoustic wave propagation in light-absorbing media using a finite-difference time-domain method.	10.1121/1.1893305
+130592	Optimal borehole communication using multicarrier modulation
+131139	Dynamic acoustoelastic testing of weakly pre-loaded unconsolidated water-saturated glass beads	10.1121/1.3502461
+132592	Photoacoustic tomography in scattering biological tissue by using virtual time reversal mirror	10.1063/1.3581068
+132629	Loose bolt detection in a complex assembly using a vibro-acoustic sensor array	10.1016/j.ymssp.2019.05.019
+134280	Signal Propagation Models in Soil Medium for the Study of Wireless Underground Sensor Networks: A Review of Current Tren	10.1155/2021/8836426
+134865	Energy savings in transportation: Setting up an innovative SHM method	10.18280/mmep.050408
+135320	Simulation and Analysis of Acoustic Wave Propagation due to Partial Discharge Activity	10.1109/ceidp.2006.312005
+135355	Virtual electrode current injection using seismic focusing and seismoelectric conversion	10.1111/j.1365-246x.2012.05700.x
+135414	Observation of acoustic coherent backscattering	10.1103/physrevb.56.10930
+135612	Simulations of photoacoustic wave propagation using a finite-difference time-domain method with Berenger’s perfectly mat	10.1121/1.3003087
+135762	Nonlinear and dispersive acoustic wave propagation	10.1190/1.1759470
+135818	Formation nonlinear constants from sonic measurements at two borehole pressures	10.1190/1.1444695
+136360	Sound transmission through a periodic cascade with application to drill pipes	10.1121/1.422749
+136372	Optimal Energy Transfer Pipe Arrangement for Acoustic Drill String Telemetry	10.1109/tgrs.2014.2306686
+137355	A mathematical and numerical framework for magnetoacoustic tomography with magnetic induction	10.1016/j.jde.2015.06.040
+137872	2-D image reconstruction of photoacoustic endoscopic imaging based on time-reversal	10.1016/j.compbiomed.2016.06.028
+137902	A Review of Acoustic Emission Source Localization Techniques in Different Dimensions	10.3390/app14198684
+139681	A Near-Wall Acoustic Wave-Based Localization Method for Broken Wires in a Large Diameter Pccp Using an Fbg Sensor Array	10.2139/ssrn.4185539
+139709	Modelling of Acoustic Wave Propagation Due to Partial Discharge and Its Detection and Localization in an Oil-Filled Dist	10.1515/freq-2019-0050
+139734	Fiber-Optic Sensor Array for Distributed Underwater Ultrasound Sensing	10.1109/jlt.2023.3314515
+139748	Analysis of Acoustic Wave Frequency Spectrum Characters of Rock Mass under Blasting Damage Based on the HHT Method	10.1155/2018/9207476
+139760	Detection of Signal of Fire Source for Coal Spontaneous Combustion Applied with Acoustic Wave	10.1007/s11053-023-10225-0
+140899	Acoustic dipole radiation model for magnetoacoustic tomography with magnetic induction	10.1088/1674-1056/20/8/084302
+141041	Cement bond quality evaluation based on acoustic variable density logging	10.1016/s1876-3804(16)30060-x
+141250	Characterization of Production through a Fracture Cell Using Acoustic Data	10.2118/187357-ms
+141321	Time-Lapse Ultrasonic Measurements of Laboratory Hydraulic-Fracture Growth: Tip Behavior and Width Profile	10.2118/68882-pa
+142179	Factors affecting the imaging of the impact location with inverse filtering and diffuse wave fields	10.1177/1045389x15596622
+143168	The timbre of Hawking gravitons: an effective description of energy transport from holography	10.1007/jhep09(2022)092
+145603	Natural gas pipeline safety monitoring technique based on chaotic characteristics of the detected signals	10.1016/j.psep.2018.07.007
+145625	Localization of CO2 Leakage from a Circular Hole on a Flat-Surface Structure Using a Circular Acoustic Emission Sensor A	10.3390/s16111951
+145728	Acquisition of Logging-While-Drilling (LWD) Multipole Acoustic log Data during the India National Gas Hydrate Program (N	10.1016/j.marpetgeo.2018.10.011
+145734	Assessment of geomaterial compaction using the pressure-wave fundamental frequency	10.1016/j.trgeo.2020.100318
+147242	Multiwave methods via ultrasound	10.1017/9781139424417.007
+147402	Inflow Monitoring in Intelligent Wells using Distributed Acoustic Sensor	10.2118/167447-ms
+147581	Numerical implementation of magneto-acousto-electrical tomography (MAET) using a linear phased array transducer	10.1088/1361-6560/aa9f3b
+147583	Experimental studies of monopole, dipole, and quadrupole acoustic logging while drilling (LWD) with scaled borehole mode	10.1190/1.2919827
+147850	An improved technique for locating the point of impact from the acoustic emission data	10.1117/12.730228
+151110	Advances in leak detection and location based on acoustic wave for gas pipelines	10.1360/n972015-01452
+152088	Iterative methods for photoacoustic tomography in attenuating acoustic media	10.1088/1361-6420/aa8cba
+152107	Simulation of the borehole quasistatic electric field excited by the acoustic wave during logging while drilling due to 	10.1190/geo2014-0506.1
+152160	The experimental study of mouse liver in magneto-acousto-electrical tomography by scan mode	10.1088/1361-6560/abb4bb
+153488	Wavelet analysis of partial discharges acoustic waves obtained using an optical fibre interferometric sensor for transfo	10.1109/isie.2003.1267972
+153675	Wavelet analysis of partial discharges acoustic waves obtained using an optical fibre interferometric sensor for transfo	10.1109/isie.2003.1267972
+156365	Enhanced resolution and sensitivity acoustic-resolution photoacoustic microscopy with semi/unsupervised GANs	10.1038/s41598-023-40583-x
+156585	Antenna properties of probes used in ion-acoustic wave experiments	10.1029/rs012i006p00935
+156620	RECONSTRUCTION OF MICROWAVE ABSORPTION PROPERTIES IN HETEROGENEOUS TISSUE FOR MICROWAVE-INDUCED THERMO-ACOUSTIC TOMOGRAP	10.2528/pier12062704
+158807	Modeling Breast Ultrasound on the Applicability of Commonly Made Approximations	10.24425/123914
+158850	Feasibility study of acoustic imaging for human thorax using an acoustic contrast source inversion algorithm.	10.1121/1.5078590
+158913	An analysis of detectable leakage rate for oil pipelines based on acoustic wave method	10.1088/1361-6501/ac8d24
+160514	Formulation of the acoustically-induced electromagnetic field in a porous formation in terms of Hertz vectors and simula	10.7498/aps.55.267
+160781	Investigation on leakage detection and localization in gas-liquid stratified flow pipelines based on acoustic method	10.1016/j.jpse.2022.100089
+161529	Acoustic emission monitoring of wind turbine blades	10.1117/12.2084527
+162596	Reflection signals and wellbore scattering waves in acoustic logging while drilling	10.1093/jge/gxaa014
+166110	A global stability estimate for the photo-acoustic inverse problem in layered media	10.1017/s0956792518000268
+166143	Operator Learning Approach for the Limited View Problem in Photoacoustic Tomography	10.1515/cmam-2018-0008
+166160	Application of EMD Technology in Leakage Acoustic Characteristic Extraction of Gas-Liquid, Two-Phase Flow Pipelines	10.1155/2018/1529849
+167974	Applying a through-casing acoustic imaging technique to identify gas migration paths in a salt body	10.3997/1365-2397.29.7.51916
+168011	Overthreshold Nonlinearity of Parametric Sound Wave Phase Conjugation in Solids	10.1143/jjap.32.2247
+168209	Petrological, petrophysical and petrothermal study of a folded sedimentary succession: the Oliana anticline (Southern Py	10.1016/j.gloplacha.2023.104057
+168212	Simulation Of An Acoustically Induced Electromagnetic Field In A Borehole Embedded In A Porous Formation
+169005	Continuous wavelet transform analysis and modal location analysis acoustic emission source location for nuclear piping c	10.1063/1.4866105
+169490	One channel defect imaging in a reverberating medium	10.1063/1.4904837
+169766	Defect localization in fibre-reinforced composites by computing external volume forces from surface sensor measurements	10.1088/0266-5611/31/2/025006
+170689	Measurement of the speed of sound by observation of the Mach cones in a complex plasma under microgravity conditions	10.1063/1.4907221
+170810	Determination of the sound speed and an initial source in photoacoustic tomography	10.1090/tran/9467
+171189	Ultrasound transmission and reflection tomography for nondestructive testing using experimental data.	10.1016/j.ultras.2022.106765
+171572	Impact Localization in Composites Using Time Reversal, Embedded PZT Transducers, and Topological Algorithms	10.3389/fbuil.2020.00027
+172740	Estimating porosity and hydraulic conductivity for hydrogeology on the basis of reservoir and elastic petrophysical para	10.1016/j.jappgeo.2019.05.012
+174198	Detection of electric arcs in large batteries	10.3390/wevj6030762
+174203	Theoretical and experimental investigations of acoustic waves in embedded fluid-solid multi-string structures	10.1063/1.4977937
+174211	New Partial Discharge location method in power transformer based on acoustic wave propagation characteristics using nume	10.1109/cmd.2012.6416284
+174277	Experiments on acoustic measurement of fractured rocks and application of acoustic logging data to evaluation of fractur	10.1007/s12182-017-0173-2
+174281	Phase plane analysis and integrability via Bäcklund transformation of nucleus-acoustic waves in white dwarf	10.1016/j.cjph.2021.06.021
+174290	Numerical simulation for solitary wave of Klein-Gordon-Zakharov equation based on the lattice Boltzmann model	10.1016/j.camwa.2019.06.029
+174311	Relationship between AE Waveform Frequency and the Charges Caused by Partial Discharge in Mineral Oil	10.1109/tdei.2021.009675
+174379	Gas pipeline event classification based on one-dimensional convolutional neural network	10.1177/14759217211010270
+176005	Study on the Distributed Optical Fiber Sensing Technology for Pipeline Leakage Detection
+176047	Time reversal and phase conjugation with acoustic waves: industrial and medical applications	10.1109/cleo.2005.202462
+176055	Real-time Completion Monitoring with Acoustic Waves	10.3997/2214-4609.20147834
+176126	Convergent Born series improves the accuracy of numerical solution of time-independent photoacoustic wave equation	10.1080/09500340.2020.1777334
+176248	Fundamental study on partial discharge induced acoustic wave propagation in simulated transformer composite insulation s	10.1109/icpadm.2009.5252386
+176257	Analysis of Partial Discharge Acoustic Wave Propagation in a Model Transformer	10.1143/jjap.42.3686
+176262	Differentiation of leakage and corrosion signals in acoustic emission testing of aboveground storage tank floors with ar	10.1134/s1061830908060107
+176332	Fracture Characteristics and Change of Permeability Under the Influence of Natural Fractures: Experimental Study of Wufe	10.2118/181842-pa
+176430	Application of a New Data-Driven Processing Method to LWD and Wireline Dispersive Compressional and Shear Waveform Data	10.2118/103328-ms
+176604	Evaluation and mechanical influence of clay shale hydration using acoustic time-frequency domain characteristics	10.1093/jge/gxz019
+176712	Diverse solitary wave solutions of fractional order Hirota-Satsuma coupled KdV system using two expansion methods	10.1016/j.aej.2022.12.021
+176718	Rock physics model for velocity-pressure relations and its application to shale pore pressure estimation	10.1016/s1876-3804(23)60396-9
+177514	Probabilistic impact localization in composites using wavelet scattering transform and multi-output Gaussian process reg	10.1016/j.measurement.2024.115078
+177615	Estimation of layered materials dielectric parameters using pulsed terahertz technique	10.3233/jae-131719
+178911	Three-Dimensional Ultrasonic Reverse-Time Migration Imaging of Submarine Pipeline Nondestructive Testing in Cylindrical 	10.3390/jmse11071459
+178917	Fracture imaging from sonic reflections and mode conversion	10.1190/1.1820802
+179864	Thermoacoustic Energy Effects in Electrical Arcs	10.1111/j.1749-6632.1999.tb07939.x
+179949	Reversible Compaction in Sheared Granular Flows and Its Significance for Nonlocal Rheology	10.1029/2020gl087137
+180001	Experimental evaluation of rock disintegration detection in drilling by a new acoustic sensor method	10.1016/j.petrol.2020.107853
+180213	In situ calibration of acoustic emission transducers by time reversal method	10.1016/j.sna.2016.01.033
+181756	A borehole multifrequency acoustic wave system for karst detection near piles	10.1016/j.jappgeo.2020.104051
+183148	Acousto-optic effect in random media.	10.1103/physreve.95.033002
+183172	Modeling acoustic wave field propagation in 3D breast models	10.1109/ultsym.2011.0424
+183365	Investigation on the influence coupling drilling fluid and formation boundary on acoustic wave propagation in drill stri	10.1007/s40948-020-00160-2
+183393	Investigation on the Influence of Water-Shale Interaction on Stress Sensitivity of Organic-Rich Shale	10.1155/2019/2598727
+183449	Preventing Catastrophic Failures: A Review of Applying Acoustic Emission Testing in Multi-Bolted Flanges	10.3390/met15040438
+185071	Acoustic Waveform Logs and the In-Situ Measurement of Permeability-A Review	10.1520/stp17251s
+185143	Mechanical and acoustic properties of weakly cemented granular rocks
+185169	Acoustic wave propagation in a fluid-filled borehole surrounded by a formation with stress-relief-induced anisotropy	10.1190/1.1443509
+185192	The effect of soil properties on acoustic wave propagation in buried iron water pipes	10.1063/1.1472947
+185367	The Converted Electromagnetic Wave Characteristics Of Seismoelectric Conversion Effect In Borehole	10.1002/cjg2.680
+185472	Dynamic Water Injection Profiling in Intelligent Wells Using Distributed Acoustic Sensor with Multimode Optical Fibers	10.2118/174865-ms
+185703	Directional Propagation Cancellation for Acoustic Communication Along the Drill String	10.1109/icassp.2006.1661020
+185917	Acoustic attenuation imaging of tissue bulk properties with a priori information	10.1121/1.4962983
+186973	A view on the functioning mechanism of EBW detonators -part 1: electrical characterisation	10.1088/1742-6596/500/19/192008
+187540	A Method for Estimating the Location of the Drill-Bit During Horizontal Directional Drilling Using a Giant-Magnetostrict	10.1143/jjap.50.07hc15
+188035	Broadband signal reconstruction for SHM: An experimental and numerical time reversal methodology	10.1177/1045389x20972474
+191042	Factors influencing acoustic properties of carbonate rocks: Examples from middle Jurassic carbonates, Central Saudi Arab	10.1016/j.jafrearsci.2018.10.005
+191113	Multi-modal identification of leakage-induced acoustic vibration in gas-filled pipelines by selection of coherent freque	10.1016/j.ijpvp.2020.104193
+192730	Acoustic superradiance from an optical-superradiance-induced vortex in a Bose-Einstein condensate	10.1103/physreva.89.043619
+192784	Multipoint leak localization for pipelines via acoustic wave amplitude ratio	10.1016/j.psep.2024.03.094
+192794	Experimental Study on Leak Detection and Location for Gas Pipelines Based on Acoustic Waves Using Improved Hilbert-Huang	10.1061/(asce)ps.1949-1204.0000529
+192931	Dynamic fluid transport property of hydraulic fractures and its evaluation using acoustic logging	10.1016/s1876-3804(22)60018-1
+192939	Diversity of solitonic wave structures to the M-truncated dynamical system in ultrasound imaging	10.1002/mma.10260
+192949	Superimposed imaging of acoustic wave reflections for the detection of underground nonmetallic pipelines	10.1016/j.ymssp.2024.111127
+194857	Multipoint detection of an acoustic wave in water with a WDM fiber-Bragg-grating sensor	10.1117/12.347815
+195328	HOPs: a new tomographic reconstruction algorithm for non destructive acoustic testing of concrete structures	10.1201/b
+195445	A new technique for modal acoustic emission pipeline leak location with one sensor	10.1784/insi.46.7.392.55585
+195567	Propagation Measurements for Acoustic Downhole Telemetry Systems	10.2118/166131-ms
+195702	Transducer selection and application in magnetoacoustic tomography with magnetic induction	10.1063/1.4942860
+195818	Computational Methods in Applied Mathematics / Operator learning approach for the limited view problem in photoacoustic 	10.1515/cmam-2018-0008
+195849	Effects of collar eccentricity on azimuthal response characteristics for acoustic reflection measurement while drilling	10.1190/geo2022-0756.1
+195931	Qualitative indicator functions for imaging crack networks using\n acoustic waves	10.48550/arxiv.2006.10342
+196361	In-situ measurement of liquid phase moisture in cement mortar	10.1016/j.ndteint.2011.09.011
+196525	The Bragg resonance picture of one-dimensional fluctuation reflectometry beyond the Born approximationa)	10.1063/1.1146009
+197570	A Hybrid Bender Element-Ultrasonic System for Measurement of Wave Velocity in Soils	10.1520/gtj20120158
+199525	Study on acoustic source characteristics of gas pipeline leakage	10.1177/0957456519834536
+199861	Photoacoustic imaging in attenuating acoustic media based on strongly causal models	10.1002/mma.2756
+201412	Petrophysical models to describe the pressure dependence of acoustic wave propagation characteristics	10.1007/s40328-014-0074-4
+201476	Effect of Dry-Wet Cycling on the Degradation Characteristics and Mechanisms of Red Sandstone	10.1155/2023/9950331
+201584	Simulation of Partial Discharge Acoustic Wave Propagation Using COMSOL Multiphysics and Its Localization in a Model Tran	10.1109/npsc49263.2020.9331915
+201586	Qualitative Indicator Functions for Imaging Crack Networks Using Acoustic Waves	10.1137/20m134650x
+203352	Analysis of the Linearized Problem of Quantitative Photoacoustic Tomography	10.1137/16m1109291
+203573	Electroacoustic Transition of Partial Discharge in Insulating Oil: From the Correlation of Acoustic Wave and Discharge E	10.1109/tdei.2024.3397235
+203615	Detection of air- and water-filled cavities beneath concrete plate using electromagnetic and acoustic waves	10.1016/j.ndteint.2024.103103
+205635	Study of propagation behaviour of Partial Discharge acoustic signals in a 3-D model tank
+205702	Quantifying the Effects of Pore Structure and Fluid Saturation on Acoustic Wave Velocity in Carbonates	10.1142/9789812777362_0034
+205992	A novel competitive learning neural network based acoustic transmission system for oil-well monitoring	10.1109/28.833765
+206076	Acoustic Telemetry: The New MWD System	10.2118/36433-ms
+206106	Mandrel eccentricity effects on acoustic borehole-guided waves	10.1190/1.1851265
+206279	Acoustic Energy Shifting in Transformer Oil at Different Temperatures	10.1109/tpwrd.2005.844238
+206562	Laboratory Studies of the Acoustic Properties of Samples From Salt on Sea Scientific Drilling Project and Their Relation	10.1029/jb093ib11p13057
+206681	New excitation method for acoustic logging transmitters	10.1088/1742-2140/aa6b29
+209990	Analysis of the Magneto-acoustic Tomography with Magnetic Induction (MAT-MI)	10.1137/15m1012323
+210782	Time-reversal acoustic focusing system as a virtual random phased array	10.1109/tuffc.2010.1486
+211214	A compact time reversal emitter-receiver based on a leaky random cavity	10.1038/srep36096
+211226	Analysis of the Magnetoacoustic Tomography with Magnetic Induction	10.1137/15m1012323
+212873	A new chart of hydraulic fracture height prediction based on fluid-solid coupling equations and rock fracture mechanics	10.1098/rsos.180600
+213004	Strategies in High-Data-Rate MWD Mud Pulse Telemetry	10.7569/jsee.2014.629515
+214969	Multiple closed form wave solutions to the KdV and modified KdV equations through the rational (G′/G)-expansion method	10.1016/j.jaubas.2017.06.004
+215123	Detection of partial discharge acoustic emission in power transformer	10.11591/ijece.v9i6.pp4573-4579
+215141	Detailed Analytical Approach to Solve the Magnetoacoustic Tomography with Magnetic Induction (MAT-MI) Problem for Three-	10.3390/en13246515
+215226	Slurry and Technology Optimization for Grouting Fissures in Earthen Sites with Quicklime	10.1155/2019/9076760
+215251	Water Influence on the Determination of the Rock Matrix Bulk Modulus in Reservoir Engineering and Rock-Fluid Coupling Pr	10.3390/en16041769
+215388	A Review on Gas Pipeline Leak Detection: Acoustic-Based, OGI-Based, and Multimodal Fusion Methods	10.3390/info16090731
+218532	SoilComm: A miniaturized through-soil wireless data transmission system	10.1121/1.5068234
+221409	Adaptive denoising for pipe leak vibroacoustic in multiple conditions using correlation coefficient matrix and multi-obj	10.1016/j.measurement.2024.115008
+223342	Experimental Investigation of Distributed Acoustic Fiber-Optic Sensing in Production Logging: Thermal Slug Tracking and 	10.2118/201534-ms
+223567	Role of shallow water waves generated by modified Camassa-Holm equation: A comparative analysis for traveling wave solut	10.1515/nleng-2021-0030
+223760	Locating of acoustic emission source for stiffened plates based on stepwise time-reversal processing with time-domain sp	10.1177/14759217221094462
+223792	Novel reconstruction algorithm of magnetoacoustic tomography based on ring transducer array for acoustic speed inhomogen	10.1002/mp.14210
+225595	Experiments on stress dependent borehole acoustic waves.	10.1121/1.3624819
+225613	Elastic-Wave Radiation, Scattering, and Reception of a Dipole Acoustic Logging-While-Drilling Source in Unconsolidated F	10.3389/feart.2022.879345
+225833	Distributed optical fiber acoustic wave sensor detection technology for gangue slurry pipeline conveying blockage	10.1038/s41598-025-14762-x
+228094	Finite element analysis and experimental measurement of acoustic wave propagation for leakage detection in an air-filled	10.1108/ijsi-12-2015-0061
+228263	Application of Long-Range Cross-Hole Acoustic Wave Detection Technology in Geotechnical Engineering Detection: Case Stud	10.3390/su142416947
+228278	Acoustic source localization in anisotropic plates without knowing their material properties: an experimental investigat	10.1117/12.2513467
+228279	Vibration Characteristics and Location of Buried Gas Pipeline under the Action of Pulse Excitation	10.3390/pr11102849
+230931	Prediction of borehole stability by seismic records
+231149	Numerical Investigation of Lateral and Axial Wave Propagation in Drill-Strings for Stability Monitoring	10.1115/1.4029992
+231362	Acoustic logging response law in shales based on petrophysical model	10.1016/j.petsci.2022.03.015
+232028	Multipole Seismoelectric Logging while Drilling (LWD) for Acoustic Velocity Measurements	10.3997/2214-4609.20148420
+234724	Modelling of Pencil-Lead Break Acoustic Emission Sources using the Time Reversal Technique
+235651	A Deep Learning Approach for Single-sensor Acoustic Emission Source Localization in Plate-like Structures	10.12783/shm2017/14103
+237490	P3H-4 Formation of Desired Waveform and Focus Structure by Time Reversal Acoustic Focusing System	10.1109/ultsym.2006.549
+237936	2D-FC-ADMM reconstruction algorithm for quantitative optoacoustic tomography in a highly scattering medium: simulation s	10.1117/12.2612977
+237948	Acoustic imaging with time reversal methods: From medicine to NDT	10.1063/1.4914591
+240289	Comparative Study of Leak Detection in PVC Water Pipes Using Ceramic, Polymer, and Surface Acoustic Wave Sensors	10.3390/s23187717
+242704	Effects of Pore Structure on Acoustic Wave Velocity of Coal Samples	10.1166/jnn.2017.14443
+242730	The model of the positive column of a glow discharge with the influence of the acoustic oscillations	10.1088/1742-6596/567/1/012004
+242759	Amplitude measurement of weak sinusoidal water surface acoustic wave using laser interferometer	10.3788/col201513.091202
+243043	Nondestructive Detection of Gaps between Railway Track Slabs and Soil Foundation Using Leaked Air Waves	10.3390/app10103347
+243058	The physics of knocking over LEGO minifigures with time reversal focused vibrations for use in a museum exhibit.	10.1121/10.0009364
+243079	Multilevel method based on improved radar chart to evaluate acoustic frequency spectrum in periodic pipe structure	10.1016/j.petrol.2019.106878
+243125	Research on transparency of coal mine geological conditions based on distributed fiber-optic sensing technology	10.1002/dug2.12134
+243232	Effect of sensor position on the measurement of acoustic wave produced by partial discharges	10.1016/j.heliyon.2024.e25974
+246345	Numerical solution to the time-independent inhomogeneous photoacoustic wave equation using the Born series methods	10.1364/josaa.402471
+246440	A New Standardized Laboratory Protocol to Study the Interaction of Organic-Rich Shales with Drilling and Fracturing Flui	10.2118/166216-ms
+246441	Fluid-Level Monitoring Using a Distributed Temperature Sensing System During a Methane Hydrate Production Test	10.2523/iptc-16769-ms
+246584	Leak Detection in Pressure Vessels Using Ultrasonic Techniques	10.1115/pvp2017-65178
+246696	Mechanical Properties of Carbonate Formation and Their Influences on Drilling and Hydraulic Fracture Modeling	10.2118/172573-ms
+246711	Application of Enhanced Ultrasonic Measurements for Cement and CasingEvaluation	10.2523/105648-ms
+246908	Acoustic velocity in fractured rock	10.1029/2000jb900298
+247256	Advanced Acoustic Telemetry System Provides Real-time Data Acquisition that Increases Efficiency in Well Testing Operati	10.4043/15324-ms
+247258	Reply to comment by Davies and McSaveney on “The reduction of friction in long runout landslides as an emergent phenomen	10.1002/2016jf003993
+247344	Chaotic Time-Reversed Acoustics: Sensitivity οf the Loschmidt Echo to Perturbations	10.12693/aphyspola.116.729
+247518	Effects of Porosity and Clay Content on P- and S-wave Velocities in Cooper Basin Sandstones	10.1071/eg00433
+247641	Structural Health Monitoring of pavement assets through acoustic signature	10.1201/9781315100333-116
+247722	Anomaly Detection in Targeted Pipe Sections in Water Pipe Systems Using Hydroacoustic Signal Deconvolution	10.1061/jhend8.hyeng-13674
+247726	Determination of Integrity Index Kv in CHN-BQ Method by BP Neural Network Based on Fractal Dimension D	10.3390/fractalfract7070546
+248368	Normal transmission of phonons with anomalous dispersion through the interface of two continuous media	10.1063/1.2178427
+248991	Experimental Investigation of the Vibration Control of Nonrotating Periodic Drill Strings	10.1115/1.4049942
+249263	Wideband Modeling of the Mud-Pulse Communications Channel	10.1109/lcomm.2020.3023967
+249872	Spatial-domain technique to overcome grating lobes in sparse monostatic mm-wave imaging systems	10.1109/mwsym.2016.7540151
+250543	Downhole pipe selection and arrangement for acoustic drillstring telemetry	10.1109/iciea.2012.6360968
+251261	Localization of inhomogeneities in an elastic plate using the time reversal method	10.1134/s1063771017050050
+251667	A deep learning approach for signal identification in the fluid injection process during hydraulic fracturing using dist	10.3389/feart.2022.999530
+251710	A Spatiotemporal Data-Driven Framework for Acoustic Signal-Based Natural Gas Pipeline Leak Detection	10.1109/tim.2025.3556201
+251736	Integrating laboratory acoustic measurements, deep neural networks, and micro-CT imaging for characterizing rock brittle	10.3389/feart.2023.1052431
+252235	Zero Sound Propagation in Femto-Scale Quantum Liquids	10.4236/jmp.2012.36064
+253471	Simulation and experimental research on the propagation mechanisms of acoustic energy inside the pipeline to detect the 	10.1016/j.geoen.2024.213410
+253554	Ultrasonic focused waveform generation using time reversal acoustic focusing system	10.1007/s12206-007-1203-6
+254094	Nanometer-Scale Deformations of Berea Sandstone Under Moisture-Content Variations	10.1103/physrevapplied.13.024043
+254123	Locating an acoustic point source scattered by a skull phantom via time reversal matched filtering.	10.1121/1.3479550
+256587	Multipole borehole acoustic field in a transversely isotropic medium induced by stress.	10.1121/1.5122974
+256637	Dependence of borehole shear-horizontal-wave seismoelectric response on soil textures	10.1111/1365-2478.13041
+256638	Some Factors Affecting Time Reversal Signal Reconstruction	10.1016/j.phpro.2015.08.035
+256664	Types of elastic and acoustic wave phenomena scattered on gas- and fluid-filled fractures	10.1016/j.procs.2020.09.317
+256871	Research on Underground Positioning Technology for Buried PE Pipes Based on Acoustic Waveguide Resonance	10.1109/jsen.2024.3405532
+259919	Characterization of In-Pipe Acoustic Wave for Water Leak Detection	10.1115/imece2011-62333
+259994	Characteristics Analysis of Joint Acoustic Echo and Noise Suppression in Periodic Drillstring Waveguide	10.1155/2014/741314
+260078	Microlocally accurate solution of the inverse source problem of thermoacoustic tomography	10.1088/1361-6420/ab9c46
+260123	Review of Research Process and Application of Acoustic Wave Testing Technology for Rock	10.1088/1755-1315/199/5/052045
+260164	Influences of bedding characteristics on the acoustic wave propagation characteristics of shales	10.1016/j.petlm.2020.03.005
+260190	Combining active and passive acoustic methods to image hydraulic fracture growth in laboratory experiments	10.1088/1755-1315/833/1/012088
+260211	A noise-based high-resolution time-reversal method for acoustic defect localization in water pipes.	10.1121/10.0016502
+260254	How to position sensors in thermo-acoustic tomography	10.1088/1361-6420/ab0e4d
+260268	Novel Leakage Detection Method by Improved Adaptive Filtering and Pattern Recognition based on Acoustic Waves	10.1142/s0218001422590017
+260291	Investigation of the microsecond-pulse acoustic wave generated by a single nanosecond-pulse discharge	10.1063/5.0085748
+260310	3D Seismic Characterization of Fractures Using Elastic P-to-S Double-Beams	10.1190/geo2020-0830.1
+263713	Microscale multiple scattering of coherent surface acoustic wave packets probed with gigahertz time-reversal acoustics.	10.1103/physreve.74.026604
+263747	Experimental research on acoustic and dissolved properties of stress damaged salt rock
+263905	Analysis of the Acoustic Wavefields Excited by the Logging-While-Drilling (LWD) Tool	10.1080/12269328.2003.10541200
+264052	Intelligence Expert System of Transformer Running State Diagnosis Based on Acoustic Signal Analyzing	10.1109/kam.2009.153
+264749	Intensity interference in Bragg scattering by acoustic waves with thermal statistics	10.1103/physreva.54.r4645
+264959	An acoustic based approach for mitigating sewer system overflows	10.1109/ghtc.2016.7857367
+265328	Application of acoustic full wavetrains for the determination of lithology, reservoir and mechanical parameters of forma	10.1111/j.1365-2478.1996.tb00173.x
+265577	Elimination of LWD (Logging While Drilling) Tool Modes Using Seismoelectric Data	10.4208/cicp.2009.08.174
+268141	Surface and sub-surface flaws detection using Rayleigh wave time reversal mirrors	10.1109/ultsym.1995.495673
+269553	Multiclass feature selection using computational homology for Lamb wave-based damage characterization	10.1177/1045389x13508335
+269619	Double Sparse Structure-Enhanced mmWave NLOS Imaging Under Multiangle Relay Surface	10.1109/tsp.2024.3505938
+269623	Frequency warping compressive sensing for structural monitoring of aircraft wing	10.1109/icdsp.2013.6622668
+270037	Identification of Multiple Impacts on a Plate Using the Time-Frequency Analysis and the Kalman Filter	10.1177/1045389x11411216
+270406	Tiny Deep Learning Architectures Enabling Sensor-Near Acoustic Data Processing and Defect Localization	10.3390/computers12070129
+272220	Analysis of Ultrasonic Propagation Characteristics of Partial Discharge in Oil Immersed Power Transformer	10.1109/ifeea51475.2020.00022
+272255	Absolute reconstruction of Ultrasonic Tomography for oil-water biphasic medium imaging using modified ray-tracing techni	10.1016/j.measen.2020.100023
+272258	Experimental Investigation on Near-Field Acoustic Propagation Characteristics of Leakage Detection in Submarine Pipeline	10.3390/jmse11102012
+272971	Acoustic Emission Source Detection Using the Time Reversal Principle on Dispersive Waves in Beams	10.3850/978-981-07-5938-4_p0113
+273005	Tumor treatment by time-reversal acoustics	10.1109/icassp.1999.758349
+273063	Breast Acoustic Parameter Reconstruction Method Based on Capacitive Micromachined Ultrasonic Transducer Array	10.3390/mi12080963
+273128	Symmetry analysis for nonlinear time reversal methods applied to nonlinear acoustic imaging	10.1063/1.4934412
+273172	Numerical method and analysis of ultrasonic detection of gas kick in deepwater risers during Offshore drilling	10.1016/j.ijheatmasstransfer.2019.03.102
+273175	A wideband damage source localization method using enhanced virtual time reversal mirror technique and modal analysis wi	10.1016/j.apacoust.2024.110405
+276154	The Behavior of Acoustic Wave Velocity in Some Paleozoic Sandstone Samples	10.1080/10916460902882784
+276233	An acoustic method for condition classification of a water-filled underground siphon	10.1177/1687814019840893
+279710	Application of Cross-Correlation in Pipe Condition Assessment and Leak Detection; Using Transient Pressure and Acoustic 
+279712	ANALYSIS OF ACOUSTIC WAVE FREQUENCY SPECTRUM CHARACTERS OF ROCK MASS UNDER BLASTING DAMAGE BASED ON WAVELET(PACKET) TRAN
+279832	The Crosshole Sonic Logging (CSL) Measurement System to Measure the Quality of Physical Model of Bored Pile	10.1088/1742-6596/739/1/012051
+279935	Evaluation of Acoustic Wave Based PCCP Stiffness Testing Results	10.1061/9780784479360.105
+280032	Detection of velocity and attenuation inclusions in the medical ultrasound tomography	10.1515/jiip-2020-0122
+280147	Study on acoustic source characteristics of distributed optical fiber acoustic wave monitoring buried natural gas pipeli	10.1051/e3sconf/202125203043
+280155	Performance assessment of correlation methods for the velocity estimation of vibro-acoustic signals propagating in fluid	10.1109/mocast52088.2021.9493410
+280176	Research on data transmission system of acoustic wave while drilling based on OFDM	10.1049/cmu2.12553
+280190	Acoustic frequency spectrum characteristics in periodic drill string under tension	10.1002/ese3.683
+280223	Numeric Simulation of Acoustic-Logging of Cave Formations	10.3390/en13153908
+280233	The mechanical responses in monopole acoustic LWD and their relation with the output voltage waveform	10.1093/jge/gxab047
+280264	Experimental study on the acoustic wave propagation characteristics of bedding shales under changes in temperature and p	10.1016/j.ngib.2023.09.002
+280271	Prediction of TOC in Lishui-Jiaojiang Sag Using Geochemical Analysis, Well Logs, and Machine Learning	10.3390/en15249480
+280305	Application of rock physics modelling to investigate the differences between static and dynamic elastic moduli of carbon	10.1093/gji/ggaa280
+280479	Extraction of Reflected Wave Delay Time for the Location of Buried PE Pipeline	10.1109/jsen.2023.3334737
+284251	Anomalies of low-intensity acoustic wave attenuation in rocks	10.1007/s10913-008-0038-6
+284356	Borehole Acoustic Wave Propagation In the Presence of Fractures: A Finite-Difference Approach	10.1190/1.1888874
+284807	A dissipative time reversal technique for photo-acoustic tomography in a cavity	10.48550/arxiv.1507.01324
+285149	Quasi 3-D Quantitative Computerized Tomography for Reconstructing Sound Velocity Slices of a Weakly Scattering Object	10.1143/jjap.35.3135
+285650	Quantum algorithm for Bose-Einstein condensate quantum fluid dynamics	10.48550/arxiv.0905.0886
+285767	Effect of induced spatial incoherence on flow induced laser beam deflection: Analytic theory	10.1063/1.872609
+285844	The experiment investigation of the correlation of acoustic logging and rock mechanical and engineering characteristics	10.1201/9781003077510-18
+286310	Fault diagnosis and trend forecast of transformer based on acoustic recognition	10.1109/drpt.2008.4523619
+286431	Acoustical Communications for Wireless Downhole Telemetry Systems
+286443	An Integrated Approach to Well Leak Diagnostics: Case Study of the Successful Application of the Latest Leak Detection T	10.2523/iptc-19448-ms
+286529	Increasing speckle noise immunity in LDV-based acoustic mine detection	10.1117/12.396300
+286719	Tomographic Imaging of Thermally Induced Fractures in Granite Using Bayesian Inversion	10.1007/978-3-0348-8179-1_13
+286748	Simulation of borehole acoustic wavefields in fractured media by combining the spectral-element method and linear-slip m	10.1190/geo2020-0840.1
+286797	Borehole interface converted electromagnetic wave of double cylindrical formation	10.7498/aps.68.20190891
+287607	Salt anisotropy: Ultrasonic lab experiments and traveltime ramifications	10.1190/segam2014-0938.1
+288579	Simulation and experiment of vibrational or acoustic communication in mining and oil-gas drill strings	10.1139/tcsme-2018-0227
+289532	SOLITARY WAVENUMBER-FREQUENCY FORMULATION USING AN ANCIENT CHINESE ARITHMETIC	10.1142/s0217979210054245
+292221	Analytical solutions for dispersions and waveforms of acoustic logging in a cased hole	10.1190/geo2023-0316.1
+293558	Synchronization of Dust Acoustic Waves in a forced Korteweg-de Vries-Burgers model	10.1103/physreve.107.035202
+294525	Stratified-Medium Sound Speed Profiling for CPWC Ultrasound Imaging	10.1109/ius46767.2020.9251457
+294732	A Combined Regularization Method Using Prior Structural Information for Sound-Speed Image Reconstruction of Ultrasound C	10.1109/access.2020.3000062
+294990	Horizontal-Steam-Injection-Flow Profiling Using Fiber Optics	10.2118/181431-pa
+295002	Multi-String Isolation Logging - A Cost Effective Solution for P&A	10.2118/195607-ms
+295013	Evaluating Perforation Erosion and its Effect on Limited Entry by Distributed Acoustic Sensor DAS Monitoring	10.2118/201538-ms
+295693	Mapping of crack edges by seismic methods	10.1785/bssa0720030779
+295711	Toward a high power non-contact acoustic source using time reversal	10.1121/1.3588388
+295726	Prospective medical applications of Nonlinear Time Reversal Acoustics	10.1121/2.0000920
+295784	Time-reversal waves and super resolution	10.1088/1742-6596/124/1/012004
+295785	System Matrix Reconstruction Algorithm for Thermoacoustic Imaging With Magnetic Nanoparticles Based on Acoustic Reciproc	10.1109/tbme.2022.3225451
+299345	Leak detection and location for natural gas pipelines based on acoustic waves
+299589	Explosions and seismic phenomena based on exciting of acoustic-electromagnetic waves	10.4236/ns.2012.428086
+299602	Phase Regulation of Lightwave Transmission in Inhomogeneous Atmospheric Medium Using Plane Acoustic Field	10.7498/aps.71.20220484
+299609	Machine learning data analytics based on distributed fiber sensors for pipeline feature detection	10.1117/12.2663225
+303811	Development of a Pipeline Leakage Location Instrument Based on Acoustic Waves	10.1007/978-1-4939-1239-1_5
+303919	Study on Acoustic Wave Transmission Technology of Measurement-While-Drilling (MWD) Data	10.2991/icammce-18.2018.46
+304086	A Transport Model for Multi-Frequency Acousto-Optic Tomography.
+304177	Singular value decomposition of the wave forward operator with radial variable coefficients	10.48550/arxiv.2208.10793
+304207	Partial discharges location in power transformers using piezoceramic sensors	10.11591/ijece.v11i3.pp1942-1950
+304248	A Sensitive Frequency Band Study for Distributed Acoustical Sensing Monitoring Based on the Coupled Simulation of Gas-Li	10.3390/photonics11111049
+304272	An acoustic wave method for evaluating the effectiveness of blast to enhance fragmentation in longwall top coal caving	10.1002/ese3.1004
+304287	Condition Classification of Water-Filled Underground Siphon Using Acoustic Sensors	10.3390/s20010186
+304293	Evaluation of Open Fractures-Sonic Velocity Relation in Fractured Carbonate Reservoirs	10.2118/209582-pa
+304344	Simulation Research on Acoustic Detection Technology of Buried PE Pipes	10.46300/9106.2021.15.44
+304404	Feasibility of acousto-electric tomography	10.1088/1361-6420/ad4669
+304432	Physical Fields as Derivative of Deformation of Rock Massif and Technology of Their Monitoring	10.2991/ciggg-18.2019.12
+304621	Detection method for microleakage acoustic wave signals in natural gas pipelines based on chaotic oscillators	10.1088/1361-6501/ad99ef
+304647	Innovative prognostic methodology for pipe defect detection leveraging acoustic emissions analysis and computational mod	10.1016/j.apor.2025.104521
+309356	Subsurface Imaging using Moving Electromagnetic Fields and Surface Acoustic Waves
+309469	Detection of the failure depth of coal seam floor by acoustic wave computer tomography
+309479	Complex dislocation dynamics in ice: experiments
+309492	Propagation Law of Wave Velocity in Granite Sample Under Different Conditions
+309562	EXPERIMENTAL STUDY ON ACOUSTIC WAVE PROPAGATION CHARACTER OF WATER SATURATED ROCK SAMPLES
+309652	Seismoelectric Modeling of Laboratory Experiments	10.3997/2214-4609.201400541
+309842	An experimental study of seismoelectric signals in logging while drilling and filtering out of tool waves	10.1190/1.2144352
+309907	Laboratory observations of azimuthal velocity variations caused by borehole stress concentrations	10.1190/1.1822718
+309956	Simulations of thermally induced photoacoustic wave propagation using a pseudospectral time-domain method	10.1109/tuffc.2009.1144
+310317	IDENTIFICATION OF IMPACT LOCATION IN A NUCLEAR POWER PLANT BASED ON HIGHER ORDER TIME FREQUENCY ANALYSIS AND ELASTODYNAM	10.1142/s0217984908015784
+310360	Detection of Leak Location in a Pipeline by Acoustic Signal	10.1093/ietfec/e91-a.8.2053
+310734	Acoustic anisotropy of synthetics with controlled crack geometries	10.3997/2214-4609.201411009
+310759	Acoustic field in cased well excited by the linear phased-array transmitter
+310917	Time Lapse Ultrasonic Measurements of Laboratory Hydraulic Fracture Growth: Width Profile and Tip Behaviour	10.2118/56727-ms
+311144	Tomographic imaging in hydrocarbon reservoirs	10.1002/ima.1850010108
+311402	Modeling and measurement of the acoustic lead sensitivity in sagnac fiber sensor arrays	10.1109/jlt.2006.875955
+311407	Geophysical well log analysis of fractured granitic rocks at Atikokan, Ontario, Canada	10.3133/wri874154
+311642	Neural-based monitoring system for health assessment of electric transmission lines	10.1109/acc.2003.1243412
+312019	Enhancing Pipe-Break Early Warning in Smart Water Networks: Distinguishing Leaks from Water Uses	10.1061/jwrmd5.wreng-6118
+312105	Method for Assessing Damage to Gas Distribution Network Pipelines based on Nonlinear Guided Wave	10.5829/ije.2024.37.05b.04
+312152	Partial Discharge Testing on MV Motor - Case Study	10.23919/iseim60444.2023.10329082
+312260	Efficient Photoacoustic Image Synthesis with Deep Learning	10.3390/s23167085
+312963	Limits of acoustic waveguide communication
+313008	The development trends and research fronts in orbital angular momentum technology: A bibliometric analysis	10.23919/jcc.2023.02.019
+315310	Anomalous acoustic reflection on a sliding interface or a shear band	10.1103/physreve.67.061301
+316463	Phase-Shift Depth Migration for Plane-Wave Ultrasound Imaging	10.1109/embc.2018.8512298
+316850	Time-Reversal Acoustic Focusing with Liquid Resonator for Medical Applications	10.1063/1.2744255
+317052	Influence of the Transducer-Mounting Method on the Radiation Performance of Acoustic Sources Used in Monopole Acoustic L	10.3390/s25010201
+317900	The study of micro-crack localisation based on vibro-acoustic modulation and time reversal method	10.1080/10589759.2019.1600687
+321734	Energy-distributable waterborne acoustic launcher for directional sensing	10.1088/1674-1056/acf5cf
+322021	Time reversal for obstacle location in elastodynamics from acoustic recording	10.1016/j.crme.2019.02.001
+322254	A RESONANCE-BASED THROUGH-TUBING CEMENT EVALUATION TECHNOLOGY	10.30632/spwla-2021-0016
+322264	Study on the Propagation Process Characteristics of Anisotropic Acoustic Waves in Shale Gas Well with the Reflection Rul	10.3390/pr10081532
+322398	Simulation of Monopole and Multipole Seismoelectric Logging	10.1155/2011/107827
+322555	Experimental study of relationship among acoustic wave, resistivity and fluid saturation in coalbed methane reservoir	10.1007/s11600-022-00983-5
+322582	Fat ray ultrasound transmission tomography: preliminary experimental results with simulated data	10.1117/12.2548444
+328040	The Characteristics of Rock Mechanics And Acoustic Wave Parameters of Carbonate Rock In the North-east Sichuan
+328546	Experimental study on leakage location of branched pipelines based on acoustic propagation characteristics	10.1177/09544089231158953
+328552	Photoacoustic tomography in attenuating media with partial data	10.3934/ipi.2022013
+328569	Characteristics Analysis of Acoustic Partial Discharge in Cable Defects	10.1109/npsc49263.2020.9331904
+328606	On the Exact Soliton Solutions of Some Nonlinear PDE by Tan-Cot Method	10.3329/gubjse.v5i1.47898
+328620	Time reversal focusing in the audible range using a tunable sonic crystal.	10.1121/10.0005196
+328631	A multiple filtering and correlation array signal processing technique for cased-hole acoustic logging and applications	10.1190/int-2019-0116.1
+328649	Sound speed uncertainty in acousto-electric tomography	10.1088/1361-6420/ac37f8
+328671	Modeling of gas saturation based on acoustic wave and pore structure classification and application in the low-porosity 	10.1007/s12517-021-07331-9
+328686	High resolution acoustic identification of clusters of small blockages in fluid-filled pipe using maximum likelihood est	10.1121/10.0019375
+328696	Acoustic Emission Property of Cylindrical Cavity Discharge in Power Cable	10.1109/tdei.2024.3455321
+328713	Shock-induced Stoneley waves in carbonate rock samples	10.1190/geo2018-0399.1
+328821	Leak detection method for the jet fuel pipeline based on IUPEMD and DTWSVM	10.1088/1361-6501/acb459
+328858	Fine Logging Evaluation of Fractures in Continental Tight Oil Sandstone Reservoirs of Yanchang Formation in the Ordos Ba	10.3389/feart.2022.860473
+329072	Efficient implementations of a Born Series for computing photoacoustic field from a collection of erythrocytes	10.1016/j.pacs.2025.100724
+329216	Research on the positioning of buried polyethylene pipelines considering the acoustic attenuation characteristics	10.1038/s41598-025-90726-5
+329223	Investigation on effects of water-shale interaction on acoustic characteristics of organic-rich shale in Ordos Basin, Ch	10.1007/s13202-024-01851-2
+329230	Simulation Experimental Study on Evolution Law of Cumulative Damage in Coal under Shocks by Multiple High Pressure Air B	10.1021/acsomega.5c01596
+335038	New Experimental Evidence of the Influence of Permeability On Acoustic Wave Propagation: Attenuation of Ultrasonic Guide	10.1190/1.1892014
+335110	Perturbation of an external magnetic field by a longitudinal acoustic wave
+335772	Acoustic waveform design for data transmission by using drill strings in logging-while-drilling	10.1109/icosp.2006.346093
+336130	Acoustic-based Methodology of Assessing Zonal Production Contribution, Hydraulic Fracture Productive Height, and Reservo	10.2118/176863-ms
+336407	A comparison of tomographic reconstruction algorithms for acoustic non destructive testing of stone masonry	10.1201/9780203885307.ch72
+336712	Experimental study to investigate the effects of in situ stress state and rock-fluid interactions on propped fracture co
+336823	Estimation of phase velocities in cracked rocks	10.3997/2214-4609.201411673
+337220	Reconstruction algorithms for interior and exterior spherical Radon transform-based ultrasound imaging	10.1117/12.813573
+337333	Design Considerations for a New High Data Rate LWD Acoustic Telemetry System	10.2523/88636-ms
+337655	Dust Formation in Turbulent Media	10.1007/978-3-0348-8372-6_5
+337892	Experimental studies of multipole acoustic logging with scaled borehole models	10.1190/1.2144346
+337930	Advanced Passive Acoustic Leak Location and Detection Verification System for Underground Fuel Pipelines
+338550	Pulse Communication Technology Enables Remote Actuation and Manipulation of Downhole Completion Equipment in Extended Re	10.2118/36622-ms
+338558	Influence of Pore Pressure, Composition and Microstructure on the Acoustic Properties of Shales	10.2523/78197-ms
+338559	Engineering Aspects of LWD Quadrupole Measurements and Field Test Results	10.2523/84248-ms
+338661	Hydroacoustic wave in the external alternating magnetic field	10.1134/s0016793208030079
+339071	Coal spontaneous combustion disaster monitoring and early warning technologies and development trend for coal mines
+339128	Localization and intensity calibration of partial discharge based on attenuation effect of ultrasonic sound pressure	10.7498/aps.70.20201727
+339186	Internal pipe imaging for defect detection using acoustic waves	10.14711/thesis-991012785868703412
+339354	Locating acoustic emission sources in pseudo-triaxial experiments with the shortest path and orthogonal constraint	10.1016/j.jrmge.2024.10.019
+339910	Experimental Study of Slow Sound Speed Relaxation in Carbonate Rocks	10.1134/s1063771024601638
+344359	Air Leak Detection in Pipe by Using AE Technique	10.1145/3314493.3314498
+344448	Targeted delivery of acoustic energy for self-healing	10.1177/1045389x13483184
+344523	Ultrasonic Bubble Imaging in Molten Salt Using a Multi-Mode Waveguide and Time Reversal	10.1109/tim.2022.3144739
+344716	Partial blockage detection in underground pipe based on guided wave&semi-supervised learning	10.1109/ccdc.2018.8408222
+344962	CURRENT STATE AND PERSPECTIVES OF DEVELOPMENT OF DESIGN OF ELECTRIC DISCHARGE SUBMERSIBLE DEVICES FOR TREATMENT OF WELLS	10.15588/1607-6761-2019-3-3
+345771	Nonlinear based Time Reversal acoustic applied to crack detection: Simulations and experiments
+345848	Theoretical Study of Memristor and \\ Time Reversal based\\ Nonlinear Elastic Wave Spectroscopy	10.20944/preprints201812.0370.v1
+345943	Improving the focal quality of the time reversal acoustic noncontact source using a deconvolution operation	10.1121/1.4806208
+345961	Time reversal of long coda waves: Experiments in the nonlinear regime.	10.1121/10.0017168
+346004	Robust and Low-Complexity Time-Reversal Subspace Decomposition Methods for Acoustic Emission Imaging and Localization	10.1109/jsen.2020.3025713
+352417	A Study of Acoustic Wave Propagation inside Cemented Production Tubings	10.2523/iptc-17556-ms
+359867	Detection of water surface acoustic wave using laser interference based on wavelet ridge
+360027	Imaging rock structure using acoustic waves	10.1201/9780203739990-24
+360092	Maximum likelihood defect localization in a pipe using guided acoustic waves	10.1109/acssc.2012.6489360
+360124	Effects of rock porosity on acoustic wave velocities estimation from sonic logs	10.1071/aseg2016ab179
+360233	Laboratory study of acoustic velocity in different types of rocks at seismic frequency band	10.17576/jsm-2017-4611-20
+360366	Study of water surface acoustic wave detection based on terahertz radar	10.1049/icp.2021.0610
+360457	Reconstruction of the initial data from the trace of the solutions on an infinite time cylinder of damped wave equations	10.1088/1361-6420/ad42cd
+360530	The concept of an improved acoustic wireless sensor node for leak detection and location in a water distribution network	10.29354/diag/111954
+360577	Does Acoustic Wave Propagation Detect Damage in Large Diameter Cast Iron?	10.1061/9780784482506.027
+360619	Investigation of Acoustic Wave Propagation and Attenuation in a Damaged Buried Pipe	10.1061/9780784481653.028
+360646	A New Sound Speed Reconstruction Algorithm for Breast Tissue in Ultrasound Computed Tomography	10.1109/ius54386.2022.9958251
+360663	Multiple Leaks Detection in Fluid Pipeline Based on Improved VMD and TWSVM	10.1109/icca51439.2020.9264503
+360678	Leakage Sensor Placement Optimization Using Acoustic Attenuation Features in Water Mains	10.1109/sensors52175.2022.9967248
+360694	Experimental Study on Downhole Acoustic Wave Propagation Characteristics in Curved Drill String	10.3390/pr11051525
+360720	Robotic sensing for buried pipes with sound waves	10.1121/10.0022823
+360734	Exploration and application of convolutional neural network to improve the quality of DAS voice print machine recognitio	10.1117/12.2602043
+360754	Dealing with stochastic signals and physical phenomena impacting pipeline leak localization accuracy	10.1109/i2mtc50364.2021.9459830
+360758	Characterization of Electromagnetic Wave Propagation in Transformer for PD Detection Analysis	10.1109/iceast55249.2022.9826332
+360762	Correlation parametric method for determining the velocity of acoustic wave propagation in a pipeline	10.15407/emodel.46.06.055
+360826	Эффекты прерывистой неупругости при распространении сейсмической волны в зоне малых скоростей	10.17073/2500-0632-2019-1-31-41
+360841	Numerical Studies for Magneto-Acousto-Electrical Tomography with Magnetic Field Measurement Using Linear Frequency Modul	10.1109/tiptekno56568.2022.9960171
+360842	Evaluation of Partial Discharge Signal Propagation using Finite Element Method in Power Transformer	10.1109/airosip58759.2023.10873963
+360846	Impact localization on a metal plate using matched field processing and a microphone arraya).	10.1121/10.0035645
+360918	An analysis for unipole acoustic logging while drilling wavefields with varying eccentered collar positions	10.1093/jge/gxac026
+360980	LWD Acoustic Application for Cement Bond Evaluation: A Case Study in Brazil	10.4043/30666-ms
+360995	Amplitude-dependent hysteresis of wave velocity in rocks n wide frequency range: an experimental study	10.17073/2500-0632-2021-1-23-30
+360998	Drillability characteristics of sandstone with different pores under simulated bottom hole conditions	10.1088/1755-1315/861/2/022055
+361011	IDENTIFICATION OF GEOMECHANICAL AND GEOTECHNICAL STRUCTURES USING THE VIBROACOUSTIC METHOD FOR AUTOMATED STABILITY MONIT	10.31474/1999-981x-2023-2-101-109
+361199	Recovery of an inclusion in photoacoustic imaging	10.3934/ipi.2024050
+361257	Acoustic Detection Methods for Rock Inhomogeneities and Their Application to Fracture Evaluation	10.1109/lgrs.2024.3454339
+361261	Partial Discharge Detection in Transformer Using Machine Learning	10.1109/powercon60995.2024.10870559
+361402	Experimental Study on Underwater Cylindrical Acoustic Wave Generated by High-Voltage Pulse Excited Cable	10.1109/joe.2023.3337908
+361515	Study on the attenuation characteristics of acoustic wave propagation under the influence of multiple factors in the low	10.1016/j.fuel.2025.137352
+361532	Ultrasound-induced dense granular flows: a two-time scale modelling	10.1017/jfm.2024.1159
+361566	Computational Fluid Dynamics Modeling of Acoustics Generated by Fluid Flow Through a Perforation	10.2118/217762-ms
+365563	INTELLIGENT NATURAL DUMP FLOODING WELL - CASE STUDY FROM THE AREA OF THE WESTERN PERSIAN/ARABIAN GULF AND POSSIBLE APPLI	10.17794/rgn.2020.4.3
+369613	2D numerical simulation of acoustic wave phase conjugation in active medium	10.1109/ultsym.2004.1418195
+369632	Acoustic waves in pressurized boreholes in formations with triaxial stresses	10.1109/ultsym.2002.1193453
+369770	Strategy to study the properties of acoustic wave propagation in concrete piles by using numerical simulation	10.3103/s0145875208030095
+369941	Geometrical analysis of the algebraic cluster model
+369988	The Prospective Application of Seismo-Electric Effect in Natural Resources Exploration
+370017	Pipeline acoustic propagation features and recognition of typical damage sounds
+370062	IDENTIFICATION OF IMPACT FORCE ON THE GAS PIPE BASED ON ANALYSIS OF THE ACOUSTIC WAVE	10.1142/s0217979208046281
+370075	Acoustic waves propagating in composite-particle gases under uniform gravitational fields	10.1103/physrevd.71.103003
+370101	Calibration of an Ultrasound Tomography System for Medical Imaging with 2D Contrast-Source Inversion
+370207	Reflection Features of Planar Acoustic Waves from Rough Interfaces	10.1002/cjg2.895
+370264	ACOUSTICS2008/1068 Time Reversal of Acoustic Waves in the Nonlinear Regime: Basic Physics and Application to Ultrasound 	10.1121/1.2935608
+370541	Longitudinal and Shear Wave Velocities of Gel-Clay Mixtures	10.1143/jjap.37.3152
+370576	The shock waves in relativistic superfluid	10.48550/arxiv.hep-ph/9808250
+370733	STUDY ON THE PRINCIPLE AND METHOD OF SHEAR WAVE LOGGING
+370893	Effect of Hydrostatic Pressure on the Propagation of Partial Discharge Acoustic Signals in Transformer Oil	10.15866/iree.v16i6.19998
+371126	Vibroacoustic Technology: Revolutionizing Pipeline Integrity Monitoring for Enhanced Performance	10.2118/219125-ms
+371424	Protection of Underground Gas Pipelines from Third Party Damage by On-Line Monitoring Using Piezoelectric Accelerometers	10.1243/0954408jpme94
+371517	Effects of tool eccentricity on wave dispersion properties in borehole acoustic logging while drilling
+371628	Principle and Performance of Magnetically Induced Magnetoacoustic Tomography for Tissues with Cone Shaped Transducer	10.1109/bmei.2009.5305122
+371800	Analysis and Verification of PCCP Stiffness Testing Using Non-Invasive Acoustics	10.1061/9780784480885.049
+371846	Characterization, pressure and temperature influence on the compressional and shear wave velocity in carbonate rock
+371900	Acoustic Leak Detection at a Distance: A Key Enabler for Real-Time Pipeline Monitoring With the Internet of Things	10.1115/ipc2016-64405
+372429	An Experimental Study Of Seismoelectric Signals In Logging While Drilling
+372628	Experimental studies of Seismoelectric Effects in borehole models	10.1063/1.2210346
+372721	Field Trial of an Acoustic Downhole Monitoring System Retrofitted in an Existing Completion	10.2118/105135-ms
+372780	PSTD Method for Thermoacoustic Tomography (TAT) and Related Experimental Investigation
+372856	Experimental Verification Of Acoustic Waveform And Vertical Seismic Profile Measurements Of Fracture Permeability
+373505	Time reversal of acoustic waves in the nonlinear regime: basic physics and application to ultrasound contrast imaging	10.1121/1.2935608
+373663	Using Distributed Acoustic Sensing for Multiple-Stage Fractured Well Diagnosis
+373685	Field Trial of an Acoustic Downhole Monitoring System Retrofitted in anExisting Completion	10.2523/105135-ms
+374402	Time-reversed ultrasound	10.1121/1.418815
+374449	Experimental and Theoretical Studies of Seismoelectric Effects in Boreholes
+374503	All Terrain Efficient New Electromagnetic Cement Evaluation Tool; Effectively Defining Cement Sheath Quality Where Evalu	10.2118/183990-ms
+375133	Impact localization on a metal plate using matched field processing and a microphone array	10.1121/10.0035645
+375205	Theoretical Basis and Technical Method of Permeability Enhancement of Tectonic Coal Seam by High Intensity Acoustic Wave	10.3390/pr11082372
+375690	A Novel Acoustic Sensor for Condition Assessment and Early Leak Detection in Water Pipes	10.1061/9780784485033.012
+375703	Frequency Domain Ultrasound Waveform Tomography Breast Imaging
+375926	Multiscale wave dissipation characteristics of tight sandstone strata and a double-fractal structure model	10.1360/tb-2022-1192
+376428	Investigation of time-reversed ultrasonic waves focusing in multilayered media	10.5755/j01.u.63.2.17069
+382728	Conductor Identification Using Acoustic Signal Method	10.3390/su14127297
+382927	High-power and time-reversed ultrasound based on FEM simulations and experiments	10.1109/ultsym.2019.8925992
+382987	Application of Micro-seepage Field Detection in Reservoir Leakage Treatment	10.1109/ichce57331.2022.10042540
+383089	Advantages of time reversal acoustic focusing system in biomedical applications	10.1121/1.4781074
+383291	Numerical simulation of acoustic fields in open boreholes generated by linear phased array acoustic transmitters driven 	10.1111/1365-2478.13582
+383296	Relationships Between Rock Acoustic Dispersion and Petrophysical Properties for Enhanced Formation Evaluation	10.2523/iptc-23747-ms
+383299	Prediction of Threshold Sand Rates from Acoustic Monitors Using Artificial Intelligence	10.2118/208162-ms
+383302	Passive Acoustic Tools Aid Analysis of Sand-Screen Completion	10.2118/1022-0110-jpt
+384612	Magnetically mediated thermoacoustic imaging with single coil based on non-uniform magnetic field excitation	10.1063/5.0017237
+389647	Engineered Materials and Machine Learning for Carbon Storage Well Integrity	10.2118/214844-ms
+393108	Photoacoustic Wave Propagation Simulations Using the Finite-Difference Time-Domain Method with Berenger ’ s Perfectly Ma
+394100	Localizing Pipe Wall Features Using Acoustic Wave Propagation in Water Bar Inside of Pipe	10.1061/(asce)ps.1949-1204.0000406
+394475	Research on mine acoustic wave transmission technology	10.1088/1755-1315/295/3/032064
+394542	Determination of the length of piles immersed in the soil by the method of an acoustic wave excited in a pile by impact	10.15862/13sats220
+394561	Investigating the Slowness Characteristics in Acoustic Emission Tomography	10.3397/in_2023_0349
+394611	A Physics-Informed Neural Network for In Vivo Dosimetry Using Quantitative Radiacoustic Imaging	10.21203/rs.3.rs-8503498/v1
+394717	Numerical Simulation of Propagation Process of Acoustic Emission Partial Discharge Signal in Medium Voltage Switch-Gears	10.12783/dtcse/iteee2019/28798
+394722	Experimental Study on Simulated Acoustic Characteristics of Downhole Tubing Leakage	10.3390/pr13051586
+394752	Acoustic Mode Transition of Creeping Discharge From Oil-Paper Interface to Interior of Insulating Paper	10.1109/tdei.2025.3584307
+394776	Enhanced Wellbore Leak Localization with the Estimation and Removal of Guided Wave Noise Using Array Hydrophone Logging 	10.2118/201512-ms
+406601	Integrality detection of backfill based on acoustic wave velocity testing
+406651	The Application of Array Acoustic Wave Data to Tight Sandstone Gas Reservoir in Tuha Oilfield
+406661	Study on the Effect of Sand Distribution of Sticky Sand Cased Well on Logging Acoustic Wave Response
+406687	Characteristics of acoustic wave velocity variation in the process of deformation and failure of loading coal
+406710	Laser Interferometric Detection of Water Surface Acoustic Wave Based on Improved Phase-Generated Carrier Wave Demodulati	10.3788/cjl201744.0906006
+407004	Oil Pipeline Leak Detection System Based on Acoustic Wave Technology	10.4028/www.scientific.net/amm.220-223.1628
+407127	Development of partial discharge location system in oil-filled transformer considering acoustic wave propagation propert	10.1109/iseim.2011.6826285
+407162	Experimental Studies of Reflections From Single And Multiple-Fractures Using Lucite Models	10.1190/1.3627791
+407357	Acoustic Characteristics of Liquid Hydrocarbon Releases From Buried Pipelines: An Experimental Evaluation	10.1115/ipc2018-78244
+407410	Effects of stylolite physical properties on acoustic wave propagation in host rock at the laboratory scale	10.1016/j.tecto.2025.230762
+407510	Phase slips driven by acoustic waves in Bose-Einstein condensates with ring topology
+407520	Breast ultrasound tomography problem: 3D simulation	10.1109/dd46733.2019.9016418
+407530	Substantiation of the Optimal Gis Complex for the Allocation of Water-Containing Reservoirs on the Example of the Analys	10.3997/2214-4609.201901693
+407679	Time Reverse Modeling of Acoustic Waves for Enhanced Mapping of Cracking Sound Events in Textile Reinforced Concrete	10.1007/s10921-024-01110-8
+407711	Reconstruction of the initial function from the solution of the fractional wave equation measured in two geometric setti	10.3934/era.2022225
+407714	Computational Acoustic Model for Non-intrusive Inspection of a Fluidic Channel	10.1109/acirs49895.2020.9162624
+407758	Effects of insulation barrier board on power transformer PD detection using acoustics	10.1109/robomech.2019.8704792
+407761	Research on Acoustic Pulse Excitation Method for Behind-Casing Reservoir Detection	10.1109/icmsp55950.2022.9859097
+407785	Virtual wave concept with prior information for high-resolution 3D thermographic image reconstruction (Conference Presen	10.1117/12.2553327
+407796	Pediction method of rock stratum anti-diamond characteristics of carbonate rocks used in Qinghai YingXi block	10.1051/e3sconf/20185303002
+407865	Analysis of the Propagation Characteristics of Acoustic Waves From Leakages in Buried Gas Pipelines	10.1109/access.2023.3323251
+407896	Characteristic porosity for wave dispersion in rocks	10.1121/2.0001153
+407918	Study on the Relationship between the Characteristics of the Acoustic and Electrical Signals Generated by Partial Discha	10.1109/sdpc.2019.00126
+407969	Evaluation of Cumulative Damage of Sandstone under Cyclic Wetting and Drying through Acoustic Wave Parameters and Resist	10.14447/jnmes.v23i4.a06
+407989	NON-DESTRUCTIVE LEAK DETECTION IN GALVANIZED IRON PIPE USING NONLINEAR ACOUSTIC MODULATION METHOD	10.22441/sinergi.2018.1.004
+408194	Automatic statistical analysis of acoustic emission data sets	10.1016/b978-0-08-101094-5.00011-3
+408212	Radiation and electron thermal conduction damping of acoustic perturbations in igniting deuterium-tritium gas	10.1017/s002237781900076x
+408251	Effects of bedding structures on the propagation characteristics of acoustic waves in shales at operating frequencies of	10.1063/5.0021216
+408317	An Integrated Solution in Utilizing Active Magnetic Ranging to Seal Off Underground Gas Storage: Theoretical Analysis an	10.2118/218685-pa
+408331	Fractal characteristics of micropore structure of Taiyuan Formation bauxite reservoir in Longdong area of Ordos Basin	10.1177/14727978251320197
+408336	Cement Evaluation in Highly Laminated and Multi-Stacked Sandstone Reservoirs: The World First Novel Approach Using Dual-	10.2118/207333-ms
+408895	Optimization and Practice of a High-Strength Acoustic Wave Indirect Penetration Enhancement Scheme for the Drilling of S	10.3390/pr13010149
+409138	Acoustic-Based Edge Computing Method for Oil Well Liquid Level Depth Measurement	10.1109/jsen.2025.3566079
+409139	Acoustic Sensing-Based Detection Methodology for Downhole Fallen Objects in Oil and Gas Wells	10.1109/jsen.2025.3598576
+409144	Multicriteria evaluations for sand production potentials: a case study from a producing oil field in the Niger Delta Bas	10.4314/sa.v23i3.31
+409171	Simulation and experimental research on acoustic energy propagation mechanism of microleakage in liquid small diameter P	10.1080/15567036.2025.2563608
+409222	Anisotropic rock physics characteristics and patterns of pore-fracture type tight sandstone reservoirs	10.3389/feart.2025.1525693
+409226	Response Patterns of Acoustic Wave Characteristics to Reservoir Petrophysical Parameters in Different Bedding Directions	10.1021/acsomega.4c05176
+421470	Analysis of pavements using an acoustic wave method. I: Instrumentation and the conducting of field measurements
+422117	Application of array acoustic wave data in well logging interpretation
+422203	The effects of bonding conditions on the propagation of acoustic wave along a cased borehole
+422294	Effects of Acoustic Waves on Stick-Slip Behavior in Sheared Granular Media With Implications to Dynamic Earthquake Trigg
+422417	Application of the geophysical survey technology to test grout curtain effectiveness
+422535	Study of the Detection and Location of Ice Block in Oil Pipeline
+422580	Medium and low frequency underwater acoustic signals detecting with laser interferometry
+422650	EXPERIMENTAL STUDIES ON MONITORING OBSTACLES IN FRONT OF A SHIELD TUNNELING MACHINE USING AN ACOUSTIC WAVE AND RAYLEIGH 	10.2208/jscej.1991.427_113
+422693	Comparative study of P and S wave amplitudes of acoustic logging through solid formations : contribution to the knowledg
+422722	Simulation the Acoustic Characteristic of Periodic Drill String of Logging while Drilling
+422781	Motion and Size Estimation of a Free Moving Metallic Particle in GIS based on Propagation Properties of Acoustic Waves	10.1541/ieejpes.123.1387
+422869	The Effect of Grain Size Distributions On Acoustic Wave Velocities In Porous Rocks
+422973	Analysis of Acoustic Transmission Method in the Periodic Cascade Channel with its Application to Drill Pipes
+423087	A Simple Acoustic Wave Propagation Model for Interventionless Well Completions	10.2118/71679-ms
+423143	Resonant reflection of two-dimensional acoustic waves from shocks in solids	10.1051/jp4:19948111
+423810	SIGNIFICANCE OF CLAY MINERALS IN PETROPHYSICAL PROPERTIES FROM CARBONATES OF THE COTINGUIBA FORMATION	10.22564/16cisbgf2019.291
+423975	An effective model for Tight gas sands	10.1190/igcbeijing2014-251
+424004	High precision quasi 3-D quantitative reconstruction of sound velocity image from the transmitted data around a single r	10.1109/ultsym.1996.584312
+424391	Study of Coupled Acoustic Wave Propagation in a Circular Metal Pipe for the Correlation Method	10.1115/ncad2008-73059
+424397	USE OF ELECTROMAGNETIC ACOUSTIC TRANSDUCERS (EMATS) FOR CEMENT BOND LOGGING OF GAS STORAGE WELLS	10.1063/1.2902746
+424461	Application of multipole array acoustic logging in volume fracturing effect evaluation	10.1190/bhgp2020-30.1
+424581	An experimental study of true triaxial stress-induced deformation and permeability anisotropy in sandstones
+424590	Ground condition monitoring using friction generated acoustics
+425373	Ultrasonic computed tomography for anisotropic materials characterization	10.1109/ultsym.1993.339490
+425444	Growth of inhomogeneities in a pulsed self-sustained discharge	10.1070/qe1988v018n01abeh011225
+425511	NUMERICAL MODELING OF ELECTROACOUSTIC LOGGING INCLUDING JOULE HEATING	10.1142/s0129183111016622
+425695	Acoustic detection of a non-metallic object embedded in a ground material	10.1121/1.422313
+425731	Fast inversion of formation permeability from stoneley wave logs using a simplified Biot-Rosenbaum model	10.1190/1.1822624
+425804	Application of time-frequency analysis to landmine detection using a laser Doppler vibrometer	10.1121/1.429131
+425881	Validation of a New Approach to Condition Monitoring of Offshore Structures - Aspects of a Scale Model	10.1046/j.1475-1305.2003.00105.x
+425936	Research on Leak Monitoring Technology for Product Oil Pipeline	10.1115/ipc2012-90117
+425972	EVALUATION OF ARRAY SONIC LOGGING EFFECTS IN CASED HOLES
+426112	Vibroacoustic Technology for Real Time Leak Detection in Marine Terminals and Tank Farms	10.4043/34640-ms
+426124	Geochemical, petrophysical and petrographical dataset of fractured Variscan granites of the Cornubian Batholith, SW Unit
+426130	Enhanced Well Integrity Monitoring Using A Novel Acoustically Responsive Cement	10.4043/31719-ms
+426134	Detection of Leakage and Illicit Tapping by Means of Vibroacoustic Technology in a Challenging Regional Scenario	10.2118/216417-ms
+426162	Development of effective medium models for quantification of elastic properties and modeling of velocity dispersion of s	10.15781/t2j40d
+426321	Photon-density-wave diffraction tomography	10.1364/oam.1993.mx.3
+426429	The types of acoustic excitations in two-condensate relativistic superfluid systems	10.1063/1.593526
+426716	Looking for Leaks in all the Small Spaces	10.1115/1.2000-jul-4
+427009	Nonlinear Self-Modulation in Newtonian Gravity	10.1143/ptp.95.51
+427184	MAET with Magnetic Field Measurements Using Circular and Figure-of-Eight Coils	10.1109/biocas58349.2023.10389086
+427334	Effects of Intermittent Inelasticity when Propagating Seismic Wave in Low Velocity Zone	10.17073/2500-0632-2019-1-31-41
+427427	Inverse Solution of Thermoacoustic Wave Equation for Cylindrical Layered Media	10.3389/fphy.2022.736555
+427503	Coal Bed Gas Productivity Prediction By Stoneley Wave Analysis	10.2118/129020-ms
+427531	Experimental Studies Of Electroseismic Conversion In A Fluid-Saturated Porous Medium
+427557	Deployment of a Remote Acoustic Monitoring System for Pipeline-Asset Integrity	10.2118/1215-0072-jpt
+427592	Modeling the Effects of Hydraulic Fracturing on Borehole Acoustic Measurements	10.56952/arma-2022-0757
+427645	APPLICATIONS OF ACOUSTIC IMAGE LOGS	10.2523/39013-ms
+428460	Channel characterization of drill string acoustic wireless telemetry using a novel high-precision integration algorithm	10.1190/segam2016-13970841.1
+428561	Laser-induced acoustic landmine detection	10.1121/1.4780323
+428637	Advances in Acoustic Methods for Locating Leaks in Plastic Pipe and Trunk Mains	10.1061/41069(360)48
+428787	The influence of confining pressure on the cementation index m and the saturation index n of carbonate reservoir	10.1190/igc2018-299
+428804	Improving Pipeline Leak Detection Accuracy by Constructing a Multistate Leakage Sounds Training Set	10.1061/jpsea2.pseng-1864
+430106	Investigation on the scale effect of the rock-electricity parameters of fracture-cave carbonate	10.1190/carbonate2017-04
+430671	Acoustic Properties of Shale With Variant Water Activity	10.26153/tsw/7743
+432156	Three-dimensional time-domain full-waveform inversion for ring-array-based ultrasound computed tomography	10.1121/10.0019132
+432212	Analysis of acoustic wave transmission characteristics in underground coal mine drill pipe
+432502	Progress in the study of acoustic effects and precursor characteristics during spontaneous combustion of coal
+432903	Development of Software Defined Radio Protocol for Acoustic Communication on Pipes	10.2172/1480537
+432914	Some New Exact Wave Solutions For The ZK-BBM Equation	10.6180/jase.202307_26(7).0009
+432933	ELECTROKINETIC WAVE PHENOMENA IN FLUID-SATURATED GRANULAR MEDIA
+433048	Practical aspects of acoustic plastic pipe location	10.2172/10177708
+433124	JSATS Decoder Software Manual	10.2172/1097937
+433700	ANALYTICAL SOLUTION FOR THE PROPAGATION OF GUIDED ACOUSTIC WAVES IN MULTILAYERED CYLINDERS APPLIED TO THROUGH-TUBING CEM	10.17771/pucrio.acad.49662
+434271	Improved photoacoustic images via wavefront shaping modulation based on the scattering structure: retraction.	10.1364/oe.484081
+434612	Free-space optical multiplexing scheme based on acousto-optic deflector (AOD) with orbital angular momentum.	10.1364/oe.547165
+434807	Single to multiple acoustic vortex excitations in the transition to defect-mediated dust acoustic wave turbulence.	10.1103/physreve.101.023210
+434870	Response characteristics of drill-string guided wave in downhole acoustic telemetry	10.1088/1674-1056/ac8e98
+434891	Research on the 3D Reverse Time Migration Technique for Internal Defects Imaging and Sensor Settings of Pressure Pipelin	10.3390/s23218742
+438408	Wavelet best basis compressed sensing of ultrasonic guided waves	10.1117/12.2009683
+439831	Holographic Fluids with Vorticity and Analogue Gravity	10.1007/jhep11(2012)121
+443721	Experiments on the focusing and use of acoustic energy to accelerate polymer healing	10.1117/12.914756
+444324	Study on Sound Propagation Performance of Mechanized Coal Gangue-Fine Sand Filling Body	10.1155/2023/4904326
+444388	Excavation equipments classification based on short-time frame acoustic energy ratio	10.1109/ccdc.2016.7531307
+444574	Amplitude effects on seismic velocities: How low can we go?	10.1063/1.5079972
+445137	Time Reversal Acoustic focusing with random reverberator	10.1121/1.2933872
+445432	Case Studies on Multistring Isolation Evaluation in P&A Operations	10.30632/pjv62n6-2020a7
+445437	3D Distributed Fibre Optic Sensing Characteristics of Well Leaks: A Dynamically De-Spooling Fibre Leak Library	10.2118/226439-ms
+447147	Identifying cracks in LY12 aluminum alloy plates based on nonlinear time reversal acoustics
+447182	3D Conductivity Reconstruction of Magnetoacoustic Tomography with Magnetic Induction Based on Time Reversal Method
+447244	Application of Time-Reversal Acoustics to Medical Ultrasound Imaging	10.1007/978-981-16-3235-8_15
+447269	Time reversal method for thermoacoustic acoustic tomography in elastic media: convergence with sharp observation time
+447296	The application of time reversal mirror based on pseudo-spectrum time domain for microwave-induced thermo-acoustic tomog	10.1109/aps.2008.4619690
+447359	Three-Dimensional Image Reconstruction in Microwave Induced Thermo-Acoustic Tomography Using Time Reversal Mirror Techni	10.1109/icbecs.2010.5462515
+447367	Acoustic Longitudinal Field NIF Optic Feature Detection Map Using Time-Reversal & MUSIC	10.2172/899101
+447395	Imaging changes in scattering media from Time Reversal of the Coda wave Difference (TRECOD)	10.1080/17455030.2011.630760
+447445	Simulation-aided time-reversal analysis for defect reconstruction in anisotropic materials	10.1784/insi.2019.61.11.669
+447491	Time-Reversal Acoustics and Superresolution	10.1002/9781119941088.ch5
+447528	Optimizing the spatial extent of long-duration broadband noise signals using time reversal.	10.1121/10.0041760
+447537	Generation of ultrasound radiation force with the use of time reversal acoustics principles	10.1121/1.4785687
+447571	Acoustic Emission Localization in a Composite Stiffened Panel Using a Time Reversal Algorithm	10.4028/www.scientific.net/kem.471-472.910
+447592	Acoustic emission source localization in anisotropic structures with diffuse field conditions using a time reversal appr	10.1117/12.882622
+447603	Model-based time reversal method for photoacoustic imaging of heterogeneous media	10.1121/1.2933292
+447608	Application of time reversal acoustics focusing for nonlinear imaging ms	10.1121/1.4784479
+447712	Research on Acoustic Emission Source Location Imaging in Aluminum Alloy Plate-type Structure	10.1520/jte20180831
+471803	Relationship between Physical and Mechanical Parameters and Acoustic Wave Velocity of Daciteporphyry
+472353	Influence of Temperature and Atmospheric Pressure on Nonlinear Elasticity of Rock	10.1088/1742-6596/2651/1/012132
+472531	Comparison of different rock physics models for acoustic velocity	10.33030/geosciences.2024.01.006
+472913	Acoustic wave propagation in cracked porous rocks and application to interpreting acoustic log data in tight formations	10.1121/1.4708705
+472965	Exploring stress-dependent acoustic velocity hysteresis in rocks	10.35925/j.multi.2026.1.1
+473193	Monitoring of damage processes in cemented granular materials with acoustic emissions and seismic velocity reduction	10.5194/egusphere-egu2020-21891
+473299	Multiscale acoustics in dense granular media; geophysical implications	10.1121/10.0018341
+473400	Propagation characteristics of acoustic waves in a borehole surrounded by a viscoelastic medium with horizontal cracks	10.1007/s11770-021-0966-3
+473538	In-situ assessment of stress-dependent dynamic elastic properties: concept and modeling results	10.56952/arma-2025-0088
+473685	Sand production prediction of deep gas wells in Bashijiqike Formation of the Keshen block	10.1088/1755-1315/861/6/062062
+473727	Damage detection in a laboratory-scale wellbore applying Time Reversal and Nonlinear Elastic Wave Spectroscopy (TR NEWS)	10.1016/j.ndteint.2021.102573
+473790	A Comparative Study of Acoustic Emissions from Pencil Lead Breaks on Steel and Aluminum Substrates Using Signal Analysis	10.2118/221670-ms
+473867	Remote focusing of elastic waves in complex structures using time reversal of acoustic waves	10.1121/1.5067920
+473901	ПОВРЕЖДЕНИЕ КОНСТРУКЦИИ САМОЛЕТА МОЛНИЕЙ ПРИ НАЛИЧИИ ОСАДКОВ НА ЕГО ПОВЕРХНОСТИ	10.26467/2079-0619-2021-24-1-32-41
+473939	Measuring Ultrasonic Velocities and Attenuation of H2 and CO2-Saturated Sands for Deep Saline Reservoirs	10.30632/spwla-2025-0023
+473963	A new model for acoustic-poroelastic coupling of compressional body and Stoneley waves at a fault zone
+475499	Acoustic wave in a medium with point defects	10.3103/s1068337215020127
+475734	Reconstruction of sound speed and absorption coefficient of soft biological tissues by ultrasound tomography	10.1088/1742-6596/2822/1/012002
+475831	An optimal control approach to photoacoustic tomography	10.1109/cdc.2016.7798497
+475917	Existence of kink and anti-kink wave solutions for three physical models in mathematical physics	10.1063/5.0251017
+476001	Robust OFDM System for Drilling Data Transmission Using Acoustic Wave	10.1142/s0218126624500993
+476057	GEOMETRIC PARAMETERS OF BORED PILES DETERMINED BY DUAL CHANNEL ACOUSTIC MEASUREMENTS	10.31675/1607-1859-2020-22-5-173-186
+476070	An Approach for Inverted Shear Acoustic Wave in Slow Formation: A comparison between LWD Quadrupole and Wireline Dipole 	10.22564/19cisbgf2025.045
+476107	Characteristic frequency analysis of valve internal leakage detection based on fiber optic acoustic wave sensor	10.1117/12.3034287
+476109	Monitoring Fracture Saturation using Transportable Acoustic Sources and a Neural Network Differential Autoencoder	10.1088/1755-1315/1124/1/012085
+476116	Scattering of an Acoustic Wave on a Porous Rigid Sphere Containing an Electrolyte in the Pores	10.1007/s11242-023-01910-y
+476180	Wireless Communication for Drilling Using Acoustic Wave Based on MIMO-OFDM	10.1142/s0218126623501773
+476237	Propagation and Interactions of Acoustic Waves in a Waveguide Attached at the Surface of Rock	10.1115/icem2010-40295
+476241	Non-Invasive Partial Discharge Detection in Power Transformers Using PZT-5H and Low-Cost Piezoelectric Sensors	10.1109/icocet66176.2025.11232858
+476312	A Literature Survey on Security Management Policies used in Wireless Domain	10.31142/ijtsrd22854
+476327	Rock failure by thermal stress in gas drilling	10.1504/ijogct.2019.10022852
+476462	Comprehensive evaluation of coal-bearing tight sandstone reservoir logging in the Benxi Formation, east-central Ordos Ba	10.1051/e3sconf/202338504013
+476481	Study on temperature measurement and experiment of loose coal based on acoustic thermometry	10.2298/tsci250429184y
+476491	A novel Bayesian optimal detector-based approach for determining the first arrival time of wire breakage-induced near-wa	10.1007/s13349-024-00810-z
+476581	Analytic Solutions and Conservation Laws of a 2D Generalized Fifth-Order KdV Equation with Power Law Nonlinearity Descri	10.3390/appliedmath5030096
+476633	Acoustic signatures of sonar-based fracture diagnostics in horizontal wells	10.1063/5.0278572
+476700	Электромеханическое воздействие молнии на узлы крепления обшивки самолета	10.26467/2079-0619-2019-22-4-80-90
+476707	Characterising the heterogeneous nature of tufa mounds by integrating petrographic, petrophysical, acoustic and electrom	10.1002/dep2.259
+476713	Robust downhole ultrasonic pitch-catch measurements of compressional and shear wave velocities	10.1121/1.5067785
+476719	A Method of Perforation Depth Investigation Using Borehole Acoustic Logging	10.30632/spwla-2025-0019
+513006	Transducer for detecting rock mass acoustic wave
+513247	Application of Acoustic Wave Leak Detection in Submarine Oil Pipeline
+513432	Pipeline monitoring method based on distributed fiber sensors and acoustic wave
+513457	Improved Method for Computing Underwater Acoustic Wave Induced by Laser Breakdown	10.3788/cjl201239.0402003
+513671	A kind of rock core displacement test system based on magnetostriction acoustic wave transducer
+513688	Investigation of Dynamics of Temporal Distribution of Acoustic Waves Caused by Stick-Slip Process
+513987	Study on Acoustic Wave Propagation in Fractured Rock Mass under High In-Situ Stress of Model Test and Damage Constitutiv
+514235	The volumetric parametric resonance in magnetizable medium	10.26565/2221-5646-2015-81-03
+514406	Remote Control Technology in Intelligent Oil-Well Based on Acoustic Wave	10.4028/www.scientific.net/amr.706-708.912
+514431	Inverse solution of thermoacoustic wave equation for multi-layer planar medium	10.1109/siu.2017.7960730
+514780	Parameters influencing focalization spot in time reversal of acoustic waves	10.1117/12.2178963
+514961	Dependence of time reversal of acoustic waves in plates on mean frequency and plate’s characteristics	10.1007/s00542-016-2834-2
+514967	Finite Element Modelling of Acoustic Waves Propagation in Stone Masonry	10.4028/www.scientific.net/kem.624.123
+514971	An Effect of Elastic-deformation Properties of the Plugging Mixtures on the Acoustic Wave Fields in Evaluating the Cemen	10.3997/2214-4609.20145514
+515148	Shale Porosity Determination Methods and Their Influencing Factors	10.2991/icecee-15.2015.49
+515280	Затухание акустических волн переменной амплитуды в консолидированных породах при гидростатическом давлении	10.18303/2619-1563-2018-1-3
+515343	Sparse Arrays and Image Compounding Techniques for Non-Destructive Testing Using Guided Acoustic Waves	10.1007/s40313-013-0029-y
+515615	Application of Sound Level for Estimating Rock Properties	10.5772/26625
+515619	Evaluation Method for Anisotropic Drilling Characteristics of the Formation by Using Acoustic Wave Information	10.5772/18921
+515639	APLICACIÓN DE LA TÉCNICA DE TOMOGRAFÍA ACÚSTICA PARA LA VISUALIZACIÓN Y ESTIMACIÓN DE LA DENSIDAD DE MICROFRACTURAS EN M	10.18273/revbol.v38n1-2016009
+515649	PHYSICAL FIELDS AS THE DERIVATIVE OF DEFORMATION OF THE MAUNTAIN MASSIF AND TECHNOLOGY OF IT’S MONITORING	10.23671/vnc.2018.4.20159
+515673	Research on the Wireless Sensor Network System Based on Internet of Things	10.2991/iwmecs-15.2015.83
+515762	Pipeline leakage detection using Acoustic Wave Propagation, Reflectometry and CFD
+515813	Use of real time wavelet analysis for processing of acoustic waves in impact-echo measurements
+516015	Research on Wireless Transmission Method of Acoustic Waves in Metal Pipelines	10.1088/1755-1315/440/2/022104
+516030	Plasma Effecton Pulse Parameters of Sound Wave	10.1109/tps.2019.2953237
+516116	Dispersive Traveling Wave Solution for Non-Linear Waves Dynamical Models	10.4236/jamp.2019.710167
+516119	Estimation Method of Sound Speed for Photoacoustic Imaging Systems in 3-Layered Media	10.1109/siu61531.2024.10601002
+516185	Monitoring micro-failures prior to granular avalanches using Diffusive Acoustic Wave Spectroscopy and Grain Tracking	10.1051/epjconf/202534010011
+516308	An example of practical application of information on fracturing according to the well logging data complex and high-tec	10.18599/grs.2018.3.261-266
+516367	Study on Rock Mechanics Parameters of Chang 7 Shale in Longdong Area in Ordos Basin	10.1051/e3sconf/201911803004
+516381	Comparative study between acoustic wave transmission method and low strain reflection method to detect the integrity of 	10.1088/1755-1315/643/1/012177
+516416	A Joint Localization Method Using Multi-Physical Signals for Partial Discharges in Transformer Oil	10.1109/icempe66159.2025.11123080
+516516	Parametrix for the inverse source problem of thermoacoustic tomography with reduced data	10.1088/1361-6420/abde16
+516595	Study on the effect of fracture on acoustic wave attenuation while drilling	10.1109/icmsp64464.2024.10866003
+516658	Experimental Results On the Drill String Design for Borehole Acoustic Communicatio	10.1109/icaaid51067.2022.9799495
+516701	Investigation on Characteristics of Longitudinal Acoustic Wave Propagation in Coal Mine Drill Rods	10.1088/1742-6596/1176/4/042062
+516737	Dispersion of acoustic waves in poroelastic media with azimuthal anisotropy	10.1201/9781003078487-49
+516795	Research on detection technology of squeezed branch and disk pile under boulder geological condition	10.1088/1755-1315/787/1/012098
+516797	Ultrasonic method for testing of power transformers	10.37798/2014631-4169
+516830	Fluid Indicators Based on Velocity Dispersion and Attenuation from Acoustic Waveform in the Carbonate Reservoirs	10.3997/2214-4609.202112441
+516851	Fast 3-D Opto-Acoustic Simulation for Linear Array With Rectangular Elements	10.1109/tuffc.2020.3038622
+516854	ВЛИЯНИЕ УРОВНЯ НАСЫЩЕНИЯ ТРЕЩИНЫ В ЦЕМЕНТНОМ КАМНЕ НА СИГНАЛ АКУСТИЧЕСКОГО МОНИТОРИНГА	10.62994/2072-4799.2025.43.12.007
+516865	Monitoring and Diagnosis System of Downhole Tubing Leakage	10.3233/faia210300
+516899	An experimental method for measuring anisotropic poroelastic Biot’s effective stress parameters from acoustic wave propa	10.1201/9781003078807-126
+516966	Acoustic leak localization method based on signal segmentation and statistical analysis	10.1109/mocast52088.2021.9493349
+516993	Leak detection in an operational underground water distribution network using active acoustics	10.1121/10.0027713
+517036	ACOUSTIC EMISSION TESTING OF POWER TRANSFORMERS INSULATION	10.14489/td.2020.06.pp.040-044
+517175	Improved Description of the Acoustic Wave Parameters - Pressure Relations with New Double Relaxation Models	10.3997/2214-4609.201802583
+517183	Acoustic source localization on finite structures using remote sensors	10.1121/10.0027705
+517208	Mechanism and Simulation Analysis of Acoustic Wave Excitation by Partial Discharge	10.3390/app152111611
+517226	New Prospects of SAP Investigation using Multisensory Passive Spectral Acoustics	10.3997/2214-4609.202154031
+517267	Detection and Assessment of Asphaltene Precipitation/Deposition at Reservoir Conditions and Gas Hydrate Formation in the	10.4043/32494-ms
+517278	Acoustic Positioning of Partial Discharges in High-Voltage Transformer Tank	10.1109/uralcon62137.2024.10718953
+517289	Analysis of logging parameter model of Jurassic complex reservoir in Xinjiang Shenquan Oilfield	10.1051/e3sconf/202132901054
+517309	Developing an Algorithm for Determining Malfunctions in the Measuring Channels of the Acoustic Leak Control System	10.18698/0236-3933-2021-3-100-112
+517318	AI Based Acoustic Wave Monitoring of Rail Defects	10.55041/ijsrem47686
+517330	Wave velocity selection for leakage localization of water pipeline by Variational Mode Decomposition	10.1088/1755-1315/268/1/012054
+517354	Experimental Study of Liquid and Gas Gate Valve Internal Leakage Testing Based on Ultrasonic Signal	10.3390/s25185909
+517379	A Novel Downhole Communication Strategy Using Loading Wave Conduction on Sucker-Rod Pumping System for Intelligent Lifti	10.2118/223122-pa
+517387	Enhancing Subsurface Connectivity: Drill String-Based Communication in Petroleum Wells	10.1109/aict67988.2025.11268707
+517407	Attribute analyses of acoustic emissions in hydraulic fracturing	10.1190/int-2021-0029.1
+517421	Development Of A Supplementary Technique For Determining In Situ Stress Magnitude Using Acoustic Wave Propagation	10.29017/scog.29.1.866
+517442	Effect of Fluid Saturation on Acoustic Wave Velocity for Sandstone Reservoirs	10.1088/1755-1315/221/1/012046
+517464	Experimental validation of time-reversal technique for defect detection in air-filled pipes using high frequency acousti	10.1121/1.5136950
+517493	A new method for acoustic wave correction in shales based on the identification for the bedding textures	10.1190/segam2019-3215649.1
+517498	Field Wide Intervention-Less Reservoir Pressure Data Acquisition through the Application of Echometer - A Case Study	10.2118/215199-ms
+517545	The Role of Clay Minerals in the Petrophysical Properties of Carbonate Rocks from the Cotinguiba Formation (Sergipe-Alag	10.11137/1982-3908_2023_46_48599
+517546	A method for locating acoustic emission events using amplitude stacking weighted waveform correlation	10.1121/2.0001017
+517563	ULTRASONIC ANGLE-DEPENDENT REFLECTIVITY IN COMPLEX ROCKS FOR IMPROVED INTERPRETATION OF SONIC AND ULTRASONIC LOGS	10.30632/spwla-2021-0058
+517569	Modern estimation methods of cementation quality	10.25689/np.2023.1.169-178
+517570	Petrophysical models of deposits of the Menilite suite of the Oligocene flysh of the Carpathians and the Precarpathian d	10.15407/ggcm2021.03-04.033
+517575	Evaluation of optoacoustic response with a combined Monte Carlo optical and acoustic simulation approach	10.1121/1.5136543
+517580	Acoustic Properties of Carbonate: An Experimental and Modelling Study	10.2118/194753-ms
+517593	Behind Casing Gas Identification Using Ultrasonic Wireline Logs: An Overview of Multiwell Field Plug and Abandonment Stu	10.2118/199180-ms
+517596	A Data-Driven Method for Formation Slowness Estimation Behind Casing	10.30632/spwla-2024-0059
+517598	Criticism of the Big Bang Theory Based on Shouyuan Chen Effect	10.12677/aas.2019.73005
+517602	Amplification and generation of electromagnetic radiation during the passage of acoustic waves through igneous rocks	10.46698/vnc.2023.36.10.003
+517604	Cleaned Hydrophone Array Logging Data Aids Identification of Wellbore Leaks	10.2118/0722-0059-jpt
+518049	A new method for constructing dynamic-static conversion models for rock mechanics based on acoustic wave propagation cha	10.1016/j.jappgeo.2025.106083
+518884	Acoustic Wave Strategy to Enhance Free-Space Optics Link Performance in Fog Conditions	10.1109/lpt.2025.3572356
+519086	A Methodology for Non Destructive Reconstruction of Multilayer PCBs Using Thermal Waves	10.1109/melecon56669.2024.10608571
+519144	Real-Time Detection of Railway Faults Using Edge-Based Machine Learning	10.1109/icrteect67512.2025.11448965
+519165	Dispersion of Acoustic Waves in Xenon Acoustoplasma in the Region of Non-Axial Acoustic Modes	10.1134/s1068337225700586
+519418	Reactor Fault Diagnosis Based on CNN-LSTM Hybrid Neural Network	10.62517/jes.202402414
+519481	Investigation of acoustic leak imaging method for detecting multiple gas leakage points	10.1117/12.3101816
+519552	Tubing eccentricity evaluation using the third interface echo	10.1190/image2025-4311915.1
+519722	Methodology of measurement of soil nano-vibrations using a laser Doppler vibrometer for the detection of buried explosiv	10.15407/spqeo28.04.486
+519743	Reconstructing effective ultrasound transducer models via distributed source inversion	10.2139/ssrn.6478962
+519771	Numerical Simulation of Hydrogen Leakage Acoustic Waves from Fuel Cell Ships	10.1109/ictis68762.2025.11214800
+519875	Development of an Acoustics-Based Gas Leakage Sensing Approach	10.1115/smasis2024-140365
+519919	Solitonic Dynamics in the Westervelt Equation for Ultrasound Imaging Through the Exponential Expansion Method	10.1002/mma.70402
+519950	Acoustic emission source localization of discontinuous cylinder structure based on STFT-energy spectrum	10.1088/1361-6501/ae2349
+519953	Analysis of infrasound measurement of liquid levels during drilling: a numerical study	10.1117/12.3038315
+520189	Analysis of the Brasiliano Oregeny (Deformation Event) Impacts on the Carbonate Rocks Resistance	10.56952/arma-2025-0616
+520302	Experimental Investigation of Acoustic Signal Characteristics of Blockages in Highway Tunnel Drainage Pipelines Using Di	10.3390/app16010491
+520414	Simultaneous Distributed Acoustic and Temperature Sensing for Robust Leakage Detection in Gas Pipelines	10.1109/jlt.2026.3671630
+520436	Acoustic Wave Radiation Simulation and Broadband Acoustic-Enhanced Sensing of Corona Discharge	10.1109/tdei.2026.3696924
+520524	Wireless Noise Monitoring System for Boiler Steam Leak Detection	10.1109/icees67011.2025.11213007
+520547	DEVELOPMENT OF A NEW GEOPHYSICAL RESEARCH DEVICE BASED ON THE PULSE METHOD OF ACOUSTIC WAVE PASSAGE AND LABORATORY RESEA	10.14489/td.2025.09.pp.024-034
+520559	Dual-frequency acoustic emission of free bubble discharge in oil paper insulation: from acoustic wave to discharge evalu	10.1109/tdei.2025.3646176
+520576	Estimation of the characteristics of wave propagation in the water pipe using continuous wavelet transform	10.1038/s41598-025-16503-6
+520607	Influence mechanism of adjacent formation interfaces on acoustic wave modes in horizontal wells	10.1016/j.petsci.2026.04.027
+520652	A Full Pulse Acoustic Monitoring Method for Detecting the Interface During Concrete Pouring in Cast-in-Place Pile	10.3390/app152011205
+520659	Using acoustic emissions to enhance rodent locomotion analysis in an open field	10.1117/12.3009779
+520660	Physics-consistent denoising of full-field photoacoustic displacement maps using an adaptive residual attention network	10.1016/j.pacs.2026.100829
+520727	Physics-Informed Semi-Supervised Transmission Towers Bolt Detection and Localization Using Acoustic Wave Generator	10.1109/tim.2026.3660449
+520733	A Novel Method For Corona Discharge Detection Under Low-Pressure Conditions Using Laser Speckle Pattern	10.64252/2wh49079
+520734	Enhancing Leak Location in Buried Water Pipes using Array Signal Processing Techniques: the Effect of Wave Velocity Vari	10.1088/1742-6596/2647/8/082011
+520752	Research on attenuation rate correlation calibration method based on acoustic variable density logging	10.1038/s41598-024-74639-3
+520758	Application of Large-Scale Array Acoustic System Performance Detection Technology Based on Embedded ARM7 + uClinux Platf	10.14569/ijacsa.2026.0170406
+520785	Detection of Water Surface Acoustic Waves Using Sinusoidal Phase Modulation Interferometer and Prenormalized PGC-Arctan 	10.3390/photonics11030200
+520807	Formation Waves Decoupling Network: Enhancing Cementing Quality Evaluation in Fast Formations	10.30632/spwla-2025-0088
+520817	Modelling of Location Uncertainties of Leakages in Pressurized Buried Water Mains Using Leak Noise Correlator (LNC)	10.3390/w18050588
+520820	An Integrated Governance Technology Based on Magnetic Steering System for Cementing Plug in Open-Hole Section of Undergr	10.2118/218685-ms
+520834	Construction of an acoustic information transmission system of a horizontal directional drilling device	10.18127/j00338486-202402-18
+520843	The Role of Salt Dome Characterization in Developing Salt Caverns for Underground Hydrocarbon Storage: A First Case Stud	10.2118/229643-ms
+520850	Next-Gen Fracture Diagnostics: AI-Decoded Water Hammer Physics for Adaptive Design and Field-Wide Optimization	10.2118/230381-ms
+531239	Enhancement of DAS sensitivity with acoustic metasurface	10.1117/12.3063412
+537390	Acoustic Geolocation of Microsystems in Downhole Environments	10.1109/sensors59705.2025.11330912
+538708	Intelligent natural dump flooding well-Case study from the area of the western Persian/Arabian Gulf and possible applica	10.17794/rgn.2020.4.3
+538821	CFD-Based Reliability Assessment of Surface Acoustic Sand Detectors in Mature Fields	10.2118/230430-ms
+540536	Vibroacoustic Methods for Wheel-Flat Detection: Toward Safer and More Energy-Efficient Rail Transport-A Review	10.3390/app16042017
+558516	Research on Testing the Quality of Rock Mass with Boring Elastic Modulus Instrument and Acoustic Wave Instrument
+558806	Borehole Acoustic Waveform Logging	10.1007/978-1-4757-5230-4_4
+559360	Interaction of acoustic waves in conductors under stochastic conditions	10.1063/10.0032739
+559763	Acoustic wave velocity modelling in sedimentary sequences	10.1071/eg00401
+560268	ACOUSTIC WAVE METHOD APPLIED TO HIGHWAY QUALITY INSPECTION
+560468	Application of Acoustic Wave Logging to Jixi Coal Field Exploration
+560543	Emission from a charged particle passing above a Rayleigh acoustic wave
+560604	Application of Acoustic Wave Formation Factors Formula to Wenliu Oilfield
+560860	Acoustic Wave Velocity Measurement on Carbonate Rocks from a Middle-East OilReservoir
+560873	Application of inter-borehole acoustic wave method in probing deep cracks of concrete
+561033	The effects of bonding conditions on the propagation of acoustic waves along a cased borehole
+561051	Exploration of Rock Mass Disfigurement for a Hydropower Station Dam Site by Acoustic Wave Test
+561071	EXPERIMENTAL STUDY ON EVALUATION OF FORMATION DRILLABILITY ANISOTROPY BY ACOUSTIC WAVE VELOCITY
+561074	Application of acoustic wave test in excavation of dam foundation of Nuozadu Hydropower Station
+561162	Identification of Partial Discharge Location Based on Propagation Properties of Acoustic Waves in GIS
+561225	THE ANALYSIS OF ACOUSTIC WAVE ANOMALY FOR STRESS RELEASE REBOUND TENSION FISSURE PLANE OF DAM FOUNDATION
+561321	APPLICATION OF ACOUSTIC WAVES IN DETECTION OF THE LEAKAGE POSITION AND FLOW RATE IN A GAS DISTRIBUTIONPIPELINE
+561327	Experimental study on the speed characteristics of the acoustic wave in sedimentary Facies transition rock mass
+561458	Estimation of permeability distribution in rock mass from acoustic wave tomography using frequency-velocity dispersion r
+561522	The Effects of Acoustic Waves on Stick Slip Behavior in Sheared Granular Media and Their Implications for Earthquake Rec
+561588	A method of determining the depth and thickness of subterranean hydrocarbon reservoirs with one or more reservoir horizo
+561699	DTRS57-04-C-10016 Piezo Structural Acoustic Pipeline Leak Detection System	10.55274/r0011892
+561712	Acoustic wave propagation in a medium containing small-scale rigid cracks	10.3997/2214-4609.201408868
+561728	Scattering of photon density waves within the Born approximation	10.1109/cleoe.1994.636506
+561826	Application of frequency dependent parameters of acoustic waves for solving cement bond logging problems	10.3997/2214-4609.20147333
+562185	Penetration of the Acoustic Waves In a Cased Borehole	10.1190/1.1815748
+562211	The effect of acoustic waves on stick-slip behaviour in sheared granular media, with implications to earthquake processe	10.1121/1.2933601
+562225	Analysis of Acoustic Wave Due to Gas Leakage in Buried Gas Pipe	10.1115/detc2009-86743
+562332	Experimental investigation of time-reversal of photo-acoustic waves	10.1117/12.646132
+562392	Locating Impact on Thick Plates by Acoustic Wave Analysis	10.1115/esda2008-59508
+564709	Harmonic Analysis: Six-Segment Downhole Acoustic Waveguide	10.1002/9781118831724.ch2
+564710	Harmonic Analysis: Six-Segment Downhole Acoustic Waveguide	10.1002/9781119479307.ch2
+566011	Simulation Analysis of Partial Discharge Ultrasound Propagation Characteristics in Three-Core Medium Voltage Cables	10.1088/1742-6596/3229/1/012051
+566083	Possibilities of Full Waveform Inversion as an imaging method in heterogeneous solids	10.58286/27298
+566188	Evaluation of Pipe Leakage Based on Ultrasonic Guided Waves and Deep Learning	10.1109/icbaie66852.2025.11326588
+566314	Improved guided-wave acoustic defect detection and localization in pipes under varying temperature conditions using deep	10.1016/j.jpse.2025.100395
+566359	An Explainable Artificial Intelligence Model for Top of Cement Identification	10.2118/214944-ms
+570428	Broadband time reversed acoustic focusing and steering system	10.1121/1.4784487
+570800	Noise suppression via controlled ion acoustic wave propagation	10.1007/s11431-025-3123-5
+580057	Amplitude Dependence of the Parametric Interaction Components inside the retrofocusing area with Nonlinear Time Reversal	10.1063/1.2956273
+580391	Guided wavefield reconstruction from sparse measurements	10.1063/1.4940600
+585764	EMITTING OF PHASE CONJUGATE ULTRASOUND WAVE INTO LIQUID BY PARAMETRICALLY EXCITED FERRITE	10.1051/jp4:19921195
+586423	Coherent backscattering enhancement in cavities. Highlights of the role of symmetry	10.1121/1.3557029
+586737	A time reversal algorithm in acoustic media with Dirac measure approximations	10.1088/1361-6420/aaaca9
+586972	Localization of a small change in a multiple scattering environment without modeling of the actual medium	10.1121/1.3652859
+587135	A reconstruction algorithm for ultrasound-modulated diffuse optical tomography	10.1090/s0002-9939-2014-12090-9
+587632	High-resolution deconvolution applied to non destructive testing
+587799	Geophysics Meets Medicine: The Game-Changing Impact of Earth Science Techniques on Modern Imaging and Diagnostics
+588134	Breaking the resolution limit for acoustic imaging using positivity and sparsity	10.48465/fa.2020.0375
+588461	Acoustic probing and triggering of frictional instability in sheared granular layers
+588622	Precursors and triggering mechanisms of granular avalanches	10.1016/j.crhy.2015.01.002
+588987	acoustic probing of elasticity in the bulk of tilted granular layers-precursors of avalanches
+589188	Localization of walking load in concrete slabs
+589409	Suivi de dégradation de pierres du patrimoine par ondes acoustiques
+590332	Utilising a learned forward operator in the inverse problem of photoacoustic tomography
+590633	Remote excitation of thin plates using an acoustic time reversal mirror	10.48465/fa.2020.1020
+590986	Développement de méthodes numériques pour l'imagerie de sources otpoacoustiques en milieu solide	10.70675/a43ce2b9z260cz4512z9a41z5e120c1ee19a
+592010	Small-scale physical modeling of seismic-wave propagation using unconsolidated granular media	10.1190/geo2014-0129.1
+592445	Simulation numérique de l'interaction laser à haut flux - plasma par méthode semi-lagrangienne
+600798	Sound Propagation in a Uniform Superfluid Two-Dimensional Bose Gas
+601021	Estimation of impregnation rate of polymer-impregnated concrete based on sound propagation
+601040	Supplemental Material for : Sound propagation in a uniform superfluid two-dimensional Bose gas
+601990	Research on the 3D Imaging Method for Ultrasound Phased Array forward-looking imaging in wellbores	10.1109/spawda63926.2024.10878825
+602478	Safety state identification of concrete pumping pipeline based on multi-channel audio signals	10.1051/e3sconf/202019801001
+602976	Desenvolvimento de um tomógrafo ultrassônico para simulação do monitoramento dinâmico de injeção de CO2 em reservatórios	10.1590/s0103-17592012000400003
+603552	Well-Posedness, General Stability, and Numerical Analysis of a Nonlinear Thermodiffusive Timoshenko System with Second S	10.1002/zamm.70488
+604068	Identification of Fluid Movement in the Formation and Behind Casing Through the Use of Thermal and Acoustic Energy from 	10.15530/urtec-2023-3969580
+604646	Automatic Training Data Selection for Autoencoder-based Acoustic Defect Detection Robust against Class-Imbalance	10.1109/sii64115.2026.11404622
+605062	Pipeline Defect Detection Using Artificial Intelligence-Based Active Acoustic Sensing	10.1115/ipc2024-131698
+605288	Optimization of time-reversal acoustic focusing	10.1121/1.4808642
+605343	Time reversal acoustic focusing with liquid-filled reverberator	10.1121/1.4781927
+605353	Dynamic time reversal acoustic focusing of ultrasound for biomedical applications	10.1121/1.4806612
+605406	Time-reversal acoustic focusing system based on the liquid-filled acoustic resonator	10.1121/1.4786802
+605418	Evaluation of local nonlinearity using time reversal acoustic focusing	10.1121/1.2935626
+605433	Advances in biomedical applications of time reversal acoustic focusing of ultrasound	10.1121/1.4830727
+605454	Time Reversal Acoustic focusing using layered membranes structure	10.1121/1.2934201
+605457	Radiation force produced by time reversal acoustic focusing system	10.1121/1.4777525
+605816	High-Accuracy Deformation Identification in Complex Completions Using High-Resolution Acoustic Imaging	10.2118/227429-ms
+605817	Revolutionizing Complex Casing Integrity Analysis in the Middle East Using High-Resolution Acoustic Imaging	10.2118/222949-ms
+605846	Revolutionizing Complex Casing Integrity Analysis in the Middle East Using High-Resolution Acoustic Imaging	10.30632/pjv66n4-2025a6
+605978	CASE STUDIES ON MULTI-STRING ISOLATION EVALUATION IN P&A OPERATIONS	10.30632/spwla-2021-0108
+605979	For Permanent Plug and Abandon Operations, There is No Acceptable Level of Leakage. Can a Noise Tool be Used to Define N	10.2118/212889-ms
+605985	Innovative Application of Acoustic Emission Monitoring of Multiphase Flow in Intelligent Completions	10.30632/pjv67n3-2026a10
+605989	A New Approach To Cement Evaluation Using Passive Acoustic Methods Directly Analyses The Performance Of The Barrier By D	10.2118/194291-ms
+606002	Real-Time Sand Transport Detection in an Offshore Hydrocarbon Well Using Distributed Acoustic Sensing-Based VSP Technolo	10.3390/technologies14030175
+606011	Fishing in the Dark: Optimizing GOA Fishing and Gas Lift Mandrel Inspections Using High-Resolution Acoustic Imaging	10.2118/231324-ms
+606020	Restoration of High-Temperature Well Integrity via Real-Time Coiled Tubing Patch Application	10.2118/211249-ms
+606025	Zonal Flow Profiling and Water Source Identification Using Coiled Tubing Deployed PLT Under Live ESP Conditions in Highl	10.2118/232341-ms
+606052	Slim Dual Barrier Cement and Corrosion Evaluation: The Deployment in Developed Fields in the Middle East	10.2118/232728-ms
+610987	A new time reversal technique for photo-acoustic tomography in a cavity
+611220	Acoustic Imaging of Delaminations and Cracks Using Time Reversal and Nonlinear Spectroscopy Techniques
+611291	Accepted manuscript NonLinear based Time Reversal Acoustic applied to crack detection: Simulations and Experiments
+611312	Review of the Current Application of Nonlinear Acoustics and Time Reversal Acoustics in Material Defects Identification	10.3901/jme.2009.01.001
+611400	Research and Discussion on Acoustic Emission Source Localization Method of Anisotropic Glass Fiber Reinforced Plastics P	10.2139/ssrn.4353982
+611526	SELF FOCUSING WITH "TIME REVERSAL" ACOUSTIC MIRRORS	10.1007/978-1-4615-3692-5_7
+611577	The Impulse Response of a Resonant Phase conjugator
+611696	Implementation of time reversal method (TRM) and its application to magnetoacoustic tomography (MAT)	10.1109/bmei.2010.5639503
+611740	Non-invasive aberration correction and adaptive ultrasound imaging with a time reversal virtual array	10.1515/teme-2021-0062
+611749	Resolution of the time reversal method for acoustic emission events recovery in core samples	10.18303/b978-5-4262-0102-6-2020-063
+611780	Numerical Comparison of Time-Reversal and Equal path Methods for Transcranial Ultrasonic Bifocal Focusing	10.1109/cme67420.2025.11239050
+611789	Digital Core: Time Reversal Modeling of Acoustic Emission Events	10.2113/rgg20194152
+611821	Reconstruction of the Acoustic Emission Events in a Core Sample by Time Reversal Mirror	10.3997/2214-4609.202053097
+611896	Use of Rayleigh wave dispersion to localize its source	10.7868/s3034500625010132
+611909	Acoustophoresis in suspensions with local and time-discrete sound fields based on the time reversal technique	10.5194/jsss-11-117-2022
+612159	Exploring ways to maximize the amplitude of steady state broadband noise signals using time reversal in order to excite 	10.1121/10.0018215
+612174	Burst Localization in Urban Water Supply Networks Using Acoustic Time Reversal Technique	10.1061/9780784486382.027
+612299	Flaw detection of wellbore systems by combining time reversal methods and nonlinear acoustic measurements	10.1121/1.5014939
+612415	Acoustical imaging by time reversal	10.1121/1.420204
+612441	Non-contact acoustic imaging using single element transducer applied by time reversal focusing	10.1121/1.4970990
+612491	Broadband propagation and photoacoustic time reversal imaging using k-space methods	10.1121/1.4709123
+612515	Flexible tools for time reversal acoustics focusing applications	10.1121/1.2942748
+612530	Limited-view signal recovery with frequency-aware denoising diffusion and geometry-integrated masked autoencoders for X-	10.1016/j.pacs.2026.100826
+612536	Wide band time reversal acoustic nonlinear diagnostics	10.1121/1.2935612
+612543	Time reversal acoustic receiver.	10.1121/1.4782760
+612638	Sound-Speed-Driven Diffusion Reconstruction for Sparse X-ray-Induced Acoustic Computed Tomography	10.1109/icftic68075.2025.11324891
+612662	Comparison of time reversal acoustic and prefiltering methods of focusing of tone burst signals	10.1121/1.4777519
+612682	A novel defect localization method based on time reversal focusing method and Akaike information criterion with AE techn	10.1109/yac63405.2024.10598696
+612714	A location and detection method for shallow layer diseases of murals based on time inversion: digital holography collabo	10.1117/12.3073079
+612730	Time-Reversal Mirror inside a granular suspension: a way of measuring the ultrasound diffusion coefficient
+612771	Localisation of continuous acoustic emission sources using time-reversal signal processing	10.1784/insi.2025.67.3.140
+612830	Acoustic time reversal in granular media	10.1121/1.4950506
+612922	Toward Noninvasive Mapping of Diffuse Scattering in the Presence of Motion	10.1177/0161734619899885
+612997	Pipeline Internal Surface Detection based on Convolutional Neural Networks and Code Wave Time-Frequency Transform	10.1088/1742-6596/2639/1/012065
+613005	SIMULATION RESEARCH ON MAGNETOACOUSTIC CONCENTRATION TOMOGRAPHY WITH MAGNETIC INDUCTION BASED ON UNIAXIAL ANISOTROPY OF 	10.2528/pierc21071201
+614937	Technology Focus: Drilling Systems Automation and Management (February 2019)	10.2118/0219-0061-jpt

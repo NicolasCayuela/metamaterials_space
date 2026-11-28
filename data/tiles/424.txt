@@ -1,0 +1,906 @@
+544	Isogeometric Analysis of Structural Vibrations	10.1016/j.cma.2005.09.027
+553	Thin Plates and Shells: Theory: Analysis, and Applications	10.1115/1.1483356
+2203	A Deep Collocation Method for the Bending Analysis of Kirchhoff Plate	10.32604/cmc.2019.06660
+3458	THE THEORETICAL CONNECTION BETWEEN MORI-TANAKA'S THEORY AND THE HASHIN-SHTRIKMAN-WALPOLE BOUNDS	10.1016/0020-7225(90)90111-u
+3491	Elastic theory of unconstrained non-Euclidean plates	10.1016/j.jmps.2008.12.004
+3879	A symmetry invariant formulation of the relationship between the elasticity tensor and the fabric tensor	10.1016/j.mechmat.2012.07.004
+5903	New variational principles in plasticity and their application to composite materials	10.1016/0022-5096(92)90050-c
+6216	Thin Plates and Shells	10.1007/978-1-4757-3546-8_3
+9283	Analysis of Thin Plate Structures Using the Absolute Nodal Coordinate Formulation	10.1243/146441905x50678
+9570	Handbook of Thin Plate Buckling and Postbuckling	10.1201/9781420035650
+11347	Elastic buckling of thin plates with holes in compression or bending	10.1016/j.tws.2009.05.001
+11952	An exact solution for the free vibration analysis of laminated composite cylindrical shells with general elastic boundar	10.1016/j.compstruct.2013.06.002
+13383	Thin Plates and Shells	10.1007/978-1-4614-4833-4_8
+14120	Postbuckling analysis of functionally graded plates subject to compressive and thermal loads	10.1016/j.cma.2010.01.008
+17166	Active vibration control of GPLs-reinforced FG metal foam plates with piezoelectric sensor and actuator layers	10.1016/j.compositesb.2019.05.060
+17371	Gaussian expansion for the vibration analysis of plates with multiple acoustic black holes indentations	10.1016/j.ymssp.2019.05.024
+23844	An Introduction to the Mathematical Theory of Dynamic Materials	10.1007/0-387-38280-1
+24947	The harmonic response of rectangular sandwich plates with multiple stiffening: A flexural wave analysis	10.1016/0022-460x(91)90111-v
+26116	Investigations on flexural wave propagation and attenuation in a modified one-dimensional acoustic black hole using a la	10.1016/j.ymssp.2017.10.036
+26528	Sound radiation of a beam with a wedge-shaped edge embedding acoustic black hole feature	10.1016/j.jsv.2018.10.009
+26786	Coupled estimates for the bulk and shear moduli of a two-dimensional isotropic elastic composite	10.1016/0022-5096(93)90006-2
+26867	A 2D Daubechies wavelet model on the vibration of rectangular plates containing strip indentations with a parabolic thic	10.1016/j.jsv.2018.04.042
+27185	Influence of homogenization schemes on vibration of functionally graded curved microbeams	10.1016/j.compstruct.2019.02.089
+27982	Semi-analytical solutions to buckling and free vibration analysis of carbon nanotube-reinforced composite thin plates	10.1016/j.compstruct.2016.02.025
+29512	Static analysis of non-uniform 2D functionally graded auxetic-porous circular plates interacting with the gradient elast	10.1016/j.ast.2018.01.036
+29754	Buckling transition and boundary layer in non-Euclidean plates.	10.1103/physreve.80.016602
+29755	Mathematical Analysis of Thin Plate Models	10.1007/978-3-642-51761-7
+30614	Comparison of model potentials for molecular-dynamics simulations of silica	10.1063/1.2038747
+31032	Ab initio elastic properties of talc from 0 to 12 GPa: Interpretation of seismic velocities at mantle pressures and pred	10.1016/j.epsl.2008.07.047
+31240	Computation of elastic buckling loads of rectangular thin plates using the extended Kantorovich method	10.1016/s0045-7949(97)00111-9
+31271	On the surface elastic-based shear buckling characteristics of functionally graded composite skew nanoplates	10.1016/j.tws.2020.106841
+31463	Vibration analysis of auxetic laminated plate with magneto-electro-elastic face sheets subjected to blast loading	10.1016/j.compstruct.2021.114925
+33369	A differential quadrature nonlinear free vibration analysis of laminated composite skew thin plates	10.1016/j.tws.2007.01.011
+33376	Plates with Incompatible Prestrain	10.1007/s00205-015-0958-7
+36386	Free Vibration Analyses of FGM Thin Plates by Isogeometric Analysis Based on Classical Plate Theory and Physical Neutral	10.1155/2013/634584
+36394	Thermo-elastic buckling and post-buckling analysis of functionally graded thin plate and shell structures	10.1007/s40430-020-02314-5
+37734	How two-dimensional bending can extraordinarily stiffen thin sheets	10.1038/srep29627
+38422	Nonlinear vibration of temperature-dependent FG-CNTRC laminated plates with negative Poisson's ratio	10.1016/j.tws.2019.106514
+39421	On wave propagation in piezoelectric-auxetic honeycomb-2D-FGM micro-sandwich beams based on modified couple stress and r	10.1080/17455030.2022.2030499
+40203	Biaxial thermo-mechanical buckling of orthotropic auxetic FGM plates with temperature and moisture dependent material pr	10.1016/j.compositesb.2015.08.030
+40546	Buckling analysis of functionally graded thin plate with in-plane material inhomogeneity	10.1016/j.enganabound.2016.01.007
+41284	Free vibration analysis of laminated composite shallow shells with general elastic boundaries	10.1016/j.compstruct.2013.07.005
+41383	Secondary buckling patterns of a thin plate under in-plane compression	10.1140/epjb/e20020124
+42990	Buckling of thin plates and members - and early work on rectangular tubes	10.1016/s0263-8231(01)00054-4
+43884	Hashin-Shtrikman bounds on the poisson ratio of a composite material	10.1016/0093-6413(92)90085-o
+44239	Experimental validation of vibration damping using an Archimedean spiral acoustic black hole	10.1016/j.jsv.2019.07.004
+44715	Korn inequalities for elastic junctions of massive bodies, thin plates, and rods	10.1070/rm2008v063n01abeh004501
+45128	A semi-analytical method for characterizing vibrations in circular beams with embedded acoustic black holes	10.1016/j.jsv.2020.115307
+47380	Postbuckling of bilaterally constrained rectangular thin plates	10.1016/s0022-5096(02)00028-5
+47386	Analytic and finite element solutions for bending and buckling of orthotropic rectangular plates	10.1016/s0020-7683(96)00114-x
+49327	Investigations on the aerothermoelastic properties of composite laminated cylindrical shells with elastic boundaries in 	10.1016/j.ast.2018.09.040
+49442	Eccentric Compression Strength of Rectangular Concrete-Filled Tubular Columns Using High-Strength Steel Thin Plates	10.1061/(asce)st.1943-541x.0001724
+49886	Mechanics of non-slipping adhesive contact on a power-law graded elastic half-space	10.1016/j.ijsolstr.2011.05.008
+51581	Rotation-free isogeometric analysis of functionally graded thin plates considering in-plane material inhomogeneity	10.1016/j.tws.2017.06.033
+52758	Vibration and nonlinear dynamic response of temperature-dependent FG-CNTRC laminated double curved shallow shell with po	10.1016/j.tws.2021.108713
+53934	Junction of a periodic family of elastic rods with a thin plate. Part II	10.1016/j.matpur.2007.04.004
+53941	Finite element analysis of post-buckling dynamics in plates-Part I: An asymptotic approach	10.1016/j.ijsolstr.2005.04.036
+56405	Analytical buckling solutions of rectangular thin plates by straightforward generalized integral transform method	10.1016/j.ijmecsci.2019.01.025
+56972	Happy Catastrophe: Recent Progress in Analysis and Exploitation of Elastic Instability	10.3389/fams.2019.00034
+62097	Elastic analysis of thin plates with beam supports	10.1016/0955-7997(94)90049-3
+62103	Structural shear performance of insulated precast concrete sandwich panels with steel plate connectors	10.1016/j.engstruct.2020.110691
+62803	Nonlocal nonlinear static/dynamic snap-through buckling and vibration of thermally post-buckled imperfect functionally g	10.1080/17455030.2022.2055810
+63557	Adaptive fracture simulation of multi-layered thin plates	10.1145/2461912.2461920
+63563	Effect of Longitudinal Stress Gradients on Elastic Buckling of Thin Plates	10.1061/(asce)0733-9399(2007)133:4(452)
+63570	Evolutionary natural frequency optimization of thin plate bending vibration problems	10.1007/bf01197040
+63587	An analytical method to predict the buckling and collapse behaviour of plates and stiffened panels under cyclic loading	10.1016/j.engstruct.2019.109627
+64248	Single-crystal elastic properties of minerals and related materials with cubic symmetry	10.2138/am-2018-6285
+66837	New finite element model for the stability analysis of a functionally graded material thin plate under compressive loadi	10.1007/s00707-019-02609-2
+67998	Introduction to Impact Dynamics	10.1002/9781119113133
+68576	Elastic/plastic buckling of isotropic thin plates subjected to uniform and linearly varying in-plane loading using incre	10.1016/j.ast.2013.12.003
+68580	STUDY ABOUT BUCKLING PHENOMENON IN PERFORATED THIN STEEL PLATES EMPLOYING COMPUTATIONAL MODELING AND CONSTRUCTAL DESIGN 	10.1590/1679-78252893
+68664	Elastic composite with negative stiffness inclusions in antiplane strain	10.1016/j.ijengsci.2012.03.024
+68930	Wavenumber transform analysis for acoustic black hole design.	10.1121/1.4959023
+70347	Application of the Kirchhoff hypothesis to bending thin plates with different moduli in tension and compression	10.2140/jomms.2010.5.755
+72145	BEM of postbuckling analysis of thin plates	10.1016/0307-904x(90)90187-a
+72149	Nonlinear analysis of composite laminated thin plates subjected to lateral pressure and thermal loading and resting on e	10.1016/s0263-8223(99)00053-7
+72150	Seismic Performance of Reinforced Concrete Slab-Column Connections with Thin Plate Stirrups	10.14359/19945
+74091	COMPARISON OF THREE-DIMENSIONAL FLEXIBLE THIN PLATE ELEMENTS FOR MULTIBODY DYNAMIC ANALYSIS: FINITE ELEMENT FORMULATION 	10.1115/detc2007-34754
+74092	Analysis of impact energy absorption by lightweight aramid structures	10.1016/j.compstruct.2018.06.092
+74094	Free vibration analysis of cracked thin plates by quasi-convex coupled isogeometric-meshfree method	10.1007/s11709-015-0310-1
+74109	A new type of constitutive equation for nonlinear elastic bodies. Fitting with experimental data for rubber-like materia	10.1098/rspa.2021.0330
+74126	Buckling Analysis of a Thin-Walled Structure Using Finite Element Method and Design of Experiments	10.3390/aerospace9100541
+74201	Voigt-Reuss and Hashin-Shtrikman bounds revisited	10.1016/j.ijengsci.2023.103903
+74206	Determination of Hashin-Shtrikman bounds on the isotropic effective elastic moduli of polycrystals of any symmetry	10.1016/j.cageo.2015.03.009
+76160	Probabilistic limit and shakedown analysis of thin plates and shells	10.1016/j.strusafe.2007.10.003
+76171	A Variational Model for Anisotropic and Naturally Twisted Ribbons	10.1137/16m1074862
+76205	Constructal Design for the ultimate buckling stress improvement of stiffened plates submitted to uniaxial compressive lo	10.1016/j.engstruct.2019.109883
+77074	Solitary waves in auxetic rods	10.1002/pssb.201083983
+78230	Postbuckling analysis of thin plates by a hybrid Trefftz finite element method	10.1016/0045-7825(95)00873-5
+78253	Buckling of ring-stiffened cylindrical shell under axial compression: Experiment and numerical simulation	10.1016/j.tws.2021.107888
+78370	Application of Hashin-Shtrikman bounds homogenization model for frequency analysis of imperfect FG bio-composite plates.	10.1016/j.jmbbm.2023.106321
+79228	Unusual behaviour of wave propagation in auxetic structures: P-waves on free surface and S-waves in chiral lattices with	10.1002/pssb.201084219
+80559	Nonlinear Vibration of Temperature-Dependent FG-CNTRC Laminated Beams with Negative Poisson’s Ratio	10.1142/s0219455420500431
+82702	Plates with incompatible prestrain of higher order	10.48550/arxiv.1503.08845
+82770	Some observations on the post-buckling behaviour of thin plates and thin-walled members	10.1016/s0263-8231(02)00088-5
+83896	Analysis on vibration energy concentration of the one-dimensional wedge-shaped acoustic black hole structure	10.1177/1045389x18758184
+84998	Vibro-acoustic behaviour of polymer-based composite materials produced with rice husk and recycled rubber granules	10.1016/j.conbuildmat.2020.120221
+85279	Analytic bending solutions of rectangular cantilever thin plates	10.1016/s1644-9665(12)60094-6
+85284	The compressive post-local bucking behaviour of thin plates using a semi-energy finite strip approach	10.1016/s0263-8231(03)00106-x
+85324	Compression loading test for concrete-filled tubular columns with high-strength steel slender section	10.1016/j.jcsr.2019.04.040
+85345	Small-dependent nonlinear analysis of functionally graded triply periodic minimal surface nanoplates	10.1016/j.compstruct.2024.117986
+86955	Elastic waves in cubic crystals with positive or negative anisotropy of second-order elastic moduli	10.1134/s1063783407030079
+87886	HPFRCC thin plates for precast roofing
+88444	Analyzing wave propagation in graphene-reinforced nanocomposite annular plates by the semi-analytical formulation	10.1080/15376494.2020.1736698
+89611	Topology optimization problems for reflection and dissipation of elastic waves	10.1016/j.jsv.2006.10.004
+90541	On the modelling of stability problems for thin plates with functionally graded structure	10.1016/j.tws.2010.09.005
+90558	Nonasymptotic modelling of thin plates reinforced by a system of stiffeners
+90607	Dynamic response of axially functionally graded beam with longitudinal-transverse coupling effect	10.1016/j.ast.2018.12.004
+90709	Stochastic Modeling of Chaotic Masonry via Mesostructural Characterization	10.1615/intjmultcompeng.v7.i2.70
+91876	An assessment of anisotropic phase-field models of brittle fracture	10.1016/j.cma.2022.115036
+93493	Microscopic effects in the homogenization of the junction of rods and a thin plate	10.3233/asy-2008-860
+93500	Analytical and numerical modeling of interfacial stresses inbeams bonded with a thin plate	10.12989/acd.2017.2.1.057
+93654	A Comparison of homogenization, Hashin-Shtrikman bounds and the Halpin-Tsai Equations	10.1023/a:1023034411371
+96391	Analytic Solutions of Von Karman Plate under Arbitrary Uniform Pressure --- Equations in Differential Form	10.1111/sapm.12158
+96480	Parametric studies on elastoplastic buckling of rectangular FGM thin plates	10.1016/j.ast.2017.07.015
+96484	New analytic bending solutions of rectangular thin plates with a corner point-supported and its adjacent corner free	10.1016/j.euromechsol.2017.06.009
+98438	Fracture Simulation Using an Elasto-Viscoplastic Virtual Internal Bond Model With Finite Elements	10.1115/1.1796451
+102874	Geometric non-linear analysis of thin plate structures using the harmonic coupled finite strip method	10.1016/j.tws.2010.11.005
+102877	Shear Buckling of Thin Plates with Constant In-Plane Stresses	10.1007/1-4020-5370-3_704
+102895	Thermal Buckling Behaviour of Thin and Thick Variable-Stiffness Panels	10.3390/jcs2040058
+102900	Supersonic flutter of laminated thin plates with thermal effects	10.2514/3.46313
+105941	A meshfree method with gradient smoothing for free vibration and buckling analysis of a strain gradient thin plate	10.1016/j.enganabound.2021.07.014
+106313	Optimality Conditions for Mass Design Problems and Applications to Thin Plates	10.1007/s00205-006-0022-8
+106358	Experimental evaluation of shear behavior of pultruded GFRP perforated connectors embedded in concrete	10.1016/j.compstruct.2019.110938
+106360	Linear eigenvalue analysis of laminated thin plates including the strain gradient effect by means of conforming and nonc	10.1016/j.compstruc.2021.106676
+110035	Indirect reduced-order modelling: using nonlinear manifolds to conserve kinetic energy	10.1098/rspa.2020.0589
+111741	of Mechanics of Materials and Structures THERMOELASTIC DAMPING IN AN AUXETIC RECTANGULAR PLATE WITH THERMAL RELAXATION :
+112482	A High-Order Mixture Homogenization of Bi-laminated Composites	10.1115/1.2892002
+113945	Low-frequency sound insulation of thin plates	10.1016/s0003-682x(96)00067-9
+113979	In-plane functionally graded plates: A study on the free vibration and dynamic instability behaviours	10.1016/j.compstruct.2020.111905
+118058	New Analytical Solutions of Buckling Problem of Rotationally-Restrained Rectangular Thin Plates	10.1142/s1758825119501011
+118072	An analytical solution of bending thin plates with different moduli in tension and compression	10.12989/sem.2010.36.3.363
+118117	Stability analysis of thin-walled composite plate in unsymmetrical configuration subjected to axial load	10.1016/j.tws.2020.107203
+118239	Active force control of structure-borne sound based on robust optimization subjected to an irregular cavity with uncerta	10.1016/j.ast.2017.12.012
+122416	Contrasting bending energies from bulk elastic theories	10.1039/c8sm02297f
+122563	Simplified theory and analytical solution for functionally graded thin plates with different moduli in tension and compr	10.1016/j.mechrescom.2016.04.006
+122572	Influence of nonlinear terms on dynamical behavior of graphene reinforced laminated composite plates	10.1016/j.apm.2019.10.030
+122575	Compensated compactness for homogenization and reduction of dimension: The case of elastic laminates	10.3233/asy-2006-747
+122582	On the relationship between mesh and stress field orientations in linear stability analyses of thin plates and shells	10.1016/j.finel.2013.05.004
+122587	Constructal design applied to the elastic buckling of thin plates with holes	10.2478/s13531-013-0105-x
+122590	Experimental and numerical investigation on static and dynamic characteristics for curvilinearly stiffened plates using 	10.1016/j.ijmecsci.2019.105286
+127252	Influence of a central straight crack on the buckling behaviour of thin plates under tension, compression or shear loadi	10.1007/s10999-010-9122-6
+127315	Geometrically nonlinear bending analysis of laminated thin plates based on classical laminated plate theory and deep ene	10.1016/j.compstruct.2024.118314
+127489	A simple equivalent plate model for dynamic bending stiffness of three-layer sandwich panels with shearing core	10.1016/j.jsv.2021.116025
+132252	On Size Effect in Tension of SFRC Thin Plates
+132265	Simplified lower bound limit analysis of transversely loaded thin plates using generalised yield criteria	10.1016/s0263-8231(02)00007-1
+132272	Quasistatic evolution models for thin plates arising as low energy Gamma-limits of finite plasticity	10.1142/s021820251450016x
+132299	Analytical effective width equations for limit state design of thin plates under non-homogeneous in-plane loading	10.1007/s00419-009-0296-z
+132340	Semi-analytical static analysis of nonlocal strain gradient laminated composite nanoplates in hygrothermal environment	10.1007/s40430-021-02992-9
+134624	Second-Order Finite Elements for Deformable Surfaces	10.1145/3610548.3618186
+134911	Enhancement of low frequency sound absorption by placing thin plates on surface or between layers of porous materials.	10.1121/1.5121571
+137505	Nonlinear analysis of imperfect laminated thin plates under transverse and in-plane loads and resting on an elastic foun	10.1016/s0263-8231(00)00045-8
+137516	Homogenization of a thin plate reinforced with periodic families of rigid rods	10.1070/sm2011v202n08abeh004181
+137522	Analytical solutions for flexure of rectangular orthotropic plates with opposite rotationally restrained and free edges	10.1016/j.acme.2018.02.005
+137570	Formulation of a New Mixed Four-Node Quadrilateral Element for Static Bending Analysis of Variable Thickness Functionall	10.1155/2021/6653350
+137573	Post-buckling strengths of steel-plate shear walls with two-side clamped boundary conditions	10.1016/j.tws.2021.108499
+137720	Rayleigh and Love surface waves in isotropic media with negative Poisson’s ratio	10.3103/s0025654414040074
+137815	Effective-medium theory for infinite-contrast two-dimensionally periodic linear composites with strongly anisotropic mat	10.1103/physrevb.78.104111
+138711	Elastic wave propagation energy dissipation characteristics analysis on the viscoelastic damping material structures emb	10.1016/j.apm.2018.12.022
+143281	The stability of eccentrically compressed thin plates with a longitudinal free edge and with stress variation in the lon	10.1016/j.tws.2007.10.009
+143299	Closed Form Solutions for Thermal Buckling of Functionally Graded Rectangular Thin Plates	10.3390/app7121256
+143303	A numerical comparison of the uniformly valid asymptotic plate equations with a 3D model: Clamped rectangular incompress	10.1177/10812865211025583
+143399	Vibration response of the exponential functionally graded material plate with variable thickness resting on the orthotro	10.1080/15397734.2023.2193623
+143403	Size-Dependent Buckling and Post-Buckling Analysis of the Functionally Graded Thin Plate Al-Cu Material Based on a Modif	10.3390/nano12193502
+143404	Free vibration analysis of thin plates: Bare versus Stiffened	10.1088/2631-8695/ab6264
+149586	Theory of thin plates	10.1007/978-3-662-04168-0_5
+149591	Buckling of thin plates in the weakly and strongly nonlinear regimes	10.1080/13642819808202946
+149596	Three-dimensional analysis of composite FGM rectangular plates with in-plane heterogeneity	10.1016/j.ijmecsci.2019.07.004
+149604	Impact model of the Al2O3/ZrO2 composite by peridynamics	10.1016/j.compstruct.2021.114071
+149665	FEA Investigation of Elastic Buckling for Functionally Graded Material (FGM) Thin Plates with Different Hole Shapes unde	10.3390/buildings12060802
+149675	Buckling analysis of rectangular thin plates with two opposite edges free and others rotationally restrained by finite F	10.1002/zamm.202000153
+149690	Load transfer between thin steel plates and ultra-high performance concrete through different types of shear connectors	10.1016/j.engstruct.2020.111450
+149695	An improved model for unsymmetric plates	10.1016/j.compstruct.2020.112622
+155891	Linearized plastic plate models as Gamma-limits of 3D finite elastoplasticity	10.1051/cocv/2013081
+156105	Non-linear bending analysis of super elliptical thin plates	10.1016/j.ijnonlinmec.2013.06.006
+156111	Postbuckling analysis of thin plates on an elastic foundation by HT FE approach	10.1016/s0307-904x(97)00056-5
+156157	Generalized conforming Trefftz element for size-dependent analysis of thin microplates based on the modified couple stre	10.1016/j.enganabound.2021.01.007
+156160	Wrinkling analysis of circular membranes by a Fourier based reduced model	10.1016/j.tws.2021.107512
+156168	Geometric optimization based on the constructal design of perforated thin plates subject to buckling	10.1615/computthermalscien.2012005125
+156220	Buckling Analysis of Functionally Graded Materials (FGM) Thin Plates with Various Circular Cutout Arrangements	10.3390/jcs6090277
+156221	Natural frequency and stability analysis of axially moving functionally graded carbon nanotube-reinforced composite thin	10.1007/s00707-022-03439-5
+156244	Construction stage analysis of a precast concrete buried arch bridge with steel outriggers from full-scale field test	10.1016/j.istruc.2020.12.050
+156911	Passive Approximation and Optimization Using B-splines	10.1137/17m1161026
+163269	Asymptotics of the solution of the problem of deformation of an arbitrary locally periodic thin plate	10.1090/s0077-1554-04-00142-6
+163315	Stiffness and buckling optimization of thin plates with BEM	10.1007/s00419-012-0668-7
+163509	Unusual extension-torsion-inflation couplings in pressurized thin circular tubes with helical anisotropy	10.1177/1081286518779197
+163691	On improving the Hashin-Shtrikman bounds for the effective properties of three-phase composite media	10.1093/imamat/54.1.97
+164295	Nonlinear finite element free and forced vibrations of cellular plates having lattice-type metamaterial cores: a strain 	10.1016/j.ymssp.2023.110224
+166266	Dynamic property investigation of segmented acoustic black hole beam with different power-law thicknesses	10.1088/1361-665x/abed32
+167697	Elastodynamic and wave propagation analysis in a FG graphene platelets-reinforced nanocomposite cylinder using a modifie	10.12989/scs.2018.27.3.255
+171008	On buckling of a thin plate on an elastomeric foundation	10.1016/j.ijmecsci.2017.10.015
+171048	Post-Buckling Mechanics of a Square Slender Steel Plate in Pure Shear	10.62913/engj.v56i1.1142
+171051	A mesh-free Hermite-type approach for buckling analysis of functionally graded polygonal thin plates	10.1016/j.matcom.2023.11.031
+172721	Bounds on effective dynamic properties of elastic composites	10.1016/j.jmps.2012.07.003
+174811	Effect of shape on the physical properties of pharmaceutical tablets.	10.1016/j.ijpharm.2022.121993
+176809	Design of shock wave attenuation effects on multi-impedance-matched laminated composites	10.1016/j.jmrt.2023.02.143
+179426	Phase-field Fracture Modelling of Thin Monolithic and Laminated Glass Plates under Quasi-static Bending	10.3390/ma13225153
+179541	On the Existence and Regularity of Mass-Minimizing Currents with an Elastic Boundary	10.1023/a:1006572122998
+179634	A biparametric perturbation method for the Föppl-von Kármán equations of bimodular thin plates	10.1016/j.jmaa.2017.06.046
+179640	Existence and convergence of the expansion in the asymptotic theory of elastic thin plates	10.1051/m2an/1991250303711
+179682	Elastic stability of inhomogeneous thin plates on an elastic foundation	10.1007/s00419-007-0117-1
+179688	Numerical study of size effects in micro/nano plates by moving finite elements	10.1016/j.compstruct.2019.01.010
+179693	An accurate, simplified method for analyzing thin plates undergoing large deflections	10.2514/3.9878
+179803	Revisiting Kirchhoff-Love plate theories for thin laminated configurations and the role of transverse loads	10.1177/00219983211073853
+179823	Frequency Change and Mode Shape Transformation in Free Vibration Analysis of Three-Phase Composite Thin Plate Under Diff	10.1007/s42417-023-01211-0
+179829	An enhanced mid-surface method for large deformation and large overall motion of hyperelastic thin plate without locking	10.1007/s11071-024-09805-3
+181015	Instabilities in a compressible hyperelastic cylindrical channel under internal pressure and external constraints	10.1016/j.ijnonlinmec.2022.104031
+183785	Flutter performance of auxetic honeycomb sandwich plates in supersonic flow with acoustic load	10.1016/j.engstruct.2024.119468
+183787	Free Vibration Analysis of Butterfly-Shaped Auxetic Doubly Curved Nano-shells with Nonlocal Strain Gradient Theory	10.1016/j.tws.2025.113380
+183885	Micro-mass sensor-based vibration response of smart bidirectional functionally graded auxetic microbeams	10.1007/s43452-023-00840-2
+185971	Thermoelastic damping in an auxetic rectangular plate with thermal relaxation: forced vibrations	10.2140/jomms.2013.8.403
+188073	Machine Vibration induced Underwater Acoustic Radiation	10.51400/2709-6998.2451
+188718	Standardized compliance matrixes for general anisotropic materials and a simple measure of anisotropy degree based on sh	10.1142/s1758825116500769
+188952	Postbuckling analysis of unilaterally constrained laminated thin plates	10.1016/j.compstruct.2004.05.005
+188956	Large deflection of thin plates in cylindrical bending - Non-unique solutions	10.1016/j.ijsolstr.2008.01.029
+188977	Multiscale homogenization in Kirchhoff's nonlinear plate theory	10.1142/s0218202515500451
+189072	Bending analysis of thin plates with variable stiﬀness resting on elastic foundation via a two-network strategy physics-	10.1016/j.istruc.2024.107051
+189084	Chien-physics-informed neural networks for solving singularly perturbed boundary-layer problems	10.1007/s10483-024-3149-8
+189087	Modal Performance of Two-Fiber Orthogonal Gradient Composite Laminates Embedded with SMA	10.3390/ma13051102
+189148	New results in the theory of plane strain flexure of incompressible isotropic hyperelastic materials	10.1098/rspa.2021.0773
+189156	An electromechanical coupling isogeometric approach using zig-zag function for modeling and smart damping control of mul	10.1007/s00707-023-03785-y
+190152	Non-conventional 1D and 2D finite elements based on CUF for the analysis of non-orthogonal geometries	10.1016/j.euromechsol.2021.104273
+193534	Modeling thin structures incorporated with surface effects by using layered shell elements	10.1016/j.euromechsol.2018.11.007
+193778	Active control of an acoustic black hole using a feedback strategy	10.1016/j.jsv.2022.116895
+198262	Second gradient homogenization of multilayered composites based on the method of oscillating functions	10.1177/1081286518820081
+199077	Model of a hyperelastic thin plate using the extended bond graph method	10.1016/0016-0032(91)90053-6
+199080	Symplectic elasticity approach for exact bending solutions of rectangular thin plates
+199137	Optimal Design of Thin Plates by a Dimension Reduction for Linear Constrained Problems	10.1137/060671474
+199184	Limit state analysis of thin plates and slabs by a numerical pseudo-lower yield design approach	10.1016/j.tws.2021.108852
+199186	A semi-analytical solution for critical buckling loads of orthotropic stiffened rectangular thin plates	10.1016/j.tws.2024.112449
+199213	Finite element solution of vibrations and buckling of laminated thin plates in hygro-thermal environment based on strain	10.1080/15376494.2022.2093425
+199215	Multi-Scale-Matching neural networks for thin plate bending problems	10.1016/j.taml.2024.100494
+199271	Retrofitting of Imperfect Halved Dovetail Carpentry Joints for Increased Seismic Resistance	10.3390/buildings9020048
+199305	Projectile impact on fabric-metal assemblies - Influence of fabric-metal sequence	10.1016/j.ijimpeng.2019.01.004
+199633	On the multi-scale vibroacoustic behavior of multi-layer rectangular core topology systems	10.1016/j.ymssp.2020.106629
+201430	Elastic wave characteristics of graphene nanoplatelets reinforced composite nanoplates	10.12989/sem.2020.74.6.809
+201484	Impact response characteristics and meso-evolution mechanism of functionally gradient brittle materials with pore hole d	10.1016/j.compstruct.2020.112989
+209939	Nonlinear thin plate models for a family of Ogden materials	10.1016/j.crma.2003.10.029
+209973	A $\Gamma$-Convergence Result for the Upper Bound Limit Analysis of Plates	10.1051/m2an/2015040
+210325	A large-deformation thin plate theory with application to one-atom-thick layers	10.1016/j.jmps.2015.11.003
+210341	End condition effect on initial buckling performance of thin plates resting on tensionless elastic or rigid foundations	10.1016/j.ijmecsci.2015.11.001
+210374	A Γ-Convergence Result for the Upper Bound Limit Analysis of Plates	10.1051/m2an/2015040
+210416	Effect of Chloride on Tensile and Bending Capacities of Basalt FRP Mesh Reinforced Cementitious Thin Plates under Indoor	10.1155/2016/7162313
+210508	Thermally induced postbuckling of thin CNT-reinforced composite plates under nonuniform in-plane temperature distributio	10.1177/0892705720962172
+210560	New exact analytical thermal buckling solutions of composite thin plates with all edges rotationally-restrained	10.1080/15376494.2023.2178041
+210715	Structure-borne sound properties of isotropic magneto-rheological rubber
+210732	A Comparison of Nonlinear Bending and Vibration of Hybrid Metal/CNTRC Laminated Beams with Positive and Negative Poisson	10.1142/s0219455420430075
+211112	TFA and HS based homogenization techniques for nonlinear composites	10.1016/j.ijsolstr.2021.111050
+215268	Vibration energy accumulation and absorption characteristics of pseudo acoustic black hole wedge	10.1080/15376494.2023.2193976
+215937	Static and dynamic analyses of auxetic hybrid FRC/CNTRC laminated plates	10.1515/ntrev-2020-0106
+215939	Improved shear correction factors for deflection of simply supported very thick rectangular auxetic plates	10.1186/s40712-016-0065-z
+218511	Dynamic Analysis of Meta-Material Plates with Magnetostrictive Face Sheets	10.1142/s0219455424501748
+220185	Design of CLT Beams with Rectangular Holes or Notches	10.5445/ir/1000043264
+221883	A unified solution method for free vibration analysis of functionally graded rotating type plates with elastic boundary 	10.1016/j.joes.2020.06.002
+222705	Upper bound limit analysis of plates using a rotation-free isogeometric approach	10.1186/s40540-014-0012-5
+222803	Thick/Thin Plates. Reissner-Mindlin Theory	10.1007/978-1-4020-8743-1_6
+222863	Mean value first order second moment analysis of buckling of axially loaded thin plates with random geometrical imperfec	10.4314/ijest.v2i4.59283
+222865	Optimizing the buckling characteristics and weight of functionally graded circular plates using the multi-objective Pare	10.1051/smdo/2019014
+222866	Buckling of Flat Thin Plates under Combined Loading	10.13111/2066-8201.2015.7.1.8
+222876	Buckling analysis of planar compression micro-springs	10.1063/1.4907928
+222879	A novel absolute nodal coordinate formulation thin plate tire model with fractional derivative viscosity and surface int	10.1177/1464419318816527
+222883	A deep artificial neural network architecture for mesh free solutions of nonlinear boundary value problems	10.1007/s10489-021-02474-4
+222885	Stochastic isogeometric analysis method for plate structures with random uncertainty	10.1016/j.cagd.2019.101772
+222997	Experimental and numerical buckling analysis of thin stiffened GFRPs with arbitrarily located stiffeners	10.1080/15397734.2021.1893184
+223501	Extended Hashin-Shtrikman Variational Principles	10.1007/s10492-004-6404-z
+224024	Axisymmetric thermal post-buckling of the eccentric annular sector plate made of Gori-metamaterials: Introducing DNN-RF 	10.1016/j.tws.2024.112795
+225538	Mathematical Methods and Models in Composites	10.1142/p805
+228915	Auxetic behavior of a thermoelastic layered plate
+235200	Analysis of plate-type structures by finite strip, finite prism and finite layer methods	10.5353/th_b3123359
+235650	Vibration and stress analysis of orthotropic laminated panels by active face prismatic finite element	10.1016/j.compstruct.2020.112254
+235735	Buckling behavior of orthotropic thin plates using analytical and machine learning methods	10.1016/j.engstruct.2024.119376
+236815	"∞3 plate theories for thick and thin plates: the generalized unified formulation
+236851	Compliance minimization of thin plates made of material with predefined Kelvin moduli. Part I. Solving the local optimiz	10.24423/aom.442
+236855	Application of Orthotropic Thin Plate Theory to Filled Steel Grid Decks for Bridges	10.1061/(asce)1084-0702(2007)12:6(807)
+236876	Nonlinear Transient Response of Basalt/Nickel FGM Composite Plates under Blast Load	10.1016/j.proeng.2016.11.666
+236902	AN ANALYTICAL APPROACH ON THE BUCKLING ANALYSIS OF CIRCULAR, SOLID AND ANNULAR FUNCTIONALLY GRADED THIN PLATESGRADED THI	10.3329/jme.v41i1.5357
+236911	Wrinkling Structures at the Rim of an Initially Stretched Circular Thin Plate Subjected to Transverse Pressure	10.1137/17m1155193
+236922	Non-Linear Bending of Functionally Graded Thin Plates with Different Moduli in Tension and Compression and Its General P	10.3390/app8050731
+236932	Consistent loading for thin plates	10.2140/jomms.2011.6.765
+236972	Flexural response of ultra-high performance concrete thin plates reinforced with different types of short fibers and tex	10.1016/j.conbuildmat.2025.141879
+237009	Theoretical Analysis of Buckling for Functionally Graded Thin Plates with Microstructure Resting on an Elastic Foundatio	10.3390/ma13184031
+237027	Buckling-Fracture Transition and the Geometrical Charge of a Crack.	10.1103/physrevlett.127.105501
+237057	Application of biparametric perturbation method to functionally graded thin plates with different moduli in tension and 	10.1002/zamm.201800213
+237095	Numerical Study on Elastic Buckling Behavior of Diagonally Stiffened Steel Plate Walls under Combined Shear and Non-Unif	10.3390/met12040600
+237135	Galerkin-Vlasov Variational Method for the Elastic Buckling Analysis of SSCF and SSSS Rectangular Plates	10.37624/ijert/13.6.2020.1137-1146
+240003	Elastic Wave Characteristics of Graphene Reinforced Polymer Nanocomposite Curved Beams Including Thickness Stretching Ef	10.3390/polym12102194
+242923	Stoneley waves in auxetics and non-auxetics: Wiechert case	10.1080/15376494.2020.1799121
+244213	On micropolar elastic foundations	10.1016/j.euromechsol.2024.105277
+246668	Buckling analysis of rectangular plates with rotationally restrained edges subjected to linearly varying in-plane loadin	10.1016/j.rineng.2024.101782
+247696	Shock response and evolution mechanism of brittle material containing micro-voids	10.7498/aps.63.246102
+252895	Modelling junctions of thin plates	10.1016/s0997-7538(02)01222-6
+252904	LARGE DEFLECTION OF ARBITRARY THIN PLATES USING SUPERPARAMETRIC FINITE ELEMENT
+252926	Thin Plates Prestressed with Textile Reinforcement	10.14359/12263
+252956	Bending-torsion moments in thin multi-structures in the context of nonlinear elasticity	10.3934/cpaa.2020072
+252961	Numerical analysis and geometric optimization of perforated thin plates subjected to tension or buckling	10.1007/bf03449277
+253099	Fundamental frequency maximization of composite rectangular plates by sequential permutation search algorithm	10.1080/15376494.2021.1934762
+253125	FFT-based homogenisation for efficient concurrent multiscale modelling of thin plate structures	10.1007/s00466-024-02523-y
+253137	Out-of-Plane Bending of Functionally Graded Thin Plates with a Circular Hole	10.3390/app10072231
+253238	Forced Vibration Analysis of FG-Graphene Platelet Reinforced Polymer Composite Shells Bonded With Piezoelectric Layers C	10.1115/smasis2018-7978
+253244	Buckling Behavior and Effective Width Design Method for Thin Plates with Holes under Stress Gradient	10.1155/2021/5550749
+253257	Age targeted human body models indicate increased thoracic injury risk with aging	10.1080/15389588.2022.2097223
+253933	Refined polarization approximations for conductivity of isotropic composites	10.1016/j.ijthermalsci.2018.05.021
+254189	Response of Topological Soliton lattice structures subjected to dynamic compression and blast loading	10.1016/j.tws.2023.110858
+256613	Longitudinal wave speed in cylindrical auxetic rods with elastic constraint in radial direction	10.1016/j.euromechsol.2019.03.006
+256662	Investigation on thermoelastic wave propagation of FG multilayer hybrid nanocomposite microbeam reinforced by CNTs and G	10.1002/zamm.202400951
+256665	Modulation of elastic wave propagation in piezoelectric laminated nanocomposite shells considering agglomeration effects	10.1007/s00707-022-03367-4
+256856	Acoustic black hole ultrasonic radiator for high-efficiency radiation.	10.1016/j.ultras.2025.107630
+260052	An experimental investigation into a dual taper acoustic black hole termination.	10.1121/10.0013899
+261140	Rayleigh-type wave propagation in an auxetic dielectric	10.2140/jomms.2012.7.277
+263793	Propagation of elastic waves in thermally affected embedded carbon-nanotube-reinforced composite beams via various shear	10.12989/sem.2018.66.4.495
+265059	Propagation of Elastic Waves in Equiaxed Iron Polycrystals with Aligned [001] Axes	10.1007/978-1-4615-3742-7_112
+265605	Semi-analytical formulation to predict the vibroacoustic response of a fluid-loaded plate with ABH stiffeners	10.1016/j.tws.2024.112539
+271673	A Rotation-free Isogeometric Analysis for Composite Sandwich Thin Plates
+271742	Simulation of fabric drape using a thin plate element with finite rotation	10.1007/bf02487759
+271756	Finite Element Buckling Analyses of Transversely Stiffened Orthotropic Rectangular Thin Plates under Shear Loads	10.1177/0731684408085385
+271770	An upper bound limit analysis formulation for thin plates	10.1680/jencm.15.00007
+271797	ADVANCED INTERACTION OF HIGH TENSILE PERFORMANCE OF THIN PLATE COMPOSITES FERROCEMENT - GROUTED MORTAR	10.21608/jesaun.2008.116157
+271815	Development, Characterization, and Application of a Versatile Single Particle Detection Apparatus for Time-Integrated an	10.1155/2009/295765
+271816	A computational homogenization approach for the yield design of periodic thin plates. Part II : Upper bound yield design	10.1016/j.ijsolstr.2014.03.019
+271830	A Review Paper on Comparison of Numerical Techniques for Finding Approximate Solutions to Boundary Value Problems on Pos	10.31586/mechanicalengineering.0201.01
+271889	Thermal Buckling of Angle-Ply Laminated Plates Using New Displacement Function	10.31026/j.eng.2019.12.08
+271944	Dynamic modeling of a three-dimensional braided composite thin plate considering braiding directions	10.1007/s10483-025-3205-8
+271960	Elastic buckling of thin plate with circular holes in bending	10.1051/e3sconf/201913604043
+271969	Thermal Buckling Analysis of Laminated Composite plates with General Elastic Boundary Supports	10.31026/j.eng.2020.03.01
+272032	Analysis on free vibration and critical buckling load of a FGM porous rectangular plate	10.1051/jnwpu/20213920317
+272041	Thermoelastic nonlinear vibration and dynamical response of geometrically imperfect carbon nanotube-reinforced composite	10.1177/08927057231191454
+272044	Comparative Investigation on Structural Behaviors of Two-Side Clamped Thin Plates Made of Low-Yield Point Steel	10.1007/s40999-022-00704-5
+272049	Asymptotic homogenization of flexoelectric composite plates with periodically varying thickness	10.1177/10812865221136269
+272063	Symplectic analytical solution for forced vibration of a multilayer plate system	10.1177/14613484231197981
+272064	Implicit integration algorithm for solving evolution of microstructural vectors based on Eulerian formulation in plane s	10.1115/1.4056515
+272077	Analysis of Buckling Deformation for the Side Plate of Rectangular CSFT Column Based on Plate Theory with Bi-Axial Loads	10.3390/buildings12050626
+272870	Hashin-Shtrikman bounds with eigenfields in terms of texture coefficients for polycrystalline materials	10.1016/j.actamat.2018.05.073
+272876	Applicability of Two-Step Homogenization in High-Crimp Woven Composites	10.12783/asc33/26104
+272991	Dynamic Instability in Geomaterials Associated with the Presence of Negative Stiffness Elements	10.1007/978-3-319-13506-9_23
+275840	Longitudinal Pochhammer - Chree Waves in Mild Auxetics and Non-Auxetics	10.1017/jmech.2018.13
+276043	The 3D wave propagation response of auxetic cored magneto-electro-elastic nanoplates based on the HSDT	10.1007/s00707-025-04464-w
+281459	Multiple Periodic Vibrations of Auxetic Honeycomb Sandwich Plate with 1:2 Internal Resonance	10.1007/s44198-022-00043-y
+286568	On a differential constraint in the continuum theory of growing solids
+287944	Single- and multicelled composite thin-walled beams	10.2514/3.15146
+292466	The application of the Finite Element Method analysis in the process of designing the punching die for belt perforation	10.1088/1757-899x/776/1/012057
+293957	Elastic lateral buckling of I-section beams bonded with a thin plate
+293964	Mechanics of Materials and Structures CONTINUUM DEPLOYABLE SHELLS MADE OF THIN PLATES
+294001	BUCKLING OF THE INITIAL IMPERFECT RECTANGULAR THIN PLATE WITH VARIABLE THICKNESS	10.15625/0866-7136/28/2/5570
+294003	Mechanics of Composite Structures: Thin Plates	10.1017/cbo9780511547140.005
+294031	Compliance minimization of thin plates made of material with predefined Kelvin moduli. Part II. The effective boundary v	10.24423/aom.443
+294051	Optimization of Stiffened Square Plate Topographically under Uniform distributed Pressure	10.1051/matecconf/20179701071
+294067	Large Deflection of Thin Plates Under Certain Mixed Boundary Conditions-Cylindrical Bending	10.1115/1.1527892
+294079	Abrupt out-of-plane edge folding of a circular thin plate: Implication for a mature Victoria regia leaf	10.1140/epje/i2016-16085-6
+294099	Local buckling of longitudinally stiffened plates with rotational stiffness of closed-section ribs	10.1016/j.jcsr.2019.105876
+294115	Elastic-Plastic Deformation of Flexible Plates With Spatial Reinforcement Structures	10.1134/s0021894418060111
+294154	The post-buckled failure of steel thin plate shear webs with stiffened centrally located cut-outs	10.1016/j.tws.2017.07.015
+294160	The Twelfth East Asia-Pacific Conference on Structural Engineering and Construction Post-Buckling Shear Strength of Thin
+294191	Bending analysis of anisotropic functionally graded plates based on three-dimensional elasticity	10.1080/17797179.2018.1560844
+294344	Symplectic superposition method for the free-vibrating problem of sigmoid functionally graded material rectangular thin 	10.1177/10775463241239402
+294441	Computational Model Verification and Validation of Elastoplastic Buckling Due to Combined Loads of Thin Plates	10.3390/met13040731
+294455	An Analytical Solution for the Bending of Anisotropic Rectangular Thin Plates with Elastic Rotation Supports	10.3390/buildings14030756
+295375	On the effective properties of composite elastic plate	10.1016/j.jmaa.2020.124696
+295430	Microstructure-based modeling of elastic functionally graded materials: One dimensional case	10.2140/jomms.2008.3.1773
+295811	Experimental Study and Theoretical Analysis of Steel-Concrete Composite Box Girder Bending Moment-Curvature Restoring Fo	10.3390/su15086585
+298212	Framework of Physically Consistent Homogenization and Multiscale Modeling of Shell Structures	10.2514/1.j064645
+315376	Aeroelastic tailoring of stiffened cantilever plate using composites and structural layouts: A parametric study	10.1017/aer.2024.16
+315696	Variational principles of bending problems of thin plates
+315708	Buckling of Thin Plates and Thin-Plate Members - Some points of interest	10.1016/b978-008043875-7/50141-6
+315717	Flexural strengthening of reinforced concrete beams using precast sifcon thin plate
+315719	THE INTRINSIC THEORY OF THIN SHELLS AND PLATES PART II - APPLICATION TO THIN PLATES
+315765	A model for spalling of HPC thin plates exposed to fire	10.1201/b15963-302
+315769	Navier solution for the elastic equilibrium problems of anisotropic skew thin plate wite variable thickness in nonlinear	10.1007/bf02020400
+315773	Variational principles of perforated thin plates and finite element method for buckling and post-buckling analysis	10.1007/bf02486842
+315797	Elastic Stability of Annular Thin Plates with One Free Edge	10.1155/2013/389148
+315813	Effect of Rectangular/Circular Cutouts on Thermal Buckling Load Optimization of Angle-Ply Laminated Thin Plates	10.1515/secm.2010.17.2.93
+315822	Post-Buckling Behavior of Rectangular Plate under Shear	10.1299/kikaia.78.171
+315844	Thermal buckling load optimization of laminated general quadrilateral and trapezoidal thin plates	10.1515/secm-2012-0103
+315851	Linear models for thin plates of polymer gels	10.1177/1081286517698740
+315922	Buckling of laminated glass plates using the effective thickness concept	10.1177/1099636220927003
+315924	BUCKLING STABILITY ASSESSMENT OF PLATES UNDER UNIAXIAL COMPRESSION	10.12913/22998624/90789
+315941	On the shear buckling of clamped narrow rectangular orthotropic plates	10.1155/2015/569356
+315969	A novel hybrid isogeometric element based on two-field Hellinger-Reissner principle to alleviate different types of lock	10.1007/s12046-022-01867-6
+315973	Thermomechanical generation of fissure patterns on the surface of heated circular wood samples	10.1002/fam.2722
+316038	Experimental study on bending fatigue performance of ambient-cured ultra-high-performance concrete thin plate with embed	10.1016/j.conbuildmat.2024.138276
+316308	Free vibrations and bending of laminated thin plates with distorted domains in gradient elasticity: an isoparametric fin	10.1007/s00707-025-04254-4
+316309	Total squared mean curvature of immersed submanifolds in a negatively curved space
+316346	Probabilistic Design of Blast Resistant Composites Using Carbon Nanotubes	10.2514/6.2010-3093
+316347	The Behavior of Long Thin Rectangular Plates under Normal Pressure-A Thorough Investigation	10.3390/ma17122902
+316859	EVALUATION OF HOPKINSON BAR EXPERIMENTS USING MULTIPLE DIGITAL IMAGE CORRELATION SOFTWARE TOOLS	10.14311/app.2019.25.0001
+317393	Hashin-Shtrikman bounds for multiphase composites and their attainability
+318790	Modeling fibrous composite reinforcements and metamaterials : Theoretical development and engineering applications	10.70675/f1560ad1z2387z47edzbbd7z81718f1a3618
+321929	Elastic wave manipulation in suspension helical spring: Mechanisms and control strategies for tire acoustic cavity reson	10.1016/j.ymssp.2025.112977
+328678	Semi-analytical solutions for the forced vibration of plate structures terminated by multiple acoustic black hole beams	10.1007/s40430-023-04291-x
+328877	Thermal imaging of the structural damping induced by an acoustic black hole	10.1063/1.5128089
+330906	On the electro-vibrations of piezoelectric structure rested on concrete auxetic foundation via Carrera unified formulati	10.1080/15376494.2024.2443585
+340274	Energy dissipation estimation of steel slit shear panel dampers with tapered links considering the effect of out-of-plan	10.1177/13694332221135895
+342126	Lagrangian Crumpling Equations	10.1103/physreve.80.021602
+342691	Derivation of Kirchhoff-type plate theories for elastic materials with voids	10.1016/j.matpur.2026.103865
+342800	Corotational Hinge-based Thin Plates/Shells	10.1111/cgf.70022
+343242	Fire Resistance of SFRC Thin Plates
+343248	On high temperature behaviour of hpfrc thin plates
+343256	Fire performance of basalt FRP mesh reinforced HPC thin plates
+343258	Self-compacting fibre reinforced concrete applied in thin plates
+343321	Coupling Effects of Void Shape and Void Size on the Growth of an Elliptic Void in a Fiber-Reinforced Hyper-Elastic Thin 	10.1016/s0894-9166(12)60028-7
+343329	A geometrically exact derived Cosserat-plate including size effects,avoiding degeneracy in the thin plate limit. Modelli
+343335	Sub-region generalized variational principles in elastic thin plates	10.1007/978-94-009-3487-0_10
+343343	A method of determining buckled states of thin plates at a double eigenvalue	10.1007/bf02451418
+343352	Nonlinear analyses for the postbuckling behaviors of annular and circular thin plates	10.1007/bf02019517
+343370	Basic equations of the problem of the nonlinear unsymmetrical bending for orthotropic rectangular thin plate with variab	10.1007/bf02437574
+343378	Minimum compliance design technique of stiffner hieght of stiffened thin plate structure.	10.1299/kikaia.54.1430
+343391	Effects of Shell-stiffening on the Stability of Circular Plates	10.1016/j.proeng.2012.09.484
+343392	STUDY ON LIP STIFFENING EFFECT OF THIN PLATE ELEMENTS : Post buckling strength	10.3130/aijs.66.153_3
+343430	Buckling behavior of stiffened plate under biaxial compression	10.1016/j.proeng.2016.08.297
+343431	Optimal stiffener shape of thin plate structure against buckling.	10.1299/kikaia.57.412
+343444	Ultimate strength of postbuckling for simply supported rectangular composite thin plates under compression	10.1007/bf02457544
+343465	Buckling of cracked plate reinforced	10.1016/j.prostr.2016.02.032
+343494	Buckling interaction in regular arrays of distorted hexagonal plates	10.1017/s0001924000133986
+343559	Numerical Analysis of Perforated Thin Plates Subjected to Tension or Buckling	10.1109/navtec.2012.11
+343568	Ultimate Shear Load Capacity of Cross-sectional Curved Steel Webs	10.1080/10168664.2020.1816869
+343586	Static Analysis of Thin Plates: Bare and Stiffened	10.13111/2066-8201.2020.12.1.7
+343595	Elastic/plastic Buckling Analysis of Skew Thin Plates based on Incremental and Deformation Theories of Plasticity using 	10.5829/idosi.ije.2014.27.08b.14
+343602	Research on mechanical behavior of three-layer toughened sandwich glass with trilateral simple support	10.1016/j.compstruct.2020.112738
+343620	Buckling-induced interaction between circular inclusions in an infinite thin plate.	10.1103/physreve.102.033004
+343646	Analytical Model and Numerical Simulation for the Effect of Uncertain Initial Geometrical Imperfection on the Buckling o	10.2991/fmsmt-17.2017.145
+343648	Active H-infinity control of sound radiation from thin plates	10.2514/6.1997-3611
+343684	Buckling analysis of thin plates with circular cut-outs for sustainable ventilated food packaging design	10.1016/j.fpsl.2023.101214
+343713	Modeling of the stability of thin composite plates based on an asymptotic theory	10.1088/1757-899x/683/1/012005
+343769	Semi-analytical solution for buckling of SMA thin plates with linearly distributed loads	10.12989/sem.2019.70.6.661
+343826	Design and Analysis of Leaf Spring by using Composite Material	10.22214/ijraset.2021.33488
+343866	Poroelastic plate model obtained by simultaneous homogenization and dimension reduction	10.1007/s00028-025-01152-z
+343904	Interfacial Behaviour of Shield Tunnel Segment Strengthened by Thin Plate at Inner Surface	10.1155/2022/7715844
+343931	Theoretical and numerical analysis and design of stiffened steel plate shear walls having unequal subpanels	10.1002/tal.1700
+343948	Variational Solution and Numerical Simulation of Bimodular Functionally Graded Thin Circular Plates under Large Deformat	10.3390/math11143083
+343952	An isogeometric modeling and vibro-acoustic characteristics analysis of a double panel-acoustic cavity coupling system w	10.1038/s41598-025-90826-2
+343982	Experimental study on mechanical behavior of double-layer toughened sandwich glass with two-side simple support	10.1016/j.tws.2020.107154
+343999	A Spline Finite Point Method for Nonlinear Bending Analysis of FG Plates in Thermal Environments Based on a Locking-free	10.1155/2020/2943705
+344025	Elastic Buckling Behavior of Functionally Graded Material Thin Skew Plates with Circular Openings	10.3390/buildings14030572
+344101	Structural performance of steel plates	10.3389/fbuil.2022.991061
+344621	Naturally stabilized nodal integration of Chebyshev moving Kriging meshless approach for functionally graded triply peri	10.1016/j.enganabound.2025.106333
+344782	An exact deflection solution to a type of cantilever with partially built-in end using strong boundary conditions	10.1177/0306419019851363
+345416	HSρ-an isotropic material interpolation scheme based on Hashin-Shtrikman variational bounds	10.1201/b20057-77
+345645	Bounds on strong field magneto-transport in three-dimensional composites	10.1063/1.3644377
+345735	Non-linear homogenization theories with applications to TRIP steels	10.12681/eadd/39138
+359937	Thermodeformational Behavior of Cubic Crystals of Sodium Cyanide	10.1088/1757-899x/142/1/012034
+363396	Flutter analysis of a cantilever trapezoidal sandwich plate with an auxetic honeycomb core and three-phase nanocomposite	10.1142/s0219455424501797
+363397	Nonlinear transient deflections of multi-layer sector plate structures on auxetic concrete foundation: Introducing an ar	10.1016/j.istruc.2024.107563
+363462	Influence of auxeticity on the processes of elastic deformation in a single crystal VZhM8 in the direction [011]	10.1088/1742-6596/1556/1/012028
+364111	Simulating flow-induced reconfiguration by coupling corotational plate finite elements with a simplified pressure drag	10.1016/j.eml.2024.102271
+364323	Characteristics of elastic anisotropy of Ti-Ni crystals with shape memory and their relation to extreme values of the Po	10.22226/2410-3535-2021-1-28-32
+370898	On the homogenization of orthotropic elastic composites by the strong-property-fluctuation theory	10.1093/imamat/hxp001
+376479	Damping ratio maximization in thickness direction using viscoelastic and structural materials based on constrained layer	10.1080/0305215x.2021.1900836
+376481	Topology optimization for elastic base under rectangular plate subjected to moving load	10.1515/acsc-2015-0019
+376763	A Quasi-Continuum Model for Ultra-Thin Plate-Type Nano-Materials and Its Application to Bending of such Plate Structures	10.4028/www.scientific.net/kem.306-308.1097
+377020	An equivalent plate model for assessing the dynamic behavior of highly damped sandwich plates	10.1016/j.jsv.2025.119209
+378686	Coupling elastic-poroelastic material in structure-borne sound modelling	10.1121/1.4796035
+378855	Cancellation Mechanism of Structure-Borne Sound	10.1299/jsmec1993.36.421
+380096	Elastic bounds for anisotropic layers	10.1098/rspa.2023.0662
+380129	Stability of the Von K\'arm\'an regime for thin plates under Neumann boundary conditions	10.1051/cocv/2025050
+380349	Stationary curves under the M\"obius-Plateau energy
+380886	An outliers-free isogeometric modeling method of rotating disk-shaft systems under elastic boundary conditions	10.1007/s11709-024-1139-2
+380952	Chapter 7 - Bending of thin plates	10.1016/b978-0-08-102076-0.00007-5
+380962	On the modeling of thin plates in nonlinear elasticity
+380970	Dynamic stiffening of thin plates of regular polygonal shape	10.1006/jsvi.1995.0275
+380971	Buckling analysis of annular functionally graded thin plates
+381045	Three-Dimensional Modeling for Thin Plate-Like Structures Including Surface Effects by Using State Space Method	10.1016/s0894-9166(10)60029-8
+381068	Hygrothermal buckling and bending of thin plates. Project F020, report 4 to the member companies of the Institute of Pap
+381088	An asymptotic Reissner-Mindlin plate model	10.1016/j.crme.2018.04.014
+381089	The existence of buckled states on a perforated thin plate	10.1007/bf02451538
+381102	Definition of Non-Dimensional Strain Energy for Thin Plate in the Absolute Nodal Coordinate Formulation	10.3795/ksme-a.2021.45.12.1085
+381119	Nonsymmetrical large deformation bending problem of circular thin plates	10.1007/bf02456156
+381138	Limit state of steel reinforced concrete round plates in the operational stage	10.1088/1742-6596/1425/1/012101
+381150	Explicit incremental matrices for the postbuckling analysis of thin plates with small initial curvature	10.12989/sem.2001.12.3.283
+381172	STUDY ON ALUMINIUM ALLOY STRUCTURE : Post buckling behavior of aluminium alloy thin plate	10.3130/aijs.65.205
+381174	Section Property of the Beam Considering Elastic Buckling : Study of Effective Width Theory for Beam Section Composed of	10.1299/jsmedsd.2004.14.344
+381175	STUDY ON LIP STIFFENING EFFECT OF THIN PLATE ELEMENTS : Distortional buckling behavior	10.3130/aijs.66.147_3
+381188	Large Deflection of Thin Plates in Convex or Concave Cylindrical Bending	10.1061/(asce)em.1943-7889.0000321
+381209	Effects of lateral loads and constraints on buckling of cracked thin plates under compressive edge loads	10.1007/s11012-013-9766-z
+381221	Equivalence Theory Applied to Anisotropic Thin Plates	10.4236/eng.2011.37080
+381255	Thermal buckling analysis of cross-ply plates based on new displacement field	10.36909/jer.v9i3b.8494
+381264	Experimental study on composite connection with double lipped C- Sections	10.1088/1757-899x/849/1/012067
+381289	Bending of elastic plates with micro-voids	10.1016/j.compstruct.2018.05.072
+381298	Experimental and analytical study on composite connection with cold-formed steel of double channel sections	10.1088/1757-899x/620/1/012044
+381305	Buckling Equations of Orthotropic Thin Plates	10.1017/jmech.2012.64
+381309	Stressing State Analysis on a Single Tube CFST Arch Under Spatial Loads	10.3390/app9235039
+381331	Experimental and theoretical study of the buckling of narrow thin plates on an elastic foundation under compression	10.1134/s0021894416030135
+381333	Numerical study on thin plates under the combined action of shear and tensile stresses	10.12989/sem.2012.42.6.867
+381348	Buckling of simply supported thin plate with variable thickness under bi-axial compression using perturbation technique	10.12989/sem.2019.70.5.525
+381364	Experimental and Numerical Studies on the Shear Stability of Ship’s Thin Plates	10.2478/pomr-2021-0055
+381413	Ultimate Strength Analysis of Thin Plated Structures Using Eigen-functions	10.2534/jjasnaoe1968.1993.174_439
+381423	Research on Initial Behavior of Screwed Lap Connections of Thin Plates - Experimental Tests and FEM Analysis	10.3311/ppci.17912
+381432	SECONDARY BUCKLING OF THIN PLATES WITH INITIAL DEFLECTION	10.2534/jjasnaoe1968.1994.176_309
+381475	Thin Plate Deflection	10.1016/b978-0-08-100975-8.00011-4
+381494	An Experimental Study of Design Strategies for Stiffening Thin Plates under Compression
+381573	BENDING OF A THIN PLATE IN A HIGH PRESSURE FIELD	10.1134/s0021894423060214
+381632	Pressure and folding effects on the buckling of a freestanding compressed thin film.	10.1103/physreve.107.035003
+381633	Two-Scale Finite Element Approximation of a Homogenized Plate Model	10.48550/arxiv.2308.14431
+381645	Nonlinear Large Deformation of Graphene Sheets Using a Nonlocal-Based ANCF Method	10.1142/s1758825119500376
+381717	Finite element analysis of plates by an accurate strain-based element	10.54021/seesv5n2-170
+381781	A Micro-Structure Dependent Buckling Analysis of Partially-Cracked Generally Orthotropic Plate under Thermal Domain	10.4208/aamm.oa-2020-0108
+381797	Elastic Local Buckling of I-Sections under Axial Compression Incorporating Web-Flange Interaction	10.3390/buildings13081912
+381829	Thermal buckling analysis of concrete rectangular thin plates considering material damage	10.1007/s00419-022-02289-w
+381850	Semi-Analytical Solutions for Free Vibration and Flutter of Stiffened Plates	10.2514/1.j065543
+381867	Research on the post-buckling strength of screw composite thin plate with large deflection	10.1016/j.istruc.2021.02.065
+381981	Parametric study of buckling and post-buckling behavior for an aluminum hull structure of a high-aspect-ratio twin hull 	10.1177/1475090219868635
+381982	Numerical analysis of biaxial elasto-plastic buckling of perforated rectangular steel plates applying the Constructal De	10.1088/1757-899x/1048/1/012017
+382049	Thermal buckling analysis of rotationally-restrained orthotropic thin plates utilizing a two-dimensional improved Fourie	10.1007/s11012-023-01664-3
+382076	Acoustic transmission loss of thermally loaded double-walled multilayer FG-GPLRC microplates integrated with magneto-ele	10.1080/15397734.2025.2472248
+382106	Analytic Buckling Solution of Composite Classical Rectangular Thin Plates Using Galerkin Variational Approach	10.1155/adce/4587827
+382115	Simplified Calculation of the Inertia Moment of the Cross Section of the Console under Loading	10.23947/2687-1653-2024-24-2-159-169
+383380	Attenuation of the Plate Flexural Wave Transmission Through a Vibration Isolation Mass
+383999	FFT-Based Homogenization of Permeability Using a Hashin-Shtrikman Type Variational Framework	10.1061/9780784412992.149
+384143	On the respect to the Hashin-Shtrikman bounds of some analytical methods applying to porous media for estimating elastic	10.31814/stce.nuce2021-15(2)-02
+384593	Negative Stiffness, Incompressibility, and Strain Localisation in Particulate Materials	10.3390/app11188751
+386526	Asymptotic homogenization of metamaterials elastic plates	10.1088/1742-6596/2015/1/012038
+393577	Elastic wave reflection in beams with acoustic black hole termination under axial excitations	10.3397/no_2023_0031
+406960	Modeling of Delayed Thermo Elastic Waves in a Polygonal Ring Reinforced with Graphene Platelets	10.1007/s40819-022-01435-w
+408046	Quantitative analysis of low frequency acoustic characteristics for reverse horn by bottleneck effect analogy method	10.1142/s021798491950177x
+408097	Wave propagation in a honeycomb sandwich panel of variable thickness: model and characterisation of the Black Hole Acous	10.1088/1742-6596/2647/17/172011
+412026	Thermoelastic Damping in Auxetic Plate
+412142	On the measurement of the nonlinear dynamics of sandwich sector plate surrounded by the auxetic concrete foundation: Int	10.1016/j.measurement.2024.115727
+413687	Nonlinear Phase and Group Velocity Analyses of Hybrid Nanocomposite-Reinforced Sports Stadium Roofs Under Aerodynamic Pr	10.1142/s0219455427502531
+423211	Free Wave Propagation in Sandwich-Panels with Poro-Elastic Cores
+425732	Numerical Analysis of Sound Transmission to Modeled Walls	10.2514/6.2009-894
+427408	Instabilities in a compressible hyperelastic cylindrical channel due to internal pressure and external constraints	10.48550/arxiv.2107.01375
+427756	A Boundary Element Method for Indentation of a Rigid Indenter and a Layer-Auxetic BCS Substrate	10.1007/978-3-031-90606-0_31
+431280	NONLINEAR BEHAVIOUR AND HOMOGENIZATION OF METAPLATES	10.7712/150123.9929.444134
+431890	Drying Shrinkage and Elongational Properties of Bleached Softwood Kraft Handmade Sheet	10.2115/fiber.55.34
+432049	Load-Elongation Behavior of Fiber-Oriented Manila Hemp Sheets.	10.2115/fiber.55.3_127
+434832	Alternative Method for Determination of Vibroacoustic Material Parameters for Building Applications	10.3390/ma17123042
+435306	Active Structural Acoustic Control With Remote Microphone Technique For Noise Radiated By A Thin Plate	10.61782/fa.2025.0099
+440551	Elastic bounds of the coupling tensor of anisotropic composite laminates: a polar approach	10.1098/rspa.2024.0050
+441717	THICK/THIN PLATE RECTANGULAR ELEMENT BASED ON FINITE STRIP
+441719	Optimization of stiffener placement for thin plate buckling
+441768	OPTIMIZATION FOR ELASTIC THIN PLATE STRUCTURES BY BOUNDARY ELEMENT METHOD	10.1016/b978-0-08-040200-0.50035-2
+441770	Finite Element Buckling Analysis of Thin Plates with Complicated Geometry	10.1201/9781315641645-143
+441775	The Substructure technique for nonlinear analysis of thin plates and shells	10.14264/365810
+441833	Application of the Theory of Elastic Thin Plate in the Mechanical Analysis of Box Girder
+441836	A Design Method of Rib Distribution for Thin Plate Structure Based on the Full Stess Rule
+441845	STUDY ON MECHANICAL PROPERTIES OF BASALT FIBER NET REINFORCED SEA SAND CEMENTITIOUS THIN PLATE
+441857	THIN PLATES PRESTRESSED WITH TEXTILE REINFORCEMENT. IN: CONCRETE: MATERIAL SCIENCE TO APPLICATION
+441866	Application of Layerwise Optimization Method to Maximum Buckling Load Design of Laminated Thin Plates
+441894	MODEL OF COMPOSITE LAMINATED THIN PLATE BASED ON MODIFIED COUPLE STRESS THEORY AND BUCKLING ANALYSIS OF SCALE EFFECTS
+441906	Finite Strip Analysis of Shear Walls and Thin Plates with Abrupt Changes of Thickness by Using Modified Beam Vibration M
+441909	GEOMETRICALLY NONLINEAR ANALYSIS OF ORTHOTROPIC RECTANGULAR THIN PLATES WITH THREE EDGES CLAMPED AND ONE EDGE SIMPLY SUP
+441910	Effect of Through Stationary Edge and Center Cracks on Static Buckling Strength of Thin Plates under Uniform Axial Compr
+441917	Buckling of rectangular laminated composite thin plates subject to non-uniform in-plane loading: a differential quadratu
+441923	High Strength Steel Fiber Reinforced Flow-Able or SCC Concrete with Variable Fiber by Volume Fractions for Thin Plate an
+441941	Mumford-Shah minimizers on thin plates	10.1007/s00526-006-0018-0
+441945	Thin Plates. Kirchhoff Theory	10.1007/978-1-4020-8743-1_5
+441959	Decomposition Method and Regularized Newton’s Method Applied to Unconstrained Optimization: Laminated Thin Plates Fiber 	10.1061/(asce)em.1943-7889.0001615
+441963	Enhancement of Buckling Load of Thin Plates Using Piezoelectric Actuators	10.1007/978-1-4020-6239-1_190
+441967	Consistent Loading in Structural Reduction Procedures for Thin Plate Models	10.1007/978-90-481-3467-0_22
+441970	Application of the modified method of multiple scales to the bending problems for circular thin plate at very large defl	10.1007/bf02458563
+441981	On the stability of thin plates subjected to biaxial compressions of complex loading	10.15625/0866-7136/10192
+442031	Buckling Analysis of FGM Plates by thin plate spline RBF based Meshfree Approach	10.1088/1757-899x/404/1/012037
+442042	Error estimates for the unilateral buckling critical load of a thin plate	10.3166/remn.16.583-600
+442052	Thin plates and compressive membrane solutions I: global breakdown	10.1137/0151063
+442073	LAGRANGIAN METHOD FOR ALGORITHM OPTIMIZATION OF RIBBED THIN PLATES	10.31675/1607-1859-2018-20-1-140-147
+442085	Optimum Compliance Design of Stiffener Layout of Thin Plate : (A Treatment as Pseudocontinuous Structure)	10.1299/jsmea1988.32.1_54
+442087	Reduction of dimension for diffusion in a perforated thin plate	10.1017/s0308210505001307
+442103	Method study of parametric substructure on thin plate with multi-holes	10.1109/icma.2008.4798872
+442109	Thermal Analysis of Thin Plates Using the Finite Element Method	10.1063/1.3452178
+442114	BUCKLING BEHAVIOR AND MAXIMUM STRENGTH OF SUQUARE THIN PLATES IN NONLINEAR MATERIAL RANGE	10.3130/aijs.69.169_1
+442127	ON POST-BUCKLING BEHAVIOR OF THIN PLATES UNDER SHEAR FORCE BY NUMERICAL METHOD	10.3130/aijsx.435.0_109
+442159	Local Buckling Coefficient Calculation Method of Thin Plates with Round Holes	10.1002/cepa.1142
+442173	Minimum compliance design technique of stiffener shape and layout for stiffened thin plate structures.	10.1299/kikaia.55.1884
+442211	Modal Properties of Hybrid Carbon/Kevlar Composite Thin Plate and Hollow Wing Model	10.4028/www.scientific.net/amm.446-447.597
+442247	Simplified Methods for Calculation of Redundant Moments and Forces at Discontinuities in Pressure Vessels-Part I: Thin P	10.1115/1.2929576
+442252	Buckling and Pre Stressed Dynamics Analysis of Laminated Composite Plate with Different Boundary Conditions	10.22153/kej.2019.07.002
+442267	A comparative experimental study on the blast-resistant performances of single and multi-layered thin plates under close	10.1007/s13344-013-0044-6
+442282	A Bimodular Material Model for Orthotropic Composite Thin Plates	10.1520/ctr10080j
+442312	Durability of BFRP mesh-reinforced sea sand mortar thin plate	10.14264/uql.2016.1171
+442316	Stability of Plate Girder Web with Longitudinal Stiffeners, According to EN 1993-1-5	10.1088/1757-899x/471/5/052011
+442323	COMPARATIVE ANALYSIS OF THE COMPRESSIVE STRENGTH OF HOLLOW SANDCRETE BLOCKS WITH DIFFERENT CAVITIES ARRANGEMENT	10.4314/njt.v35i2.3
+442332	A New Approach for Deriving the Instability Potential for Plates Based on Rigid Body and Force Equilibrium Consideration	10.1016/j.proeng.2011.07.002
+442353	Assessment of the Imperfections for Plate Buckling of Unstiffened Plates	10.1002/cepa.1490
+442362	Dimension reduction of compressible fluid models over product manifolds	10.1016/j.jde.2018.07.041
+442439	Buckling of the cylindrical shell joint with annular plates under external pressure	10.21638/spbu01.2021.208
+442445	Research on cross-sectional shape to improve mass efficiency of high-strength thin plate hollow frame bending strength	10.1299/transjsme.21-00096
+442452	A Complete Stability Theory for the Kirchhoff Thin Plate under All Kinds of Actions	10.51400/2709-6998.1955
+442508	EXPERIMENTAL AND NUMERICAL INVESTIGATIONS ON SKEWED PLATE-TO-SHS X-JOINTS UNDER COMPRESSION	10.18057/ijasc.2018.14.4.2
+442529	A Superconvergent Isogeometric Method with Refined Quadrature for Buckling Analysis of Thin Beams and Plates	10.1142/s0219455421501534
+442604	Elastic buckling analysis of side-cracked thin plates by weak form quadrature elements	10.1016/j.tws.2023.110929
+442648	Flexural performance of small-scale concrete thin plate with hybrid basalt fiber reinforcement: Macro fibers and textile	10.1016/j.istruc.2026.111068
+442675	Stability of Thin Plates Due to Edge Thrust Under Large Deflections, Buckling Being Resisted by a Force Proportional to 	10.1201/9780429319426-31
+442765	Effect of bottom flange cleat on integrated precast slab and column panel using cold-formed steel	10.19101/ijatee.2021.874022
+442853	BUCKLING ANALYSIS OF SKEW PLATES SUBJECTED TO UNIFORM COMPRESSION LOADING	10.24853/ijcei.2.1.1-9
+442861	Elastic Buckling Behavior of Thin Plate with Circle Holes under Axial Compression	10.1088/1755-1315/283/1/012021
+442891	Analysis of the effect of bending rigidity on Gaussian Curvature for clamped and simply supported thin circular plates	10.1088/1742-6596/2338/1/012015
+442944	Buckling analysis of square Functionally Graded Material (FGM) plate using Discrete Kirchhoff Mindlin Triangular (DKMT) 	10.1088/1742-6596/1821/1/012036
+443009	Hermite-type PIM approach for buckling analysis of L-shaped FGM thin plates	10.1109/iraset57153.2023.10152911
+443036	Two-scale convergence analysis and numerical simulation for periodic Kirchhoff plates	10.1016/j.heliyon.2025.e42000
+443045	Geometrically Nonlinear Vibration Attenuation of Functionally Graded Magneto-Electro-Elastic Shells	10.1115/smasis2019-5533
+443055	Determination of More Influencing Geometrical Parameter of Dent on Buckling Strength of Thin Plate Under Axial Load Usin	10.1016/j.matpr.2019.05.145
+443081	Numerical and Experimental Analysis of Buckling and Post-Buckling Behaviour of TWCFS Lipped Channel Section Members Subj	10.3390/ma17122874
+443090	Accurate model for simply supported plates	10.1051/e3sconf/202453303002
+443099	A CS-MITC3+ plate element for static analysis of HSDT-type functionally graded plates under thermo-mechanical loading	10.31814/stce.huce2025-19(3)-05
+443174	Theoretical Analysis Method of Variable Thickness GFRP Tray	10.3390/ma15072346
+443185	Hybrid Teaching Reform and Practice of "Strength of Materials" Course Based on Finite Element Analysis	10.1109/icise-ie64355.2024.11025512
+443189	Isogeometric modeling and vibroacoustic analysis of a symmetrically laminated thin plate coupled with an acoustic cavity	10.1038/s41598-025-91698-2
+443241	An accurate and parameter-free analysis for the converse Poynting effect in large constrained torsion of highly elastic 	10.1002/zamm.202300532
+443272	Thermal Post-Buckling of Porous Thin Plates Following a Power and Sigmoid Distribution Law Based on an Elastic Foundatio	10.1134/s0025654424604592
+443290	Numerical Analysis of Aspect Ratio Effects on the Mechanical Behavior of Perforated Steel Plates	10.3390/met15070786
+443291	Free Vibrations and Flutter Analysis of Composite Plates Reinforced with Carbon Nanotubes	10.3390/app15031140
+443328	Linear and Nonlinear Stability Analysis of Thin Rectangular Plates Subjected to Local In-Plane Shearing	10.1080/10168664.2023.2208143
+443379	Thermal buckling of composite laminates with elastic boundaries	10.1002/pc.29550
+443382	Nonlinear dynamics analysis of functionally graded carbon nanotube-reinforced composite thin plates in subsonic airflow	10.1007/s00707-025-04451-1
+443464	Nonlinear dynamic response and phase-plane analysis of imperfect functionally graded CNT-reinforced magneto-electro-elas	10.1002/zamm.70365
+443480	Variant of the Mathematical Theory of Non-Thin Multilayer Nonlinearly Elastic Plates of Symmetric Structures	10.4028/p-g4rmin
+444764	Reducing rear axle gear whine noise inside a car by influencing the structure-borne sound transfer path using structural
+444773	Reduction of Floor Vibration and Structure-Borne Sound by Active Vibration Control(SUMMARIES OF TECHNICAL PAPERS OF ANNU
+445671	Dynamic frequency analysis of rotating double-layer conical thin shells coupled with semi re-entrant zero Poisson's rati	10.1016/j.tws.2025.113136
+446239	Measurement, modelling and analysis of the dynamic properties of resilient elements used for vibration isolation	10.1115/1.4064541
+446374	ON CERTAIN HASHIN-SHTRIKMAN'S TYPE BOUNDS FOR RANDOM DISPERSIONS
+446401	A comparison of analytical methods for post-buckling of truss-lattice shear panels
+446417	FUNCTIONAL SERIES AND HASHIN-SHTRIKMAN TYPE BOUNDS ON THE EFFECTIVE PROPERTIES OF RANDOM MEDIA	10.1142/9789814354219_0002
+446865	Modelling of Initially Stressed Solids: Structure of the Energy Density in the Incompressible Limit	10.1137/24m1670226
+447144	Transitional negative stiffness and numerical modelling of failure of particulate material
+447149	The effects of core negative stiffness on sound transmission loss of composite sandwich panels	10.1016/j.compositesa.2025.109396
+447276	Symmetrical Buckling of a Series of Uniformly Loaded Parallel Struts Supported by Spot Connections to a Long Thin Plate	10.1115/1.4011596
+462940	Dynamic Analysis of Variable Thickness Shells in Aerospace Applications via CUF Adaptive Finite Elements	10.1115/ssdm2023-108345
+473594	Variational multiscale enrichment method for dynamic response of hyperelastic materials at finite deformation	10.1115/1.4070320
+515494	Determination of the inhomogeneity laws for the sandwich panel core with minimal sound permeability	10.22405/2226-8383-2024-25-4-197-212
+529621	Auxetic Plate with a Crack under Shear Loading
+529960	Conservation laws for functionally graded and auxetic thick-walled cylinders under plane elasticity	10.1016/j.mechmat.2025.105450
+530042	The effective material coefficients and thermoelastic damping in a rectangular auxetic plate during forced vibrations
+530213	Wave Transmission and Reflection Involving Auxetic Solids	10.1007/978-981-287-275-3_13
+530433	Appearance of Supersonic Stoneley Waves in Auxetics	10.3390/cryst12030430
+530696	HOMOGENIZED MODEL OF UNCONVENTIONAL DYNAMIC BEHAVIOUR OF PERIODIC PLATES AND EXPERIMENTAL COMPARISONS	10.47964/1120.9046.19771
+530831	Impact response of a nonlinear viscoelastic auxetic plate	10.1088/1757-899x/489/1/012038
+531201	A model of elastic softening and displacive phase transitions in anisotropic phases, with application to stishovite and 	10.1093/gji/ggaf043
+531906	Study of the elastic properties of hexagonal metal single crystals	10.26896/1028-6861-2019-85-9-29-35
+533874	Transport Equation based Physics Informed Neural Network to predict the Yield Strength of Architected Materials	10.48550/arxiv.2312.00003
+534124	Nonlinear Dynamics and Structural Stability of Arc-Auxetic Tapered Plates with Piezoelectric Patches for Sports Equipmen	10.1142/s021945542750249x
+534813	Simulation to Support Design of Composite Metaplate Functionalized with Acoustic Black holes for Acoustic Comfort in Shi	10.23967/marine.2023.032
+534842	Hybrid Vibration Response Analysis of FEM and SEA of free-fixed Damped Structures Including Acoustic Black Hole	10.1299/jsmecmd.2017.30.157
+534910	SEA Response Analysis Using FEM for Two Panels Connected in L－shape Having an Acoustic Black Hole and Damping Layers	10.1299/jsmecmd.2017.30.133
+534928	Numerical analysis of damped vibration response for automotive sound proof structures which have acoustic black hole eff	10.1299/jsmecmd.2017.30.135
+535061	Damping Response Analysis of L-shaped Panel Structure with Partial Acoustic Black Hole in One Plate Edge	10.1299/jsmedmc.2021.360
+535117	Vibration damping analysis of L-shaped panels containing crater-type acoustic black holes with residual thickness	10.1299/jsmemecj.2025.j101p-25
+535120	Numerical analysis for influences of joint angles between L-shaped panel structures with acoustic black hole on damped v	10.1299/jsmedmc.2020.349
+535240	Analysis of damping characteristics for damped panel with a crater type acoustic black hole which has bidirectional resi	10.1299/jsmemecj.2024.j101p-09
+535341	Vibration Analysis of FEM and SEA of Damped Structures Including Acoustic Black Hole Having Fixed Sides	10.1299/jsmecmd.2018.31.115
+535434	Finite Element Analysis of Damping Characteristics of Flat Plate with new half crater type acoustic black holes	10.1299/jsmedmc.2021.359
+535440	Damping Response Analysis by FEM and MSKE Method for Double Walls Including Base Plate Having an Acoustic Black Hole and	10.1299/jsmecmd.2018.31.120
+535441	Analysis of Damping Characteristics for Damped Plate with a Crater Type Acoustic Black Hole Using Modal Strain Energy Me	10.1299/jsmedmc.2021.350
+535466	Analysis of vibration transmission characteristics of sound absorbing double walls with Krylov-type acoustic black hole 	10.1299/jsmedmc.2021.358
+535503	Analysis of damped vibration by MSKE method for structure having porous layer sandwiched by double wallswith acoustic bl	10.1299/jsmedmc.2020.348
+535507	Vibration Damping Analysis Using MSKE Method of Structures Having a Porous Layer Sandwiched by Double walls with Multipl	10.1299/jsmedsd.2023.33.3505
+535517	Damping response analysis of L-shaped panel structure having Acoustic Black Hole containing residual thickness using SEA	10.1299/jsmedmc.2019.243
+535564	SEA Damping Response Analysis Using FEM for L-shaped Structures Including Fixed Side Edges Having an Acoustic Black Hole	10.1299/jsmedmc.2020.345
+535603	Analysis of damped vibration and sound radiation for structures having a porous layer sandwiched by double walls with an	10.1299/jsmedsd.2022.32.3303
+535643	Numerical Analysis of Energy Flow for Two Panels Connected in L-shape Having an Acoustic Black Hole and Damping Layers	10.1299/jsmecmd.2018.31.090
+535661	Damping response analysis of sound absorbing double wall structure with acoustic black holes including residual thicknes	10.1299/jsmedmc.2020.346
+535662	Damping Response Analysis of Sound Absorbing Double Wall Structure with Acoustic Black Holes Including Viscoelastic Laye	10.1299/jsmedmc.2021.361
+535708	Finite Element Analysis of Damping Characteristics for Flat Plates with New Half Crater Type Acoustic Black Holes	10.1299/jsmedsd.2023.33.1207
+535787	Impact Response Analysis of Panel with Partial Acoustic Black Hole Supported by Nonlinear Concentrated Springs	10.1299/jsmedsd.2022.32.3301
+535820	Nonlinear Impact Response Analysis of Partially Damped Plate with Acoustic Black Hole with Residual Thickness	10.1299/jsmedmc.2020.344
+535947	SEA Vibration Damping Response Analysis for L-shaped Panel Structure Containing a Cratertype Acoustic Black Hole and Eff	10.1299/jsmemecj.2024.j101p-14
+535958	Geometrically nonlinear vibrations of plate embedding a large circular acoustic black hole	10.3397/in_2024_3373
+535983	Damping Response Analysis for a Porous Layer Sandwiched by Double Walls Having a Crater Type Acoustic Black Hole in a Co	10.1299/jsmemecj.2025.j101p-10
+536003	Acoustic Black Hole Pillars for Noise Reduction in a Resonant Cavity Filled with Heavy Fluid	10.1007/s40857-025-00360-4
+536010	INFLUENCE OF STRUCTURAL FORM ON THE ACOUSTIC BLACK HOLE ARRAY COUPLED WITH DAMPING LAYERS	10.25144/15052
+536077	Damping analysis of structures for rib structures with acoustic black holes at both sides	10.1299/jsmemecj.2024.j101p-06
+536094	Experimental measurements of stress in an acoustic black hole using a laser Doppler vibrometer	10.1121/10.0023482
+536104	Vibration Damping Analysis Using MSKE Method of Structures Having a Porous Layer Sandwiched by Double walls with Multipl	10.1299/jsmemecj.2024.j101p-08
+536221	On the vibroacoustics of cross-laminated timber embedded with acoustic black holes	10.1121/10.0026640
+536225	Numerical computation of damped vibration and sound radiation for structures having a porous layer sandwiched by double 	10.3397/in_2023_0578
+536311	Preliminary study of Acoustic Black Holes implemented in CT/MRI housings including validation experiments	10.3397/in_2023_0178
+536494	Dynamic characteristics and energy flow in porous plates with cutouts incorporating acoustic black holes	10.1007/s00707-026-04738-x
+540955	Preface NVC 2023	10.1088/1742-6596/2721/1/011001
+541025	Preface The 1st CNVC2019	10.1088/1742-6596/1262/1/011001
+541216	Magnetic negative-stiffness sound absorption device and method
+542862	Consideration of vibroacoustic requirements in the design of marine mechanical installations	10.37890/jwt.vi86.674
+565223	Passive Design of Nonlinearity in Specific Modes of Flexural Vibrations in Thin Plates through Topology Optimization	10.5050/ksnve.2024.34.4.458
+565396	Research on the influence of vibration isolation structure on marine gearbox vibration and noise reduction	10.1117/12.2640752
+565468	Development of vibration isolation system for halls and report on sound insulation and vibration experiment	10.3397/in_2024_3294
+565946	An Insulation Structure With Noise Reduction Function	10.1115/icone29-93144
+566015	Proacustica Handbook: noise and vibration control in building installations	10.3397/in-2021-2948
+568601	Corrigendum to ‘‘On new symplectic elasticity approach for exact bending solutions of rectangular thin plates with two o	10.1016/j.ijsolstr.2019.01.003
+569919	Anti-Buckling Design of Rectangular Thin Plate Based on Local Surface Nanocrystallization	10.4028/www.scientific.net/msf.975.103
+570102	SEA Vibration Damping Response Analysis for L-shaped Panel Structure Containing a Crater-type Acoustic Black Hole	10.1299/jsmedsd.2023.33.1208
+570815	Analysis of dynamic stress in an acoustic black hole taper	10.1016/j.jsv.2026.119927
+585486	Direct Derivation of Plate Theories	10.1007/978-3-662-53605-6_131-1
+585595	NONLINEARLY ELASTIC THIN PLATE MODELS FOR A CLASS OF OGDEN MATERIALS: I	10.1142/s0219530505000534
+585650	Multi-scale approaches for the computation and the optimization of heterogeneous plates
+585654	A 2D model for a highly heterogeneous plate	10.1007/s11587-021-00671-4
+585856	NONLINEARLY ELASTIC THIN PLATE MODELS FOR A CLASS OF OGDEN MATERIALS II: THE BENDING MODEL	10.1142/s0219530505000571
+585876	Microscopic eﬀects in the homogenization of the junction of rods and a thin plate	10.3233/asy-2008-860
+585929	Reinforcement of a thin plate by a thin layer	10.1002/mma.910
+586099	The linearized Kirchhoff theory for plates with incompatible prestrain
+586323	Variational modeling adapted to the medium with gradient properties	10.5802/crmeca.254
+586435	Electrical conductivity tensor modelling of stratified woven-fabric carbon fiber reinforced polymer composite materials	10.1109/cefc.2016.7816051
+586449	Electrical Conductivity Tensor Modeling of Stratified Woven-Fabric Carbon Fiber Reinforced Polymer Composite Materials	10.1109/tmag.2017.2660529
+586479	Uncertainties in structural dynamics for composite sandwich panels
+586528	Application of the Proper Generalized Decomposition to the Simulation of RTM Processes
+586559	Numerical deflation of beach balls with various Poisson's ratios: from sphere to bowl's shape	10.1140/epje/i2012-12048-3
+586704	Linear and nonlinear buckling analysis of a locally stretched plate	10.1007/s12206-016-0721-5
+586809	Thin-plate theory for large elastic deformations	10.1016/j.ijnonlinmec.2006.10.004
+586813	Homogenisation of Nonlinear Heterogeneous Thin Plate When the Plate Thickness and In-Plane Heterogeneities are of the Sa	10.1093/qjmam/hbad004
+586884	Lower bound static approach for the yield design of thick plates	10.1002/nme.4776
+587081	Buckling of thin composite plates reinforced with randomly oriented, straight single-walled carbon nanotubes using B3-Sp
+587195	Elastic rods with incompatible strain: Macroscopic versus microscopic buckling	10.1016/j.jmps.2016.12.001
+587317	Coupled Torsional and Transverse Vibration Analysis of Panels Partially Supported by Elastic Beam
+587356	A Hybridized Mixed Approach for Efficient Stress Prediction in a Layerwise Plate Model	10.3390/math10101711
+587459	Dissipative Homogenised Reinforced Concrete (DHRC) constitutive model dedicated to reinforced concrete plates under seis	10.1016/j.ijsolstr.2015.07.007
+587711	Adhésion, délamination et compaction de plaques minces
+588113	A computational homogenization approach for the yield design of periodic thin plates. Part I: Construction of the macros	10.1016/j.ijsolstr.2014.03.018
+588531	Strength and Stability of Cross-Laminated-Timber Walls at Short and Long Term	10.70675/40cb7881zff1ez4557zb6bfz5792ef3ad654
+588558	A modeling and resolution framework for wrinkling in hyperelastic sheets at finite membrane strain	10.1016/j.jmps.2018.11.005
+588735	Yield design computations on homogenized periodic plates
+588925	Adaptive modeling of plate structures	10.70675/3ddf28abz3765z4fe1zaec0zc316fc7bd1ca
+590167	Stretching and bending of (really) thick elastic plates
+590674	Dynamic responses of flexible-link mechanisms with passive/active damping treatment	10.1016/j.compstruc.2007.01.028
+592983	NOTCH TOLERANCE OF SOFT THIN PLATES
+593937	Asymptotic behaviour of solutions of fourth order Dirichlet problems
+593994	Buckling Cascade of Thin Plates: Forms, Constraints and Similarity	10.1209/epl/i1999-00306-3
+595266	Postbuckling Behavior of Thin Plates	10.1142/9789813147003_0002
+595268	Full Simple Bending of the Thin Plate
+595284	Linear Buckling Analysis of Thin Plate	10.1016/b978-0-12-803081-3.00007-3
+595339	Local buckling of thin plates in elastic medium
+595404	Geometric Non-linear Analysis of General Thin Plates
+595411	Finite strip elements in thin plate buckling analysis
+595549	이중탄성계수 복합재료판의 좌굴 ( Buckling of Bimodulus Composite Thin Plate )
+595550	Stability Analysis of Stiffened Thin Plates Using Energy Method
+595554	Buckling of Bearing Thin Plate With Elastic Edges by Plane Load
+595583	Modelling and buckling analysis of thin plate composite sections
+595591	Thin plates prestressed with textile reinforcement. ACI SP-206-22
+595610	LOCAL PETROV-GALERKIN METHOD FOR BUCKLING ANALYSIS OF A THIN PLATE
+595624	The compressive post-buckling behaviour of thin plates with cutouts
+595633	Research on the prestressed textile reinforced concrete thin plates
+595661	Research on high strength and high toughness cement-based thin plate
+595714	INFLUENCE OF THE GEOMETRIC IMPERFECTIONS ON THE BUCKLING OF THIN PLATES	10.12739/nwsaes.v6i4.5000066949.g5000062316
+595743	BUCKLING ANALYSIS OF ORTHOTROPIC THIN PLATE ON GRADED ELASTIC FOUNDATION
+595801	Thermoelastic Flutter of a Two-Dimensional Thin Plate in Supersonic Airflow
+595818	22466 Effect of Over-Turning Moment on Bearing wall in Thin Plate Structures
+595837	Buckling analysis of elastic circular thin plate subjected to follower forces
+596013	Dynamic modelling of thin plates made of longitudinally functionally graded material
+596061	Fracture mechanics analysis of geometrically nonlinear thin plates by FEM /Hamid Taheri
+596085	BUCKLING ANALYSIS OF CONTINUOUS RECTANGULAR THIN PLATES WITH MULTI-SPAN ELASTIC SUPPORTS
+596165	A General Method for Nonlinear Bending of von Karman-type Orthotropic Rectangular Thin Plates
+596225	Buckling Analysis of Simply-supported Piezoelectric Functionally Gradient Rectangular Thin Plate
+596228	Simple experiments in thin plates: Persistence length of curvature and Snap-buckling instability
+596294	Effect of Foam-Filler on the Elastic Post-Buckling Strength of a Thin Plate with In-Plane Compression
+596308	Buckling Behaviour of Clamped-Clamped Rectangular Thin Plates Composite Materials for a Zig-Zag Model
+596331	Analysis and Computation for the Buckling of Thin Plates Under Compression and Bend Multiplicity Action
+596335	Interactional analysis of steel plate shear wall with thin plate using modified slope deflection method	10.1007/s12205-015-0288-1
+596441	Symplectic Geometry for Bending problems of a Circular Sector Thin Plate Which Simply Supported along Radial Edges
+596517	Static Mechanical Properties and Impact Resistance of Thin Plate Type Amorphous Metallic Fiber-Reinforced Cement Composi
+596529	Dynamic Instability of Antisymmetric Cross-Ply Laminated Composite Rectangular Thin Plates Based On Large Deflections Th
+596539	A Study on the Design Criteria Relating to the Local Buckling of Structural Shapes Composed of Orthotropic Thin Plate El
+596555	3D frame structure consisting of thin plated cold formed Z-sections: theoretical versus experimental behavior on full-sc
+596585	Finite element simulation of the post-buckled failure mechanics of thin plate structures subjected to in-plane shear dis
+596614	Homogenization of an elastic thin plate	10.1007/978-981-13-3032-2_11
+596669	Local buckling of thin plate elements	10.4324/9781482272284-14
+596670	PREDICTIONS OF BUCKLING/CRIPPLING BEHAVIOR OF THIN PLATES AND SHELLS. IN: STRUCTURAL STABILITY RESEARCH COUNCIL. 1990 AN
+596678	Discussion: "Symmetrical Buckling of a Series of Uniformly Loaded Parallel Struts Supported by Spot Connections to a Lon
+596715	Thin Plates in Bending	10.1007/978-90-481-3596-7_4
+596718	Thin plates loaded in-plane	10.1007/978-94-009-0577-1_7
+596729	Theory of Thin Plates for Laminates	10.1007/978-3-319-00654-3_2
+596735	Thin plates and compressive membrane solutions II: a nonexistence result	10.1137/0524039
+596747	Thermal Buckling of the Concrete Rectangular Thin Plate	10.1007/978-981-10-4472-4_4
+596769	Thermal Bending of Concrete Rectangular Thin Plate with Four Supported Edges	10.1007/978-981-10-4472-4_2
+596803	10 Analysis of thin plates	10.1680/emism.27572.0010
+596810	Thin plates of variable thickness with linear flexural rigidity	10.1002/cnm.1630050303
+596820	2. Thin Plate Models	10.1137/1.9781611970821.ch2
+596842	A Study on the Stability of Circular Thin Plates by Nonlinear Analysis	10.12812/ksms.2011.13.2.097
+596859	General theory of thin plates on the basis of nonsymmetric theory of elasticity	10.3103/s0025654412010128
+596866	Mathematical model of a junction between linear elastomer and thin plate	10.1007/bf00193622
+596892	The Levy Solution of Functionally Graded Materials Elastic Thin Plates	10.4028/www.scientific.net/amr.681.329
+596893	Finite Element Study of The Buckling of Cracked Thin Plates Repaired by Composite Laminate Under Compression	10.33552/gjes.2019.03.000558
+596909	A Mathematical Model of Functionally Graded Materials Thin Plates and Levy Solutions	10.4028/www.scientific.net/amr.740.574
+597060	Bending and Stability of a Thin Plate under Vacuuming Its Surfaces	10.1134/s102833581806006x
+597086	EVALUATION OF PLASTIC DEFORMATION CAPACITY OF OCTAGONAL HOLLOW CROSS-SECTION MEMBER	10.3130/aijs.86.321
+597121	Analysis on Elastic Buckling of Thin Plate with Slotted Hole in Bending	10.1088/1755-1315/455/1/012015
+597131	Buckling Bearing Capacity Analysis of Perforated Thin Plates under In-plane Load	10.2991/icmeit-17.2017.132
+597137	Buckling behaviour of thin plated structures	10.1201/9780429298875-14
+597184	Thin Plate Theory	10.1017/cbo9780511801631.033
+597189	Optimum Locations of Pin Supports to Minimize Deflection of a Thin Plate Acted Upon by Its Own Weight	10.1115/detc2009-86102
+597205	3659 Nonlinear Analysis of Inhomogeneous Thin Plates under In-plane Compression	10.1299/jsmemecjo.2006.1.0_825
+597286	Bending Collapse of Thin Plate with Corrugated Cross-Section	10.1299/kikaia.76.1565
+597393	Delamination Induced Buckling in Orthotropic Plate Structures	10.1115/imece1996-0607
+597410	J121041 Optimization method for position design of slit and rib on thin plate structure	10.1299/jsmemecj.2013._j121041-1
+597438	Adhesive Joints for Composite Sandwich Structures	10.1115/imece2000-2034
+597451	Nonlinear Bending and Thermal Post-buckling Analysis of FGMSuper Elliptical Thin Plates	10.4172/2321-6212.1000194
+597489	Nonlinear Dynamic Responses of a Honeycomb Sandwich Plate Subject to Transverse Excitations	10.1051/matecconf/201815101003
+597514	An Experimental and Numerical Investigation of Geometrically Nonlinear Behavior of Laminated Thin Plates	10.1515/secm.2006.13.2.121
+597556	Buckling of Stiffened Panels: An Improved Linearized Approach Compared to Nonlinear Collapse Analysis	10.1115/omae2018-78399
+597625	Plastic buckling of thin and moderately thin plates and shells: classic problems and new perspectives	10.6093/unina/fedoa/11745
+597646	2109 Draw-bead Creation for Thin Plate Structures by Mechanically Natural Creation Law	10.1299/jsmedsd.2005.15.270
+597682	Closed-form solutions for free vibration of rectangular FGM thin plates resting on elastic foundation	10.1007/s10409-016-0600-4
+597689	104 Draw-bead Creation Method for Thin Plate Structural Design	10.1299/jsmeoptis.2006.7.15
+597706	Two-Dimensional Problems of Elasticity	10.1017/9781108589000.009
+597732	Analysis of Aircraft Structures: Thin Plate Theory and Structural Stability	10.1017/cbo9780511801631.032
+597818	Buckling Analysis of Functionally Graded Skew Thin Plate	10.3901/jme.2011.06.057
+597833	Numerical Research on a Three-Dimensional Solid Element Based on Generalized Elasticity Theory	10.1155/2019/2307689
+597834	Discretization Methods of a Rotating Flexible Rectangular Thin Plate	10.1007/s12204-019-2129-8
+597836	Analyzing Relationship between the Performance of the Fan and the Area of the Porous Thin Plate	10.4028/www.scientific.net/amm.488-489.901
+597852	Nonlocal Buckling Characteristics of Functionally Graded Nano-Plates Subjected to Thermal Loads and Biaxial Linearly Var	10.1115/smasis2018-8107
+597866	Influence of Corrugation Pattern on the Stiffness of Thin Plates	10.4028/www.scientific.net/msf.1002.578
+597872	Optimum design of thin plates via frequency optimization using BEM	10.1007/s00419-014-0962-7
+597903	Application of high performance precast steel fiber thin plate to strengthen reinforced concrete beam.	10.3850/978-981-08-7920-4_st-111-0343
+597906	An efficient finite strip procedure for initial post-buckling analysis of composite laminated members	10.1088/1757-899x/531/1/012047
+597959	A STUDY ON LOAD CARRYING CAPACITY AND PLASTIC DEFORMATION CAPACITY OF BEAM-TO-COLUMN CONNECTIONS COMPOSED OF H-SHAPED ME	10.3130/aijsx.375.0_43
+597962	Consistent multiscale analysis of heterogeneous thin plates with smoothed quadratic Hermite triangular elements	10.1007/s10999-015-9334-x
+597997	Elastic flattening of box beams under bending moment (The Brazier effect of rectangular tubes)	10.1299/transjsme.17-00326
+598014	Vibration Method in Stability Analysis of Planar Constrained Elastica	10.5772/45806
+598061	Propiedades del hormigón reciclado para el uso como soleras de hormigón en pavimentos industriales=Properties of recycle	10.20868/ade.2018.3775
+598127	Análisis no lineal de placas de hormigón postesado	10.5821/dissertation-2117-108221
+598180	New Analytic Buckling Solution for Stepped Thin Plates	10.1016/j.apm.2025.116385
+598210	Tanh-B6 KAN-based PINN for solving thin plate bending problems	10.1016/j.enganabound.2026.106653
+598407	Optimal lamination of thin plates for maximum strength using regularized angle distribution	10.26678/abcm.cobem2025.cob2025-2814
+598469	Performance analysis of RC thin plate strengthening based on deformation energy decomposition method	10.1016/j.jobe.2026.115978
+598575	An Equivalent-Deformation-Modulus Algorithm for the Fast Optimization of Anisotropic Material Distribution in Thin Plate	10.2139/ssrn.4285393
+598601	Thermal buckling analysis of heterogeneous isotropic thin plates with even and uneven porosity resting on an elastic fou	10.1080/15397734.2026.2621712
+598632	Buckling Critical Load Analysis of Simply Supported Rectangular Thin Plates on Four Sides Based on Energy Method and Fin	10.12677/hjce.2024.135067
+598645	An efficient strong form collocation method for the mechanical analysis of functionally graded thin plates with in-plane	10.1016/j.compstruct.2025.118896
+598655	Effect of mixed sulfuric-nitric acid rain on the flexural performance of textile reinforced ultra-high toughness cementi	10.1016/j.conbuildmat.2025.144172
+598681	Analytical solutions for critical loads, causing cylindrical-bending instability, of thick and thin plates without assum	10.1016/j.ijsolstr.2026.114034
+598744	Derivation of Non-dimensional Equation of Motion for Thin Plate in Absolute Nodal Coordinate Formulation	10.1007/978-3-030-34713-0_45
+598761	Bending Analysis of Functionally Graded Material and Cracked Homogeneous Thin Plates Using Meshfree Numerical Manifold M	10.32604/cmes.2026.075929
+598768	Correction to: Homogenization of an elastic thin plate	10.1007/978-981-13-3032-2_15
+598851	Axisymmetric laminate composite annular plate	10.1051/e3sconf/202564101032
+598873	On the resistance of arbitrarily ring-stiffened welded bins subject to axial compression	10.1002/cepa.1484
+598947	Numerical implementation of composite Koiter shells including membrane/bending coupling coefficients	10.1016/s1631-0721(02)01452-3
+598957	Effect of Polyvinyl Fiber-Steel Slag Powder on Mechanical Properties of High Toughness Cement-Based Composites	10.1088/1742-6596/2009/1/012004
+598971	INVESTIGATION ON CONCRETE FILLED SKINNED BEAMS	10.55041/ijsrem17348
+599116	FFT-based homogenisation for Thin Plate Structures	10.1016/j.prostr.2023.12.075
+599154	SOUND TRANSMISSION LOSS ACROSS A FINITE CLAMPED DOUBLE-LAMINATED COMPOSITE PLATE WITH POROELASTIC MATERIAL	10.15625/2525-2518/57/6a/14655
+599165	EVALUATION OF FIRE IMPACTED RAISED SLABS OF RESIDENTIAL BUILDING IN LVIV AND THEIR REINFORCEMENT	10.23939/jtbp2022.02.025
+599224	Correction to: ‘Developmental biomechanics and age polyethism in leaf-cutter ants’ (2023) by Püffel et al.	10.1098/rspb.2023.1983
+599245	Method to attain substantial anchorage forces within limited embedment depths into thin fibre-reinforced concrete plates	10.14256/jce.3969.2024
+599325	Buckling analysis of Functionally Graded Material (FGM) square plates using Quadrilateral Element	10.1088/1742-6596/1821/1/012034
+599413	Buckling Analysis of Symmetrically Laminated Rectangular Thin Plates under Biaxial Compression	10.18400/tekderg.606620
+599415	Multiple Point Loading on Thin Cantilever Rectangular Plate Subjected to Pure Bending	10.1115/isps2021-65262
+599440	Dimension reduction and homogenization for thin plates with disconnected rigid inclusions	10.1017/prm.2026.10161
+599462	Analytical Study of Dynamic and Vibrational of Composite Shell with Piezoelectric Layer using GDQM Method	10.47577/technium.v4i7.7160
+599470	A Study on Racking Deformation of Multi Thin Plate Structure	10.5762/kais.2022.23.6.514
+599555	Structural Performance and Development of a Hybrid Coupling beam	10.59256/ijsreat.20250504c10
+599603	Effective length and area of bolted steel plates attached externally to strengthen reinforced concrete beams	10.1088/1757-899x/737/1/012012
+599651	Nonlinear bending of polygonal functionally graded plates resting on elastic foundation	10.20998/2078-9130.2022.1.263808
+599697	Finite element analysis of stress concentration in thin plates and cylindrical shells with a circular hole surrounded by	10.15407/mmpmf2023.66.1-2.118-128
+599772	Design of thin plated steel cross-sections: FEM vs. Reduced stress method	10.2749/ghent.2025.1176
+599821	Bucking analysis of thin plate with general boundary by FSTMM	10.1049/icp.2022.1892
+599853	Non-Linear Analysis of Beam-Reinforced Thin Plates for Modeling Rectangular Duct Systems	10.1115/imece2022-90109
+599866	High-order Hermite mesh-free continuation for buckling analysis of FGM sandwich thin plates	10.1007/s00366-025-02270-5
+599874	Ultimate strength of hyper-ellipse flanged-perforated plates under uniaxial compression loading	10.1515/arh-2022-0139
+599878	Thermal Buckling Analysis of Laminated Composite Plates Using Four-Variable Refined Plate Theory	10.31026/j.eng.2026.02.07
+599895	ON THE DILATION OF FLEXIBLE ROUND PLATES MADE OF COMPOSITE MATERIALS BEYOND THE LIMITS OF ELASTICITY	10.51608/26867818_2025_1_194
+599981	Incompatible Deformations in Hyperelastic Plates	10.3390/math12040596
+599990	Numerical Study of Constructal Design Applied to Perforated Thin Plates Under Elasto-Plastic Buckling Due to Combined Lo	10.3390/met16010081
+599993	Computational model verification and numerical analysis of plate buckling due to combined loading	10.5902/2179460x75137
+599997	Implementation of a non-conforming finite element in abaqus for dynamic thin plate analyses	10.54021/seesv5n2-306
+599998	Geometrically Non-Linear Analysis of Beam-Reinforced Thin Plates Using the Methodology of Groebner Bases	10.1142/s021987622342001x
+600009	Impact of Lens Angle and Nozzle Geometry on Aerodynamic Focusing: A Numerical Study	10.3390/atmos16091049
+600022	Validated finite element analysis and design equation for pull-through in CFS clip connections to thin plates	10.1007/s41062-026-02713-y
+600023	Simplified Ultimate Strength Evaluation Method of Rectangular Plates under Combined Loads	10.2534/jjasnaoe.33.159
+600048	Experimental and numerical free vibration analysis of orthotropic composite plates reinforced with Al₂O₃	10.17515/resm2026-1299ic1027rs
+600064	Influence of Additives on Flexural Strength of Roller Compacted Concrete	10.36937/cebacom.2021.001.001
+600127	Three-dimensional free vibration analysis of thick multi-directional functionally graded porous skew plates on Winkler-P	10.1177/09544062261418092
+600130	Postbuckling failure mechanism of square aluminum plates under shear loading	10.23967/eccomas.2022.222
+600239	Influence of Thickness Variation on Elastic Critical Buckling of Compressed Thin Plate	10.1007/s10659-025-10133-9
+600244	A STUDY ON THE MECHANICAL PROPERTIES OF BEAM-COLUMN FLAT JOINTS IN LIGHT STEEL STRUCTURES	10.14455/isec.2025.12(1).str-21
+600262	A fourth-order multi-scale computational method and its convergence analysis for composite Kirchhoff plates with microsc	10.48550/arxiv.2512.08597
+600263	Analytical Buckling Solutions of Functionally Graded Plates With Complex Boundary Conditions Using the Finite Integral T	10.1002/zamm.70441
+600343	Postbuckling analysis and optimization of laminated composite plates with applications in aerospace	10.1016/b978-0-08-102679-3.00006-x
+600370	Research on the actuation behavior of composite beam integrated with graphene-reinforced piezoelectric actuator	10.1080/15376494.2022.2148787
+600375	TYPE I TYMPANOPLASTY WITH AUTOCARTILAGINOUS PLATES	10.36107/2782-1714_2024-4-1-53-57
+600403	Deflection of an Isotropic All-Round Simply Supported Rectangular Plates Incorporating Shear Effect Using Characteristic	10.52589/ijmce-boihrq2f
+600421	Analytical Solution for Supersonic Flutter of Rectangular Thin Plates Using the Superposition-Galerkin Method	10.1142/s1758825126500195
+600423	Symplectic superposition method for vibration analysis of sigmoid functionally graded materials rectangular thin plates 	10.1007/s00419-026-03066-9
+600428	Bending of Plates with Complex Shape Made from Materials that Differently Resist to Tension and Compression	10.15407/pmach2023.02.016
+600429	Thermal Buckling Analysis of Bimodular Functionally Graded Rectangular Thin Plates	10.3390/math14111809
+600445	Crack formation of different types of thin plates at to an evenly distributed load	10.32347/2522-4182.14.2024.136-146
+600454	Cutting Feature Extraction Method for Ultra-High Molecular Weight Polyethylene Fiber-Reinforced Concrete Based on Featur	10.3390/buildings15081272
+600483	Buckling Analysis of Thin Isotropic Rectangular Plate with Large Displacement Subject to Biaxial In-Plane Forces	10.3390/eng7060253
+600507	Electro-mechanical coupling model and interlaminar stress analysis of laminated plates containing GSR actuator	10.1088/1402-4896/ad0c38
+600510	Vibration analysis of piezoelectric sandwich plates with fluidsaturated FG porous cores and arbitrarily inclined stiffen	10.1088/1361-665x/ae7780
+600511	MODELING OF THE ELASTIC-VISCOPLASTIC BEHAVIOR OF REINFORCED PLATES WITHIN THE REFINED BENDING THEORY	10.32326/1814-9146-2020-82-2-201-214
+600515	Comparative analysis of column base calculation under bending moment in Idea StatiCa Connection and the semi-analytical 	10.33271/crpnmu/84.184
+600524	Comparative analysis of standard PINN and gradient-enhanced PINN approaches for thin plate bending problems	10.1007/s10409-025-25762-x
+600534	Stability of Composite Plates with a Dense System of Ribs in Two Directions	10.3390/ma19020322
+600613	Impact of the Blade Profiling on the Performance of Low-Pressure Axial Fans	10.1115/imece2022-94280
+603634	Structure-borne sound reduction for marine propulsion
+603639	Reduction of structure-borne sound produced underwater
+603828	Control of structure-borne sound using a shape memory alloy adaptive vibration absorber
+603899	Structure-Borne Sound Design of Composite Wave Attenuation Brace between Double Cylindrical Shell
+603902	Underwater impulsive response of a metallic negative Poisson's ratio assembled composite structure	10.1016/j.ijimpeng.2025.105615
+604060	Aeroelastic flutter performance of graphene-reinforced functionally graded triply periodic minimal surface square and ta	10.1016/j.compstruct.2026.120345
+604110	40133 Reduction of Floor Vibration and Structure-Borne Sound by Active Vibration Control : Part2 : Control of Multi-Mode
+605508	Reduction of Structure-Borne Sound by Damping Treatment:-2nd Report, Prediction of Dynamic Characteristics of Damping Ma	10.5988/jime1966.25.772
+605549	NOISE REDUCTION DUE TO VIBRATION DAMPING ESTIMATED BY MEASUREMENTS OF PARTICLE VELOCITY	10.14455/isec.res.2018.113
+606600	Reduction of vibration transmission and flexural wave propagation in composite sandwich panels
+607983	Vibro-acoustic optimisation of composites with multiple parameters	10.3397/no_2023_0034
+608000	Innovative Solutions To Reduce The Transfer of Structure Borne Sound in Couplings	10.5957/pss-2023-010
+608429	Impact Response and Energy Distribution of Low Velocity Impact on Composite Laminates	10.2115/fiberst.2018-0027
+608491	The attainability of Hashin-shtrikman bounds
+608551	Conversion of Hashin-Shtrikman elastic modulus bounds
+608643	Attainability of the hashin-shtrikman bounds in three dimensions
+608811	The Theory of Composites: Bounds from the Hashin-Shtrikman variational inequalities	10.1017/cbo9780511613357.024
+608946	On attainability of Hashin-Shtrikman bounds by iterative hexagonal layering. Plane elasticity problems
+609567	Consistent Hashin-Shtrikman Bounds on the Effective Properties of Periodic Composite Materials	10.1115/1.2791789
+609867	POSTBUCKLING OF TRUSS-LATTICE SHEAR PANELS USING EXACT THEORY	10.2140/jomms.2008.3.995
+609889	Work under load and ways to optimize the design solutions of nodal plates in hinge-rod systems	10.35211/18154360_2024_1_6
+610142	A Hashin-Shtrikman Approach to the Elastic Energy Minimization of Random Martensitic Polycrystals	10.1007/0-306-46935-9_23
+610354	Nonlinear Hashin-Shtrikman bounds for hereditary problems	10.2495/hpsm080131
+610412	Application of higher-order theories on the propagation of bulk waves in bio-composite plates lying on Kerr substrate	10.1080/10255842.2024.2329966
+610569	The Elastic Properties of Reinforced Composites with Compliant Interfacial Bonding: Asymptotic Expansions, Analytical Ap	10.70567/rmc.v1i12.184
+611437	Closure to “Discussions of ‘Symmetrical Buckling of a Series of Uniformly Loaded Parallel Struts Supported by Spot Conne	10.1115/1.4011844
+613221	Derivation of strain gradient reduced models of thin architected plates and analysis of finite size effects	10.1016/j.mechrescom.2025.104557
+614901	Analytical modeling of laminated composite rings on nonreciprocal elastic foundations under non-axisymmetric loading	10.1016/j.ijsolstr.2025.113665

@@ -1,0 +1,1640 @@
+86	Fundamentals of Photonics	10.1063/1.2809878
+197	Fundamentals Of Photonics	10.1201/b13065-1
+418	Mid-infrared photonics in silicon and germanium	10.1038/nphoton.2010.171
+2168	On-chip light sources for silicon photonics	10.1038/lsa.2015.131
+2312	Optoelectronics and Photonics: Principles and Practices
+2406	Single-photon avalanche diode imagers in biophotonics: review and outlook	10.1038/s41377-019-0191-5
+3231	Mid-infrared integrated photonics on silicon: a perspective	10.1515/nanoph-2017-0085
+4311	Theory of Optical Processes in Semiconductors	10.1093/acprof:oso/9780198526209.001.0001
+4859	A photonic integrated circuit-based erbium-doped amplifier	10.1126/science.abo2631
+5432	Highlighting photonics: looking into the next decade	10.1186/s43593-021-00002-y
+6379	Perspective: The future of quantum dot photonic integrated circuits	10.1063/1.5021345
+6553	Silicon photonic platforms for mid-infrared applications [Invited]	10.1364/prj.5.000417
+7078	Mid-infrared materials and devices on a Si platform for optical sensing	10.1088/1468-6996/15/1/014603
+8611	Silicon and silicon nitride photonic circuits for spectroscopic sensing on-a-chip [Invited]	10.1364/prj.3.000b47
+9618	Germanium-based integrated photonics from near- to mid-infrared applications	10.1515/nanoph-2018-0113
+10070	Heterogeneously integrated silicon photonics for the mid-infrared and spectroscopic sensing.	10.1021/nn501765k
+10563	Monolithically integrated mid-infrared lab-on-a-chip using plasmonics and quantum cascade structures	10.1038/ncomms5085
+10752	Silicon photonic temperature sensor employing a ring resonator manufactured using a standard CMOS process.	10.1364/oe.18.022215
+11827	A Single Photon Avalanche Diode Implemented in 130-nm CMOS Technology	10.1109/jstqe.2007.903854
+11997	Recent Advances in Integrated Photonic Sensors	10.3390/s121115558
+12790	Lasers and Electro-optics: Fundamentals and Engineering	10.1063/1.881592
+13837	Three-dimensional mid-infrared photonic circuits in chalcogenide glass.	10.1364/ol.37.000392
+14270	Mid-infrared silicon photonic waveguides and devices [Invited]	10.1364/prj.6.000254
+14410	Ultra-sensitive chip-based photonic temperature sensor using ring resonator structures.	10.1364/oe.22.003098
+16368	Photonic Devices: Nonlinear photonics	10.1017/cbo9780511614255
+17965	Low loss SiGe graded index waveguides for mid-IR applications.	10.1364/oe.22.000508
+18626	On-chip silicon waveguide Bragg grating photonic temperature sensor.	10.1364/ol.40.003934
+19030	Quantum cascade laser on silicon	10.1364/optica.3.000545
+19089	Adhesive bonding in microelectronics and photonics	10.1063/1.1467950
+19836	Temperature Dependence of Silicon Nanophotonic Ring Resonator With a Polymeric Overlayer	10.1109/jlt.2007.899792
+20580	Monolithic quantum-dot distributed feedback laser array on silicon	10.1364/optica.5.000528
+21252	Cascaded ring resonator-based temperature sensor with simultaneously enhanced sensitivity and range.	10.1364/oe.24.009501
+21353	Fundamentals of Micro-Optics	10.1017/cbo9780511781797
+22140	Progress of infrared guided-wave nanophotonic sensors and devices	10.1186/s40580-020-00222-x
+23044	Brillouin optomechanics in nanophotonic structures	10.1063/1.5088169
+24003	A sub-millimeter resolution PET detector module using a multi-pixel photon counter array	10.1088/0031-9155/55/9/010
+24148	Optical Physics	10.1017/cbo9780511763120
+24650	Theory of SNAP devices: basic equations and comparison with the experiment.	10.1364/oe.20.022537
+26234	Recent advances in light sources on silicon	10.1364/aop.455976
+26427	[INVITED] Subwavelength structures for silicon photonics biosensing	10.1016/j.optlastec.2018.07.071
+26453	Quantum dot lasers for silicon photonics	10.1016/bs.semsem.2019.07.007
+26473	Surface nanoscale axial photonics.	10.1364/oe.19.026470
+26506	Interband Cascade Lasers	10.1364/cleo_si.2020.sth1e.6
+26878	Slow light enhanced sensitivity of resonance modes in photonic crystal biosensors.	10.1063/1.4789857
+27030	Photonics and Lasers	10.1002/0471791598
+27800	Light tracking through ice and water-Scattering and absorption in heterogeneous media with Photonics	10.1016/j.nima.2007.07.143
+28284	High-gain waveguide amplifiers in Si3N4 technology via double-layer monolithic integration	10.1364/prj.401055
+29552	Soliton-driven photonics	10.1007/978-94-010-0682-8
+30556	Curved-microfiber photon coupling for photonic crystal light emitter	10.1063/1.2061851
+30630	Quantum cascade lasers grown on silicon	10.1038/s41598-018-24723-2
+31023	Integrated photonic crystal spectrometers for sensing applications	10.1016/j.optcom.2009.04.052
+31319	Suspended silicon waveguide platform with subwavelength grating metamaterial cladding for long-wave infrared sensing app	10.1515/nanoph-2021-0029
+31364	Surface nanoscale axial photonics: robust fabrication of high-quality-factor microresonators.	10.1364/ol.36.004824
+31397	Germanium Mid-Infrared Photonic Devices	10.1109/jlt.2016.2632301
+31595	Lasers and Electro-optics	10.1017/cbo9781139016629
+32455	III-V-on-Silicon Photonic Integrated Circuits for Spectroscopic Sensing in the 2-4 μm Wavelength Range	10.3390/s17081788
+33665	170 Gbit/s transmission in an erbium-doped waveguide amplifier on silicon.	10.1364/oe.17.022201
+34132	High Speed Evanescent Quantum-Dot Lasers on Si	10.1002/lpor.202100057
+34440	Optical loss reduction in high-index-contrast chalcogenide glass waveguides via thermal reflow	10.1364/oe.18.001469
+34714	Low-loss photonic device in Ge-Sb-S chalcogenide glass.	10.1364/ol.41.003090
+34744	Optics, light and lasers : the practical approach to modern aspects of photonics and laser physics	10.1002/9783527685486
+35334	Photonic devices	10.1109/drc.2016.7548475
+36612	Titanium:sapphire-on-insulator integrated lasers and amplifiers	10.1038/s41586-024-07457-2
+37890	Silicon-based heterogeneous photonic integrated circuits for the mid-infrared	10.1364/ome.3.001523
+38607	Heterogeneous Integration for Mid-infrared Silicon Photonics	10.1109/jstqe.2017.2697723
+38629	1.3 µm Quantum Dot-Distributed Feedback Lasers Directly Grown on (001) Si	10.1002/lpor.202000037
+38777	Rotating photonic crystals: a medium for compact optical gyroscopes.	10.1103/physreve.71.056621
+39309	High-power thulium lasers on a silicon photonics platform.	10.1364/ol.42.001181
+39574	Ultrathin silicon nitride microring resonator for biophotonic applications at 970 nm wavelength	10.1063/1.3483766
+40329	Predictive Analytical Thermal Stress Modeling in Electronics and Photonics	10.1115/1.3077136
+41176	Interband cascade laser on silicon	10.1364/optica.5.000996
+41866	Widely tunable 23  μm III-V-on-silicon Vernier lasers for broadband spectroscopic sensing	10.1364/prj.6.000858
+42372	Convergence rates in expectation for Tikhonov-type regularization of inverse problems with Poisson data	10.1088/0266-5611/28/10/104004
+42694	2005 IEEE LEOS Annual Meeting	10.1109/leos.2005.1547841
+42714	Optics, Light, and Lasers	10.1002/9783527685486
+44066	SNAP: fabrication of long coupled microresonator chains with sub-angstrom precision.	10.1364/oe.20.027896
+44294	Electromagnetic field photonic sensors	10.1016/j.pquantelec.2006.08.001
+44959	Photonics in the Mid-Infrared: Challenges in Single-Chip Integration and Absorption Sensing	10.1109/jstqe.2016.2619330
+45032	Room temperature operation of germanium-silicon single-photon avalanche diode	10.1038/s41586-024-07076-x
+45234	Bragg Gratings, Photosensitivity, and Poling in Glass Waveguides	10.1364/bgpp.1999.ba6
+46133	Defective promise in photonics	10.1038/416685a
+46924	Microelectronics and photonics-the future	10.1109/icmel.2000.840525
+46927	Elements of Photonics, Volume II	10.1002/0471221074
+47730	A Chip-Scale Oscillation-Mode Optomechanical Inertial Sensor Near the Thermodynamical Limits	10.1002/lpor.201800329
+49008	Predicted thermal stresses in a bimaterial assembly adhesively bonded at the ends	10.1063/1.1331655
+49747	Computational Photonic Sensors	10.1007/978-3-319-76556-3
+49770	Opportunities for photonic integrated circuits in optical gas sensors	10.1088/2515-7647/ab6742
+49791	Emerging technologies in the field of thermometry	10.1088/1361-6501/ac75b1
+50791	Lasing in silicon-organic hybrid waveguides	10.1038/ncomms10864
+52236	Generalized Phase Contrast:: Applications in Optics and Photonics
+52345	Polymer integrated optics: promise versus practicality	10.1117/12.470454
+53014	Nanophotonics of optical fibers	10.1515/nanoph-2013-0041
+53029	Photonic-on-a-chip: a thermal actuated Mach-Zehnder interferometer and a molecular thermometer based on a single di-urea	10.1002/lpor.201300080
+54265	An Optical MEMS Accelerometer Based on a Two-Dimensional Photonic Crystal Add-Drop Filter	10.1109/jlt.2017.2706140
+54704	Low-noise 13  μm InAs/GaAs quantum dot laser monolithically grown on silicon	10.1364/prj.6.001062
+55419	Design of an Ultra-Compact and Highly-Sensitive Temperature Sensor Using Photonic Crystal Based Single Micro-Ring Resona	10.1007/s12633-020-00489-z
+55444	Chalcogenide glass waveguides integrated with quantum cascade lasers for on-chip mid-IR photonic circuits.	10.1364/ol.35.003324
+55603	Engineered Raman Lasing in Photonic Integrated Chalcogenide Microresonators	10.1002/lpor.202100443
+55957	Optics and Photonics: An Introduction	10.1119/1.1336840
+56108	Nonlinear refractive indices of nonlinear liquids: wavelength dependence and influence of retarded response	10.1007/s00340-014-5833-y
+56736	Nonlinear Optics and Photonics	10.1093/acprof:oso/9780198702764.001.0001
+56846	Advancement in Silicon Integrated Photonics Technologies for Sensing Applications in Near-Infrared and Mid-Infrared Regi	10.3390/photonics9050331
+57093	Photonics Rules of Thumb	10.1117/1.601287
+57275	Optoelectronics - Materials and Techniques	10.5772/779
+58018	Nonlinear photonics and novel optical phenomena	10.1007/978-1-4614-3538-9
+58654	Optoelectronics - Devices and Applications	10.5772/1036
+59458	Mid-Infrared (Mid-IR) Silicon-Based Photonics	10.1109/jproc.2018.2844565
+59632	Low-Cost Fabrication of All-Polymer Components for Integrated Photonics	10.1109/jlt.2016.2639740
+60172	Spectral analysis for physical applications multitaper and conventional univariate techniques	10.2307/2965609
+60453	Si-CMOS compatible materials and devices for mid-IR microphotonics	10.1364/ome.3.001474
+61110	Miniaturization of Laser Doppler Vibrometers-A Review	10.3390/s22134735
+62539	High-temperature continuous-wave operation of directly grown InAs/GaAs quantum dot lasers on on-axis Si (001).	10.1364/oe.27.002681
+63041	Group IV mid-infrared photonics [Invited]	10.1364/ome.8.002276
+64372	Infrared technology : applications to electrooptics, photonic devices, and sensors
+64491	Mid-infrared sensing between 52 and 66 µm wavelengths using Ge-rich SiGe waveguides [Invited]	10.1364/ome.8.001305
+65616	Epitaxial quantum dot lasers on silicon with high thermal stability and strong resistance to optical feedback	10.1063/1.5120029
+66170	Head-Worn Displays: The Future Through New Eyes	10.1364/opn.20.4.000020
+66231	Photonics: linear and non-linear interactions of laser light and matter	10.1016/s0143-8166(02)00038-6
+66241	A single photon detector implemented in a 130nm CMOS imaging process	10.1109/essderc.2008.4681750
+67260	Integrated Photonic Devices Incorporating Low-Loss Fluorinated Polymer Materials	10.3390/polym3030975
+67363	Silicon Photomultipliers and SPAD imagers in biophotonics: Advances and perspectives	10.1016/j.nima.2018.10.204
+67953	Printed photodetectors	10.1088/0268-1242/30/10/104006
+67963	On-chip simultaneous sensing of humidity and temperature with a dual-polarization silicon microring resonator	10.1364/oe.27.028649
+68976	Applications of Fiber Lasers for the Development of Compact Photonic Devices	10.1109/jstqe.2014.2301136
+69018	Towards Replacing Resistance Thermometry with Photonic Thermometry	10.1016/j.sna.2017.11.055
+69584	Ultra-precise optical to radio frequency based chip-scale refractive index and temperature sensor	10.1364/optica.4.000001
+69798	Analysis of frequency-doubling processes in optical fibers using Raman spectroscopy	10.1364/ol.12.000720
+70861	Low loss, flexible single-mode polymer photonics.	10.1364/oe.27.011152
+72813	Integrated Photonics on Glass: A Review of the Ion-Exchange Technology Achievements	10.3390/app11104472
+73246	Recognition of pixelized Chinese characters using simulated prosthetic vision.	10.1111/j.1525-1594.2007.00362.x
+73321	Thulium-doped tellurium oxide waveguide amplifier with 76  dB net gain on a silicon nitride chip	10.1364/ol.44.005788
+73392	Ten years of biophotonics single-photon SPAD imager applications: retrospective and outlook	10.1117/12.2256247
+73520	Studies on PbS and PbSe Detectors for IR System	10.1023/a:1006676029014
+74720	Vernier effect-based tunable mid-infrared sensor using silicon-on-insulator cascaded rings.	10.1364/oe.382226
+74842	Mid-Infrared Photonic Sensors: Exploring Fundamentals, Advanced Materials, and Cutting-Edge Applications	10.3390/s25041102
+75156	The future of microelectronics and photonics and the role of mechanics and materials	10.1109/eptc.1997.723879
+75290	Random laser tailored by directional stimulated emission	10.1103/physreva.85.043841
+75353	On-chip chalcogenide microresonators with low-threshold parametric oscillation	10.1364/prj.422435
+75373	Augmented Reality: Easy on the Eyes	10.1364/opn.26.2.000026
+76774	2.3 µm range InP-based type-II quantum well Fabry-Perot lasers heterogeneously integrated on a silicon photonic integrat	10.1364/oe.24.021081
+76834	Tunable Brillouin and Raman microlasers using hybrid microbottle resonators	10.1515/nanoph-2019-0070
+76919	Polymer Waveguide-Based Optical Sensors-Interest in Bio, Gas, Temperature, and Mechanical Sensing Applications	10.3390/coatings13030549
+78843	Low Loss CMOS-Compatible PECVD Silicon Nitride Waveguides and Grating Couplers for Blue Light Optogenetic Applications	10.1109/jphot.2016.2601782
+78893	Broad wavelength coverage 2.3 µm III-V-on-silicon DFB laser array	10.1364/optica.4.000972
+79632	Elements of Photonics, Volume I	10.1002/0471221074
+81069	Principles of Photonics	10.1017/cbo9781316687109
+81285	Compound Semiconductors	10.1002/pssa.202200049
+82037	Geometrical and Trigonometric Optics	10.1017/cbo9780511755637
+83544	Dynamic and nonlinear properties of epitaxial quantum dot lasers on silicon for isolator-free integration	10.1364/prj.7.001222
+84117	Self-steepening of ultrashort pulses in silicon photonic nanowires.	10.1364/ol.34.000947
+84262	Heterogeneously Integrated Distributed Feedback Quantum Cascade Lasers on Silicon	10.3390/photonics3020035
+86675	Optoelectronics and photonics : principles and practices / S.O. Kasap	10.1177/0272989x12441398
+86799	Photon Processing in Microelectronics and Photonics III
+88056	Stimulated Brillouin Cavity Optomechanics in Liquid Droplets.	10.1103/physrevlett.120.073902
+88499	Surface optomechanics: calculating optically excited acoustical whispering gallery modes in microspheres.	10.1364/oe.19.014240
+88852	Advances in Intelligent Nano-Micro-Scale Sensors and Actuators: Moving toward Self-Sustained Edge AI Microsystems	10.1002/adma.202510417
+89451	Direct modulation of 13 μm quantum dot lasers on silicon at 60 °C	10.1364/oe.24.018428
+91138	Green Photonics and Electronics	10.1007/978-3-319-67002-7
+91622	Turnkey locking of quantum-dot lasers directly grown on Si	10.1038/s41566-024-01413-2
+92132	Photonics: Principles and Practices
+92192	Effects of radiation damage caused by proton irradiation on Multi-Pixel Photon Counters (MPPCs)	10.1016/j.nima.2009.02.022
+93763	Physics Of Photonic Devices 2nd Edition Wiley Series In
+94288	Photonics, Volume 1: Fundamentals of Photonics and Physics
+94303	Frequency comb generation in SNAP bottle resonators.	10.1364/ol.42.002149
+95062	Color Theory and Color Imaging Systems: Past, Present and Future	10.2352/j.imagingsci.technol.1998.42.1.art00009
+95489	Coupled high Q-factor surface nanoscale axial photonics (SNAP) microresonators	10.1364/ol.37.000990
+97262	Direct modulation of 1.3 μm quantum dot lasers on silicon at 60 °C.	10.1364/oe.24.018428
+97279	Quantum cascade lasers on silicon	10.1117/12.2248760
+97440	Integration of MEMS IR detectors with MIR waveguides for sensing applications.	10.1364/oe.381279
+97549	Monolithic Integration of Mid-Infrared Quantum Cascade Lasers and Frequency Combs with Passive Waveguides	10.1021/acsphotonics.1c01767
+98157	Stress birefringence modeling for lens design and photonics	10.1117/12.486447
+100385	Fabrication of surface nanoscale axial photonics structures with a femtosecond laser.	10.1364/ol.41.002795
+101520	REAL VISION & VIRTUAL REALITY	10.1364/opn.6.7.000028
+101590	Optomechanical multimode Hamiltonian for nanophotonic waveguides	10.1103/physreva.94.053827
+103536	SNAP microresonators introduced by strong bending of optical fibers.	10.1364/ol.44.003218
+103722	Group IV photonics for the mid infrared	10.1117/12.2013769
+105070	Tunable SNAP microresonators via internal ohmic heating	10.1364/ol.43.004316
+105536	Entering the mid-infrared	10.1038/nphoton.2014.254
+107136	Glass panel processing for electrical and optical packaging	10.1109/ectc.2011.5898578
+107138	Characterization of a photonic strain sensor in silicon-on-insulator technology.	10.1364/ol.37.000479
+107158	Glasses for Photonic Technologies
+107330	Mid-infrared germanium photonic crystal cavity.	10.1364/ol.42.002882
+110658	Proposition of a compensated pixelwise calibration for photonic infrared cameras and comparison to classic calibration p	10.1016/j.infrared.2016.11.008
+110712	Thulium-doped tellurium oxide waveguide amplifier with 7.6  dB net gain on a silicon nitride chip.	10.1364/ol.44.005788
+110734	1.8-μm thulium microlasers integrated on silicon	10.1117/12.2213678
+111444	Technology Landscape Review of In-Sensor Photonic Intelligence: From Optical Sensors to Smart Devices	10.3390/aisens1010005
+112333	MILITARY LASER APPLICATIONS: PROVIDING FOCUS TO NONLINEAR OPTICS R&D	10.1364/opn.9.2.000032
+112589	Potential Limitations on Integrated Silicon Photonic Waveguides Operating in a Heavy Ion Environment	10.1109/tns.2017.2776216
+114891	Die-to-Die Adhesive Bonding for Evanescently-Coupled Photonic Devices	10.1149/1.3483531
+115097	Demonstration of a Photonic-Based Linear Temperature Sensor	10.1109/lpt.2015.2392107
+115213	Highly sensitive silicon photonic temperature sensor based on liquid crystal filled slot waveguide directional coupler.	10.1364/oe.403710
+116459	Large Nonlinearity and Low Loss Ge-Sb-Se Glass Photonic Devices in Near-Infrared	10.1109/jstqe.2018.2827671
+119115	Photo-induced SNAP: fabrication, trimming, and tuning of microresonator chains.	10.1364/oe.20.010684
+120631	Cambridge Illustrated Handbook of Optoelectronics and Photonics	10.5860/choice.47-2028
+123314	Mid-infrared suspended waveguide platform and building blocks	10.1049/iet-opt.2018.5067
+123961	Total Ionizing Dose Effects in 70-GHz Bandwidth Photodiodes in a SiGe Integrated Photonics Platform	10.1109/tns.2018.2885327
+124066	Photonic contact thermometry using silicon ring resonators and tuneable laser-based spectroscopy	10.1515/teme-2021-0054
+124110	Lasing in a Hybrid Rare-Earth Silicon Microdisk	10.1002/lpor.202100348
+124238	Review of sensing and actuation technologies - from optical MEMS and nanophotonics to photonic nanosystems	10.1080/15599612.2024.2342279
+125823	Multiphoton ionization of standard optical fibers	10.1364/prj.451417
+126431	Low loss smart hollow waveguides with new polymer coating material	10.1016/s0030-3992(99)00017-1
+128365	Nd:YAG laser welding of stainless steel 304 for photonics device packaging	10.1016/j.proeng.2011.03.069
+128423	Silicon Photomultiplier - New Era of Photon Detection	10.5772/7150
+128507	Mid-infrared integrated optics: versatile hot embossing of mid-infrared glasses for on-chip planar waveguides for molecu	10.1117/1.oe.53.7.071824
+128626	Wafer-Scale Dies-Transfer Bonding Technology for Hybrid III/V-on-Silicon Photonic Integrated Circuit Application	10.1109/jstqe.2016.2553453
+128714	All-Silicon Spectrally Resolved Interferometric Circuit for Multiplexed Diagnostics: A Monolithic Lab-on-a-Chip Integrat	10.1021/acsphotonics.9b00235
+130200	Scintillation detection using 3 mm × 3 mm silicon photomultipliers	10.1109/nssmic.2007.4437179
+130211	2D Monte Carlo simulation of a silicon waveguide-based single-photon avalanche diode for visible wavelengths	10.1364/oe.26.015232
+133710	Packaging and precision testing of fiber-Bragg-grating and silicon ring-resonator thermometers: current status and chall	10.1088/1361-6501/ab7611
+133900	Real-time, in situ probing of gamma radiation damage with packaged integrated photonic chips	10.1364/prj.379019
+133993	Study of Impact Ionization Coefficients in Silicon With Low Gain Avalanche Diodes	10.1109/ted.2023.3267058
+134073	Hybrid electronic-photonic sensors on a fibre tip	10.1038/s41565-023-01435-x
+134140	Mid-infrared silicon photonics: From benchtop to real-world applications	10.1063/5.0222890
+135063	Photonic technologies	10.1038/424809a
+135154	Single Photon Avalanche Diodes: Towards the Large Bidimensional Arrays	10.3390/s8084636
+135682	Feature issue introduction: mid-infrared optical materials and their device applications	10.1364/ome.8.002026
+135703	GaInAsP/silicon-on-insulator hybrid laser with ring-resonator-type reflector fabricated by N2 plasma-activated bonding	10.7567/jjap.55.082701
+138464	Fabrication and Characterization of an MOEMS Gyroscope Based on Photonic Bandgap Materials	10.1109/tim.2016.2608078
+138771	Data-nonintrusive photonics-based credit card verifier with a low false rejection rate.	10.1364/ao.49.000764
+139042	Reflectance of Silicon Photomultipliers at Vacuum Ultraviolet Wavelengths	10.1109/tns.2020.3035172
+139223	Effect of p-doping on the intensity noise of epitaxial quantum dot lasers on silicon.	10.1364/ol.395499
+139403	Optimized Design of the Lithium Niobate for Spectrally-Pure-State Generation at MIR Wavelengths Using Metaheuristic Algo	10.1002/qute.202200028
+139494	Ultrasensitive Mid-Infrared Optical Gas Sensor Based on Germanium-on-Insulator Photonic Circuits with Limit-of-Detection	10.1021/acsphotonics.4c01185
+139546	Freestanding Germanium Photonic Crystal Waveguide for a Highly Sensitive and Compact Mid-Infrared On-Chip Gas Sensor.	10.1021/acssensors.4c00941
+140553	Photonics: Defective quality	10.1038/425912b
+140565	Investigation on bondability and reliability of UV-curable adhesive joints for stable mechanical properties in photonic 	10.1016/j.microrel.2003.10.003
+140602	Uneven curing induced interfacial delamination of UV adhesive-bonded fiber array in V-groove for photonic packaging	10.1109/jlt.2005.863329
+141108	High-order mode waveguide amplifier with high mode extinction ratio written in an Er3+-doped phosphate glass	10.1364/oe.481729
+141151	Abbe's Sine Condition	10.1364/opn.9.2.000056
+144411	Near infrared spectro-interferometer using femtosecond laser written GLS embedded waveguides and nano-scatterers.	10.1364/oe.25.008386
+145165	High-resolution x-ray radiography with Fresnel zone plates on the University of Rochester's OMEGA Laser Systems.	10.1063/5.0034903
+145242	Compact Mid-Infrared Chalcogenide Glass Photonic Devices Based on Robust-Inverse Design	10.1002/lpor.202200445
+146624	OSA Trends in Optics and Photonics Series. Volume 13: Ultrafast Electronics and Optoelectronics	10.21236/ada346475
+146825	Room-Temperature Bonding of Oxide Wafers by Ar-beam Surface Activation	10.1149/1.2982908
+147302	Analysis of a Bow-Free Prestressed Test Specimen	10.1115/1.4028551
+147338	Effect of resonator losses on the sensitivity of coupled resonator optical waveguide gyroscopes	10.1364/ol.39.000985
+147416	Digital photonic production along the lines of industry 4.0	10.1117/12.2292316
+151364	Photonics: An Introduction	10.1007/978-3-319-26076-1
+151408	Performance of a new generation of micropixel avalanche photodiodes with high pixel density and high photon detection ef	10.1016/j.nima.2017.12.006
+151719	Multi-Channel SPAD Chip for Silicon Photonics With Multi-Photon CoIncidence Detection	10.1109/jstqe.2021.3134071
+153134	Advances in electronic packaging, 1997 : proceedings of the Pacific Rim/ASME International Intersociety Electronic & Pho
+153306	Fundamentals of Photonics	10.1117/3.784938
+153369	The SXI: CCD camera onboard the NeXT mission	10.1117/12.788132
+153494	Fundamentals of Photonics	10.1063/1.2809878
+154253	CORONAL RADIO SOUNDING WITH ULYSSES : DUAL-FREQUENCY PHASE SCINTILLATION SPECTRA IN CORONAL HOLES AND STREAMERS
+154775	Delivering power	10.1038/nphoton.2010.109
+157752	Advances in Optical and Photonic Devices	10.5772/127
+158124	Performance of silicon photomultipliers at low temperature	10.1088/1748-0221/15/03/c03003
+158316	Miniaturization of mid-IR sensors on Si: challenges and perspectives	10.1117/12.2506759
+158363	Monolithic Integrated Micro-Opto-Electromechanical Accelerometer Based On Michelson Interferometer Structure	10.1109/jlt.2022.3163737
+158391	Interband Cascade Photonic Integrated Circuits on Native III-V Chip	10.3390/s21020599
+158686	Flexible electronic-photonic 3D integration from ultrathin polymer chiplets	10.1038/s41528-024-00344-w
+158968	Measurement of the Photon Detection Efficiency of Hamamatsu VUV4 SiPMs at Cryogenic Temperature	10.1016/j.nima.2024.169347
+159943	Optics and Photonics: An Introduction Second Edition	10.1119/1.1336840
+160141	Essentials of Photonics
+160319	Mass Spectrometry: Detectors Review	10.11648/j.cbe.20180304.11
+160448	Electronics and photonics united	10.1038/d41586-018-04443-3
+160685	SPAD Sensors Come of Age	10.1364/opn.21.2.000034
+160922	700 W blue fiber-coupled diode-laser emitting at 450 nm	10.1117/12.2286631
+162959	Recent progress of avalanche photodiodes in high-resolution X-rays and Gamma-rays detection	10.1016/j.nima.2005.01.081
+164954	Optical interference coatings for optics and photonics [Invited].	10.1364/ao.52.000073
+165075	Investigation of a novel silicon-on-insulator Rib-Slot photonic sensor based on the vernier effect and operating at 3.8 	10.2971/jeos.2014.14005
+165119	Evaluation of the basic propertied of the novel 1.5 in. size PMTs from Hamamatsu Photonics and Electron Tubes Enterprise	10.1016/j.nima.2014.12.070
+165124	Characterization of Ring Resonator Structures for Applications in Photonic Thermometry	10.1364/sensors.2015.set4c.6
+165221	Group IV mid-infrared photonics	10.1117/12.2176219
+165338	Photonic thermometry: upending 100 year-old paradigm in temperature metrology	10.1117/12.2505898
+165437	Rectangular SNAP microresonator fabricated with a femtosecond laser.	10.1364/ol.44.005606
+165742	Hybrid-integrated chalcogenide photonics	10.37188/lam.2023.024
+165874	Bridging the Divide Between Iterative Optical Polishing and Automation	10.1007/s41871-023-00197-3
+167383	Delamination problems of UV-cured adhesive bonded optical fiber in V-groove for photonic packaging	10.1109/lpt.2004.824639
+167580	Performance of new Micro-pixel Avalanche Photodiodes from Zecotek Photonics	10.1016/j.nima.2009.05.123
+167890	Analysis of the thermal behavior of self-written waveguides	10.1016/j.optlaseng.2021.106922
+167897	A New Fast Silicon Photomultiplier Photometer1	10.1086/665925
+167973	The Birth of Attochemistry	10.1364/opn.30.7.000032
+167999	CdTe microwires as mid-infrared optical waveguides	10.1364/oe.26.010944
+168115	Compact blue laser devices	10.1364/opn.1.5.000010
+168251	Cavity Ring-Down Spectroscopy	10.1002/9781444130829
+168470	Overall Aspects of Glasses for Photonic Devices	10.1007/978-3-031-20266-7_1
+172825	A New Fast Silicon Photomultiplier Photometer	10.1086/665925
+172885	Photonic Fiber and Crystal Devices: Advances in Materials and Innovations in Device Applications VIII	10.1117/12.2296961
+173118	Performance of VUV-sensitive MPPC for Liquid Argon Scintillation Light	10.1016/j.nima.2016.07.008
+173388	Analytical thermal stress modeling in electronics and photonics engineering: Application of the concept of interfacial c	10.1080/01495739.2018.1525331
+173412	High-quality InP/SOI heterogeneous material integration by room temperature surface-activated bonding for hybrid photoni	10.35848/1347-4065/ab8434
+173668	Four-wave mixing in 1.3 μm epitaxial quantum dot lasers directly grown on silicon	10.1364/prj.448082
+175872	Novel Multi-pixel Silicon Photon Detectors and Applications in T2K
+176157	Efficient postprocessing technique for fabricating surface nanoscale axial photonics microresonators with subangstrom pr	10.1364/ol.43.005729
+176849	Computational and experimental investigations of laser drilling and welding for microelectronic packaging
+176951	480 Gbps WDM Transmission Through an Al2O3:Er3+ Waveguide Amplifier	10.1109/jlt.2021.3121467
+180660	Incubating advances in integrated photonics with emerging sensing and computational capabilities	10.1063/5.0218564
+181234	Microresonator devices lithographically introduced at the optical fiber surface.	10.1364/ol.421104
+181860	Delayed avalanches in Multi-Pixel Photon Counters	10.1088/1748-0221/12/07/p07026
+182079	Fundamentals of photonics and physics
+182081	Special issue on mid-infrared and THz photonics	10.1088/2040-8978/16/9/090201
+182178	Characterization of Continuous and Pulsed Emission modes of a Hybrid Micro Focus X-ray Source for Medical Imaging Applic	10.1016/j.nima.2017.02.030
+182270	Integration of Mid-Infrared Light Sources on Silicon-Based Waveguide Platforms in 3.5-4.7 μm Wavelength Range	10.1109/jstqe.2019.2949453
+182446	Photonic thermal sensor integration towards electronic-photonic-IC technologies	10.1109/essderc.2019.8901718
+182542	Comparison of growth structures for continuous-wave electrically pumped 155 μm quantum dash lasers grown on (001) Si	10.1364/prj.403938
+182631	Integrated photonic materials for the mid-infrared	10.1111/ijag.15252
+184754	Nonlinear optical devices	10.1088/978-1-6817-4521-3ch4
+184808	A review of the various approaches to a silicon laser	10.1117/12.476660
+184812	Advanced solid-state photonics : proceedings volume
+184923	glassPack: a novel photonic packaging and integration technology using thin glass foils	10.1117/12.780867
+185500	Discovery of parabolic microresonators produced via fiber tapering	10.1364/ol.43.004977
+185824	Hamilton's Optics: Characterizing Ray Mapping and Opening a Link to Waves	10.1364/opn.12.11.000034
+190703	Enhanced spectral sensitivity of a chip-scale photonic-crystal slow-light interferometer.	10.1364/ol.41.001431
+190808	Low-cost silicon photonic temperature sensor using broadband light source	10.1109/group4.2014.6962033
+190877	Hybrid and heterogeneous photonic integrated near-infrared InGaAs/InAlAs single-photon avalanche diode	10.1088/2058-9565/acb730
+191392	Photonics Rules Of Thumb Optics Electro Optics Fiber Optics And Lasers
+191573	Prospects and limitations of bottom-up fabricated hollow-core waveguides	10.1364/ome.7.000148
+191852	Nanophotonic materials for space applications	10.1557/mrs.2020.223
+191931	SOI Waveguide Bragg Grating Photonic Sensor for Human Body Temperature Measurement Based on Photonic Integrated Interrog	10.3390/nano12010029
+191944	Latest advances in high-performance light sources and optical amplifiers on silicon	10.1088/1674-4926/42/4/041307
+194527	Polymer microphotonics	10.1117/12.508458
+194594	Nanoengineered polymers for photonic integrated circuits	10.1117/12.621575
+194635	Physical Optics	10.1201/9780849382994
+194741	Advances in photonics thermal management and packaging materials	10.1117/12.761748
+195053	Nonlinear Optics: Third Edition
+195199	Wideband Ge-Rich SiGe Polarization-Insensitive Waveguides for Mid-Infrared Free-Space Communications	10.3390/app8071154
+195606	Novel Methods for Diagnosing Mixing and Laser-Fusion Target Performance Using X-ray Spectroscopy of an Embedded Titanium	10.1364/opn.8.12.000042
+195792	Integrated nonlinear photonics in the longwave-infrared: A roadmap	10.1557/s43579-023-00435-1
+197897	Laser Processing Technology (1)	10.1541/ieejjournal.136.422
+198822	Novel Silicon Photomultipliers suitable for Dual-Mirror Small-Sized Telescopes of the Cherenkov Telescope Array	10.1016/j.nima.2018.08.035
+199910	High-precision angular rate detection based on an optomechanical micro hemispherical shell resonator gyroscope.	10.1364/oe.482859
+200962	Fabry-Perrot Cavity-based Silicon Photonic Thermometers with Ultra-small Footprint and High Sensitivity	10.1364/sensors.2015.set4c.4
+201645	Low-Temperature Bonding Technologies for Photonics Applications	10.1149/ma2012-02/40/2996
+201705	Advanced Photonic Sciences	10.5772/1384
+202226	Four-port SNAP microresonator device.	10.1364/ol.44.003498
+202549	Monolithic integration of quantum cascade laser, quantum cascade detector, and subwavelength waveguides for mid-infrared	10.1117/12.2508873
+202955	An On-Chip Silicon Photonics Thermometer with Milli-Kelvin Resolution	10.3390/app12083713
+203030	Photonic and Optomechanical Thermometry	10.3390/opt3020017
+203192	Femtosecond-laser-written low-loss multiscan waveguides in fused silica	10.1103/physrevapplied.22.064079
+205149	Opportunities and challenges for laser technology in microelectronics and photonics	10.1117/12.478607
+205212	Displacement Damage Effects in Solar Cells: Mining Damage From the Microelectronics and Photonics Test Bed Space Experim
+205275	Predicted thermal stresses in a bow-free adhesively bonded assembly for photonic packaging applications	10.1007/bf03053955
+206079	Optics and photonics. Spectral bands	10.3403/30112984
+206147	A Position-Sensitive, Single-Photon Detector with Enhanced NIR Response	10.31399/asm.cp.istfa2011p0005
+206206	Developments of X-ray Imaging Detectors at SACLA/SPring-8: Current Status and Future Outlook	10.1080/08940886.2014.930805
+206218	CO2-laser drilling of TGVs for glass interposer applications	10.1109/ectc.2014.6897536
+206257	Silicon Photonic Wire Waveguide Sensors	10.1007/978-0-387-98063-8_9
+206358	Single-photon SPAD imagers in biophotonics: Review and Outlook	10.48550/arxiv.1903.07351
+206452	ELECTRONIC HOLOGRAPHY FOR IMAGING THROUGH TISSUE	10.1364/opn.4.10.000019
+206517	A Tellurium Oxide Microcavity Resonator Sensor Integrated On-Chip with a Silicon Waveguide	10.3390/s18114061
+212322	SOI Suspended membrane waveguide at 3.39 µm for gas sensing application	10.4302/plp.v12i2.1034
+212518	MCP-PMT development for Belle-II TOP counter	10.1016/j.phpro.2012.02.417
+213174	Photonic wheel	10.1038/nphoton.2013.229
+213330	Fabrication and Characterization of On-Chip Integrated Silicon Photonic Bragg Grating and Photonic Crystal Cavity Thermo
+213442	Secure authentication using the ultrafast response of chaotic silicon photonic microcavities	10.1364/cleo_si.2016.sf1f.2
+213573	Spectroscopic sensing and applications in Silicon Photonics	10.1109/group4.2017.8082206
+213800	Characterization of integrated waveguides by atomic-force-microscopy-assisted mid-infrared imaging and spectroscopy.	10.1364/oe.393748
+213852	Sub-nanosecond time-gated camera based on a novel current-assisted CMOS image sensor	10.1117/12.2509528
+214322	SNAP structures fabricated by profile design of in-fiber inscribed regions with a femtosecond laser.	10.1364/ol.417761
+214328	Sole Excited-State InAs Quantum Dot Laser on Silicon With Strong Feedback Resistance	10.3389/fmats.2021.648049
+214678	Significantly enhanced performance of InAs/GaAs quantum dot lasers on Si(001) via spatially separated co-doping.	10.1364/oe.492096
+214688	Supercontinua from integrated gallium nitride waveguides	10.1364/optica.528341
+217086	Photonic Device Fabrication With Femtosecond Laser Oscillators	10.1364/opn.14.5.000044
+217679	In-fiber integrated optics: an emerging photonics integration technology [Invited]	10.3788/col201816.110601
+217840	Photodetectors	10.5772/2033
+217854	A 130-nm CMOS single-photon avalanche diode	10.1117/12.728878
+218155	Threshold and Laser Conversion in Nanostructured-Resonator Parametric Oscillators	10.1103/physrevlett.132.023801
+218367	Color imaging systems and color theory: past, present, and future	10.1117/12.320136
+218519	Polymeric components for all-optical networks	10.1117/12.382149
+218612	III-V on CaF2: a possible waveguiding platform for mid-IR photonic devices	10.1364/oe.27.001672
+225015	Reflectionless potentials for slow whispering gallery modes in surface nanoscale axial photonic fiber resonators.	10.1364/ol.40.003806
+225312	Polarization rotator based on liquid crystal infiltrated tellurite photonic crystal fiber	10.1016/j.ijleo.2016.01.136
+225841	Photonics: Trick of the light	10.1038/495s8a
+225917	Single Photon Counting with Silicon Photomultipliers, shortening systems and incoherent illumination	10.2971/jeos.2012.12014
+226029	III-V/Silicon Photonics for Short-Wave Infrared Spectroscopy	10.1109/jqe.2011.2178090
+226101	An efficient technique for the reduction of wavelength noise in resonance-based integrated photonic sensors.	10.1039/c4an01292e
+226225	Silicon photonics in the mid-infrared: Waveguide absorption sensors	10.1109/icsens.2014.6985081
+226240	Impact of low-dose electron irradiation on n+p silicon strip sensors	10.1016/j.nima.2015.08.026
+226459	Load capacity and recovery behaviour of ALD-coated MCP-PMTs	10.1016/j.nima.2019.162854
+226664	3D laser direct writing for advanced photonic integration	10.1117/12.2513758
+226810	Design and Simulation Investigation of Si3N4 Photonics Circuits for Wideband On-Chip Optical Gas Sensing around 2 µm Opt	10.3390/s21072513
+226995	Silicon Photomultiplier-A High Dynamic Range, High Sensitivity Sensor for Bio-Photonics Applications	10.3390/bios12100793
+227125	480 Gbps WDM Transmission Through an Al2O3:Er3+ Waveguide Amplifier	10.1109/jlt.2021.3121467
+227356	Compact packaged silicon photonic Bragg grating sensor based on a ball lens interface	10.1016/j.optlastec.2022.108768
+227418	Laser-Assisted Bonding Approach for Photonic Integration Processes	10.23919/empc55870.2023.10418296
+227757	Bayesian optimization of Fisher Information in nonlinear multiresonant quantum photonics gyroscopes	10.1515/nanoph-2024-0032
+230250	Micromechanical Photonics	10.1007/s10043-997-0623-y
+230299	Design and tests of the silicon sensors for the ZEUS micro vertex detector	10.1016/s0168-9002(03)00618-1
+230578	Electronics and photonics
+230978	2018 International Conference on Optical MEMS and Nanophotonics (OMN)	10.1109/omn.2018.8454636
+231183	Device and Process Technologies for MEMS, Microelectronics, and Photonics III
+231203	Description and Evaluation of Multi-Geometry Silicon Prototype Sensors for the LHCb Inner Tracker
+231460	Antimonide-based 2.3 µm photonic crystal coupled-cavity lasers for CH 4 QEPAS	10.1049/el.2011.3614
+231560	Monolithic Quantum Dot Discrete Mode Laser on SOI	10.1021/acsphotonics.3c00172
+231686	COMPUTER [AIDED] Optics MANUFACTURING	10.1364/opn.5.6.000015
+231891	Photonics, Plasmonics and Information Optics	10.1201/9781003047193
+231913	Using Rays Better	10.1364/opn.12.12.000054
+231919	A Glimpse into the Laser-Crystal Ball	10.1364/opn.7.8.000031
+232159	On-chip Photonic Temperature Sensor Using Micro Ring Resonator	10.1109/wocn.2018.8556121
+238290	Mid-infrared, long-wave infrared, and terahertz photonics: introduction.	10.1364/oe.395165
+239425	Exploration of lift-off Ge-As-Se chalcogenide waveguides with thermal reflow process	10.1016/j.optmat.2019.04.033
+239606	Thulium-doped tellurium oxide microring lasers integrated on a low-loss silicon nitride platform	10.1364/ome.444087
+239752	Survivability of species in different habitats: Application of multi-parametric Boltzmann-Arrhenius-Zhurkov equation	10.1016/j.actaastro.2020.04.062
+240122	A photonic readout and data acquisition system for deep-sea neutrino telescopes	10.1016/j.nima.2010.04.121
+240357	Antimonide-based 2.3 μm photonic crystal coupled-cavity lasers for CH 4	10.1049/el.2011.3614
+240509	Mid-IR heterogeneous silicon photonics	10.1117/12.2041226
+240562	Designer pulses for precise machining of silicon - A step towards photonic compositions	10.2351/1.5062576
+240638	Germanium-on-Glass waveguides for Mid-IR photonics	10.1364/photonics.2016.th3a.18
+240701	On-chip silicon photonic thermometers: from waveguide Bragg grating to ring resonators sensors	10.1117/12.2176666
+240732	A compact readout platform for spectral-optical sensors	10.5194/jsss-5-157-2016
+240767	Applications of optical fibers and miniature photonic elements in medical diagnostics	10.1117/12.2065134
+240815	Introduction to the Issue on Attosecond Photonics	10.1109/jstqe.2015.2481505
+241359	CMOS-compatible silicon nitride waveguide photonic building blocks and their application for optical coherence tomograph	10.1117/12.2543585
+241537	Photonic temperature and wavelength metrology by spectral pattern recognition.	10.1364/oe.394642
+241634	Three Dimension Refractive Index Characterization for Photonic Waveguides	10.1109/jlt.2022.3141381
+241823	Quantum Dot Lasers: High Speed Evanescent Quantum-Dot Lasers on Si (Laser Photonics Rev. 15(8)/2021)	10.1002/lpor.202170042
+241872	Theory of nonlinear whispering-gallery-mode dynamics in surface nanoscale axial photonics microresonators	10.1103/physreva.108.033506
+241905	Modified astigmatic beam technique for laser writing.	10.1364/ao.454380
+241974	Detection of Terahertz Frequencies in S-doped GaSe Crystals Using Laser Pulses at Telecom Wavelengths	10.3390/app13042045
+242159	Microring resonator based on polarization multiplexing for simultaneous sensing of refractive index and temperature on s	10.1364/oe.459743
+242183	Analytical Modeling of Electronic and Photonic Materials Reliability: Perspective and Extension	10.1115/1.4062085
+242209	Surface Protection and Activation of Mid-IR Plasmonic Waveguides for Spectroscopy of Liquids	10.1109/jlt.2023.3321034
+242517	Monolithically integrated passive photonic silicon chip for nano-g level acceleration tri-axial detection.	10.1364/oe.550180
+246007	The effects of ionizing radiation, temperature, and space contamination effects on photonic coatings	10.1117/12.828235
+246268	III-V on CaF2: a possible waveguiding platform for mid-IR photonic devices.	10.1364/oe.27.001672
+246307	The Future of Portable Spectroscopy	10.1002/9781119636489.ch45
+246475	Ultrafast Spectroscopy of Semiconductors	10.1364/opn.3.5.000033
+246478	Scanning Optical Microscopy: Part 2	10.1364/opn.9.6.000042
+247148	Study and development of multi pixel photon counter for the GLD calorimeter readout	10.22323/1.051.0022
+247222	Integrated multi-wavelength mid-IR light source for gas sensing	10.1117/12.2305712
+247321	Monolithic SPAD Arrays for High-Performance, Time-Resolved Single-Photon Imaging	10.1109/omn.2018.8454654
+247501	Fundamentals of Nonlinear Optics, Second Edition	10.1201/9781315116433
+254052	Modulation of Brillouin Optomechanical Interactions via Acoustoelectric Phonon-Electron Coupling	10.1103/physrevapplied.19.014059
+255403	Acoustically tunable optical transmission through a subwavelength hole with a bubble	10.1103/physreva.95.033811
+255812	Towards Photonics Enabled Quantum Metrology of Temperature, Pressure and Vacuum
+256019	Noise mitigation techniques for high-precision laser spectroscopy and integrated photonic chemical sensors
+256159	Lasing in Si3N4-organic hybrid (SiNOH) waveguides.	10.1364/oe.381572
+256193	Recent results on photonic devices made by laser writing: 3D 3T near IR waveguides, mid-IR spectrometers and electro-opt	10.1117/12.2233198
+257391	Ultra-sensitive silicon photonic current sensor using a ring resonator	10.1088/2040-8978/18/8/085802
+257518	Micro-Opto-Mechanical Pressure Sensor (MOMPS) in Sin Integrated Photonics Platform
+257691	Multiplexing photonic devices integrated on a silicon/germanium platform for the mid-infrared	10.1117/12.2256224
+257693	A current-assisted CMOS photonic sampler with two taps for fluorescence lifetime sensing	10.1117/12.2227819
+257908	Optimization of silicon on silica waveguides for mid-infrared applications at 4.28 μm	10.1117/12.2508079
+257916	Laser Enhanced Direct Print Additive Manufacturing of Embedded Circular Cross-Section Optical Fiber Interconnects for Bo	10.1016/j.addma.2020.101227
+258189	Sensitivity enhancement of micro-optical gyro with photonic crystal*	10.1088/1674-1056/abe3f3
+258300	Self-Assembly Process for 3D Die-to-Wafer using Direct Bonding: A Step Forward Toward Process Automatisation	10.1109/ectc.2019.00041
+258582	Path integrals: From quantum mechanics to photonics	10.1063/5.0055815
+258608	Ultrafast laser singulation of optical circuits with optical quality end-facets	10.1117/12.2613420
+258866	Simulation and Optimization of SNAP-Taper Coupling System in Displacement Sensing	10.3390/s21092947
+259043	Optical noise characteristics of injection-locked epitaxial quantum dot lasers on silicon.	10.1364/oe.492580
+259265	Geant4 simulation of neutron displacement damage effect in InP	10.7498/aps.71.20211722
+259339	Sub-wavelength gratings in silicon photonic devices for mid-infrared spectroscopy and sensing	10.1016/j.photonics.2023.101223
+259387	Ultra-precise, sub-picometer tunable free spectral range in a parabolic microresonator induced by optical fiber bending.	10.1364/ol.529557
+259442	Active photonic thermometry using quantum well heterostructures and ring resonators	10.1063/5.0234129
+259560	Direct measurement of current-dependent optical losses in interband cascade lasers	10.1063/5.0243370
+259611	Optomechanical Gyroscope Based on Micro-Hemispherical Shell and Optical Ring Resonators	10.1109/jphot.2024.3432744
+259713	Temperature Sensing Diode in InP-Based Photonic Integration Technology	10.1109/jphot.2024.3374266
+262929	Laser micromachining of semiconductors for photonics applications	10.1117/12.446542
+262965	Photonic power conversion delivers power via laser beams
+263014	Molecular Sieve - Based Materials for Photonic Applications	10.1201/9780203911167-23
+263162	Cancellation of the temperature dependence in SOI photonic wire ring resonator sensors	10.1109/group4.2008.4638213
+263253	Micro-fabrication of advanced photonic devices by means of direct point-by-point femtosecond inscription in silica	10.1117/12.647249
+263873	RAPID OPTICAL FABRICATION WITH COMPUTER CONTROLLED OPTICAL SURFACING	10.1364/opn.2.12.000019
+263903	3D printing, photonics and the IoT	10.1364/cleopr.2018.f1b.1
+264158	Photonic Fiber and Crystal Devices: Advances in Materials and Innovations in Device Applications IX
+264188	Tabletop Lasers in the Extreme Ultraviolet	10.1364/opn.17.11.000030
+264436	Whither Optical Design?	10.1364/opn.11.6.000034
+264758	First results of the Trip-t based T2K front end electronics performance with GM-APDs	10.22323/1.051.0027
+264980	Ge/SiGe photonic devices for the long mid-infrared	10.1117/12.2306901
+265004	Optimization of silicon on silica waveguides for mid-infrared applications at 4.28 um	10.1117/12.2508079
+265350	Testing and Modeling of Solders Using New Test Device, Part 2: Calibration and Validation	10.1115/1.1756147
+265352	Optics and Photonics	10.17226/13491
+265846	A multichannel gated neutron detector with reduced afterpulse for low-yield neutron measurements in intense hard X-ray b	10.1063/1.5039436
+273139	Optomechanical sensor network with fiber Bragg gratings	10.1038/s41467-025-66350-2
+275334	Analysis of Laser Wavelength and Energy Dependences of the Impulse in a Magnetic Thrust Chamber System for a Laser Fusio	10.2322/tjsass.56.170
+275368	Displacement sensing in a multimode SNAP microcavity by an artificial neural network.	10.1364/oe.459420
+275498	Performance of volume phase gratings manufactured using ultrafast laser inscription	10.1117/12.926108
+276134	Prospects of photonic devices for energy generation, communication, and imaging	10.1109/icelce.2010.5700660
+276630	Photonic temperature sensor based on microring resonators	10.1364/cleo_si.2013.cm4o.1
+276737	Dispersion engineering of suspended silicon photonic waveguides for broadband mid-infrared wavelength conversion	10.1364/josab.31.002295
+277008	C1.4 - Characterization of Si Mid-infrared Photonic Components for Chemical and Gas Sensing	10.5162/sensor2015/c1.4
+277067	Ultra-sensitive silicon-photonic on-chip sensor using microfabrication technology	10.1117/12.2251035
+277147	Development of integrated vibratory-gyroscopes based on photonic bandgap materials	10.1109/metroaerospace.2015.7180637
+277383	Fabrication and analysis of low-loss silicon high-mesa waveguides.	10.1364/ao.391604
+277491	On-chip high-sensitivity photonic temperature sensor based on a GaAs microresonator.	10.1364/ol.399397
+277578	Another step towards photodetector innovation: The first 1-inch industrial VSiPMT	10.1016/j.astropartphys.2018.01.001
+277629	On-ground calibration of XRISM/Xtend CCD	10.1117/12.2561524
+277835	On-chip silicon photonics based grating assisted vibration sensor.	10.1364/oe.394393
+277957	Characterization of irradiated p-type silicon detectors for TCAD surface radiation damage model validation	10.1088/1748-0221/15/01/c01029
+278066	Enabling photonic system integration by applying glass based microelectronic packaging approaches	10.1051/epjconf/202226603020
+278096	Two-Dimensional Tapered Optical Fiber Core for Whispering Gallery Mode Excitation	10.1109/lpt.2022.3149546
+278196	Free-standing tantalum pentoxide waveguides for gas sensing in the mid-infrared	10.1364/ome.430994
+278338	Laser-based glass micromachining for integrated photonics	10.1002/phvs.202300006
+278468	Soliton microcomb assisted microring photonic thermometer with ultra-high resolution and broad range	10.1364/prj.496232
+278620	Hybrid integrated multi-lane erbium-doped Si3N4 waveguide amplifiers	10.1364/ofc.2024.m4a.5
+278669	High-Resolution Photonic Temperature Measurement System Based on Frequency Locking of Microring Resonator	10.1109/tim.2023.3309393
+278785	A CMOS-compatible heterogeneous interferometer for chip-scale temperature sensing	10.1063/5.0128130
+279037	Wafer-scale manufacturing of ultra-broadband, high-power erbium-doped integrated lasers	10.1038/s41467-026-69787-1
+279218	Design and Analysis of Optomechanical Micro-Gyroscope for Angular-Vibration Detection	10.20944/preprints202310.0445.v1
+279256	Glass and Glass/LTCC Interposers as Heterogenous Integration Platform	10.23919/panpacific60013.2024.10436523
+279281	Micro-Ring Resonator Assisted Photothermal Spectroscopy of Water Vapor	10.3390/s24113679
+279404	A Novel Measurement Method for SiPM External Crosstalk Probability at Low Temperature	10.1109/tns.2024.3411609
+279502	Quantum dot distributed feedback laser grown on silicon with laterally coupled gratings	10.1088/1361-6463/ada98e
+283127	Electronic and photonic power applications
+283730	Quasi-hermetic photonic packages with polymer sealants in a central office environment	10.1109/ectc.2003.1216462
+283948	Reliable pigtailing of photonic devices employing laser microwelding
+284099	Design of silicon and polymer photonic waveguide structures for sensing applications	10.1117/12.839873
+284141	Studies on multiplication effect of noises of PPDs, and a proposal of a new structure to improve the performance	10.1016/j.nima.2009.11.012
+284143	Design, Fabrication, and Characterization of Metal Embedded Microphotonic Sensors	10.1115/1.2917356
+284178	Photonic readout of optical modules in neutrino telescopes
+284319	Study of the internal mechanisms of Pixelized Photon Detectors operated in Geiger-mode
+284680	The making of binary optics	10.1364/opn.2.5.000020
+284920	Light and Optics	10.1201/9780849383144
+284953	Dual-parameter optical sensor with cascaded ring resonators for simultaneous refractive index and temperature sensing	10.1016/j.rinp.2022.106070
+285030	Aspheric polishing with a stressed lap	10.1364/opn.1.6.000022
+285078	LUSIPHER large-scale ultra-fast single photo-electron tracker	10.1109/nssmic.2009.5402291
+285210	3D laser direct writing for advanced photonic integration in optical communications	10.1117/12.2513758
+285340	Testing and Modeling of Solders Using New Test Device, Part 1: Models and Testing	10.1115/1.1756146
+285516	Fundamental Physical Constants	10.1017/9781009067652.023
+285571	Principles of Optics for Engineers	10.1017/cbo9781139871419
+285758	The Mathematical Evolution of Wavefronts	10.1364/opn.3.1.000020
+285860	Relative intensity noise properties of quantum dot lasers	10.1117/12.2500796
+286126	Leaving No Stone Unturned	10.1364/opn.5.10.000039
+286235	Nonlinear Optical Interactions	10.1017/9781009067652.006
+286364	Polymeric optoelectronic interconnects	10.1117/12.384397
+286439	SIFAP2: a new versatile configuration at the TNG for the MPPC based photometer	10.1117/12.2316348
+287679	A laser Doppler tomography method for investigating volume recording media	10.3103/s8756699008060071
+288030	Investigation on roughness of silver thin films inside silica capillaries for hollow waveguides	10.1016/s0167-577x(00)00428-6
+292748	Nonlinear Optics	10.3389/fphot.2020.628215
+298410	Silicon Photonics Based On-Chip Cantilever Vibration Measurement	10.1109/icsens.2018.8589808
+298435	Monolithic chalcogenide glass waveguide integrated interband cascaded laser	10.1364/ome.435061
+298628	Laser Welding Characterization of Kovar and Stainless Steel Alloys as Suitable Materials for Components of Photonic Devi	10.1063/1.3377802
+299629	Nd:YAG Laser Welding for Photonics Devices Packaging	10.5772/50656
+299767	Self-trapped holes in glassy silica: basic science with relevance to photonics in space	10.1117/12.892760
+299957	Mid-infrared silicon photonics	10.1364/ofc.2013.oth4i.7
+300148	A hybrid photonics based sensor for surface measurement	10.1016/j.cirp.2014.03.046
+300630	Surface nanoscale axial photonics at a capillary fiber.	10.1364/ol.42.003060
+300677	Notable advances in photonics: the JOPT Highlights of 2016	10.1088/2040-8986/aa62bc
+300683	Non-contact photonic displacement sensor based on the morphology dependent resonances	10.2514/6.2017-0940
+300696	Photonic physical unclonable functions using silicon nitride spiral cavities	10.1364/cleo_si.2017.sth1n.4
+300771	Multiple-channel dynamic bandpass filter via radiation modes-assisted transparency in a side-coupled SNAP microcavity	10.7567/1882-0786/ab34a8
+300985	A polymer waveguide material optimized for on-board optical links and Si photonic interfaces	10.1364/ofc.2017.th2a.4
+301106	Thermo-optic coefficient measurement of liquids using silicon photonic microring resonators
+301117	Reflectance of silicon photomultipliers in linear alkylbenzene	10.1016/j.nima.2020.164171
+301126	Optoacoustics-Advances in high-frequency optomechanics and Brillouin scattering	10.1063/1.5132914
+301290	Transfer-Printing for Heterogeneous Integration	10.1364/ofc.2019.m2d.1
+301313	Reconfigurable Mid-infrared Photonics	10.1109/sum48717.2021.9505859
+301590	Multi-sensor and closed-loop control of component and assembly processes for zero-defect manufacturing of photonics	10.1117/12.2542060
+301607	Mark Stockman: Evangelist for Plasmonics	10.1021/acsphotonics.1c00299
+301715	Optical Temperature Sensor Based on Polysilicon Waveguides	10.3390/s22239357
+301724	Design of Optical Gyroscope Based on the Cavity Optomechanics Structure	10.1109/piers55526.2022.9792738
+301731	Slit Beam Shaping Technique for Femtosecond Laser Inscription of Symmetric Cladding Waveguides	10.1109/jstqe.2021.3092438
+301762	Ultrahigh-Q WGM microspheres from ZBLAN for the mid-IR band.	10.1364/ol.475259
+301861	Photonic Barcodes Based on a SNAP Microcavity for Displacement Sensing	10.1109/jsen.2022.3194625
+302054	Nonlinear Multi-Resonant Cavity Quantum Photonics Gyroscopes Quantum Light Navigation
+302635	Emerging technologies for miniature spectrometers and multispectral sensors	10.1117/12.2665402
+302677	Modeling and simulation of erbium-ytterbium co-doped optical waveguide amplifiers with dual-wavelength pumping at 980 nm	10.1088/1361-6463/accc98
+302763	Study of Silicon Photomultiplier external cross-talk	10.1088/1748-0221/19/06/p06024
+302975	Design of high power evanescent quantum dot distributed feedback lasers on Si	10.1088/1402-4896/ad640e
+303359	Development and characterization of hybrid MCP-PMT with embedded Timepix4 ASIC used as pixelated anode	10.1016/j.nima.2025.170965
+303363	A Novel Cantilever-Based Silicon Photonic Accelerometer Using Mach-Zehnder Interferometer Targeting 10-ng/ $\sqrt{\text{	10.1109/jsen.2025.3535418
+303496	Single mode, distributed feedback interband cascade lasers grown on Si for gas sensing	10.1063/5.0242398
+307776	Nonlinear optical materials and devices for photonic switching : 16-17 January 1990, Los Angeles, California
+308101	Optics, optoelectronics and photonics: engineering principles and applications
+308123	The Future of Microelectronics and Photonics , and the Role of Mechanical , Materials and Reliability Engineering
+308130	Photonics: linear and non-linear interactions of laser light and matter: R. Menzel; Springer, Heidelberg, 2001, 873pp., 	10.1016/s0143-8166(02)00038-6
+308306	High-Flying Photonics	10.1117/2.5200404.0002
+308544	Glass modification techniques for photonic devices	10.1117/12.517324
+308591	Investigation of the application of Nd : YAG laser welding to couple photonic devices and packaging
+308833	Analysis of laser microwelding applied for photonics devices packaging (14)
+309350	Device and Process Technologies for Microelectronics, MEMS, and Photonics IV
+309548	Non-intercepting diagnostic for the HIF neutralized transport experiment	10.1109/pac.2003.1289210
+309633	Photonics and Optoelectronics Meetings (POEM) 2008: Optoelectronic Devices and Integration
+309659	Ellipsometry	10.1364/opn.11.4.000052
+309682	In the Middle of No-When: The Long and Short of Time	10.1364/opn.17.2.000028
+309719	Mid-infrared Sulfur Dioxide Measurements at Elevated Temperatures for Emission Control	10.1364/lacsea.2012.lm2b.1
+310039	Extreme Photonics & Applications	10.1007/978-90-481-3634-6
+310054	Photonic Fiber and Crystal Devices: Advances in Materials and Innovations in Device Applications II
+310070	Atom-based electromagnetic field sensing (Conference Presentation)	10.1117/12.2552626
+310091	Classical vs. Quantum Light Fields	10.1364/opn.35.5.000036
+310098	Diffractive Apochromatic Double-Gauss Lens	10.1364/opn.10.10.000043
+310173	Criteria for selection of infrared camera system	10.1109/ias.1994.377689
+310358	Configurable SNAP microresonators induced by axial pre-strain-assisted CO2 laser exposure	10.1364/ol.516550
+310384	Fundamental study on parallel-beam radiography using a polycapillary plate	10.1117/12.465571
+310488	Selected Topics in Photonics	10.1007/978-981-10-5010-7
+310532	Testing aspheric surfaces	10.1364/opn.1.6.000025
+310559	Precision metrology for studying optical surfaces	10.1364/opn.2.5.000014
+310803	Reinforcement-learning-assisted nonreciprocal optomechanical gyroscope	10.1103/physreva.111.063504
+310928	Gun muzzle flash detection using a single photon avalanche diode array in 0.18µm CMOS technology	10.1117/12.2180334
+311020	When is a surface clean?	10.1364/opn.1.6.000029
+311108	75th anniversary of Academician of the RAS Victor Alexandrovich Soifer	10.1109/itnt49337.2020.9253283
+311135	Acousto-optic gyroscope	10.1109/memsys.2018.8346529
+311357	Development of Electrically Controllable Mid-Infrared Bandpass Filters for Mechanical-Chopper-Free NDIR Sensing	10.1021/acsphotonics.3c01354
+311423	Optics for Digital Imaging	10.1002/9781118798706.hdi002
+311484	Advanced Optics Characterization	10.1364/opn.12.2.000034
+311633	Stimulated Raman and Brillouin Scattering	10.1017/9781009067652.014
+311656	Numerical Simulation of a Novel Sensing Approach Based on Abnormal Blocking by Periodic Grating Strips near the Silicon 	10.3390/s18061707
+311911	Editorial: Optical microscopy: advances and applications	10.3389/fphy.2023.1337300
+312153	The impact of P-type doping level and profile on performance of InAs quantum dot lasers	10.1063/5.0229071
+312432	Thulium-doped tellurite distributed Bragg reflector waveguide laser on a silicon nitride chip	10.1364/josab.558903
+312563	Polarization diversity schemes for gas sensing applications: a comprehensive analysis and optimal design of high-perform	10.1364/josab.504250
+320978	64×64 Pixel Current-Assisted Photonic Sampler Image Sensor and Camera System for Real-Time Fluorescence Lifetime Imaging	10.1109/jsen.2024.3409418
+321186	Angstrom-precise fabrication of surface nanoscale axial photonics (SNAP) microresonators with a flame	10.1088/1612-202x/ac61d4
+321251	Detailed performance evaluation of a new 20-inch photomultiplier tube with a Box and Line dynode	10.22323/1.252.0015
+321277	Igniting questions, detecting answers: Hamamatsu Photonics introduces the world’s first photon-number-resolving scientif	10.1117/12.2653242
+321303	Low loss germanium-on-silicon waveguides for integrated mid-infrared photonics	10.1117/12.2510009
+321450	Characterization method to achieve simultaneous absolute PDE measurements of all pixels of an ASTRI Mini-Array camera ti	10.1016/j.nima.2020.164489
+321603	Slow-wave-enhanced on-chip Michelson interferometer sensor.	10.1364/ol.500033
+321626	Design of germanium-silicon carbide hybrid waveguides for mid-infrared third-order parametric conversion	10.1016/j.optcom.2019.124668
+321858	P-doping effect on external optical feedback dynamics in 1.3-μm InAs/GaAs quantum dot laser epitaxially grown on silicon	10.1117/12.2555471
+322327	Photonic temperature sensor based on an active silicon resonator manufactured using a CMOS process	10.1109/photonics.2010.5698905
+322671	Fundamentals of Photonics	10.1002/9783527635245.ch2
+322791	Silicon Photonics for Biosensing Applications	10.1201/b11353-7
+322972	Optical Waveguiding and Applied Photonics: Technological Aspects, Experimental Issue Approaches and Measurements	10.1007/978-1-4614-5959-0
+323173	Strategies for glass based photonic system integration	10.1109/estc.2014.6962732
+323259	Numerical study of high-index-contrast Er:LiNbO3 photonic wire lasers optically pumped at 980 nm.	10.1364/ao.52.004438
+323360	Group IV photonic devices for the mid-infrared	10.1117/12.922814
+323750	Photonic Sensors and Instruments	10.1142/9789814725118_0006
+323885	Developing Microwave Photonic Temperature Sensors
+324020	Optical Devices in Ophthalmology and Optometry: Technology, Design Principles and Clinical Applications	10.1117/1.jbo.19.7.079901
+324032	Advanced Manufacturing for Optical Fibers and Integrated Photonic Devices	10.1201/b18749
+324037	Transitioning from resistance devices to photonic devices for temperature measurements	10.1109/issnip.2014.6827616
+324055	Spectroscopic sensing with silicon nitride photonic integrated circuits	10.1117/12.2256526
+324106	Integrated Microsystems : Electronics, Photonics, and Biotechnology	10.1201/b11205
+324149	Silicon nitride photonic integrated circuits for multi-color optical engines with application in flow cytometry	10.1109/phosst.2017.8038264
+324164	Laser Drop on Demand Micro Joining for High Temperature Wire Bonding Applications - System Technology And Mechanical Joi	10.2961/jlmn.2017.03.0012
+324196	On-chip silicon-photonics based integrated vibrometer	10.1117/12.2509203
+324577	Silicon Photonic Polarization Multiplexing Sensor with Both Large Range and High Resolution	10.3390/s20205870
+324590	Dynamics of InAs/GaAs quantum dot lasers epitaxially grown on Ge or Si substrate	10.1088/1674-4926/40/10/101306
+324810	Compact integrated photonic components for λ=3-15μm	10.1117/12.2508885
+325262	An Optical Intense 2D Electric Field Sensor Using a Single LiNO 3 Crystal Current Optics and Photonics
+325306	Nanostructures for Photonics and Optoelectronics	10.3390/nano12111820
+325805	Wafer reconstitution: embedded multi-die III-V and silicon co-integration platform	10.35848/1347-4065/ad32e2
+325861	Quantum cascade lasers monolithically integrated on germanium.	10.1364/oe.472473
+326149	Optimization of multi-beam silicon photonics-based laser Doppler vibrometry for measuring cardiovascular signals on bare	10.1117/12.2577159
+326372	Mitigating waveguide loss in Ge-Sb-Se chalcogenide glass photonics	10.1088/1361-6463/ad43f5
+326437	Balloon-shaped fiber surface nanoscale axial photonic microresonator for micro-displacement measurement.	10.1364/ol.531953
+326537	Collimated gamma beams with high peak flux driven by laser-accelerated electrons	10.1017/hpl.2023.25
+326565	Large-range and high-sensitivity displacement sensing based on a SNAP microresonator by multimode encoding technique	10.1088/1361-6501/acde98
+326759	Applied Photonics: An Introduction for Physicists and Engineers	10.1007/978-3-031-86457-5
+326822	Erbium-doped lithium niobate waveguide amplifier enhanced by an inverse-designed on-chip reflector.	10.1364/ol.561831
+326899	Distributed temperature sensing on silicon-on-insulator chip by optical frequency domain reflectometry.	10.1364/oe.511964
+327114	Sensitive, accurate, and high spatiotemporal resolution photonic thermometry	10.1063/5.0198346
+327116	Miniature and multi-spectral spectrometers in consumer goods and wearables	10.1117/12.2645879
+327246	Mid-infrared optical waveguides: missing link of integrated photonics
+327257	Azimuthal Kerr combs with predictable mode spacing in surface nanoscale axial photonic microresonators.	10.1364/oe.565005
+327647	Modulation-instability analysis of axial-azimuthal modes in surface nanoscale axial photonic microresonators	10.1103/physreva.109.053520
+328296	Mid-Infrared Integrated Photonics: Material Platforms and Emerging Applications	10.1002/lpor.202500099
+332983	Thermal Acousto-Photonics for the generation and detection of ultrasonic waves
+333012	Processing light signals: Applications of MBE-grown quantum wells and superlattices to lasers and other photonic devices	10.1088/0305-4624/19/5-6/304
+333125	Photonic materials and processing	10.1002/j.1538-7305.1990.tb00488.x
+333398	Photonics and Electronics	10.1295/kobunshi.43.265
+333432	Synthesis of coherence function and its application to photonic sensing	10.1109/cleopr.1995.521279
+333470	Reliability of photonics materials and structures : symposium held April 13-16, 1998, San Francisco, California, U.S.A.
+333665	Laser Soldering Applications for RF Shield Rework	10.37665/lekthzc81053
+333689	Aspects of laser versus blackbody photodetection: laser-based photonics for focal-plane-array diagnostics	10.1117/12.210601
+333706	Micromachined photonic integrated circuits for sensor applications: experimental results	10.1117/12.341187
+333732	Photonics, Devices, and Systems IV
+333795	Proceedings of SPIE: Device and Process Technologies for MEMS, Microelectronics and Photonics III
+334045	Overview and future prospects of the use of lasers for packaging by the microelectronics and photonics industry in Japan	10.1117/12.470665
+334057	FY 2005 Infrared Photonics Final Report	10.2172/877073
+334061	Forces and Photonics	10.1089/pho.2007.9992
+334384	Characterization of AuSn Solder in Laser Die Attachment for Photonic Packaging Applications	10.1109/eptc.2007.4469823
+334397	Photonics in Multimedia II
+334429	Subwavelength-diameter optical fibers: waveguiding properties and photonic applications
+334438	Advances in research and application of lead-free solders for electronic and photonic packaging
+334711	Effects of ionizing radiation and temperature on hydrophobic self-cleaning photonic coatings	10.1117/1.3249732
+334729	Highly Sensitive Integrated Photonic Temperature Sensor Exploiting a Polymeric Microring Resonator	10.3807/hkh.2008.19.3.224
+334797	Efficient coupling and reliable packaging of photonic devices using laser welding technique
+334969	Development of HPD Clusters for MAGIC-II
+334987	Image fusion for photonic quantum ring laser structures investigated by confocal scanning laser microscopy	10.1109/ictonmw.2009.5385604
+335117	2008 IEEE/LEOS International Conference on Optical MEMS and Nanophotonics, OPT MEMS	10.1109/optmems13871.2008
+335138	Photonic Fiber and Crystal Devices: Advances in Materials and Innovations in Device Applications V
+335188	Sources and Science of Attosecond Light	10.1364/opn.26.5.000028
+335520	Optical Waveguiding and Applied Photonics	10.1007/978-1-4614-5959-0
+335531	A path towards short-term commercialization of integrated nanophotonic sensors
+335583	Improve Your Image With Aspheres	10.1364/opn.8.8.000040
+335587	COATINGS FOR CARS AND COMMUNICATIONS	10.1364/opn.8.10.000031
+335596	Modern Optics and Photonics of Nano and Microsystems	10.1201/9781351251501
+335847	Raman mediated solitonic pulse compression	10.1364/josab.460267
+336050	Full Field Optical Metrology and Applications	10.1088/978-0-7503-3027-5
+336623	Avoiding Inelastic Strains in Solder Joint Interconnections of IC Devices	10.1201/9780429460470
+336654	The future of short-range high-speed data transmission: Printed polymer optical waveguides (POW) innovation, fabrication	10.15488/4162
+336906	High spectral resolution land surface temperature and emissivity measurement in the thermal infrared using fourier trans	10.1364/ors.2001.owa5
+336934	Basics and applications of optical interferometers integrated by femtosecond laser	10.1002/appl.202200002
+337149	Measurements of the reverse current of highly irradiated silicon sensors to determine the effective energy and current r	10.1016/j.nima.2017.09.021
+337330	Mid-IR Fiber-Optic Sensors	10.3390/engproc2022021002
+337414	LENS DESIGN PATENTS: THE VIEW FROM COURT-SPACE	10.1364/opn.7.6.000028
+337415	NEW ADVANCES TOWARD A KILOVOLT X-RAY AMPLIFIER	10.1364/opn.5.9.000008
+337761	Single-photon sensitive fast ebCMOS camera system for multiple-target tracking of single fluorophores: application to na	10.1117/12.872396
+337937	Optical Amplification in Er-Doped LiNbO3-on-Insulator Photonic Wire Pumped at 1480 nm Wavelength	10.1109/jqe.2023.3294610
+338743	Monolithically Integrated Temperature Sensor in an InP-based Generic Integration Technology
+349798	Monolithic Integration of Quantum Cascade Laser, Quantum Cascade Detector and Slotted Photonic Crystal Waveguide for Abs	10.1364/cleo_si.2018.sth1b.4
+350231	Slow-light assisted and wavelength tunable TM waveguide on QCL/QCD compatible platform for mid-infrared lab-on-chip abso	10.1117/12.2608234
+350250	Photonics: Photonics Technology and Instrumentation	10.1002/9781119011781
+350519	Group IV Mid-Infrared Photonic Devices and Applications	10.1109/icton59386.2023.10207235
+350526	Dynamic fabrication method of SNAP microresonators.	10.1364/ol.562332
+350557	Midinfrared Semiconductor Photonics - A Roadmap
+350656	Research of digital camera dynamic range on the imaging processing basis	10.21122/2220-9506-2017-8-3-271-278
+350716	Design of silicon photonics based accelerometer for displacement sensing applications	10.1117/12.2541543
+350921	The Brightest Semiconductor Laser Ever: Photonic Crystals Enable Tiny Lasers to Melt Steel	10.1109/mspec.2024.10522928
+351131	Accelerometer design and navigation system research based on opto-mechanical principle under extreme conditions	10.1109/icedcs64328.2024.00176
+352548	Thin glass based packaging and photonic single-mode waveguide integration by ion-exchange technology on board and module	10.1117/12.874508
+352966	New Glasses for Photonics	10.1016/b978-0-12-385469-8.00022-8
+353172	Time and charge characterization of Hamamatsu Photonics silicon photomultipliers	10.1051/epjconf/20146611028
+353452	Mid-infrared silicon photonics for sensing applications	10.1557/opl.2012.1056
+353494	Digital photonic production : the future of laser applications
+353667	Coherence in parametric fluorescence	10.1103/physreva.93.043837
+353753	Recent Advances in Precision Machinery and Manufacturing Technology	10.1155/2014/508592
+353913	SPADnet: a fully digital, scalable, and networked photonic component for time-of-flight PET applications	10.1117/12.2051952
+354085	Integrated germanium-on-silicon waveguides for mid-infrared photonic sensing chips	10.1109/irmmw-thz.2017.8067105
+354103	Reliability of quantum well and quantum dot lasers for silicon photonics (invited)	10.1109/ipcon.2017.8115982
+354569	Photonic Integrated Circuit Based Sensing Modules with Hybrid Integration in the Silicon Nitride TriPleX™ Platform	10.1364/ofc.2019.tu2d.4
+354703	Suspended Germanium Waveguide for Infrared Wavelengths	10.1109/icton.2019.8840022
+354753	Characterization of a high efficiency silicon photomultiplier for millisecond to sub-microsecond astrophysical transient	10.1117/12.2561936
+354781	Characterization of a silicon photomultiplier for the Ultra-Fast Astronomy telescope	10.1117/12.2528990
+354787	Shaping 800 nm pulses of Yb/Tm co-doped laser: A control theoretic approach	10.1016/j.ceramint.2020.03.123
+354844	Current-Voltage Response of Cold White LED Strip to Radiotherapeutic Electron and Photon Beams: A Preliminary Study	10.1088/1742-6596/1505/1/012008
+354911	Still Plenty of Room at the Bottom	10.1364/opn.30.7.000024
+355087	Towards 10ps SPTR and Ultra-Low DCR in SiPMs Through the Combination of Microlenses and Photonic Crystals	10.1109/nssmic.2017.8532951
+355358	Photonic integrated circuits for life sciences	10.31224/osf.io/bk93n
+355547	Relative intensity noise of silicon-based quantum dot lasers	10.1109/iciprm.2019.8819368
+355588	A flexible polymer waveguide platform with low-loss optical interfaces	10.1109/cleo/europe-eqec52157.2021.9541891
+355654	Ultracompact fiber all-optical router using a photo-controlled microbubble.	10.1364/ol.396800
+355656	Performance of 50 cm Photomultiplier Tube for Hyper-Kamiokande	10.1109/nss/mic44867.2021.9875925
+355829	Spectroscopy and microscopy analysis of semiconductor lasers in student laboratories	10.1088/1361-6404/ab5075
+355831	A Thulium-Silicon Hybrid Microdisk Laser	10.1364/iprsn.2021.jth3a.2
+355919	Optical Design of a Snapshot Nonmydriatic Fundus-imaging Spectrometer Based on the Eye Model Current Optics and Photonic
+355932	Integrated Ge-Sb-S chalcogenide microresonator on chip for nonlinear photonics	10.1364/cleopr.2020.c3c_1
+356113	Nonlinear Photonics	10.1017/9781009067652
+356276	Characterisation of the MUSIC ASIC for large-area silicon photomultipliers for gamma-ray astronomy	10.1088/1748-0221/18/01/p01037
+356544	Multiplexed quantum cascade laser sources for multi-species gas sensing using photonic integration	10.1117/12.2648208
+356613	Progress on Silicon Photonic Thermometry for Secondary and Working Measurement Standards	10.1109/pn56061.2022.9908405
+356848	Accurate fabrication of SNAP microresonators via a femtosecond laser with multidimensional optimized parameters.	10.1364/oe.418731
+357190	Editorial for the Special Issue on Advances in Ultra-Precision Machining Technology and Applications	10.3390/mi13122093
+357265	Hybrid laser integration in the mid-IR for silicon photonics sensing applications	10.1117/12.2650054
+357399	Silicon-thulium hybrid microdisk lasers with low threshold and wide emission wavelength range.	10.1364/oe.482719
+357573	Bragg grating-based all-optical continuous two-dimensional force perceptron	10.1088/1361-6501/ad157b
+357589	Rapid and high-precision displacement sensing based on the multiple mode dip areas in a SNAP microresonator.	10.1364/ao.502685
+357605	Improvement of optical noise in optical-injection-locked quantum dot lasers epitaxially grown on silicon by reducing ext	10.1088/2515-7647/ad8616
+357731	The research on the application of self-propagating interconnection technology in silicon optical transceiver module for	10.1108/ssmt-10-2023-0056
+357930	Study of Wetting and Interfacial Reactivity in Au/Liquid in System for Photonic Packaging	10.23919/icep61562.2024.10535540
+357979	Low loss optical integrated waveguides operating in a broad mid-infrared range	10.1117/12.3018416
+357993	A perspective on 25 years of advances as reported in the Journal of Optics	10.1088/2040-8986/addf5c
+358054	Photonic contact thermometry based on 3 µm thick silicon cascaded ring resonators.	10.1098/rsta.2024.0457
+358142	Experimental Observation of Raman Assisted and Kerr Optical Frequency Comb in a 4H-Silicon-Carbide on Insulator Microres	10.4028/p-p2s0sp
+358396	Hybrid Si/III-V quantum cascade lasers integrated on a phase-matched mid-infrared silicon photonic platform.	10.1364/oe.569968
+358454	A novel MOEMS gyroscope based on a two-dimensional photonic crystal array	10.1007/s00542-024-05790-0
+358733	An Absolute Displacement Sensor Based on SNAP Microresonator and Similarity Matching Method	10.1109/jsen.2024.3366885
+358835	Ultraprecision photonic thermometry with nonadiabatically-modulated coupled resonances	10.1364/optica.528748
+359018	Radiation-resilient InAs quantum dot lasers	10.1063/5.0250182
+359082	Etching parameters optimization of photonic integrated waveguides based on chalcogenide glasses for near- and mid-infrar	10.1364/ome.553742
+359258	Integrated Quantum Dot Lasers and High Capacity Silicon Photonic Integrated Circuits	10.1109/iedm50854.2024.10873445
+359416	Fabrication of surface nanoscale axial photonics structures with electric arc discharge	10.1063/5.0199962
+359480	Nonlinear symmetry breaking to enhance the Sagnac effect in a microresonator gyroscope	10.1063/5.0301994
+359605	Numerical Study of a Dual-Mode Optical Sensor for Temperature and Refractive Index Sensing with Enhanced Temperature Ran	10.3390/s25133999
+360185	Reconfigurable integrated photonic chips as dual-purpose neuromorphic accelerators and physical unclonable functions.	10.1364/ol.566148
+360240	Ultra-Broadband Continuous-Wave Mid-Infrared Wavelength Conversion in Germanium-on-Silicon Waveguides	10.1002/lpor.202501350
+366501	Resolution estimation in different monolithic PET detectors using neural networks.	10.1016/j.ejmp.2023.102527
+367115	An Ultra-Low-Loss Waveguide Based on BIC Used for an On-Chip Integrated Optical Gyroscope	10.3390/photonics10040453
+367195	Semiconductor photonics and technology
+367201	From optics to optoelectronics and photonics
+367211	Photonics: Nonlinear optics and ultrafast phenomena	10.1016/0030-3992(92)90139-s
+367327	Reliability of Photonics Materials and Structures (Proceedings of the Reliability of Photonics Materials and Structures 	10.1115/1.2792662
+367344	Advances in electronic packaging, 1999 : proceedings of the Pacific Rim/ASME International Intersociety Electronic & Pho
+367405	Infrared photonic science and technology feature: introduction.	10.1364/ao.35.006109
+367636	for Photonic Applications
+367957	Encapsulating Planar Waveguide-Based Photonic Components with Polymer Coatings	10.1080/01468030390237824
+368058	Design, fabrication and characterization of integrated antiresonant hollow core waveguides for photonics integrated circ	10.1109/wfopc.2005.1462135
+368311	Sagnac effect in rotating photonic crystal micro-cavities and miniature optical gyroscopes	10.1109/cleo.2006.4628401
+368573	Photonic integrated circuits in chalcogenide glass for all-optical signal processing	10.1117/12.648768
+368632	Novel silicon high sensitive photonic sensor	10.1016/j.mejo.2008.06.012
+369144	Self-cleaning photonic coatings	10.1117/2.1200908.1744
+369643	Photonics in Multimedia
+370331	Femtosecond laser inscription of optical circuits in the cladding of optical fibers
+370369	Optics and photonics. Test methods for surface imperfections of optical elements	10.3403/30316783
+370377	Optics and photonics. Optical transfer function. Definitions and mathematical relationships	10.3403/30237452
+370442	Scatterings	10.1364/opn.18.4.000010
+370457	Why measure MTF?	10.1364/opn.1.6.000027
+370460	Kaleidoscopes: More than fun	10.1364/opn.2.12.000068
+370471	Scanning Optical Microscopy, Part I	10.1364/opn.9.5.000056
+371171	Advanced Photonic Sensors: Technology and Applications
+371419	A systematic approach to characterize the flame structure of partially premixed flames based on holographic interferomet	10.1364/lacea.2000.suc4
+371507	Phase Matching	10.1017/9781009067652.010
+371511	Multiphoton Absorption	10.1017/9781009067652.015
+371593	Effects of 5.5-MeV proton irradiation on reliability of a strained-quantum-well laser diode and a multiple-quantum-well 	10.1117/12.141166
+371950	Optoelectronics and Nanophotonics	10.1002/9780470649343.part1
+372062	Proceedings of LFNM 2004. 6th International Conference on Laser and Fiber-Optical Networks Modeling	10.1109/lfnm.2004.1382401
+372078	Visual System Modeling: Putting the Pieces Together	10.1364/opn.6.12.000036
+372172	Beam Diagnosis and Simulation for Laser Materials Processing	10.1364/dlai.1998.mq5
+372269	Silicon Microphotonic Waveguide Technology for Sensing, Spectroscopy and Communications	10.1149/1.2392920
+372454	Energy attenuations in single microfiber and double-loop cavity supported by optical substrate	10.1364/ao.57.009351
+372488	Fraunhofer diffraction and interference	10.1017/cbo9780511763120.010
+372874	High-Index Doped Silica Glass Planar Lightwave Circuits	10.1364/iprsn.2021.itu4a.2
+372901	A Course on Biomedical Instrumentation Utilizing Laboratory Based on System Design Approach	10.18260/1-2--17311
+372922	Fun with Polarizers	10.1364/opn.10.5.000064
+372966	Microscopy: Dispersion-Free Ultrahigh-Resolution Optical Coherence	10.1364/opn.14.12.000020
+373046	High Power Short Pulse Generation at High Repetition Rate from InGaN Violet Laser Diodes	10.1364/cleo_at.2011.jwa82
+373333	CUAVA InGaAs-based, Short Wavelength InfraRed (SWIR) instrument for atmospheric reconnaissance: preliminary design	10.1117/12.2600239
+373682	High-Performance CMOS SPAD-Based Sensors for Time-of-Flight PET Applications
+373732	Infrared technology: applications in electro-optics, photonics devices, and sensors	10.1016/s0030-3992(02)00004-x
+373739	Photonic Fiber and Crystal Devices: Advances in Materials and Innovations in Device Applications
+373754	Compendium on Electromagnetic Analysis: From Electrostatics to Photonics: Fundamentals and Applications for Physicists a
+373795	Sharpest Field Tables	10.1364/opn.11.6.000036
+374100	Development of a depth of interaction detector using a multi-pixel photon counter module for positron emission tomograph	10.1109/nssmic.2018.8824503
+374135	Stimulated Raman Scattering in Micro- and Nanophotonics	10.5772/intechopen.80814
+374158	Short-wave infrared nano-injection imaging sensors	10.1109/icsens.2010.5690666
+374349	32 dB modal gain in Er:LiNbO3 waveguide amplifiers with Er,Yb:Al2O3 cladding layer via bidirectional pumping scheme	10.1364/optcon.560648
+374388	Optical Science and Engineering	10.1201/9781003490333
+374445	Preface: phys. stat. sol. (a) 203/4	10.1002/pssa.200690008
+374662	Fabrication and Characterization of On-Chip Integrated Silicon Photonic\n Bragg Grating and Photonic Crystal Cavity Ther	10.48550/arxiv.1508.01419
+375812	P-doping effect on external optical feedback dynamics in 1.3-microns InAs/GaAs quantum dot laser epitaxially grown on si	10.1117/12.2555471
+375844	Etching parameter optimization of photonic integrated waveguides based on chalcogenide glasses for near- and mid-infrare	10.1364/ome.553742
+380307	A table-top high-sensitivity gyroscope based on slow light and cavity enhanced photon drag	10.1063/5.0238729
+384567	Photon and phonon spectral functions for continuum quantum optomechanics	10.1103/physreva.101.043803
+384645	The optimal design of cavity optomechanical micro-hemispherical gyroscope	10.1109/iceict61637.2024.10670774
+388169	Suspended germanium waveguides with metamaterial lateral cladding for mid-infrared integrated photonics	10.1109/gfp51802.2021.9673882
+389950	In memory of Prof. Byoungho Lee	10.1515/nanoph-2023-0359
+390655	Multiplexing photonic devices integrated on a silicon/germanium platform for mid-infrared gas sensing	10.1109/cleoe-eqec.2017.8087156
+390703	Erratum to: Photonic contact thermometry using silicon ring resonators and tuneable laser-based spectroscopy	10.1515/teme-2022-0038
+391383	Progress on nuclear photonics science at Gekko XII-LFEX facility	10.1117/12.3062247
+391590	SNAP microwave optical filters.	10.1364/ol.433077
+391675	Studies of helium poisoning of a Hamamatsu R5900-00-M16 photomultiplier
+391677	Photonic crystal microring resonators for Raman signal enhancement in NIR spectral range	10.1117/12.2665530
+391796	Compact sub-nanosecond time-gated camera based on a new 128x128 Current-Assisted Photonic Sampler (CAPS) for pre-clinica	10.1117/12.3001047
+392020	Characterization of Photonic Temperature Sensors by Comparative Human Body Measurements Using Waveguide Bragg Grating an	10.1109/jsen.2025.3550405
+392135	Inhomogeneous Bonding in Low-TemperatureSoldering: Brief Review	10.31829/2689-6958/jes2021-4(1)-001
+392324	Lab-on-Chip Silicon Photonic Sensor	10.1007/978-3-319-93100-5_6
+392348	Low Linewidth Enhancement Factor and High Optical Feedback Resistance of p-Doped Silicon Based Quantum Dot Lasers	10.1109/ipcon.2018.8527184
+392413	Nanoscale Photonic Waveguides: A Chip-Scale Optical Frequency Reference for the Telecommunication Band Based on Acetylen	10.1002/lpor.202070036
+392957	Fully integrated optical sensor system with intensity interrogation	10.31799/1684-8853-2022-6-20-30
+393948	Toptica Photonics: Helping Lasers Leave the Laboratory
+394107	Robust surface nanoscale axial photonics	10.1109/pho.2011.6110872
+394531	Study of the Multi Pixel Photon Counter for the ILC Scintillator-Strip Calorimeter	10.22323/1.090.0005
+394790	Polymer photonic interconnects
+394825	The Dawn of Nuclear Photonics with Laser-based Gamma-rays
+395068	Giant micro-photonics for laser ignitions	10.1109/omems.2012.6318888
+395272	Polymer photonic technologies for optical communications	10.1109/icton.2013.6603053
+395511	Development of Ring Imaging Cherenkov counter for Belle II experiment at super KEKB	10.1016/j.phpro.2012.03.727
+395681	Photonics and Optoelectronics
+395729	Mid-infrared silicon photonic devices for sensing applications
+396059	Bond properties of silane modified optical adhesives for silicon photonics	10.1109/icep.2014.6826772
+396088	Digital Photonic Production: High Power ultrashort Lasers, Laser Additive Manufacturing and Laser Micro/ Nano Fabricatio	10.1364/ltst.2012.mth1a.2
+396151	Focus Issue on surface plasmon photonics introduction.	10.1364/oe.23.032075
+396391	Progress in the Surface Nanoscale Axial Photonics (SNAP)	10.1109/icton.2012.6253730
+396533	Electronic And Photonic Circuits And Devices
+396540	Spectroscopic sensing enabled by silicon photonics
+396614	Laser Processing Technologies for Monozukuri in the Future"Monozukuri Photonics"	10.7791/jspmee.4.12
+396631	Indium phosphide monolithic photonic integrated circuits for gas sensing applications
+396644	Special issue on ‘integrated photonic devices: sensors, materials, systems’	10.1515/aot-2015-0021
+396792	Silicon photonic thermometer operating on multiple polarizations	10.1364/cleo_at.2016.jw2a.131
+396839	Silicon photonic temperature sensor employing narrowband cladding-modulated Bragg reflectors	10.1364/cleo_at.2016.jth2a.98
+396864	Hyperspectral system for testing emissive photonic elements	10.1109/smicnd.2015.7355159
+396885	High perfomance integrated temperature sensor based on amorphous silicon diode for photonics on CMOS	10.5220/0005744903690372
+396934	Mid-IR integrated photonics for sensing applications	10.1117/12.2083769
+396993	Special Section Guest Editorial: Special Section on Glass Photonics for Integrated Optics	10.1117/1.oe.53.7.071801
+397122	Green Photonics for laser-based manufacturing: - Photonics contributes to a sustainable society in the “photon century” 	10.5571/syntheng.8.3_133
+397161	Editorial Special Issue on Optical MEMS and Nanophotonics	10.1109/lpt.2016.2520618
+397475	Germanium-on-silicon waveguides for mid-infrared photonic sensing chips	10.1109/group4.2017.8082197
+397499	Surface nanoscale axial photonics sensors	10.1364/sensors.2015.set3c.1
+397681	Development of Belle-II TOP detector and its MCP-PMT	10.22323/1.282.0830
+398104	DEVICE FOR DETECTING A PHOTONIC FLUX WITH SELF-ADAPTIVE SCANNING DESCRIPTION
+398192	Mid-infrared silicon photonics	10.1364/ofc.2016.tu3e.6
+398316	Laser photonics as a tool of experimental physics for recording and optical processing of particle tracks in track detec	10.1134/s0020441217030095
+398319	Surface nanoscale axial photonics (SNAP) at the silica microcapillary with ultrathin wall	10.1109/ipcon.2017.8116101
+398517	Status of problem of creating metrological complexes for photonics purposes	10.1109/uralcon.2017.8120683
+398681	Linewidth broadening factor and optical feedback sensitivity of silicon based quantum dot lasers	10.1117/12.2511762
+398691	Temperature Characteristics of Silicon-Polymer Hybrid Material Photonic Resonator	10.4028/www.scientific.net/kem.753.143
+398777	Ghost imaging in the frequency domain with a high brilliance coherent monochromatic source: a novel approach to extend s	10.1117/12.2532244
+398904	Mid-Infrared Germanium Photonics	10.1364/oedi.2019.oth3c.2
+398906	Micro-interferometers on chip for sensing applications	10.1364/sensors.2019.stu3c.1
+399053	Suspended low-loss germanium waveguides for the longwave-infrared	10.1117/12.2506553
+399100	Inscription of single mode waveguides for the mid-IR	10.1117/12.2508153
+399136	Challenges in the Miniaturization of Mid-IR Sensors Fully Integrated on Si	10.1109/cleoe-eqec.2019.8872849
+399331	Thermally insensitive determination of the chirp parameter of InAs/GaAs quantum dot lasers epitaxially grown onto silico	10.1117/12.2509698
+399689	10-2: Study of an Ultra-fast Photonic Soldering Technology without Thermal Damage in Display Module Package	10.1002/sdtp.14624
+399859	Progress on a hybrid tellurite glass and silicon nitride waveguide platform for passive, active, and nonlinear photonic 	10.1117/12.2579064
+399974	Defect detection in additive manufactured products with a new photonics procedure: a case study	10.1117/12.2594993
+400375	Photonic integrated erbium-doped silicon nitride amplifiers with intense net gain	10.1364/cleo_si.2022.sm4g.4
+400476	Lasing in a Hybrid Rare-Earth Silicon Microdisk (Laser Photonics Rev. 16(1)/2022)	10.1002/lpor.202270005
+400520	Sensors for photonic devices	10.1007/s11082-021-03453-2
+400588	Field Guide to Optoelectronics and Photonics	10.1117/3.2595887
+400610	Study and Design of Photonic Integrated Circuits on K-8 Optical Glass Substrates for Functional Data Processing at a Wav	10.3103/s8756699022030098
+400771	Physics-based Models for photonic thermometers	10.1016/j.sna.2022.113987
+400796	Oxygen A-band absorption spectroscopy with solar photon counting and lithium niobate nanophotonic circuits	10.3389/frsen.2022.1064244
+401041	High-accuracy source-independent radiometric calibration with low complexity for infrared photonic sensors	10.1038/s41377-021-00597-4
+401098	Milli-kelvin accurate photonic thermometer by silicon nitride microring resonator	10.1016/j.measen.2021.100259
+401292	Photonic-chip integrated large-mode-area high-power CW optical amplifier	10.1051/epjconf/202328701009
+401776	Mid-infrared integrated photonics on the InP platform	10.1117/12.2623822
+401800	Three-dimensional computer modeling of the electromagnetic wave propagation process in a supersensitive nanophotonic pre	10.1117/12.2643404
+401826	Laser-based, on-chip fabrication of glass-based core-cladding waveguides	10.1117/12.2649880
+402249	Photonic Technology for Precision Metrology	10.3390/app12084022
+402263	Changes of the SNAP resonator shape owing to mode energy dissipation	10.1117/12.2686322
+402511	A Photonic Integrated Circuit-Based Erbium-Doped Waveguide Amplifier	10.1109/cleo/europe-eqec57999.2023.10232783
+402654	Laser Glass deposition of single-mode glass fibers for the fabrication of chip-scale photonic circuits	10.1016/j.procir.2024.08.158
+402816	Exploring the Potential of Integrated Optical Sensing and Communication (IOSAC) Systems with Si Waveguides for Future Ne
+403047	Topic Editorial on Photonic and Optoelectronic Devices and Systems	10.3390/mi15121481
+403428	Non-Metallized Dual-Shell Hemispherical Resonator Gyroscope	10.1109/plans61210.2025.11028339
+403924	Open Photonics: An integrated approach for building a 3D-printed motorized rotation stage system	10.1016/j.ohx.2024.e00577
+403936	High-Precision Mapping and Analysis of Wafer-Scale Distortions in InP Membranes to Si 3D Integration	10.1109/access.2024.3421283
+404019	A Study of Low Temperature Solder on Microstructure and Reliability	10.4071/001c.128393
+404057	Automated direct surface coupling of optical fibers to integrated photonics by laser welding	10.1117/12.3043424
+404161	Compound Semiconductors - A Plethora of Possibilities for Future Electronic & Photonic Devices	10.15864/ijcaes.4302
+404196	Toward Active Distributed Fiber-Optic Sensing: A Review of Distributed Fiber-Optic Photoacoustic Non-Destructive Testing	10.3390/s26010059
+404275	Systematic study of Flame-Fabricated Surface Nanoscale Axial Photonics resonators	10.1364/sof.2024.soth3d.3
+404397	Widely tunable SNAP microresonators via translation of side-coupled optical fibers	10.1364/ol.591885
+404429	Fabrication of SNAP structures by wire heating.	10.1364/ol.527408
+404469	A Survey on Photonics and its Applications	10.1088/1742-6596/2837/1/012041
+404814	Single-photon detection using analog in-pixel histogramming	10.1063/5.0294152
+404815	128  ×  128-Pixel Current-Assisted Photonic Sampler Image Sensor and Camera System for Macroscale Fluorescence Lifetime 	10.1109/jsen.2025.3626602
+404844	Broadband and high-enhancement-factor integrated long-wave infrared sensor using the photonic crystal assisted subwavele	10.1364/josab.519322
+404991	On-chip near-infrared gas sensing based on slow light mode multiplexing in photonic crystal waveguides.	10.1039/d5lc00403a
+405337	Machine Learning enabled detection of air pollutants and concentration based on Photonic Spin Hall Effect	10.1016/j.optcom.2025.132182
+405415	Fused-Silica Dual-Shell Resonators with Photonic Integrated Readout	10.1364/cleo_at.2025.jps100_85
+405518	Integrated photonic cryptographic key generator using novel low-power MEMS-on-PIC technology	10.1117/12.3013066
+405537	Temperature Monitoring in PIC Surface	10.3390/photonics12010054
+405682	Precision color temperature estimation through photonics-enhanced spectroscopic device control.	10.1364/ao.569416
+405808	Semi-analytical modeling of receive transfer function and thermal noise of integrated photonic ultrasound transducers	10.1016/j.apm.2025.116381
+405872	Extended Wavelength Silicon-on-Silica Photonics Platform: Design Case Study for Gas Sensing in the Mid-infrared Range	10.1007/s12633-025-03322-7
+405939	12.5 Gbit/s directly modulated InAs/GaAs quantum dot lasers grown on Si (001) substrate with strong optical feedback res	10.1364/oe.561251
+406009	Advances in material, structural, and integration strategies for DFB lasers in photonic sensing platforms	10.1007/s11432-025-4662-3
+406142	Non-invasive Raman spectroscopy with wavefront shaping and wavelength modulation to quantify methanol in bottled spirits	10.1088/2515-7647/ae6c78
+407041	16×56-Gbps WDM transmission in an atomic-layer-deposited Er-doped waveguide amplifier.	10.1364/ol.570116
+407183	Computational Analysis of a GST-Based Long-Wave Infrared Microring Resonator on a ZnSe Platform as a Photonic Sensor	10.1002/adpr.202500198
+413248	Simulation and investigation of the resonator gyro	10.1117/12.2573938
+417213	Of optoelectronics and other things…. Guided-wave optoelectronics. Springer Series in Electronics and Photonics, Vol. 26	10.1002/adma.19900020212
+417254	Nanophotonics at Sandia National Laboratories	10.1109/leoswt.2009.4771666
+417921	Fundamentals of photonics	10.1016/0026-2692(93)90018-a
+417936	Photonics promises improved security
+417937	PHOTONICS BRINGS THE BIG SCREEN TO LIFE
+417951	The evolution and impact of photonics components
+418059	Materials and devices for photonic circuits II : 1-2 August 2001, San Diego, USA
+418078	Polymer offers fabrication and economic advantages for photonic integrated circuits . g
+418106	Advanced photonics materials for information technology : 27-28 January 1994, Los Angeles, California
+418109	Design, fabrication, and characterization of photonic devices : 30 November-3 December 1999, Singapore
+418153	Infrared technology: applications in electro-optics, photonics devices, and sensors: A.R. Jha; Wiley, New York, 2000, pr	10.1016/s0030-3992(02)00004-x
+418183	Topics in Photonics	10.1007/978-3-662-04521-3_1
+418607	Sandia's photonic program and its changing national role	10.1117/12.174506
+418615	Optical polymers and related photonic devices	10.1117/12.187533
+418687	“Curing” Low Yields & Reliability Issues in Photonics Assembly	10.37665/ppzduzj77733
+418894	Advanced solid-state photonics : proceedings volume : San Antonio, Texas, February 2-5, 2003
+419218	Nonlinear optics and photonic crystals for ultrafast optical processing	10.1109/leos.2004.1363580
+419367	A polymer-based platform technology for integrated photonics	10.1117/12.563835
+419448	FY 2004 Infrared Photonics Final Report	10.2172/15020768
+419466	Laser applications in integrated circuits and photonics packaging	10.1117/12.531758
+419512	Recent advances in photonics packaging materials	10.1117/12.639856
+419550	A new name in photonics	10.1038/nphoton.2006.1
+419663	High Sensitivity Cameras : Principle and Technology HAMAMATSU PHOTONICS
+419679	International Workshop and Conference on Photonics and Nanotechnology 2007
+419936	Single-Mode Low-Loss Chalcogenide Glass Photonic Components for Mid-Infrared Operations	10.1364/fio.2006.jwd88
+420272	Design and Fabrication of Micro Photonic Sensors for Manufacturing	10.1115/msec2007-31163
+420410	Photonics in engineering
+420430	Photonics: Design, Technology, and Packaging III
+420469	Photonic sensors for Very Large Volume neutrino Telescopes	10.1016/j.nima.2008.12.203
+420580	Photonics and Optoelectronics Meetings (POEM) 2009: Optoelectronic Devices and Integration
+421134	FY 2006 Infrared Photonics Final Report	10.2172/908205
+421142	A Novel Nano-Photonic Quantum Dots Optical Fiber (NQDOF) for future photonic communications	10.1109/nano.2007.4601236
+421942	FY 2008 Infrared Photonics Final Report	10.2172/986738
+422049	Photonics: Design, Technology, and Packaging II
+422880	A Study on Microring Resonator Based Sensor in the Health Sector
+423203	Material science and optics: applications from spectroscopy to metrology, from fundamental physics to space
+423250	Optics and photonics. Optical coatings	10.3403/30157862
+423270	Optics and photonics. Test methods for telescopic systems	10.3403/30396824
+423369	Optics and photonics. Optical transfer function. Principles of measurement of modulation transfer function (MTF) of samp	10.3403/30118047
+423414	Application of Optical Telecom Planar Technology to Silicon-Based Microphotonics and Sensors	10.1109/icton.2006.248355
+423439	III-V-on-silicon Photonic Integrated Circuits for Spectroscopic Sensing in the Mid-Infrared	10.1364/iprsn.2018.im4b.1
+423452	Compact Discs	10.1364/opn.8.11.000036
+423486	Putting a Spin on Your Images	10.1364/opn.7.7.000008
+423518	Manufacturing Low Cost Optoelectronic Components	10.1364/opn.4.9.000008
+423528	Nomarski's Differential Interference Contrast Microscope	10.1364/opn.10.9.000034
+423623	Proceedings of 2005 International Students and Young Scientists Workshop "Photonics and Microsystems"	10.1109/stysw.2005.1617783
+423681	Quantum Dot Photonic Integrated Circuits on Silicon	10.1364/cleo_si.2018.sw3b.1
+423702	Temperature Tuning mid-IR IV-VI diode lasers to measure C_6H_6 and C_7H_8 broad absorption bands	10.1364/ors.2001.otha5
+424078	Semiconductor Light Detection and Photocell	10.1002/9781119867814.ch9
+424345	Optical readout of micro-accelerometer code features
+424576	Novel Surface Preparation Methods for Covalent and Conductive Bonded Interfaces Fabrication	10.1149/ma2014-02/34/1752
+424636	Python and ImageJ implementations of spatial speckle contrast calculations and associated simulated and experimental dat
+424640	An age of enlightenment	10.1063/pt.3.3180
+424672	Quantum dot based semiconductor disk lasers
+424703	Photonics: Design, Technology, and Packaging
+424954	Propagation	10.1364/opn.15.12.000036
+424968	Avalanche photodiodes for the CMS Electromagnetic Calorimeter	10.22323/1.007.0256
+425052	XPAD: a pixel detector for material sciences	10.1107/s0108767305093773
+425516	Full Characterization of the First 1 Inch Industrial Prototype of a New Concept Photodetector	10.48550/arxiv.1705.00602
+425585	Preface to the fourth edition	10.1017/cbo9780511763120.001
+425671	Optics Experiments and Demonstrations for Student Laboratories	10.1088/978-0-7503-2300-0
+426191	Focus on test, measurement, analytical equipment, and instrumentation	10.1063/pt.3.4683
+426303	Selected Papers on Optics and Photonics: Optical Diagnostics of Materials and Devices for Opto-, Micro-, and Quantum Ele
+426365	The European quantum technologies flagship program	10.1109/cleoe-eqec.2017.8087815
+426394	Stray Light	10.1364/opn.3.1.000052
+426417	Substrates for the Next Generation Electronics and Photonics	10.1149/2.f02064if
+426420	The Future of 3-D Printing	10.1364/opn.24.7.000022
+426438	UV-Visible-IR Refractive Lens System	10.1364/opn.11.2.000041
+426486	Toward Ultrafast Movies of Moving Atoms	10.1364/opn.4.12.000036
+426689	Interfacing of a Coordinate-Sensitive Detector Based on Charge-Coupled Devices for Recording Ions with a Portable Static	10.1134/s1063785018070076
+426839	Nonlinear Optics: An Analytical Approach
+426852	Design and analysis of a micro-optical position readout for acceleration sensing	10.1117/12.361275
+426959	Failure Analysis - What?	10.1002/9781119990093.ch5
+426993	Polymer photonic structures for lab-on-a-fiber applications	10.1117/12.2518198
+427299	Optical readout of microaccelerometer code features	10.1117/12.361267
+427650	Temperature Measurements: Resistive Sensors	10.1201/b10918-8
+427861	Optical Sensors - Fundamentals	10.1002/9781118354162.ch18
+427892	Forming Interference Fringes	10.1364/opn.7.5.000034
+427893	SCULPTING THE LIGHT FANTASTIC	10.1364/opn.1.9.000015
+427935	Third Order Nonlinear Properties of GeSbS Chalcogenide Waveguides	10.1364/fio.2017.jw3a.72
+427938	Lighting: New Technology, New Techniques	10.1364/opn.12.8.000050
+427965	The mystery of frequency doubling in optical fibers: Seeing glass in a new light	10.1364/opn.2.1.000016
+427982	Surface nanoscale axial photonics structures introduced by bending of optical fibers	10.1117/12.2306949
+428053	Multi-Harmonic Bragg Gratings	10.1364/bgpp.1999.ba5
+429023	Tip Avalanche Photodiode - A New Wide Spectral Range Silicon Photomultiplier	10.1201/9781003147633-9
+429033	Quantum Cascade Lasers for Mid-Infrared Chemical Sensing
+429157	Digital Photonic Production	10.1002/latj.201870201
+429158	Photonic Crystals and Fibers
+429220	INVESTIGATION OF PHOTONIC DEVICES PIGTAILING USING LASER WELDING TECHNIQUE	10.1142/9789812779724_0012
+429246	Advancing Photonics Communications through the Integration of Advanced Functional Materials
+429362	A CMOS-SPAD Array Line Scanning Imaging System for Biophotonic Applications	10.1364/translational.2020.tw2b.2
+429399	Revolution in X-ray Optics	10.1364/opn.1.12.000038
+429408	Color Television at Polaroid	10.1364/opn.5.10.000038
+429416	Diffractive Optics Beauty Contest	10.1364/opn.11.11.000040
+429526	Nonlinear Optics: Precise Retardation Measurements Through Nonlinear Optics Stefano Cattaneo and Martti	10.1364/opn.13.12.000030
+429574	Ultrafast laser inscription of astrophotonic integrated optical circuits	10.1117/12.2549180
+429614	Spinning compliant tool of Precessions Polishing Technique for polishing aspheric optics	10.1364/oft.2002.op3
+429707	Development of 144 multi-anode HPD for Belle aerogel RICH photon detector	10.22323/1.051.0035
+429744	Development of PPD: characterization & simulation	10.22323/1.090.0003
+429749	IEEE Transactions on Components, Packaging and Manufacturing Technology Information for Authors	10.1109/tcpmt.2024.3387785
+429987	Silicon and Germanium Suspended Waveguides for the Mid-Infrared	10.1109/phosst.2018.8456763
+430188	Discovery of parabolic SNAP microresonators produced in fibre tapering	10.1117/12.2307373
+430191	Optical antennas driven by quantum tunneling
+430352	Development of Hybrid Avalanche Photo Detector and its Readout Electronics for the Belle II Aerogel RICH counter	10.22323/1.213.0072
+430715	Monolithic integration of mid-infrared photonics	10.34726/hss.2015.34238
+430775	Electronic and photonic devices	10.1201/9781003364979-2
+430776	Nanophotonics used in aeronautics	10.1063/5.0140685
+430861	Fundamentals of Photonics and Optoelectronics in Modern Industrial Processes	10.1007/978-981-96-7594-4_3
+431111	VISIBLE II-VI LASER DIODES	10.1364/opn.2.12.000011
+431258	Optical Multi-ring Cascade Cavity Temperature Sensor with Ultra-High Sensitivity	10.4172/2090-4886.1000155
+431558	Instrumentation for the Infrared	10.1201/9781003420200-4
+431594	Fabrication and Testing of Photonic Thermometers	10.3791/55807
+431724	High-energy 2   μ m waveguide laser on a fluoride platform	10.1364/prj.567653
+431925	Advances in All-optical Communication	10.1088/978-0-7503-5623-7
+432038	Hamamatsu’s Products for Optical Inspection, Metrology and Monitoring to Improve Yield and Accuracy for Semiconductor Pr	10.33079/jomm.19020102
+432526	Chalcogenide Microresonators for Near- and Mid-Infrared Nonlinear Photonics
+432810	Beyond limits: a tribute to Dai-Sik Kim’s academic legacy and vision	10.1515/nanoph-2025-0394
+432888	Mid-infrared suspended silicon nanomembrane microring resonators with grating couplers	10.3788/col202523.101302
+432912	Editorial Special Issue on OMN 2022	10.1109/lpt.2023.3287434
+433552	A route to an all direct laser written integrated FTS (SWIFTS) in the 3.39-4.1 μm range	10.1063/5.0221394
+433884	On-Chip Mid-IR Spectroscopy with Slow Light Enhanced Silicon-on-Sapphire Waveguide	10.1364/cleo_at.2024.jth2a.62
+435058	SNAP: subangstrom precise and ultralow loss nanophotonic platform	10.1364/cleo_si.2018.sf2k.1
+439200	To See a World in a Grain of Sand	10.1142/9789811231711_0002
+455974	Engineering sub-wavelength silicon waveguides for sensing applications in the near-infrared and mid-infrared band (Confe	10.1117/12.2508749
+457865	Advances In The Development Of Photonic Materials For Communication Systems	10.71465/ajme2656
+458271	Chip-scale Mid-infrared Sensing Systems Based on Integrated Silicon Photonics	10.1109/piers62282.2024.10618330
+463673	Photonics Optical Electronics Communications
+463734	A photonic spectrometry, METHOD and use of the device
+463755	Photonic gears for ultra-sensitive angular measurements
+464075	Multi-wavelength, multi-beam, photonic based sensor for object discrimination and positioning
+464353	Advances in Photonics and Electronics: Innovations for Smart and Sustainable Development	10.1007/978-3-031-68038-0
+464508	Correction of SNAP microresonators fabricated by femtosecond laser with sub-angstrom precision	10.1109/acp.2018.8595759
+465033	Light People: Prof. Lei Zhou spoke about metasurfaces	10.1038/s41377-025-01893-z
+465044	Mid-Infrared Surface-Emitting Two Dimensional Photonic Crystal Semiconductor Lasers	10.5772/33634
+465260	Advancements in Glass Microfabrication for Wafer-Level Packaging: Beyond Through-Glass Vias	10.37665/wairfsd63789
+465498	Silicon Photonic Microring Resonator for High-Sensitivity Temperature Sensing	10.1109/apci65531.2025.11136994
+466038	Leveraging a SiPh Mid-IR platform for integrated thermal source and detector to measure CO2 and CH4 levels, AEOLUS	10.1117/12.3042849
+466159	Opto-Mechanical Integrated Analysis of Micro-Vibration Effects on the Imaging Performance of a Precision Optical System	10.3390/mi17050519
+466228	R&D Highlights from Photonics West 2011	10.1117/2.4201104.13
+466235	Electronics and photonics get it together	10.1038/s41928-018-0079-z
+466283	[Illinois] ECE 398: Electronic and Photonic Devices
+466350	Photonics: from fundamental aspects to practical applications	10.22184/1993-7296.2017.63.3.126.131
+466623	Method and apparatus providing a waveguide and an evanescent field coupled photonic detector
+466668	Photonic Fiber and Crystal Devices: Advances in Materials and Innovations in Device Applications IV
+466949	Lens Design Basics	10.1088/978-0-7503-2240-9
+467048	Laser-based Gamma-rays and the Emergence of Nuclear Photonics	10.1364/fio.2011.fmj1
+467055	Near-IR and mid-IR (1.55 μm - 2 μm) silicon photonics devices on silicon-on-insulator (SOI) platform	10.32657/10356/74993
+467091	OS5-7 High-speed X-ray Photon Counting and Its Application to Dual-energy Computed Tomography(Plasma and X-ray imaging,O	10.1299/jsmeatem.2015.14.68
+467092	Micro-Vibration Sensing System Based on Silicon Photonic Integrated Circuit	10.23919/oecc/psc62146.2025.11109930
+467229	Data for Group IV mid-infrared photonics	10.5258/soton/d0495
+467232	Mechanical-chopper-free NDIR sensing using electrically controllable mid-infrared band-pass filter	10.1364/cleopr.2020.c9b_3
+467287	Quantum-Dot Lasers Grown on CMOS-compatible 300 mm Si Photonic Wafers	10.1109/csw55288.2022.9930373
+467332	TuA1.3 - Novel Integrated Platforms for Mid-infrared Photonics (Invited)	10.1109/phosst.2019.8795055
+467481	Silicon photonics for the mid-IR (Conference Presentation)	10.1117/12.3042505
+467640	SiGe photonic circuits for mid IR spectroscopy	10.1117/12.2583051
+467886	On-Chip Mid-Infrared Ge-On-Si Platform for Liquid Sensing	10.1109/ipc65510.2025.11282164
+467912	Femtosecond laser waveguide inscription in linear and nonlinear mid-infrared transparent glasses	10.1109/icton62926.2024.10647960
+467934	P-7.6: Powerful 30 seconds cycle time silicone optical bonding process for automotive applications	10.1002/sdtp.16393
+468079	Ultra-large FSR filter based on Bragg grating-subwavelength grating slot microring resonator	10.1117/12.2690170
+468142	Light People: Prof. Juejun Hu, exploring the light	10.1038/s41377-024-01583-2
+468163	Applied Materials: Beyond Matter: Sharing our Approach for LASAR: How We Support Making Engineered Optical Designs Possi	10.1117/12.2598229
+468217	Deep Learning-Based SNAP Microresonator Displacement Sensing Technology	10.1109/jsen.2025.3621436
+468816	Tailored gas-absorbing materials for packaged opto-electronic devices	10.1117/12.2650129
+468861	Optical characteristics of passivation layers for ultra-low-loss on-chip devices in the mid-infrared	10.1063/5.0275180
+468994	Nonlinear Optics and Photonics	10.1063/pt.3.3026
+469017	Photon Wave Fronts - Frontiers in Photonics
+469042	Design and experiment on Silicon photonic sensor
+469052	photonics chip and optical apparatus having the same
+469612	pre-substrate structure for the realization of photonic components, photonic circuit and method of manufacture associate
+469751	Pilot Line for Extreme Freeform Optical Components at Brussels Photonics	10.1364/oft.2025.oth3b.4
+470001	ER Doped Photonic Integrated Circuits: From on-Chip Amplifiers, Tunable Low-Noise Lasers to Mode-Locked FS Sources	10.1109/ecoc66593.2025.11263283
+470055	Study of Tm-Doped Aluminosilicate Films for Integration of Lasers on a SOI Silicon Photonics Platform	10.1109/cleoe-eqec.2019.8873332
+470487	Interferometers and Its Applications in Physics	10.22214/ijraset.2024.63447
+470496	Miniature Mid-IR Spectrometer Based on a Ge-Si Photonic Integrated Circuit and a Linear Detector Array for Trace Gas Det	10.1109/cleo/europe-eqec65582.2025.11109563
+471029	Interband cascade laser sources in the mid-infrared for green photonics	10.1117/12.2212644
+471179	Capabilities of image sensors with a photonic avalanche diode	10.17212/2782-2001-2022-2-69-80
+471300	Updates from the SPADnet project (fully digital, scalable and networked photonic component for Time-of-Flight PET applic	10.1186/2197-7364-1-s1-a11
+474014	Photonic Imaging System	10.3850/978-981-08-7304-2_0789
+474033	Photonic Crystal Designs (PCD)
+474047	Advanced Photonics in Perspective	10.5363/tits.15.9_63
+474122	Photonic device and manufacturing method thereof
+474153	Packaging of electronics, photonics and microsystems
+474161	Structure and method of packaging for photonic device
+474182	Photonics in Connecticut : Harnessing the Power of Light
+474315	SOI photonic wire Bragg gratings for interferometric sensor arrays
+474369	Advanced Electronics and Photonics for High Energy Physics Experiments
+474466	Measuring method and apparatus for characterization of optical and photonics
+474675	Illumination system and a manufacturing method thereof with a side emitting photonic fiber
+474763	Integrated III-V semiconductor/silicon photonic integrated circuits for bio-medical applications
+474821	Holmium Doped Solid State Laser Resonantly Pumped and Q-Switched by Novel GaSb-Based Photonic Devices
+474903	Characterization of the effects that play a role in photonic strain sensors in silicon-on-insulator technology
+475166	X-ray photonics: X-ray imaging goes broadband	10.1038/nphoton.2011.128
+475211	MNF-based Photonic Components and Devices	10.1007/978-3-642-03362-9_5
+475412	Tailoring the Properties of Light and Matter for Photonics	10.1063/1.3521360
+476134	Advanced Photonic Sensors Enabled by Semiconductor Bonding	10.21236/ada547223
+476392	Novel semiconductor lasers and integrated photonic devices	10.1117/12.873899
+476772	Photonics and nanotechnology	10.1070/qe2010v040n11abeh014526
+476802	Second light [Electronics Photonics]
+476806	Photonics: Rainbow from a single LED	10.1038/474254c
+476834	Photonics: Data travel on spiralled light	10.1038/486443b
+476876	Integrated Microphotonic-MEMS Inertial Sensors
+476917	ThreeFive photonics : searching for the holy grail?
+476924	Cmos photonics detector and image generation method
+477134	ThreeFive photonics: Searching for the Holy grail? (teaching case)
+477302	Precision X-Band Linac Technologies for Nuclear Photonics Gamma-Ray Sources
+477350	New development of Giant Pulse Microchip Ceramic Laser : Giant Micro-photonics
+477363	OIDA Market Update: Fabrication Challenges and Opportunities in Photonics, 2010
+477766	Advanced photonics manufacturing facility to ensure new laser-based products : enabling technologies
+477781	Syddansk Universitet Advances in Photonics Design and Modeling for Nano-and Biophotonics Applications
+477847	Analysis on the Optical Frequency Conversion Technology Based on Photonic Crystals Compressed by Shock Wave
+478103	Proceedings of the Joint Workshop on Frontier Photonics and Electronics : 4-5 March, 2010, Sydney, Australia, School of 
+478123	Fast-paced photonics	10.1038/nphoton.2012.335
+479017	Advances in Lasers and Optical Amplifiers: Materials, Components, and Systems	10.1155/2012/807052
+479472	Photonics and Dielectrics
+479485	Electronic and Photonic Systems
+479518	Illinois Tools: Bio Photonics Simulator	10.4231/d3445hd45
+479540	Photonics: Laser moves items long distances	10.1038/514407e
+479554	Photonics at APL: Guest Editor’s Introduction
+479598	Photonics: Twisty light sends images across Vienna	10.1038/515314a
+479611	Method and apparatus to insulate the photonic device
+479628	Group IV photonics platforms for sensing applications
+479895	Recent progress of optical interconnect devices using photonic polymers
+479992	CMOS-integrated MEMS and photonic sensors for application in pico-satellites
+480119	Opto-electronic components, sub-mount for optical components or photonic components
+480710	A compact hyperspectral camera at Photonics West	10.1063/pt.5.010160
+481350	SNAP: Fabrication of ultra-low-loss miniature photonic circuits with sub-angstrom precision	10.1364/cleo_si.2013.cm1f.3
+481800	Practical and prospective slow light Surface Nanoscale Axial Photonics (SNAP) devices	10.1109/icton.2014.6876301
+482126	Single-platform Si photonic components for mid-infrared sensing and chemical imaging	10.1117/12.2072632
+482182	From Optics to Photonics	10.1002/9781118902332.ch1
+482185	Photonics and Spintronics
+482186	Introduction to Photonics
+482195	Nonlinear Photonics, NP 2014
+482199	Essential basics of photonics	10.1201/b15596-2
+482219	High Voltage Electronics/Photonics
+482220	Mid IR applications of Si photonics
+482235	Smart photonics in imaging and sensing
+482246	Photonics technology and instrumentation
+482268	Near- and mid- infrared group IV photonics
+482406	Light-Matter Interaction - Selected Topics in Photonics
+482485	Fiber-based semiconductor resonators for nonlinear photonics
+482650	Statistical Study of Patents Filed in Global Nano Photonic Technology
+482857	Sub: Quotation for supply of: Photomultiplier tube module from Hamamatsu photonics
+483044	Towards the Integration of Er3+ doped double tungstate amplifiers on passive photonic boards
+483267	Photonic integrated chip, optical device with an integrated photonic chip and process for their preparation
+483285	Democratization of Next-Generation Imaging, Diagnostics and Measurement Tools through Computational Photonics	10.1016/j.bpj.2014.11.2035
+483469	Retraction: “Photo-induced changes in a hybrid amorphous chalcogenide/silica photonic crystal fiber” [Appl. Phys. Lett. 	10.1063/1.4868137
+483515	Optoelectronic and Photonic Sensors	10.1201/b18301-7
+483583	Silicon photonics … with the photons	10.1364/ofc.2015.w3h.3
+483619	Substrate-blind Photonic Integration	10.1364/iprsn.2015.it3a.1
+483679	OS14-1 Fatigue Lives for Lead Free Solder Material with V Notch(Semiconductor Devices and Electronic Packaging 1,OS14 El	10.1299/jsmeatem.2015.14.207
+483686	OS5-1 High-speed Imaging of Cavitation Bubbles by Impacting of Sphere onto Plate(Bubble and Material imaging,OS5 High-sp	10.1299/jsmeatem.2015.14.62
+483772	Mid-IR Photonics	10.1364/ofc.2014.th4i.4
+483808	OS5-6 Measurement of Plasma for Elucidation of Crater Formation Mechanism on Aluminum Foam under High Speed Impact(Plasm	10.1299/jsmeatem.2015.14.67
+483827	Surface nanoscale axial photonics (SNAP) structures introduced with a femtosecond laser	10.1364/cleo_si.2016.sm1p.6
+484039	Mid-infrared integrated photonics on a SiGe platform	10.1109/oecc.2015.7340157
+484304	FPA-based infrared thermography as a principal division of photonics	10.1109/apeie.2016.7807101
+484432	The development and performance evaluation of a hybrid photo-detector for Hyper-Kamiokande	10.22323/1.252.0022
+484638	Hybridising photonic and biotechnologies to CMOS	10.1109/iwasi.2015.7184957
+484717	Group IV mid-IR photonics	10.1109/phosst.2015.7248190
+484808	Chip-based photonic sensors for metrology and applications	10.13016/m2cd06
+484896	Light Emission and Photonic Devices
+484906	Memory/Optical/Photonic Applications
+484924	Photonics: Few photons make 'ghost image'	10.1038/517247c
+485249	Recognising recent advances in photonics: the JOPT Highlights of 2014	10.1088/2040-8978/17/4/040201
+485331	2015 Photonics Taiwan Reveals the Next Stage of Taiwan Photonics Industry
+485528	Flexible integrated photonics: shedding light into the flexible electronics toolkit
+485551	Nonlinear Photonics Nonlinearities In Optics Optoelectronics And Fiber Communications
+485607	Silicon photonics for near- and mid-infrared sensing applications (invited presentation)
+485615	Photonics device and CMOS device having a common gate, and method of fabricating the same
+485656	Time-resolved multispectral imaging: application to the characterization of photonic devices
+485733	Simulation of light propagation through photonic materials and brain tissue on the IBM BlueGene/Q
+486021	Franco-Chinese Workshop : Collaboration in Photonics between University of Bordeaux and Huazhong University of Science a
+486276	The evolution of integrated photonics at Sandia National laboratories	10.1109/avfop.2015.7356635
+486602	Europe Joins Forces Towards Commercialization of Novel Mid-Infrared Photonic Sensors	10.1002/opph.201690068
+486785	CMOS developments for photonic modules on endoscopic capsules	10.1109/imoc.2017.8121028
+487472	The mid-IR silicon photonics sensor platform (Conference Presentation)	10.1117/12.2257723
+487557	8. Photonics & Electro-Optics	10.1109/eiconrus49466.2020.9039241
+487558	Viewpoint: Photonic Hat Trick
+487569	Chapter 2 Introduction to Photonics	10.1201/9781315373072-3
+487574	Photonics Developments in Electronics
+487634	Electronics and Photonics Division Award Address
+487945	SYSTEMIS AND METHODS FOR TRANSMITTING ELECTROMAGNETIC ENERGY IN A PHOTONIC DEVICE
+487981	[Hiroshi Takuma Award Speech] Exploration of Plasma Photonics with high power lasers
+488026	Medical device applications of silicon and silicon nitride integrated photonics (invited)
+488094	PHOTONIC-BASED SENSINGAPPARATUS USING DISPLACEMENT TRACKING OF AN OPTICAL BEAM IN A SEMCONDUCTOR
+488183	Modeling and Characterization of a Ring-Resonator based Silicon Photonic Sensor on Silicon-on-Insulator (SOI)
+488211	Next generation optical interconnection using photonics polymers: Progress of light-induced self-written waveguide	10.5104/jiep.20.341
+488215	Boltzmann-Arrhenius-Zhurkov equation and its applications in electronics-and-photonics reliability physics problems
+488269	Challenges and opportunities of high intensity X/$\gamma$ photon beams for Nuclear Photonics and photon-photon scatterin	10.3254/978-1-61499-732-0-89
+488356	Editorial for the Special Issue on Nonlinear Photonics Devices	10.3390/mi11080760
+488583	14th International Conference on Group IV Photonics	10.1109/gfp30970.2013
+488669	Recent Progress in Surface Nanoscale Axial Photonics (SNAP)	10.1364/acpc.2016.as2a.1
+488746	Will Ge and GeSn lasers enable Si photonics in the Mid-Infrared?	10.1109/phosst.2017.8012634
+488990	Complete Localization of Light and Tunable Bottle Microresonators Introduced by Bending of an Optical Fiber	10.1109/cleoe-eqec.2019.8871452
+489154	Tutorial: Photonic infrared detectors technologies	10.1109/ipcon.2017.8116048
+489306	Studying of filtering properties of SNAP microresonators on the surface of optical fibers	10.1117/12.2524942
+489462	Comprehensive fabrication of SNAP microresonators by a femtosecond laser
+489489	Advances in Quantum Dot Lasers for Silicon Photonics	10.1109/vlsi-tsa.2019.8804630
+489571	Optical Buffering in a Bottle Microresonator on an Optical Fiber	10.1063/10.0002047
+489611	Creation and control of transient tunable arbitrary-shaped photonic elements at the surface of an optical fiber (Confere	10.1117/12.2252961
+489811	Advances in Hermetic Projection Weld Sealing	10.4071/2380-4505-2019.1.000550
+489974	Research Center for Digital Photonic Production (RCDPP)
+490123	Silicon photonics ionic sensor enabled by hybrid integrated 2 D plasmonic MoO 3
+490235	Silicon photonics enabled laser doppler vibrometry and its application in cardiovascular medicine
+490245	Development of photonic technologies for astronomical instruments using ultrafast laser inscription
+490326	in theoretical / numerical photonics : wave propagation in complex structures Deadline for applications : 12 May 2020
+490336	Photonics as an effective tool for solving fundamental and applied problems-based on the materials of XIV AMPL conferenc	10.15372/aoo20200301
+490388	Supplementary document for Multifunctional integrated photonics in the mid-infrared with suspended AlGaAs on silicon - 4	10.6084/m9.figshare.9699632.v1
+490391	Next Generation Mid-Infrared Optical Sensor	10.12968/s0047-9624(22)60899-x
+490402	Ultrafast Photonics	10.1201/9781420033212
+490416	Photonic Glass Fiber Lasers	10.1017/9781108290074.006
+490444	450 Patents - The Key Is Not the Number, It's the Process	10.1002/phvs.201970406
+490485	“Surround the Workpiece”	10.1002/phvs.201970408
+490534	Photonic Side-Channel Analysis	10.1007/978-3-319-75820-6_4
+490630	Collimated MeV electron beam generation in the interaction of intense ultrashort laser pulse with a dense plasma and its	10.1109/iclo48556.2020.9285584
+490769	Surface Nanoscale Axial Photonics (SNAP) Microresonator: A New Platform for Quantum Frequency Conversion and Squeezing G	10.1364/cleo_at.2020.jtu2f.35
+490770	WC3.1 - Dynamics of Quantum Dot Lasers on Silicon (Invited)	10.1109/phosst.2019.8795052
+490910	Silicon Photonic Chips Using Remote Interrogation for Secondary and Working Standards in Thermometry	10.1109/pn.2019.8819562
+490951	Wavelength-Conversion Material-Mediated Semiconductor Bonding	10.23919/ltb-3d.2019.8735339
+490955	GaSb-Based 2.55 μm External Cavity Diode Lasers Employing Ruled Diffraction Gratings and External Silicon Photonics Vern	10.1109/cleoe-eqec.2019.8873375
+491003	III-V/Si mid-infrared photonic integrated circuits and its applications (Conference Presentation)	10.1117/12.2542818
+491102	Gravitational waves and neutrinos joint searches in the Mediterranean Sea	10.1051/epjconf/201920702009
+491128	Future challenges of UHDTV technology and expectations for R&D in photonics	10.1117/12.2551871
+491132	Glass Integrated Optics: 50 Years and Still Growing Strong	10.1109/cleoe-eqec.2019.8872460
+491354	(Electronics and Photonics Division Award Address) Compound Semiconductors: A Retrospective	10.1149/08010.0935ecst
+491355	Colorimetric Research of the Self-Luminous Objects in Software and Hardware Environments by the Method of Multidimension	10.20431/2349-4050.0604003
+491414	Measurements of Low-energy X-rays with a Detector Using a Plastic Scintillator and an MPPC	10.7566/jpscp.27.012003
+491431	Suspended Silicon Integrated Platform for the Long-Wavelength Mid-Infrared Band	10.1109/icton.2019.8840254
+491474	Manufacturing compound semiconductors	10.1117/12.2584836
+491481	Germanium based optical waveguides for sensing in the mid-infrared	10.3390/optofluidics2017-04217
+491612	High-Density Component Integration in Fabrics with Thin Flex Interposers	10.1109/ieeeconf35879.2020.9329464
+491621	Illumination optics for solid-state lighting	10.1117/12.2523874
+491622	Optical Pulses Propagating within SNAP Microresonators on the Surface of Optical Fibers	10.1109/cleoe-eqec.2019.8871945
+491701	Experimental Observation of Dynamic Transmission Lineshapes in a Robust SNAP Microbottle-Taper Coupling System	10.1109/jphot.2019.2948300
+491709	Laser World of Photonics 2019: semiconductor and dye lasers Laser World of Photonics 2019: полупроводниковые лазеры и ла	10.22184/1993-7296.fros.2019.13.8.710.713
+491760	Self-Sustained Pulse Oscillations in a Quantum Dot Laser Monolithically Grown on Germanium	10.1109/cleoe-eqec.2019.8872942
+491941	Connected Optics Enabling Digital Laser Material Processing	10.1002/phvs.201970301
+491963	Spectral photon irradiance and spectral photon radiance standards for the calibration of photon-counting imagers	10.1117/12.2548035
+492035	Photonics / A. Tolstik [and oth].
+492036	The perfect laser Vector Photonics
+492051	D- Electronics and Photonics [breaker page]	10.23919/ieeeconf54431.2021.9598358
+492175	Special issue on selected papers from EMRS: Carrier transport, photonics and sensing	10.1007/s10854-019-02772-1
+492243	Exploring “Nuclear Photonics” with Laser-driven Neutron Source -between plasma science and nuclear physics-
+492251	Pump-probe experiment in a non-linear chaotic photonic cavity : modulation of a Physically Unclonable Function
+492267	J an 2 01 9 Infrared Laser Locking to Rubidium Saturated Absorption Spectrum via a Photonic Chip Frequency Doubler	10.1364/ol.44.001150
+492338	Master’s Thesis Defense Announcement Mechanical and Aerospace Engineering Department University of Texas at Arlington SO
+492471	PECVD Silicon Nitride Photonic Integrated Circuits and Key Building Blocks for Sensing Applications	10.1364/sensors.2020.sth4g.1
+492567	Writing Photonic Components in Polymers Using Femtosecond Pulses	10.1364/cleo_at.2021.ath4p.4
+492632	Integrated Mid-Infrared Photonics Toward Chip-Scale Sensing Systems	10.1364/oecc.2021.m4d.1
+492744	Ge on Si Photonics Platform for Mid-Infrared Sensors	10.1109/sum48717.2021.9505799
+492864	Towards the industrialization of metal additive manufacturing	10.1002/phvs.202170309
+492885	Неклассические дифракционные решетки на выставке Laser World of Photonics 2019	10.22184/1993-7296.fros.2019.13.7.614.618
+492964	High Gain Thulium-Doped Tellurium Oxide Waveguide Amplifier for Optical Communication in the $2-\mu \mathrm{m}$ Window	10.1109/pn52152.2021.9597901
+493082	Suspended InGaAs membrane waveguide devices with subwavelength gratings and photonic crystal structures for ammonia sens	10.1117/12.2546430
+493221	Mid-Infrared Suspended Group IV Photonics	10.1109/icton51198.2020.9203301
+493242	Experimental Modeling of a Smart Adaptive Micro-Cryogenic Cooling (SAMC) System for Photonic IR Sensors	10.1109/itc-egypt52936.2021.9513937
+493259	Integrated Multispectral Scanner for Chlorophyll Monitoring	10.1109/cleo/europe-eqec52157.2021.9542420
+493305	Dynamics of epitaxial quantum dot laser on silicon subject to chip-scale back-reflection for isolator-free photonics int	10.1109/cleo/europe-eqec52157.2021.9542300
+493330	Progress status on Quanta Image Sensors	10.1117/12.2611194
+493473	Towards a Mid-Infrared Lab-on-Chip Sensor using Ge-on-Si Waveguides	10.1109/cleoe-eqec.2019.8871521
+493507	Ge-on-Si Mid-Infrared Waveguide Platform for Molecular Fingerprint Sensing	10.1109/icton51198.2020.9203237
+493588	Journal of Selected Topics in Quantum Electronics on Photonic Antennas	10.1109/jstqe.2019.2960915
+494031	A PHOTONIC GAS SENSOR FOR THE MID-INFRARED	10.15278/isms.2021.rf11
+494036	Industry 4.0 in the fabrication of optical components: development, presence, and requirements	10.1117/12.2595037
+494056	SiGe photonic integrated circuits for mid-infrared sensing applications	10.70675/79bc6a7bz8cc8z47f0za4e9z70e372ffcb57
+494095	Section 4 Photonics	10.1109/eexpolytech53083.2021.9614887
+494304	STUDY AND FABRICATION OF PHOTONIC INTEGRATED CIRCUITS BASED ON K-8 GLASS FOR FUNCTIONAL DATA PROCESSING AT A WAVELENGTH 	10.15372/aut20220303
+494422	Special Issue on Advances in Dielectric Photonic Devices and Systems beyond the Visible	10.3390/app13010428
+494490	Recent Advances in Zero-Index Photonics	10.1007/978-981-16-0189-7_5
+494804	Electrically Pumped Quantum-Dot Lasers Grown on CMOS-Compatible 300 mm Si Wafers	10.23919/islc52947.2022.9943310
+494892	Development of a new beam position detectors for NA61/SHINE experiment.	10.22323/1.380.0085
+494923	Computational and Theoretical Modeling of Acoustoelectrically Enhanced Brillouin Optomechanical Interactions in Piezoele	10.1364/cleo_qels.2022.ff2l.2
+494955	Electron-beam lithography as a tool for teaching silicon photonics	10.1117/12.2633689
+495021	Ge-based Mid-infrared integrated photonics platform for Sensing	10.1109/drc55272.2022.9855820
+495197	New opportunities with an old optical material: an interview with Professor Marko Lončar	10.1117/1.ap.4.3.030503
+495243	Relative intensity noise of injection-locked epitaxial quantum dot laser on silicon	10.1109/nusod54938.2022.9894812
+495939	Communications: PhotonicsViews 4/2022	10.1002/phvs.202270404
+495956	Are you looking for the next useful mission?	10.1002/phvs.202270201
+496000	(Invited) Optoelectronic and 3D Applications with Die to Wafer Direct Bonding: From Mechanisms to Applications	10.1149/ma2022-0217853mtgabs
+496015	Luminance Calibration and Linearity Correction Method of Imaging Luminance Measurement Devices	10.4302/plp.v13i2.1094
+496029	Optoelectronics And Photonics 2nd Edition
+496046	Photonic Sensors Based on Integrated Ring Resonators
+496071	Photonics at Sandia National Laboratories.	10.2172/2003257
+496217	Optoelectronics and optoelectronic devices Realization of 3D reflectors by using metal-air and semiconductor-air based p
+496329	Building a platform for mid-infrared photonic sensors	10.1117/12.2653288
+496501	Hybrid Integration of Glass Materials with Silicon Photonics for Advanced Laser Applications	10.1109/pn58661.2023.10223021
+496671	Monolithic Single Mode QD Discrete Mode Laser Epitaxially Grown on SOI	10.1109/acp/poem59049.2023.10369773
+496862	Scansonic with broad portfolio of optics for laser welding of battery boxes in electric cars	10.1002/phvs.202370317
+496868	Towards Integrated Plasmonic Gas Sensors in the MWIR	10.3390/i3s2021dresden-10104
+496987	Hot Electron and Ion Spectra in Axial and Transverse Laser Irradiation in the GXII-LFEX Direct Fast Ignition Experiment	10.1585/pfr.16.2404076
+497183	Towards picometer precise fabrication of microresonators and resonant photonic circuits: the potential of the SNAP platf	10.1117/12.2651697
+497194	Investigation on optical integration between LED Mid-IR light sources and Si-based waveguides for sensing applications	10.1088/1742-6596/2145/1/012056
+497253	Photonics for the virtualization of cultural heritage	10.7149/opa.56.2.51146
+497305	Anatoly V. Kozar (to 75th anniversary of birth)	10.17725/rensit.2022.14.097
+497596	Call for Papers on SiGeSn Infrared Photonics and Quantum Electronics	10.1109/jstqe.2023.3335796
+497707	MKS Instruments presents multiple measurement solutions for additive manufacturing	10.1002/phvs.202370316
+497765	Displacement sensing based on intensity detection by a SNAP-taper coupling system	10.1117/12.2604772
+497812	Engineered Raman Lasing in Photonic Integrated Chalcogenide Microresonators	10.1002/lpor.202100443
+497825	Mid-Infrared Supercontinuum Generation in Germanium Waveguides	10.1109/cleo/europe-eqec52157.2021.9542406
+497985	Intensity noise and modulation dynamic of epitaxial quantum dot semiconductor lasers on silicon	10.1117/12.2578760
+498056	High-precision glass processing with innovative coordinate grinding technology	10.1117/12.2595723
+498081	Communications: PhotonicsViews 3/2022	10.1002/phvs.202270304
+498098	Use of Photonic Soldering to Rework Chip Components	10.37665/wemacxe98825
+498140	Some recent developments in photonics	10.1117/12.2631994
+498273	Editorial for the Special Issue on Micro/Nanophotonic Devices in Europe	10.3390/mi14040861
+498282	Photonics Research Interview with Professor John Bowers	10.1364/prj.504322
+498283	Correction: Chaulagain et al. ELI Gammatron Beamline: A Dawn of Ultrafast Hard X-ray Science. Photonics 2022, 9, 853	10.3390/photonics11040295
+498290	Photonics for Harsh Environments: Introduction to Special Issue	10.1364/ome.501834
+498304	Editorial for the Special Issue on Optics and Photonics in Micromachines	10.3390/mi14061102
+498563	SNAP Microresonators Created by Electric Arc Discharge	10.1364/cleo_at.2024.jth2a.29
+498701	Simplifying Photon Detection and Analysis with Swabian Instruments’ Time Taggers	10.1364/laop.2024.m3b.6
+498812	On-chip liquid sensing using mid-IR plasmonics	10.1364/es.2023.ew3e.3
+498908	3D inhomogeneous self-accelerating beams
+498921	Photonic ge-based platforms for mid-infrared applications	10.1051/photon/202412552
+498995	Editorial: Future directions in novel laser source development: Dynamical properties, and beam manipulation	10.3389/fphy.2022.1052461
+499007	Plasmonic platform for integrated mid-IR sensing applications	10.1117/12.3016763
+499042	Editorial: Advanced photonic devices and sensing systems	10.3389/fphot.2023.1153760
+499345	Semiconductor Laser Photonics	10.1017/9781009106153
+499432	Femtosecond Laser-Written Waveguides and Couplers for Integrated Mid-Infrared Photonic Devices	10.1109/cleo/europe-eqec57999.2023.10232279
+499901	Measured Anomalous Dispersion, Kerr Comb, and Lasing in Hybrid TeO2-Coated Si3N4 Waveguides	10.1109/icton59386.2023.10207439
+500137	“Photon is our business” : introduction of research and development at Hamamatsu Photonics	10.1364/ofs.2023.m4.2
+500236	Optics and Photonics as a strong and resilient field for a successful career development	10.4302/plp.v15i2.1223
+500301	Lifetime-limiting mechanisms of integrated IR sources for silicon photonics	10.1117/12.3002177
+500327	Ultra-Sensitive Cascaded Integrated Photonic Ultrasound Transducers (IPUTs)	10.1109/uffc-js60046.2024.10793785
+500332	Advanced Memory Wafer-to-Wafer Bonding with Support of Recyclable Carrier Systems	10.1109/ectc51687.2025.00097
+500496	(Invited) Die to Wafer Direct Bonding: Overview of Processes for Optoelectronic and 3D at CEA	10.1149/ma2023-02331607mtgabs
+500529	Photonic electric-field sensing with an LNOI ring resonator	10.1117/12.3099462
+500595	Parametric analysis of photonic filters for enhanced sensing in computational spectral sensor	10.1117/12.3080138
+500728	Chip-Scale Photonic AC-DC Equivalence Converter	10.1364/cleo_at.2025.aa112_8
+500799	Photonics, optoelectronics, terahertz (Scientific session of the Physical Sciences Division of the Russian Academy of Sc	10.3367/ufne.2025.04.039912
+500818	On-Chip Temperature Sensor Based On Waveguide Birefringence Effect	10.1109/cleo-pr60912.2024.10676762
+500872	Quantum-Enhanced Rotation Sensing and Interferometer Stabilization Using Wavefront Photonic Gears	10.1364/fio.2024.fm5c.7
+500924	Hybrid Germanium-on-Zinc Selenide Waveguides for Longwave Infrared Integrated Photonics	10.1364/cleo_at.2024.am1j.6
+500957	Mid-IR Photonic Integrated Circuits for On-Chip Liquid Sensing and Beyond	10.1364/lacsea.2024.lw1e.1
+501047	High fiber-to-fiber gain low noise figure erbium doped waveguide amplifiers in the manufacturable Al2O3 platform	10.1364/bgpp.2024.jth4a.1
+501048	Photonic Integrated Circuits at MWIR and Green Wavelengths for Biomedical Applications	10.1364/cleo_at.2024.ath4b.4
+501193	“We have to road-map the future”	10.1002/phvs.202370507
+501232	On-Chip Physical Layer Optical Module Identification Using a Photonic Fingerprint Device	10.1109/ecoc66593.2025.11263134
+501287	Silicon photonics mid-infrared devices and sensors	10.1117/12.2692320
+501733	Cost-Effective AI-Driven Integrated Photonics for Spectroscopic Analysis in Biofuels	10.1109/sbfotoniopc66433.2025.11274264
+501745	Energy-Saving Design Strategies in Electrical Engineering Automation Systems: Towards an Environmentally Friendly Societ	10.54097/b90phr69
+502085	Advanced Mid-IR Photonic Integrated Circuits Based on Monolithic Integrated Quantum Cascade Lasers and Detectors and Pla	10.1109/cleo/europe-eqec65582.2025.11110763
+502101	High-Sensitivity Compact Fiber-Optic Coherent Micro-Vibration Sensing System Based on Silicon Photonics Integrated Optic	10.1109/jlt.2025.3580541
+502112	Electro-optical modulation characteristics of silicon photonic moiré quasicrystal interferometers	10.1117/12.3028225
+502204	Design and integration of hybrid IIIV/Si mid-infrared laser sources and photonic circuits for chemical sensing applicati	10.1117/12.3040694
+502537	Photonics at the heart of additive manufacturing of large metal parts	10.1117/12.3021555
+502548	Liquid sensing on the chip-scale: towards complex mid-IR photonic integrated circuits (PICs)	10.1117/12.3011747
+502657	Optical noise suppression in epitaxial quantum dot lasers on silicon under mutual injection locking.	10.1364/oe.550587
+502696	Design of a Photonic Strain Sensor Based on a Suspended Bragg Grating Reflector	10.1109/icop62013.2024.10803632
+502844	Optical Fiber-Waveguide Hybrid Architecture for Mid-Infrared Ring Lasers
+502855	Integrated ytterbium gain for visible-near-infrared photonics
+502865	Low-loss chalcogenide photonic devices with a secondary coating method.	10.1364/oe.519101
+503025	High reflection tolerance quantum dots LC-DFB laser for hybrid-silicon photonic integrated circuit	10.1117/12.3049425
+503049	Chip-scale precision optical displacement readout of fused silica dual-shell resonators.	10.1364/oe.584123
+503202	Quantum Cascade Laser Integration with Mid-Infrared Photonic Integrated Circuits for Diverse Sensing Applications	10.1109/eptc62800.2024.10909783
+503562	Silicon-Based Racetrack Resonators: Harnessing EIT for Enhanced Near Infrared Sensing	10.1109/piers-spring66516.2025.11276643
+503827	Design and Fabrication of Faulty Product Detection and Separation System	10.55041/ijsrem43454
+503902	NONLINEAR OPTICS: PROGRESS IN HIGH-INTENSITY LASER-MATTER INTERACTIONS	10.62823/ijgrit/3.1(ii).7385
+503917	Laser-Assisted Bonding with Through-Silicon Alignment for Heterogeneous Integration onto Silicon Photonic Platform	10.1109/eptc67330.2025.11392637
+504050	Editorial Review: Group IV Photonics-Advances and Applications	10.3390/photonics13010074
+504071	Silicon photonics sensor leveraging both absorption and refractive index change	10.1117/12.3079802
+504328	Susumu Noda wins Rank Prize for Optoelectronics	10.1088/2058-7058/39/01/06
+504372	New Optical Adhesive Design for CPO Packaging Solution	10.1109/icsj66986.2025.11302550
+504595	Development and Optimisation of a Photonic Waveguide Device for Methane Detection	10.1109/cleo-pr60912.2024.10676448
+504636	InP Temperature Sensor with Si-CMOS Interface for Photonic Integrated Circuits	10.1109/ecoc66593.2025.11263152
+505009	Heterogeneously integrated quantum dot lasers for 300mm silicon photonics	10.1117/12.3045999
+505184	Integrated Photonics and Optoelectronics	10.3390/books978-3-7258-3140-1
+505293	Thermal Effects in SNAP Resonators	10.1109/jphot.2026.3690607
+505313	Germanium-Based Mid-Infrared Integrated Photonics	10.1002/lpor.202501738
+505353	Highly Efficient DFB Laser-Assisted Grating As2S3 Chalcogenide for Integrated Photonics	10.1109/jlt.2024.3381647
+505431	Characterization of Ring Resonators for Ultrasound Sensing in a 45 nm Monolithic SPCLO Process	10.1109/biocas61083.2024.10798151
+505435	Automatic Production Planning and Scheduling of Size	10.55041/ijsrem40740
+505482	From Light to Innovation: Exploring the Cutting-Edge Developments in Photonic Devices and Applications	10.25259/stn_14_2025
+505575	GeAsSeTe/GeAsSe Pedestal Waveguides for Long-Wave Infrared Tunable on-Chip Spectroscopy	10.3390/photonics11030201
+505626	On-chip ultra-low-loss chalcogenide glass optical waveguides and resonators for mid-infrared photonics	10.1117/12.3080153
+505714	Prism coupling and visualization of surface nanoscale axial photonic structures	10.1038/s44172-026-00672-x
+505733	Potentials with partly constant FSR: semiclassical theory and applications to SNAP microresonators
+505859	Flexible 3D-printed optical waveguides for photonic networks and multisensing applications	10.1117/12.3080434
+505889	Suspended Germanium-on-Silicon Photonic Integrated Circuits Operating in the Long-Wave Infrared and Their Use for Ethano	10.1021/acsphotonics.6c00154
+506020	Unlocking the mid-infrared: toward scalable photonic integration for sensing and communication	10.1117/12.3100268
+506551	Broad-Spectrum Temperature Measurement Method Based on TE/TM Mode Spacing Matching in Micro-Ring Resonator	10.1109/pgc68487.2025.11319531
+506614	Regulation and Liquid Sensing of Electromagnetically Induced Transparency-like Phenomena Implemented in a SNAP Microreso	10.3390/s24217069
+506617	Broadband on-chip SiN lasers
+506633	Light People: Prof. Kei May Lau, newly elected US NAE member in Hong Kong, talks about future of photonics and women in 	10.1038/s41377-024-01401-9
+506736	A modular sensing platform on silicon for the mid-infrared	10.1109/ipc60965.2024.10799786
+506817	High-Performance Amplifier Design of Er-Yb-Based Heterogeneous Paperclip Slot Waveguide	10.1109/jphot.2026.3652683
+507028	Sensibilidad en estructuras de guías de onda Strip y Rib con material SU-8 en Interferómetro Mach Zehnder	10.15665/rp.v24i1.3848
+507065	Phase-Sensitive Crystal-Edge Effects in Linear Optical Parametric Oscillators: Why Nominally Identical Squeezers Behave 
+507066	Challenges of photolithography processing on glass wafers within a 300mm CMOS wafer fab	10.1117/12.3052034
+507228	Photonic integrated circuit-based force monitoring system for robotic wrists	10.1117/12.3102403
+507405	High-speed single-photoelectron detection for Cherenkov astronomy
+507425	European Partnership in Metrology Project: Photonic and Quantum Sensors for Practical Integrated Primary Thermometry (Ph	10.3390/metrology5030044
+507580	Transformative frontiers of photonics for next-generation optical communication networks	10.1007/s44291-026-00221-y
+507975	Optical noise characteristics of quantum dot lasers through external carrier noise reduction	10.1117/12.3036031
+508124	Integrating photonic sensing data into national geological data infrastructure: challenges and opportunities for enhance	10.1117/12.3096190
+508316	A Novel Opto-Mechanical Accelerometer in Low-Loss Silicon Nitride Photonics Platform With High Dynamic Range Achieved vi	10.1109/jsen.2025.3581087
+508420	Photonic Reflow Fundamentals and Best Use Cases	10.37665/wensyms76186
+508516	Viaffirm TM Thin Glass Handling Technology	10.4071/001c.116344
+508556	Innovations and Dynamics in Photonics and Electronics	10.1007/978-981-96-3065-3
+508817	Photonics Research Interview with Professor Connie Chang-Hasnain	10.1364/prj.541511
+508851	Mid-Infrared Fluoride Fiber Micro-Lenses for Inline Beam Shaping	10.1109/cleo/europe-eqec65582.2025.11110862
+508898	Photonic and Optoelectronic Devices and Systems, 4th Edition	10.3390/mi17060671
+509238	Neuromorphic Physical Unclonable Function and SelfCoherent Receiver based on a Reconfigurable Photonic Circuit	10.1364/ofc.2025.th1f.4
+509563	AlN-on-sapphire microdisk resonators for precise on-chip temperature sensing	10.1063/5.0313161
+509675	Four-wave mixing in a Fabry-Perot laser diode induced by reflection from a SNAP microresonator	10.1117/12.3075055
+509687	Dispersion Engineered High-Quality Ge-Sb-S Reflowed Wedge Resonator	10.1109/jlt.2025.3579685
+509762	High index-contrast GeSbSe chalcogenide waveguide for integrated nonlinear photonics	10.1364/ome.561458
+509834	Interfacing a laser-written programmable photonic integrated circuit with a silicon SPAD array	10.1117/12.3043740
+509892	Quantum effects in optical fiber sensors	10.1117/12.3063871
+510001	Optimization of Wafer Process to Reduce Dark Current in Large Area AC-LGAD	10.1109/nss/mic/rtsd57106.2025.11286398
+510057	Quantum Cascade Laser Integration on Photonic Integrated Circuits for Compact Mid-Infrared Sensing	10.1109/cleo/europe-eqec65582.2025.11109380
+510083	Opto-electronic simulation of silicon waveguide integrated single photon avalanche diodes.	10.1364/oe.575965
+510499	Improving performance of single-photon avalanche diodes for quantum photonics application	10.1117/12.3054158
+510506	Mathematical Techniques for Analyzing Nonlinear Optical Phenomena	10.71465/fapm7
+510854	Towards reconfigurable photonics in Ge-based platforms for nonlinear mid-infrared broadband sources	10.1117/12.3050570
+511008	Ultralow-threshold 1.3 μm InAs/GaAs quantum dot distributed feedback lasers with uniform buried grating	10.1088/1402-4896/ae325f
+511097	Design and Analysis of High-precision Frame-type Optomechanical Gyroscope	10.1109/piers62282.2024.10618115
+511346	Design of Multi-Threshold Photon Detection System in Marine Lidar	10.1109/iccsn66511.2025.11172470
+511587	Enhancing Co-packaging Optics Enabled Silicon Photonics Security Assurance Hardware Fingerprinting	10.4071/001c.147091
+511922	Warpage Resistance of Glass Substrate Containing Through-Glass-Vias: A Numerical Analysis	10.1109/impact67645.2025.11281750
+512094	A Small Flying IoT Node for Real-Time Spectral Monitoring in Smart Agriculture	10.1109/sas65169.2025.11105142
+512369	IMPLEMENTATION ON AIR-WRITING RECOGNITION SYSTEM	10.55041/ijsrem32281
+512470	Sub-200 °C Gold-Gold Bonding for Reliable 3D Heterogeneous Integration	10.1109/eptc67330.2025.11392136
+512492	Heinrich Hertz - A Pioneer in Electrodynamics and his Work in Bonn	10.1109/histelcon64051.2025.11286136
+512506	Low Temperature Solder Reliability Study for Photonics Packages	10.1109/ectc51687.2025.00239
+512536	Environmental Sensing using Hyperspectral Imaging	10.55041/ijsrem41839
+512591	Slow-light enhanced integrated plasmo-photonic index sensors: possibilities and performance limits	10.1088/2515-7647/ae54ec
+514351	Recent Advances in Integrated Photonics: Introduction	10.1364/josab.582187
+514750	Tiny integrated lasers and their application to industrial laser technologies: feature issue introduction.	10.1364/oe.571207
+515059	New chalcogenide-based platform with very high light-sound interaction for the next generation of photonic integrated ci	10.1117/12.3057945
+515431	A novel high-sensitivity MOEMS gyroscope based on a double layer two-dimensional photonic crystal array	10.1080/15599612.2025.2585614
+515573	Adhesive Properties for Successful Photonic Packaging	10.4071/001c.154003
+518920	Cavity optomechanics in an infinite cylinder	10.1364/cleo_at.2025.jps200_115
+519714	Broadband on-chip SiN lasers
+523452	Electrical sensing using a fiber-tip metasurface	10.1117/12.2648886
+543140	Photonic solid state photography
+543925	T. Tamir, ed., Guided-Wave Optoelectronics, Springer-Verlag, Berlin and Tokyo, 2988, xiv+402p., 23.5×16 cm, 13,200円 (Spr
+544222	Picosecond Image Converter Photonics & Its Applications In Semiconductor Structures Research	10.1117/12.940880
+545187	CCST (Center for Compound Semiconductor Technology) Research Briefs	10.2172/7258081
+545498	PART 4 - PHOTONIC DEVICES	10.1142/9789814503464_others04
+545499	The Potential of Photonic
+545512	Photonics technology at LDG
+545527	Photonic semiconductor device
+545546	从Photonics Asia-2002看自适应光学的发展趋势
+545609	METAL FABRICATORS PACK A PHOTONIC PUNCH
+545642	Defect Review in the Photonics Revolution
+545644	Manufacturing method of photonics devices
+545686	Symposium on Photonic Crystals and Fibers I
+545749	PHOTONIC EYES SEPARATE THE WHEAT FROM THE CHAFF
+545851	Department of Semiconductor Processing for Photonics
+545931	Fabrication & development of photonic devices & systems.
+545941	Special Issue on Prospects of Photonic Functional Devices	10.2184/lsj.26.588
+546029	“Photonics”- A Promising Future Technology toward 21st Century	10.2184/lsj.25.supplement_p1
+546048	Photonic semiconductor device and process for their preparation
+546146	Message from the: Electronics and Photonics Packaging Division Chair
+546208	Photonics at Sandia National Laboratories: From research to applications
+546221	NEWEST MICROPACKAGING CONCEPTS INCLUDING MEMS & PHOTONICS - ETRONIX 2001
+546294	A3 dimensionnal isotrope photonic sensor for the electric and magnetic field
+546339	Materials and devices for photonic circuits : 21-22 July 1999, Denver, Colorado
+546467	BURIED laser device structure for photonic integrated circuit and method of manufacture
+546584	Design, fabrication, and characterization of photonic devices : 27-30 November 2001, Singapore
+546686	Device and method of digitizing and method for photosensitive detectors reading a photonic detector array
+546773	Characterisation of p-in-n ATLAS silicon microstrip detectors fabricated by Hamamatsu Photonics and irradiated with
+546923	Monolithic diode-laser arrays: N.W. Carlson Springer series in electronics and photonics 33 Springer-Verlag, 1994, ISBN 	10.1016/0030-3992(96)88944-4
+546934	Instrumentation Facility for the Evaluation, Testing, and Packaging of Polymer Materials and Devices for Integrated Opti
+546950	Proceedings of the Symposium on Logic and Functional Devices for Photonics and the seventeenth State-of-the-Art Program 
+546962	Packaging of electronic and photonic devices : presented at the 2000 ASME International Mechanical Engineering Congress 
+546966	Semiconductor photonic materials	10.1109/lpt.2007.909124
+546971	Organization of the Optical Society of America Photonic Science Topical Meeting Series 1991. Nonlinear Guided-Wave Pheno
+547000	Packaging, reliability and manufacturing issues associated with electronic and photonic products : presented at the 2001
+547121	Photonic Achievements in the Development of Modern Cities	10.1007/978-94-017-2962-8_22
+547139	Electronics, optoelectronics, and photonics are the foundation of the information revolution	10.1149/2.f03002if
+547241	Multi-scale electrodynamics (MELD): a CAD tool for photonics analysis and design	10.2172/585002
+547277	Organization of the 1991 Society of America Photonic Science Topical Meeting Held in Monterey, California on September 2	10.21236/ada260224
+547317	Operating distance extender for photonic vibrometer	10.1117/12.409170
+548255	Recent photonic detectors	10.1117/12.208492
+548290	The role of lasers and photonics in defense conversion at Mound laboratory	10.2351/1.5058838
+548294	BMI Resins as Low-Stress Alternatives to Epoxies for Optoelectronic Package Assembly	10.37665/lezpuwq20268
+548341	Photonic measurement at the dawn of the twenty-first century	10.1117/12.221410
+548425	Adhesive curing options for photonic packaging	10.1117/12.481334
+548433	High-speed photonic diagnostics of laser-target energy conversion processes	10.1117/12.424306
+548452	New editorial board members	10.1007/bf00971957
+548470	External Review for Sandia National Laboratory Microelectronics and Photonics Program 1998 Review	10.2172/12652
+548491	Focus on Photonics	10.1063/1.2405661
+548572	Guest Editorial Photonics Manufacturing	10.1109/jlt.2005.844385
+548612	Method of manufacturing a photonics package
+548620	VDI-Berichte 1844, Photonics in Measurement
+548625	The Development and Application of Photonics
+548651	Will China and Japan lead photonics lead-free?
+548692	Photonics manufacturing enters the automation era	10.1016/s0961-1290(02)85223-1
+548842	All-Fiber-Optic photonic Crystal Light Emitter (Invited)
+548927	Applications of Photonic Crystals and Photonic Crystal Fibers
+549052	Refresher course on photonics and materials February 13 - 25, 2005	10.1007/bf02834981
+549195	Working at the speed of light - making and breaking things with photonics
+549782	Device and process technologies for microelectronics, MEMS, and photonics IV : 12-14 December 2005, Brisbane, Australia
+549791	Proceedings of Photon Processing in Microelectronics and Photonics II Held in San Jose, California on January 27-30, 200
+549793	External Review for Sandia National Laboratories Microelectronics and Photonics Program 2000 Review	10.2172/783097
+549932	Electronic and photonic packaging, electrical systems and photonic design, and nanotechnology : presented at the 2003 AS
+549949	Micro-Optics for Photonic Networks	10.1117/1.1616575
+549953	Electronic and photonic packaging, integration and packaging of micro/nano/electronic systems - 2005 : presented at the 
+549973	Applications of photonics, electronics and micro mechanics for consumer electronics	10.1049/ic:20050190
+550064	7th International Conference on Photonics in Europe Optical Metrology Optical Measurement Systems for Industrial Inspect
+550371	Use Tomorrows Photonics Devices Today	10.1364/opn.14.10.000034
+550582	From Fluidics to Photonics: 200 Years of Parametric Conversion	10.1364/nlo.2004.ma3
+550854	Microcrack formation of iron-based alloys in laser spot welding for photonic packages	10.1109/cleopr.2003.1277281
+550991	Photonic Devices: General background	10.1017/cbo9780511614255.002
+551011	Direct wafer bonding for photonic MEMS and packaging applications	10.1109/eptc.2004.1396602
+551204	Effective Techniques for High Accuracy Eutectic Die Bonding	10.37665/ppahhuy61765
+551235	Agile Curing for Photonics Assembly	10.37665/levjcca25319
+551299	ON THE ARTIFICIAL SEMICONDUCTOR MATERIALS	10.4314/gjer.v1i2.18896
+551314	Evaluation of MEMS (Micro-Electro-Mechanical Systems) Using Acoustic Micro Imaging	10.37665/ppgxqqk39070
+551382	Wavelength scale photonics in COST 268; a recap of work during 1998-2002	10.1109/icton.2002.1007875
+551397	Optoelectronic Packaging Concepts using Active Polymer Systems	10.37665/lepdrhv84831
+551423	Photonics Applications VII
+551470	Optoelectronic and photonic devices	10.1109/sced.2005.1504385
+551516	Photonics in Processing (BRIEFING CHARTS)
+551627	Canada Research Chair (Tier I) - Chiral Photonics
+551716	Research at the Laboratory for Photonics and Interfaces
+551840	Laser microwelding for reliable packaging of photonic devices
+552015	Using GEANT4 to model the photonic component of cosmic ray air showers.
+552065	Inscription of in-fibre photonic devices by an infrared femtosecond laser
+552140	Innovation in Optoelectronics/Photonics Industry - Past, Present and Future	10.1109/aoe.2006.307306
+552419	Device and Process Technologies for Microelectronics, MEMS, and Photonics IV: Introduction
+552425	Design and fabrication of integrated polymeric photonics devices for optical communication
+552595	Reliability StudyofOptical Adhesive ForPhotonic Devices UnderTheHigh Temperature AndHighHumidEnvironment
+552826	THE FOURTEENTH MICROOPTICS CONFERENCE TECHNICAL DIGEST Organized by Vrije Universiteit Brussel Department of Applied Phy
+552828	Photonic Devices, Jia-Ming Liu. Cambridge University Press, Cambridge (2005), (1077pp., Price UK £60 US, dollar;100.00),	10.1016/j.optlaseng.2006.01.005
+552835	Special Issue: “Selected Papers Presented at the 2006 Spring Meeting of the Quantum Optics and Photonics Section of the 	10.1007/s00340-006-2559-5
+552837	Special Issue: “Selected Papers Presented at the 2007 Spring Meeting of the Quantum Optics and Photonics Section of the 	10.1007/s00340-007-2883-4
+552883	Microfiber photonics	10.1109/ofc.2007.4348624
+552884	Electronic and photonics packaging : multi-scale electrical and mechanical systems : presented at 2006 ASME Internationa
+552891	Advanced Photonics for SPARC or other FAIR projects	10.1088/1742-6596/58/1/103
+552900	BOOK REVIEWNonlinear Photonics: Nonlinearities in Optics, Optoelectronics and Fiber Communications, Y. Guo, C.K. Kao, H.	10.1016/j.ijleo.2005.07.011
+553090	Femtosecond laser fabrication of photonic devices	10.1109/ofc.2005.193082
+553147	Chalcogenide glass photonic chips for all-optical signal processing	10.1109/aoe.2007.4410874
+553616	Microrelations for Diagnostic Devices	10.5755/j02.eie.11228
+554156	Silicon Photonics: Recent Development on Silicon Based Laser Amplifier and Wavelength Converter	10.1109/metamat.2006.335049
+554283	Photonic Devices: Preface	10.1017/cbo9780511614255.001
+554308	Packaging of photonic components VII: the process for coupling optical fibers to planar waveguides with thermal curing a	10.1117/12.566801
+554362	Dow Corning photonics: the silicon advantage in automotive photonics	10.1117/12.606332
+554429	Adaptive Photonic Sensor
+554452	Photonic devices: Lecture 5(2)
+554454	Photonic devices: Lecture 5(1)
+554470	Materials in Optics and Photonics	10.2497/jjspm.55.200
+554498	Photonic crystal-based rotation sensor
+554505	COMMISSION D: Electronics and Photonics	10.1109/nrsc.2012.6208565
+554558	PHOTONIC MEASUREMENT AND CONTROL TECHNOLOGIES
+554611	Essentials of Photonics, 2nd edition, by A. Rogers	10.1080/00107510903007979
+554655	Photonics in the BREAD Roadmap (invited presentation)
+554696	Photonics devices : design, fabrication, and experiment
+554811	Silicon photonics for sensing applications (invited abstract)
+555055	Method of forming waveguide facet and photonics device embodying the same
+555092	Investigation of photonics devices pigtailing using laser welding technique	10.1142/9789812779724_0012
+555666	A design method for polarization controllers based on photonic crystal fibers infiltrated with liquid crystals
+555785	Appendix 1 for Fuchs and Kirchain's Journal of Lightwave Technology paper, "Process Based Cost Modeling of Photonics Man
+556324	Silicon nanophotonic devices for sensing and switching applications	10.1109/leos.2008.4688627
+556499	Ultrafast All-Optical Signal Processing using Chalcogenide Glass based Photonic Chips	10.1109/icton.2007.4296075
+556555	EDITORIAL: Selected papers from Optical MEMS and Nanophotonics 2007	10.1088/1464-4258/10/4/040201
+556682	Full Spectrum Diffused and Beamed Solar Energy Application Using Optical Fibre
+556750	AuSn solder in photonics assembly	10.1109/leos.2009.5343468
+556780	Quantum Cascade Photonic Crystal Microlasers for "Intra-Cavity" Mid-IR Spectroscopy of Biomolecules on a Chip	10.1364/ipra.2006.jwa4
+556824	Photonic Device Programs at the National Science Foundation	10.1364/oft.2008.owd1
+557019	The MONA roadmap for photonics and nanotechnologies	10.1109/mnano.2008.930270
+557281	Photonics and laser optical diagnostics for investigations of high-speed transient processes	10.1117/12.725052
+557339	Photonic devices: Lecture 6(1)
+557359	Photonics 기반 ㎔ Vacuum Electron Devices
+557751	Interferometric Photonic Sensors in Silicon-On-Insulator Waveguides
+558293	Tenth anniversary of Chair of Electronic and Photonic Metrology Wrocław University of Technology
+558769	Sensitive silicon and silica based photonics	10.1109/leos.2009.5343469
+558924	Introduction to the Feature Section on Nonlinear Dynamics in Photonic Systems	10.1109/jqe.2009.2031467
+558950	Optofluidic assembly of InGaAsP microdisk lasers on Si photonic circuits with submicron alignment accuracy	10.1364/ofc.2009.omr7
+562444	Medical device applications of silicon photonics
+562571	Silicon Photonics: From Fundamental Research to Manufacturing	10.1117/12.2502797
+562635	Ge-Rich Graded-Index SiGe Alloys: Exploring a Versatile Platform for mid-IR Photonics	10.1109/icton.2018.8473924
+562637	Sensitivity Comparison of Integrated Mid-Infrared Silicon-Based Photonic Detectors	10.3390/proceedings2130796
+562695	Ge-rich graded-index Si1-xGex devices for MID-IR integrated photonics	10.1117/12.2290282
+566567	Guest editorial: Special topic on mid-IR photonics	10.1063/5.0273953
+566864	Electric-field photonic sensors in silicon-on-insulator technology
+567196	Photonic applications of dielectric materials in sensing and telecommunications
+567432	Ge on Si Photonics for Mid-Infrared Sensing Applications (Orale)
+567522	Telecom photonic devices written in glass with a diode pumped femtosecond laser oscillator
+567561	All-Dielectric Nanophotonics Research Involving Undergraduates at Illinois State University
+567676	In honor of Federico Capasso, a visionary in nanophotonics, on the occasion of his 75th birthday	10.1515/nanoph-2025-0449
+567925	Adhesive Bonding of III-V Dies to Processed SOI UsingBCB for Photonic Applications	10.1149/ma2006-02/30/1385
+568715	Nanophotonics of optical fibres	10.1109/mephoco.2014.6866482
+568821	Ultrafast-Laser-Inscribed Type-I Waveguides and Beamsplitters inside IG2 for Mid-IR Astrophotonics	10.1364/cleo_at.2022.am4i.3
+568971	Integration of Acetylene into chip scale photonic circuits for telecom frequency referencing	10.1364/cleo_si.2018.sm3l.5
+569178	Components for Integrated Ge on Si for Mid-Infrared Photonic Sensors	10.1109/phosst.2018.8456761
+569276	Mid-infrared integrated photonics in a SiGe platform
+569682	Mid-IR waveguides and beamsplitters inside IG2 by ultrafast laser inscription for astrophotonics	10.1117/12.2650696
+570313	Recent advances in optics (RAO): Contribution of D Narayana Rao in\n optics and photonics research in India	10.48550/arxiv.2112.01214
+570767	Hybrid Si/III-V Quantum Cascade Lasers Integrated on a Phased-Matched Mid-Infrared Silicon Photonic Platform	10.1364/opticaopen.29246870.v1
+573839	Major Research Achievements	10.1007/978-981-99-1361-9_3
+574546	Background	10.1007/978-3-319-12535-0_1
+582487	related variety and the dynamics of Photonic clusters in Europe
+582507	Ultra-short Laser Interactions for Advanced Photonic Technologies.
+583512	Optical Parametric Oscillation in Vertical Multiple Microcavities
+584391	Cascade lasers epitaxially grown on Silicon substrates
+584527	Inter-correlations between emitted lights and corresponding currents associated to different energy level spark discharg	10.1049/iet-smt.2016.0086
+584903	Absolute calibration of photodiodes with a monochromatic beam measured with an electrical-substitution radiometer
+584943	A compact Ge-rich graded-index SiGe platform with broadband low-loss propagation in the mid infrared	10.1364/mics.2018.mm3c.3
+584971	SiGe photonics circuits exploiting nonlinear optics and electro-optic effects in the mid-infrared	10.70675/d0325562z8884z4ea3z892aze7d5fa6276cc
+584986	Opportunities and Obstacles of Monolithic III-V Integration on Silicon
+585125	TECHNOLOGIES POUR SOURCES LASER A SEMICONDUCTEURS III-V
+585455	Photonic Micro-Cell (PMC) Technology Building Block for quantum Photonics Sleeve Future PMC fiber Connecting fiber Gas m
+586407	Design, Characterization and Analysis of a 0.35 μm CMOS SPAD	10.3390/s141222773
+586619	Optimization of chalcogenides dry etching for near-and mid-IR photonic integrated waveguides development
+586742	Reliabilty in mechatronic systems from TEM , SEM and SE material analysis	10.1557/proc-1195-b07-04
+586985	Structure des bandes, états propres et dynamique non linéaire dans un réseau photonique fibré	10.70675/a6b0874ez1ed9z4bebzae93zd2c83e73478e
+587134	New photonic architectures for mid-infrared gas sensors integrated on silicon	10.70675/908b78d8z4ce3z406fz8d8az6321da2f65e8
+587272	Design and production of amplifier devices based on Erbium doped aluminum oxide waveguide	10.70675/dd694ec4zea84z471dz8d13z2fd18d77ee40
+587699	Fabrication of microlenses and optical waveguides by self-guiding photopolymerization	10.1117/12.858892
+587791	Enabling low-cost QCL by large scale fabrication on CMOS pilot line	10.1117/12.2543693
+588424	Sources lasers déclenchées nanosecondes : Applications à la spectroscopie Raman cohérente sous champ électrique	10.70675/da47cce8ze04ez465azb559zb523940f43b2
+588868	Interband cascade lasers on mismatched substrates emitting above 4 µm
+589039	Exploring nonlinear dynamics and amplitude squeezing of quantum dot lasers	10.70675/5650c2b5z0b02z430fza0e9ze1bd36b1a6d9
+589315	Volume Fabrication of Quantum Cascade Lasers on 200 mm-CMOS pilot line	10.1038/s41598-020-63106-4
+589422	Récents développements et applications des fibres à cristal photonique
+589435	Propriétés linéaires des fibres optiques à cristal photonique à cœur solide
+589497	Observation de la diffusion Brillouin de surface dans une fibre optique à cristal photonique
+589515	Modélisation simplifiée des fibres à cristal photonique par la méthode de l’indice moyenné en azimut
+598265	image sensor illuminates the rear side has uniform substrate temperature
+614540	Deep Mid-Infrared Coherent Lasers: From Engineered Materials to Integrated Systems	10.1002/lpor.202502655

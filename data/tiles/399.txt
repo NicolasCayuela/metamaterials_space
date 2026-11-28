@@ -1,0 +1,1170 @@
+3903	Micro-damage diagnostics using Nonlinear Elastic Wave Spectroscopy (NEWS)	10.1016/s0963-8695(00)00064-5
+4003	Group velocity and characteristic wave curves of Lamb waves in composites: Modeling and experiments	10.1016/j.compscitech.2006.09.023
+4178	An introduction to acoustic emission	10.1088/0022-3735/20/8/001
+5870	A boundary element solution for a mode conversion study on the edge reflection of Lamb waves	10.1121/1.415396
+6321	Lamb wave basis for impact-echo method analysis	10.1061/(asce)0733-9399(2005)131:4(438)
+10049	Comparison of different higher order finite element schemes for the simulation of Lamb waves	10.1016/j.cma.2012.06.011
+10501	Excitation of guided elastic wave modes in hollow cylinders by applied surface tractions	10.1063/1.351558
+10739	Lamb wave scattering from a circular partly through-thickness hole in a plate	10.1016/s0165-2125(02)00051-3
+10927	Scattering of Lamb waves from a rivet hole with edge cracks	10.1016/s0167-6636(98)00060-x
+11135	Inhomogeneous wave generation and propagation in lossy anisotropic solids. Application to the characterization of viscoe	10.1121/1.395170
+12132	Finite element model for waves guided along solid systems of arbitrary section coupled to infinite solid media	10.1121/1.2821973
+12565	Utilization of guided elastic waves for the characterization of circumferential cracks in hollow cylinders	10.1121/1.410565
+13743	Defect detection of concrete structures using both infrared thermography and elastic waves	10.1016/j.autcon.2008.05.004
+14513	Leaky Lamb waves in an anisotropic plate. I: An exact solution and experiments	10.1121/1.397772
+14961	Some aspects of numerical simulation for Lamb wave propagation in composite laminates	10.1016/j.compstruct.2006.04.034
+16918	Elastic waves in anisotropic laminates	10.1115/1.1553437
+18493	Guided waves dispersion analysis for prestressed viscoelastic waveguides by means of the SAFE method	10.1016/j.ijsolstr.2012.04.041
+18569	Numerical simulation of Lamb wave scattering in semi-infinite plates	10.1002/nme.331
+19925	LAMB WAVE SCATTERING FROM A THROUGH HOLE	10.1006/jsvi.1999.2164
+20553	Propagating and evanescent elastic waves in cylindrical waveguides of arbitrary cross section	10.1121/1.1687424
+20940	Effective non-reflective boundary for Lamb waves: Theory, finite element implementation, and applications	10.1016/j.wavemoti.2015.05.009
+21197	Scattering of lamb waves by a normal rectangular strip weldment	10.1016/0041-624x(91)90041-6
+21643	Lamb wave propagation in elastic waveguides with variable thickness	10.1098/rspa.2005.1612
+22663	Reconstruction of Rayleigh-Lamb dispersion spectrum based on noise obtained from an air-jet forcing.	10.1121/1.2799913
+23445	A combined genetic algorithm and nonlinear least squares method for material characterization using elastic waves	10.1016/s0045-7825(01)00359-0
+23452	The elastodynamic finite integration technique for waves in cylindrical geometries	10.1121/1.423844
+25629	Prediction of the mechanical properties of wood using guided wave propagation and machine learning	10.1016/j.conbuildmat.2020.120848
+26993	Material characterization of functionally graded material by means of elastic waves and a progressive-learning neural ne	10.1016/s0266-3538(01)00033-1
+27809	Elastic wave propagation in sinusoidally corrugated waveguides.	10.1121/1.2172170
+28516	Quantitative evaluation of orientation-specific damage using elastic waves and probability-based diagnostic imaging	10.1016/j.ymssp.2011.02.001
+30799	Diffuse elastic waves at a free surface	10.1121/1.392576
+31150	Generation mechanism of nonlinear ultrasonic Lamb waves in thin plates with randomly distributed micro-cracks	10.1016/j.ultras.2017.04.004
+31693	Calculation of leaky Lamb waves with a semi-analytical finite element method	10.1016/j.ultras.2014.04.021
+31888	Ultrasonic contact pulse transmission for elastic wave velocity and stiffness determination: Influence of specimen geome	10.1016/j.engstruct.2012.10.027
+32332	Observations and modeling of the backscattering of short tone bursts from a spherical shell: Lamb wave echoes, glory, an	10.1121/1.397485
+32852	The acoustic scattering by a submerged, spherical shell. I: The bifurcation of the dispersion curve for the spherical an	10.1121/1.397718
+33128	Elastic wave thermal fluctuations, ultrasonic waveforms by correlation of thermal phonons.	10.1121/1.1564017
+33670	Defect imaging with elastic waves in inhomogeneous-anisotropic materials with composite geometries.	10.1016/j.ultras.2006.04.005
+33944	Dispersion of Lamb waves in a honeycomb composite sandwich panel.	10.1016/j.ultras.2014.09.007
+34305	Elastic Wave Propagation in Circumferential Direction in Anisotropic Cylindrical Curved Plates	10.1115/1.1464872
+34564	Lamb waves as thickness vibrations superimposed on a membrane carrier wave	10.1121/1.422746
+36388	Group sparse regularization for impact force identification in time domain	10.1016/j.jsv.2019.01.004
+37066	Derivation and experimental validation of Lamb wave equations for an n-layered anisotropic composite laminate	10.1016/j.compstruct.2014.01.034
+37477	Defect imaging with elastic waves in inhomogeneous-anisotropic materials with composite geometries	10.1016/j.ultras.2006.04.005
+37752	Elastic constants measurement of anisotropic Olivier wood plates using air-coupled transducers generated Lamb wave and u	10.1016/j.ultras.2009.10.014
+38129	The role of the coupling term in transient elastography	10.1121/1.1635412
+38430	On the measurement of anisotropic elastic constants of fiber-reinforced composite plate using ultrasonic bulk wave and l	10.1016/s0041-624x(99)00025-6
+38651	Modeling guided elastic waves in generally anisotropic media using a spectral collocation method.	10.1121/1.4913777
+38796	Time reversal and non-linear elastic wave spectroscopy (TR NEWS) techniques	10.1016/j.ijnonlinmec.2007.12.017
+38822	Enhanced Backscattering and Modal Echo of Reverberant Elastic Waves	10.1103/physrevlett.84.4942
+39141	The group velocity variation of Lamb wave in fiber reinforced composite plate.	10.1016/j.ultras.2007.07.005
+39149	Ultrasonic field modeling in plates immersed in fluid	10.1016/j.ijsolstr.2007.02.011
+39372	The influence of propagation path on elastic waves as measured by acoustic emission parameters	10.1177/1475921711419992
+39618	Retrieving the Green’s function of the diffusion equation from the response to a random forcing	10.1103/physreve.74.046620
+40045	Monitoring early-age acoustic emission of cement paste and fly ash paste	10.1016/j.cemconres.2019.105964
+41087	Lamb wave propagation in inhomogeneous elastic waveguides	10.1098/rspa.2001.0950
+41859	Ultrasonic Nondestructive Testing of Materials	10.1201/b11724
+41927	Coherent Backscattering of an Elastic Wave in a Chaotic Cavity	10.1103/physrevlett.84.1693
+42193	Acoustic Emission Signals in Thin Plates Produced by Impact Damage
+42474	Numerical modeling of three-dimensional open elastic waveguides combining semi-analytical finite element and perfectly m	10.1016/j.jsv.2014.12.032
+42650	An inverse procedure for determination of material constants of composite laminates using elastic waves	10.1016/s0045-7825(02)00292-x
+43027	Reflection of Lamb waves obliquely incident on the free edge of a plate.	10.1016/j.ultras.2012.06.011
+43489	On approximating guided waves in plates with thin anisotropic coatings by means of effective boundary conditions	10.1121/1.1286882
+43537	Application of Wigner-Ville Transform to Evaluate Tensile Forces in Seven-Wire Prestressing Strands	10.1061/(asce)0733-9399(2002)128:11(1206)
+43869	Simulation of Lamb wave reflections at plate edges using the semi-analytical finite element method.	10.1016/j.ultras.2012.05.008
+44161	Propagation of elastic waves in a fluid-loaded anisotropic functionally graded waveguide: application to ultrasound char	10.1121/1.3292949
+44330	Elastic waves and ultrasonic nondestructive evaluation	10.1016/0963-8695(90)90148-c
+45586	Analysis of leaky Lamb waves in bonded plates	10.1016/0020-7225(89)90045-1
+45588	Crack detection in beams by wavelet analysis of transient flexural waves	10.1016/s0022-460x(02)01001-5
+45590	Numerical analysis on the interaction of guided Lamb waves with a local elastic stiffness reduction in quasi-isotropic c	10.1016/j.compstruct.2004.04.025
+47420	Numerical simulation of the Lamb wave propagation in honeycomb sandwich panels: A parametric study	10.1016/j.compstruct.2012.09.055
+47429	Ray synthesis of Lamb wave contributions to the total scattering cross section for an elastic spherical shell	10.1121/1.399806
+47607	On the scattering of longitudinal elastic waves from axisymmetric defects in coated pipes	10.1016/j.jsv.2012.04.013
+48057	Review of hypersingular integral equation method for crack scattering and application to modeling of ultrasonic nondestr	10.1115/1.1574522
+48068	Simulation of piezoelectric excitation of guided waves using waveguide finite elements	10.1109/tuffc.895
+48209	Dispersion curves for Lamb wave propagation in prestressed plates using a semi-analytical finite element analysis	10.1121/1.5023335
+48213	Calculating the full leaky Lamb wave spectrum with exact fluid interaction	10.1121/1.5109399
+48991	Numerical simulation of ultrasonic wave propagation in anisotropic and attenuative solid materials	10.1109/58.84288
+51620	Rayleigh to Lamb wave conversion at a delamination-like crack	10.1016/j.jsv.2015.05.016
+52239	Guided waves in a bonded plate: A parametric study	10.1063/1.345065
+53546	Richter's laws at the laboratory scale interpreted by acoustic emission	10.1680/macr.2006.58.9.619
+53717	The propagation of coupled Lamb waves in multilayered arbitrary anisotropic composite laminates	10.1016/j.jsv.2013.08.035
+55953	Determination of crack location, type and orientation ina concrete structures by acoustic emission	10.1680/macr.1991.43.155.127
+56439	Lamb waves and fluid-borne waves on water-loaded, air-filled thin spherical shells	10.1121/1.398343
+57183	Elastic waves in cylindrical waveguides of arbitrary cross section
+57246	Modelling the propagation and scattering of elastic waves in inhomogeneous anisotropic media	10.1088/0022-3727/21/6/003
+57271	Forced response of a cylindrical waveguide with simulation of the wavenumber extraction problem	10.1121/1.1675818
+59977	Ultrasound and Elastic Waves: Frequently Asked Questions
+59981	Acoustic nonlinearity parameter measurements in solids using the collinear mixing of elastic waves	10.1063/1.1541100
+60033	On the Nature of the So-called Subsurface Longitudinal Wave and/or the Surface Longitudinal “Creeping” Wave	10.1080/09349849009409488
+61445	DETERMINATION OF ELASTIC CONSTANTS OF ANISOTROPIC LAMINATED PLATES USING ELASTIC WAVES AND A PROGRESSIVE NEURAL NETWORK	10.1006/jsvi.2001.3814
+61452	Detection of the depth of a surface-breaking crack using transient elastic waves	10.1121/1.412045
+63129	Effects of composite lamina properties on fundamental Lamb wave mode dispersion characteristics	10.1016/j.compstruct.2015.01.017
+63287	Investigation of the coupled Lamb waves propagation in viscoelastic and anisotropic multilayer composites by Legendre po	10.1016/j.compstruct.2016.06.068
+63338	Generalized semi-analytical finite difference method for dispersion curves calculation and numerical dispersion analysis	10.1121/1.4892778
+64520	A model of ultrasonic nondestructive testing for internal and subsurface cracks	10.1121/1.420326
+64757	Theoretical Aspects of Applying Lamb Waves in Nondestructive Testing of Anisotropic Media	10.1134/s1061830917040039
+66145	Radiation patterns of compressional and shear transducers at the surface of an elastic half-space	10.1121/1.408299
+66821	Symmetric low-frequency feature-guided ultrasonic waves in thin plates with transverse bends.	10.1016/j.ultras.2014.07.014
+66919	Lamb wave propagation method for nondestructive characterization of the elastic properties of wood	10.1016/j.apacoust.2020.107565
+69698	3D time-domain spectral elements for stress waves modelling	10.1088/1742-6596/181/1/012091
+70408	Numerical simulation of Lamb wave propagation in metallic foam sandwich structures : a parametric study	10.1016/j.compstruct.2012.10.039
+70980	Fatigue crack detection and identification by the elastic wave propagation method	10.1016/j.ymssp.2016.08.023
+71358	Retrieval of Green's functions of elastic waves from thermal fluctuations of fluid-solid systems.	10.1121/1.3082101
+72622	A one dimensional numerical approach for computing the eigenmodes of elastic waves in buried pipelines	10.1016/j.jsv.2016.08.013
+73397	Application of the boundary element method to elastic wave scattering by irregular defects	10.1007/bf00566388
+74175	Characterization of elastic anisotropy of a solid plate using nonlinear Lamb wave approach	10.1016/j.jsv.2007.07.029
+74523	Guided wave mode selection for inhomogeneous elastic waveguides using frequency domain finite element approach.	10.1016/j.ultras.2015.12.007
+74529	Detection of debonding in reinforced concrete beams using ultrasonic transmission tomography and hybrid ray tracing tech	10.1016/j.conbuildmat.2020.120104
+74534	Mechanical modeling of helical structures accounting for translational invariance. Part 2 : Guided wave propagation unde	10.1016/j.ijsolstr.2013.01.006
+74567	Improved detection of rough defects for ultrasonic nondestructive evaluation inspections based on finite element modelin	10.1109/tuffc.2015.007140
+76161	Statistical detection of multiple cracks on thin plates utilizing dynamic response	10.1016/j.engstruct.2010.06.002
+76263	WITHDRAWN: Closed form analytical solution for dispersion of Lamb waves in FG plates	10.1016/j.wavemoti.2018.09.018
+77424	Elastic Waves in Composite Media and Structures With Applications to Ultrasonic Nondestructive Evaluation
+77504	Transient ultrasonic field radiated by a circular transducer in a solid medium	10.1121/1.404358
+78728	Diffuse scattered field of elastic waves from randomly rough surfaces using an analytical Kirchhoff theory	10.1016/j.jmps.2016.04.003
+79689	Acoustic wood tomography on trees and the challenge of wood heterogeneity	10.1515/hf.2009.028
+81800	Elastic wave analysis for broken rail detection	10.1063/1.1473012
+81938	Observation of Crack Propagation in Asphalt Mixtures with Acoustic Emission	10.3141/1970-20
+81943	A new method for measuring in situ concrete elastic constants using horizontally polarized conical transducers	10.1121/1.418423
+82018	Elastic wave radiation and diffraction of a piston source	10.1121/1.399316
+84265	Two-dimensional axisymmetric numerical simulation of supercritical phase conjugation of ultrasound in active solid media	10.1121/1.2062467
+84867	Modeling and simulation of static component generation of Lamb wave propagation in a layered plate	10.1016/j.ultras.2021.106473
+85849	Numerical and analytical calculation of modal excitability for elastic wave generation in lossy waveguides.	10.1121/1.4802651
+86278	Elastic wave methods for NDE in concrete based on generalized theory of acoustic emission	10.1016/j.conbuildmat.2015.12.137
+87889	Model-based SHM: Demonstration of identification of a crack in a thin plate using free vibration data	10.1016/j.ymssp.2011.09.022
+87986	Analysis of flexural wave propagation through beams with a breathing crack using wavelet spectral finite element method	10.1016/j.ymssp.2016.02.010
+87989	The reflection of the lamb wave by a free plate edge: visualization and theory
+88425	Dispersion analysis of composite acousto-elastic waveguides	10.1016/j.compositesb.2017.07.040
+90552	Full-Field Strain Reconstruction Using Uniaxial Strain Measurements: Application to Damage Detection	10.3390/app11041681
+90681	On the Importance of Temporal Information for Remaining Useful Life Prediction of Rolling Bearings Using a Random Forest	10.3390/lubricants10030048
+90687	Combined machine learning-wave propagation approach for monitoring timber mechanical properties under UV aging	10.1177/1475921721995987
+90694	Scattering of Lamb waves by a circular cylinder.	10.1121/1.1396330
+92520	Reciprocity calibration of impulse responses of acoustic emission transducers	10.1109/58.726447
+92627	Transient scattering of Rayleigh-Lamb waves by a surface-breaking crack: Comparison of numerical simulation and experime	10.1007/bf00567442
+93609	Lamb wave scattering by a symmetric pair of surface-breaking cracks in a plate	10.1016/j.wavemoti.2014.08.002
+93614	Simulation of Lamb wave's interactions with transverse internal defects in an elastic plate.	10.1016/j.ultras.2010.11.009
+95391	Reflection of Waves at the Free Edge of a Laminated Circular Cylinder	10.1115/1.2901448
+95877	Modeling of Lamb waves in composites using new third-order plate theories	10.1088/0964-1726/23/4/045017
+96513	The piezoelectric road status sensor using the frequency scanning method and machine-learning algorithms	10.1016/j.sna.2018.12.048
+97087	On the use of Lamb modes in the linear sampling method for elastic waveguides	10.1088/0266-5611/27/5/055001
+99653	Wave boundary element to study Lamb wave propagation in plates	10.1016/j.jsv.2005.01.051
+100212	High-selectivity imaging of closed cracks using elastic waves with thermal stress induced by global preheating and local	10.1063/1.4816160
+101425	Elastic wave contributions in high-resolution acoustic images of fluid-filled, finite cylindrical shells in water	10.1121/1.415888
+101429	Elastic Waves in Solids, With Applications to Nondestructive Testing of Pipelines
+101620	On the use of the linear sampling method to identify cracks in elastic waveguides	10.1088/0266-5611/29/2/025017
+104833	Elastic wave field computation in multilayered nonplanar solid structures: a mesh-free semianalytical approach.	10.1121/1.2823258
+106445	Hybrid analysis of lamb wave reflection by a crack at the fixed edge of a composite plate	10.1016/0045-7825(95)00802-8
+106446	Numerical simulation of the guided Lamb wave propagation in particle reinforced composites	10.1016/j.compstruct.2012.04.020
+106477	Development, Validation and Comparison of Higher Order Finite Element Approaches to Compute the Propagation of Lamb Wave	10.4028/www.scientific.net/kem.518.95
+107017	Investigation of Lamb elastic waves in anisotropic multilayered composites applying the Green's matrix.	10.1016/j.ultras.2010.05.003
+107050	High-precision distributed detection of rail defects by tracking the acoustic propagation waves.	10.1364/oe.468193
+108605	Time Domain Modeling of Axisymmetric Wave Propagation in Isotropic Elastic Media With Cefit - Cylindrical Elastodynamic 	10.1016/s0218-396x(01)00098-x
+108667	Computing zero-group-velocity points in anisotropic elastic waveguides: Globally and locally convergent methods	10.1121/10.0017252
+108675	Modal Analysis of Rubbing Acoustic Emission for Rotor-Bearing System Based on Reassigned Wavelet Scalogram	10.1115/1.2981091
+110199	Ray synthesis of leaky Lamb wave contributions to backscattering from thick cylindrical shells	10.1121/1.402470
+110242	A flexible numerical approach for non-destructive ultrasonic testing based on a time-domain spectral-element method: Ult	10.1016/j.ndteint.2018.10.002
+110846	Acoustic scattering from an infinitely long cylindrical shell with an internal mass attached by multiple axisymmetricall	10.1016/j.jsv.2014.10.039
+111489	Modelling of multiscale nonlinear interaction of elastic waves with three-dimensional cracks.	10.1121/1.4868476
+111491	Structural health assessment of historical timber structures combining non-destructive techniques: The roof of Giotto's 	10.1002/stc.1935
+112451	Particle Sizing by Quantitative Acoustic Emission	10.1080/09349849109409499
+113170	Deviation of a monochromatic Lamb wave beam in anisotropic multilayered media: asymptotic analysis, numerical and experi	10.1109/tuffc.2005.1504021
+113569	Computing zero-group-velocity points in anisotropic elastic waveguides: Globally and locally convergent methods.	10.1121/10.0017252
+114115	Experimental determination of elastic constants of an orthotropic composite plate by using lamb waves	10.1007/s11029-011-9221-y
+114852	The influence law of concrete aggregate particle size on acoustic emission wave attenuation	10.1038/s41598-021-02234-x
+114856	Mechanics of Elastic Waves and Ultrasonic Nondestructive Evaluation	10.1201/9780203501962.ch1
+117445	Modeling lamb wave propagation in visco-elastic composite plates using a fifth-order plate theory	10.1016/j.ultras.2021.106482
+118233	Dispersion analysis of Lamb waves in composite laminates based on reverberation-ray matrix method	10.1016/j.compstruct.2015.10.036
+118253	Forced guided waves in linearly elastic plates (II) - A modified normal-mode expansion method.	10.1016/j.ultras.2020.106232
+118971	Firmness evaluation of watermelon flesh by using surface elastic waves	10.1016/j.jfoodeng.2015.03.020
+118977	Corrections to “The Role of Viscosity in the Impulse Diffraction Field of Elastic Waves Induced by the Acoustic Radiatio	10.1109/tuffc.2020.2973565
+119778	Acoustic Emission Sensing for Crack Monitoring in Prefabricated and Prestressed Reinforced Concrete Bridge Girders	10.1061/(asce)be.1943-5592.0001377
+120637	Elastic waves and ultrasonic nondestructive evaluation : proceedings of the IUTAM Symposium on Elastic Wave Propagation 
+120951	Backscattering enhancements from Rayleigh waves on the flat face of a tilted solid cylinder in water	10.1121/1.428295
+121330	Evaluation of Anisotropic Properties of Graphite-Epoxy Composites Using Lamb Waves	10.1007/978-1-4613-1893-4_127
+122559	Structural damage identification for thin plates using smart piezoelectric transducers	10.1016/j.cma.2004.08.007
+122592	Material property estimation in thin plates using focused, synthetic-aperture acoustic beams.	10.1121/1.1561496
+122747	Analysis of Rayleigh-Lamb wave scattering by a crack in an elastic plate	10.1007/s004660050205
+122783	RAY SYNTHESIS OF THE FORM FUNCTION FOR BACKSCATTERING FROM AN ELASTIC SPHERICAL SHELL : LEAKY LAMB WAVES AND LONGITUDINA	10.1121/1.400694
+123556	The Influence of Sensor Size on Acoustic Emission Waveforms-A Numerical Study	10.3390/app8020168
+123570	Revisiting Piezoelectric Sensor Calibration Methods Using Elastodynamic Body Waves	10.1007/s10921-021-00799-1
+125291	Elastic wave propagation in laminated composite plates	10.1115/1.2904119
+127482	Calculation of Lamb waves dispersion curves in multilayered planar structures	10.5755/j01.u.44.3.8131
+127512	Leaky helical flexural wave backscattering contributions from tilted cylindrical shells in water: observations and model	10.1121/1.1492822
+128272	Assessment of Wooden Beams from Historical Buildings Using Ultrasonic Transmission Tomography	10.1080/15583058.2022.2086505
+130360	Elastic wave propagation in anisotropic materials	10.1109/ultsym.1990.171526
+130548	Acoustic emission onset time detection for structural monitoring with U-Net neural network architecture	10.1016/j.dibe.2024.100449
+130965	Numerical Study of Concrete Mesostructure Effect on Lamb Wave Propagation	10.3390/ma13112570
+131470	Experimental observation of static component generation by Lamb wave propagation in an elastic plate	10.1016/j.ultras.2021.106537
+132475	The propagation of Lamb waves in a laminated composite plate with a variable stepped thickness	10.1016/j.compstruct.2005.01.035
+132483	On the use of flexural wave propagation experiments for identification of complex modulus	10.1109/tcst.2003.819589
+132512	Soliton-Like Lamb Waves in Layered Media	10.5772/21503
+133315	Ultrasonic evaluation of interlayer interfacial stiffness of multilayered structures	10.1063/1.4704692
+135246	Application-Directed Modeling of Radiation and Propagation of Elastic Waves in Anisotropic Media: GPSS and OPOSSM	10.1007/978-1-4615-1987-4_128
+137733	Non-reflecting boundary condition for Lamb wave propagation problems in honeycomb and CFRP plates using dashpot elements	10.1016/j.compositesb.2013.04.061
+138696	Lamb wave scattering, conversion and resonances in an elastic layered waveguide with a surface-bonded rectangular block	10.1016/j.apacoust.2019.06.009
+138702	Recovery of correlation function of internal random rough surfaces from diffusely scattered elastic waves	10.1016/j.jmps.2016.11.003
+138705	Leaky wave characterisation using spectral methods.	10.1121/10.0013897
+139610	Effect of Skull Porous Trabecular Structure on Transcranial Ultrasound Imaging in the Presence of Elastic Wave Mode Conv	10.1016/j.ultrasmedbio.2021.05.010
+140790	Leaky waves and the elastic wave resonance reflection on a crystal-thin solid layer interface	10.1121/1.419751
+141101	Tank measurements of scattering from a resin-filled fiberglass spherical shell with internal flaws	10.1121/1.2945701
+143472	A novel multiaxial fatigue life prediction method based on multi-scale physical neural network	10.1016/j.ress.2025.112049
+143522	Lamb wave scattering by a surface-breaking crack in a plate	10.1016/s0963-8695(96)80290-8
+143565	An Analysis of the Water-to-Ice Phase Transition Using Acoustic Plate Waves	10.3390/s21030919
+143585	Impact-induced flexural waves in a Timoshenko beam-Shearographic detection and analysis	10.1007/bf02325149
+143588	Mechanical degradation of wood under ultraviolet radiation characterized by Lamb wave propagation	10.1002/stc.2731
+144551	Ultrasound Shear Wave Propagation Modeling in General Tissue-Like Viscoelastic Materials.	10.1016/j.ultrasmedbio.2024.01.008
+147142	An Inverse Procedure for Crack Detection in Anisotropic Laminated Plates Using Elastic Waves	10.1007/s003660200010
+147305	Anwendungen der Schallemissionsanalyse an Betonbauwerken	10.1002/bate.201300074
+147355	NUMERICAL CALCULATION OF SURFACE WAVES USING NEW NODAL EQUATIONS	10.1080/10589759208952717
+149529	Crack detection in Mindlin-Reissner plates under dynamic loads based on fusion of data and models	10.1016/j.compstruc.2020.106475
+149605	Method for imaging corrosion damage in thin plates from electrostatic data	10.1088/0266-5611/12/3/008
+149797	Online-monitoring for Abrasive Waterjet Cutting of CFRP via Acoustic Emission: Evaluation of Machining Parameters and Wo	10.1016/j.proeng.2016.06.640
+149882	Comparison of laminate stiffness as measured by three experimental methods	10.1016/j.polymertesting.2015.04.006
+151099	Transient modeling of ultrasonic guided waves in circular viscoelastic waveguides for inverse material characterization	10.1088/0957-0233/26/9/095602
+152099	Wave Dispersion and Attenuation on Human Femur Tissue	10.3390/s140815067
+154034	The acoustical background for a submerged elastic shell	10.1121/1.401438
+155321	Propagation of Rayleigh-Lamb waves in multilayered plates through a multiscale structural model	10.1016/j.ijsolstr.2017.06.020
+156409	A study of time harmonic guided Lamb waves and their caustics in composite plates.	10.1016/j.ultras.2012.06.012
+156451	Leaky helical flexural wave scattering contributions from tilted cylindrical shells: ray theory and wave-vector anisotro	10.1121/1.1398049
+156455	Local temporal variance of Wigner’s distribution function as a spectroscopic observable: Lamb wave resonances of a spher	10.1121/1.407062
+157534	Wear intensity evaluation in conveying systems - An acoustic emission and vibration measurement approach	10.1016/j.triboint.2019.01.008
+157603	Damage Assessment in Fibrous Composites Using Acoustic Emission	10.5772/31912
+160241	A GENERAL PURPOSE COMPUTER MODEL FOR CALCULATING ELASTIC WAVEGUIDE PROPERTIES, WITH APPLICATION TO NON-DESTRUCTIVE TESTI	10.1007/1-4020-2387-1_14
+160791	A wave packet enriched finite element for electroelastic wave propagation problems	10.1016/j.ijmecsci.2019.105081
+164834	The dispersion curve applied in guided wave propagation in prismatic rods.	10.1590/1679-78254527
+164836	Review of the Uses of Acoustic Emissions in Monitoring Cavitation Erosion and Crack Propagation	10.3390/foundations4010009
+164837	Diffusely scattered and transmitted elastic waves by random rough solid-solid interfaces using an elastodynamic Kirchhof	10.1103/physrevb.95.214305
+167579	Application of Finite Element Methods to Study Transient Wave Propagation in Elastic Wave Guides	10.1007/978-1-4615-5339-7_20
+167602	Identification of embedded cracks using back-propagating elastic waves	10.1088/0266-5611/20/5/004
+167689	Acoustic and elastic wave scattering from elliptic-cylindrical shells	10.1121/1.405865
+168758	Numerical solution of Rayleigh-Lamb frequency equation for real, imaginary and complex wavenumbers	10.1051/matecconf/201815708011
+169846	Quantitative evaluation of semi-analytical finite element method for modeling Lamb waves in orthotropic plates	10.5802/crmeca.13
+171035	Application of the Mesh Superposition Technique to the Study of Delaminations in Composites Thin Plates	10.4028/www.scientific.net/kem.525-526.533
+171036	A wave packet enriched finite element for electroelastic wave propagation problems	10.1016/j.ijmecsci.2019.105081
+171334	Experimental and theoretical study of Rayleigh-Lamb waves in a plate containing a surface-breaking crack	10.1007/bf01608219
+171344	Analyzing first symmetric and antisymmetric Lamb wave modes in functionally graded thick plates by using spectral plate 	10.1016/j.ijmecsci.2018.10.030
+172688	Propagation of Elastic Waves in Homogeneous Media: 2D Numerical Simulation for a Concrete Specimen	10.3390/math10152673
+172692	Numerical simulation of elastic wave propagation in masonry compared with acoustic emission experimental results	10.1007/s43452-020-00019-z
+172726	Structural Health Monitoring by Acoustic Emission Technique	10.5772/intechopen.79483
+172846	On the scattering of torsional waves from axisymmetric defects in buried pipelines	10.1121/1.4983192
+175959	Application of transient elastic waves to the nondestructive evaluation of plate structure with cavity or inclusion	10.1121/1.408147
+176293	Longitudinal and lateral low frequency head wave analysis in soft media	10.1121/1.1920147
+176305	Ultrasonic Waves and Material and Defect Characterization in Composite Plates	10.1080/107594199305467
+176403	Acoustic signatures of hydration and microcracking in early-age concrete	10.1016/j.dibe.2024.100353
+180017	Experimental observation of cumulative second-harmonic generation of lamb waves propagating in long bones.	10.1016/j.ultrasmedbio.2014.01.004
+181598	A time-domain finite element boundary integration method for ultrasonic nondestructive evaluation	10.1109/tuffc.2014.006507
+181629	Deformation and Failure Mechanism of Particulate Filled and Short Fiber Reinforced Thermoplastics: Detection and Analysi	10.3390/polym13223931
+185385	Numerical analysis of the radiated fields of circular pistons and time-delay spherically focused arrays	10.1109/58.484467
+185529	Fluid-loading effects on waves on conical shells	10.1121/1.412218
+185796	Lamb and creeping waves around submerged spherical shells resonantly excited by sound scattering. II: Further applicatio	10.1121/1.400999
+186047	A wave form inversion technique for measuring elastic wave attenuation in cylindrical bars	10.1190/1.1443299
+187911	A constitutive model for the analysis of second harmonic Lamb waves in unidirectional composites	10.1016/j.ijsolstr.2017.11.019
+188962	Piezoelectric Phased Array Acousto-Ultrasonic Interrogation Of Damage In Thin Plates
+189074	Damage Localisation in Thin Plates Using the Inverse Finite Element Method	10.1007/978-981-13-8331-1_14
+189254	Cross-mode couplings for the fatigue damage evaluation of trimodal Gaussian processes	10.1016/j.oceaneng.2020.107177
+189411	Limit velocities of lamb waves: Analytic and numerical studies	10.3103/s0025654416050095
+189439	Application of wavelets to acoustic resonance-elastic targets surrounded by biologics	10.1109/icassp.1993.319702
+189462	Forced guided waves in linearly elastic plates (I) - An examination of the normal-mode expansion method.	10.1016/j.ultras.2020.106231
+190806	Machine learning-driven ultrasonic monitoring for quality assurance in additive manufacturing employing 2D phononic coup	10.1016/j.jmapro.2025.02.083
+191016	The Simple Lamb Wave Analysis to Characterize Concrete Wide Beams by the Practical MASW Test	10.3390/ma9060437
+191039	Hybrid Numerical-Analytical Scheme for Calculating Elastic Wave Diffraction in Locally Inhomogeneous Waveguides	10.1134/s1063771018010086
+194757	Acoustic emissions and transient elastic waves in an orthotropic laminate plate	10.1016/0266-3538(88)90061-9
+194767	Finite Element Study of Elastic Wave Interaction with Cracks	10.1007/978-1-4613-0817-1_14
+194825	A Waveform Inversion Technique for Measuring Elastic Wave Attenuation in Cylindrical Bars	10.1190/1.1443299
+199078	Damage detection and localization on thin plates using vibration analysis
+199164	Crack Identification in Thin Plates With Anisotropic Damage Model and Vibration Measurements	10.1115/1.1985432
+199599	Dispersion Properties of Lamb Waves in an Elastic Layer-Ideal Liquid Half-Space System	10.1007/s10778-018-0843-9
+199658	Application of the Ritz-Rayleigh method for Lamb waves in extremely anisotropic media	10.1016/j.wavemoti.2020.102567
+201425	Acoustic Emission in Ceramic Matrix Composites	10.1115/1.4064763
+201439	Axial force prediction based on signals of the elastic wave propagation and artificial neural networks	10.1051/matecconf/201926210009
+201496	Experimental and Theoretical Study of Plastic Deformation of Epoxy Coatings on Metal Substrates Using the Acoustic Emiss	10.3390/ma15113791
+201497	Energy Spectrum of Acoustic Emission Signals in Coupled Continuous Media	10.21272/jnep.11(3).03028
+203379	Mechanical Twinning is a Correlated Dynamic Process	10.1038/s41598-019-42317-4
+203383	Absolute Measurement of Elastic Waves Excited by Hertzian Contacts in Boundary Restricted Systems	10.1007/s11249-016-0790-8
+203669	Computation of leaky waves in layered structures coupled to unbounded media by exploiting multiparameter eigenvalue prob	10.1016/j.jsv.2024.118716
+204894	Minimum elastic bounding box algorithm for dimension detection of 3D objects: a case of airline baggage measurement	10.1049/iet-ipr.2017.0695
+205832	QUANTITATIVE NONDESTRUCTIVE EVALUATION USING GUIDED WAVES	10.1080/10589759208952775
+205975	Quantitative acoustic emission source characterization of fatigue cracks in a thin-plate of 7075-T6 aluminum	10.1063/1.342085
+206078	Ultrasound and Elastic Waves	10.1016/b978-0-12-443345-8.x5024-0
+206422	The Interaction Between Stress Waves Transmitted in Solid Waveguides and Adjacent Media
+206520	Measurement of Acoustic Emission Signals: Influence of the Couplant	10.4028/www.scientific.net/kem.347.375
+206543	Analysis of Acoustic Surface Waveguide for AE Monitoring of Concrete Beams	10.1061/(asce)0733-9399(2001)127:1(1)
+206548	Fabrication of a Piezoelectric Impact Hammer and Its Application to theIn-situNondestructive Evaluation of Concrete	10.1143/jjap.41.6595
+206572	Identification of AE Sources by Using SiGMA-2D Moment Tensor Analysis	10.1520/stp15788s
+208558	Comment on ‘‘On the crossing points of Lamb wave velocity dispersion curves’’ [J. Acoust. Soc. Am. 93, 1893-1895 (1993)]	10.1121/1.413282
+210885	Propagation of time-reversed Lamb waves in acrylic cylindrical tubes as cortical-bone-mimicking phantoms	10.1016/j.apacoust.2016.05.009
+210889	Dispersion characteristics of the flexural wave assessed using low frequency (50-150 kHz) point-contact transducers: A f	10.1016/j.ultras.2017.05.008
+210894	Transient Scattering of Rayleigh-Lamb Waves by Surface-Breaking and Buried Cracks in a Plate	10.1007/978-1-4615-3344-3_9
+210903	Influence of voids in interface zones on lamb wave propagation in composite plates	10.1121/1.400375
+210907	Phase velocity of Lamb waves on a spherical shell: Approximate dependence on curvature from kinematics	10.1121/1.397762
+210987	Comparative Study of Dispersion Curves for Lamb Waves Using Analytical Solutions and Semi-Analytical Methods	10.2139/ssrn.4158360
+212803	SIMULATION OF INSPECTIONS OF ELASTIC WAVEGUIDES OF ARBITRARY SECTION CONTAINING ARBITRARY LOCAL DISCONTINUITIES OR DEFEC	10.1063/1.3362240
+212831	Acoustic Emission in Bone Biomechanics: A Comprehensive Review of Mechanical Properties and Predictive Damage Modeling	10.3390/s25030598
+212892	A multimodal method for non-uniform open waveguides	10.1016/j.phpro.2010.01.065
+215077	Numerical modelling of wave scattering by local inhomogeneities in elastic waveguides embedded into infinite media	10.1016/j.jsv.2018.11.044
+217661	An analytic expression for the transient ultrasonic field radiated by a shear wave transducer in solids	10.1121/1.410567
+217775	Acoustic Emission Monitoring during Solidification Processes	10.4028/www.scientific.net/amr.13-14.299
+217857	Retrieving reflection responses by crosscorrelating transmission responses from deterministic transient sources: Applica	10.1121/1.2794864
+217905	Problems Associated with Statistical Pattern Recognition of Acoustic Emission Signals in a Compact Tension Fatigue Speci
+217924	Probabilistic Improvement of Crack Propagation Monitoring by Using Acoustic Emission	10.1007/978-3-319-42195-7_16
+218079	Radiation and focusing of SH0 elastic waves in anisotropic sheets	10.1063/1.110947
+218091	Dynamic Boundary Element Method Analysis for Determining Correction Factor in Impact Echo	10.3141/2050-12
+218435	On Mechanical Waves Along Aluminum Conductor Steel Reinforced (ACSR) Power Lines	10.1115/1.1491269
+218520	The Use of Low-Cost MEMS Accelerometers for the Near-Surface Monitoring of Geotechnical Engineering Systems	10.1061/40803(187)38
+218910	Lattice modelling of complete acoustic emission waveforms in the concrete fracture process	10.1016/j.engfracmech.2025.111040
+222844	Detecting Damage in Thin Plates by Processing Infrared Thermographic Data with Topological Derivatives	10.1155/2019/5494795
+222859	Crack Detection in Plate-Like Structures Using Modal Strain Energy Method considering Various Boundary Conditions	10.1155/2021/9963135
+223112	Acoustic Coupling Quantification in Ultrasound-Guided Focused Ultrasound Surgery: Simulation-Based Evaluation and Experi	10.1016/j.ultrasmedbio.2020.08.028
+223400	Low-frequency asymptotics of complex dispersion curves for lamb waves in layered elastic plate	10.1134/s1063771017050141
+223409	Veering of Rayleigh-Lamb waves in orthorhombic materials	10.1177/10812865211073467
+223443	Similarities between various Lamb waves in submerged spherical shells, and Rayleigh waves in elastic spheres and flat ha	10.1121/1.400712
+225499	Laser detection of elastic waves diffraction by the crack’s edge	10.1016/j.apacoust.2012.02.019
+225508	Sound fields radiated from a linear phased array based on analytical solutions of transient elastic waves	10.1016/j.wavemoti.2017.05.005
+225509	DETECTION OF A THROUGH-THICKNESS CRACK BASED ON ELASTIC WAVE SCATTERING IN PLATES PART II: INVERSE SOLUTION
+225521	Elastic Waves for Damage Detection in Structures	10.1007/978-3-7091-0399-9_6
+225533	Metrological support of geophysical equipment for acoustic logging	10.1088/1755-1315/378/1/012080
+225545	Effect of Location, Clone, and Measurement Season on the Propagation Velocity of Poplar Trees Using the Akaike Informati	10.3390/ma12030356
+225583	Damage evaluation of an internal concrete in steel-plate bonded slabs with anchor-bolts	10.1016/j.conbuildmat.2018.05.001
+225625	Influence of Propagation Distance on Characteristic Parameters of Acoustic Emission Signals in Concrete Materials Based 	10.1155/2022/7241535
+225627	Transient elastic wave propagation and scattering in plates: comparison between pulsed TV-holography measurements and fi	10.1117/1.oe.52.10.101911
+225655	Numerical verification of an efficient coupled SAFE-3D FE analysis for guided wave ultrasound excitation	10.1016/j.finel.2018.05.001
+228051	Estimation of Prestressed Tension on Grouted PSC Tendon Using Measured Elastic Wave Velocity	10.12652/ksce.2012.32.5a.289
+228075	Stress inversion in waveguides with arbitrary cross sections with acoustoelastic guided waves	10.1063/5.0098025
+230760	Elastic Wave Scattering by Arbitrarily Shaped Voids	10.1007/978-1-4613-0817-1_2
+230772	EXPERIMENTAL AND THEORETICAL STUDY OF ELASTIC WAVE DISPERSION IN A LIQUID BILAYER	10.1051/jp4:19921198
+230825	Damage detection in elements of structures by the elastic wave propagation method
+231145	Computing leaky Lamb waves for waveguides between elastic half-spaces using spectral collocation.	10.1121/10.0024467
+231645	Unsteady Combustor Physics	10.1121/1.4812263
+231964	Determination of mechanical stresses in solids by an acoustic method	10.1134/s1063771007050028
+235234	Lamb wave propagation in isotropic media with rough interface: comparison between theoretical and experimental results
+235670	Numerical study on guided-wave reflection and transmission at water pipe joint using hybrid finite element method	10.1007/s00466-024-02505-0
+236918	Damage Identification of a Thin Plate in the Time Domain with Substructuring-an Application of Inverse Problem	10.6703/ijase.2009.7(1).79
+237056	Moment-tensor inversion and decomposition for cracks in thin plates	10.1016/j.cja.2020.07.009
+237120	Innovative approach to modeling propagative, non-propagative and complex modes of ultrasonic guided waves	10.1080/15376494.2024.2370032
+237505	Lamb Wave Behavior in Bridge Girder Geometries
+237616	Effect of Prestresses on the Dispersion of Lamb Waves in a System Consisting of a Viscous Liquid Layer and a Compressibl	10.1007/s10778-018-0877-z
+237621	Application of a general expression for the group velocity vector of elastodynamic guided waves	10.1016/j.jsv.2019.115165
+237628	Separation of longitudinal and flexural wave in a cylindrical structure based on sensor arrangement for non-destructive 	10.1007/s13349-016-0159-6
+237637	Experimental and Computational Investigation of Guided Waves in a Human Skull.	10.1016/j.ultrasmedbio.2020.11.019
+237655	Elastodynamic Behaviour of Laminate Structures with Soft Thin Interlayers: Theory and Experiment	10.3390/ma15041307
+239928	Numerical simulation of acoustic emission during crack growth in 3-point bending test	10.1002/stc.1996
+239962	Utilizing Piezo Acoustic Sensors for the Identification of Surface Roughness and Textures	10.3390/s22124381
+240004	Size Effect on the Acoustic Emission Behavior of Textile-Reinforced Cement Composites	10.3390/app11125425
+240025	Signatures of Plastic Instabilities and Strain Localization in Acoustic Emission Time-Series	10.3390/met15010046
+240035	Non-Destructive Multi-Feature Analysis of a Historic Wooden Floor	10.3390/buildings12122193
+240067	Wave dispersion analysis of natural fiber-strengthened composite beam lying on variable elastic foundation	10.1080/15397734.2023.2177864
+240096	Attenuation and Frequency Characteristics of Acoustic Waves in Steel and Synthetic Fiber-Reinforced Concrete: 3D-PCT and	10.3390/app122412976
+242789	Computation of Dispersion Curves in Elastic Waveguides of Arbitrary Cross- section embedded in Infinite Solid Media	10.13140/2.1.1153.4724
+245910	Elastic Wave Propagation in an Infinite Media	10.1007/978-1-4684-5772-8_15
+245914	Surface Elastic Wave Measurements for Determination of Steel Hardness Gradients	10.1007/978-1-4613-0383-1_209
+246443	Applications of guided wave propagation on waveguides with irregular cross-section	10.25560/5935
+246818	Thin-Shell approach for elastic wave propagation in a pipe with liquid	10.1007/bf02984030
+246825	Uncertainty evaluation of a primary shock calibration method for accelerometers	10.1088/0026-1394/37/3/2
+246940	Ultrasonic inspection of tilted defects using the ‘corner effect’ - modelling and experimental validation	10.1784/insi.2008.50.2.66
+247073	Investigation of Acoustic Emission Signal Generated in the Friction Pair Lubricated with Oils Containing Various Lubrici	10.24423/engtrans.413.2006
+247220	GTD for backscattering from elastic objects in water: Phase of the coupling coefficient and a simplified synthesis of th	10.1121/1.2025598
+247388	Numerical time-domain simulation of wave propagation and scattering in acoustic microscopy for subsurface defect charact	10.1117/12.602070
+247417	Ultrasonic determination of mechanical moduli of oriented semicrystalline polymers	10.1002/pen.11833
+247607	Elastic Guided Wave Propagation in Electrical Cables	10.1109/tuffc.2007.402
+248000	Decay detection in an ancient column with combined close-range photogrammetry (CRP) and ultrasonic tomography.	10.5194/egusphere-egu21-2022
+250143	WAVELENGTH-BASED AXIAL RESOLUTION LIMITATIONS OF FLEXURAL WAVE DISPERSION SONIC LOGGING	10.30632/t60als-2019_ooo
+250721	Efficient electromechanical spectral element model using zigzag kinematics for Lamb wave simulation in composite strips 	10.1016/j.jsv.2024.118314
+250977	Spectral analysis of guided wave propagation in discretized domains under local interactions	10.1177/0954406219884977
+253144	An Ultrasonic Technique for Testing the Orthotropic Symmetry of Polymeric Sheets by Measuring Their Elastic Shear Coupli	10.1115/1.2903340
+253633	Propagation of Lamb waves in an elastic layer with irregular surfaces	10.1016/j.wavemoti.2023.103136
+253639	Lamb Wave Propagation in Complex Geometries - Model Reduction with Approximated Stiffeners
+253695	Coupling of velocity dispersion curves of leaky Lamb waves on a fluid-loaded plate	10.1121/1.428285
+253717	Estimation of dispersion curves by combining Effective Elastic Constants and SAFE Method: A case study in a plate under 	10.1088/1742-6596/842/1/012069
+253720	Research on Mud Flow Rate Measurement Method Based on Continuous Doppler Ultrasonic Wave	10.1155/2017/4750290
+254590	Surface wave across crack-tip in a lattice model	10.1098/rsta.2021.0396
+256471	Characteristics of elastic wave propagation in thick beams - when guided waves prevail?
+256478	5509 - TIME-SCALE EFFECTS ON ACOUSTIC EMISSION DUE TO ELASTIC WAVES PROPAGATION IN MONITORED CRACKING STRUCTURES
+256480	Investigating Acoustoelasticity of Plane Elastic Waves and Second Harmonics within Isotropic Solid Media: A Novel Approa	10.1016/j.jsv.2024.118258
+256623	Numerical modeling of elastic waves in inhomogeneous anisotropic media using 3D-elastodynamic finite integration techniq	10.1063/1.3703233
+256626	High rate loading of hybrid joints in a Split Hopkinson Tension Bar	10.1051/epjconf/201818302023
+256633	Influence of contact interface morphology on the nonlinear interaction between a longitudinal wave and a contact interfa	10.1016/j.wavemoti.2020.102686
+256795	Accuracy of Green's function estimation from correlation of diffuse elastic waves on thin plates.	10.1121/1.5134066
+259889	Improved detection of rough defects for ultrasonic NDE inspections based on finite element modeling of elastic wave scat	10.1063/1.4864864
+263626	An approximation to the far field and directivity of elastic wave transducers.	10.1121/1.1428542
+263988	Simulation of Ultrasonic Wave Propagation in Model Composite Materials	10.1143/jjap.43.2926
+264344	Unit cell finite element modelling for ultrasonic scattering from periodic surfaces	10.1063/1.4789034
+264483	FEM-Based Wave Propagation Modelling for SHM: Certain Numerical Issues in 1D Structures	10.3390/ma13092051
+264531	Study of Impact Excited Elastic Waves in Concrete by Scanning Laser Vibrometry	10.1063/1.2184678
+264776	New Approach to Rayleigh Wave Propagation in the Elastic Halfspace - Viscoelastic Layer Interface	10.12693/aphyspola.114.a-169
+264784	P1E-4 Voids Detection in Brick Masonry Structures by Using Ultrasonic Testing	10.1109/ultsym.2007.346
+265034	Application of Ultrasound Nondestructive Evaluation to Grading Pallet Parts
+265435	Observation of a coherent backscattering effect with a dipolar source for elastic waves: Highlight of the role played by	10.1103/physreve.64.066604
+266428	S0 Lamb Wave Scattering from a Cylindrical Inhomogeneity in a Transversely Isotropic Composite Plate	10.1088/0256-307x/31/8/084301
+269670	Manipulation of the propagation of out-of-plane shear waves	10.1016/j.ijsolstr.2015.05.012
+270469	Background contributions and coupling coefficients for backscattering by thick shells	10.1121/1.418384
+272499	Simulation of time reversibility of Lamb wave in symmetric composite laminate	10.1016/j.ijmecsci.2011.11.008
+272509	Combined spectral estimator for phase velocities of multimode Lamb waves in multilayer plates.	10.1016/j.ultras.2006.05.156
+272522	Dynamic property evaluation of pipeline clamp based on analyzing the propagation characteristics of flexural wave in pip	10.1016/j.ndteint.2024.103097
+272540	Lamb wave modes in a two-layered solid medium with a weak interface	10.1088/1004-423x/3/8/001
+272546	Lamb wave scattering by defects: A hybrid boundary element-finite element formulation	10.1063/1.1472801
+272548	Using boundary conditions for estimation of complex modulus from flexural wave experiments	10.1109/tcst.2005.857405
+272579	Evaluation of porous food products by using ultrasonic methods	10.5755/j01.u.62.3.17030
+272610	Erratum: "Observations and modeling of the backscattering of short tone bursts from a spherical shell: Lamb wave echoes,	10.1121/1.400960
+272639	Experimental investigation on damage and wave propagation of PVB laminated glazing structures under impact loading	10.1016/j.istruc.2020.12.003
+272656	Investigation of the scattering of Lamb waves from a generalized circular cavity by using Poisson/Mindlin plate theories	10.1177/0954406219871073
+272682	Backscattering enhancements by partially exposed cylindrical shells due to reflected flexural waves at air-water interfa	10.1016/j.joes.2023.07.006
+275810	DETECTION OF A THROUGH-THICKNESS CRACK BASED ON ELASTIC WAVE SCATTERING IN PLATES PART I: FORWARD SOLUTION
+275813	Three-Dimensional Elastic Wave Modeling in Austenitic Steel Welds using Elastodynamic Finite Integration Technique
+275868	Novel method for true guided waves spectral characteristics estimation using a logistic function fit and nonlinear least	10.1002/stc.2388
+276066	Monitoring the Nonlinear Acoustic Behavior of Fresh Cementitious Materials during the Hardening Process Using Laser Dopp	10.3390/acoustics2040047
+276074	Effects of surface roughness on diffuse ultrasonic backscatter in the solids	10.7498/aps.65.214301
+279722	Elastic waves propagation on the surface of the human chest wall	10.1007/978-3-642-29305-4_64
+284225	ELASTIC WAVE DIFFRACTION AT CRACKS IN ANISOTROPIC MATERIALS	10.1007/978-1-4613-0383-1_5
+284233	Imaging and Inverse Scattering in Nondestructive Evaluation with Acoustic and Elastic Waves	10.1007/978-1-4615-2958-3_22
+284282	Nondestructive Measurement of Inhomogeneity of Functional Gradient Materials by using Elastic Wave Analysis.	10.1299/kikaia.61.2421
+284335	On highly convergent 2D acoustic and elastic wave propagation models	10.1002/cnm.810
+284371	Elastic Wave Propagation in Anisotropic Media. Application to Ultrasonic NDT
+284838	Development of Three-Dimensional Ultrasonic Simulation and Its Application	10.1143/jjap.33.3126
+284898	A semianalytical finite element method for elastic guided waves propagating in helical structures	10.1121/1.2935645
+284941	Ultrasonic wave propagation in real-life austenitic V-butt welds: Numerical modeling and validation	10.1063/1.1306045
+285077	On-line surveillance of lubricants in bearings by means of surface acoustic waves	10.1109/tuffc.2010.1388
+285093	Machine condition and dynamic diagnostics via acoustic emission	10.1049/ic:19990724
+285119	Inversion of elastic waveform data in anisotropic solids using the delta-function representation of the Green’s function	10.1121/1.424384
+285125	Acoustic Emission Waves in Perfect-Bonded Bimaterial Plates: Numerical Simulations and Experiments	10.1115/1.2930220
+285504	On the Fatigue at Very High Frequency - Part I: Theoretical and Variational Formulation	10.1115/1.2903393
+285865	Cascade cross modulation due to the nonlinear interaction of elastic waves in samples with cracks	10.1134/s1063771008030160
+285907	At-sea measurements of acoustic elastic scattering by a 1.5m-long cylinder made of composite materials
+286442	The application of acoustic emission monitoring to the detection of flow conditions in centrifugal pumps
+286798	Acoustic scattering of a complex target with partially solid-filling immersed in water: numerical simulation and experim	10.7498/aps.65.184301
+287005	Structural Materials. Acoustic Emission Waveform Analysis in Two-Dimensional Models.	10.2472/jsms.45.1055
+291508	Analysis of the Anisotropy of Sound Propagation Velocity in Thin Wooden Plates Using Lamb Waves	10.3390/polym16060753
+291685	The natural frequencies of AISI 316 stainless steel and analytical simulation of a Lamb wave excited by a point source	10.1016/j.wavemoti.2022.103085
+294146	Quantitative nondestructive evaluation of thin plate structures using the complete frequency information from impact tes	10.12989/sem.2008.28.5.525
+294342	Source and defect localization in thin elastic plates of arbitrary geometry using eigenmodes	10.1016/j.ymssp.2022.109706
+294495	Coupling coefficients of glass/epoxy laminates under off-axis tensile conditions: Experimental verification	10.1016/j.polymertesting.2017.08.041
+295030	Spectral analysis and semi-analytical finite element method for Lamb wave simulation
+295046	Characterization of viscoelastic moduli and thickness of isotropic, viscoelastic plates using multi-modal Lamb waves	10.1016/j.ndteint.2024.103095
+295055	Anisotropy Effects on Lamb Waves in Composite Plates	10.1007/978-1-4613-0817-1_25
+295141	INHOMOGENEOUS INTERFACE WAVES IN A THIN LAYER BETWEEN HALF SPACES AND THEIR RELATIONSHIP TO LAMB WAVES	10.1063/1.3362149
+295192	Study on lamb wave propagation characteristics along the grain of thin wood sheet	10.37763/wr.1336-4561/66.1.141152
+295250	Coda reconstruction from cross-correlation of a diffuse field on thin elastic plates.	10.1103/physreve.96.032137
+298995	ELECTROMAGNETIC METHOD OF ELASTIC WAVE EXCITATION FOR CALIBRATION OF ACOUSTIC EMISSION SENSORS AND APPARATUS
+299031	Acoustic emission (AE) fatigue-crack source modeling and simulation using moment tensor concept	10.1117/12.2559958
+299043	Mode Conversion and Energy Transmission Ratio of Elastic Waves	10.5050/ksnve.2010.20.3.296
+299058	Nonlinear Elastic Waves in a Solid Isotropic Wedge with Defects	10.1134/s106378421803012x
+299106	A Generic Hybrid Model for the Simulation of Three-Dimensional Bulk Elastodynamics for Use in Nondestructive Evaluation	10.1109/tuffc.2016.2535369
+299140	A Wronskian method for elastic waves propagating along a tube	10.1098/rspa.2021.0202
+299143	Development of a Method for Studying Biomechanical Properties of the Chest Wall Using Low-Frequency Elastic Waves	10.1007/s10527-013-9346-5
+299157	Finite integration technique for coupled acoustic and elastic wave simulation and its application to noncontact ultrason	10.1250/ast.35.260
+299184	Semi-Analytical Finite-Element Analysis for Free and Forced Wave Propagation Using COMSOL and LiveLink for Matlab	10.3390/vibration6020022
+299185	On Use of Slots in Modelling Cracks in Ultrasonic Testing	10.1134/s1061830922020036
+299216	Estimation of the Filling Distribution and Height Levels Inside an Insulated Pressure Vessel by Guided Elastic Wave Atte	10.3390/s21010179
+299265	Adhesion Study in Metal-ceramic Systems of Dental Restoration by Acoustic Emission☆	10.1016/j.mspro.2015.05.019
+299298	Investigation of guided wave dispersion characteristics for fundamental modes in an axisymmetric cylindrical waveguide u	10.1080/15376494.2020.1777601
+299300	Characterization of Engineering Elastic Parameters of Oriented Strand Board (OSB) Manufactured from Poplar (Populus delt	10.5552/drvind.2020.1908
+299581	Computer modeling of acoustic standing waves in the coolant of nuclear power plants	10.1088/1742-6596/1421/1/012041
+303866	Numerical modeling of ultrasound beam forming in elastic medium	10.1016/j.procs.2017.08.034
+303917	The Distribution of Air-coupled Transducer Energy Among the Traveling Waves Excited in a Submerged Elastic Waveguide	10.1134/s1063771019060034
+303936	Identification of multiple cracks based on optimization methods using harmonic elastic waves	10.1007/s10704-011-9649-z
+305806	Reconstruction of smooth shape defects in waveguides using locally resonant frequencies	10.1088/1361-6420/acc7c0
+307250	Electromechanical coupling in elastomers: a correlation between electrostatic potential and fatigue failure.	10.1039/d1cp02442f
+309156	A numerical method for the simulation of NDT experiments in an elastic waveguide	10.1007/978-3-540-89105-5_12
+309191	Scatter of a plane elastic wave by a rough crack edge	10.1134/s1061920809020034
+309209	Technique of Measurements of Elastic Wave Attenuation Parameters	10.1023/b:runt.0000011623.75582.cc
+309261	The Diffraction of Elastic Waves on the Tip of Slots	10.1023/a:1014701424653
+309286	Acoustic Emission (AE) and Nonlinear Elastic Wave Spectroscopy (NEWS) for Online Monitoring of Concrete Curing	10.4028/www.scientific.net/amr.13-14.213
+309303	Elastic Wave Propagation in Circumferential Direction in Anisotropic Pipes	10.1115/imece2001/nde-25803
+309305	Elastic Wave Signal Characteristics of SiC Ceramics with Crack Healing Ability by Wavelet Analysis	10.4028/www.scientific.net/kem.297-300.2046
+309321	Elastic Wave Propagation in Corrugated Wave Guides
+309323	Application of the boundary element method to elastic wave scattering problems in ultrasonic nondestructive evaluation	10.31274/rtd-180813-9242
+309642	Influences of upsetting on the propagation characteristic of the elastic wave in the countersunk head riveted joints	10.1016/j.apacoust.2023.109406
+309678	The computerized system of processing of measurements of longitudinal and transverse velocities of ultrasound
+309812	Laboratory Studies of Surface Waves Using a Laser Doppler Vibrometer	10.3997/2352-8265.20140030
+309819	Ultrasonic Characterization of Elastic Anisotropy in Composites: Case Study of CFRP	10.3139/120.100921
+310172	Elastic guided waves in plates with rough surfaces	10.1063/1.117260
+310425	APPLICATION OF ACOUSTIC EMISSION TO DETECT DAMAGE IN CONCRETE STRUCTURES, ILLUSTRATED WITH FULL SCALE EXAMPLES
+310827	Theoretical Analysis of Wave Propagation in Woven Fabric Composites	10.1177/002199839903301204
+310919	Near-field ray acoustic response of submerged elastic spherical shells	10.1121/1.410437
+311104	On the determination of ultrasonic waves emitted from transducers using laser measurements with applications to defect d	10.2208/journalam.4.145
+311446	Dispersion of Elastic Waves and the Nondestructive Testing of Composite Materials	10.1520/stp36909s
+311451	A study on the FRP composite’s matrix damage resistance by means of elastic wave propagation analysis	10.1016/j.compstruct.2022.115935
+311466	Propagation of Guided Elastic Waves in Orthotropic Plates	10.1007/978-1-4613-0817-1_24
+311767	Computational structural acoustics applied to scattering of sound by spherical shells	10.1121/1.404260
+311865	A study of curvature effects on guided elastic waves
+311977	Crack propagation imaging by the ISIS camera and a video trigger system	10.1117/12.703310
+311982	Numerical modeling of acoustic emission sources and wave propagation in concrete
+313261	Coupling of Lamb waves at a tee junction	10.1109/ultsym.1999.849462
+314384	Flexural Wave Propagation in Slowly Varying Random Waveguides Using a Finite Element Approach	10.1088/1742-6596/744/1/012198
+314491	A novel theoretical and computational framework to quantify dielectric relaxation effects on lamb waves in piezocomposit	10.1016/j.ijengsci.2025.104260
+315718	Reconstruction of Dispersive Lamb Waves In Thin Plates Using a Time Reversal Method
+315940	Ultrasonic lamb waves in a thin plate	10.1117/12.484450
+316350	Air-Coupled Ultrasound Spectroscopy Air Parameters Compensation Technique	10.1109/jsen.2024.3369508
+317073	Lamb Wave Propagation in Laminated Composite Structures
+317074	The reflection of the Lamb wave in a semi-infinite plate
+317093	MODE CONVERSION AND SCATTERING PROPERTIES OF LAMB WAVES NEAR LOCALIZED CRACKING
+317099	Decomposition of Fundamental Lamb wave Modes in Complex Metal Structures Using COMSOL ®
+317114	GLOBAL MATRIX AND ITS APPLICATION TO STUDY ON LAMB WAVEPROPAGATION IN LAYERED ANISOTROPIC COMPOSITE PLATES
+317163	Leaky helical flexural wave backscattering contributions from tilted water-filled cylindrical shells.	10.1121/1.1526471
+317189	Reverberation of flexural waves scattered by a local heterogeneity in a plate.	10.1121/1.4954747
+317202	Multiple scattering of Lamb waves by multiple corrosion pits in a plate	10.1117/12.915127
+317261	Analytical computation of the dominant dispersion trend of Lamb waves in plate-like structures with an improved dynamic 	10.1002/stc.3103
+317313	On the possibility of propagation of pipe and lemb waves in cylindrical wells filled with liquid	10.1088/1742-6596/1921/1/012099
+317315	Identification of wood species and duration of exposure in weathered wood using guided wave propagation	10.1080/17480272.2022.2092771
+317349	Propagation characteristics of flexural wave and the reflection from vertical cracks during pipe-pile integrity testing	10.1002/nag.3362
+317759	A coupled-mode formalism for elastic waveguides	10.1088/0022-3727/7/10/305
+321927	Amplitude-phase distortion of the normal high-frequency shear waves in homogeneous elastic waveguide with weakly rough s	10.33018/70.2.3
+321948	Propagation of elastic waves in adhesive contacts: experiment and numerical model	10.3389/fmech.2024.1400366
+322030	A Hybrid T Matrix/Boundary Element Method for Elastic Wave Scattering from a Defect Near a Non-planar Surface	10.1007/s10921-012-0130-3
+322067	Acoustic Emission	10.1007/978-3-030-72192-3_7
+322238	Numerical investigation of near and far field ultrasound transducer radiation characteristics in concrete	10.58286/27199
+322258	Biophysics of Chest Vibrations	10.24218/jatpr.2017.09
+322294	Wedge elastic waves, with applications to ultrasonic non-destructive testing
+330633	The Helmholtz problem in slowly varying waveguides at locally resonant frequencies	10.2139/ssrn.4049395
+334749	COMPUTED IMAGING WITH ELASTIC WAVES	10.1016/b978-0-444-87450-4.50039-4
+334825	복합재 구조물의 비파괴 평가를 위한 탄성파 전파 특성 연구 - 실험적 접근 ( A Study on Elastic Wave Propagation for Nondestructive Evaluation of Composi
+334906	Finite Element Simulation of Elastic Wave Propagation in a Concrete Plate-Modeling and Damage Detection
+335035	Parallel Hybrid Algorithm for Three-Dimensional Elastic Wave Scattering in Steel Pipes	10.1115/1.1762449
+335073	Scattering of Elastic Waves from Inhomogeneities in Solids - Application to Ultrasonic NDT
+335329	Modeling of elastic wave scattering by a hole in a half-space	10.1117/12.774422
+337132	Simulation of ultrasonic testing of complex-structured materials and components	10.1109/ultsym.1999.849517
+337172	Acoustic reflection calculation using transfer matrices	10.1111/j.1365-246x.1994.tb03967.x
+337199	Analysis of finite periodic waveguides for elastic waves using finite-element method	10.1002/ecjb.4420700604
+337422	Propagation of elastic waves in a fluid-loaded anisotropic functionally graded waveguide: Application to ultrasound char	10.1007/978-3-540-89105-5_36
+337659	SURFACE RESPONSE OF ISOTROPIC AND ANISOTROPIC LAMINATES TO ACOUSTIC EMISSION SOURCES	10.1080/10589759808953040
+338139	Ultrasonic monitoring of hydraulic fracturing experiments	10.3997/2214-4609.201411399
+338360	Elastic Wave Eigenmode Solver for Acoustic Waveguides	10.48550/arxiv.1707.06287
+338606	Elastic wave propagation in thick-walled hollow cylinders for damage localization through inner surface sensing	10.1016/j.ultras.2023.107027
+338614	Non-stationary elastic wavefields from an apodized normal transducer. Near-field asymptotics and numerics
+338759	Viscoelastic Wave Propagation in Anisotropic Media With Application for Composite Cure Monitoring	10.1115/imece1994-1051
+339335	Analysis of the space-time dynamics of acoustic fields on the surface of a solid	10.1134/s1063771008010132
+339481	Effects of a Fracture on Ultrasonic Wave Velocity and Attenuation in a Homogeneous Medium	10.1520/gtj20180200
+343550	Crack Detection of Thin Plate Structures Utilizing Measured Vibration	10.1016/j.proeng.2011.07.192
+343601	Microcomputed tomography (microCT) and histology of the mandibular canal in human and laboratory animals.	10.1016/j.morpho.2018.08.004
+343671	One Sensor Source Localisation of Acoustic Emissions in thin Plates Using Mode Analysis	10.1784/insi.2019.61.5.264
+344868	Automatic detection of fractures during tensile testing using vibroacoustic sensors	10.3390/ecsa-3-p001
+344966	Subsonic lamb waves in anisotropic layers	10.1016/s0021-8928(01)00033-8
+344971	Lamb wave propagation in laminated composite plates
+344973	Numerical Calculation for Lamb Wave Frequency Equation
+344989	Feasibility of bone assessment with leaky lamb waves in a bone phantom
+345003	Lamb Wave Plate Parameters from Combined Impact-Echo and Surface Wave Measurement
+345005	Experimental investigation of Lamb waves in transversely isotropic composite plates
+345015	The Determination of Group Velocity of Lamb Wave S0 Mode in Composite Plates with Anisotropy
+345021	Transmission of Lamb wave in a micro-mechanically piezoelectric fiber-reinforced composite plate	10.1016/j.wavemoti.2024.103307
+345022	Attenuation Of Ultrasonic Rayleigh-Lamb Waves By A Symmetrical Embedded Crack In An Elastic Plate
+345050	Theoretical analysis of the dispersion of Lamb waves forming a wave packet of finite-bandwidth using the method of multi	10.1016/j.ijsolstr.2021.111268
+345068	A Graphical Edge Method to Solve Dispersion Equation of Lamb Waves	10.1007/978-3-642-54236-7_52
+345078	Transient Lamb wave velocity determination using holographic mapping of spatial features of propagating waves	10.1007/978-1-4684-5772-8_69
+345079	Lamb Wave Propagation in Multilayered Anisotropic Solids and its Application Towards Imaging Material Defects	10.1007/978-1-4615-1943-0_3
+345095	Propagation of Lamb Waves in a Pre-Stressed Plate	10.4028/www.scientific.net/amm.66-68.413
+345111	Use of Spectra of Normal and Tangential Displacement Components in Lamb Waves for Separating Single-Mode Components	10.1023/a:1023809007174
+345140	Generalized representations and universal aspects of Lamb wave dispersion relations	10.1117/12.847673
+345143	Laser-Generated Lamb Waves Propagation in Multilayered Plates Composed of Viscoelastic Fiber-reinforced Composite Materi	10.1007/s10765-016-2073-x
+345162	Numerical and experimental deviation of monochromatic Lamb wave beam for anisotropic multilayered media	10.1063/1.1472809
+345207	Method for assessing the rigidity characteristics of building structures using flexural waves	10.23968/1999-5571-2022-19-3-28-34
+345308	Post-tensioning tendon force estimation of in-service prestressed concrete structure using cylindrical lamb waves	10.1177/14759217241233930
+351311	Simulation of NDT Inspection in 3 D Elastic Waveguide Involving Arbitrary Defect
+351319	Prediction of elastic wave propagation in composite bars using deep learning techniques	10.1016/j.matlet.2023.135277
+351362	Bolted Joint Monitoring Using the Elastic Wave Propagation	10.1007/978-981-13-8331-1_17
+351377	On the relation of periodic acoustic emission pulses to slow solitary elastic waves (SSEW): Experiments with radiation-d	10.3103/s1068335611060042
+351405	Identification of Wrinkle States in Membranes Based on Dispersion of Elastic Wave	10.2322/tastj.10.pc_1
+351453	Non-destructive evaluation of steel rebars corrosion in concrete beams	10.1556/606.2022.00683
+351548	Features of ultrasonic non-destructive testing models of rectangular anisotropic elastic waveguides with a membrane coat	10.1088/1742-6596/1679/4/042039
+351571	Well-posedness of wave scattering in perturbed elastic waveguides and plates: application to an inverse problem of shape	10.1098/rspa.2022.0646
+351577	The sensitivity of Acoustic Emission (AE) for monitoring the effect of SAPs in fresh concrete	10.1051/matecconf/202337804006
+351604	Deformation Inspection and Safety Assessment Method of Buried Flexible Pipeline in Service	10.1088/1757-899x/1043/4/042043
+351628	Grid dispersion and filtering in broadband acoustic emission (AE) source modeling	10.7494/978-83-66727-48-9_10
+351637	Accurate Modeling and Wave Propagation Analysis of Cracked Slender Structural Members by the Spectral Element Method	10.1155/2023/5569434
+351653	The Application of Acoustic Emission Technique to Monitor the Early Setting Process of Cement Pastes	10.1051/matecconf/201930304002
+351654	Acoustic waves scattered by elastic waveguides using a spectral approach with a 2.5D coupled boundary-finite element met	10.1016/j.enganabound.2019.04.033
+351701	Average Frequency - RA Value for Reinforced Concrete Beam Strengthened with Carbon Fibre Sheet	10.1051/matecconf/20164702010
+351795	Noncontact inspection of the curing process of cementitious materials by laser Doppler vibrometry	10.1117/12.2558050
+351864	Acoustic emission method in the delayed fracture mechanics of structural materials	10.1016/j.prostr.2019.07.037
+351881	Analysis of the Repeatability of the Pencil Lead Break in Comparison to the Ball Impact and Electromagnetic Body-Noise A	10.58286/29911
+351981	Calculation of normal and leaky modes in planar waveguides based on a semi-analytical spectral element method	10.1002/essoar.10507890.1
+352313	Real-Time Monitoring of Pellet Plastication in a Full-Flight Screw and Kneading Disk Elements of a Co-Rotating Self-Wipi	10.3390/polym15051140
+359845	Fatigue crack identification by dynamic analysis of elastic wave propagation
+360123	An Efficient Semi-Analytical Scheme for Determining the Reflection of Lamb Waves in a Semi-Infinite Elastic Waveguide	10.3390/app12136468
+360238	Failure behavior of laminated composite plates under anticlastic bending	10.1177/07316844221118633
+360353	Mechanical Behavior and Plastic Instabilities of Compressed Al Metals and Alloys Investigated with Intensive Strain and 	10.5772/19694
+369176	Leak Location Identification of Water Pipes Using Elastic Waves	10.4028/www.scientific.net/kem.270-273.965
+369182	ANALYSIS OF ULTRASONIC ELASTIC WAVES IN VIBROTHERMOGRAPHY USING FEM
+369301	Development of disc shaped piezo-ceramic plate transducer for elastic wave measurements in laboratory soil specimens (特集	10.11188/seisankenkyu.61.1075
+369313	Bie Analysis of Elastic Wave Scattering by a Nonlinear Interface	10.1007/978-1-4615-3344-3_4
+369315	Three Dimensional Scattering of Elastic Waves by Surface Corrosion Pits	10.1007/978-1-4613-0817-1_8
+369469	Investigation of Longitudinal Elastic Wave Propagation Through Intersecting Welded bars	10.51400/2709-6998.2507
+369499	Theoretical foundations of ultrasonic nondestructive testing of multilayer articles manufactured from composites with ru	10.1134/s1061830906120023
+369514	Experimental analysis of elastic wave propagation in a rectangular plate by longitudinal end-impact.	10.1299/kikaia.52.1669
+369557	Crack identification based on optimization methods using harmonic elastic waves	10.1007/s10704-009-9394-8
+369830	Experimental studies of circular viscoelastic waveguide absorbers for passive structural damping.	10.1016/j.bjps.2006.11.005
+369854	TUBE WAVE DETECTING METHOD
+370033	Acoustic Emission Monitoring of Fatigue Crack Growth in HSLA-80 Steel Box Beams
+370287	Ultrasonic wave propagation on an inclined solid half-space partially immersed in a liquid
+370755	A study on the characterization of the accelerometers using Davies' bar technique. 1st report. The estimation of the fre	10.1299/kikaic.57.143
+371340	Transient fields of pulsed transducers in solids	10.1007/bf01606418
+371791	Inversion of circumferential elastic waves for characterization of concrete pipes	10.1016/j.wavemoti.2024.103272
+371849	Ultrasonic Benchmark Problem 2002: Measurements and Numerical Experiments	10.1063/1.1711798
+371944	Ultrasonic-Based Condition Assessment of Wooden Utility Poles
+372212	Models of Ultrasonic Bulk Wave Propagation in Thermosets with Spatially Varying Viscoelastic Properties	10.1063/1.1916816
+372469	A Method to Design Pumping Pipeline Considering Water Column Separation Phenomenon	10.7132/jrcsa.kj00000795221
+372694	Transient response of quasi-isotropic fiber composite laminates to internal line sources	10.1121/1.1315289
+372755	Acoustic emission generated during drying
+373374	Enhancing analysis techniques for composite materials; Proceedings of the Symposium, ASME Winter Annual Meeting, Atlanta
+373566	ABOUT HEAD WAVES AND UNDER-SURFACE LONGITUDINAL WAVES, RADIATED BY THE NORMAL PROBE WHICH IS TAKING PLACE ON A FREE FLAT	10.14489/td.2021.04.pp.004-019
+373745	Extensions of the beam propagation method and applications in analysis of guided electromagnetic and elastic waves
+374227	Acoustic emission testing of aboveground petroleum storage tanks: Risk assessment and lessons learned	10.1002/prs.11476
+374278	Non destructive online evaluation of concrete hardening using acoustic emission and harmonic wave spectroscopy
+374413	Influence of diffraction effects on attenuation measurement using pulse transmission method	10.1088/1742-2140/aab8a4
+374492	The Application of Acoustic Emission to Monitor Pulverised Fuel Flows	10.1115/imece2005-80912
+375251	Three-dimensional scattering of time harmonic elastic waves from axisymmetric surface indentations in a half-space
+375403	Source Influences on the Excitation of Guided Elastic Waves in Anisotropic Layers
+375414	Towards Continuous Railway Monitoring: A Concept for Surface Crack Assessment Based on Surface Acoustic Waves
+375472	ELASTIC-WAVE SCATTERING BY A PLANE CRACK: FLAW DETECTION APPLICATION	10.31857/s2686740023020013
+375520	Numerical model for damage identification in brittle materials monitored by Acoustic Emission acquisition systems	10.21014/tc4-arc-2022.093
+375599	Structural Materials. Impact-Echo Technique for Grouting Performance in Post-Tensioning Duct.	10.2472/jsms.48.870
+375684	Some theoretical and experimental aspects of the generation of guided elastic waves using finite sources	10.17918/00000659
+375735	Transcranial ultrasound modeling using the spectral-element method	10.1121/10.0034474
+375883	TIME REVERSAL OF ACOUSTOELASTIC LAMB WAVES	10.17771/pucrio.acad.38795
+376429	A Sylvester equation approach for the computation of zero-group-velocity points in waveguides	10.1007/s00466-025-02656-8
+376722	Implementation of a dynamic ray tracing method in CIVA HealthCare HIFU simulation platform-Application to the propagatio	10.1121/1.5067750
+376980	Coupling coefficient G for the Fabry-Perot representation of backscattering from spheres and cylinders: Quantitative GTD	10.1121/1.2024113
+379371	Wave propagation in laminated structures with imperfect contact between sublayers: spring boundary conditions and experi	10.1121/2.0001064
+380972	Simulation of inplane and out of plane AE source in thin plate
+380977	One sensor linear location using dispersive A0 mode in thin plates	10.1007/s10853-005-1365-5
+381003	Damage detection for an elastic thin plate based on Gauss curvature modal difference
+381040	Nondestructive Damage Identification of Free Vibrating Thin Plate Structures Using Micro-Genetic Algorithms
+381043	Experiment on Guided Waves Propagation in Thin Plate through Wavelet Transformation and Modal Acoustic Emission
+381330	Damage Detection of Thin Plates Using GA-PSO Algorithm Based on Modal Data	10.1007/s13369-016-2398-6
+381505	A novel crack depth quantification index based on acoustic emission modeling of thin plate cracks	10.1016/j.measurement.2026.120888
+381507	DAMAGE DETECTION IN THIN PLATES USING A GRADIENT-BASED SECOND-ORDER NUMERICAL OPTIMIZATION TECHNIQUE
+381909	Damage identification of thin plates using multi-stage PSOGSA and incomplete modal data	10.1080/27690911.2022.2080206
+381995	Simulations of S-waves from the piezoelectric source to the receiver to assist in laboratory measurements of rock proper	10.1190/geo2023-0369.1
+383312	Lamb wave evaluation of concrete plates
+383321	Lamb Wave Propagation Modeling Using Cellular Automata
+383329	A PC Simulation Of The Propagation Of The Lamb Waves In Pipes	10.2495/ac030371
+383349	Lamb Wave Propagation in Complex Geometries - A Minimal Model Approach
+383363	The inadequacy of elastic properties from tensile tests for Lamb wave analysis
+383369	Numerical Calculation and Experimental Validation for Lamb Wave Dispersion Curves
+383374	Inverse Algorithm in Estimation of Elastic Properties of Materials Using Lamb Waves
+383379	Research on relationships between Lamb wave velocity and static stress in metal plate
+383387	Dispersion property of ultrasonic Lamb wave in solid-liquid-solid three-layered structure
+383405	Peri-ultrasound theory for Lamb wave propagation across an interface-debonded bi-material plates	10.1016/j.camwa.2025.06.002
+383406	Defect modes and localisation of quasi-Lamb waves along a sidewall of corrugated aluminium plates	10.1016/j.wavemoti.2023.103146
+383427	Experimental Studies on Lamb Wave Propagation at Various Boundary conditions: Application on a Thin Finite Plate
+383471	NUMERICAL SIMULATION OF LAMB WAVE PROPOGATION IN ISOTROPIC LAYER	10.22337/2587-9618-2019-15-2-14-23
+383513	Excitation of Spatially Developed Lamb Waves by a System of Body and Surface Loads (Part 1)	10.1007/s10778-019-00990-y
+383524	Fast evaluation of lamb wave scattering by time harmonic FEM simulation	10.1109/ultsym.2009.5442068
+383557	GUIDED WAVE IN ULTRA-THIN LAYERED COMPOSITE STRUCTURE WITH WEAK AND SLIP INTERFA CE IN DIFFERENT DEPTH	10.7498/aps.49.1297
+383630	FLEXURAL WAVE PROPAGATION AND DYNAMIC STRESS CONCENTRATION IN A MULTI-STEPPED PLATE USING ACOUSTICAL WAVE PROPAGATOR MET	10.1504/ijvnv.2004.004080
+383632	Plotting Lamb waves dispersion curves of an aluminum plate by the Semi-Analytical Finite Element (SAFE) method and compa	10.1051/itmconf/20224802006
+383678	Erratum to “Lamb Waves and Adaptive Beamforming for Aberration Correction in Medical Ultrasound Imaging”	10.1109/tuffc.2020.3045936
+384412	The determination of propagation path lengths of dispersive flexural waves through structures	10.1016/0022-460x(81)90389-8
+392423	Acoustic ghost diffraction	10.1063/5.0268818
+393037	Fire damage diagnosis of locally heated mortar by elastic wave source scanning method	10.1250/ast.44.328
+393063	503 Experiments for a Health Monitoring of a Structure using Accurately Controlled Elastic Waves	10.1299/jsmekansai.2013.88._7-9_
+393068	Elastic Waves Simulation on Aircraft Subcomponent for test correlation using piezoelectric sensors
+393090	The influence of the configuration of the fiber-metal laminates on the dispersion relations of the elastic wave modes	10.21008/j.0860-6897.2020.2.02
+393129	A reed switch as a source of elastic waves in laboratory experiments	10.3103/s0747923913010088
+393132	Quantifying Penetration Depth of Damage in Concrete Structures Using Nonlinear Elastic Wave Spectroscopy	10.1007/978-1-4614-6570-6_27
+393133	Transverse Crack Detection for a Rotating Shaft with Variable Cross-section Based on Propagation Characteristics of the 	10.3901/jme.2020.10.042
+393144	Simulation of the propagation of elastic waves through multilayer structures	10.1109/mwent.2018.8337218
+393181	Fully-Tensorial Elastic-Wave Mode-Solver in FEniCS for Stimulated Brillouin Scattering Modeling.
+393241	Waveform conversion characteristic analysis of elastic waves in a hull grillage structure	10.1177/10775463241248292
+393254	Detection of Defects in Layered Concrete Based on Rayleigh Surface Wave Method	10.4028/www.scientific.net/kem.815.210
+393263	Fractional Fourier analysis of elastic wave scattering in inhomogeneous materials	10.1117/1.oe.55.11.110501
+393309	Experimental, analytical, and numerical study of transient elastic waves from a localized source in an aluminium strip	10.1016/j.apacoust.2021.107983
+393311	Speed of Surface Elastic Wave Propagation over the Human Chest	10.3103/s1541308x20010033
+393356	Nonlinear acoustics measurements of intact and damaged samples: fast and slow dynamics	10.1109/ultsym.2019.8926141
+393366	Interaction of a Guided Wave with a Crack in an Embedded Multilayered Anisotropic Plate: Global Matrix with Laplace Tran	10.1016/j.phpro.2015.08.217
+393434	Numerical Modeling and Approximation of the Coupling Lamb Wave Propagation With Fluid-Structure Interaction Problem	10.1115/imece2018-87448
+393435	Modeling of wheel-rail coupling contact by submodeling technique for elastic wave propagation	10.23919/chicc.2017.8028181
+393438	Methodological Aspects of Studying the Parameters of Elastic Waves and Controlling the Standard Form of Acoustic Emissio	10.1134/s1063784223080170
+393480	Capabilities of acoustic methods in testing of interference-fit joints	10.1051/matecconf/201821603007
+393496	Evaluation of the Surface Condition of Spur Gears Using the Acoustic Emission Method	10.2320/matertrans.i-m2019851
+393504	Numerical modeling of elastic wave propagation in prestressed helical waveguides with the safe method
+393531	An Approach to Acoustic Emission Technique Applications to Evaluate Damage Mechanisms in Composite Materials	10.1051/matecconf/20153003009
+393555	An analysis of the propagation of impact elastic waves in isotropic and anisotropic materials	10.1080/00405000.2020.1831788
+393557	Detecting degradation in reinforced concrete subjected to uniaxial compression, using the parameters of electric respons	10.1080/09349847.2018.1522404
+393573	A numerical method for the scattering by defects in axisymmetrical open elastic waveguides	10.1016/j.proeng.2017.09.495
+393574	Self-healing evaluation through ultrasonic measurements and 3D numerical simulations	10.1051/matecconf/202337804005
+393613	PyCalibrAE: An Open-Source Toolbox for Broadband Calibration of Ultrasonic Sensors	10.1109/jsen.2025.3599798
+393660	Method for calculating multiwave scattering by layered anisotropic media	10.1016/j.wavemoti.2020.102664
+393690	Inversion of impact-echo data using a shape optimization approach	10.1007/s11081-025-09957-0
+393692	Detection of subsurface cracks in mesostructure models of concrete using Rayleigh wave propagation	10.1088/1361-6501/adb86e
+393693	Dimensionless Parameters for Waveform Characterization of Acoustic Emission Signals: Application to Sedimentation and So	10.3390/sym15122094
+393760	Influence of ultrasonic frequency on the evaluation of self-healing and repair in concrete	10.1051/matecconf/202337801002
+393890	Performance of acoustic emission and digital image correlation for fracture analysis in cementitious mortars under fatig	10.58286/27192
+394318	Elastic wave simulation based on modal excitation in 3D medium	10.21595/jve.2016.18101
+394661	Analysis of acoustic emission signals during bending deformation of magnesium alloy sheet	10.1080/10589759.2025.2496433
+394662	The correlation of microstructure and fracture mechanism to acoustic emission detection in railway track materials under	10.1080/10589759.2024.2448223
+394706	Demolition of Reinforced Concrete by Steam Pressure Cracking System	10.32732/jma.2022.11.1.1
+406760	Discussion on Elastic Wave Sources for AE Sensor Calibration at Low Frequency	10.1007/978-3-030-12111-2_1
+421325	Effect of damage in low-cycle fatigue on the speed of elastic waves	10.1007/bf00727245
+421428	Optimization of chaotic cavities transducers for time reversal nonlinear elastic wave spectroscopy
+421447	Examination of the propagation of elastic waves in pipes with a liquid in acoustic emission leak testing
+421528	Evaluation of Wood Products Based on Elastic Waves	10.1007/978-1-4615-4847-8_88
+421538	Elastic Wave Propagation Simulation Using TLM Modeling	10.1007/978-3-540-77600-0_19
+421539	Elastic Wave Scattering from a Rough Strip-Like Crack	10.1007/978-1-4615-5339-7_8
+421564	NEW ABSORBING BOUNDARY CONDITIONS FOR FINITE-DIFFERENCE MODELING OF ELASTIC WAVES	10.1007/978-1-4615-1987-4_23
+421571	On The Direct and Inverse Elastic Wave Scattering Problem to Characterize Damage in Materials	10.1007/978-1-4613-1893-4_3
+421694	Diffraction of an Elastic Wave by a Rough Crack Edge	10.1063/1.1570119
+421723	A NUMERICAL STUDY ON THE PROPAGATION OF TRANSIENT ELASTIC WAVES IN AXISYMMETRIC VESSELS	10.1142/9789812773197_0026
+421798	P2F-9 The Examination of Frequency Dependences of Elastic Waves Velocities and Their Attenuation in Heterogeneous Medium	10.1109/ultsym.2007.412
+421822	Elastic waves in multilayered plate reinforced by inextensible fibres	10.1007/bf00134973
+421835	The Microsensor Technology Using to Identify the Initiation Time of Impact Induced Elastic Waves	10.6180/jase.2002.5.3.01
+421890	A Novel Acoustic Emission Monitoring and Signal Processing to Elucidate the Fracture Dynamics of Hydrogen Assisted Crack	10.5006/c1994-94220
+421912	On the Young's Modulus Measurements of Ceramic and Carbon Fibres using Elastic Wave Propagation Techniques. Comparison a	10.1177/096369350401300204
+421937	Predicting the Integrity of Existing Prestressed Concrete Bridge Deck Using Sonic Method	10.51400/2709-6998.2434
+422691	Three Dimensional FE Analysis of Acoustic Emission of Composite Plate
+422740	Wave Propagation Modelling in Composite Plates	10.4028/0-87849-468-5.89
+422743	High accurate detection of inclined cracks in concrete structures using an acceleration pickup	10.1541/ieejeiss.129.1087
+422933	A Study on Scattered Field of Ultrasonic Wave Using the Boundary Element Method
+423030	Joint Diversion Analysis Using the Dispersion Characteristics of Love Wave and Rayleigh Wave (I) - Constitution of Joint
+423341	Elastic waves in laminated composite plates for application in ultrasonic nondestructive evaluation	10.1016/s0963-8695(96)80248-9
+423465	Analytical and Numerical Predictions of Short Pulsed Elastic Waves on a Half-Space	10.1007/978-1-4613-0817-1_21
+423467	Compression Elastic Wave Velocity and Absorption Measured by Electrical Impedancemetry	10.1007/978-1-4615-9573-1_77
+423737	Low-Frequency Elastic Wave Imaging by Adaptive Combination of Fundamental and Tissue Harmonic Ultrasonic Waves	10.1143/jjap.42.3271
+423852	Investigation of Longitudinal Elastic Wave Propagation Through Intersecting Welded bars	10.51400/2709-6998.2507
+423869	A Pore Response Function Method for Quantitative Evaluation of Hydrogen Attack in Steels.	10.1299/kikaia.57.2843
+423937	3-D Modelings of Radiated Ultrasonic Wave Field from Linear and Matrix Phased Array Transducers and Comparison of Their 	10.1299/kikaia.75.1468
+424182	A focused multi-layered spherical shell with guided wave enhancements	10.1121/1.4809408
+424230	Nondestructive Testing and Applications for Integrity Assessment of Power Plant Facilities by Acoustic Emission Technolo
+424546	Hybrid Numerical-Analytical Scheme for Locally Inhomogeneous Elastic Waveguides	10.23967/wccm-eccomas.2020.173
+424771	Dynamic thermomechanical properties of composites based on thermoelastic wave scattering	10.1007/bf00531254
+425349	Far-Field Analysis of Ultrasonic Testing for an Anisotropic Thick Steel Plate	10.2208/journalam.5.881
+425729	Quasiperiod of variations in the backscattering and total cross sections of spherical shells	10.1121/1.2027572
+425744	3-dimensional forward ultrasonic models for aerospace applications	10.1063/1.5099855
+425774	Dispersion of axially symmetric waves in fluid-filled cylindrical shells	10.1121/1.429206
+425787	Elastic wave propagation in anisotropic pipes in circumferential direction: An analytical study
+426709	Acousto-Ultrasonic NDE of Ceramic Matrix Composites	10.1115/91-gt-286
+426722	Effect of Water Saturation on the Nonlinear Elastic Response of Concrete	10.1121/1.2934092
+427242	Holographic and conventional bistatic synthetic aperture sonar imaging of cylinders: Comparison and ray interpretation	10.1121/1.4782479
+427524	Acoustic Emission Monitoring of Prefabricated and Prestressed Reinforced Concrete Bridge Elements and Structures
+427584	ACOUSTIC EMISSION FROM PLASTIC SOURCES	10.1142/s0218396x01001182
+427634	Estimation of Energy Released from Crack in Concrete using Acoustic Emission and Comparison with the Numerical Results
+427736	Identification of composite material properties by elastic wave propagation methods	10.1016/b978-0-443-15476-8.00001-0
+428119	Investigation of Longitudinal Elastic Wave at Right-Angle Joint of Two Rods	10.51400/2709-6998.2519
+428227	Analysis of the Elastic Wave Behavior in a Cracked Shaft	10.1115/detc2007-35305
+428692	ACOUSTICS OF STRUCTURALLY INHOMOGENEOUS SOLID MEDIA. GEOLOGICAL ACOUSTICS Analysis of the Space-Time Dynamics of Acousti
+428747	Simulations and Experiments on Wire Breakage Monitoring of Cable by Using AE	10.2749/222137809796078630
+429565	Waveform Analysis of Acoustic Emission based on the Boundary Element Method	10.2208/journalam.2.127
+429960	2-D unstructured simulation of acoustic scattering phenomena	10.1109/ultsym.2000.922614
+430363	Coupling of sound with surface waves on fluid-loaded elastic objects described by a generalization of GTD	10.1121/1.2025040
+430596	Numerical evaluation of remaining fatigue life of road bridge deck with data assimilation approach	10.1201/9780429279119-156
+430599	EXPLORING HIGH AND MID-FREQUENCY ELASTIC MECHANISMS IN ACOUSTICALLY ILLUMINATED TARGETS IN WATER
+430629	Ultrasonic Characterisation of the Structure and Properties of Wood.
+431035	Ellipsometry of surface acoustic waves using 3D vibrometry for viscoelastic material characterization by the estimation 	10.1016/j.apacoust.2024.110312
+431154	CALCULATION OF PARAMETERS OF A PULSE ELECTRODYNAMIC OSCILLATOR TO EXCITE OF ELASTIC WAVES	10.15407/publishing2018.51.125
+431215	Fully-Tensorial Elastic-Wave Mode-Solver in FEniCS for Stimulated\n Brillouin Scattering Modeling	10.48550/arxiv.1812.02212
+431497	A Sylvester equation approach for the computation of zero-group-velocity points in waveguides	10.1007/s00466-025-02656-8
+431835	3-D Ultrasonic Transducer Modeling Using the Elastodynamic Finite Integration Technique in Combination with Point-Source
+432499	Finite element based technique for modeling propagative stress waves in axisymmetric viscoelastic waveguides
+432543	Reliability-base monitoring and maintenance of urban railway turnout using acoustic emission
+432819	Contribution to the diagnostics of rock bolts using elastic wave propagation	10.35784/bud-arch.2203
+433052	Comparison between the Tap Model and Sara-2d Results.	10.21236/ada329259
+433102	A Literature Review on the Application of Acoustic Emission to Machine Condition Monitoring
+433780	The use of acoustic emission in improving hardwood timber seasoning productivity	10.25959/23235752
+434965	Acoustic Emission Source Localization in Thin Plates through a Dispersion Removal Approach
+435408	Estimation of the Area of a Reverberant Plate Using Average Reverberation Properties	10.1016/j.phpro.2015.08.065
+437763	Nonlinear response of a closed defect to Lamb waves: perturbation analysis using hybrid finite element method	10.1533/9780081002254.261
+438396	Fresnel width of the coupling regions of generalized leaky Lamb waves and Fermat’s principle	10.1121/1.405945
+438896	Experimental and numerical analysis of Lamb wave transmission through the coronal suture of a dry human skull	10.1121/10.0004462
+438904	Total scattering cross section of an elastic spherical shell: Comparison of exact computations with a GTD model that inc	10.1121/1.2027229
+439040	Leveraging Vibrations and Guided Waves in a Human Skull	10.1115/imece2021-71315
+441968	Computational and experimental studies of shock waves in thin plates	10.1063/1.5117409
+442335	Analysis of acousto-ultrasonic characteristics for an isotropic thin plate	10.1121/1.424660
+442396	Ecoanatomia del ébano sudamericano: “guayacán” (Libidibia paraguariensis, Fabaceae).	10.31055/1851.2372.v52.n1.16907
+443084	Displacement Investigation of KNN-Bitumen-Based Piezoceramics in Asphalt Concrete	10.1155/2018/1924753
+443377	Non-contact Operational Modal Analysis of Thin Plates with Uncertainty Quantification of Identified Parameters: A Compar	10.1007/s42417-025-02042-x
+445454	Lamb Waves Propagation in Concrete
+445455	Lamb Wave Interaction with a T-Joint
+445460	Lamb wave propagation in three-layered composites
+445467	Flexural waves induced by electro-impulse deicing forces
+445470	Estimation of Viscoelastic Properties by Lamb Wave Analysis
+445472	Lamb wave reflection at the end section of a multimode plate
+445480	3D SIMULATION OF LAMB WAVES PROPAGATION IN COMPOSITE MATERIALS
+445529	ACOUSTIC-EMISSION SOURCE LOCATION USING THE LOWER-FREQUENCIES OF FLEXURAL WAVES	10.1142/9789812702593_0036
+445530	Crack detection on beams by time-frequency analysis of transient flexural waves
+445588	Influence of the Viscoelastic Media Properties on the Lowest Lamb Wave Mode Propagation in Pipe
+445603	Inverse determinations of the parameters of three-layered plate using angle probe generated Lamb waves
+445606	Lamb wave propagation investigation in a composite cracked beam based on spectral finite element method
+445617	Dispersion curves for lamb waves using analytical solutions and the scaled-boundary finite element method	10.1063/5.0145019
+445630	ACOUSTIC EXCITATION OF SCHOLTE-STONELEY AND LAMB WAVES ON A REINFORCED CYLINDRICAL SHELL	10.1016/s0218-396x(01)00114-5
+445639	Short Space-Time-Wave Number-Frequency analysis of Lamb wave propagation and conversion at the edge of a plane plate
+445648	Numerical simulation of laser-generated Lamb wave by finite element method in thin transversely isotropic laminate compo
+445650	A graphical method to solve a dispersion equation of Lamb wave: A graphical method to solve a dispersion equation of Lam	10.3724/sp.j.1187.2012.00966
+445657	REFLECTION OF A LAMB WAVE IN A BEVELLED PLATE : ULTRASONIC FIELD DESCRIPTION N. Wilkie-Chancellier, H. Duflo, A. Tinel a
+445718	Study of the Pseudo - Lamb Wave So Generated in Thin Cylindrical Shells Insonified by Short Ultrasonic Pulses in Water	10.1007/978-1-4613-1871-2_17
+445723	On transversal structure of finite amplitude Lamb waves in the atmosphere near the Earth’s surface	10.1121/1.416235
+445767	Analysis of Lamb waves with Spectral Finite Elements	10.1002/pamm.201110301
+445820	Boundary element analysis of Lamb wave scattering by a through-thickness crack in a plate	10.1063/5.0034051
+445854	COMPUTATION OF DISPERSION CURVES OF RAYLEIGH-LAMB WAVES BY NEWTON-RAPHSON METHOD	10.18690/analipazu.13.1.15-32.2023
+445868	The High-frequency Scattering of the S0 Lamb Mode by a Circular Blind Hole in a Plate☆	10.1016/j.phpro.2015.08.284
+445880	Frequency-Dependent Nonreflecting Boundary for Absorbing Lamb Waves Based on Lysmer and Kuhlemeyer Absorbing Boundary	10.1061/jenmdt.emeng-7117
+445883	Lamb waves and fluid-borne waves on water-loaded thin spherical shells	10.1121/1.2026032
+445923	Early monitoring of gas influx of drilling fluid in risers during deepwater drilling using Lamb waves	10.1007/s11770-019-0753-6
+445961	Membrane carrier wave function in the modeling of Lamb wave propagation	10.1007/s13272-012-0060-x
+445966	Rayleigh-Lamb Waves in a Compound Wave Guide. Reflection from and Transmission Through the Vertical Interface between Me	10.1023/a:1012419509377
+445989	Guided Waves in Pipes Versus Lamb Waves in Plates - A Convergence Analysis	10.1115/qnde2022-98270
+446015	A Modified Boundary Element Method for the Scattering Field of Lamb Wave Interactions with a Thinning Defect	10.1109/spawda.2019.8681821
+446101	How to Induce Dynamic Fracture by Focusing Flexural Waves	10.1121/2.0000780
+446132	The propagation of antisymmetric Lamb wave in the hollow cylinder	10.22213/2658-3658-2020-12-23
+446150	Dispersion Analysis and Material Property Identification of a Circular Piezoelectric Ridge Waveguide	10.1115/1.4052572
+446189	Time-Domain Analysis of Echoes from Solid Spheres and Spherical Shells with Separated Transmit-Receive Configurations	10.24425/aoa.2024.148808
+446219	Acoustic scattering of submerged targets from head waves in a shallow-water waveguide	10.1063/5.0272427
+446237	Lamb Waves-Based Computation of Impact Echo Thickness Resonant Frequency: Theory Development and Case Study	10.1155/2024/7811595
+447324	Elastic-Wave Scattering by a Plane Crack: Application of Flaw Detection	10.1134/s1028335823030011
+469506	Atmospheric Dependence of Fractoluminescence and Phononic Emissions in Inorganic Scintillator Fractures
+471449	Selective acoustic emission converter of elastic waves
+471558	Detecting stress changes in an engineering structure with elastic waves
+471589	Nonlinear Elastic Waves for Evaluation of Composite Material Deterioration
+471597	Method for prolonging elastic wave through-the-earth communication distance
+471633	A repair quality control with elastic waves based methods vs. substrate quality	10.1201/b18972-42
+471638	A Numerical Simulation of Elastic Waves for Defect Detection in Composite Plates	10.1166/asl.2012.4028
+471678	Finite element computation of leaky modes in straight and helical elastic waveguides
+471693	DAMADE CHARACTERIZATION OF AGEING INFRASTRUCTURES BY MEANS OF ELASTIC WAVE TECHNIQUES	10.1142/9789814322034_0037
+471702	284. Numerical modelling of nonlinear wave scattering in delaminated elastic waveguides
+471732	Visualization and localization of defects by Nonlinear Elastic Wave Spectroscopy techniques
+471749	Time reversal and nonlinear elastic wave spectroscopy: methods, applications and technologies
+471772	1201 Development of meshless elastic wave analysis method for ultrasonic guided wave inspection	10.1299/jsmecmd.2013.26._1201-1_
+471775	PERFORMANCE OF PLATE TRANCEDUCER HAVING DIFFERENT SURFACE CONDITIONS ON ELASTIC WAVE MEARUSEMENT
+471778	Numerical Predictions of elastic wave scattering from a sub-surface defect in an F-111 wing skin
+471779	Analysis of S 0 / A 0 elastic wave mode conversion phenomenon in glass fibre reinforced polymers	10.1051/matecconf/201818801009
+471806	Effects of Defect Size and Number Density on the Transmission and Reflection of Guided Elastic Waves
+471847	An improved approach to the modelling of guided elastic waves with application to hidden tamper detection
+471848	Propagation of Guided Elastic Waves in Aircraft Structural Elements by the Spectral Finite Element Method
+471850	Effect of Water and Oil Layer on Concrete Surface to Elastic Wave Excitation by Means of Laser Irradiation
+471912	Influences of Upsetting on the Propagation Characteristics of the Elastic Wave in the Countersunk Head Riveted Joints	10.2139/ssrn.4339601
+471972	Experimental and numerical comparison the 2 velocity of elastic waves in nanofibers networks to 3 mechanical characteriz	10.20944/preprints201809.0330.v1
+471991	DEVELOPMENT OF AUTOMATED MEASURING SYSTEM OF NON-DESTRUCTIVE CONTROL FOR MEASURING PARAMETERS OF ELASTIC WAVES IN METALL	10.46960/2658-6754_2021_4_101
+472022	NUMERICAL SIMULATION OF ELASTIC WAVE SCA TIERING FROM THREE- DIMENSIONAL AXISYMMETRIC SURFACE FEATURES Peter H Albach an
+472034	On propagation characteristics of three-dimensional elastic waves guided by thick-walled hollow cylinder and application
+472068	Modeling Elastic Waves by Distributed Point Source Method (DPSM)	10.1201/9781138035942-3
+472150	Elastic Wave Propagation in Wire Cable for Corrosion Monitoring and Evaluation	10.3323/jcorr.63.562
+472255	Obtaining Dispersion Curves of Damped Waves by Employing Semi Analytical Finite Element Formulation	10.1007/978-3-319-24770-0_51
+472327	Abnormal Transmission of Elastic Waves through a Thin Ligament Connecting Two Planar Isotropic Waveguides	10.3103/s0025654422080222
+472421	STUDY ON ESTIMATING MATERIAL PROPERTIES OF LARGE DIAMETER WOOD WITH NON-DESTRUCTIVE TEST USING IMPACT ELASTIC WAVES	10.3130/aijt.24.649
+472450	Green-function Method for Nonlinear Interactions of Elastic Waves	10.1109/ultsym.2019.8926192
+472474	Portable means for diagnostics of products and elements of structures by the parameters of elastic waves of different na	10.37434/tdnk2020.04.07
+472500	Development of the Technology of Vortex Diagnostics to Improve the Safety of Operation of Nuclear Reactors	10.1088/1742-6596/891/1/012173
+472528	MONITORING OF FIBROBLAST AT AN EARLY AGE BY THE METHOD OF ACOUSTIC EMISSION	10.52928/2070-1683-2024-36-1-34-38
+472648	Experimental Study On Acoustic Emission Characteristics of SAP Mortar Self-Healing Process	10.32548/2023.me-04359
+472658	Numerical study of the reflected elastic waves using Rayleigh diffraction integral	10.1088/1757-899x/657/1/012014
+472667	Experimental characterization, modelling and simulation of ae signal due to crack propagation in PMMA	10.58286/27634
+472711	ON THE FEATURES OF REFLECTION OF SHEAR ELASTIC WAVE PULSES FROM A VERTICAL CRACK	10.14489/td.2024.04.pp.004-015
+472777	A repair quality control with elastic waves based methods vs. concrete substrate quality	10.1201/b18972-42
+472820	Crack identification using elastic waves: a boundary element method	10.4149/km_2013_5_311
+472826	The Experiment and Simulation of Propagation of Elastic Waves in Functionally Graded Materials with Defects	10.5151/matsci-mmfgm-090-f
+472894	Lamb modes and Born approximation for small shape defects inversion in elastic plates
+472905	Frequency responses analysis of buried targets under subcritical incidence in bistatic sonar	10.1121/10.0041499
+472911	RESEARCH OF BIOLOGICAL DAIRY PRODUCTS BY ELASTIC WAVES	10.55956/ihqo9212
+472966	A Spectral Collocation Method for the Retrieval of Dispersion Curves of Leaky Lamb Waves Radiating into Elastic Half-Spa	10.32548/rs.2023.070
+472977	Defect Detection and Cause Analysis of Steel Tube Tunnel in Storage Power Station	10.1088/1755-1315/676/1/012135
+472985	Signal detection	10.58286/30242
+472998	Acoustic Emission Measurement and Location Analysis of Acoustic Emission Source for Superconducting Coil Quench During T	10.1115/imece2022-91393
+473066	Scattering effect analysis of elastic wave concentrator based on FRFT	10.12086/oee.2018.170739
+473078	Dispersion curves for guided elastic waves in multi-layered anisotropic media generated with the spectral method	10.1063/1.4914675
+473086	Simulation and analysis of stress wave velocity in nondestructive testing of bolt anchorage system	10.1145/3495018.3501234
+473088	Acoustic Emission Sensors to Monitor Early Onset of Necking During Uniaxial Tension	10.1115/msec2022-85554
+473094	Numerical study of nonlinear elastic wave propagation in locally damaged engineering structures	10.1002/pamm.201900154
+473143	DETERMINATION OF ENGINEERING CONSTANTS OF ELASTIC WAVEGUIDE USING NEURAL NETWORK MODELS	10.25633/etn.2022.06.30
+473198	Qualitative analysis of a 2D multiphysics model for vibration induced heating at closed defects	10.1121/2.0001183
+473213	Investigation on Dispersion Characteristics of Elastic Waves in Steel Strands Based on Floquet Boundary Conditions Metho	10.1115/imece2022-96717
+473246	Mathematical modeling on the propagation of guided elastic waves	10.1556/1848.2020.20017
+473305	ELASTIC WAVE PROPAGATION IN LIQUID FILLED BURIED PIPES	10.25144/24485
+473327	Simplified elastic wave modeling in seven-wire prestressed parallel strands	10.1007/s00707-017-1860-1
+473342	Multi-Sensor Acoustic Parameter Analysis System for Monitoring, and Performance Prediction of Deep Drilling and Stimulat	10.3997/2214-4609.202032042
+473363	Modeling of 3-D elastic waves in nonlinear elastic solids using the iterative nonlinear contrast source method	10.1121/1.5147096
+473370	Numerical modeling of collinear mixing of compressional and shear waves in nonlinear elastic media using the iterative n	10.1121/1.5137662
+473408	Aperture effect on Rayleigh wave measurements on cement media	10.1117/12.2614395
+473452	An iterative method to evaluate one-dimensional pulsed nonlinear elastic wavefields and mixing of elastic waves in solid	10.1121/10.0010448
+473529	Finite Element Modelling of Cracks as Acoustic Emission Sources	10.1007/s10921-015-0278-8
+473534	Non-Destructive Assessment of Fire-Damaged RC Columns by Experimental Modal Analysis and Sonic Testing: Development, Val	10.3390/buildings16112155
+473545	WAVE SCATTERING AT A TAPERED FREE END OF AN ELASTIC PLATE	10.31436/iiumej.v12i3.160
+473571	Modelling of the 3D scattering of elastic waves by complex structures for specimen echoes calculation. Application to ul	10.70675/8a0bf403z8148z4e91za9f3z5eadc9c0e7f8
+473584	Study on Acoustic Emission Characteristics and Instability Evolution Processes of Concrete Under Axial Compression	10.3724/j.gyjzg24010402
+473595	Impact of skull modeling in spectral element simulations of transcranial focused ultrasound	10.1117/12.3082193
+473662	Finite Element Simulation of Elastic Waves for Detecting Defects and Deteriorations in Underwater Steel Plates	10.5574/ksoe.2013.27.3.061
+473663	Micro-, Macromechanical and Aeroelastic Investigation of Glass-Fiber Based, Lightweight Turbomachinery Components	10.1115/gt2020-14951
+473664	Integral representation of time-harmonic solutions to Maxwell's equations with fast numerical convergence
+473672	The feasibility study of the real-time evaluating the total hip replacement (THR) by using acoustic emission	10.1117/12.3008627
+473680	Simulations of Wood Viscoelastic Acoustic Emission Propagation Behavior and Wave Velocity Estimation Based on COMSOL Sof	10.3724/j.gyjzg24040907
+473713	Evaluation of Concrete Fatigue Damage with Elastic Wave-based Measurement Techniques	10.58286/30228
+473753	Гибридный численно-аналитический подход для моделирования антиплоских колебаний многослойных упругих волноводов с множес	10.7242/1999-6691/2025.18.2.11
+473758	Non-Destructive Inspection Method Using Elastic Waves for Quality Management in the Bending Process Region of BFRTP	10.58286/29961
+473765	Acoustic emission monitoring for engineered barriers in nuclear waste disposal	10.58286/29834
+473819	Analysis of the structural behavior of reinforced concrete components with acoustic emission analysis	10.58286/29893
+473846	Void-Coupled Imperfect-Interface Conditions for Lamb Waves in Aluminum Sandwich Plates	10.52783/anvi.v28.6958
+473855	Advanced Acoustic Emission-based SHM for Concrete Structures: Real-Time, High-Precision Imaging of Crack Geometry and Da	10.58286/29814
+473857	DEVELOPMENT OF AN ALGORITHM FOR DIAGNOSING DENTAL DEFECTS IN REDUCERS OF SELF-PROPELLED AGRICULTURAL MACHINES	10.37128/2520-6168-2020-3-2
+473889	Thirteenth International Conference on Recent Advances in Structural Dynamics (RASD)	10.1088/1742-6596/1264/1/011001
+473900	High-frequency backscattering enhancements from elastic cylindrical shells in water: Observations and ray theory	10.1121/1.5136688
+473970	Influences of nano-clay amount on flexure behavior of concrete identified by acoustic emission	10.7764/rdlc.23.1.5
+474002	(Digital Presentation) Anelasticity, Mechanical Spectroscopy, Internal Friction in Radiation and Structural Functionaliz	10.1149/ma2024-019927mtgabs
+474512	Effects of surface roughness on generalised Rayleigh waves in elastic waveguides	10.1016/j.wavemoti.2025.103658
+475099	Retraction notice to “Elastic wave methods for non-destructive damage diagnosis in the axisymmetric viscoelastic cylindr	10.1016/j.measurement.2022.111988
+475309	Evaluation of Condition and Damage in Reinforced Concrete by Elastic Wave Method	10.1007/978-3-319-95711-1_66
+476217	Reverberation-ray analysis of dispersion of elastic waves in a box-girder	10.1109/spawda.2010.5744312
+476448	ФИЗИКО-МАТЕМАТИЧЕСКИЕ АСПЕКТЫ МЕТОДИКИ ИНТЕРПРЕТАЦИИ РЕЗУЛЬТАТОВ НАБЛЮДЕНИЙ АКУСТИЧЕСКОЙ ЭМИССИИ В РАЗРУШАЮЩЕМСЯ ТВЕРДОМ	10.25698/ugv.2025.1.2.13
+476626	Combined Acoustic Emission and Ultrasonic Measurements in Cross Laminated Timber-Steel Composite Beam	10.58286/30270
+476653	SIMORGH-SHM: A Novel Software for Fully Automated and Precise Fracture Monitoring Based on Acoustic Emission Localizatio	10.12783/shm2025/37355
+513155	Three-dimensional elastic wave exploration apparatus and method
+513338	A device for measuring the elastic wave direction geophone for sensitivity
+513634	The Improved Acoustic Emission Test System to Extract Pure Elastic Wave from Combined Signals
+513728	Dynamic Moire interferometry investigations of elastic wave propagation in ASTM A-710 Izod specimens
+513874	[Development of a method for studying biomechanical properties of chest wall using low-frequency elastic waves].	10.1007/s10527-013-9346-5
+514043	Applicability of aperture synthesis method for visualization of reflection position on RC specimen with 8m thickness by 
+514112	Modelling II A Trial of Application to Ultrasonic testing System Development with Finite Element Elastic Waves Propagati
+514339	Imaging focused ultrasound pulses in superfluid helium 4	10.1088/1742-6596/400/1/012069
+514349	Elastic Wave Behavior in Curved Structures with Shape-Adaptive Torsional Waveguide	10.7779/jksnt.2026.46.1.19
+514591	Non-Destructive Evaluation of Hydraulic Conditions in Service Pipeline using Elastic Wave Method	10.58286/27246
+514631	The scattering analysis of elastic wave propagation control based on fractional Fourier transform	10.1109/icspcc.2016.7753741
+514723	Acoustic emission during fracture of ceramic superconducting materials	10.1088/1757-899x/113/1/012020
+514732	Signal Analysis for High Speed Acoustic Data Using Acoustic Emission Analysis Tool	10.21275/v4i12.nov151837
+515211	Approximate Lamb waves in a composite plate reinforced by two families of fibres	10.1177/10812865221104426
+515301	Об использовании пазов для моделирования трещин при ультразвуковой дефектоскопии	10.31857/s0130308222020014
+515370	OS1904 Evaluation of Internal Fracture by Using Elastic Wave	10.1299/jsmemm.2011._os1904-1_
+515372	INVESTIGATION OF THE DEPENDENCE OF THE ELASTIC WAVE VELOCITY ON THE TEMPERATURE OF A NON-NEWTONIAN LIQUID	10.55956/coxa7643
+515388	Acoustic emission testing	10.1016/b978-0-08-102110-1.00010-8
+515406	Time-varying elastic wave mode conversion in vibrating elastic beams with subwavelength nonlinearity	10.1121/10.0016326
+517328	Acoustic backscattering based radius and thickness estimation for thin to thick cylindrical shells submerged in water	10.1115/1.4070531
+519069	Elastic waves in bearing raceways: the forward and inverse problem
+530677	Layer stripping approach to reconstruct shape defects in waveguides using locally resonant frequencies	10.48550/arxiv.2212.07121
+530843	Layer Stripping Approach to Reconstruct Shape Variations in Waveguides Using Locally Resonant Frequencies	10.1137/23m1546336
+557320	Lamb elastic wave element
+557517	On the Methods of Cavity Probe by Means of Elastic Wave
+557531	GUIDED ELASTIC WAVES IN FLUID-LOADED COMPOSITE LAMINATES	10.1016/b978-0-7506-0389-8.50009-3
+557625	Scattering of Surface Elastic Waves by Surface Irregularities
+557739	Nondestructive Test on Structure by Elastic Wave Transfer Function
+557777	Detection of Elastic Waves Using Stabilized Michelson Interferometer
+557947	An Advanced Acoustic Emission Sensor for Transient Elastic Wave Measurements	10.4028/www.scientific.net/kem.270-273.471
+557972	Wavelet Analysis of Elastic Wave for Wall Thinned High-Pressure Service Pipes
+558217	824 The Study on Detection of Delamination Defect in Layered Structures Using Elastic Wave	10.1299/jsmekansai.2009.84._8-24_
+558230	Data transfer by elastic waves in dissipative irregular cavities using time reversed coding
+558300	A HYBRID ELASTIC WAVE METHOD FOR MEASURING ELASTIC CONSTANTS OF FIBER REINFORCED COMPOSITE PLATE
+558336	Development of Elastic Wave Measuring Instrument Based on the Wireless Data Acquisition Technology
+558350	PD17 Finite Difference Simulation of Elastic Wave Propagation in Test Blocks for Ultrasonic Testing
+558437	Modeling and analysis of elastic wave scattering with application to ultrasonic nondestructive evaluation
+558540	2-D Flaws of Material Identification Using Elastic Wave Based on Finite Element Method and Modified Gradient Method
+558554	Elastic wave propagation and dynamic delamination of carbon-fiber/expoxy laminates impacted with magnetic flyer plates
+558593	Influence of the thickness of a layer of contact fluid on the characteristics of elastic waves emitted by a direct trans
+558609	Low Frequency Elastic Wave Diagnosis Method for Detecting the Internal Defects of Concrete Using Metal Magnetostrictive 	10.4028/www.scientific.net/kem.270-273.1645
+558655	Dynamic analysis and online monitoring of concrete curing processes using acoustic emission (AE) and nonlinear elastic w
+558671	Elastic waves in solids, with applications to NDT of pipelines: A.H. Harker Adam Hilger, UK, in association with British	10.1016/0308-9126(88)90373-2
+558695	The effect of the parameters of the electric circuits for generating and receiving elastic waves with direct transducers
+558703	DESIGN AND COMPUTER MODELLING OF SMART COMPOSITE MATERIALS OF THE TYPE LAMINATED METAL-CERAMIC COMPOSITES WITH NEURAL NE
+558949	Mathematical Modelling of the Rayleigh Wave Reception by the System Whith Elastic Waveguide	10.1007/978-1-4613-0383-1_19
+558952	An Evaluation of Attenuation in an Axi-Symmetric Finite Element Model of Elastic Wave Propagation	10.1007/978-1-4613-0817-1_219
+558961	GUIDED ELASTIC WAVES IN PRE-STRESSED SOLIDS FOR THE ULTRASONIC CHARACTERIZATION OF INTERFACIAL ZONES	10.1007/978-1-4615-1987-4_21
+559001	Coherent backscattering for elastic waves in a chaotic cavity	10.1109/ultsym.1999.849502
+559289	Inversion processing of viscoelastic waves to study the fracture dynamics in unidirectional model GFRP	10.1117/12.269863
+559291	Backscatter of elastic wave from a thermally affected inhomogeneous layer	10.1080/01495739708956107
+559389	Linear Elastic Waves: Guided Waves and Dispersion	10.1017/cbo9780511755415.007
+559513	Hybrid Modeling of Elastic Wave Scattering in a Welded Cylinder	10.1063/1.1570121
+559528	Elastic Wave Propagation in Complex Systems - The Interaction of Waves with In-Homogeneities in Impact Echo Testing Stud	10.1063/1.2718120
+559583	Guided elastic waves in infinite free-clamped hollow cylinders	10.1016/j.pnsc.2008.06.015
+559614	Complex effective depth and mode eigenvalues for a layered elastic waveguide	10.1121/1.407899
+559638	Modeling and Application of Guided Elastic Waves in Plates	10.1115/imece1994-1042
+559705	Appearance of elastic wave contributions in high resolution acoustic images	10.1121/1.411498
+559795	Scattering by a defect in an elastic waveguide: Coupling of finite elements and modal representations	10.1121/1.2934125
+559829	Lamb waves scattering by inhomogeneities in elastic waveguides	10.1121/1.4743565
+559834	Propagation Characteristic of Elastic Wave in Pipe	10.4028/www.scientific.net/kem.345-346.1323
+559855	Low-frequency (ka<10) monostatic scattering and elastic wave generation produced by end insonification of homogeneous, f	10.1121/1.426583
+559859	Finite element modelling of transient elastic wave propagation in an inhomogeneous anisotropic fluid/solid multilayer me	10.1121/1.2934643
+559921	Elastic Guided Waves in a Pre-Stressed Compressible Layer Imbedded in a Pre-Stressed Two-Material Structure	10.1115/imece1999-0893
+559925	Guided Waves in Thin-Walled Structural Members	10.1115/imece1999-0891
+559927	Transient Elastic Wave Propagation and Local Dynamic Stress Concentration in Woven Fabric Composites	10.1115/imece1998-1176
+559938	Propagation of elastic waves through inhomogeneous, anisotropic materials	10.31274/rtd-180813-9657
+560667	Time reversal and non-linear elastic wave spectroscopy ( TRNEWS ) techniques	10.1016/j.ijnonlinmec.2007.12.017
+560855	1207 The Basic Study on Detection of Defect in Layered Structures Using Elastic Waves	10.1299/jsmekansai.2008.83._12-7_
+561234	Application of Non-Linear Elastic Wave Spectroscopy (NEWS) to In Vitro Damage Assessment in Cortical Bone	10.1115/1.802731.ch13
+561888	Design of Visualization System for Stress Evaluation of Elastic Wave	10.3795/ksme-a.2008.32.7.576
+566384	Using Non-Contact Anti-Corrosion Under Insulation Materials to Increase Efficiency of Acoustic Insulation for Pipes	10.1115/imece2025-166629
+568276	Elastic waves characteristics in thick-walled hollow cylinders with internal/external surface excitation for train axle 
+570370	Coupling coefficient for leaky waves on thick spherical shells from elasticity theory	10.1121/1.408840
+570611	Variable phase coupling coefficient for leaky waves from resonance scattering theory and physical aspects of background 	10.1121/1.411536
+579510	Generalized Lamb waves near mode thresholds of spherical shells.	10.1121/1.403111
+581451	The boundary integral equation method for simulating guided waves scattering by a distribution of delaminations in a lam	10.1109/dd52349.2021.9598722
+582250	Visco-elastic material characterization by means of full field Lamb waves	10.1121/10.0008073
+585509	Propagation d'ondes élastiques guidées par la surface d'une cavité cylindrique de section arbitraire
+586943	Monitoring of autogenous crack healing in cementitious materials by the nonlinear modulation of ultrasonic coda waves, 3	10.1016/j.conbuildmat.2016.06.138
+587392	Analysis of resonances related to Scholte-Stoneley waves around circular cylindrical shells	10.1121/1.402389
+587827	Experimental methodology to assess the dynamic equivalent stiffness properties of elliptical orthotropic plates	10.1016/j.jsv.2020.115897
+587845	Ultrasonographie dentaire par techniques TR-NEWS
+588020	Acoustic scattering from simple and complex submerged objects	10.1051/jp4:19945169
+588149	Characterization of Critical Concrete Pipes Using Circumferential Waves
+588209	Reciprocity identities for quasi-static piezoelectric transducer models: Application to cavity identification using iter	10.1016/j.wavemoti.2013.05.007
+588291	Mathematical modelling of hybrid biomedical imaging by mechanical perturbations	10.70675/8df19302zbdc1z42b1z955ez4ec2a87b465e
+588588	Simulation of ultrasonic wave propagation in polycrystalline materials	10.70675/d1a69bb4z7374z4567za840z54401160deb5
+588638	Numerical and experimental study of the influence of multiple scattering on surface waves dispersion curves
+588732	Développement de différentes méthodes pour la prise en compte de couches limites turbulentes non-homogènes dans les simu	10.70675/ba103f53zc379z433az8c11z87f638d7ce31
+588765	Hybrid FE-SAFE modelling of elastic wave scattering in curved waveguides
+589153	Modélisation et simulation des mécanismes de diffusion des ultrasons dans les composants WLAM en vue d'une caractérisati	10.70675/2d1c09b3z1e55z42adz9e63z485664f1ac39
+589215	Interaction of ultrasonic waves with frictional defects in the context of nondestructive testing of materials	10.70675/49ae73a1z1ff8z4951za778z98517cc03f19
+589563	Potentiel D’utilisation D’ondes Élastiques Guidées Pour La Caractérisation De Sandwichs Et De Multicouches Composites
+589612	Propagation d'ondes élastiques : ondes de volume, guidées et de surface. Application à la caractérisation et à l'évaluat
+590078	Propagation d'ondes élastiques dans un guide hélicoïdal par la méthode SAFE
+590414	Reconstruction du profil 3D de fissure dans le béton par émission acoustique
+590548	Dérivée de forme adaptée à l'élastodynamique pour la reconstruction de défauts de corrosion
+591179	Complémentarité entre modèles rayons et éléments finis spectraux pour la simulation de la propagation ultrasonore dans u
+591720	Three-Dimensional Numerical Simulations of Magnetar Crust Quakes
+591723	Prédiction modale du rayonnement d’ondes élastiques guidées par une source quelconque dans une structure fine - applicat	10.70675/08645473zd6cez4280z87a0z799034b8c4cc
+591750	Validation d’un modèle éléments finis 2D pour la propagation dans le béton
+591876	Ultrasonic characterization of generally anisotropic elasticity implementing optimal zeroth-order elastic bounds and a w
+591966	Développement de modèles asymptotiques en contrôle non destructif (CND) par ultrasons : interaction des ondes élastiques	10.70675/bdcb23fcz280bz40c7zb4a4z7ae51dcbfd44
+592159	Modélisation des capteurs d’émission acoustique en vue de la simulation d’un contrôle	10.70675/77ad4a0fz6205z401fz947fzef30759a5896
+592166	Apport de l'émission acoustique pour la modélisation de l'endommagement des composites à matrice céramique
+592222	Méthodes d'échantillonnage appliquées à l'imagerie de défauts dans un guide d'ondes élastiques	10.70675/fa4548dfzbdf0z4e83za757zc4aee022a3e5
+592226	Calcul numérique de la réponse élastodynamique forcée des guides d'ondes cylindriques ouverts par approche modale
+592262	Modélisation de la propagation et de la réception des ondes élastiques émises par un défaut sous contrainte. Application	10.70675/43c6d262z8599z4194zacf0z9385bce21d50
+592290	Rayonnement des ondes ultrasonores guidées dans une structure mince et finie, métallique ou composite, en vue de son con	10.70675/e027c227z09d9z400cza0ebz9e3529ccaf68
+592423	Éléments finis spectraux et spectroscopie de résonance ultrasonore pour la caractérisation de matériaux atténuants
+592435	Suivi de l'effet de la température sur la propagation d'ondes acoustiques dans une plaque composite par interférométrie 
+592494	Modélisation numérique des guides d’onde ouverts : cas des structures élastiques courbes
+592517	Étude par ondes SH de l'influence de la rugosité d'interface sur la qualité de collage d'une structure plaque/colle/plaq
+592524	Modélisation numérique par approche modale de la propagation et de la diffraction des ondes dans un guide élastique ouve
+592537	Imagerie ultrasonore dans des aciers anisotropes dont les propriétés élastiques sont incertaines : application au contrô	10.70675/0acef464z045fz405bzbce9z345aaa983d6c
+592566	Modélisation de la propagation des ondes élastiques dans des guides hélicoïdaux soumis à un chargement axial
+592602	Contributions à la modélisation numérique des guides d'ondes élastiques
+592649	Matrice de transmission acousto-élastique et analyse modale sans contact : application à des structures aéronautiques	10.70675/bceaf535z5226z439fz8f21zd09c5068d9b3
+592677	Détection des dommages dans un rail par propagation d´ondes élastiques
+592698	Génération et détection optiques d'ondes guidées sur une pièce cylindrique. Application au contrôle non destructif sans 
+592763	Prédiction du mouvement 2D d'une plaque épaisse fissurée et caractérisation de la fissure par inversion de la réponse à 
+592798	Modèles semi-analytiques pour l’analyse modale et l’imagerie de structures élancées enfouies
+592827	Vers une Caractérisation Non Destructive des Performances Résiduelles des Enrobés Bitumineux et la Compréhension de leur
+595354	Source localization of an impact on a thin plate
+595788	Damage Identification of Elastic Thin Plates by Modal Strain Energy Method
+595843	Material evaluation by phase conjugate of Lamb wave propagating in thin plate
+596007	Development of damage monitoring system using directional transducers in thin plates
+596093	Detection of Fatigue Damage in Aluminum Thin Plates with Rivet Holes by Acoustic Emission
+596302	Three-Dimensional Finite Element Simulations of Laser-Generated Lamb Wave on Viscoelastic Thin Plates	10.3788/lop47.121401
+596464	Damage Detection and Localization in the Joints of a Thin Plate via a Statistical Power Spectral Density Based Method
+596768	Simulation of AE Wave Propagation in Thin Plate for Source Identification	10.1007/978-0-85729-493-7_60
+597330	Detecting Damage in Thin Plates by Processing Infrared Thermographic Data with Topological Derivatives	10.1155/2019/5494795
+597348	A Study on Detection of Small Fault in Cast Thin Plate Using Hitting Sound	10.1115/imece2005-79856
+597485	A laboratory model for scattering by a finite thin plate	10.1121/1.2026037
+597528	Development of Strength Evaluation Method for Thin Plate Adhesively Bonded Joints under Mixed Mode Conditions.	10.1299/kikaia.61.823
+597758	Ultrasonic Guided Waves in Thin Orthotropic Layers: Exact and Approximate Analyses	10.1115/imece2000-1650
+597829	Utilization of Chinese fast-growing trees and the effect of alternating lamination using mixed-species eucalyptus and po	10.1186/s10086-020-01937-5
+597945	A Numerical Study for Damage Detection of a Thin Plate Using Pseudo Local Flexibility Method with Rotary Measurement	10.12783/shm2015/68
+598364	The Analysis and Verification of the Acoustic Emission Lamb Wave Mode in the Thin Plate	10.12677/ojav.2019.72006
+598487	THE ELECTROMECHANICAL IMPEDANCE SPECTROSCOPY METHOD ON THIN PLATES AT INTERMEDIATE AND HIGH FREQUENCIES
+598552	N 91-16685 AIR-GROUND INTERFACE : SURFACE WAVES , SURFACE IMPEDANCE AND ACOUSTIC-TO-SEISMIC COUPLING COEFFICIENT
+598598	Refined frequency monitoring based on characteristic excitation with application to early fault diagnosis of thin plate 	10.1016/j.ymssp.2025.112432
+598970	Numerical Simulation of Moisture Diffusion in Pultruded GFRP Composite Profile	10.5220/0010428600840091
+599630	Quantifying the efficiency of the acoustic radiation force from two-wave beating for structural resonance excitation of 	10.1121/10.0010751
+599811	Crack identification in plates-type structures using natural frequencies coupled with successful history-based adaptive 	10.3221/igf-esis.66.13
+602211	Non-Destructive Determination of the Elastic and Acoustic Properties of Resonant Wood Used in the Manufacture of Violins	10.1088/1757-899x/1182/1/012073
+603444	A Novel Approach for Mechanical Characterization of Angle-Ply Composite Laminates	10.4271/2024-01-2435
+606067	LAMB WAVE SCATTERING FROM RNETS
+606068	LAMB WAVES IN MULTILAYERED MEDIA	10.1016/b978-0-7506-0389-8.50137-2
+606071	Lamb waves, guided waves in plates
+606086	Lamb wave propagation in multilayered pipes
+606093	Lamb wave attenuation by a gas under pressure
+606122	Reflection of the Lamb wave in a semi-infinite plate
+606124	A study on Lamb Wave Propogation in Elastic Continua
+606128	Reflection and transmission relationship of lamb wave
+606129	Scattering Characteristics of Lamb Wave of Step Plate
+606151	Lamb waves recorded in microseismic monitoring wellbores
+606158	Inverse Detection of Cracks in Beams Using Flexural Waves	10.1201/9780203494486.ch10
+606166	231 Simulation of Lamb wave propagation in laminated plates	10.1299/jsmetokai.2001.50.109
+606181	Lamb Wave Mixing for Assessing Localized Plastic Deformation
+606185	Lamb waves in near-surface seismic surveying channel approach
+606188	A Method of Calculation for Lamb Wave Characteristic Equation
+606196	Applied research experiment of oil exploration using Lamb wave
+606203	Method for Measuring the Density of Shinbone by Using Lamb Wave
+606221	Research on mode conversion of Lamb wave at end of elastic plate
+606242	Leaky Lamb waves in three-layered structures:theory and experiments
+606243	Lamb waves in a thin isotropic layer between two anisotropic layers
+606276	Reflection of Rayleigh-Lamb wave by the curvilinear end of a waveguide	10.1007/bf02719263
+606289	ANALYSIS OF THE ACOUSTIC FIELDS OF LAMB WAVES IN SOLID COMPOSITE LAYERS
+606303	Numerical Simulation of Laser-Generated Lamb Waves in Anisotropic Plates	10.3788/cjl201239.0303008
+606313	Simulation of Lamb wave generation and propagation in viscoelastic plates
+606324	Lamb Waves Propagation in Elastic-Viscoelastic Three-Layer Adhesive Joints
+606360	A Hybrid Boundary Element Method for Lamb Wave Scattering by Defects in Plate
+606368	Analysis of lamb wave propagation on a plate using the spectral element method
+606379	A study of laser generated Rayleigh and Lamb waves in graphite/epoxy composites
+606383	Sound Radiation Analysis of a Board-type Speaker Based on Lamb Wave Propagation
+606395	Finite Element Modeling of Lamb Waves Propagation in a Variable Thickness Plate
+606405	BOUNDARY ELEMENT STUDY FOR LAMB WAVE INTERACTIONS WITH A SURFACE BREAKING DEFECT
+606416	Corrigendum to ''Rayleigh to Lamb Wave Conversion at a Delamination-Like Crack''	10.1016/j.jsv.2015.06.041
+606426	Modeling of Lamb Wave Propagations in Composite Plates by Spectral Element Method
+606430	Abstract: Lamb Waves Recorded in Microseismic Monitoring Wellbores; #90174 (2014)
+606440	Dynamics of Delayed Fracture of High Tension Steel Plate by the Lamb Wave Analysis
+606466	Experimental and Numerical Study of the Lamb Waves Propagation in Overlapping Plates
+606470	TO A QUESTION OF EXCITATION OF LAMB WAVES BY AE-SOURCES IN THICK-PLATE CONSTRUCTIONS	10.14489/td.2016.01.pp.046-050
+606476	Identification of complex elastic modulus from flexural wave propagation experiments
+606478	EXCITATION OF LAMB WAVES BY MODE CONVERSION ON A PERIODIC FLUID/SOLID PLATE INTERFACE	10.1016/b978-0-408-02348-1.50077-9
+606496	Finite element study of e near edge Lamb wave excitation and mode conversion in plates
+606508	Scattering of Lamb waves by cracks in a composite graphite fiber-reinforced epoxy plate
+606523	Boundary element modeling of Lamb wave scattering on surface breaking rectangular defect
+606524	General solution of cumulative second harmonic by Lamb wave propagation in a solid plate
+606528	Analysis of critically refracted longitudinal and Lamb waves for stress characterization
+606532	Real-time estimation of flexural wave amplitude in a beam in the presence of a nearfield
+606536	Dynamics of impact force and impact-induced fracture of PMMA plates by Lamb wave analysis	10.1016/s1566-1369(00)80035-7
+606550	Title Transient analysis of leaky Lamb waves with a semi-analytical finite element method
+606585	Appendix D: WesDyne International Computer Program for Lamb Wave Dispersion Curve Calculation	10.1002/9781118104781.app4
+606603	Visualization of a Symmetric and Antisymmetric Lamb Waves via the Elastodynamic Poynting Vector	10.1142/9789814528580
+606606	Research on the relationship between orthogonal static stresses and Lamb wave velocity in plate
+606616	Modeling of Lamb Waves in Carbon Fiber and Composite Material Plates Based on 3-D Elastic Theory
+606621	Semi-Analytical Scheme for Determining the Reflection of Lamb Waves in a Semi-Infinite Waveguide
+606631	1P2a-6 Optical observation of Lamb Wave in Metal Plate Having a Stepped Thickness(Poster Session)
+606644	ANALYTICAL DETERMINATION OF THE GROUP VELOCITY OF AN ARBITRARY LAMB WAVE FROM ITS PHASE VELOCITY	10.18419/opus-6709
+606655	Reflection and Transmission of Lamb Waves at a Curvilinear Interface Between Solid and Fluid Plates
+606658	Numerical modelling of Lamb waves in cracked plates using the scaled boundary finite element method	10.1201/b15320-165
+606699	Numerical Studies on Guided Lamb Wave Reflection and Transmission in Semi-infinite Composite Sub-beams
+606713	P3-30 Sound Radiation Analysis of a Board-type Speaker Based on Lamb Wave Propagation(Poster session 3)
+606721	The Group Velocity of Lamb Wave Generated by the one Source in Unidirectional Laminated Composite Plates
+606726	Flexural wave propagation in anisotropic laminates and inversion algorithms to recover elastic constants	10.1016/0963-8695(94)90015-9
+606787	Theoretical and experimental investigations of Lamb waves excitation and their diffraction by surface obstacles
+606821	Longitudinal and Flexural Wave Transmission through “T” Joints of a “H” Frame Using Wavenumber-Frequency Techniques
+606829	Study of Lamb wave scattering from a cylindrical hole by using finite element modeling and experimental measurements
+606840	복합적층판의 두께변화가 램파의 전파에 미치는 영향 = The effect of thickness variation on the propagation of Lamb waves in composite laminates
+606882	Variation of the Group Velocity of Lamb Wave $S_o$ Mode with the Propagating Direction in the Laminated Unidirectional C
+606883	Fundamental asymmetric lamb wave ( a0 ) interaction with rectangular notch using elastodynamic finite integration techni
+606907	On the Linearity of Leaky Lamb Waves' Damping Dependence on the Impedance Difference Between Two Liquids Separated by a 
+606942	Experimental and computational investigations on the scattering of fundamental symmetric lamb wave by edge crack at a ci
+606949	On the excitation of the Korteweg and Lamb waves in plastic water pipes by leak noise: historical perspective, experimen	10.1016/j.jsv.2026.119929
+606965	이방성을 지닌 복합재료 판에서 램파의 전파특성 및 변형률과 군속도와의 관계 = Characteristics of lamb wave propagation and relationship between the strain
+607014	APPROXIMATION METHOD FOR A MULTILAYER TRANSVERSELY ISOTROPIC MATERIAL	10.30888/2663-5712.2025-31-02-049
+607018	Characterization of Cracks in Thick Plates by Lamb Wave Diffraction Studies	10.1007/978-1-4613-0979-6_77
+607024	PROPAGATION OF SYMMETRIC AND ANTISYMMETRIC MODES IN MULTILAYER COMPOSITE PLATES	10.30890/2567-5273.2025-41-02-032
+607102	Transformation of flexural waves on the vertical boundary in a stepwise waveguide	10.15407/dopovidi2014.09.055
+607109	Lamb waves in multilayered media: 3D and 6D formalisms	10.1051/e3sconf/20199703003
+607136	Non-Semisimple Degeneracy of Lamb Waves	10.1134/s0025654424603458
+607155	Построение дисперсионной зависимости корректирующего коэффициента при контроле компактных изделий квадратного сечения им	10.31857/s0130308221010012
+607158	Application of fast multipole boundary element method to scattering analysis of SH Lamb waves by lap joint	10.1063/1.1570256
+607184	Excitation of Spatially Developed Lamb Waves by a System of Body and Surface Loads (Part 2)	10.1007/s10778-020-00999-8
+607198	Anomalous Lamb waves in cubic crystals at a non-semisimple degeneracy of the fundamental matrix	10.1080/15376494.2024.2305251
+607213	On infinite group velocity of Lamb waves	10.1080/17455030.2023.2197510
+607240	On infinite group velocity in composite plates	10.1177/10996362231207876
+607252	Simulation of Lamb wave interaction with defects in laminated plates by SEM	10.1002/pamm.201210258
+607265	Novel algorithm for the computation of group and energy velocities of Lamb waves
+607322	The Mode Method as a Framework for Theoretical Studies of Ultrasonic Waves Diffraction in Non-homogeneous Layered Struct	10.1016/j.phpro.2015.08.268
+607346	Extension of the frequency range for experimental determination of dispersion relationship of flexural waves in beams by	10.5937/imk2004095s
+607374	Importance of the S1 symmetric Lamb wave in high-frequency scattering from spherical shells	10.1117/12.138277
+607385	Internal Symmetrical Lamb Waves for High Phase Velocities	10.31857/s0320791924020025
+607393	On the dispersion of Lamb waves in an elastic layer interacting with the ideal liquid half-space	10.15407/dopovidi2017.01.029
+607435	Numerical Solution Of Viscoelastic Coupled Lamb Waves Based On An Improved Root Seeking Algorithm	10.1109/spawda51471.2021.9445430
+607483	Study of Boundary Element Method for Lamb Wave Propagation and Defect Interaction Problems	10.1109/spawda48812.2019.9019221
+607493	Erratum: ‘‘A new technique for measuring Rayleigh and Lamb wave speeds’’ [J. Acoust. Soc. Am. 93, 3066 (1993)]	10.1121/1.410008
+607507	Stresses of a Symmetric Lamb Wave in the Middle-Wavelength Range: Study of an Internal Wave	10.1134/s1063771022020063
+607522	Quantitative schlieren analysis of acoustic interaction with submerged plates.	10.1121/1.403505
+607553	Scattering from a thin spherical shell: Higher-order Lamb waves	10.1121/1.405946
+607622	ASYMPTOTIC EXPANSION OF THE DISPERSION EQUATION OF LAMB WAVES IN PERIODICALLY LAYERED ELASTIC MEDIA	10.15625/0866-7136/31/1/5492
+607733	Characterization of a local scatterer in a plate from reverberation of flexural waves	10.1121/1.4970836
+607751	Acoustic emission fault detection and localization for rolling bearings	10.1177/13506501261448870
+607763	The influence of interface layer characteristics on Lamb waves in layered anisot ropic media	10.7498/aps.52.2492
+607843	A boundary condition-damping spring for simulating the acoustoelastic effects of Lamb waves	10.1088/1742-6596/2762/1/012091
+607858	Time-frequency spectrograms of impulse scattering by shells: Quantitative comparisons with ray theory for Lamb wave cont	10.1121/1.407794
+607882	Evaluation of complex spectrum of the symmetrical Lamb waves for three-layered plates at low frequency. Part II: Asympto	10.1016/j.compstruct.2019.111428
+607892	A Finite-Difference Time-Domain Technique for Nonlinear Elastic Media and Its Application to Nonlinear Lamb Wave Propaga	10.1143/jjap.51.07gb14
+607893	ТРАНСФОРМАЦІЯ ЕНЕРГІЇ ЗГИНАЛЬНОЇ ХВИЛІ НА СХОДИНЦІ ПРИ РІЗНИХ МЕХАНІЧНИХ ПАРАМЕТРАХ КОНТАКТУЮЧИХ СЕРЕДОВИЩ	10.18372/2310-5461.25.8229
+607894	Unsupervised Machine Learning of Acoustic Emission Signal During Crack Progression	10.52783/jisem.v10i28s.4347
+607908	Focused backscattering from hollow spherical shells in water: Lamb waves and the acoustical glory	10.1121/1.2024114
+607932	Evanescent Lamb Wave in Laminated Composites Elastic Plates	10.1109/spawda48812.2019.9019303
+607992	Backscattering by tilted cylindrical shells above the coincidence frequency caused by helical flexural waves	10.1121/1.4743563
+608007	Backscattering from empty and water-filled tilted cylindrical shells due to leaky helical flexural waves: Comparison and	10.1121/1.4744064
+608036	Scattering of plane evanescent waves by cylindrical shells and wave vector coupling conditions for exciting flexural wav	10.1121/1.4778370
+608041	Interference structure in the form function for bistatic scattering from elastic spherical shells in water	10.1121/1.5136687
+608043	Flexural wave parameter measurements of viscoelastic panels using a laser doppler correlation vibrometry	10.1121/10.0008068
+608073	Ray synthesis of the form function for backscattering from hollow elastic spherical shells including leaky Lamb waves an	10.1121/1.2028181
+608076	Comparison and parametric study of characteristics of eleven types of anisotropic woods based on the behaviour of Lamb w	10.1007/s00707-024-04141-4
+608109	A fast signal processing technique for characterizing Lamb wave propagation in viscoelastic cortical long bones using on	10.1121/1.4970030
+608130	Numerical analysis of the effect of longitudinal tensile stress on the time-reversal focusing of Lamb waves in plates	10.1109/ultsym.2016.7728679
+608245	Impact Localisation in Orthotropic Plates Using Flexural Wave Intensity Measurement	10.4028/www.scientific.net/kem.569-570.718
+608307	Center Impedance Method for Estimating Complex Modulus with Wide Frequency Range and Large Loss Factors	10.1155/2021/1644823
+608325	Lamb waves in the wavenumber-time domain: Separation of established and non-established regimes	10.1016/j.wavemoti.2021.102736
+608346	PARTICULARS OF A WAVE FIELD IN A SEMI-INFINITE WAVEGUIDE WITH MIXED BOUNDARY CONDITIONS AT ITS EDGE	10.17721/2706-9699.2021.1.13
+608388	Calculating the full leaky Lamb wave dispersion characteristics	10.1121/1.5101549
+608402	Еstimation of integrated characteristics of materials of rail concrete structures by the method of surface wave	10.32347/2411-4049.2018.4.133-143
+611659	Elastic wave scattering from complex shaped flaws	10.1121/1.386430
+611898	Elastic wave scattering from multiple and compound flaws	10.1121/1.2004940
+612004	Rayleigh and Lamb wave resonances in a viscous elastic plate	10.1121/1.386191
+614773	Imagerie topologique ultrasonore des milieux périodiques	10.70675/1cd3dfeaz2bbbz4246za95bz5278171a8d2c

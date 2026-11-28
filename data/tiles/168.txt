@@ -1,0 +1,1356 @@
+1851	Photoacoustic Imaging and Spectroscopy	10.1117/1.3490399
+2287	Fully Dense UNet for 2-D Sparse Photoacoustic Tomography Artifact Removal	10.1109/jbhi.2019.2912935
+4404	Quantitative spatially resolved measurement of tissue chromophore concentrations using photoacoustic spectroscopy: appli	10.1088/0031-9155/52/1/010
+4894	Photoacoustically guided wavefront shaping for enhanced optical focusing in scattering media	10.1038/nphoton.2014.322
+5756	Omni-directional guided wave transducer arrays for the rapid inspection of large areas of plate structures	10.1109/tuffc.2003.1209557
+7083	A local defect resonance to enhance acoustic wave-defect interaction in ultrasonic nondestructive evaluation	10.1063/1.3663872
+7335	Acoustic Inversion in Optoacoustic Tomography: A Review	10.2174/15734056113096660006
+7760	Exact and approximative imaging methods for photoacoustic tomography using an arbitrary detection surface	10.1103/physreve.75.046706
+8264	Photoacoustic Source Detection and Reflection Artifact Removal Enabled by Deep Learning	10.1109/tmi.2018.2829662
+8397	Microwave-induced acoustic imaging of biological tissues	10.1063/1.1149986
+8515	Optoacoustic technique for noninvasive monitoring of blood oxygenation: a feasibility study	10.1364/ao.41.004722
+8823	Three-dimensional laser-induced photoacoustic tomography of mouse brain with the skin and skull intact	10.1364/ol.28.001739
+9397	Fiber Fabry-Perot sensors for detection of partial discharges in power transformers	10.1364/ao.42.003241
+9543	All-optical forward-viewing photoacoustic probe for high-resolution 3D endoscopy	10.1038/s41377-018-0070-5
+9858	Photoacoustic tomography using a Mach-Zehnder interferometer as an acoustic line detector	10.1364/ao.46.003352
+10693	Scanning microwave-induced thermoacoustic tomography: Signal, resolution, and contrast	10.1118/1.1333409
+10826	Application of different acoustic emission descriptors in damage assessment of fiber reinforced plastics: A comprehensiv	10.1016/j.engfracmech.2020.107083
+10980	Pulsed near-infrared laser diode excitation system for biomedical photoacoustic imaging	10.1364/ol.31.003462
+11927	Scanning thermoacoustic tomography in biological tissue	10.1118/1.598984
+13020	Accelerated high-resolution photoacoustic tomography via compressed sensing	10.1088/1361-6560/61/24/8908
+13062	Thermoacoustic tomography with correction for acoustic speed variations	10.1088/0031-9155/51/24/010
+13294	Corrosion Sensors for Structural Health Monitoring of Oil and Natural Gas Infrastructure: A Review	10.3390/s19183964
+14020	Ionoacoustic characterization of the proton Bragg peak with submillimeter accuracy.	10.1118/1.4905047
+14222	Prediction of attenuated guided waves propagation in carbon fiber composites using Rayleigh damping model	10.1177/1045389x14549870
+14595	Pulsed-microwave-induced thermoacoustic tomography: Filtered backprojection in a circular measurement configuration	10.1118/1.1493778
+14648	Speed-of-sound compensated photoacoustic tomography for accurate imaging	10.1118/1.4764911
+14745	Experimental evaluation of reconstruction algorithms for limited view photoacoustic tomography with line detectors	10.1088/0266-5611/23/6/s07
+15548	Thermoacoustic tomography with integrating area and line detectors	10.1109/tuffc.2005.1516030
+15776	Water content and its effect on ultrasound propagation in concrete--the possibility of NDE	10.1016/s0041-624x(99)00158-4
+15992	Recent Advances in Phase-Sensitive Optical Time Domain Reflectometry (Ф-OTDR)	10.1007/s13320-021-0619-4
+16057	Probabilistic Damage Identification Based on Correlation Analysis Using Guided Wave Signals in Aluminum Plates	10.1177/1475921709352145
+16578	A quantitative multidamage monitoring method for large-scale complex composite	10.1177/1475921713479643
+16748	Photoacoustic tomography of biological tissues with high cross-section resolution: Reconstruction and experiment	10.1118/1.1521720
+17080	Clinical testing of a photoacoustic probe for port wine stain depth determination	10.1002/lsm.10015
+17452	Instability, Chaos, and “Memory” in Acoustic-Wave-Crack Interaction	10.1103/physrevlett.88.014303
+17724	Damage characterization in composite materials using acoustic emission signal-based and parameter-based data	10.1016/j.compositesb.2019.107469
+18065	Baseline-free Imaging Method based on New PZT Sensor Arrangements	10.1177/1045389x09105232
+18484	Approximate second order method for orbital optimization of SCF and MCSCF wavefunctions	10.1007/s002140050241
+18734	A Linear Mapping Technique for Dispersion Removal of Lamb Waves	10.1177/1475921709341012
+18840	In vivo visualization of prostate brachytherapy seeds with photoacoustic imaging	10.1117/1.jbo.19.12.126011
+18898	In vivovisualization of prostate brachytherapy seeds with photoacoustic imaging	10.1117/1.jbo.19.12.126011
+19967	Limited-View and Sparse Photoacoustic Tomography for Neuroimaging with Deep Learning	10.1038/s41598-020-65235-2
+20325	Wavelet-transform-based method of analysis for Lamb-wave ultrasonic NDE signals	10.1109/19.850388
+20355	Detection of delamination in composite laminates using Lamb wave based nonlinear method	10.1016/j.compstruct.2016.09.073
+20925	Dynamics of Bose condensed gases in highly deformed traps	10.1103/physreva.58.2385
+22466	Super-resolution photoacoustic imaging through a scattering wall	10.1038/ncomms8902
+22566	Ultrasonic Guided Wave NDT for Hidden Corrosion Detection	10.1080/09349849809409629
+23480	Self-Induced Hysteresis for Nonlinear Acoustic Waves in Cracked Material	10.1103/physrevlett.90.124301
+23544	Explainable 1-D convolutional neural network for damage detection using Lamb wave	10.1016/j.ymssp.2021.108220
+24054	A photoacoustic patch for three-dimensional imaging of hemoglobin and core temperature	10.1038/s41467-022-35455-3
+24144	Nonlinear vibroacoustic wave modulations for structural damage detection: an overview	10.1117/1.oe.55.1.011005
+24544	Non-destructive concrete strength evaluation using smart piezoelectric transducer-a comparative study	10.1088/0964-1726/25/8/085021
+24612	Artifact Trapping During Time Reversal Photoacoustic Imaging for Acoustically Heterogeneous Media	10.1109/tmi.2009.2032358
+24815	A survey of computational frameworks for solving the acoustic inverse problem in three-dimensional photoacoustic compute	10.1088/1361-6560/ab2017
+24939	Passive element enriched photoacoustic computed tomography (PER PACT) for simultaneous imaging of acoustic propagation p	10.1364/oe.19.002093
+25003	Localization optoacoustic tomography	10.1038/lsa.2018.4
+25565	Impact localization in composite structures of arbitrary cross section	10.1177/1475921712451951
+25569	Sound Propagation in a Uniform Superfluid Two-Dimensional Bose Gas	10.1103/physrevlett.121.145301
+25890	High spatial resolution imaging for structural health monitoring based on virtual time reversal	10.1088/0964-1726/20/5/055018
+25907	Predicting delamination of composite laminates using an imaging approach	10.1088/0964-1726/18/7/074002
+26313	Damage localization method for plates based on the time reversal of the mode-converted Lamb waves	10.1016/j.ultras.2018.07.007
+26530	Reverse time migration of acoustic waves for imaging based defects detection for concrete and CFST structures	10.1016/j.ymssp.2018.07.011
+27009	An ultra-sensitive optical MEMS sensor for partial discharge detection	10.1088/0960-1317/15/3/012
+27591	Small crack detection in cementitious materials using nonlinear coda wave modulation	10.1016/j.ndteint.2014.08.010
+28136	Current and Emerging Clinical Applications of Multispectral Optoacoustic Tomography (MSOT) in Oncology	10.1158/1078-0432.ccr-16-0573
+28251	Acousto-optical PD Detection for Transformers	10.1109/tpwrd.2005.861242
+28441	Evaluation of self-healing of internal cracks in biomimetic mortar using coda wave interferometry	10.1016/j.cemconres.2016.01.006
+28876	Sound propagation in a cylindrical Bose-condensed gas	10.1103/physreva.57.518
+29498	Ultra-High Sensitive Quasi-Distributed Acoustic Sensor Based on Coherent OTDR and Cylindrical Transducer	10.1109/jlt.2019.2951624
+29939	Damage imaging in composites using nonlinear vibro-acoustic wave modulations	10.1002/stc.2063
+30153	A refined Lamb wave time-reversal method with enhanced sensitivity for damage detection in isotropic plates	10.1177/1045389x15590269
+30273	Failure time and critical behaviour of fracture precursors in heterogeneous materials	10.1140/epjb/e20020075
+30601	Monitoring frictional strength with acoustic wave transmission	10.1029/2007gl033146
+31082	Imaging of tumor vasculature using Twente photoacoustic systems	10.1002/jbio.200910025
+31084	Photoacoustic imaging for monitoring of stroke diseases: A review	10.1016/j.pacs.2021.100287
+31563	Frequency-domain photothermoacoustics: Alternative imaging modality of biological tissues	10.1063/1.3116136
+31969	Bond-selective photoacoustic imaging by converting molecular vibration into acoustic waves	10.1016/j.pacs.2016.01.002
+32093	Quantitative thermoacoustic tomography: Recovery of conductivity maps of heterogeneous media	10.1063/1.4772484
+32131	Three-dimensional finite-element-based photoacoustic tomography: Reconstruction algorithm and simulations	10.1118/1.2409234
+32722	Reference-free damage detection by means of wavelet transform and empirical mode decomposition applied to Lamb waves	10.1177/1045389x12460433
+34434	Multi-damage localization on large complex structures through an extended delay-and-sum based method	10.1177/1475921715623358
+35001	NDT of wind turbine blades using adapted ultrasonic and radiographic techniques	10.1784/insi.2009.51.9.477
+35645	Damage identification in composite materials using ultrasonic based Lamb wave method	10.1016/j.measurement.2012.10.011
+36191	Automated wavelet denoising of photoacoustic signals for circulating melanoma cell detection and burn image reconstructi	10.1088/0031-9155/53/12/n01
+36258	Impact source localisation in aerospace composite structures	10.1088/1361-665x/aa973e
+36274	Structural health monitoring by extraction of coherent guided waves from diffuse fields	10.1121/1.2820800
+36538	Experimental wavelet analysis of acoustic emission signal propagation in CFRP	10.1016/j.engfracmech.2018.05.030
+36823	All-optical photoacoustic microscopy	10.1016/j.pacs.2015.11.001
+37022	Observations on Sound Propagation in Rapidly Rotating Bose-Einstein Condensates	10.1103/physrevlett.94.080404
+37428	Ultimate sensitivity of time-resolved optoacoustic detection	10.1117/12.386326
+37505	Detection of Multiple Damages by Prestack Reverse-Time Migration	10.2514/2.1220
+37965	High Resolution X-ray-Induced Acoustic Tomography	10.1038/srep26118
+38232	Real-time damage mechanisms assessment in CFRP samples via acoustic emission Lamb wave modal analysis	10.1016/j.compositesb.2014.09.002
+38243	Delamination detection in composite plates by synthesizing time-reversed Lamb waves and a modified damage imaging algori	10.1002/stc.1919
+38669	Novel Coil Transducer Induced Thermoacoustic Detection of Rail Internal Defects Towards Intelligent Processing	10.1109/tie.2023.3250766
+39374	Super-resolution photoacoustic imaging via flow-induced absorption fluctuations	10.1364/optica.4.001397
+39591	Performance of iterative optoacoustic tomography with experimental data	10.1063/1.3167280
+39613	Quantitative photoacoustic tomography based on the radiative transfer equation	10.1364/ol.34.001765
+40362	Coherent Photoacoustic-Ultrasound Correlation and Imaging	10.1109/tbme.2014.2321007
+40446	Full wavefield processing by using FCN for delamination detection	10.1016/j.ymssp.2020.107537
+40496	A general Bayesian framework for ellipse-based and hyperbola-based damage localization in anisotropic composite plates	10.1177/1045389x15571383
+40544	Ultrasonic imaging of irregularly shaped notches based on elastic reverse time migration	10.1016/j.ndteint.2019.102135
+41939	In vivo port-wine stain depth determination with a photoacoustic probe	10.1364/ao.42.003215
+42018	Structural Health Monitoring Using Lamb Wave Reflections and Total Focusing Method for Image Reconstruction	10.1007/s10443-016-9549-5
+42207	Micromechanics of fracture and failure in concrete under monotonic and fatigue loadings	10.1016/j.mechmat.2020.103490
+42478	Single-stage reconstruction algorithm for quantitative photoacoustic tomography	10.1088/0266-5611/31/6/065005
+42813	Lamb mode conversion in a plate with a delamination	10.1121/1.1784435
+42842	Guided wave arrays for high resolution inspection	10.1121/1.2804699
+43303	Ultrasound and Photoacoustic Imaging of Breast Cancer: Clinical Systems, Challenges, and Future Outlook	10.3390/jcm11051165
+43591	50th Anniversary Article: Comparison Studies of Full Wavefield Signal Processing for Crack Detection	10.1111/str.12098
+44433	Microwave-induced thermoacoustic tomography using multi-sector scanning	10.1118/1.1395037
+44441	Effects of Different Imaging Models on Least-Squares Image Reconstruction Accuracy in Photoacoustic Tomography	10.1109/tmi.2009.2024082
+44541	On Selection of Data Fusion Schemes for Structural Damage Evaluation	10.1177/1475921708102140
+44575	Effects of the Source on Wave Propagation in Pile Integrity Testing	10.1061/(asce)gt.1943-5606.0000272
+44597	High contrast three-dimensional photoacoustic imaging through scattering media by localized optical fluence enhancement.	10.1364/oe.21.026671
+45415	Damage Location in Steel Bridges by Acoustic Emission	10.1177/10453890122145311
+45901	Data-Driven Distributed Optical Vibration Sensors: A Review	10.1109/jsen.2019.2939486
+46338	Evaluation of corrosion inhibition and self healing capabilities of nanoclay and tung oil microencapsulated epoxy coatin	10.1016/j.conbuildmat.2020.120278
+46977	Nonlinear Interaction of Acoustical Waves Due to Cracks and Its Possible Usage for Cracks Detection	10.1177/107754639500100305
+47000	Recovery and Healing of Damage in WIPP Salt	10.1177/105678959800700204
+47002	APPLICATION OF ACOUSTIC WAVEFIELD IMAGING TO NON-CONTACT ULTRASONIC INSPECTION OF BONDED COMPONENTS	10.1063/1.2184698
+47074	Photoacoustic effect for multiply scattered light	10.1103/physreve.76.036604
+47214	Rayleigh Wave Propagation for the Detection of Near Surface Discontinuities: Finite Element Modeling	10.1023/a:1026307909788
+49040	A machine learning approach to identifying point source locations in photoacoustic data	10.1117/12.2255098
+49291	Perception modelling by invariant representation of deep learning for automated structural diagnostic in aircraft mainte	10.1016/j.ymssp.2021.108153
+49823	Spectroscopic Imaging of Deep Tissue through Photoacoustic Detection of Molecular Vibration	10.1021/jz400559a
+50277	Load-differential imaging for detection and localization of fatigue cracks using Lamb waves	10.1016/j.ndteint.2012.05.006
+50323	Improved Rayleigh Wave Velocity Measurement for Nondestructive Early-Age Concrete Monitoring	10.1080/09349840601128762
+50908	Acoustic impact of the human skull on transcranial photoacoustic imaging.	10.1364/boe.420084
+51133	Discovery of the acoustic Faraday effect in superfluid 3He-B	10.1038/22712
+51604	Study of fracture evolution in FRP-strengthened reinforced concrete beam under cyclic load by acoustic emission techniqu	10.1016/j.conbuildmat.2015.07.162
+52340	Compensation of acoustic attenuation for high-resolution photoacoustic imaging with line detectors	10.1117/12.700723
+52459	Locating the acoustic source in an anisotropic plate	10.1177/1475921711419991
+52543	A novel Bayesian imaging method for probabilistic delamination detection of composite materials	10.1088/0964-1726/22/12/125019
+53704	Two-dimensional near-field multiple signal classification algorithm-based impact localization	10.1177/1045389x14529026
+53730	Damage detection on composite structures with standing wave excitation and wavenumber analysis	10.1080/09243046.2017.1313577
+53760	Efficient tool for designing 2D phased arrays in lamb waves imaging of isotropic structures	10.1177/1045389x14545389
+54724	Fine depth resolution of two-photon absorption-induced photoacoustic microscopy using low-frequency bandpass filtering	10.1364/oe.19.013365
+54915	A Probabilistic Diagnostic Algorithm for Identification of Multiple Notches Using Digital Damage Fingerprints (DDFs)	10.1177/1045389x09338323
+55117	Joint Reconstruction of Absorbed Optical Energy Density and Sound Speed Distribution in Photoacoustic Computed Tomograph	10.1109/tci.2016.2523427
+55453	Photoacoustic imaging reveals hidden underdrawings in paintings	10.1038/s41598-017-00873-7
+55649	Acoustic-Based Proton Range Verification in Heterogeneous Tissue: Simulation Studies	10.1088/1361-6560/aa9d16
+56170	Structural Health Monitoring Based on Acoustic Emissions: Validation on a Prestressed Concrete Bridge Tested to Failure	10.3390/s20247272
+57562	Full Wavefield Analysis and Damage Imaging Through Compressive Sensing in Lamb Wave Inspections	10.1109/tuffc.2017.2780901
+58288	Photoacoustic Imaging in Biomedicine and Life Sciences	10.3390/life12040588
+58646	Real-time optoacoustic imaging using a Schlieren transducer	10.1063/1.1495539
+58718	Transport-based quantitative photoacoustic tomography: simulations and experiments	10.1088/0031-9155/55/7/009
+58727	Joint Reconstruction of Absorbed Optical Energy Density and Sound Speed Distributions in Photoacoustic Computed Tomograp	10.1109/tci.2016.2523427
+58932	An exploratory study of stress wave communication in concrete structures	10.12989/sss.2015.15.1.135
+60204	The use of macro-fibre composites for pipeline structural health assessment	10.1002/stc.203
+60216	Nondestructive Testing of Concrete Structures Using the Rayleigh Wave Dispersion Method	10.14359/9799
+61171	All-optical optoacoustic microscopy based on probe beam deflection technique	10.1016/j.pacs.2016.02.001
+61187	A SAFT Method for the Detection of Void Defect inside a Ballastless Track Structure Using Ultrasonic Array Sensors	10.3390/s19214677
+61530	Time reversal of photoacoustic waves	10.1063/1.2382732
+61603	Imaging of small nanoparticle-containing objects by finite-element-based photoacoustic tomography	10.1364/ol.30.003054
+61614	Target detection and quantification using a hybrid hand-held diffuse optical tomography and photoacoustic tomography sys	10.1117/1.3563534
+61693	Composite Damage Detection Based on Redundant Second-Generation Wavelet Transform and Fractal Dimension Tomography Algor	10.1109/tim.2012.2224277
+61742	Surface Wave Velocity-Stress Relationship in Uniaxially Loaded Concrete	10.14359/51683700
+61916	Sparse Bayesian learning approach for propagation distance recognition and damage localization in plate-like structures 	10.1177/1475921720902277
+62025	Sound propagation in a Bose-Einstein condensate at finite temperatures	10.1103/physreva.80.043605
+62152	Analysis of signal characteristics from rock drilling based on vibration and acoustic sensor approaches	10.1016/j.apacoust.2018.06.003
+62675	A fiber optoacoustic guide with augmented reality for precision breast-conserving surgery	10.1038/s41377-018-0006-0
+62676	Simulations and human cadaver head studies to identify optimal acoustic receiver locations for minimally invasive photoa	10.1016/j.pacs.2020.100183
+63092	Imaging of layered structures in biological tissues with optoacoustic front surface transducer	10.1117/12.350011
+63149	Mode identification and extraction of broadband ultrasonic guided waves	10.1088/0957-0233/25/11/115005
+63301	Ultrasonic leaky-lamb wave imaging through a highly contrasting layer	10.1109/ultsym.2003.1293520
+63395	Skull’s Photoacoustic Attenuation and Dispersion Modeling with Deterministic Ray-Tracing: Towards Real-Time Aberration C	10.3390/s19020345
+64488	Photoacoustic imaging beyond the acoustic diffraction-limit with dynamic speckle illumination and sparse joint support r	10.1364/oe.25.004875
+64634	Mode selection criteria for defect detection optimization using Lamb waves
+64774	Difficulties with phase spectrum unwrapping in spectral analysis of surface waves nondestructive testing of pavements	10.1139/t92-055
+64820	Active detection of block mass and notch-type damages in metallic plates using a refined time-reversed Lamb wave techniq	10.1002/stc.2064
+66497	Nondestructive testing of concrete using highly nonlinear solitary waves	10.1080/10589759.2016.1254212
+67716	Thermal conductivity and sound attenuation in dilute atomic Fermi gases	10.1103/physreva.82.033619
+67997	Characterization of integrating ultrasound detectors for photoacoustic tomography	10.1063/1.3116133
+68369	Unsupervised damage clustering in complex aeronautical composite structures monitored by Lamb waves: An inductive approa	10.1016/j.engappai.2020.104099
+68378	A Model for Multiview Ultrasonic Array Inspection of Small Two-Dimensional Defects	10.1109/tuffc.2019.2909988
+70028	High-resolution damage detection based on local signal difference coefficient model	10.1177/1475921714546060
+70029	Damage imaging in a laminated composite plate using an air-coupled time reversal mirror	10.1063/1.4935210
+70030	Damage assessment of CFRP composites using a time-frequency approach	10.1177/1045389x11434171
+70138	A Deep Learning approach to Photoacoustic Wavefront Localization in Deep-Tissue Medium	10.1109/tuffc.2020.2964698
+70997	The duration-energy-size enigma for acoustic emission	10.1038/s41598-021-84688-7
+71371	DAMAGE DETECTION IN PLATE STRUCTURES USING SPARSE ULTRASONIC TRANSDUCER ARRAYS AND ACOUSTIC WAVEFIELD IMAGING	10.1063/1.1916774
+71557	In vivo three-dimensional photoacoustic tomography of a whole mouse head	10.1364/ol.31.002453
+71559	Air-coupled laser vibrometry: analysis and applications	10.1364/ao.48.000c33
+71599	Effect of reflected waves in SASW testing of pavements
+71943	Laser-Induced Ultrasonic Guided Waves Based Corrosion Diagnosis of Rail Foot	10.1109/tim.2023.3269125
+73468	Acoustic emission waveforms for damage monitoring in composite materials: Shifting in spectral density, entropy and wave	10.1177/14759217211044692
+73488	Acoustic Emission and Nondestructive Evaluation of Biomaterials and Tissues	10.1615/critrevbiomedeng.v23.i3-4.20
+73630	Concrete cover characterisation using dynamic acousto-elastic testing and Rayleigh waves	10.1016/j.conbuildmat.2016.03.116
+73726	Nonlinear Wave Modulation Spectroscopy Method for Ultra-Accelerated Alkali-Silica Reaction Assessment	10.14359/56654
+73888	Correction of ultrasonic array images to improve reflector sizing and location in inhomogeneous materials using a ray-tr	10.1121/1.3372724
+74015	Observation of Two Sound Modes in a Binary Superfluid Gas	10.1103/physreva.101.061601
+74037	Sound propagation in elongated superfluid fermion clouds	10.1103/physreva.73.021603
+75254	Wavelet transform signal processing for dispersion analysis of ultrasonic signals	10.1109/ultsym.1995.495677
+75418	Ultra-wideband three-dimensional optoacoustic tomography	10.1364/ol.38.004671
+75565	Lamb-wave-based two-dimensional areal scan damage imaging using reverse-time migration with a normalized zero-lag cross-	10.1177/1475921716674373
+75814	Predictive Guided Wave Models Through Sparse Modal Representations	10.1109/jproc.2015.2481438
+76244	Digital image correlation, acoustic emission and in-situ microscopy in order to understand composite compression damage 	10.1016/j.compstruct.2020.113424
+76949	A Multi-Grid Iterative Method for Photoacoustic Tomography	10.1109/tmi.2016.2625272
+76960	A review of nondestructive examination technology for polyethylene pipe in nuclear power plant	10.1007/s11465-018-0515-9
+76975	Acoustic guided wave techniques for detecting corrosion damage of electrical grounding rods	10.1016/j.measurement.2019.106858
+77470	Lateral and z-axial resolution in laser optoacoustic imaging with ultrasonic transducers	10.1117/12.209986
+77549	Amplitude-masked photoacoustic wavefront shaping and application in flowmetry	10.1364/ol.39.005499
+77701	Lamb wave-based damage assessment for CFRP composite structures using a CHMM-based damage localization algorithm and a d	10.1016/j.ymssp.2022.109750
+77744	Numerical simulation of Rayleigh wave interaction with surface closed cracks under external pressure	10.1016/j.wavemoti.2015.03.009
+77875	Application of artificial neural networks for compounding multiple damage indices in Lamb-wave-based damage detection	10.1002/stc.1659
+78018	Wavefront Shaping and Its Application to Enhance Photoacoustic Imaging	10.3390/app7121320
+78181	Dynamic Fracture Model for Acoustic Emission	10.1140/epjb/e2003-00336-7
+79100	Miniature all-optical probe for large synthetic aperture photoacoustic-ultrasound imaging.	10.1364/oe.25.025023
+79107	Skull acoustic aberration correction in photoacoustic microscopy using a vector space similarity model: a proof-of-conce	10.1364/boe.402027
+79122	High-speed functional photoacoustic microscopy using a water-immersible two-axis torsion-bending scanner	10.1016/j.pacs.2021.100309
+79675	Reflection-mode multifocal optical-resolution photoacoustic microscopy	10.1117/1.jbo.18.3.030501
+79713	Comparison of intensity-modulated continuous-wave lasers with a chirped modulation frequency to pulsed lasers for photoa	10.1364/boe.1.001188
+79740	Signal processing in scanning thermoacoustic tomography in biological tissues	10.1118/1.1380436
+79902	Dispersion curve analysis method for Lamb wave mode separation	10.1177/1475921719890590
+80135	Acoustic emission waveforms in composite laminates under low velocity impact	10.1117/12.484448
+80217	Experimental Quantification of Noise in Linear Ultrasonic Imaging	10.1109/tuffc.2018.2874720
+81940	Spectral Difference Between Microwave Radar and Microwave-Induced Thermoacoustic Signals	10.1109/lawp.2009.2036870
+81953	Fiber Optic Sensors for Acoustic Monitoring of PCCP	10.1061/40854(211)10
+82153	A modal decomposition imaging algorithm for ultrasonic detection of delamination defects in carbon fiber composite plate	10.1016/j.measurement.2022.111165
+82935	Photoacoustic tomography using a fiber based Fabry-Perot interferometer as an integrating line detector and image recons	10.1117/12.729475
+83275	Photoacoustic imaging using acoustic reflectors to enhance planar arrays	10.1117/1.jbo.19.12.126012
+83677	Advances in super-resolution photoacoustic imaging.	10.21037/qims.2018.09.14
+83699	Detection and Characterization of Debonding Defects in Aeronautical Honeycomb Sandwich Composites Using Noncontact Air-C	10.3390/app9020283
+83709	Numerical study of microwave induced thermoacoustic imaging for initial detection of cancer of breast on anatomically re	10.1016/j.cmpb.2020.105606
+85877	Real-time distributed fiber microphone based on phase-OTDR.	10.1364/oe.24.029597
+86809	Fast tissue-realistic models of photoacoustic wave propagation for homogeneous attenuating media	10.1117/12.806794
+86929	Reflection and transmission of acoustic waves at the interface between rocks in the presence of elastic-plastic deformat	10.1088/1742-2132/4/2/012
+86974	Nonlinear photoacoustic microscopy via a loss modulation technique: from detection to imaging	10.1364/oe.22.000525
+87058	Non-contact Photoacoustic Imaging Using A Commercial Heterodyne Interferometer	10.1109/jsen.2016.2611569
+87517	Dynamics of the Peel Front and the Nature of Acoustic Emission during Peeling of an Adhesive Tape	10.1103/physrevlett.97.165503
+87593	Unsupervised data-driven method for damage localization using guided waves	10.1016/j.ymssp.2023.111038
+87611	Single-shot hybrid photoacoustic-fluorescent microendoscopy through a multimode fiber with wavefront shaping	10.1364/boe.400686
+87801	Single-shot hybrid photoacoustic-fluorescent microendoscopy through a multi-mode fiber with wavefront shaping	10.1364/boe.400686
+88075	A novel method for steel bar all-stage pitting corrosion monitoring using the feature-level fusion of ultrasonic direct 	10.1177/14759217221094466
+88900	Acoustic Scattering Mediated Single Detector Optoacoustic Tomography.	10.1103/physrevlett.123.174301
+89672	Acoustic resolution photoacoustic Doppler velocimetry in blood-mimicking fluids	10.1038/srep20902
+89693	Deep Learning-Based Photoacoustic Imaging of Vascular Network Through Thick Porous Media	10.1109/tmi.2022.3158474
+89925	Modal Analysis of Acoustic Emission Signals from Artificial and Fatigue Crack Sources in Aerospace Grade Steel	10.4028/www.scientific.net/kem.293-294.217
+90396	Zero Sound in Dipolar Fermi Gases	10.1103/physreva.81.033601
+90419	Statistical properties of microcracking in polyurethane foams under tensile test, influence of temperature and density	10.1007/s10704-006-0051-1
+91238	A Partial Discharge Detection System for XLPE Cable Terminals and Acoustic Wave Sensing Characteristics Based on Fiber O	10.1109/jsen.2021.3101835
+91682	Electric discharge detection and localization using a distributed optical fiber vibration sensor	10.1016/j.yofte.2020.102266
+91685	Single-pixel camera photoacoustic tomography	10.1117/1.jbo.24.12.121907
+92726	A single frequency component-based re-estimated MUSIC algorithm for impact localization on complex composite structures	10.1088/0964-1726/24/10/105021
+92749	Application of soft-thresholding on the decomposed Lamb wave signals for damage detection of plate-like structures	10.1016/j.measurement.2015.10.001
+92818	Two-dimensional modeling of wave propagation in materials with hysteretic nonlinearity	10.1121/1.2739803
+92888	Nonlinear modulation of Lamb modes by clapping delamination	10.1121/1.2996301
+94630	Ultrasonic Testing Analysis of Concrete Structure Based on S Transform	10.1155/2019/2693141
+95264	3D-visualisation of NDT data using a data fusion technique	10.1784/insi.45.12.800.52974
+95398	Photoacoustic measurement of epidermal melanin	10.1117/12.477648
+95522	A review of the processes by which ultrasound is generated through the interaction of ionizing radiation and irradiated 	10.1118/1.596842
+96051	Damage characterization using guided- wave linear arrays and image compounding techniques	10.1109/tuffc.2010.1646
+97602	Downstream Fabry-Perot interferometer for acoustic wave monitoring in photoacoustic tomography.	10.1364/ol.36.000981
+97667	Investigations on acoustic emission parameters during damage progression in shear deficient and GFRP strengthened reinfo	10.1016/j.measurement.2019.01.099
+99167	Detecting delamination defects in CFRP plates using nonlinear defect index of air-coupled Lamb waves and adaptively weig	10.1016/j.ymssp.2023.111023
+100747	Probing slow dynamics of consolidated granular multicomposite materials by diffuse acoustic wave spectroscopy.	10.1121/1.3294553
+100778	Instability seeding mechanisms due to internal defects in inertial confinement fusion targets	10.1063/5.0091949
+100785	A Comprehensive Review on Photoacoustic-Based Devices for Biomedical Applications	10.3390/s22239541
+100795	Experiment investigation of granite damage under the high-temperature and high-pressure supercritical water condition	10.1016/j.petrol.2019.05.031
+100823	Simulation of X-ray induced acoustic imaging for absolute dosimetry: accuracy of image reconstruction methods.	10.1002/mp.13961
+101694	Pseudo random binary sequence techniques for ultrasonic NDE of high loss materials
+101768	Photoacoustic Wavefront Shaping with High Signal to Noise Ratio for Light Focusing Through Scattering Media	10.1038/s41598-019-40919-6
+101807	Application of artificial neural networks in the damage identification of structural elements
+101901	Damage Evaluation for Concrete Bridge Deck by Means of Stress Wave Techniques	10.1061/(asce)be.1943-5592.0000373
+102182	Lamb Wave Propagation in Varying Thermal Environments
+102261	Characterization of damage size in metallic plates using Lamb waves	10.1177/1475921711414230
+102268	Multi-impact source localisation on aircraft composite structure using uniform linear PZT sensors array	10.1080/15732479.2013.878732
+102475	Photoacoustics with coherent light	10.1016/j.pacs.2016.01.003
+104882	Photoacoustic guidance of high intensity focused ultrasound with selective optical contrasts and time-reversal	10.1063/1.3077018
+104969	Role of blood oxygenation saturation in ovarian cancer diagnosis using multi-spectral photoacoustic tomography	10.1002/jbio.202000368
+105063	Laser Doppler velocimetry using a bulk optic Michelson interferometer: A student laboratory experiment	10.1119/1.17384
+105122	Optoacoustic laser monitoring of cooling and freezing of tissues	10.1070/qe2002v032n11abeh002327
+105182	Finite-element-based photoacoustic tomography: phantom and chicken bone experiments	10.1364/ao.45.003177
+105515	Application of Wave Propagation Analysis for Damage Identification in Composite Laminated Beams	10.1177/0021998305052021
+105706	Sparse reconstruction imaging of damage for Lamb wave simultaneous excitation system in composite laminates	10.1016/j.measurement.2018.12.081
+106559	Nonconfocal all-optical laser-ultrasound and photoacoustic imaging system for angle-dependent deep tissue imaging	10.1117/1.jbo.22.4.041014
+107711	Analysis of a photoacoustic imaging system by the crosstalk matrix and singular value decomposition	10.1364/oe.18.011406
+108490	Subband photoacoustic imaging for contrast improvement.	10.1364/oe.16.020215
+108610	Relations between stress drops and acoustic emission measured during mechanical loading	10.1103/physrevmaterials.3.043603
+109093	Statistical partial wavefield imaging using Lamb wave signals	10.1177/1475921717727160
+109186	Nonlinear ultrasonic evaluation of damaged concrete based on mixed harmonic generation	10.1002/stc.3110
+109500	Improved synthetic aperture focusing technique by Hilbert-Huang transform for imaging defects inside a concrete structur	10.1109/tuffc.2010.1717
+109633	Deep learning enables nonlinear Lamb waves for precise location of fatigue crack	10.1177/14759217231167076
+109662	Relation between ultrasound measurements and phase evolution in accelerated cementitious matrices	10.1016/j.matdes.2016.10.022
+110160	Tensile characterization of graphene nanoplatelets (GNP) mortar using acoustic emissions	10.1016/j.mtcomm.2020.101433
+111465	Lock-in detection of photoacoustic feedback signal for focusing through scattering media using wave-front shaping.	10.1364/oe.24.028122
+111479	On the Detectability of Acoustic Waves Induced Following Irradiation by a Radiotherapy Linear Accelerator	10.1109/tuffc.2016.2528960
+111526	Resolution Limits in Photoacoustic Imaging Caused by Acoustic Attenuation	10.3390/jimaging5010013
+112369	Towards new applications using capillary waveguides.	10.1364/boe.6.004619
+112515	Optoacoustic imaging of gold nanoparticles targeted to breast cancer cells	10.1117/12.534464
+112522	Circular integrating detectors in photo and thermoacoustic tomography	10.1080/17415970802166782
+112588	Exact series reconstruction in photoacoustic tomography with circular integrating detectors	10.4310/cms.2009.v7.n3.a8
+112843	An imaging algorithm for damage detection with dispersion compensation using piezoceramic induced lamb waves	10.1088/1361-665x/26/2/025017
+112897	Using deep learning to identify the depth of metal surface defects with narrowband SAW signals	10.1016/j.optlastec.2022.108758
+113105	Detecting closing delaminations in laminated composite plates using nonlinear structural intensity and time reversal mir	10.1088/0964-1726/22/12/125006
+113172	Acoustic Emission in Wide Composite Specimens	10.4028/www.scientific.net/amr.13-14.325
+113228	Guided wave expansion in warped curvelet frames	10.1109/tuffc.2012.2279
+113335	Generation of Rayleigh waves into mortar and concrete samples	10.1016/j.ultras.2004.01.099
+113517	Damage localization in geometrically complex aeronautic structures using canonical polyadic decomposition of Lamb wave d	10.1177/1475921719843453
+113519	Pipeline Structural Health Monitoring Using Macro-fiber Composite Active Sensors	10.2172/883462
+116468	Thermoacoustic tomography using a fiber-based Fabry-Perot interferometer as an integrating line detector	10.1117/12.644047
+116595	Investigation of compression after impact failure in carbon fiber reinforced polymers using acoustic emission	10.1177/00219983231163853
+116877	A reshaped excitation regenerating and mapping method for waveform correction in Lamb waves dispersion compensation	10.1088/1361-665x/26/2/025016
+117077	Characterizing concrete surface notch using Rayleigh wave phase velocity and wavelet parametric analyses	10.1016/j.conbuildmat.2016.08.145
+117226	Damage Localisation in a Stiffened Composite Panel	10.1111/j.1475-1305.2007.00371.x
+117512	Damage imaging that exploits multipath scattered Lamb waves	10.1177/1475921719892828
+117923	High Frequency Sound in a Unitary Fermi Gas	10.1103/physrevlett.124.150401
+118196	Damage assessment of carbon fibre reinforced plastic using acoustic emission technique: experimental and numerical appro	10.1177/1475921720946438
+118206	Fracture asperity evolution during the transition from stick slip to stable sliding	10.1098/rsta.2020.0133
+118223	Miniature Probe for Forward-View Wide-Field Optical-Resolution Photoacoustic Endoscopy	10.1109/jsen.2018.2878801
+119042	An investigation on acoustic wave velocity of reinforced concrete beam in-plane source	10.1109/cspa.2011.5759835
+119754	Optical-resolution photoacoustic imaging through thick tissue with a thin capillary as a dual optical-in acoustic-out wa	10.1063/1.4913969
+119758	Photoacoustic clutter reduction by inversion of a linear scatter model using plane wave ultrasound measurements.	10.1364/boe.7.001468
+119764	Characterization of X-Ray Acoustic Computed Tomography for Applications in Radiotherapy Dosimetry	10.1109/trpms.2018.2801724
+119818	Photoacoustic Classification of Tumor Model Morphology Based on Support Vector Machine: A Simulation and Phantom Study	10.1109/jstqe.2018.2856583
+120731	Photoacoustic imaging using array transducer	10.1117/12.704240
+120786	Structural integrity monitoring of steam generator tubing using transient acoustic signal analysis	10.1109/tns.2004.843121
+121017	Design and testing of an endoscopic photoacoustic probe for determination of treatment depth after photodynamic therapy	10.1117/12.429311
+121273	Condition monitoring in composite materials: An integrated systems approach	10.1243/0959651981539398
+121439	Damage localization with Lamb waves using dense convolutional sparse coding network	10.1177/14759217221092116
+121514	Corrosion detection in industrial pipes using guided acoustics and radial basis function neural network	10.1109/icras.2017.8071930
+121792	Interaction of defects with lamb waves in complex geometries	10.1109/ultsym.2005.1602854
+121969	Amplitude modified sparse imaging for damage detection in quasi-isotropic composite laminates using non-contact laser in	10.1016/j.ultras.2018.10.008
+122033	Multihelical Lamb Wave Imaging for Pipe-Like Structures Based on a Probabilistic Reconstruction Approach	10.1109/tim.2020.3038474
+122107	Video-rate dual-modal photoacoustic and fluorescence imaging through a multimode fibre towards forward-viewing endomicro	10.1016/j.pacs.2021.100323
+122116	Structured Machine Learning Tools for Modelling Characteristics of Guided Waves	10.1016/j.ymssp.2021.107628
+122896	Local damage detection by nonlinear coda wave interferometry combined with time reversal.	10.1016/j.ultras.2020.106226
+122901	Monitoring saltwater corrosion of steel using ultrasonic coda wave interferometry with temperature control.	10.1016/j.ultras.2022.106753
+122906	Baseline-Free Damage Imaging Algorithm Using Spatial Frequency Domain Virtual Time Reversal	10.1109/tii.2021.3124924
+125796	Large Dynamic Range and Anti-Fading Phase-Sensitive OTDR Using 2-D Phase Unwrapping via Neural Network	10.1109/tim.2023.3308239
+125978	Effects of concrete non-homogeneity on Rayleigh waves dispersion	10.1680/macr.2002.54.3.193
+126404	Graph-in-Graph Convolutional Network for Ultrasonic Guided Wave-Based Damage Detection and Localization	10.1109/tim.2022.3144732
+126415	Barely visible impact damage imaging using non-contact air-coupled transducer/laser Doppler vibrometer system	10.1177/1475921716678921
+126806	Source location using an optimized microfiber coupler sensor based on modal acoustic emission method	10.1002/stc.2011
+127064	Propagation of Second sound in a superfluid Fermi gas in the unitary limit	10.1103/physreva.80.043613
+127453	Ultrasonic imaging of delamination in thick CFRP laminates using an energy-compensation reverse time migration method.	10.1016/j.ultras.2024.107253
+127457	Thin-plies in adhesively bonded carbon fiber reinforced polymers	10.1016/j.compositesb.2019.107627
+127634	System Development of Microwave Induced Thermo-Acoustic Tomography and Experiments on Breast Tumor	10.2528/pier12101604
+130412	Joint reconstruction of initial pressure distribution and spatial distribution of acoustic properties of elastic media w	10.1088/1361-6420/abc7ce
+130485	Frequency-wavenumber domain methods for analysis of incident and scattered guided wave fields	10.1117/12.816046
+130696	Pipe inspection using guided acoustic wave sensors integrated with mobile robots	10.1016/j.ndteint.2023.102929
+130730	Inversion of Rayleigh wave dispersion curve for SASW test
+130967	Guided wave propagation in carbon composite laminate using piezoelectric wafer active sensors	10.1117/12.2009254
+130985	Integrated piezoceramic transducers for imaging damage in composite laminates	10.1117/12.840150
+131080	Detection and Characterization of Waviness in Unidirectional GFRP Using Rayleigh Wave Air Coupled Ultrasonic Testing (RA	10.1080/09349847.2013.786158
+131399	Modeling the Diffusion of Chloride Ion in Concrete Using Cellular Automaton	10.1061/(asce)mt.1943-5533.0000440
+131585	Prognosis of fatigue cracks in an aircraft wing using an adaptive tunable network and guided wave based structural healt	10.1088/1361-665x/ac1e64
+131598	Baseline-free assisted lamb wave-based damage detection in CFRP composites using graph convolutional networks and Transf	10.1016/j.measurement.2024.116159
+132066	Collisionless Dynamics in Two-Dimensional Bosonic Gases	10.1103/physreva.98.043605
+132107	Sound propagation and oscillations of a superfluid Fermi gas in the presence of a 1D optical lattice	10.1103/physreva.71.053602
+135322	Laser photothermoacoustic heterodyned lock-in depth profilometry in turbid tissue phantoms.	10.1103/physreve.72.051908
+135487	Laser-scanning Doppler photoacoustic microscopy based on temporal correlation	10.1063/1.4807290
+135549	Spatiotemporal Coherence Weighting forIn VivoCardiac Photoacoustic Image Beamformation	10.1109/tuffc.2020.3016900
+135769	Photoacoustic recovery of an absolute optical absorption coefficient with an exact solution of a wave equation	10.1088/0031-9155/53/21/018
+136033	Damage detection in a composite wind turbine blade using 3D scanning laser vibrometry	10.1177/0954406216679612
+136323	Ultrasonic guided wave tomography for the inspection of the fuel tanks floor	10.1504/ijmpt.2011.040291
+136489	Aggressive Data Reduction for Damage Detection in Structural Health Monitoring	10.1177/1475921709341017
+136694	Autonomous characterization of grain size distribution using nonlinear Lamb waves based on deep learning	10.1121/10.0014289
+136842	Perturbation theory for the diffusion equation by use of the moments of the generalized temporal point-spread function. 	10.1364/josaa.27.001723
+137371	Sound Propagation in Elongated Bose-Einstein Condensed Clouds	10.1103/physreva.58.1563
+137934	Investigating the accuracy of co-registered ionoacoustic and ultrasound images in pulsed proton beams	10.1088/1361-6560/ac215e
+139698	Photoacoustic reconstruction from photothermal measurements including prior information	10.1016/j.pacs.2020.100175
+139702	Autonomous Machine Learning Algorithm for Stress Monitoring in Concrete Using Elastoacoustical Effect	10.3390/ma14154116
+139742	Photoacoustic Tomography with a Ring Ultrasound Transducer: A Comparison of Different Illumination Strategies	10.3390/app9153094
+139753	Cross-sectional photoacoustic tomography image reconstruction with a multi-curve integration model	10.1016/j.cmpb.2020.105731
+139755	Dictionary-based protoacoustic dose map imaging for proton range verification	10.1016/j.pacs.2021.100240
+140915	Real-time optoacoustic monitoring during thermotherapy	10.1117/12.386334
+141333	Experimental study on the transition process from partial discharge to arc discharge of oil-paper insulation based on fi	10.1049/gtd2.12689
+141430	Optoacoustic Monitoring of Physiologic Variables	10.3389/fphys.2017.01030
+141658	Multiple Signal Classification-Based Impact Localization in Composite Structures Using Optimized Ensemble Empirical Mode	10.3390/app8091447
+141820	Multimodal sparse reconstruction in guided wave imaging of defects in plates	10.1117/1.jei.25.4.043013
+141885	Self-focusing Rayleigh wave using a time reversal mirror	10.1063/1.116134
+142151	A pre-stack migration method for damage identification in composite structures	10.12989/sss.2007.3.4.439
+142271	Influence of noise on the threshold for detection of elastic nonlinearity	10.1063/1.4789800
+142298	Ultrasonic Rayleigh wave inspection of waviness in wind turbine blades: Experimental and finite element method	10.1063/1.4716444
+142664	Super-Resolution Ultrasound Lamb Wave NDE Imaging of Anisotropic Airplane Laminates via Deconvolutional Neural Network	10.1109/tim.2020.3016153
+142740	Skull’s aberration modeling: towards photoacoustic human brain imaging	10.1117/12.2510549
+145692	An Improved Phased Array Ultrasonic Testing Technique for Thick-Wall Polyethylene Pipe Used in Nuclear Power Plant	10.1115/pvp2018-84452
+146861	Approximate formulae for acoustic wave group slownesses in weakly orthorhombic media	10.1088/0022-3727/33/19/501
+147404	Influence of the acousto-optic effect on laser Doppler anemometry signals	10.1063/1.1149253
+148333	On the use of an array of ultrasonic immersion transducers for the nondestructive testing of immersed plates	10.1080/10589759.2014.979817
+148543	Multiple damage assessment in composite laminates using a Doppler-effect-based fiber-optic sensor	10.1088/0957-0233/20/11/115109
+148580	Temperature and Load Effects on Acoustic Emission Signals for Structural Health Monitoring Applications
+148592	Time-domain hybrid global-local concept for guided-wave propagation with piezoelectric wafer active sensor	10.1177/1045389x13486712
+148982	Nonlinear photoacoustic wavefront shaping (PAWS) for single speckle-grain optical focusing in scattering media
+150060	X-ray-Induced Acoustic Computed Tomography (XACT): Initial Experiment on Bone Sample	10.1109/tuffc.2020.3032779
+150076	Photoacoustic tomography of heterogeneous media using a model-based time reversal method	10.1117/12.763111
+150077	Air-Coupled Ultrasound Time Reversal (ACU-TR) For Subwavelength Nondestructive Imaging	10.1109/tuffc.2019.2951312
+151016	Marble Characterization by Ultrasonic Methods	10.1016/j.proeps.2015.08.061
+151042	Electromagnetic Radiation Generated by Acoustic Excitation of Rock Samples	10.1515/acgeo-2016-0081
+151082	Photoacoustic imaging probe for detecting lymph nodes and spreading of cancer at various depths	10.1117/1.jbo.22.9.091513
+151098	Modeling Errors Compensation With Total Least Squares for Limited Data Photoacoustic Tomography	10.1109/jstqe.2017.2772886
+152105	An analysis of beam parameters on proton-acoustic waves through an analytic approach	10.1088/1361-6560/aa642c
+152114	Acoustic emission based damage localization in composites structures using Bayesian identification	10.1088/1742-6596/842/1/012081
+152163	Strategies for guided acoustic wave inspection using mobile robots	10.1098/rspa.2021.0762
+152191	Spatiotemporal Coherence Weighting for In Vivo Cardiac Photoacoustic Image Beamformation	10.1109/tuffc.2020.3016900
+152205	X-ray-induced acoustic computed tomography for guiding prone stereotactic partial breast irradiation: a simulation study	10.1002/mp.14245
+153415	Interaction of acoustic waves with cracks: Elastic and inelastic nonlinearity mechanisms on different time scales	10.1134/1.2133955
+154016	Monitoring of temperature distribution in tissues with optoacoustic technique in real time	10.1117/12.386336
+154177	Side-viewing photoacoustic waveguide endoscopy	10.1016/j.pacs.2020.100167
+154738	Modeling wave propagation and scattering from impact damage for structural health monitoring of composite sandwich plate	10.1177/1475921713483351
+154767	Nonlinear damage detection in composite structures using bispectral analysis	10.1117/12.2046631
+154771	On sequencing the feature extraction techniques for online damage characterization	10.1177/1045389x12463466
+154950	A geodesic-based triangulation technique for damage location in metallic and composite plates	10.1088/0964-1726/19/11/115010
+155306	Quantitative Assessment of the Pavement Modulus and Surface Crack using the Rayleigh Wave Dispersion Curve	10.1177/0361198120913856
+156676	Fast Fourier Transform-weighted Photoacoustic Imaging by In Vivo Magnetic Alignment of Hybrid Nanorods.	10.1021/acs.nanolett.2c00854
+157653	X-ray-induced acoustic computed tomography: 3D X-ray absorption imaging from a single view	10.1126/sciadv.ads1584
+157675	Breaking the resolution limit in photoacoustic imaging using non-negativity and sparsity	10.1016/j.pacs.2020.100191
+158830	The study of acoustic emission waves generated from different types of sources	10.1016/j.matpr.2019.07.544
+158841	Dual-modal Photoacoustic and Ultrasound Imaging: from preclinical to clinical applications	10.3389/fphot.2024.1359784
+158844	Dual-axis illumination for virtually augmenting the detection view of optical-resolution photoacoustic microscopy	10.1117/1.jbo.23.7.076001
+158920	Multidomain computational modeling of photoacoustic imaging: verification, validation, and image quality prediction	10.1117/1.jbo.24.12.121910
+160410	Disorder-induced resonance coupling of waves	10.1103/physrevb.50.16364
+160615	Spectral optoacoustic imaging using a scanning transducer	10.1117/12.446661
+160806	Axial resolution of laser opto-acoustic imaging: influence of acoustic attenuation and diffraction	10.1117/12.308176
+160981	On-line range verification for proton beam therapy using spherical ionoacoustic waves with resonant frequency	10.1038/s41598-020-77422-2
+161255	A fast damage locating approach usingdigital damage fingerprintsextracted from Lamb wave signals	10.1088/0964-1726/14/5/043
+161302	Reference-free damage detection, localization, and quantification in composites	10.1121/1.4802744
+161344	Influence of Specimen Geometry on Acoustic Emission Signals in Fiber Reinforced Composites: FEM-Simulations and Experime
+161487	Improvement of Accuracy in Damage Localization Using Frequency Slice Wavelet Transform	10.1155/2012/174563
+161649	Air-coupled ultrasonic non-destructive testing of aerospace components	10.1784/insi.2007.49.4.195
+163414	Integrated mechanical and structural features for photoacoustic characterization of atherosclerosis using a quasi-contin	10.1364/oe.23.017309
+163415	Nonlinear dynamic behavior of cemented granular materials under impact loading	10.1016/j.ijmecsci.2018.11.015
+163508	Proton-Induced Thermoacoustic Process as Linear-Time-Invariant System	10.1109/trpms.2021.3095717
+164811	Short-Period Nonlinear Viscoelastic Memory of Rocks Revealed by Copropagating Longitudinal Acoustic Waves	10.1029/2017jb015012
+164902	Turbulence in exciton-polariton condensates
+164905	Regularization approaches for quantitative photoacoustic tomography using the radiative transfer equation	10.1016/j.jmaa.2015.03.079
+166107	Scanning acoustic-photoacoustic microscopy using axicon transducers.	10.1364/boe.1.000318
+166172	Analysis of Attenuation and Dispersion of Acoustic Waves in Low-Density Polyethylene	10.1109/tdei.2020.008843
+166232	Increasing dielectric loss of a graphene oxide nanoparticle to enhance the microwave thermoacoustic imaging contrast of 	10.1039/c9nr06549k
+166264	Review on corrosion sensors for structural health monitoring of oil and natural gas infrastructure	10.1117/12.2514398
+167657	Waveform simulation based on 3D dose distribution for acoustic wave generated by proton beam irradiation.	10.1118/1.2767985
+167858	Detection of Photoacoustic Signals from Blood in Dental Pulp	10.4236/opj.2016.69024
+167936	An experimental and theoretical approach to the study of the photoacoustic signal produced by cancer cells	10.1063/1.3697852
+167955	Acoustic emission techniques for the damage assessment of reinforced concrete structures
+168288	Extrinsic and intrinsic fiber optic interferometric sensors for acoustic detection in high-voltage environments	10.1117/1.3080752
+168821	Fatigue load monitoring in steel bridges with Rayleigh Waves	10.1007/bf01183114
+168916	Lap-joint inspection using plate waves	10.1117/12.259085
+169050	A phase synthesis time reversal impact imaging method for on-line composite structure monitoring	10.12989/sss.2011.8.3.303
+169172	Application of Lamb waves for the characterization of composite plates	10.1063/1.1302041
+169212	Post-processing of guided wave array data for high resolution pipe inspection	10.1121/1.3257604
+169524	Omnidirectional guided wave PWAS phased array for thin-wall structure damage detection	10.1117/12.717738
+169787	Bolt looseness detection in lap joint based on phase change of Lamb waves	10.1016/j.ymssp.2024.111840
+170173	MgCNL: A Sample Separation Approach via Multi-Granularity Balls for Fault Diagnosis With the Interference of Noisy Label	10.1109/tase.2024.3469000
+170262	Ultrathin, high-speed, all-optical photoacoustic endomicroscopy probe for guiding minimally invasive surgery	10.1364/boe.463057
+170266	Deep Learning-Based Acoustic Emission Signal Filtration Model in Reinforced Concrete	10.1007/s13369-024-09101-7
+170726	Sound propagation in a two-dimensional Bose gas across the superfluid transition	10.1103/physrevresearch.2.023336
+170852	Collective modes and sound propagation in a p-wave superconductor: Sr$_2$RuO$_4$	10.1103/physrevb.62.5877
+171152	Collective Modes and Nonlinear Acoustics in Superfluid 3He-B	10.1016/b978-0-444-87476-4.50011-x
+171272	Damage Evolution of Steel Fibre-Reinforced High-Performance Concrete in Low-Cycle Flexural Fatigue: Numerical Modeling a	10.3390/ma15031179
+171577	Acoustic emission source location method for glass fibre reinforced plastics based on virtual loading focusing enhanceme	10.1080/10589759.2023.2252563
+171583	Model-Based 3-D X-Ray Induced Acoustic Computerized Tomography	10.1109/trpms.2023.3238017
+172822	Non-Linear Vibro-Acoustic Wave Modulations - Analysis of Different Types of Low-Frequency Excitation	10.4028/www.scientific.net/kem.569-570.924
+174339	Large-area inspection of defects in metal plates using multi-mode guided acoustic waves and sparse sensor networks.	10.1016/j.ultras.2024.107322
+174359	Single pulse protoacoustic range verification using a clinical synchrocyclotron	10.1088/1361-6560/acb2ae
+174391	INVESTIGATING THE ACOUSTIC SIGNS OF DIFFERENT ROCK TYPES BASED ON THE VALUES OF ACOUSTIC SIGNAL RMS	10.17794/rgn.2020.3.3
+176042	Incident Wave Removal for Defect Enhancement in Acoustic Wavefield Imaging	10.1063/1.2718034
+176229	Quantitative photoacoustic tomography: recovery of optical absorption coefficient maps of heterogeneous media	10.1117/12.697079
+176664	Three-dimensional photoacoustic tomography using acoustic line detectors	10.1117/12.700318
+176835	Data Assimilation for Fatigue Life Assessment of RC Bridge Decks Coupled with Path-Integral-Mechanistic Model and Non-De	10.20965/jdr.2017.p0422
+177371	Detection and location of cracks using loss of reciprocity in ultrasonic waves propagation	10.1121/1.3664103
+178026	Integrated experimental and numerical investigation for fatigue damage diagnosis in composite plates	10.1177/1475921714532992
+178033	Damage localization using a power-efficient distributed on-board signal processing algorithm in a wireless sensor networ	10.1088/0964-1726/21/2/025005
+178289	Application of guided waves and probability imaging approach for insulation damage detection of large generator stator b	10.1109/tdei.2015.005102
+178302	Tomographic Reconstruction of Defects in Composite Plates Using Genetic Algorithms with Cluster Analysis	10.1080/09349847.2010.534836
+178337	Acoustic Emission and Ultrasound Phased Array Technique for Composite Material Evaluation	10.1115/imece2013-62447
+178617	Pitch-catch UGW-based multiple damage inference: a heterogeneous graph interpretation	10.1088/1361-665x/ac36b0
+178620	Mode separation for multimode Lamb waves based on dispersion compensation and fractional differential	10.7498/aps.67.20180561
+178869	Sub-acoustic resolution optical focusing through scattering using photoacoustic fluctuation guided wavefront shaping.	10.1364/oe.385320
+179970	Smart monitoring of strengthened beams made of ultrahigh performance concrete using integrated and nonintegrated acousti	10.1002/stc.2704
+181753	Observation and diagnosis of chaos in nonlinear acoustic waves using phase-space domain	10.1016/j.jsv.2019.114959
+183315	Advanced Image Post-Processing Methods for Photoacoustic Tomography: A Review	10.3390/photonics10070707
+183340	A novel range-verification method using ionoacoustic wave generated from spherical gold markers for particle-beam therap	10.1038/s41598-019-38889-w
+183353	Enhancement of the ionoacoustic effect through ultrasound and photoacoustic contrast agents	10.1038/s41598-021-81964-4
+183374	Feasibility study of 3D time-reversal reconstruction of proton-induced acoustic signals for dose verification in the hea	10.1002/mp.15046
+185117	On-line monitoring of transformer oil degradation based on fiber optic sensors	10.18494/sam.2008.505
+185122	Hybrid demodulation method for distributed acoustic sensing based on coherent detection and pulse pair	10.7567/1882-0786/ab6132
+185447	Simulating photoacoustic waves from individual nanoparticle of various shapes using k-Wave	10.1088/2057-1976/2/3/035013
+185619	Image Reconstruction in Optoacoustic Tomography Accounting for Frequency-Dependent Attenuation	10.1109/nssmic.2005.1596689
+185627	Anisotropic AE Attenuation in Mapping of Composite Specimen Progressive Failure under Unconfined Loading	10.1061/ijgnai.gmeng-7940
+185923	Structural Health Monitoring and Impact Detection Using Neural Networks for Damage Characterization	10.2514/6.2006-2117
+186198	Acousto-ultrasonics to Assess Material and Structural Properties
+187045	Pattern Recognition for Damage Characterization in Composite Materials	10.2514/6.2007-2411
+187211	Fractal Dimension-Based Damage Imaging for Composites	10.1155/2013/164539
+187493	A guided ultrasonic imaging approach in isotropic plate structures using edge reflections	10.1117/12.2219314
+187558	Experimental comparison of 2D arrays topologies for SHM of planar structures	10.1117/12.917438
+187845	Structure damage localization using a reliable wave damage detection technique	10.1109/iceeot.2016.7755031
+187999	Slow Fatigue and Highly Delayed Yielding via Shear Banding in Oscillatory Shear	10.1103/physrevlett.132.168202
+189230	Second sound in the crossover from the Bose-Einstein condensate to the Bardeen-Cooper-Schrieffer superfluid	10.1038/s41467-021-27149-z
+189343	High-speed Adaptive Photoacoustic Microscopy	10.1364/prj.499598
+189667	Time-reversed ultrasonically encoded optical focusing using two ultrasonic transducers for improved ultrasonic axial res	10.1117/1.jbo.18.11.110502
+190129	Damage detection of carbon reinforced composites using nondestructive evaluation with ultrasound and electromagnetic met	10.1088/1757-899x/133/1/012013
+191131	Acoustic Reconstruction for Photothermal Imaging	10.3390/bioengineering5030070
+192753	Noncontact holographic detection for photoacoustic tomography	10.1117/1.jbo.22.10.106007
+192891	Modeling toolchain for realistic simulation of photoacoustic data acquisition	10.1117/1.jbo.27.9.096005
+192913	Experimental Investigation of Impact Localization in Composite Plate Using Newly Developed Imaging Method	10.3390/inventions3030059
+195286	All-optical endoscopic probe for high resolution 3D photoacoustic tomography	10.1117/12.2250617
+195406	Thermoacoustic Applications In Breast Cancer Detection And Communications
+195645	Pulsed photoacoustic signal characterization incorporating near- and far-field diffraction effects	10.1088/0957-0233/16/4/001
+196174	The vibration dipole: A time reversed acoustics scheme for the experimental localisation of surface breaking cracks	10.1063/1.3690043
+196223	POST-PROCESSING OF THE FULL MATRIX OF ULTRASONIC TRANSMIT-RECEIVE ARRAY DATA FOR GUIDED WAVE PIPE INSPECTION	10.1063/1.3114118
+196241	Wavelet-based built-in damage detection and identification for composites	10.1117/12.602435
+196279	High Resolution Defect Imaging in Guided Waves Inspections by Dispersion Compensation and Nonlinear Data Fusion	10.3813/aaa.919123
+196814	Ultrasonic guided-waves characterization with Warped Frequency Transforms	10.1109/ultsym.2008.0046
+196882	Ultrasonic flaw detection based on temporal and spectral signals applied to neural network	10.1109/ultsym.2017.8091947
+197756	Structural damage detection using combined finite-element and model Lamb wave propagation parameters	10.1243/09544062jmes1124
+198192	Application of Sparse Synthetic Aperture Focusing Techniques to Ultrasound Imaging in Solids Using a Transducer Wedge	10.1109/tuffc.2023.3343295
+198193	Deep learning the sound of light to guide surgeries	10.1117/12.2521315
+198209	Wave Mode Identification of Acoustic Emission Signals Using Phase Analysis	10.3390/acoustics1020026
+199454	Automated sounding for concrete bridge deck inspection through a multi-channel, continuously moving platform	10.1016/j.ndteint.2019.102177
+199474	Interpreting acoustic energy emission in SiC/SiC minicomposites through modeling of fracture surface areas	10.1016/j.jeurceramsoc.2021.06.030
+199478	Damage Propagation Analysis in the Single Lap Shear and Single Lap Shear-Riveted CFRP Joints by Acoustic Emission and Pa	10.3390/ma13183963
+199480	Determination of Fatigue Damage Initiation in Short Fiber-Reinforced Thermoplastic through Acoustic Emission Analysis	10.3390/jcs5080221
+199912	Slow dynamic nonlinearity in unconsolidated glass bead packs.	10.1103/physreve.101.012901
+199913	Innovative Ultrasonic Techniques for Inspection and Monitoring of Large Concrete Structures	10.1051/epjconf/20135604004
+199933	Image reconstruction algorithm for laser-induced ultrasonic imaging: The single sensor scanning synthetic aperture focus	10.1121/10.0016996
+199941	Pre-migration: A General Extension for Photoacoustic Imaging Reconstruction	10.1109/tci.2020.3005479
+199944	Slow dynamics in a single glass bead.	10.1103/physreve.101.012902
+199965	Image reconstruction based on compressed sensing for sparse-data endoscopic photoacoustic tomography	10.1016/j.compbiomed.2019.103587
+201598	Reconstructing 3D proton dose distribution using ionoacoustics	10.1088/1361-6560/ab4cd5
+201625	Image Quality Improvement Techniques and Assessment Adequacy in Clinical Optoacoustic Imaging: A Systematic Review	10.3390/bios12100901
+203377	Strategies for reliable second harmonic of nonlinear acoustic wave through cement-based materials	10.1080/10589759.2014.914205
+203387	Forward-viewing photoacoustic imaging probe with bundled ultra-thin hollow optical fibers	10.1088/2040-8978/18/7/074015
+203419	Artifact removal in photoacoustic section imaging by combining an integrating cylindrical detector with model-based reco	10.1117/1.jbo.19.2.026014
+203500	3-D Protoacoustic Imaging Through a Planar Ultrasound Array: A Simulation Workflow	10.1109/trpms.2022.3177236
+203507	Pipeline monitoring based on ultrasonic guided acoustic wave and fiber optic sensor fusion	10.1117/12.2619042
+203581	Further investigation of 3D dose verification in proton therapy utilizing acoustic signal, wavelet decomposition and mac	10.1088/2057-1976/ac396d
+203675	A comprehensive review on nanoparticle-based photo acoustic: current application and future prospective	10.1186/s11671-024-04173-8
+203695	Influence mechanism of the temporal duration of laser irradiation on photoacoustic technique: a review	10.1117/1.jbo.29.s1.s11530
+205859	Femtosecond photoacoustics: integrated two-photon fluorescence and photoacoustic microscopy	10.1117/12.841021
+206103	Wave front reversal in acoustic phase conjugation by nonlinear electroacoustic interaction in LiNbO3	10.1063/1.102445
+206575	Nondestructive inspection of a lead rubber bearing using ultrasonic wave	10.1117/12.658943
+206610	Cement Evaluation and Casing Inspection With Advanced Ultrasonic Scanning Methods	10.2118/38651-ms
+207626	Condition Assessment of Cementitious Materials Using Surface Waves in Ultrasonic Frequency Range	10.1520/gtj20140011
+207915	Ultrasonic Guided Wave Imaging of a Composite Plate with Air-Coupled Transducers	10.1063/1.2718077
+207949	Experimental investigation of damage detection on composite plates using wave analysis	10.1117/12.600171
+208544	Damage Characterisation of Inhomogeneous Materials: Experiments and Numerical Simulations of Wave Propagation	10.1111/j.1475-1305.2009.00721.x
+208657	Physics based modeling for time-frequency damage classification	10.1117/12.776628
+208940	Structural damage imaging based on time-reversal theory for focusing of Lamb waves	10.7498/aps.59.7111
+209198	Localization and quantification of different types of defects in composite structures with SMART sensor layers	10.1002/stc.3043
+209397	Cyclic Evolution of Synergized Spin and Orbital Angular Momenta	10.1002/advs.202409377
+210394	A frequency-domain non-contact photoacoustic microscope based on an adaptive interferometer	10.1002/jbio.201700278
+211258	A frequency-domain model-based reconstruction method for transcranial photoacoustic imaging: A 2D numerical investigatio	10.1016/j.pacs.2023.100561
+211303	Photoacoustic Reconstruction Using Sparsity in Curvelet Frame: Image Versus Data Domain	10.1109/tci.2021.3103606
+215004	Passive ultrasound aided acoustic resolution photoacoustic microscopy imaging for layered heterogeneous media	10.1063/1.5064417
+215140	Direct Acoustic Imaging using a Piezoelectric Organic Light-Emitting Diode.	10.1021/acsami.0c05615
+215142	Functional photoacoustic imaging for placental monitoring: A mini review	10.1109/tuffc.2023.3263361
+215162	A Methodology Based on Pulse-Velocity Measurements to Quantify the Chemical Degradation Levels in Thin Mortar Specimens	10.1007/s10921-018-0534-9
+215196	Solving time-independent inhomogeneous optoacoustic wave equation numerically with a modified Green's function approach.	10.1121/10.0005041
+215229	Acoustic guided wave detection of grounding rod corrosion: equivalent circuit model and implementation	10.1088/1361-665x/ab72e6
+215381	A novel intelligent health indicator using acoustic waves: CEEMDAN-driven semi-supervised ensemble deep learning	10.1016/j.ymssp.2024.112156
+217569	Measurement of photoacoustic signals from skin: potential application to burn depth estimation	10.1117/12.446677
+217612	A Practical Investigation into Acoustic Wave Propagation in Concrete Structures	10.4028/www.scientific.net/amr.13-14.205
+217660	Technique for measurement of photoacoustic waves in situ with ultrasound probe beam	10.1063/1.1588361
+217776	Pickup suppression in sagnac-based fiber-optic acoustic sensor array	10.1109/jlt.2006.875954
+218092	Optoacoustic detection of thermal lesions	10.1117/12.810913
+218242	Photoacoustic microscopy with submicron resolution	10.1117/12.841919
+218244	Improvement of spatial resolution in photoacoustic microscopy using transmissive adaptive optics with a low-frequency ul	10.1364/oe.446309
+218331	Photoacoustic molecular imaging of small animals in vivo	10.1117/12.645121
+218849	Remote Nondestructive Testing of Composite-steel Interface by Acoustic Laser Vibrometry
+218913	Fabrication and characterization of a multimodal 3D printed mouse phantom for ionoacoustic quality assurance in image-gu	10.1088/1361-6560/ac9031
+219025	Acoustic phase conjugation in highly nonlinear PZT piezoelectric ceramics	10.1063/1.111857
+219696	Instantaneous Online Monitoring of Unmanned Aerial Vehicles without Baseline Signals
+220053	Damage visualization via beamforming of frequency-wavenumber filtered wavefield data	10.1117/12.847851
+220767	A Non-Contact Technique for Damage Monitoring in Submerged Plates Using Guided Waves	10.1520/jte20120357
+220811	Guided ultrasonic wave testing of an immersed plate with hidden defects	10.1117/1.oe.55.1.011003
+220968	Selection of optimal noise filtering technique for guided waves in diagnosis of structural cracks	10.1108/ijsi-05-2017-0031
+221278	Noise suppression for Lamb wave signals by Tsallis mode and fractional-order differential	10.7498/aps.63.184301
+221533	Method for monitoring slow dynamics recovery	10.1134/s1063771012060061
+222561	Resolving the puzzle of sound propagation in a dilute Bose-Einstein condensate	10.1142/s0217979222501211
+223677	Application of time reversal mirror technique in microwave-induced thermo-acoustic tomography system	10.1007/s11431-009-0148-7
+223753	Proof of concept for a smart composite orbital debris detector	10.1016/j.actaastro.2019.02.024
+223787	Laboratory evidence for Krauklis-wave resonance in fractures and implications for seismic coda wave analysis	10.1190/geo2016-0067.1
+225818	Possibilities of Detecting Damage Due to Osmosis of GFRP Composites Used in Marine Applications	10.3390/app13074171
+227968	Investigation of Nonlinear Vibro-Acoustic Wave Modulation Mechanisms in Composite Laminates	10.4028/www.scientific.net/kem.569-570.96
+228135	Failure Analysis of Polymer Blinder Using Acoustic Emission Method	10.4028/www.scientific.net/msf.992.1030
+228140	Energy compensated synthetic aperture focusing technique for photoacoustic microscopy	10.1002/jbio.202200157
+228154	The use of acoustic emission signal (AE) in mechanical tests	10.15199/48.2019.11.03
+228232	Temperature gradient effect on the space charge behaviour in multilayers of oil and pressboard	10.1109/tdei.2019.008216
+228410	Current status of optoacoustic breast imaging and future trends in clinical application: is it ready for prime time?	10.1007/s00330-024-10600-2
+231321	Real-time full-field photoacoustic imaging using an ultrasonic camera	10.1117/1.3420079
+231413	Estimation of degraded composite laminate properties using acoustic wave propagation model and a reduction-prediction ne	10.1108/02644400510619558
+231595	Identification of Acoustic Emissions From Porosity and Waviness Defects in Continuous Fiber Reinforced Composites	10.1520/acem20120033
+231749	Acoustic waves in transversely excited atmospheric CO2 laser discharges: effect on performance and reduction techniques	10.1117/1.2968227
+231872	Absolute measurements of local chromophore concentrations using pulsed photoacoustic spectroscopy	10.1117/12.657372
+232070	Photoacoustic ultrasound: theory	10.1117/12.182925
+232090	Improved Photoacoustic Imaging of Numerical Bone Model Based on Attention Block U-Net Deep Learning Network	10.3390/app10228089
+232097	10A-5 Beamforming for Photoacoustic Imaging Using Linear Array Transducer	10.1109/ultsym.2007.219
+232199	Implementation and comparison of reconstruction algorithms for two-dimensional optoacoustic tomography using a linear ar	10.1117/1.3194293
+232495	Comparison of Wavelet Transform and Choi-Williams Distribution to Determine Group Velocities for Different Acoustic Emis
+232730	Time-frequency analysis of broadband dispersive waves using the wavelet transform	10.1063/1.1306132
+232964	USE OF MICROWAVES FOR THE DETECTION OF CORROSION UNDER INSULATION	10.1063/1.3362227
+233119	Automatic ultrasonic inspection of large-diameter pipes	10.1134/s1061830914030024
+233235	Nonlinear Damage Detection and Localisation Using a Time Domain Approach	10.12783/shm2015/320
+233328	Beam pattern improvement by compensating array nonuniformities in a guided wave phased array	10.1088/0964-1726/22/8/085002
+233379	Acoustic emission source localization using coupled piezoelectric film strain sensors	10.1177/1045389x13517311
+233384	Frequency Wave Number-Domain Analysis of Air-Coupled Impact-Echo Tests in Concrete Slab	10.1061/(asce)is.1943-555x.0000428
+233393	High-frequency guided ultrasonic waves to monitor corrosion thickness loss	10.1063/1.4974574
+234541	Analysis of Vibro-Acoustic Modulations in Nonlinear Acoustics Used for Impact Damage Detection - Numerical and Experimen	10.4028/www.scientific.net/kem.558.341
+234734	Condition Structural Index using Principal Component Analysis for undamaged, damage and repair conditions of carbon fibe	10.1177/1045389x13494932
+235052	Phase Gradient and Mode Conversion Estimation in 1D Damaged Structures	10.1177/1475921710365440
+235095	Three-dimensional finite element modelling of ultrasonic-guided wave scattering from fuel weep holes	10.1177/1475921711434859
+235373	Convolutional autoencoders and CGANs for unsupervised structural damage localization	10.1016/j.ymssp.2024.111645
+235513	Acoustic emission signal propagation in damaged composite structures
+235635	High-contrast photoacoustic imaging through scattering media using correlation detection of adaptive time window	10.1038/s41598-019-53990-w
+236379	Sound modes in collisional superfluid Bose gases	10.1088/1367-2630/abed0c
+237249	Superfluidity and sound propagation in disordered Bose gases	10.1103/physrevresearch.7.013187
+239846	Identifying delamination in carbon fiber composites based on defect modes in imperfect phononic crystals	10.1063/5.0075518
+240099	Regression Method for Rail Fastener Tightness Based on Center-Line Projection Distance Feature and Neural Network	10.1186/s10033-024-01013-9
+240290	Editorial: Breaking the speed limits in photoacoustic microscopy	10.1016/j.pacs.2023.100541
+242720	Analysis of Nonlinear Vibro-Acoustic Wave Modulations Used for Impact Damage Detection in Composite Structures
+242802	Photoacoustic guided ultrasound wavefront shaping for targeted acousto-optic imaging.	10.1364/oe.21.030553
+242854	Simulation and experimental detection of radiation-induced acoustic waves from a radiotherapy linear accelerator	10.1109/ultsym.2014.0008
+242990	Listening for Airborne Sound of Damage: A New Mode of Diagnostic Imaging	10.3389/fbuil.2020.00066
+243014	A High Performance Ultrasonic System for Flaw Detection	10.1109/ultsym.2019.8926280
+243084	Research on a Corrosion Detection Method for Oil Tank Bottoms Based on Acoustic Emission Technology	10.3390/s24103053
+243099	Method for evaluation of surface crack size of wind turbine main shaft by using ultrasonic diffracted waves	10.1088/1361-665x/ab82ed
+243130	Single-shot photoacoustic imaging with single-element transducer through a spatiotemporal encoder	10.1117/1.jbo.28.4.046004
+243131	Multi-Variant Damage Assessment in Composite Materials Using Acoustic Emission	10.3390/s25123795
+243132	Technical Note: Range verification of pulsed proton beams from fixed-field alternating-gradient accelerator by means of 	10.1002/mp.15060
+243193	Method for the detection of road bridge pavement crack depth based on acoustic signal analysis	10.1117/12.3032217
+243250	Single Arm Optical Fiber Interferometer Technology for Partial Discharge Acoustic Detection	10.1109/tdei.2024.3394403
+246587	Exact photoacoustic image reconstruction using a planar sensor array and image sources	10.1117/12.700006
+246910	Three-Dimensional Sound Pressure Field Measurement Using Photoelastic Computer Tomography Method	10.1143/jjap.37.3030
+247334	Thermo-Elastic Characterization of Heat Damage in Carbon Fiber Epoxy Composites	10.1063/1.2184636
+247396	Compressive sampling photoacoustic tomography based on edge expander codes and TV regularization	10.3788/col201412.101102
+247401	Fiber bragg grating hydrophone array using multi-wavelength laser: simultaneous multipoint underwater acoustic detection	10.1117/12.834235
+247526	Breakthrough Technology Overcomes Long Standing Challenges and Limitations in Cement Integrity Evaluation at Downhole Co	10.4043/27585-ms
+247529	Resonance-based acoustic technique applied to the determination of Young’s modulus in granites
+247680	Recent Technical Progression in Photoacoustic Imaging-Towards Using Contrast Agents and Multimodal Techniques	10.3390/app11219804
+247837	Application of wavelet transform in analysis of guided wave propagation signals for damage detection in a steel plate
+247931	Self focusing of 2D arrays for SHM of plate-like structures using time reversal operator
+247991	A spatial filter and two linear PZT arrays based composite structure imaging method
+248067	Behavioural study of surface Rayleigh waves in concrete structure containing delamination	10.1007/s13349-019-00353-8
+248858	Impact Localization for a Composite Plate Using the Spatial Focusing Properties of Advanced Signal Processing Techniques	10.7779/jksnt.2012.32.6.703
+249451	Damage Detection in Wind Turbine Blade Panels Using Three Different Shm Techniques	10.1007/978-1-4419-9716-6_12
+249534	Dispersive matched filtering of ultrasonic guided waves for improved sparse array damage localization	10.1063/1.4940480
+249787	PZT-Induced Lamb Waves and Pattern Recognition for On-Line Health Monitoring of Jointed Steel Plates	10.4028/www.scientific.net/kem.321-323.146
+250002	A new warped frequency transformation (WFT) for guided waves characterization	10.1117/12.815997
+250022	Experimental study of the nonlinear effects generated in a concrete structure with damaged integrity	10.1134/s1061830913090040
+250066	Analytical modelling of acoustic emission from buried or surface-breaking cracks under stress	10.1088/1742-6596/353/1/012016
+250069	On research of time reversal imaging method and structural health monitoring system	10.3233/jae-140100
+250241	Detection of damage in a ship hull using ultrasonic guided waves	10.1063/1.1472796
+250420	Problems of Locating Acoustic Emission Sources	10.1134/s1061830921090060
+250442	Ultrasonic aluminum weld testing method based on the wavelet transform and a neural classifier	10.1109/ccece.1999.808041
+250539	Numerical simulation of guided waves propagation in loaded composite structures	10.1063/5.0033968
+250858	Acoustic Emission During Growth and Fracture of Atmospheric Rust on Steel	10.3323/jcorr1991.51.256
+251011	Experimental and Computational Analysis of Acoustic Emission Waveforms for SHM Applications	10.12783/shm2017/13985
+251093	A Hybrid Approach of Data-driven and Physics-based Methods for Estimation and Prediction of Fatigue Crack Growth	10.36001/ijphm.2020.v11i1.2605
+251504	A probabilistic machine learning framework for stiffness tensor estimation of carbon composite laminate	10.1016/j.ymssp.2024.111872
+251705	Automated crack identification in structures using acoustic waveforms and deep learning	10.1186/s43065-024-00102-2
+251794	High-Sensitivity Optical-Resolution Photoacoustic Microscopy with an Optical-Acoustic Combiner Based on an Off-Axis Para	10.3390/photonics8040127
+252452	Propagation of first and second sound in a two-dimensional Fermi superfluid	10.1103/physreva.103.l061303
+253412	Ultrasound SAFT imaging for HSR ballastless track using the multi-layer sound velocity model	10.1784/insi.2021.63.4.199
+253416	Far-focused pixel-based imaging of internal defects in multi-layered media based on attenuation compensation and circula	10.1080/10589759.2024.2395374
+253564	Feasibility of classification of the materials through Laser-Induced Underwater Acoustic Signatures	10.1121/2.0001437
+254077	Time Reversal Reconstruction Algorithm Based on PSO Optimized SVM Interpolation for Photoacoustic Imaging	10.1155/2015/795092
+254129	Two Sided Residual Refocusing for Acoustic Lens Based Photoacoustic Imaging System	10.1088/1361-6560/aac8c5
+254179	Reconstruction of thermoacoustic emission sources induced by proton irradiation using numerical time reversal	10.1088/1361-6560/acabfc
+256854	Giant strain-sensitivity of acoustic energy dissipation in solids containing dry and saturated cracks with wavy interfac	10.1121/1.3664079
+259998	Effective one-dimensional approach to the source reconstruction problem of three-dimensional inverse optoacoustics.	10.1103/physreve.96.033308
+260016	Marble ageing characterization by acoustic waves	10.1016/j.phpro.2015.08.140
+260222	Acoustic Emission Wave Velocity Measurement of Asphalt Mixture by Arbitrary Wave Method	10.3390/app11188505
+260289	A high pressure, high temperature gas medium apparatus to measure acoustic velocities during deformation of rock.	10.1063/5.0084477
+260304	A spatial and temporal characterisation of single proton acoustic waves in proton beam cancer therapy.	10.1121/10.0009567
+260324	Experimental Study on the Fracture Toughness of Granite Affected by Coupled Mechanical-Thermo	10.2113/2022/5715093
+260440	Photochemically induced acousto-optics in gases	10.1103/physrevapplied.22.024014
+260461	On the dual-phase-lag thermal response in the pulsed photoacoustic effect: A theoretical and experimental 1D-approach	10.1063/5.0226434
+264120	Thermoacoustic tomography using integrating line detectors	10.1109/ultsym.2005.1602822
+264122	3D localization of implanted radioactive sources in the prostate using trans-urethral ultrasound.	10.3233/978-1-60750-925-7-199
+264261	Photoacoustic imaging of tumor angiogenesis	10.1117/12.761214
+264681	Volumetric and Simultaneous Photoacoustic and Ultrasound Imaging With a Conventional Linear Array in a Multiview Scannin	10.1109/tuffc.2023.3268820
+265026	Crack Depth Determination using Advanced Impact-Echo Techniques
+265152	Photoacoustic signal measurement for burned skins in the spectral range of 500-650 nm: experiment with rat burn models	10.1117/12.469862
+265277	Advanced Acoustic Emission Signal Processing Techniques for Structural Health Monitoring	10.1016/j.prostr.2024.01.077
+265329	Measuring effective interfacial shear strength in carbon fiber bundle polymeric composites	10.1163/156856106779116632
+265513	Energy Transform and Initial Acoustic Pressure Distribution in Microwave-induced Thermoacoustic Tomography	10.1109/iembs.2005.1616722
+265814	High-resolution damage imaging for composite plate structures based on virtual time reversal
+265861	Shannon complex wavelet and time reversal focusing based multi-damage imaging method on composite structures
+265864	Evaluation of Stiffness Profile for a Subgrade Cross-Section by the CAP(Common-Array-Profiling)-SASW Technique
+265911	Hybrid Coherent/Incoherent Beam Forming Diagnostic Approach to Naval Assets
+265975	Nondestructive testing of reinforced and prestressed concrete structures using acoustic waveguides	10.33915/etd.2388
+266362	Structure damage modelling for guided waves-based SHM systems testing	10.1109/icmsao.2011.5775618
+266479	Multimodal exploitation and sparse reconstruction for guided-wave structural health monitoring	10.1117/12.2177472
+266563	Imaging of Lamination Defect in Metallic Plate Based on Local Wavenumber Domain Analysis	10.1134/s1061830919100073
+266605	ACOUSTIC EMISSION SOURCE LOCATION IN A THICK STEEL PLATE BY LAMB MODES
+266608	Designing 2D arrays for SHM of planar structures: a review	10.1117/12.2010000
+267054	Fatigue Damage Diagnosis and Prognosis Using Bayesian Updating	10.2514/6.2013-1652
+267151	Localization of defects in irregular waveguides by dispersion compensation and pulse compression	10.1117/12.2008688
+267167	On the Prediction of Guided Wave Dispersion Curves in Plates for Health Monitoring Applications	10.1002/masy.202000333
+267192	Development of Acoustic Emission Waveform Simulation Technique Utilizing a Sensor Response and Finite-Difference Time-Do	10.1299/jmmp.7.176
+267581	In-situ damage detection of plates by the migration technique	10.2514/6.1997-1225
+267674	Research on damage detection of large generator stator insulation using guided waves	10.1109/ceidp.2013.6747084
+267783	Nonlinear Acoustics in Non-Destructive Testing - From Theory to Experimental Application	10.4028/www.scientific.net/kem.588.192
+268209	Lamb Wave Based Diagnostics of Composite Plates Using Modified Time Reversal Method	10.2514/6.2009-2108
+268244	Defect Sizing in Pipe Using an Ultrasonic Guided Wave Focusing Technique	10.1063/1.2184603
+268714	Evaluation of Multilayered Pavement Structures from Measurements of Surface Waves	10.1063/1.2184715
+269217	Evolving fatigue damage detection based on multi-component nonlinear modulation mechanism of tuned laser-generated Rayle	10.1016/j.ijfatigue.2024.108328
+269233	Rayleigh wave-based monitoring of mortar coating and concrete core cracking on prestressed concrete cylinder pipe under 	10.1016/j.tust.2024.106220
+270325	Experiment and Numerical Simulation of Ultrasonic Guided Wave Propagation in Bent Pipe	10.1016/j.proeng.2015.12.338
+270402	Model-Based Parametric Study of Surface-Breaking Defect Characterization Using Half-Skip Total Focusing Method	10.1007/s10921-023-00949-7
+272307	ОСОБЕННОСТИ ЛОКАЛИЗАЦИИ ДЕФОРМАЦИИ И РАСПРЕДЕЛЕНИЯ ОЧАГОВ АКУСТИЧЕСКОЙ ЭМИССИИ В ОБРАЗЦАХ ГОРНЫХ ПОРОД ПОД ВОЗДЕЙСТВИЕМ 	10.5800/gt-2014-5-4-0163
+272377	Crossover from mean-field compression to collective phenomena in low-density foam-formed fiber material.	10.1039/d0sm00286k
+273151	Slow dynamic elastic recovery in unconsolidated metal structures.	10.1103/physreve.102.012901
+273159	Performance comparison of commonly used photoacoustic tomography reconstruction algorithms under various blurring condit	10.1080/09500340.2022.2053598
+276040	Ultrasonic Phased Array Imaging Approach Using Omni-Directional Velocity Correction for Quantitative Evaluation of Delam	10.3390/s23041777
+276263	Optoacoustic imaging of an animal model of prostate cancer	10.1117/12.842873
+279733	Exact solution for a photoacoustic wave from a finite-length cylindrical source.	10.1121/1.4916273
+279734	An Investigation of an Acoustic Wave Velocity in a Reinforced Concrete Beam from Out-of Plane and in Plane Sources	10.5772/54448
+279770	Characterization of fast acoustic wave propagation using OFDR with double interrogation and frequency tracking	10.1117/12.2059601
+279799	SOLUTION FOR THE PHOTOACOUSTIC WAVE EQUATION WITH A SINGLE SPATIAL DEGREE OF FREEDOM, BEER'S LAW ABSORPTION OF RADIATION	10.1142/s0217984913501352
+279813	Reconstruction of sectional images in frequency-domain based photoacoustic imaging.	10.1364/oe.19.023286
+279936	Improvement in quantifying optical absorption coefficients based on continuous wavelet-transform by correcting distortio	10.1117/12.2006305
+280034	Temporal shaping of wave fields for optimally precise measurements in scattering environments	10.1103/physrevresearch.5.013144
+280066	Direction-Finding Study of a 1.7 mm Diameter Towed Hydrophone Array Based on UWFBG	10.3390/s24134300
+280092	Estimation of Blockage Position, Geometry, and Solidity in Molten Salt Pipelines	10.3390/s20123490
+280166	Photoacoustic Delay-and-Sum Beamforming with Spatiotemporal Coherence Factor	10.1109/ius46767.2020.9251373
+280180	Guided wave tomography for quantitative thickness mapping using non-dispersive SH0 mode through geometrical full wavefor	10.1098/rspa.2024.0132
+280184	Flaw Detection of Composite Rebar by Acoustic Wave Guided Technique	10.22213/2413-1172-2019-1-78-88
+280222	Cost-Effective Photoacoustic Imaging Using High-Power Light-Emitting Diodes Driven by an Avalanche Oscillator	10.3390/s25061643
+280224	Investigations on fracture related properties of strain hardened concrete using digital image correlation and acoustic e	10.1080/19648189.2021.1962411
+280228	Multiple Back Projection With Impact Factor Algorithm Based on Circular Scanning for Microwave-Induced Thermoacoustic To	10.1109/jerm.2021.3102381
+280253	Feasibility of Electroacoustic Tomography: A Simulation Study	10.1109/tuffc.2019.2955900
+280279	Signal-domain speed-of-sound correction for ring-array-based photoacoustic tomography	10.1016/j.pacs.2025.100735
+280285	An Experimental Study on Mechanical Properties for the Static and Dynamic Compression of Concrete Eroded by Sulfate Solu	10.3390/ma14185387
+280291	Arc-to-line frame registration method for ultrasound and photoacoustic image-guided intraoperative robot-assisted laparo	10.1007/s11548-023-02984-1
+280457	Single-stage approach for estimating optical parameters in spectral quantitative photoacoustic tomography.	10.1364/josaa.518768
+280491	Development of Intensity Modulated Optical Fiber Based Partial Discharge Sensor for High Voltage Power Apparatus	10.1109/tdei.2024.3449793
+284451	Load Measurement in Structural Members Using Guided Acoustic Waves	10.1063/1.2184695
+284777	Deep learning-assisted frequency-domain photoacoustic microscopy	10.1364/ol.486624
+285188	Photoacoustic waves of a fluidic elliptic cylinder: Analytic solution and finite element method study	10.3389/fphy.2022.960165
+285217	Multiplexing Technology for Acoustic Emission Monitoring of Aerospace Vehicles
+285267	Photoacoustic image reconstruction in an attenuating medium using singular-value decomposition	10.1109/nssmic.2008.4774277
+285300	Prediction of Ultrasonic Guided Wave Propagation in Fluid-Structure and Their Interface under Uncertainty Using Machine 	10.1061/(asce)em.1943-7889.0002038
+285420	Long Range Inspection of Rail Using Guided Waves	10.1063/1.1570142
+285431	Efficient accoustic-wave damping in a high-pulse-repetition-rate XeCl laser	10.1117/12.144681
+285447	Photoacoustic pulse wave forming along the rotation axis of an ellipsoid droplet: a geometric calculation study	10.1364/ao.52.008258
+286015	Noninvasive continuous optoacoustic monitor of total hemoglobin concentration	10.1109/iembs.2002.1053286
+286072	Optical-Resolution Photoacoustic Microscopy	10.7936/k7rf5s1d
+286202	Excitation of wave patterns in an infrared-visible converter	10.1088/0022-3727/27/11/016
+286706	Optimization of Cryogen Spray Cooling for Port Wine Stain Laser Therapy Using Photoacoustic Measurement of Epidermal Mel	10.1115/imece2003-43169
+286829	Fracture Prediction in Reinforced Concrete Using Mechanoluminescent Sensor	10.11395/jjsem.12.s205
+287051	Impact localization in composite using multiple signal classification method
+287161	Rapid Localization and Ultrasonic Imaging of Multiple Damages in Structural Panel with Piezoelectric Sensor-Actuator Net
+288490	Simulation of Air-Coupled Transducer Operation in Structural Health Monitoring Systems	10.1134/s1061830922080058
+288544	Damage Identification and Assessment in Tapered Sandwich Structures Using Guided Waves	10.4028/www.scientific.net/kem.558.25
+288569	One-Sided Nondestructive Evaluation of CFRP Composites By Using Ultrasonic Sound
+289336	Local numerical modelling of ultrasonic guided waves in linear and nonlinear media	10.1117/12.2260175
+289360	An approach for defect visualization and identification in composite plate structures using air-coupled guided ultrasoun	10.1063/1.4914743
+289897	Diagnostic Imaging for Structural Damage	10.4028/www.scientific.net/amr.47-50.1157
+290072	One-dimensional parametric study of damage detection in a solid material using a Nonlinear Wave Modulation Spectroscopy 	10.1109/intee.2015.7416778
+290560	EFFICIENT AND LOW COST PZT NETWORK FOR DETECTION AND LOCALIZATION OF DAMAGE IN LOW CURVATURE PANELS
+291379	An enhanced CCRTM (E-CCRTM) damage imaging technique using a 2D areal scan for composite plates	10.1117/12.2218684
+291536	Defect imaging in composite structures	10.1063/1.5031599
+292417	Split-Spectrum Processing with Raised Cosine Filters of Constant Frequency-to-Bandwidth Ratio for L(0,2) Ultrasonic Guid	10.3390/app12157611
+294546	Monitoring the deposited energy in laser-induced plasmas with an acoustic approach.	10.1364/ao.442780
+294590	Propagation of First and Second Sound in a Highly-Elongated Trapped Bose Condensed Gas at Finite temperatures	10.1103/physreva.87.033610
+294953	Validation of eyelids as acoustic receiver locations for photoacoustic-guided neurosurgery	10.1117/12.2582562
+295577	Research on the characterization of reinforced concrete corrosion based on nonlinear coda wave interferometry	10.1016/j.apacoust.2024.110427
+295583	Influence of moisture on the estimation of nonlinear parameters in concrete with Nonlinear ultrasonic Coda Wave Interfer
+295644	Numerical study on tumor volume detection in the human brain using photoacoustic tomography	10.1117/12.2510572
+295654	Natural time analysis of acoustic emissions before fracture: Results compatible with the Bak-Tang-Wiesenfeld model	10.1209/0295-5075/ac7bee
+299191	A numerical model for the study of photoacoustic imaging of brain tumours
+299506	Numerical Simulation of Enhanced Photoacoustic Generation and Wavefront Shaping by a Distributed Laser Array	10.3390/app11209497
+303804	Investigation of attenuation and acoustic wave propagation path caused by corrosion for reliability assessment of pre-st
+304043	Effects of Thermal Treatment on Acoustic Waves in Carrara Marble	10.1002/essoar.10507938.2
+304087	Dynamic Simulation of Acoustic Wave Propagation and Attenuation in Low-Density Polyethylene by Recursive Convolution Fin	10.1109/tdei.2022.3216842
+304132	Impact damage reduction by structured surface geometry	10.1016/j.matlet.2018.03.146
+304188	On diffusive scaling in acousto-optic imaging	10.1088/1361-6420/ab9f85
+304276	Diagnostics of Pulsed Beams of Electrons, Ions, and Atoms (Review)	10.1134/s0020441220030148
+304310	Snapshot time-reversed ultrasonically encoded optical focusing guided by time-reversed photoacoustic wave	10.1016/j.pacs.2022.100352
+304352	Sparsity-Based Recovery of Three-Dimensional Photoacoustic Images from Compressed Single-Shot Optical Detection	10.3390/jimaging7100201
+304381	Partial discharge detection online in XLPE cable using the optical fiber Mach-Zehnder interferometer	10.1109/aeero52475.2021.9707910
+304388	Mixed-Signal Ionoacoustic Analog Front-End for Proton Range Verification with $24\ \mu \mathrm{m}$ Precision at 0.8 Gy B	10.1109/icecs46596.2019.8965201
+304391	A novel physics-informed framework for reconstruction of structural defects	10.1007/s10483-022-2912-6
+304637	Research and Experimentation on Acoustic Monitoring Technology for Laser Drilling Penetration	10.3390/mi16040475
+307730	Ultrasonic nondestructive testing for composite bonded structures based on convolutional neural network and bidirectiona	10.1063/5.0246397
+309324	Propagation of guided acoustic waves in composite media	10.21220/s2-yfgk-5y37
+309424	A correlation method for determining the propagation velocity of an acoustic wave in large-size compact concrete article	10.1134/s1061830909010057
+309578	Detection and Sizing of Subsurface Impedance Discontinuities Using Acoustic Wavefield Images
+310201	Study of Mechanical Disturbances in Superconducting Magnets using Piezoelectric Sensors and Quench Antenna
+310379	Frequency domain optical resolution photoacoustic and fluorescence microscopy using a modulated laser diode	10.1117/12.2250861
+310435	Contrast-enhanced photoacoustic imaging of live lobster nerve cord	10.1117/12.701570
+310617	Wide-band acoustic pulse detection in opto-acoustic tomography system	10.1109/ultsym.2000.921539
+310729	Miniature fibre optic probe for minimally invasive photoacoustic sensing	10.1117/12.2211661
+311175	Limitations of Photoacoustic Measurement of Burn Depth	10.1115/ht2005-72354
+311186	A method for microcrack detection based on harmonic amplitude ratio of nonlinear ultrasonic
+311628	Characterization of acoustic wave propagation in a concrete member after fire exposure	10.1063/1.1373886
+311683	The influence of a standing wave on laser Doppler signals	10.1088/0957-0233/10/12/322
+311714	Numerical Study of Microwave-Induced Thermoacoustic Effect for Early breast Cancer Detection	10.1109/aps.2005.1552388
+311939	Photoacoustic imaging endoscope	10.1109/iembs.2009.5333448
+312570	Multi-scale evaluation of mechanical properties of graniteunder microwave irradiation	10.46690/ager.2025.01.04
+312972	A Deep Learning Method for Limited-View Intravascular Photoacoustic Image Reconstruction	10.1166/jmihi.2020.3204
+313019	An Image Post-Processing Approach Based on Fully Dense U-Net for Microwave Induced Thermo-Acoustic Tomography	10.1109/jerm.2022.3223806
+313020	Development of ultrasonic guided wave techniques for examination of non-cylindrical components	10.1016/j.phpro.2010.01.107
+313021	MECOPE: Multifocal excitation compressive-sensing photoacoustic endomicroscopy through a multimode fibre	10.1016/j.pacs.2025.100733
+313042	AI-enabled high-speed photoacoustic endomicroscopy through a multimode fibre	10.1117/12.2607783
+314392	Acoustic emission from finite two-dimensional cracks: Directivity functions and frequency spectra	10.1016/j.apacoust.2019.107025
+314814	Anomalous Cherenkov spin-orbit sound	10.1103/physrevb.83.081308
+314982	Berezinskii-Kosterlitz-Thouless phase induced by dissipating quasisolitons	10.1038/s41598-021-90169-8
+315103	Sound propagation in a Fermi gas near a Feshbach resonance
+315152	Inequalities of energy release rates in compression of nano-porous materials predict its imminent breakdown	10.1103/physreve.111.l053502
+315976	Time-Domain Hybrid Global-Local Prediction of Guided Waves Interaction with Damage	10.4028/www.scientific.net/kem.558.116
+316793	Inequalities of energy release rates in compression of nanoporous materials predict its imminent breakdown.	10.1103/physreve.111.l053502
+316802	Similarity of fluctuations of acoustic emissions in natural time	10.1016/j.prostr.2020.04.023
+316811	Phased-array Compounding for Reflection Ultrasound Computed Tomography Systems	10.1109/uffc-js60046.2024.10794096
+317799	Monitoring the self-healing process of biomimetic mortar using coda wave interferometry method	10.1063/1.4864903
+317816	Imaging acoustic sources through scattering media by using a correlation full-matrix filter	10.1038/s41598-018-34039-w
+322490	Photoacoustic imaging in scattering media by combining a correlation matrix filter with a time reversal operator.	10.1364/oe.25.022840
+322586	Development process and testing of partial discharge detection device on medium voltage XLPE cable	10.11591/ijeecs.v19.i3.pp1297-1305
+322624	Experimental Validation for Moving Particle Detection Using Acoustic Emission Method	10.3390/en14248516
+328130	Application of Waterman-Truell and the Dynamic Generalized Self-consistent Models on Concrete	10.1016/j.phpro.2015.08.139
+328177	Pad crater detection using acoustic waveform analysis	10.1109/ectc.2014.6897482
+328384	Elasto-acoustic Wave Source Localization in Composite Plate-like Structure using Muti-rosetts Sensing	10.12783/shm2017/13929
+328391	Applications of Discrete Wavelet Transform in Optical Fibre Sensing	10.5772/21039
+328419	Hydrophone Based on a Fiber Bragg Grating	10.23919/piers.2018.8598171
+328613	Comparative analysis of plane-wave imaging and the total focusing method in the reconstruction of complex geometrical su	10.1088/2051-672x/ab383d
+328623	Characteristic of acoustic waves generated in dielectrics under divergent electric fields	10.1063/5.0125160
+328692	Opto-Acoustic Image Reconstruction and Motion Tracking Using Convex Optimization	10.1109/tci.2021.3110742
+328763	Evaluation of space charge distribution under a divergent electric field by combining experiment and simulation	10.1063/5.0139008
+328795	Damage Visualization of Scattered Ultrasonic Wavefield via Integrated Highspeed Camera System	10.12783/shm2019/32468
+328813	AN INVESTIGATION INTO FRACTURE TOUGHNESS AND MECHANISMS IN ANISOTROPIC ROCKS USING THE ACOUSTIC EMISSION METHOD	10.17794/rgn.2020.2.2
+328820	LOW-POWER MICROWAVE INDUCED THERMOACOUSTIC IMAGING: EXPERIMENTAL STUDY AND HYBRID FEM MODELING	10.2528/pierc18100101
+328831	Using Ultrasonic Reflection Resonance to Probe Stress Wave Velocity in Assemblies of Spherical Particles	10.1109/jsen.2021.3106806
+328891	X-Ray Induced Acoustic Computed Tomography for Non-Destructive Testing of Aircraft Structure	10.1115/imece2019-10480
+329179	PROPAGATION OF GUIDED ACOUSTIC WAVES IN THE SHAFTS OF CENTRIFUGAL PUMPS WITH LONGITUDINAL CRACKS OF AXIAL HOLES	10.14489/td.2024.01.pp.014-029
+329187	Ultrasonic Time-of-Flight Diffraction Imaging Enhancement for Pipeline Girth Weld Testing via Time-Domain Sparse Deconvo	10.3390/s25061932
+329226	An Evaluation of the Acoustic Activity Emitted in Fiber-Reinforced Concrete Under Flexure at Low Temperature	10.3390/s25092703
+335190	Acoustic Wave Nondestructive Examination Technology for Anchoring Quality of Anchored Bolt
+335307	Influence of acoustic waves on TEA CO2 laser performance	10.1117/12.737142
+335393	Implementation and comparison of reconstruction algorithms for 2D optoacoustic tomography using a linear array	10.1117/12.761325
+335482	25 years of biomedical optoacoustics: From idea to optoacoustic imaging and theranostics	10.1117/12.2511785
+335557	A gas laser controlled by an acoustic wave	10.1134/s1063771008060043
+335715	Real-time multiple machines sound listening using a phase-OTDR based distributed microphone	10.1109/imoc.2017.8121039
+335789	Influence of acoustic waves on TEA CO 2 laser performance	10.1117/12.737142
+335879	Photoacoustic Tomography and Ultrasound-Modulated Optical Tomography	10.1201/b10951-25
+335994	Low-Cost Photoacoustic Tomography System Enabled by Frequency-Division Multiplexing	10.1109/iscas51556.2021.9401775
+336357	Functional photoacoustic microscopy in vivo	10.1117/12.645143
+336490	Spectral power density of the random excitation for the photoacoustic wave equation	10.1063/1.4894524
+336591	Fiber Bragg Grating Hydrophone Array using Feedback Control Circuit: Time-division Multiplexed and Thermally Stabilized 	10.3135/jmasj.33.89
+336673	Proof of concept for impact and flaw detection in airborne structures	10.1016/j.prostr.2022.01.094
+336865	A source of waves simulating acoustic-emission signals	10.1134/s1061830908040025
+336920	Ultrasound-guided photoacoustic image reconstruction	10.1117/12.908367
+337039	Processing techniques for the inspection of offshore structures	10.1109/icassp.1981.1171159
+337052	Spectral optoacoustic imaging using a wavelength-multiplexing technique	10.1117/12.536698
+337163	Automated wavelet denoising of photoacoustic signals for burn-depth image reconstruction	10.1117/12.701228
+337285	Off-axis photoacoustic microscopy	10.1117/12.841082
+337650	Simulations of optoacoustic wave propagation in light-absorbing media using the finite difference time-domain method	10.1109/ultsym.2004.1418191
+337675	Photoacoustic tomography with a single detector in a reverberant cavity	10.1121/1.2933989
+337827	Nonlinear elasticity and stress-induced anisotropy in rocks: reflections on experimental results	10.1190/1.1822619
+337851	Photoacoustic imaging and laser-ultrasonics using Fourier domain reconstruction methods	10.1121/1.2933188
+337924	Convolutional autoencoder-based reconstruction of vascular structures in photoacoustic images	10.1117/12.2564156
+337934	Development of a pulsed NIR multiwavelength laser diode excitation system for biomedical photoacoustic applications	10.1117/12.655537
+337941	Toward Characterization of Diseased Vascular Structures Using Noncontact Photoacoustic and Laser-Ultrasound Imaging: A P
+337953	Photoacoustic imaging of colorectal cancer and ovarian cancer
+337958	Advances in theoretical, experimental and applied studies on second-harmonic generation of ultrasonic Lamb waves	10.1360/tb-2021-0723
+338082	Analysis of laser parameters in the solution of photoacoustic wave equation	10.1117/12.2003844
+338853	Photoacoustic determination of tissue optical properties and structure by use of an optical parametric oscillator	10.1117/12.297879
+339029	Computer assisted photoacoustic imaging guided device for safer percutaneous needle operations	10.1117/12.2509920
+339051	Interaction of cement particles with water or mechanism of hydration and hardening of cement
+339448	Fast focus-scanning head in two-photon photoacoustic microscopy with electrically-controlled liquid lens	10.1117/12.2287391
+339872	All-optical multimode fibre photoacoustic endomicroscopy with scalable spatial resolution and field-of-view	10.1117/12.2670411
+340028	Resolution Enhancement Method of L(0,2) Ultrasonic Guided Wave Signal Based on Variational Mode Decomposition, Wavelet T	10.3390/app13010650
+340053	Artificial Reflector for Setting up a Flaw Detector that Implements an Acoustic Waveguide Method for Monitoring Composit	10.22213/2413-1172-2020-2-5-15
+340079	Detection of Diffusion Interlayers in Dissimilar Welded Joints in Processing Pipelines by Acoustic Emission Method	10.3390/app142210546
+340107	Facilitating real-time LED-based photoacoustic imaging with DenP2P: An optimized conditional generative adversarial deep	10.1063/5.0259072
+340121	Photoacoustics special issue ‘Photoacoustic image reconstruction: Theory and practice’	10.1016/j.pacs.2023.100461
+341626	Numerical and experimental analysis of guided waves propagation in composite plates	10.1117/12.2009866
+344197	A Microscopic Approach to Nonlinear Sound Propagation in Superfluid 3He-B	10.7567/jjaps.26s3.165
+344212	Sound propagation in superfluid 3He B	10.1080/00018739200101493
+344540	Training neural networks on domain randomized simulations for ultrasonic inspection	10.12688/openreseurope.14358.2
+344841	Optical Resolution Photoacoustic Microscopy With Fast Laser Scanning and Fixed Photoacoustic Detector*	10.1109/embc.2018.8513104
+344879	On the progressive nature of grain crushing	10.1051/epjconf/201714007006
+344896	High-resolution photoacoustic and ultrasound endoscope based on the transparent ultrasound transducer	10.1117/12.2650804
+344935	Acoustic Resolution Photoacoustic Microscopy Imaging Enhancement: Integration of Group Sparsity With Deep Denoiser Prior	10.1109/tip.2025.3526065
+345759	Closed Crack Detection in Concrete with Coda Wave Non-Linear Modulation
+345906	Reconstruction of Photoacoustic Tomography Inside a Scattering Layer Using a Matrix Filtering Method	10.3390/app9102071
+345985	Comparisons of filtered back-projection and time reversal algorithms in photoacoustic tomography	10.1117/12.2691295
+346062	Advancements in 2D blood vessel angiography using magneto-thermo-acoustic imaging	10.1088/1361-6463/adb0d5
+351765	Photoacoustic ultrasound in metal-polymer layers: A semi-analytical approach to integrated optical, thermal, and acousti	10.1063/5.0273309
+352310	Modelling and Simulation 3D Ultrasound Wave Propagation using k-space Pseudospectral Method in the Railway Track Geometr	10.1109/ica.2019.8916739
+359905	Impact Damage Detection in Composites using Nonlinear Vibro-Acoustic Wave Modulations and Cointegration Analysis
+359957	Determination of the Flight Time of the Acoustic Waves Transmitted by the Cement Paste in Solidification by the Image Pr	10.1016/j.phpro.2015.08.141
+360090	Real-time Display and In-vivo Optical-resolution Photoacoustic Microscopy for Ophthalmic Imaging	10.5220/0006154300340038
+360109	PLASTIC PIPE DEFECT DETECTION USING NONLINEAR ACOUSTIC MODULATION	10.22441/sinergi.2015.1.001
+360164	Impact of the Test Device on the Behavior of the Acoustic Emission Signals: Contribution of the Numerical Modeling to Si	10.1051/epjconf/201817004024
+360298	Sci-Thur AM: YIS - 02: Imaging dose distributions through the detection of radiation-induced acoustic waves	10.1118/1.4961751
+360554	K-wave simulations and their biomedical application in XACT imaging	10.1117/12.2579809
+360655	Non-Destructive Detection of GIS Aluminum Alloy Shell Weld Based on Oblique Incidence Full Focus Method	10.4028/www.scientific.net/msf.1007.105
+360719	Seeing the invisible: In vivo dosimetry in radiotherapy with radiacoustic IMAGING	10.1002/mp.70165
+360740	Ultrasound and acoustic wave propagation measurements in rocks and granular media made concurrently with In Situ synchro	10.1121/10.0018659
+360742	Agent-Free Super-Resolution High-Speed Photoacoustic Microscopy	10.1109/ultsym.2019.8925572
+360829	Virtual wave based phasor field projection for photoacoustic imaging	10.1063/5.0138848
+360860	Image reconstruction for endoscopic photoacoustic tomography including effects of detector responses	10.1177/15353702221079570
+360891	Enhancement of photoacoustic signal from contrast agent with pre-illumination	10.1117/12.2508295
+360911	Probabilistic deep learning approach for fatigue crack width estimation and prognosis in lap joint using acoustic waves	10.1115/1.4065550
+360951	Wide-Field High-Speed Scanning Acoustic/Photoacoustic Microscopy for Whole-Body Imaging of Small Animals	10.3390/bios15040200
+361157	Multiple reflection wave detection method based on inversion of multilayer material transfer function.	10.1016/j.ultras.2024.107495
+361296	3D protoacoustic radiography: A proof of principle study.	10.1063/5.0239878
+361424	Dual-channel high-speed functional photoacoustic microscopy with ultra-wide field of view	10.1038/s41377-025-02114-3
+361436	Detection and Location of Defects in Externally Bonded FRP Concrete Structures-Comparison of Selected Methods	10.3390/ma18225090
+361457	A novel concept of an acoustic ultrasound wearable for early detection of implant failure	10.1038/s41598-024-82743-7
+361501	Analysis of Acoustic Wave Propagation in Defective Concrete: Evolutionary Modeling, Energetic Coercivity, and Defect Cla	10.3390/app152111378
+366403	Built-in Detection of Partial Discharge Ultrasound Signals in Gas Insulated Switchgear Using Michelson Fiber Optic Inter	10.1109/ichve53725.2022.9961829
+369687	Monitoring Stress Changes in a Concrete Bridge with Acoustic Waves
+369869	A multiplicative-correlation method of measuring the velocity of propagation of acoustic waves in large-size concrete pr	10.1007/s11018-010-9423-z
+369912	Newly developments of ultrasonic and acoustic wave testing of concrete
+369967	Demystifying optical diagnostics	10.3233/xst-2006-00149
+369994	Study on frequency spectrum analysis of ultrasonic wave in the defect of concrete pile
+370072	Simulations of optoacoustic wave propagation in light-absorbing media using the finite difference time-domain method	10.1109/ultsym.2004.1418191
+370304	Speed-of-sound compensated photoacoustic tomography for high resolution imaging
+370695	A photoacoustic measurement technique using acoustic phase perturbation	10.1063/1.340104
+370802	One-step fluorescence photoacoustic tomography with the optical radiative transfer model	10.1364/josaa.389476
+370888	Photoacoustic tomography of rat brain in vivo using multibandwidth ultrasonic detection	10.1117/12.532195
+371047	Effects of xenon gas on generation and propagation of shock waves in the cavity of excimer laser	10.1117/12.144638
+371112	Photoacoustic and thermoacoustic tomography: System development for biomedical applications
+371515	Verification of the ability of selected acoustic methods to detect the amount of steel fibers in concrete	10.1201/9780429021596-34
+371530	Mathematical modelization of the Photoacoustic effect generated by the heating of metallic nanoparticles	10.48550/arxiv.1701.06396
+371639	Localization of spherical photoacoustic sources in acrylamide gels using time domain measurements	10.1117/12.386309
+371775	Optoacoustic monitoring of freezing and hypothermia of tissue and tissue phantoms	10.1117/12.381528
+371794	Image reconstruction in transcranial photoacoustic computed tomography of the brain	10.1117/12.2081050
+371926	Extracting Physical Properties from Thin Section : Another Neural Network Contribution in Rock Physics	10.2523/iptc-16977-ms
+372022	Photoacoustic imaging of port-wine stains	10.1117/12.699873
+372145	Optoacoustic visualization of blood vessels in vitro	10.1117/12.386308
+372224	Optoacoustic technique for noninvasive, real-time monitoring of cerebral blood oxygenation	10.1109/leos.2001.969238
+372281	Signal processing in microwave-induced thermoacoustic tomography	10.1117/12.429294
+372423	Acoustic Emission: Definition and Overview	10.1002/9781119426660.ch1
+372613	Optoacoustic effect analysis by FEM	10.1063/1.5050358
+372671	An Optical Technique for the Detection and Imaging of Subsurface Defects in Composite Structures using Remote Acoustic D	10.1080/13682199.1998.11736439
+372680	Effect of spatial filtering of ultrasound transducers on photoacoustic measurements	10.1117/12.2248767
+372689	Focused, wide-band, polymer-based optoacoustic transducers for noninvasive monitoring of total hemoglobin concentration 	10.1117/12.879490
+372734	Photoacoustic wave propagation simulations using the FDTD method with Berenger's perfectly matched layers	10.1117/12.764416
+373185	Analysis of photoacoustic signal frequencies in deep tissue phantoms using high-sensitive interferometric optical sensor	10.1117/12.651758
+373351	Deep reflection-mode photoacoustic imaging and resolution scalability with depth	10.1117/12.698823
+373367	Fast Three-dimensional Opto-acoustic Simulation for Linear Array with Rectangular Elements
+373447	Acoustic Emission Techniques for Evaluating Damage Modes in CFRP Hybrid Joints	10.1088/1757-899x/1038/1/012052
+373496	Condition Assessment and Repair Prioritization of a Large Diameter Pipeline System	10.1061/9780784482490.011
+373561	Application of a U-Net Convolutional Neural Network to Ultrasonic Wavefield Measurements for Defect Characterization	10.1007/978-3-030-76335-0_18
+374274	Sparsity-Promoting Photoacoustic Imaging with Source Estimation	10.1109/ultsym.2018.8580037
+374290	Non-linear techniques for ultrasonic micro-damage diagnostics: A Simulation Approach	10.1063/1.1307836
+374765	Photoacoustic delivery and imaging methods in PDT	10.1117/12.2609789
+375055	Double exposure ESPI for non-contact photoacoustic tomography	10.1117/12.2665758
+375278	Macroscopic dynamics of superfluid He3 with a spatially modulated pair density wave	10.1103/physrevb.108.054502
+375348	Multi-parameter photoacoustic imaging and its application in biomedicine	10.7498/aps.64.098102
+375691	Research on Corrosion Detection Method of Oil Tank Bottom Based on Acoustic Emission Technology	10.20944/preprints202404.0165.v1
+376273	Biomedical photoacoustic imaging sensor based on orbital angular momentum multiplexing	10.1109/pn.2015.7292458
+376453	Photoacoustic wavefront shaping with a long coherence length laser	10.1117/12.2652242
+376457	Parametric Study of Defect Detection in Pipes with Bend Using Guided Ultrasonic Waves	10.1051/matecconf/20167102003
+376583	Acoustic Path Filtering for Improved Multimode Total Focusing Method Inspection	10.32548/2023.me-04279
+376585	A Multi-Strategy Hybrid Sparse Reconstruction Method Based on Spatial-Temporal Sparse Wave Number Analysis for Enhancing	10.3390/s24165374
+376650	Merged Mode TFM with Mode Conversion Artifact Suppression	10.58286/28155
+376961	Numerical investigation of nonlinear sound propagation of photoacoustic tomography imaging	10.1364/oe.25.023486
+377385	Study of the Transmission of Ultrasonic Guided Wave at the Junction of Two Different Elastic Plates with the Presence of	10.4028/www.scientific.net/kem.482.21
+378525	Fiber Bragg grating-based detection of cross sectional irregularities in metallic pipes	10.1117/12.2263643
+378699	Damage Mapping in Composites With Phase Gradient	10.1115/smasis2014-7685
+378729	New nondestructive evaluation method of laminated composite structures by tapping sound analysis	10.1117/12.435555
+378860	STRUCTURAL DIAGNOSTICS OF BALLISTIC-LIKE DAMAGE VARIATION VIA WAVE PROPAGATION-BASED FILTERING TECHNIQUES	10.1063/1.3362207
+378984	Technique to combine images produced by different propagation modes of guided waves for damage detection and contrast im	10.1109/ultsym.2012.0360
+380105	The critical exponents of fracture precursors
+380168	Sound propagation in cigar-shaped Bose liquids in the Thomas-Fermi approximation: A comparative study between Gross-Pita	10.3390/fluids7110358
+380228	Excitations and anisotropic sound in planar dipolar supersolids with tilted dipoles	10.1103/32c1-vrbl
+382290	Dynamical Simulation of Sound Propagation in a Highly Elongated Trapped Bose Gas at Finite Temperatures	10.1007/s10909-012-0829-7
+382627	Single simulation platform for both optical and radio frequency induced thermoacoustic tomography	10.1117/12.2510607
+382950	Acoustic rectification and generation of the second hypersonic harmonic in the resonant parametric soliton regime	10.1134/s1063783409020267
+383091	Evaluation of damage in GFRP repaired steel fiber reinforced concrete beams using acoustic emission technique	10.1002/suco.202100408
+383092	Clustering of Hammering Sounds and Identification of Defect Clusters Based on Acoustic Energy per Impact for Detection o	10.23919/iccas63016.2024.10773044
+383122	Weld acoustic emission inspection of structural elements embedded in concrete	10.1177/00368504221075482
+383161	Effects of cellulose nanofibers on flexural behavior of carbon-fiber-reinforced polymer composites with delamination	10.1515/secm-2022-0180
+383237	Multiview linear-array photoacoustic computed tomography with improved elevational resolution in 3D	10.1364/boe.572703
+384395	A review on ultrasonic monitoring of concrete: coda wave interferometry and beyond
+384437	Coda wave entropy and implantable sensing technology: A novel approach for early-age crack assessment in concrete struct	10.1016/j.engstruct.2025.121401
+384476	Nonlocal and Coda Wave Quantification of Damage Precursors in Composite from Nonlinear Ultrasonic Response	10.1007/978-3-319-94476-0_15
+384513	An acoustic emission source localization approach based on time-reversal technology for additive manufacturing	10.1051/matecconf/202235501008
+384594	Study of micro-crack localization based on vibro-acoustic modulation	10.1088/1742-6596/1074/1/012069
+384621	Microstructural analysis of crack growth caused by static and dynamic loads in a carbon fiber reinforced cement paste	10.1201/9780429426506-108
+384672	An improved technique based on microwave thermoacoustic method for breast cancer screening	10.1088/1361-6463/ac1537
+384731	An Improved Method for Calculating Wave Velocity Fields in Fractured Rock Based on Wave Propagation Probability	10.3390/math12142177
+384805	Laboratory evidence for Krauklis wave resonance in a fracture and implications for seismic coda wave analysis	10.1190/segam2015-5864982.1
+384809	Evaluation of Adjoint Methods in Photoacoustic Tomography with Under-Sampled Sensors	10.1007/978-3-030-00928-1_9
+384811	Bridging Simulation and Experiment: A Self-Supervised Domain Adaptation Framework for Concrete Damage Classification	10.1016/j.aei.2025.104125
+387209	Engineered Materials, Machine Learning Enhance Carbon Storage Well Integrity	10.2118/0124-0076-jpt
+392916	Design of directional transmission channel models for breast photoacoustic signals based on defect state structure	10.1063/5.0186071
+393580	Research on nonlinear response analysis of micro-cracks under vibro-acoustic modulation.	10.1063/5.0140052
+393712	Cross-sectional imaging of speed-of-sound distribution using photoacoustic reversal beacons	10.1016/j.pacs.2024.100666
+393810	The research of acoustic wave non-destructive examination technology for anchoring quality of anchored bolt	10.1109/spawda.2010.5744368
+394385	Photoacoustic tomography with line detector: Exact inversion formula	10.1016/j.jmaa.2021.125119
+394411	DETERMINAÇÃO DA RESISTÊNCIA À COMPRESSÃO DO CONCRETO POR MEIO DA PROPAGAÇÃO DE ONDAS ACÚSTICAS	10.34117/bjdv6n8-686
+394520	Study on anisotropic characteristics of dynamic deformation parameters of phyllite	10.21595/vp.2020.21378
+394534	All-optical in vivo photoacoustic tomography by adaptive multilayer acoustic backpropagation	10.1016/j.pacs.2025.100753
+394619	Information Theory Filters for Wavelet Packet Coefficient Selection with Application to Corrosion Type Identification fr	10.3390/s110605695
+394749	Ultrasonic Focusing Through a Steel Layer for Acoustic Imaging	10.1109/ultsym.2018.8580052
+406635	Nonlinear Vibro-Acoustic Wave Modulations for Impact Damage Detection in Composites
+406976	RESONANT VIBRATION NONLINEARITY IN ACOUSTIC WAVE-DEFECT INTERACTION	10.5281/zenodo.16486
+407192	Modelling the Iono-Acoustic Wave Field for Proton Beam Range Verification	10.1109/ultsym.2018.8579869
+407198	Study of laser induced acoustic waves in water based on interferometry	10.1109/iciss.2010.5656049
+407331	Simple analytic model for radiotherapeutic X-ray induced acoustic signal as a function of absorption parameters
+407507	Sound Speed Estimation Method for Photoacoustic Imaging Systems in Layered Medium	10.1109/siu55565.2022.9864698
+407653	Imaging tumor vasculature using LED based photoacoustic system	10.1117/12.2546837
+407782	A Segmental Measurement for Improving the Dynamic Range and Spatial Resolution of Φ-OTDR Fiber Vibration Detection	10.1088/1742-6596/2464/1/012016
+407786	Empirical Modelling of Acoustic Emission Impulses	10.35940/ijitee.l3819.1081219
+407820	Simulating the effects of blood vessel depth on photoacoustic signal generation using 3D Monte Carlo method	10.1117/12.2561988
+407855	Investigations of AE Signals Emitted From Dropped Indenter on Steel Pipes’ Surface	10.1109/access.2021.3122915
+407874	All-optical forward-view photoacoustic endoscopy	10.1117/12.2509644
+407884	Intrusion signal recognition method based on Φ-OTDR fiber distributed sensing research progress	10.1117/12.3000044
+407919	Fluctuations of local plastic strain in granular media	10.1140/epje/s10189-025-00515-1
+408030	Failure Characterization of Flax/Epoxy Composite Materials with Filler Under Acoustic Wave	10.4273/ijvss.14.6.04
+408098	Size-adjustable Ring-shape Photoacoustic Tomography System
+408125	Challenges associated with increasing the excimer light source's repetition rate above 7kHz to support scanner productiv	10.1117/12.3051212
+408203	A novel combination of theoretical analysis and data-driven method for reconstruction of structural defects
+408227	Breaking the resolution limit in photoacoustic imaging using positivity and sparsity	10.1117/12.2543515
+408228	In vivo demonstration of reflection artifact reduction in LED-based photoacoustic imaging using deep learning	10.1117/12.2579082
+408230	Development of a backward-mode photoacoustic microscope using a Fabry-Pérot sensor	10.1117/12.2525785
+408236	System matrix approach for attenuation compensation in photoacoustic tomography	10.1117/12.2654123
+408247	Health Monitoring of Composite Structures by Combining Ultrasonic Wave Data	10.12783/shm2019/32307
+408259	Analysis of Linear Non-Destructive Testing and Evaluation Methods for Thin-Walled Structure Inspection Using Ultrasonic 	10.3390/coatings9020146
+408276	On the robustness of multilateration of ionoacoustic signals for localization of the Bragg peak at pre-clinical proton b	10.1088/1361-6560/acc9f7
+408321	Comparing the spectral properties of the laser-induced acoustic responses from blood and cancer cells in vitro	10.15275/rusomj.2020.0209
+408810	Method for Early Damage Assessment of Pipes Based on Linear Guided Waves	10.1109/elcon61730.2024.10468233
+408962	The Identification of Optimal Frequency for Ultrasonic Transducers in Concrete-Defect Detection using COMSOL® Simulator	10.11113/elektrika.v24n2.589
+409032	Acoustic Tunnel Lining Void Detection: Modeling and Instrument System Development	10.3390/pr12122651
+409056	Application of unsupervised AI-assisted acoustic wave sound analysis for non-destructive detection of steel corrosion in	10.1016/j.cscm.2025.e05702
+409079	Model-Based Image Reconstruction for Linear Array Optoacoustic Imaging	10.1109/uffc-js60046.2024.10793784
+409107	Simulation of acoustic emission signal attenuation of corrosion defects on tank bottom plates under pulsed high current 	10.1088/1742-6596/3048/1/012200
+416822	Technical Condition Assessment of Light-Alloy Wheel Rims Based on Acoustic Parameter Analysis Using a Neural Network	10.3390/s25144473
+421995	Use of Guided Acoustic Waves to Assess the Effects of Thermal-Mechanical Cycling on Composite Stiffness
+422240	Relative intensity of Brillouin lines resulting from quasi-transverse hypersonic acoustic waves	10.1063/1.58373
+422386	Combining microwave and ultrasound: Scanning thermoacoustic tomography	10.1109/iembs.2000.900607
+422434	Concrete Quality Inspected by Acoustic Nondestructive CT
+422483	SIGNAL ANALYSIS AND PROCESSING OF NON-DESTRUCTIVE TESTING DATA FOR BOLT BONDING INTEGRITY
+422649	Model for laser-generated acoustic wave in soil	10.1117/12.372867
+422801	Microcrack Identification in Cement-Based Materials Using Nonlinear Acoustic Waves	10.1063/1.2718124
+423005	Guiding of HIFU beams towards optical contrast agents by time-reversal of photoacoustic waves	10.1121/1.2934200
+423161	P2D-5 Time-Reversal of Photo-Acoustic Waves Generated by Optical Contrasts in an Optically Diffusive Tissue Phantom	10.1109/ultsym.2006.417
+424105	Three-Dimensional Acoustic Wavenumber Spectroscopy for Structural Health Monitoring	10.12783/shm2019/32196
+424424	Selective ultrasonic focusing towards an optical contrast agent by use of photoacoustic-guided time-reversal	10.1121/1.2934901
+424501	Fiber-optic probes for biomedical optoacoustic imaging, monitoring, and sensing	10.1117/12.2539195
+424518	An Analytical Expression Of The Photoacoustic Signal For A Pulsed Laser With A Sinusoidal Radial Profile	10.31590/ejosat.943805
+424557	Photoacoustic image reconstruction for linear scanning geometry using particle swarm optimization method	10.1117/12.843612
+424602	ICG enhanced co-registered diffuse optical tomography and photoacoustic tomography	10.1117/12.2005967
+424631	The vibro-acoustic modelling and analysis of damage mechanisms in paper
+425022	Waves Behaviour In A High Repetition High Average Power Excimer Laser	10.1117/12.950549
+425200	Inverse solution of thermoacustic wave equation for cylindirical multi-layer mediums	10.1109/siu.2017.7960734
+425464	Multifocal optical-resolution photoacoustic microscopy in reflection mode	10.1117/12.2005673
+425641	Scanning Photoacoustic Tomography of Biological Tissues with a Piezoelectricity Double-Ring Sensor	10.4028/www.scientific.net/kem.364-366.1105
+425762	Imaging of Port Wine Stain Lesions Using a Multi-Sensor Photoacoustic Probe	10.1115/imece2004-60872
+425832	Deep-learning framework and acoustic reflector for improved limited-view and sparse photoacoustic tomography	10.1121/1.5101625
+425898	Study of acoustic waveguides for reinforced concrete structures	10.1063/1.1306232
+425950	Real-time Three-dimensional Photoacoustic Imaging
+426175	ORION-AE: Multisensor acoustic emission datasets reflecting supervised untightening of bolts in a jointed vibrating stru	10.7910/dvn/fbrdu0
+427014	Local wavefield velocity imaging for damage evaluation	10.1063/1.4974569
+427191	On the sensor influence in photoacoustic signal produced by point-like source	10.1117/12.2005333
+427389	Numerical study of 2D and 3D flowfields in a high-power pulsed chemical laser	10.1108/09615539710156183
+427412	Quantitative reconstruction of optical absorption coefficient in backward mode photoacoustic imaging	10.1117/12.701725
+427428	Joint image reconstruction of initial pressure distribution and acoustic parameters in elastic media with application to	10.1117/12.2293672
+427598	Application of non-destructive acoustic techniques for evaluating the state of conservation of carbonate building stones
+427988	Recent progress in France on aerothermodynamic limitations in high average power excimer laser	10.1117/12.2294748
+428443	Abel inversion of optical beam deflection signals from photoacoustic waves with symmetry in one, two, and three dimensio	10.1063/5.0073379
+428514	Evaluation of ultrasound sensors for transcranial photoacoustic sensing and imaging	10.48550/arxiv.2306.03020
+428579	Photoacoustic tomography using reverberant field data from a single detector	10.1117/12.763312
+428669	Acoustic monitoring of the curing process in cement and concrete	10.1121/1.421765
+428696	Detection and characterization of impact damage in composite panels using multiple ultrasonic methods	10.1063/1.4914735
+428754	Invited Paper Time-resolved laser optoacoustic tomography of inhomogeneous media
+428816	Iterative image reconstruction algorithm for transcranial photoacoustic tomography applications	10.1121/1.5101707
+428822	Two-dimensional numerical study of wave damping in a high-average-power excimer laser	10.1117/12.20612
+429026	Quantitative detection of shallow corrosion damage by targeted use of the dispersive behavior of guided wave modes	10.24406/publica-fhg-382439
+429434	Scanning optoacoustic tomography with microwave radiation	10.1117/12.386318
+429649	Influence of relaxation on the profile of a nonlinear acoustic pulse	10.1134/1.1259019
+429708	Thermal blooming of HEL in the nonflowing beam tube	10.1117/12.481689
+429756	Limitations of a high average power excimer laser by acoustic or shock waves	10.1063/1.39501
+430131	Waveform Based Acoustic Emission Detection and Location of Matrix Cracking in Composites
+430226	Photoacoustic diffraction studies of planar tissue phantoms	10.1117/12.477824
+430360	Limitation of photoacoustic burn depth measurement using Monte Carlo analysis	10.1117/12.698412
+430622	Acoustical Measurements of Material Nonlinearity and Nonequilibrium Recovery
+430634	MO-A-BRD-07: Feasibility of X-Ray Acoustic Computed Tomography as a Tool for Calibration and In Vivo Dosimetry of Radiot	10.1118/1.4889110
+431078	Seeing the Wavefront of Ultrasound for Photoacoustic Sensing and Imaging	10.1364/ofs.2023.th4.1
+431102	On the speckle-free nature of photoacoustic tomography	10.1118/1.3187231
+431339	Multiphysics Simulation of Terahertz Pulse Induced Photoacoustic Wave	10.1109/ivec56627.2023.10157827
+431600	Photoacoustic imaging: an emerging technique for biomedical imaging	10.37155/2972-449x-0101-4
+431699	Computation of image features for Full-wavefield Characterization in fast non-contact inspections
+431940	Experimental Study on Ultrasonic Tomographic Method to Detect Compactness of Concrete filled Steel Tube	10.1088/1742-6596/2468/1/012087
+432267	Imagerie photoacoustique : contributions à l'endoscopie photoacoustique à résolution optique et étude expérimentale de l
+432372	Simple analytic model for radiotherapeutic X-ray induced acoustic signal\n as a function of absorption parameters	10.48550/arxiv.1801.05956
+432531	Data-driven quantitative photoacoustic tomography
+433158	Final Report: Guided Acoustic Wave Monitoring of Corrosion in Recovery Boiler Tubing	10.2172/15015952
+434316	Photoacoustics-assisted Wavefront Shaping in Turbid Media, and Improved Photoacoustics Imaging Exploiting Light Coherenc	10.1364/ots.2016.otu2a.2
+434445	Deep learning boosts the imaging speed of photoacoustic endomicroscopy	10.1117/12.2649088
+434635	FEA of Ultrasonic-Guided Waves in Curved Multi-Stiffened Composite Panel	10.1002/masy.70065
+434699	The Wavenumber-domain Algorithm in Multi-mode Imaging for Full Matrix Capture	10.1109/fendt59575.2023.10461544
+434792	Enhanced photoacoustic imaging through scattering media with photoacoustic-guided wavefront shaping	10.1117/12.3041823
+434837	Controlling the light distribution through turbid media with wavefront shaping based on volumetric optoacoustic feedback	10.1117/12.2213490
+434882	An Overview of Damage Identification in Composite Structures-From Computational Methods to Machine Learning	10.3390/jcs9120683
+434892	High-Resolution Imaging for Additive Manufactured Metals Using Laser Ultrasonics With Hybrid GNN-OCSVM Algorithm	10.1109/tim.2025.3627338
+434902	Generating Reduced-Order Image Data and Detecting Defect Map on Structural Components Using Ultrasonic Guided Wave Scan	10.4271/2024-26-0416
+434916	Mode conversion of torsional guided waves for pipe inspection : an electromagnetic acoustic transducer technique	10.18910/26214
+436085	Investigation of the validity of the elastic Kirchhoff approximation for rough cracks using a finite element approach	10.1063/1.4914794
+437572	Elastic Properties of the Earth's Surface	10.1016/b978-012445760-7/50067-8
+438156	Guided waves filtering with warped curvelets	10.1117/12.880456
+438268	Validation of tapping sound analysis for damage detection of composite structures	10.1117/12.484125
+438373	An improved beamforming technique for increased imaging resolution in GW-based SHM	10.1109/ultsym.2010.5935875
+438969	A novel imaging technique for structural health monitoring using sparse and compact arrays	10.1117/12.880662
+438978	Air-coupled guided wave detection and wavenumber filtering to full-field representation of delamination in composite pla	10.1117/12.2044884
+439023	Energy Based Source Location by Using Acoustic Emission for Damage Detection in Steel and Composite CNG Tank	10.7779/jksnt.2015.35.5.332
+439859	Study of a degenerate dipolar Fermi gas of 161Dy atoms	10.1088/0953-4075/45/23/235303
+441622	Collective modes and sound propagation in a p-wave superconductor: Sr_2RuO_4
+443663	Three Sound Modes in a Bose-Fermi Superfluid Mixture at Finite Temperatures	10.7566/jpsj.88.034003
+444205	Application of VMD Algorithm in UGW-based Rail Breakage Detection System	10.1109/icves.2018.8519587
+444247	Ultrasound Imaging in Hot Melts with Time Reversal Virtual Arrays	10.1109/ultsym.2019.8926053
+444399	Photoacoustic Tomography in Forward-Detection Mode for Monitoring Structural Changes in an Extracted Wisdom Tooth	10.3390/app15169146
+444456	Improvements on USCT SAFT imaging by divergence compensation	10.1117/12.2549799
+445069	A New Acoustic Energy-Based Method to Estimate Pre-Loads on Cored Rocks	10.4018/978-1-5225-2709-1.ch008
+445110	Acoustic Emission Waveform Characterization of Crack Origin In Self-Healing of Mortar Due to Internal Carbonation	10.32548/2024.me-04343
+445214	Nondestructive evaluation of debonding in composites using air-coupled coda wave analysis and local defect resonance tec	10.1088/1361-665x/ad6cba
+445267	Damage Evolution Analysis of Seawater Aged Glass Fiber-MWCNT/Epoxy Laminates Through Acoustic Emission and Piezoresistiv	10.1002/pc.70203
+447166	C oda Wave Interferometry used to detect loads and cracks in a concrete structure under field conditions
+447197	Precursor Damage Inception Quantification in Composites Using Coda Wave Interferometry based on Taylor Series Expansion 
+447385	Mode-resolved travel-time statistics for elastic rays in three-dimensional billiards.	10.1103/physreve.85.036212
+447407	Detection and imaging of microcracking in complex media using coda wave interferometry (CWI) under linear resonance cond
+447483	The Computational Study of Microwave-Induced Thermo-Acoustic Tomography for Biologic Tissue Imaging Based on Pseudo-Spec	10.4028/www.scientific.net/amm.195-196.353
+447560	Combined Passive and Active Ultrasonic Stress Wave Monitoring of Concrete Structures: An Overview of Data Analysis Techn	10.58286/29863
+447746	Photoacoustic tomography using integrating line detectors	10.1088/1742-6596/214/1/012009
+448652	Isometrically Resolved Reflection-Mode In Vivo Photoacoustic Microscopy Enabled by an Integrated Ultrasonic-Optical Sens	10.1021/acssensors.5c02680
+455893	Experimental study of frictional interfaces using solitary waves in 1-D monoatomic granular crystals	10.1121/10.0037895
+472289	Interaction of Phase-Conjugate Acoustic Waves with Discrete Modes of Elastic Vibrations in a Magnet	10.3103/s1541308x20030140
+472458	Heat Damaged Cement Paste Characterization Using the Nonlinear Acoustic Waves	10.1061/9780784412992.295
+472529	Self-oscillation acoustic system destined to measurement of stresses in mass rocks
+473731	Compressed sensing photoacoustic imaging based on the gradient projection Newton pursuit algorithm	10.1080/09500340.2024.2367036
+475323	PROBABILISTIC ASSESSMENT OF DAMAGE PROGRESSION IN LAMINAR COMPOSITES VIA ACOUSTIC EMISSION DATA	10.30888/2709-2267.2026-36-00-008
+475461	Optical detection of photoacoustic waves using phase sensitive low-coherence interferometry	10.1117/12.908325
+475596	Modeling of heat and hydrodynamic processes in the big uranium target “BURAN” under the action of high-energy ions	10.1088/1742-6596/1686/1/012072
+476291	Fiber Bragg grating seven-core hydrophone as an acoustic waves direction sensor	10.1117/12.3061862
+476460	Molecular Photoacoustic Imaging	10.21931/rb/2021.06.04.34
+476580	Fiber-Tip Surface-Micromachined Optical Ultrasound Transducer (SMOUT) Probe for Acoustic Detection Induced by Ultrahigh 	10.1109/jsen.2026.3661852
+476587	Ionoacoustic Dosimetry for FLASH Electron Beams: Design of Sensor Arrays and Reconstruction Algorithms through Computati	10.1109/iscas56072.2025.11043395
+513369	Determining impact damage in a composite member by acoustic wave processing
+514124	Czech Society for Nondestructive Testing NDE for Safety / DEFEKTOSKOPIE 2010 November 10-12 , 2010-Hotel Angelo , Pilsen
+514290	Effect of Defects on the Spatial Localization of Nonlinear Acoustic Waves	10.3103/s1062873818050088
+514699	Phase Gradient Approach for Detailed Damage Localization in Composite Rotorcraft Components	10.4050/f-0070-2014-9641
+514782	The Application of HHT Method Used in the Anchor Bolt Testing Signal	10.2991/iccasm.2012.279
+514802	Online detection of partial discharges in medium and high voltage cable accessories by acoustic emissions	10.5935/2447-0228.20170083
+514853	Defectoscopy of composite fiberglass fittings by the acoustic waveguide technique	10.22213/2658-3658-2017-43-49
+515048	Determination sound speed of metal in aqueous solution via laser induced acoustic wave technique	10.11113/jt.v78.7544
+515189	Цилиарная активность мерцательного эпителия бронхов при холодовом воздействии в эксперименте in vitro	10.15372/ssmj20180406
+515227	Nonlinear acoustic waves in media with hysteresis and long-time relaxation	10.1121/1.4877622
+515493	Photoacoustic classification of tumor malignancy based on support vector machine	10.1117/12.2500750
+515506	Characterization of heat and mechanical damage in the mortar by nonlinear acoustic waves	10.70675/2aec4211z1d9dz486fza510z160cbf781a85
+515588	Study on Backfill Acoustic Emission Characteristics and Source Location under Uniaxial Compressive	10.1155/2022/2706897
+515602	TH-CD-304-06: Amplitude and Frequency Characteristics of Acoustic Waves Induced Following Radiotherapy Linear Accelerato	10.1118/1.4926212
+515941	Aerosol Mitigation via Optically-Induced Acoustic Waves	10.1364/fio.2020.jm6a.13
+515984	Autostabilisation de la phase acoustique dans un miroir Brillouin invers{\'e} en pr{\'e}sence d'une forte dispersion aco
+516218	Abnormal heat capacity of phonons in solid 4He	10.1142/s0217984923501403
+516235	Defect localization by an extended laser source on a hemisphere	10.1038/s41598-021-94084-w
+516298	Acoustic waves testing to evaluate the compressive strength of ceramics bricks	10.22161/ijaers.91.13
+516300	Changes in dynamic characteristics of composites caused by the damage with fixed impact energy	10.1063/5.0034605
+516332	Modeling the Acoustic Field Generated by a Pulsed Beam for Experimental Proton Range Verification	10.1051/epjconf/201921603005
+516359	In vivo Assessment of Cardiac Radiofrequency Ablation in a Large-Animal Model using Photoacoustic-Ultrasound Imaging	10.1016/j.jacep.2025.02.031
+516362	Smart Rail Maintenance: AI-Driven Acoustic Wave Monitoring for Defect Detection and Wear Prognostics	10.1109/icicis65613.2025.11371136
+516380	An Analytical Model for Distributed Acoustic Sensing (DAS) in Fiber Optics: A First Approach	10.1109/colcom59909.2023.10334066
+516386	Acoustic Emission Studies on Composite Eliptic Spring Elements	10.4108/eai.7-12-2021.2314501
+516401	Thermal effects and shockwave formation due to filaments in air	10.1117/12.3002850
+516535	Self-correction in protoacoustic range verification for different proton pulse widths	10.1145/3502060.3502147
+516599	Laser Scanning for Single-Shot Frequency Diverse Photoacoustic Excitation	10.1109/ius54386.2022.9957210
+516602	Regular Detection and Intelligent Monitoring Technology of Atmospheric Storage Tank Based on Acoustic Emission and Inter	10.58286/30795
+516673	Experimental Setup And Investigation Of Photoacustic Tomography For Skin Cancer Diagnosis	10.1109/siu55565.2022.9864912
+516683	Impact Monitoring and Positioning Method of Steel Plate Based on Piezoelectric Acoustic Sensor Array	10.1109/spawda60286.2023.10412327
+516709	An Open Real-Time Photoacoustic Imaging Scanner	10.1109/ultsym.2018.8580028
+516733	Enhanced Forward Model for Photoacoustic Imaging with Speed of Sound Compensation	10.1109/icee67339.2025.11213661
+516818	A photoacoustic speed-of-sound imaging method based on scanning a movable target	10.1117/12.3097653
+516867	Quantification and characterization of an ultrasound-induced polarization wavefront aberration in the phase space.	10.1364/ao.509621
+516917	Photoacoustic microscopy for cells in a 3D microenvironment: Systems and applications	10.1016/j.ultrasmedbio.2019.07.441
+516926	RPAI-Sim: Robotic Photoacoustic Imaging Simulation Framework Based on ROS	10.1109/robio66223.2025.11377425
+516998	A Novel Fabry-Perot Sensor Mounted on External Surface of Transformers for Partial Discharge Detection	10.1109/ichve49031.2020.9279512
+517029	Characteristics of Acoustic emission amplitude and wave velocity in hydraulic concrete structures	10.1109/icmsp55950.2022.9859205
+517057	Optoacoustic Diagnostic Platform: Principles, Instrumentation, and Applications	10.1109/lo.2018.8435473
+517062	Modeling the recoveryof the optoacoustic image of oxygenated erythrocyte	10.51368/1996-0948-2021-2-73-77
+517064	Time-reversed photoacoustic guided time-reversed ultrasonically encoded optical focusing.
+517135	Laplacian wavenumber filtering for improving damage visualization in fast non-contact inspections	10.1121/2.0001189
+517141	Air-Coupled Impact Echo Test with Acoustic Shield	10.14419/ijet.v8i1.2.24885
+517168	Fast and Robust Damage Imaging With a Cascaded Deep Learning Technique	10.1115/imece2022-96652
+517194	Long-Term Durability of Pitch-Based High Modulus Carbon Fiber Reinforced Plastics	10.1115/pvp2020-21336
+517237	THE RESEARCH FOR AN IDENTIFICATION OF CRACK - LIKE CORROSION - MECHANICAL DEFECT BY ACOUSTIC IN-LINE INSPECTION TOOLS	10.14489/td.2020.02.pp.056-063
+517265	Theoretical Modeling and Simulation of XACT Based on the VIGAS	10.1109/nss/mic/rtsd57106.2025.11286297
+517345	Quantitative evaluation of skin photoaging mechanisms using multi-wavelength analysis of photoacoustic images	10.1117/12.2579454
+517353	Application of machine learning for defect detection in FRP-bonded systems with different defect sizes	10.1117/12.2612826
+517373	Photoacoustic reconstruction from photothermal measurements	10.1117/12.2585358
+517402	M-sequence-based photoacoustic signal amplification with low-power light sources	10.1117/12.3041639
+517405	Validating EMAT Performance with an Operator	10.5006/c2021-16727
+517434	Pemanfaatan Gelombang Akustik untuk Deteksi Dini Retakan Struktur Jembatan	10.59031/jnts.v3i2.791
+517438	AE localization issues in heavy reinforced post-tensioned concrete beams	10.58286/27639
+517477	DIAGNOSIS OF THREADED JOINTS USING ACOUSTIC WAVES	10.15276/opu.3.62.2020.03
+517483	A comparison of the acoustic waves generated in proton and carbon ion therapy	10.1088/1402-4896/ad7f0d
+517571	Editorial: Advances in image formation methods for optoacoustic and ultrasound imaging	10.3389/fphy.2022.1115390
+517624	Assessment of Wave-Guided Ultrasonic Transducer System for Erosion-Corrosion Detection in Nuclear Applications	10.4071/2380-4505-2018.1.000694
+518989	Detection of the unbonded sections of fully grouted rock bolts using acoustic waves	10.3208/jgssp.ps-tc305-017
+519216	Radiacoustic imaging (RAI) of spatially fractionated proton therapy in human torso phantom and in vivo	10.1117/12.3087778
+519217	All-optical photoacoustic tomography via beam deflection	10.1088/1361-6463/ae3623
+519340	Machine Learning-Enabled Acoustic Emission Signal Processing for real-time crack growth monitoring in heterogeneous stru	10.58286/29716
+519360	High-Speed Volumetric Dual-Mode Ultrasound and Photoacoustic Tomography with a Single-Element Detector	10.1109/tmi.2026.3653667
+519399	Low-frequency air-coupled transducer based damage detection in composite materials	10.1088/1742-6596/2692/1/012026
+519440	Fundamental study on signal response throughout the process from light pulse generation to ultrasound transducer detecti	10.1117/12.3072983
+519519	Harnessing evanescent photoacoustic waves for multi-domain imaging	10.1016/j.pacs.2025.100719
+519794	Fundus-based photoacoustic vascular image denoising and enhancement	10.1117/12.3023829
+519801	Photoacoustic Signal Propagation Modes in Bone Tissue: a Simulation Study	10.1088/1742-6596/2822/1/012041
+519882	Concrete Defect Detection Using Finite Element Simulation Based on COMSOL Multiphysics	10.1109/imcec66174.2025.11331618
+519899	Bridging Photoacoustic and Protoacoustic Imaging: Material Heterogeneity Effects on Proton Range Verification Using Time	10.3390/bioengineering12101123
+519948	Virtual acoustic detector arrays for all-optical ultrasound sensing	10.1117/12.2691578
+519993	Experimental Demonstration of Linear Frequency Modulated Excitation in MAET with Magnetic Field Measurements	10.1109/ius62464.2025.11201498
+520046	An Analysis of Electromagnetic Wave Propagation in Cables and Cable Joints at 433 and 915 MHz	10.1109/mcai66356.2025.11381982
+520060	Non-Convex Low-Rank Minimization-Based Regularization Method for Quantitative Photoacoustic Tomography Reconstruction	10.1002/mma.70271
+520086	Innovative method of active thermoacoustic testing for aircraft composite structures	10.26467/2079-0619-2025-28-3-36-46
+520180	Delamination Assessment via Acoustic Wave Propagation and an Optical Sensor Network	10.37934/araset.63.4.93104
+520261	Non-Invasive Measurement for Crack Detection and Thickness Measurement of Carbon Steel Pipe	10.1109/inecce64959.2025.11150905
+520270	Near-surface excitation and spectrum analysis of photoacoustic waves and image reconstruction	10.1117/12.2692894
+520275	Non-invasive diagnosis of hypopigmentary disorders using photoacoustic imaging	10.1117/12.3041924
+520303	Frequency-domain multiphysics modeling of photoacoustic responses in strongly scattering multilayered human skin	10.1121/10.0043328
+520305	Performance analysis of ionoacoustic signal reconstruction algorithms for proton beam range verification in heterogeneou	10.1117/12.3085522
+520321	PA-SFM: Tracker-free differentiable acoustic radiation for freehand 3D photoacoustic imaging	10.64898/2026.04.06.716718
+520323	Application of Machine Learning-Base K-Means Clustering for Feature Recognition of Fibre Bragg Grating Acoustic Signal f	10.1109/isiea61920.2024.10607325
+520380	Study on Rapid Damage Reconstruction Method Based on Finite-Difference Reverse Time Migration Using Acoustic Waves	10.58286/32504
+520497	Synergy between Spin and Orbital Angular Momenta on a M\"obius Strip
+520518	Estimation of dielectric parameters from ultrasound waves in quantitative thermoacoustic tomography	10.1088/1361-6501/ae5f3a
+520533	Applications and challenges for isolation of ultrasound signals from swept source optical coherent tomography	10.1117/12.3002964
+520537	Multimodal PA/US imaging for oxygen saturation quantification in human carotid in vivo	10.1117/12.3040840
+520568	A Simulation Study of Ultra-High-Dose-Rate High-Energy X-Rays Induced Acoustic Imaging for Flash Radiotherapy Dosimetry	10.1109/nss/mic/rtsd57106.2025.11287796
+520587	A Novel Fiber-Optically Powered Partial Discharge Monitoring System for Cable Joints Based on Acoustic Emission	10.1109/jsen.2025.3605966
+520596	Numerical Simulation Study of High-Energy X-ray-Induced Photoacoustic Imaging in FLASH Radiotherapy	10.1109/nss/mic/rtsd57106.2025.11286306
+520615	Fiber-optic acoustic wave microcrack identification of transmission tower concrete pile foundation based on synchronous 	10.1177/14727978251385179
+520618	Time-domain semi-analytical modeling of photoacoustic wave generation in layered human skin with explicit basal-layer se	10.1088/2057-1976/ae6347
+520698	Propagation characteristics and damage detection in metallic materials using nonlinear acoustic waves	10.1063/5.0271609
+520761	Electromagnetic Radiation Induced by Acoustic Waves in Igneous Rocks: Amplification and Generation through Igneous Rocks	10.3103/s0747923925700422
+520765	RESEARCH ON THE IMPACT OF CORROSION ON THE DURABILITY OF TRANSPORTATION STRUCTURES USING INHIBITORS AND THE ACOUSTIC EMI	10.33744/0365-8171-2024-115.2-107-120
+520838	Preliminary applications of acoustic emission detection systems on composite structures	10.1088/1361-665x/ae06e1
+537850	Diagnosis of fire damage depth in mortar using nonlinear harmonic method and scanning airborne ultrasound technique	10.35848/1347-4065/acb5fc
+558611	Acoustic waves in the active medium of a periodically pulsed electron-beam controlled laser and their effect on beam div
+558615	Acoustic waves in the active medium of repetitively pulsed electroionization lasers and their effect on the radiation di
+558982	PHASE CONJUGATION OF ACOUSTIC WAVES IN SEMICONDUCTORS	10.1051/jphyscol:1990221
+559697	Seismic Characterization and Monitoring of Fresh Concrete Using Acoustic Waves	10.3997/2214-4609.20147103
+560500	STUDY OF ACOUSTIC WAVE TRANSMISSION IN DETECTION OF CONCRETE CRACKLES
+561103	ACOUSTIC WAVE TESTING OF GROUTED BOLTS SYSTEM BASED ON A MODEL OF CYLINDRICAL MULTILAYERED MEDIUM
+561292	THE APPLICATION OF ACOUSTIC WAVE NONDESTRUCTIVE TESTING TECHNIQUE TO THE DETECTION OF NAN-KUN RAILWAY TUNNEL
+562052	Parametric reversal of nonlinear acoustic waves	10.1134/1.1500717
+562144	Experiments on a Lidar for Atmospheric Temperature Measurement Using Longitudinal Mode Spacing and Acoustic Wave	10.2184/lsj.26.400
+562235	The distributed acoustic wave vibration acceleration measurement based on optical wavelet filtering and FBG	10.1117/12.570104
+562331	Measurements of acoustic waves generated by electrical breakdown in a polypropylene film	10.1002/(sici)1520-6416(199902)126:3<1::aid-eej1>3.0.co;2-d
+562353	Focusing by use of time reversal of photoacoustic waves	10.1121/1.4786199
+564526	Photoacoustic and fluorescent microscopy through a multimode fibre using optical wavefront shaping	10.48465/fa.2020.0997
+564824	Multimode fibre-based optical-resolution photoacoustic endo-microscopy with a real-valued intensity transmission matrix	10.1117/12.2615904
+565207	Photoacoustic and fluorescent microscopy through a multimode fiber by use of optical wavefront shaping (Conference Prese	10.1117/12.2544967
+565215	Hybrid photoacoustic and fluorescence endomicroscopy through a multimode fiber via transmission-matrix-based optical wav	10.1117/12.2546165
+565310	Wave-Based Time-of-Flight Enhanced Total Focusing Method for Ultrasonic Phased Array Imaging	10.58286/32794
+565477	Experimental study of mode conversion in pipes on damage detection by using longitudinal ultrasonic guided	10.1109/spawda.2010.5744265
+565482	Impact of murine skull on transcranial photoacoustic imaging: a numerical study	10.1117/12.3048489
+565497	Quantitative Detection Method for Wear Defects in Small-Diameter Pipes Based on Mode Conversion	10.1109/accis62068.2024.10948694
+565515	Ultrasonic flaw imaging by the FSAP technique using array transducer for angle beam testing	10.1299/kikaia.77.1112
+565661	The effect of ultrasound wave path estimation to defect characterization capability in half-skip total focusing method	10.58286/28202
+565672	Identification of Ultra High Frequency Acoustic Coda Waves Using Deep Neural Networks	10.1109/jsen.2021.3099078
+565747	Propagation mechanism of acoustic emission signal in the casing mounting edge	10.1109/icsp58490.2023.10248933
+565775	Non-destructive Testing of Multi-bends Pipe Using Guided Waves	10.2991/mce-14.2014.90
+565792	Semi-supervised Delamination Imaging Method Based on Guided Wavefield Anomaly Recognition	10.1109/ius62464.2025.11201439
+565912	Deep learning the sound of light to guide surgeries	10.1121/1.5146751
+565986	Study of Mode Conversion at Defects in Rope Structures using Ultrasonic Waves	10.1002/pamm.201210264
+566001	High-contrast imaging based on wavefront shaping to improve low signal-to-noise ratio photoacoustic signals using superp	10.1088/1674-1056/ab6842
+566036	Light and Sound Driven Wavefront Shaping and Imaging through Scattering Tissue
+566074	Improved photoacoustic images via wavefront shaping modulation based on the scattering structure.	10.1364/oe.470330
+566215	Research on Imaging of Precast Concrete Structure Grouting Sleeve Based on Noise Suppression SAFT Filtering Algorithm	10.1080/09349847.2026.2614555
+566233	Imaging enhancement for acoustic-resolution photoacoustic microscopy by deep learning	10.1109/nbec58134.2023.10352587
+566234	A Finite Element Simulation Study on Reducers Based on Ultrasonic Guided Waves	10.1115/pvp2020-21064
+566243	Improved Inspection Through Full Matrix Capture Technology	10.1115/ipc2020-9595
+566256	Toward online dose reconstruction in phantom using deep learning-based X-ray-induced acoustic imaging for X-ray FLASH ra	10.1016/j.net.2026.104209
+566311	Influence of Random Corrosion on the Surface of Rock Bolts on the Propagation Characteristics of Ultrasonic Guided Waves	10.3390/buildings15214009
+566319	Vortex-beam photoacoustic microscopy for enhancing the depth of field	10.1117/12.2589253
+566379	Evaluación de materiales cementicios utilizando tomografía ultrasónica en transmisión	10.20868/upm.thesis.47671
+571311	The Full-Wave Analysis on Nonlinear Magnetostatic Waves Devices by Finite Difference
+577925	Advantages of Nonlinear Wave Modulation Spectroscopy (NWMS) compared to some linear acoustic techniques
+578012	Analysing Machine Learning Approaches for Lamb Wave-Based Damage Detection	10.1007/978-981-97-0418-7_16
+578233	Sapphire THz waveguides for sensing and endoscopy applications	10.1109/iclo59702.2024.10624354
+578589	A Computer-Aided Time Reversal Process for Structural Damage Diagnosis	10.4028/www.scientific.net/amr.393-395.3
+579525	DIFFUSE FIELD INTERFEROMETRY FOR EXPERIMENTAL GREEN’S FUNCTION ESTIMATION AND DAMAGE DETECTION	10.1063/1.3114304
+579946	Resonant properties of finite cracks and their acoustic emission spectra	10.48550/arxiv.1804.05996
+580054	Artificial Neural Network Based Damage Detection from Lamb Wave Response
+580154	Air-coupled sensing of leaky rayleigh waves and ZGV modes in concrete slabs	10.1121/1.4709043
+586079	Ultrasonic slow dynamics to probe concrete aging and damage	10.1063/1.4789195
+586161	Underwater acoustic wave generation by filamentation of terawatt ultrashort laser pulses	10.1103/physreve.93.063106
+586164	A WIRELESS SENSOR NETWORK FOR DAMAGE DETECTION AND HEALTH MONITORING OF CABLES
+586523	Moisture effects on monitoring GFRP-balsa sandwich structure by acoustic emission
+586541	Mathematical modeling of the Photoacoustic effect generated by the heating of metallic nanoparticles	10.1090/qam/1502
+587959	Damage Detection in a laboratory-scale wellbore applying Time Reverse Nonlinear Elastic Wave Spectroscopy (TR NEWS)	10.1016/j.ndteint.2021.102573
+587999	Slant-Stack analysis for the estimation of a marble degradation profile	10.1109/ultsym.2016.7728739
+588116	Taking advantage of acoustic inhomogeneities in photoacoustic measurements	10.1117/12.2209549
+588317	Influence of water aging on mechanical behavior and damage mechanisms of windturbine blades in marine environment
+588330	Photoacoustic imaging: contributions to optical-resolution photoacoustic endoscopy and experimental investigation of the
+588612	Dynamic Acoustoelastic Testing for non invasive characterization of micro-inhomogeneous solids and detection of microdam
+588652	Matrix Approaches in Acousto-Optic Imaging	10.70675/bdec0812z9d04z4b4az80aez4ed4e5b86d1e
+589260	2D modeling of acoustic waves in solids with frictional cracks
+589931	Coupling of zero sound to the real squashing mode in rotating B3	10.1103/physrevlett.63.620
+590095	Splitting of the squashing collective mode of superfluid He3-B by a magnetic field	10.1103/physrevlett.61.1732
+590487	Sound propagation in striped supersolid cold gases at zero temperature
+590541	Phase-insensitive versus phase-sensitive ultrasound absorption tomography in the frequency domain	10.1080/27690911.2023.2252571
+590632	Listening to laser sparks: a link between Laser-Induced Breakdown Spectroscopy, acoustic measurements and crater morphol	10.1016/j.sab.2019.01.008
+590885	First and second sound in two-dimensional bosonic and fermionic superfluids	10.3390/sym14102182
+590928	Dynamics of Reversible Plasticity in an Amorphous Solid
+590960	Damage onset mechanisms in multi-axial tensile test of 3D Woven Organic Matrix Composite through an in situ coupled micr	10.1016/j.compstruct.2023.117651
+590994	Damage mechanisms assessment of hybrid carbon/flax fibre composites using acoustic emission	10.1051/matecconf/201928303003
+591060	Interférométrie par onde de coda : effet de la température sur la propagation d'ondes acoustiques dans une plaque d'alum
+591277	Investigation and identification of damage mechanisms of unidirectional carbon/flax hybrid composites using acoustic emi	10.1016/j.engfracmech.2019.106511
+591587	Nonlinear mixing of ultrasonic coda waves with lower frequency swept pump waves for global detection of defects in multi	10.1063/1.4791585
+591700	Suivi non destructif de l’altération de marbres par méthodes acoustiques	10.70675/92b6d26dz5d50z4ca9zb27fz44e99fa54ab0
+591961	Etude expérimentale des effets multi-faisceaux sur l'instabilité de diffusion Brillouin stimulée	10.70675/31a359c0z31d9z4885z98ecz3bb04d5a1318
+592255	Modifications des propriétés de cohérence des faisceaux laser dans les plasmas de fusion par confinement inertiel
+592361	Vector Flow Imaging in Layered Models With a High Speed of Sound Contrast Using Pulse-Echo Ultrasound and Photoacoustics	10.1109/tuson.2026.3668929
+592731	Nouvelle stratégie de mesure d'ondes acoustiques par capteur à fibre optique distribué	10.70675/268998fdz3885z40a8za11dz8a608d425a06
+592925	Statistical Properties of Fracture Precursors	10.1103/physrevlett.79.3202
+601636	Real-time photoacoustic multiprojection imaging with camera-based ultrasound detection	10.1117/12.3050117
+601830	Sound modes in collisional superfluid and normal Bose gases.
+602614	Research on Ultrasonic Imaging for Arbitrarily Shaped Interface Based on Virtual Source	10.1109/fendt.2018.8681980
+602911	Experimental analysis of the thermal behavior of concrete	10.5937/vojtehg71-46462
+603120	Adaptive Ultrasonic Phased Array Imaging for Inspection of Uneven Polyethylene Electrofusion Joints	10.1115/pvp2025-154441
+603309	Extra-High-Resolution UTCD Solution for Small-Diameter Pipelines - Introducing Extended Depth Sizing	10.1115/ipc2024-134016
+604472	Defect Signal Identification in Concrete-Filled Steel Tubular Columns Based on Wavelet Analysis	10.1051/e3sconf/202561802018
+604538	Spatial resolution improvement of acoustic resolution photoacoustic microscopy using cycle-consistent GAN	10.1117/12.2608112
+604699	Sliding friction acoustics	10.1121/10.0022839
+604999	Acoustic Emission Detection of Circumferential UV-Mechanical Failure of Glass Epoxy Composites	10.1115/imece2022-95365
+605391	Spatio-Angular Coherence Factor MVDR for Plane Wave Ultrasonic Phased Array TFM Imaging	10.1115/1.4071894
+605560	Simulation of PA-UT Sector Scanning Imaging of Irregular Defects in Polyethylene Pipe Based on Finite Element Analysis	10.1115/pvp2023-107140
+605594	Acoustic resolution photoacoustic microscopy with large area optical ultrasound detection	10.1117/12.2527003
+605600	Ultrasonication accelerated curing of epoxy resin: monitoring through impedance measurement	10.1117/12.3053302
+605666	Guided Ultrasound Horn-Enhanced Fiber Bragg Grating Sensor for Partial Discharge Detection in HV Equipment	10.3390/en19061429
+605860	Recent Advances in Nonlinear Ultrasonic Guided Wave Techniques for NDT & SHM	10.12783/shm2025/37505
+605931	Frequency dependence of the amplifying parameters of a CuBr laser	10.2351/1.5042204
+605960	Photo Acoustic Energy Applications for the Detection of Human Arterial Blockages via Multiple Skin/Bone Layers, a Non-In	10.4236/wjcd.2017.78024
+605971	Research on Ultrasonic Imaging Method Based on Coherent Plane Wave Compounding with Delay Multiply and Sum	10.7498/aps.74.20250714
+606009	Practical Application of Passive Air-Coupled Ultrasonic Acoustic Sensors for Wheel Crack Detection	10.3390/s25196126
+606041	Nonlinear Acoustics Applications for Near-Wellbore Formation Evaluation	10.30632/pjv62n2-2021a4
+610292	The Study on the Theoretical Perspectives of Soliton and Its Applications	10.22214/ijraset.2023.57707
+610937	On Quantitative Coda Wave NDE for Carbon-Fiber Reinforced Polymers
+611021	Coda Wave Interferometry (CWI) for monitoring early-age cementitious mortar
+611086	Detection of 4-point Bend Induced Micro-cracks in CFRP Laminates via Coda Wave NDE
+611240	Time reversal invariance and contact acoustic nonlinearity: application for closed crack characterization
+611375	Analysis of early damage in a woven carbon fiber reinforced composite by means of Coda Wave Interferometry (CWI) and ter
+611598	In vivo preclinical photoacoustic imaging using all-optical detection and time-reversal image reconstruction	10.1364/biomed.2012.bm2b.3
+611842	Elastic rays and coda wave interferometry.	10.1121/1.3508775
+611938	Detection of Local Corrosion Damage on the Surface of Aluminum Plate by Using the Relative Wave Velocity and Relative En	10.1109/accis62068.2024.10948636
+612232	Non-Destructive Rail Monitoring for Defect Identification
+612310	Photoacoustic Digital Eye and Image Reconstruction in 3D	10.1109/uffc-js60046.2024.10793853
+612347	Photoacoustic-based temperature monitoring and imaging in the laser ablation of the pigmented dermatosis	10.1080/09500340.2025.2500606
+612376	A model-based image reconstruction algorithm for near real-time transcranial photoacoustic imaging	10.1121/10.0018182
+612580	Pseudo-Spectrum Time Domain and Time Reversal Mirror technique using in Microwave-induced Thermo-Acoustic Tomography Sys	10.5815/ijitcs.2011.03.05
+612684	Ultrasonic diffuse bulk wave passive array imaging of internal defects in a complex structure.	10.1016/j.ultras.2024.107345
+612778	Novel Embedded Integrated Smart Elements and Coda Wave Analysis for Investigating GGBS Effects on Cement Hydration	10.3390/buildings15234307
+612846	Reconstruction of thermoacoustic emission sources from proton irradiation using numerical time reversal	10.1121/10.0016155
+612875	Self-Supervised Angular Deblurring in Photoacoustic Reconstruction via Noisier2Inverse
+612988	Electroacoustic tomography guided nanosecond pulsed field ablation: a simulation study	10.1117/12.3087806
+613034	Comparison of various photoacoustic imaging reconstruction algorithms under realistic scenarios: a simulation study	10.1117/12.2577057
+613041	Acoustic emission source localization in plates using fiber Bragg grating sensors	10.1177/14759217261448169
+613069	Magneto-thermo-acoustic imaging based on magnetic nanoparticles: volumetric imaging and efficient real-time imaging impl	10.1088/1361-6560/ae273c
+614862	Microscopic Observation of the Light-Cone-Like Thermal Correlations in Cracking Excitations

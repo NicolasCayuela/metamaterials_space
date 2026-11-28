@@ -1,0 +1,832 @@
+1266	Design, theory, and measurement of a polarization-insensitive absorber for terahertz imaging	10.1103/physrevb.79.125104
+1967	Omnidirectional, polarization-insensitive and broadband thin absorber in the terahertz regime	10.1364/josab.27.000498
+2083	A dual band terahertz metamaterial absorber	10.1088/0022-3727/43/22/225102
+2177	Dual band terahertz metamaterial absorber: Design, fabrication, and characterization	10.1063/1.3276072
+2621	A terahertz polarization insensitive dual band metamaterial absorber.	10.1364/ol.36.000945
+2979	Ultra-broadband terahertz metamaterial absorber	10.1063/1.4890521
+3158	Polarization insensitive, broadband terahertz metamaterial absorber.	10.1364/ol.36.003476
+3422	A broadband terahertz absorber using multi-layer stacked bars	10.1063/1.4918289
+3581	Experimental demonstration of terahertz metamaterial absorbers with a broad and flat high absorption band.	10.1364/ol.37.000154
+3671	Detection of microorganisms using terahertz metamaterials	10.1038/srep04988
+4648	A novel dual-band terahertz metamaterial absorber for a sensor application	10.1063/1.4905261
+5242	Terahertz biophotonics as a tool for studies of dielectric and spectral properties of biological tissues and liquids	10.1016/j.pquantelec.2018.10.001
+5343	Highly Sensitive Terahertz Metamaterial Sensor	10.1109/jsen.2019.2918214
+6980	Design of a dual-band terahertz metamaterial absorber using two identical square patches for sensing application	10.1039/c9na00770a
+8087	Multispectral terahertz sensing with highly flexible ultrathin metamaterial absorber	10.1063/1.4929449
+9293	Perfect subwavelength fishnetlike metamaterial-based film terahertz absorbers	10.1103/physrevb.82.205117
+9356	Review of Recent Metamaterial Microfluidic Sensors	10.3390/s18010232
+9579	Design of a six-band terahertz metamaterial absorber for temperature sensing application	10.1016/j.optmat.2019.01.002
+11567	Quad-Band Terahertz Metamaterial Absorber Based on the Combining of the Dipole and Quadrupole Resonances of Two SRRs	10.1109/jstqe.2016.2547325
+11568	Simple design of novel triple-band terahertz metamaterial absorber for sensing application	10.1088/0022-3727/49/16/165307
+13150	Octave-Spanning Broadband Absorption of Terahertz Light Using Metasurface Fractal-Cross Absorbers	10.1021/acsphotonics.7b00906
+13403	Polarization insensitive terahertz metamaterial absorber.	10.1364/ol.36.001524
+16660	Design of a Novel Dual-Band Terahertz Metamaterial Absorber	10.1007/s11468-015-0076-2
+16845	Dual-band tunable terahertz perfect metamaterial absorber based on strontium titanate (STO) resonator structure	10.1016/j.optcom.2020.125265
+16926	Ti3C2Tx MXene Sponge Composite as Broadband Terahertz Absorber	10.1002/adom.202001120
+17005	Supersensitive and Tunable Nano-Biosensor for Cancer Detection	10.1109/jsen.2019.2899886
+17006	Design of Narrow Discrete Distances of Dual-/Triple-Band Terahertz Metamaterial Absorbers	10.1186/s11671-019-2876-3
+17382	Broadband terahertz metamaterial absorber based on sectional asymmetric structures	10.1038/srep32466
+17662	A high Q-factor dual-band terahertz metamaterial absorber and its sensing characteristics	10.1039/d2nr05820k
+18375	High-performance terahertz wave absorbers made of silicon-based metamaterials	10.1063/1.4929151
+18597	Ultrawideband fractal metamaterial absorber made of Nickel operating in UV to IR spectrum	10.1364/oe.446423
+19388	Substrate-Independent Ti3C2TxMXene Waterborne Paint for Terahertz Absorption and Shielding	10.1021/acsnano.1c04656
+19405	Compressible Highly Stable 3D Porous MXene/GO Foam with a Tunable High-Performance Stealth Property in the Terahertz Ban	10.1021/acsami.9b03406
+21032	Dynamical absorption manipulation in a graphene-based optically transparent and flexible metasurface	10.1016/j.carbon.2021.01.137
+21521	Machine learning assisted hepta band THz metamaterial absorber for biomedical applications	10.1038/s41598-023-29024-x
+24626	Terahertz Imaging and Sensing for Healthcare: Current Status and Future Perspectives	10.1109/access.2023.3247196
+25318	A high-sensitivity terahertz spectroscopy technology for tetracycline hydrochloride detection using metamaterials.	10.1016/j.foodchem.2016.05.059
+26428	Ultra-broadband terahertz absorption by exciting the orthogonal diffraction in dumbbell-shaped gratings	10.1038/srep08901
+26670	Terahertz Birefringent Biomimetic Aerogels Based on Cellulose Nanofibers and Conductive Nanomaterials	10.1021/acsnano.1c00856
+26848	Multi-Band Sensing for Dielectric Property of Chemicals Using Metamaterial Integrated Microfluidic Sensor	10.1038/s41598-018-32827-y
+27234	Theoretical design of a triple-band perfect metamaterial absorber in the THz frequency range	10.1016/j.rinp.2019.102463
+28060	Microfluidic metamaterial sensor: Selective trapping and remote sensing of microparticles	10.1063/1.4973492
+28493	A Broadband Terahertz Metamaterial Absorber Based on Two Circular Split Rings	10.1109/jqe.2016.2643279
+29507	Simple design of a six-band terahertz perfect metasurface absorber based on a single resonator structure	10.1088/1402-4896/ac8ad6
+29800	A three-dimensional all-metal terahertz metamaterial perfect absorber	10.1063/1.4996897
+30702	Plasmonic Resonance toward Terahertz Perfect Absorbers	10.1021/ph500110t
+30849	Terahertz Metamaterial with Multiple Resonances for Biosensing Application	10.1109/oecc48412.2020.9273609
+31138	Terahertz wideband perfect absorber based on open loop with cross nested structure	10.1016/j.rinp.2019.102603
+31296	Frequency tunable metamaterial absorber at deep-subwavelength scale	10.1364/ome.5.000227
+31329	Dual and broadband terahertz metamaterial absorber based on a compact resonator structure	10.1364/ome.8.003104
+31857	Label-free brain tissue imaging using large-area terahertz metamaterials.	10.1016/j.bios.2020.112663
+31987	Broadband Terahertz Near-Perfect Absorbers.	10.1021/acsami.0c06162
+32363	Terahertz Metamaterials for Biosensing Applications: A Review	10.3390/bios14010003
+32384	Spoof Localized Surface Plasmons for Sensing Applications	10.1002/admt.202000863
+32389	Terahertz Microfluidic Metamaterial Biosensor for Sensitive Detection of Small-Volume Liquid Samples	10.1109/tthz.2019.2898390
+32536	Mutual Coupling Reduction for Ultra-Dense Multi-Band Plasmonic Nano-Antenna Arrays Using Graphene-Based Frequency Select	10.1109/access.2019.2903493
+32890	An ultra-broadband terahertz metamaterial coherent absorber using multilayer electric ring resonator structures based on	10.1039/c9nr10668e
+32892	Dual-band refractometric terahertz biosensing with intense wave-matter-overlap microfluidic channel.	10.1364/boe.10.003789
+33995	Design and parametric analysis of a wide-angle polarization-insensitive metamaterial absorber with a star shape resonato	10.1016/j.rinp.2020.103259
+34631	A simple design of ultra-broadband and polarization insensitive terahertz metamaterial absorber	10.1007/s00339-013-8158-5
+35266	Polarization and angle independent terahertz metamaterials with high Q-factors	10.1063/1.3562372
+35638	Wideband THz Absorber: By Merging the Resonance of Dielectric Cavity and Graphite Disk Resonator	10.1109/jsen.2020.3017454
+36247	Tunable ultra-narrowband terahertz perfect absorber by using metal-insulator-metal microstructures	10.1016/j.rinp.2019.102176
+36487	Highly Sensitive Dual-Band Terahertz Metamaterial Absorber for Biomedical Applications: Simulation and Experiment	10.1021/acsomega.2c06118
+36878	Bioinspired Disordered Aerogel for Omnidirectional Terahertz Response	10.1002/adma.202418889
+37785	A Theoretical Terahertz Metamaterial Absorber Structure with a High Quality Factor Using Two Circular Ring Resonators fo	10.3390/inventions6040078
+37794	Broadband Terahertz Metamaterial Absorber Based on Asymmetric Resonators With Perfect Absorption	10.1109/tthz.2015.2401392
+37812	Ultra-narrow-band terahertz perfect metamaterial absorber for refractive index sensing application	10.1016/j.rinp.2020.103567
+37828	Asymmetric split-ring resonator-based biosensor for detection of label-free stress biomarkers	10.1063/1.4816440
+38275	Transparent Microwave Absorber Based on Patterned Graphene: Design, Measurement, and Enhancement	10.1109/tnano.2017.2688415
+38479	Broadband terahertz metamaterial absorber based on tantalum nitride.	10.1364/ao.56.002449
+39239	High Sensitivity of Metasurface-Based Five-Band Terahertz Absorber	10.1007/s11468-023-01989-5
+39678	Compact Broadband Terahertz Perfect Absorber Based on Multi-Interference and Diffraction Effects	10.1109/tthz.2015.2496313
+39953	Terahertz biosensing based on bi-layer metamaterial absorbers toward ultra-high sensitivity and simple fabrication	10.1063/1.5111584
+40713	Dual-band switchable terahertz metamaterial absorber based on metal nanostructure	10.1016/j.rinp.2019.102422
+40756	Design and Fabrication of a Triple-Band Terahertz Metamaterial Absorber	10.3390/nano11051110
+41497	Polarization and angular insensitive bendable metamaterial absorber for UV to NIR range	10.1038/s41598-022-08829-2
+42098	Cellular effects of terahertz waves	10.1117/1.jbo.26.9.090902
+42675	Polarization-Dependent, Frequency-Selective THz Stereometamaterial Perfect Absorber	10.1103/physrevapplied.1.044003
+43080	Broad-band polarization-independent metamaterial absorber for solar energy harvesting applications	10.1016/j.physe.2017.03.001
+43554	Terahertz dielectric spectroscopy of human brain gliomas and intact tissues ex vivo: double-Debye and double-overdamped-	10.1364/boe.411025
+43643	Transparent Perfect Microwave Absorber Employing Asymmetric Resonance Cavity	10.1002/advs.201901320
+43684	Organohydrogel-based transparent terahertz absorber via ionic conduction loss	10.1038/s41467-023-44344-2
+43958	Terahertz imaging with metamaterials for biological applications	10.1016/j.snb.2021.130993
+44825	Self-referenced sensing based on terahertz metamaterial for aqueous solutions	10.1063/1.4802236
+45072	Properties and Sensing Performance of All-Dielectric Metasurface THz Absorbers	10.1109/tthz.2020.3010164
+45342	Tri-Band Terahertz Metamaterial Absorber Based on Structural Ti₃C₂Tₓ MXene for Enhanced Sensing Application	10.1109/jsen.2024.3435731
+45650	An ultrathin and dual band metamaterial perfect absorber based on ZnSe for the polarization-independent in terahertz ran	10.1016/j.rinp.2021.104344
+45658	Cross-like terahertz metamaterial absorber for sensing applications	10.1007/s12043-018-1591-4
+45717	Designing and Analysis of Ultrathin Metamaterial Absorber for W Band Biomedical Sensing Application	10.1109/jsen.2022.3168827
+46550	Strong terahertz absorption in all-dielectric Huygens’ metasurfaces	10.1088/0957-4484/27/42/424003
+46570	A broadband terahertz metamaterial absorber enabled by the simple design of a rectangular-shaped resonator with an elong	10.1039/c9na00385a
+49465	Spoof plasmonic waveguide developed from coplanar stripline for strongly confined terahertz propagation and its applicat	10.1364/oe.26.010589
+49626	Highly Sensitive Detection of Carbendazim by Using Terahertz Time-Domain Spectroscopy Combined With Metamaterial	10.1109/tthz.2017.2787458
+50640	Dual-narrowband terahertz metamaterial absorber based on all-metal vertical ring array for enhanced sensing application	10.1088/1402-4896/ad65c3
+52027	Broadband terahertz absorber based on dispersion-engineered catenary coupling in dual metasurface	10.1515/nanoph-2018-0110
+52867	Sensing with THz metamaterial absorbers	10.48550/arxiv.1408.3711
+52890	Metamaterial biosensor for cancer detection	10.1109/icsens.2011.6127103
+53775	High-$Q$ Terahertz Absorber With Stable Angular Response	10.1109/tthz.2020.2964812
+54106	Ultra-broadband wide-angle terahertz absorber realized by a doped silicon metamaterial	10.1016/j.optcom.2020.125835
+54148	All-Dielectric Terahertz Plasmonic Metamaterial Absorbers and High-Sensitivity Sensing	10.1021/acsomega.9b02506
+55329	Recent advances in the metamaterial-inspired biosensors.	10.1016/j.bios.2018.06.031
+56191	Modulated terahertz responses of split ring resonators by nanometer thick liquid layers	10.1063/1.2939215
+56500	Ultrawideband Polarization-Independent Nanoarchitectonics: A Perfect Metamaterial Absorber for Visible and Infrared Opti	10.3390/nano12162849
+56506	Broadband terahertz metamaterial absorber based on simple multi-ring structures	10.1063/1.5024606
+56521	Temperature tunable metamaterial absorber at THz frequencies	10.1007/s10854-017-6570-x
+56558	A terahertz dual-band metamaterial perfect absorber based on metal-dielectric-metal multi-layer columns	10.1007/s11082-021-02766-6
+57914	Terahertz metamaterial perfect absorber with continuously tunable air spacer layer	10.1063/1.5041282
+57969	Design and measurement of a narrow band metamaterial absorber in terahertz range	10.1016/j.optmat.2020.109712
+58340	Multi-band terahertz resonant absorption based on an all-dielectric grating metasurface for chlorpyrifos sensing.	10.1364/oe.423256
+59298	Simulation and Lithographic Fabrication of a Triple Band Terahertz Metamaterial Absorber Coated on Flexible Polyethylene	10.1364/ome.447855
+59329	Realization of broadband terahertz metamaterial absorber using an anti-symmetric resonator consisting of two mutually pe	10.1063/5.0092958
+59336	Enhancing sensing capacity of terahertz metamaterial absorbers with a surface-relief design	10.1364/prj.386040
+59345	An ultra-broadband and polarization-independent metamaterial absorber with bandwidth of 3.7 THz	10.1016/j.optcom.2018.08.066
+59417	A Simple Multi-band Metamaterial Absorber with Combined Polarization Sensitive and Polarization Insensitive Characterist	10.1007/s11468-018-0852-x
+60805	Planar broadband and high absorption metamaterial using single nested resonator at terahertz frequencies.	10.1364/ol.39.001589
+60823	All-Metal Terahertz Metamaterial Absorber and Refractive Index Sensing Performance	10.3390/photonics8050164
+61209	Dual-band terahertz perfect metasurface absorber based on bi-layered all-dielectric resonator structure	10.1016/j.optmat.2019.109279
+61912	On-chip sub-terahertz surface plasmon polariton transmission lines with mode converter in CMOS	10.1038/srep30063
+62354	Broadband Plasmonic Metamaterial Optical Absorber for the Visible to Near-Infrared Region	10.3390/nano13040626
+63358	A polarization-insensitive broadband terahertz absorber with a multilayer structure	10.1016/j.rinp.2018.11.010
+63423	Terahertz particle-in-liquid sensing with spoof surface plasmon polariton waveguides	10.1063/1.4998566
+63729	Biomedical application of terahertz imaging technology: a narrative review	10.21037/qims-23-526
+63758	Ultra-broadband and polarization-insensitive wide-angle terahertz metamaterial absorber	10.1016/j.photonics.2015.04.002
+63781	Exploring performance of THz metamaterial biosensor based on flexible thin-film.	10.1364/oe.402222
+63795	Metamaterial Based Passive Wireless Temperature Sensor	10.1002/adem.201600741
+64230	Metasurface Terahertz Perfect Absorber with Strong Multi-Frequency Selectivity	10.1021/acsomega.2c05016
+65197	A terahertz band-pass resonator based on enhanced reflectivity using spoof surface plasmons	10.1088/1367-2630/15/5/055002
+65398	Multiband terahertz metamaterial perfect absorber for microorganisms detection	10.1038/s41598-023-46787-5
+68776	Polarization Tunable Terahertz Metamaterial Absorber	10.1109/jphot.2015.2448718
+68812	Ultra-broadband Polarization-Independent Wide-Angle THz Absorber Based on Plasmonic Resonances in Semiconductor Square N	10.1007/s11468-016-0368-1
+68861	Polarization-insensitive infrared-visible perfect metamaterial absorber and permittivity sensor	10.1016/j.rinp.2019.102429
+70164	Guiding spoof surface plasmon polaritons by infinitely thin grooved metal strip	10.1063/1.4874307
+71396	Prospects of terahertz technology in diagnosis of human brain tumors - A review	10.18287/jbpe20.06.020201
+72449	Polarization-insensitive broadband terahertz metamaterial absorber based on hybrid structures.	10.1364/ao.57.006269
+72464	Polarization-insensitive dual-wideband fractal meta-absorber for terahertz applications.	10.1364/ao.438237
+72501	Terahertz Metamaterial Modulators Based on Absorption	10.2528/pier11061304
+72531	A Wide Incident Angle, Ultrathin, Polarization-Insensitive Metamaterial Absorber for Optical Wavelength Applications	10.1109/access.2020.3008429
+74370	Tunable bandwidth of the terahertz metamaterial absorber	10.1016/j.optcom.2014.04.005
+74427	Polarization-maintaining reflection-mode THz time-domain spectroscopy of a polyimide based ultra-thin narrow-band metama	10.1038/s41598-018-20429-7
+74461	A Compact Design of Multiband Terahertz Metamaterial Absorber with Frequency and Polarization Tunability	10.1007/s11468-018-0698-2
+74998	A Chiral Metasurface-Based Broadband Terahertz Perfect Absorption Device	10.1002/pssr.202500194
+75695	Optically Transparent Broadband Microwave Absorber by Graphene and Metallic Rings	10.1021/acsami.1c24571
+76400	Ultrasensitive sensing with three-dimensional terahertz metamaterial absorber	10.1088/2040-8986/aab66e
+76409	Terahertz Sensor With Resonance Enhancement Based on Square Split-Ring Resonators	10.1109/access.2021.3073043
+78530	Design of a Novel Terahertz Metamaterial Absorber for Sensing Applications	10.1109/jsen.2021.3109158
+81861	Polarization-insensitive and absorption-tunable ultra-broadband terahertz metamaterial absorbers based on multiple reson	10.1016/j.rinp.2022.105786
+83085	Rapid and label-free metamaterial-based biosensor for fatty acid detection with terahertz time-domain spectroscopy.	10.1016/j.saa.2019.117736
+83093	Solid analyte and aqueous solutions sensing based on a flexible terahertz dual-band metamaterial absorber	10.1117/1.oe.56.2.027104
+85357	A Tunable Graphene Filtering Attenuator Based on Effective Spoof Surface Plasmon Polariton Waveguide	10.1109/tmtt.2020.3026694
+85363	Flexible and Dynamically Tunable Attenuator Based on Spoof Surface Plasmon Polaritons Waveguide Loaded With Graphene	10.1109/tap.2019.2911590
+85584	Wide-Oblique-Incident-Angle Stable Polarization-Insensitive Ultra-Wideband Metamaterial Perfect Absorber for Visible Opt	10.3390/ma15062201
+85646	A Metamaterial-Based Absorber for Liquid Sensing in Terahertz Regime	10.1109/jsen.2022.3210655
+85670	A New Design of a Terahertz Metamaterial Absorber for Gas Sensing Applications	10.3390/sym15010024
+85687	Design of an ultrabroadband visible metamaterial absorber based on three-dimensional metallic nanostructures	10.1142/s0217984917502311
+85697	Implantable, Degradable, Therapeutic Terahertz Metamaterial Devices.	10.1002/smll.202000294
+88264	Numerical Study of an Ultrabroadband, Wide-Angle, Polarization-Insensitivity Metamaterial Absorber in the Visible Region	10.1007/s11664-018-6100-5
+90855	Polarization-independent Metamaterial Absorber for Terahertz Frequency	10.1007/s10762-012-9906-x
+90897	Multiband terahertz metamaterial absorber	10.1088/1674-1056/20/1/017801
+90978	Optical and Electrical Characterization of Pure PMMA for Terahertz Wide-band Metamaterial Absorbers	10.1007/s10762-018-0553-8
+93771	Complementary infrared metamaterials for volatile organic solutions sensing	10.1016/j.matlet.2017.02.087
+93836	Ultra-flexible polarization-insensitive multiband terahertz metamaterial absorber.	10.1364/ao.54.002376
+93977	Highly sensitive detection of daminozide using terahertz metamaterial sensors	10.25165/j.ijabe.20221506.7600
+93992	Biosensor applications of chiral metamaterials for marrowbone temperature sensing	10.1080/09205071.2015.1084894
+94005	Tunable terahertz metamaterial absorber and the sensing application	10.1007/s10854-017-8058-0
+95805	Gradient-Reduced Graphene Oxide Aerogel with Ultrabroadband Absorption from Microwave to Terahertz Bands	10.1021/acsanm.2c05568
+95968	Tubular optical microcavities of indefinite medium for sensitive liquid refractometers	10.1039/c5lc01266j
+96918	A Hybrid Terahertz Metamaterial Sensor Using a Hexagonal Ring Resonator with Bio-medical Applications	10.1007/s11468-021-01546-y
+97684	Terahertz Metasurfaces for Absorber or Reflectarray Applications	10.1109/tap.2016.2631590
+97735	Engineering multimodal spectrum of Cayley tree fractal meta-resonator supercells for ultrabroadband terahertz light abso	10.1515/nanoph-2019-0391
+98775	A Three-Dimensional Dual-Band Terahertz Perfect Absorber as a Highly Sensitive Sensor	10.3389/fphy.2021.665280
+99648	Design of a Differential Spoof Surface Plasmon Sensor for Dielectric Sensing and Defect Detection	10.1109/jsen.2022.3142067
+99828	Polarization-dependent terahertz metamaterial absorber with high absorption in two orthogonal directions	10.1016/j.optcom.2014.06.017
+99840	Terahertz reflection and visible light transmission of ITO films affected by annealing temperature and applied in metama	10.1016/j.vacuum.2017.12.006
+99910	A polarization-insensitive triple-band perfect metamaterial absorber incorporating ZnSe for terahertz sensing	10.1088/2040-8986/ac8889
+99990	High-Q and FOM Dual-Band Polarization Dependent Ultra-Narrowband Terahertz Metamaterial Sensor	10.1109/jphot.2023.3234074
+100081	Ultra-broadband terahertz metamaterial absorber based on flexible wave-absorbing material	10.1016/j.rinp.2023.106880
+101956	DNA sensing based on single element planar double split-ring resonator	10.1109/mwsym.2009.5166039
+103008	Towards Development of a Non-Intrusive and Label-Free THz Sensor for Rapid Detection of Aqueous Bio-Samples Using Microf	10.1109/tbcas.2021.3050844
+103362	An ultra-thin multiband terahertz metamaterial absorber and sensing applications	10.1007/s11082-021-03180-8
+103431	A Dual-Band Terahertz Metamaterial Absorber Using an All-Metal Aluminum Hexagonal Metasurface Structure for Sensing of C	10.1007/s11664-024-10999-w
+103450	Simplified Design for Broadband and Polarization-Insensitive Terahertz Metamaterial Absorber	10.1109/lpt.2018.2834902
+106707	Polarization-Insensitive and Absorption-Tunable Ultra-Broadband Teraherz Metamaterial Absorbers Based on Multiple Resona	10.2139/ssrn.4092664
+106733	Humidity sensing using THz metamaterial with silk protein fibroin.	10.1364/oe.26.033575
+106767	All-dielectric water-based metamaterial absorber in terahertz domain	10.1016/j.optmat.2021.111572
+106898	Distinguishing octane grades in gasoline using terahertz metamaterials.	10.1364/ao.51.003258
+109578	Flexible and Lightweight Ni/MXene Decorated Polyurethane Sponge Composite with Sensitive Strain Sensing Performance for 	10.1002/adom.202101868
+110401	Dual-band and polarization-independent metamaterial terahertz narrowband absorber.	10.1364/ao.415461
+110436	Terahertz metamaterials perfect absorbers for sensing and imaging	10.1117/12.2005709
+110544	A high Q terahertz metamaterial absorber using concentric elliptical ring resonators for harmful gas sensing application	10.1016/j.dt.2022.06.016
+110586	Alignment-insensitive bilayer THz metasurface absorbers exceeding 100% bandwidth.	10.1364/oe.27.020886
+110663	Metamaterial for polarization-incident angle independent broadband perfect absorption in the terahertz range	10.1364/ome.7.003294
+110679	A TRIPLE BAND HIGHLY SENSITIVE REFRACTIVE INDEX SENSOR USING TERAHERTZ METAMATERIAL PERFECT ABSORBER	10.2528/pierm21100701
+112365	Metamaterial-based refractive index sensor using Ge2Sb2Te5 substrate for glucose detection	10.1002/mop.33204
+114396	Low concentration noroxin detection using terahertz spectroscopy combined with metamaterial.	10.1016/j.saa.2020.119101
+114537	An air-spaced terahertz metamaterial perfect absorber	10.1016/j.sna.2018.07.052
+114567	Triple-broadband infrared metamaterial absorber with polarization-independent and wide-angle absorption	10.1364/ome.8.002439
+114624	Wide Angle of Incidence-Insensitive Polarization-Independent THz Metamaterial Absorber for Both TE and TM Mode Based on 	10.3390/ma11050671
+114690	Design and Simulation of SRR-Based Tungsten Metamaterial Absorber for Biomedical Sensing Applications	10.1007/s11468-023-01910-0
+114692	Electric split-ring metamaterial based microfluidic chip with multi-resonances for microparticle trapping and chemical s	10.1016/j.jcis.2023.03.190
+115844	Graphene-FSS Hybrid Absorptive Structure With Amplitude/Frequency Dual-Modulated Passband	10.1109/lawp.2021.3094835
+118637	Numerical Study of an Ultra-Broadband All-Silicon Terahertz Absorber	10.3390/app10020436
+118701	Detection of Trace Dibutyl Phthalate Based on Multiresonant Terahertz Metamaterial Sensor	10.1109/jsen.2023.3336461
+118734	Terahertz metamaterial absorber comprised of H-shaped resonator within split-square ring and its sensory application	10.1016/j.ijleo.2019.162976
+119854	Multi-band terahertz metasurface absorber	10.1142/s0217984917503547
+121934	Metal-free super-wideband THz absorber for electromagnetic shielding	10.1088/1402-4896/ac3ea1
+122705	Dynamically Tunable Integrated Device for Attenuation, Amplification, and Transmission of SSPP Using Graphene	10.1109/tap.2020.2963946
+122998	Very High Q-Factor Based On G-Shaped Resonator Type Metamaterial Absorber	10.30526/2017.ihsciconf.1788
+123010	Design and simulation of a flexible and ultra-sensitive biosensor based on frequency selective surface in the microwave 	10.1007/s11082-017-1147-8
+123030	Sub-terahertz metamaterial stickers for non-invasive fruit ripeness sensing	10.1038/s43016-024-01083-x
+123080	Tunable terahertz absorber based on transparent and flexible metamaterial	10.3788/col202018.092403
+123148	Experimental realization of ultrathin, double-sided metamaterial perfect absorber at terahertz gap through stochastic de	10.1038/srep18605
+123150	A polarization insensitive miniaturized pentaband metamaterial THz absorber for material sensing applications	10.1007/s11082-021-02898-9
+123212	Tunable metamaterial dual-band terahertz absorber	10.1016/j.ssc.2015.08.009
+123253	Dual-band terahertz absorber based on square ring metamaterial structure.	10.1364/oe.482367
+123281	A novel terahertz integrated sensor for liquid samples detections based on metamaterial and embedded microfluidic channe	10.1088/1361-6463/ac9f53
+123283	Design and analysis of a dual-band THz metamaterial sensor with high refractive index sensitivity	10.3389/fphy.2022.973033
+123290	Hazardous materials sensing: An electrical metamaterial approach	10.1016/j.jmmm.2015.11.023
+123303	Metamaterial absorber for THz polarimetric sensing	10.1117/12.2293122
+123321	Terahertz metamaterial sensing on polystyrene microbeads: shape dependence	10.1364/ome.5.002150
+123327	Absorber and sensor applications of complimentary H-shaped fishnet metamaterial for sub-terahertz frequency region	10.1016/j.ijleo.2018.09.145
+124003	Survey of terahertz photonics and biophotonics	10.1117/1.oe.59.6.061629
+124443	Numerical and theoretical analysis on the absorption properties of metasurface-based terahertz absorbers with different 	10.1364/ao.54.000299
+126220	Transparent electromagnetic shielding enclosure with CVD graphene	10.1063/1.4962474
+126349	Broadband polarization-insensitive terahertz absorber based on heavily doped silicon surface relief structures	10.1063/1.4905386
+126868	Omni-directional, broadband and polarization-insensitive thin absorber in the terahertz regime	10.48550/arxiv.0906.2137
+127785	Metamaterial as perfect absorber for high sensitivity refractive index based biosensing applications at infrared frequen	10.1088/1361-6463/aceb6f
+127817	Investigation of a broadband refractory metal metamaterial absorber at terahertz frequencies.	10.1364/ao.55.005257
+127856	A Broadband Polarization Insensitive Metamaterial Absorber Using Petal-Shaped Structure	10.1007/s11468-020-01241-4
+127919	Meta-microwindmill structure with multiple absorption peaks for the detection of ketamine and amphetamine type stimulant	10.1364/ome.4.001876
+127935	A dual-band terahertz metamaterial sensor with high Q-factor and sensitivity	10.1007/s11082-023-05456-7
+127937	Fabrication of polarization-insensitive, multi-resonant metamaterial absorber using wafer bonding of glass dielectric su	10.1016/j.mee.2015.04.010
+127979	Development of frequency-tunable multiple-band terahertz absorber based on control of polarization angles.	10.1364/oe.27.022190
+128113	Dual-Band Perfect Metamaterial Absorber Based on an Asymmetric H-Shaped Structure for Terahertz Waves	10.3390/ma11112193
+129863	Fourier transform infrared spectroscopy investigation of water microenvironments in polyelectrolyte multilayers at varyi	10.1039/c9sm02478f
+130661	Sensing characteristics of dual band terahertz metamaterial absorber sensor	10.7498/aps.70.20210062
+132736	Polarization-independent dual-band terahertz metamaterial absorbers based on gold/parylene-C/silicide structure.	10.1364/ao.52.004536
+132738	High-Sensitivity Temperature Sensor Based on the Perfect Metamaterial Absorber in the Terahertz Band	10.3390/photonics10010092
+132839	Metamaterial-Based Terahertz Absorbers for Refractive Index Sensing: Types, Mechanism, and Applications	10.1007/s11468-024-02532-w
+132913	A Symmetrical Terahertz Triple-Band Metamaterial Absorber Using a Four-Capacitance Loaded Complementary Circular Split R	10.3390/sym14071477
+132964	Temperature insensitive ultra-broadband THz metamaterial absorber based on metal square ring resonators	10.1016/j.rinp.2021.103915
+135810	Design of a polarization-insensitive and broadband terahertz absorber using metamaterials	10.7498/aps.63.178103
+137947	Carbon nanotube-based electromagnetic band gap resonator for CH4 gas detection	10.1063/1.4944708
+138044	Ultrabroadband Terahertz Absorption by Uniaxial Anisotropic Nanowire Metamaterials	10.1109/lpt.2015.2461633
+138151	Polarization-independent high-sensitive metamaterial sensor for chemical sensing and EMI shielding application	10.1016/j.jestch.2025.101952
+138179	Ultrahigh-Q and Polarization-Independent Terahertz Metamaterial Perfect Absorber	10.1007/s11468-020-01221-8
+138264	A Refractive Index-Based Dual-Band Metamaterial Sensor Design and Analysis for Biomedical Sensing Applications	10.3390/s25010232
+138297	Metamaterial-Based Broadband Absorber Design	10.1109/tmag.2021.3083587
+138359	Design of a Polarization Independent Terahertz Metamaterial Absorber for Biomedical Sensing Applications	10.1016/j.biosx.2024.100560
+138397	Design and simulation of a polarization-insensitive metamaterial terahertz absorber with five bands	10.1002/mop.32367
+138399	Terahertz split-ring metamaterials as transducers for chemical sensors based on conducting polymers: a feasibility study	10.1007/s00604-014-1263-0
+138465	Substrate-integrated microfluidics for sensitive biosensing with complementary THz metamaterials in water	10.1063/5.0076379
+139783	Ultra-broadband terahertz absorption using bi-metasurfaces based multiplexed resonances.	10.1364/oe.26.026227
+139925	Terahertz cancer imaging and sensing: open research challenges and opportunities	10.1007/s11082-023-04991-7
+141995	Near-perfect ultrabroadband metal-free ultrathin THz absorber	10.1364/josab.469203
+142143	Ti3C2Tx MXene-Based Superhydrophobic Broadband Terahertz Absorber with Large Pore-Size Foam Architecture	10.1002/admi.202201767
+143863	High Performance of Terahertz Sensor Based on Double-Split Hexagonal Ring Metamaterial	10.1109/jsen.2023.3308157
+143971	Sensing of Microorganisms and Pesticides Based on Metamaterial Refractive Index Sensor	10.1007/s11220-024-00502-4
+144019	Design and fabrication of a single metal layer tunable metamaterial absorber in THz range	10.1016/j.optlastec.2019.106023
+144063	Design and Analysis of an Ultra-Broadband Polarization-Independent Wide-Angle Plasmonic THz Absorber	10.1109/jqe.2021.3064289
+144222	Design of dual-band polarization controllable metamaterial absorber at terahertz frequency	10.1016/j.rinp.2020.103077
+147297	MEMS reconfigurable terahertz meta-absorber with polarization-dependent and sensing characteristics	10.1016/j.rinp.2024.107861
+148568	Terahertz Broadband Absorber Based on a Combined Circular Disc Structure	10.3390/mi12111290
+150222	Metamaterial-Based Sensors Loaded Corona-Shaped Resonator for COVID-19 Detection by Using Microwave Techniques	10.1007/s11468-023-02007-4
+150228	Dual-band THz antenna with SNG loads for biosensing and early skin cancer detection with Fano response: A numerical stud	10.1177/14644207211030684
+150299	Broadband terahertz metamaterial absorber based on coplanar multi-strip resonators	10.1007/s10854-017-7651-6
+150392	Active Terahertz Metamaterial for Biomedical Applications	10.1007/978-981-287-793-2
+150395	A wide-angle and TE/TM polarization-insensitive terahertz metamaterial near-perfect absorber based on a multi-layer plas	10.1039/d1na00246e
+150574	A Reconfigurable Terahertz Metamaterial Absorber for Gas Sensing Applications	10.3390/cryst13020158
+150626	Numerical investigation of broadband THz metamaterial absorber with double composite structure layer	10.1016/j.optcom.2018.04.011
+156870	A proposal for bio-medical device to measure GUS in human blood using metamaterial	10.1016/j.ijleo.2018.03.007
+156879	Ultrathin metamaterial-based perfect absorbers for VHF and THz bands	10.1016/j.cap.2016.05.027
+156966	Highly polarization and wide-angle insensitive metamaterial absorber for terahertz applications	10.1016/j.optmat.2018.07.053
+156984	A tailored broadband terahertz metamaterial absorber based on the thermal expansion feature of liquid metal	10.1016/j.rinp.2020.102937
+157002	Study on the Spectral Characteristics of Plant Growth Regulators Based on the Structure Difference of Terahertz Metamate	10.1109/jsen.2022.3180335
+157132	Detection of Polystyrene Microplastic Particles in Water Using Surface-Functionalized Terahertz Microfluidic Metamateria	10.3390/app12147102
+157259	Fractal interwoven resonator based penta-band metamaterial absorbers for THz sensing and imaging	10.1038/s41598-022-23390-8
+157261	Research on Sensing Characteristics of Dual Band Terahertz Metamaterial Absorber Sensor	10.7498/aps.70.20210062
+159151	Broadband THz Absorber for Large Inclination Angle TE and TM Waves	10.1109/jphot.2021.3112550
+163553	Spoof Surface Plasmon Polariton Delay Lines for Terahertz Phase Shifters	10.1109/jlt.2021.3059416
+163958	Design of a concise and dual-band tunable metamaterial absorber	10.3788/col201614.102303
+163963	A Terahertz Metamaterial Absorber Based Refractive Index Sensor with High Quality Factor	10.1109/ecai52376.2021.9515149
+163983	An Ultra-Wideband Terahertz Metamaterial Absorber Based on the Fractal Structure	10.1007/s11468-020-01288-3
+163999	Dual-band metamaterial absorber with a low-coherence composite cross structure in mid-wave and long-wave infrared bands.	10.1364/oe.437435
+164066	A three-dimensional ultra-broadband metamaterial absorber in terahertz region	10.1007/s00339-016-0470-4
+164077	Six band terahertz absorption in metamaterial for designing optical filters, and sensors	10.1007/s11082-022-03821-6
+164313	Design of a Compact and High Sensitivity Temperature Sensor Using Metamaterial	10.1155/2015/301358
+164395	Microfluidic sensor applications by using chiral metamaterial	10.1142/s0217984920500311
+164403	Multi-band terahertz metamaterial absorber for sensing application	10.1080/10584587.2018.1457352
+164412	Simple design of metamaterial sensor for biomedical sensing	10.1088/1402-4896/ac9a87
+164424	A Single-Resonant-Structure and Optically Transparent Broadband THz Metamaterial Absorber	10.1007/s10762-019-00598-w
+164440	Ultra-broadband and polarization-insensitive terahertz metamaterial absorber based on undoped silicon	10.1016/j.rinp.2023.106711
+164465	Rounding corners of nano-square patches for multispectral plasmonic metamaterial absorbers.	10.1364/oe.23.011763
+164522	Terahertz sensor based on a three-dimensional double I-type metamaterial integrated microfluidic channel.	10.1364/ao.421910
+164530	Polarization-insensitive metamaterial absorber of selective response in terahertz frequency range	10.1088/2040-8978/16/10/105104
+169031	One-way quasiplanar terahertz absorbers using nonstructured polar dielectric layers	10.1103/physrevb.96.155148
+169181	Terahertz Perfect Absorber Based on Asymmetric Open-Loop Cross-Dipole Structure	10.1088/0256-307x/37/6/067801
+170376	An Ultracompact Spoof Surface Plasmon Sensing System for Adaptive and Accurate Detection of Gas Using a Smartphone	10.1016/j.eng.2023.05.013
+171237	Low-loss BiCMOS spoof surface plasmon polariton transmission line in sub-THz regime	10.1049/iet-map.2017.0021
+171238	Ultra-sensitive fluid fill height sensing based on spoof surface plasmon polaritons	10.1080/09205071.2017.1395367
+171765	Wide-angle broadband terahertz metamaterial absorber with a multilayered heterostructure.	10.1364/ao.56.004388
+171768	Theoretical Investigation of a Simple Design of Triple-Band Terahertz Metamaterial Absorber for High-Q Sensing	10.3390/app9071410
+171850	A triple-band metamaterial absorber for gas sensing and refractive index detection through enhanced FOM and Q-factor per	10.1016/j.rio.2025.100822
+171993	Tunable dual-band metamaterial absorber at deep-subwavelength scale	10.1016/j.rinp.2021.104525
+172006	Improved analysis of THz metamaterials for glucose sensing based on modified Lorentz dispersion model.	10.1016/j.saa.2023.122519
+172082	Realisation of a humidity sensor based on perfect metamaterial absorber	10.1007/s11082-016-0858-6
+172122	Design of triple-band polarization controlled terahertz metamaterial absorber	10.1016/j.spmi.2017.12.042
+172144	Design and analysis of a wideband microwave absorber based on graphene-assisted metamaterial	10.1016/j.ijleo.2021.168310
+172341	Enhanced Sensing Capacity of Terahertz Triple-Band Metamaterials Absorber Based on Pythagorean Fractal Geometry	10.3390/ma15186364
+172368	Fabrication of Metamaterial Absorbers in THz Region and Evaluation of the Absorption Characteristics	10.1002/ecj.11943
+172588	Direction-independent dual-band perfect absorption induced by fundamental magnetic polaritons.	10.1364/oe.27.0a1431
+173774	Maximizing Terahertz Energy Absorption with MXene Absorber	10.1007/s40820-023-01167-6
+174530	THz Broadband Absorber Fabricated by EHD Printing Technology With High Error Tolerance	10.1109/tthz.2019.2943564
+175055	Flexible and Compact Tri-Band Graphene Antenna for Conformal Wi-Fi/WiMAX/5G Applications	10.1109/tcsii.2023.3320177
+177227	3D Nickel Skeletons as Ultrabroadband Terahertz Absorbers	10.1002/aelm.202100626
+177915	Terahertz High-Q Absorber Based on Holes Array Perforated into a Metallic Slab	10.3390/electronics10151860
+178567	Flexible Terahertz Broadband Absorber Based on a Copper Composite Film	10.1021/acsami.4c13957
+179944	Demonstration of a terahertz coplanar-strip spoof-surface-plasmon-polariton low-pass filter	10.1038/s41598-023-50599-y
+180527	Meta-Sticker: Sub-Terahertz Metamaterial Stickers for Non-Invasive Mobile Food Sensing	10.1145/3625687.3625815
+180561	Improving the mid-infrared energy absorption efficiency by using a dual-band metamaterial absorber	10.1016/j.pnsc.2014.03.005
+180573	Sensitive detection of chlorpheniramine maleate using THz combined with metamaterials	10.1007/s11082-017-1096-2
+180719	Absorption modulation of terahertz metamaterial by varying the conductivity of ground plane	10.1063/1.4897931
+180765	A highly sensitive modified triple split ring metamaterial-based sensor for blood sample detection based on dielectric p	10.1063/5.0218374
+180815	Sensitive distinction between herbs by terahertz spectroscopy and a metamaterial resonator	10.1080/00387010.2018.1442357
+180973	Broadband terahertz metamaterial absorber: design and fabrication.	10.1364/ao.440457
+181014	Application of a Terahertz System Combined with an X-Shaped Metamaterial Microfluidic Cartridge	10.3390/mi11010074
+181089	Metamaterial resonator arrays for organic and inorganic compound sensing	10.1117/12.912267
+181237	High Electric Field-Enhanced Terahertz Metamaterials with Bowtie Triangle Rings: Modeling, Mechanism, and Carbohydrate A	10.1021/acs.jpcc.1c05483
+184079	Three-dimensional tunable frequency selective surface based on vertical graphene micro-ribbons	10.1080/09205071.2015.1065770
+187262	Design of a multiband terahertz perfect absorber	10.1088/1674-1056/25/3/037801
+190028	Rapid Analysis of Fruit Acids by Laser-Engraved Free-Standing Terahertz Metamaterials	10.1007/s12161-021-02176-0
+190030	Composite Metamaterials for THz Perfect Absorption	10.1002/pssa.201800940
+190066	Advancements in tunable and multifunctional metamaterial absorbers: a comprehensive review of microwave to terahertz fre	10.1088/1361-6463/ad32a6
+190289	Design of Pixel Terahertz Metamaterial Absorber Sensor Based on an Improved Ant Colony Algorithm	10.1109/jsen.2024.3486296
+190369	Antennas on metamaterial substrates as emitting components for THz biomedical imaging	10.1109/bibe.2012.6399643
+190437	AN OCTABAND TEMPERATURE TUNABLE TERAHERTZ METAMATERIAL ABSORBER USING TAPERED TRIANGULAR STRUCTURES	10.2528/pierl20101501
+190594	Metamaterial-inspired microfluidic-based sensor for chemical discrimination	10.1109/icsens.2012.6411237
+190659	A tunable polarization insensitive ultra-broadband absorber based on the plasma metamaterial	10.1016/j.optcom.2019.124435
+192979	Encoded-Enhancement of THz Metasurface Figure of Merit for Label-Free Sensing	10.3390/s19112544
+193294	2D MXene Ti3C2Tx Enhanced Plasmonic Absorption in Metasurface for Terahertz Shielding	10.32604/cmc.2023.034704
+195281	Strong and broadband terahertz absorber using SiO2-based metamaterial structure	10.1088/1674-1056/23/4/047803
+195516	Narrowband metamaterial absorbers based on interlaced T-shaped all-dielectric resonators for sensing application	10.1364/josab.470475
+197402	Experimental demonstration of transparent microwave absorber based on graphene	10.1109/ieee-iws.2016.7585411
+199479	Modelling Terahertz Spoof Surface Plasmon Polariton Waveguides Using a Circuit Model	10.1109/tthz.2021.3086690
+199517	Dual-channel Chip-to-Chip Communication Employing Field Enhancement Spoof Surface Plasmon Polaritons Transmission Line	10.1109/piers62282.2024.10618636
+200231	High Water Content Prediction of Oil-Water Emulsions Based on Terahertz Electromagnetically Induced Transparency-like Me	10.1021/acsomega.8b02802
+200341	Ultra-wideband metamaterial absorber doped GaAs in the infrared region	10.1080/09205071.2020.1870163
+200391	Terahertz broadband metamaterial absorber enabled by $$\hbox {SiO}_{{{2}}}$$, polyimide and PET dielectric substrates	10.1007/s12043-020-01999-6
+200493	Miniaturized Multi-Spectral Perfect Metamaterial Absorber for THz Sensing, Imaging and Spectroscopic Applications	10.1007/s11468-023-01793-1
+200518	A dual-band perfect terahertz metamaterial absorber for environmental monitoring applications	10.1088/1402-4896/adee56
+200570	Terahertz metamaterial designs for capturing and detecting circulating tumor cells	10.1088/2053-1591/aafa54
+200622	Triple-band terahertz metamaterial absorber with enhanced sensing capabilities	10.1140/epjd/s10053-023-00658-w
+200645	Behavior of metamaterial-based microwave components for sensing and heating of nanoliter-scale volumes	10.3906/elk-1406-97
+200726	Design and analysis of a quad-band perfect metamaterial absorber with enhanced sensing capabilities in the terahertz reg	10.1088/1402-4896/ada0f7
+200828	Quad-band terahertz metamaterial absorber enabled by an asymmetric I-type resonator formed from three metallic strips fo	10.1039/d1sd00005e
+200870	Metamaterial-inspired absorbers for Terahertz packaging applications	10.1109/ectc.2011.5898809
+200875	All-Silicon Polarization-Insensitive Metamaterial Absorber in the Terahertz Range	10.3390/ma17092098
+200989	Microwave and THz sensing using slab-pair-based metamaterials	10.1016/j.physb.2012.04.050
+203781	Oblique and Polarization Independent Metasurface-Based Absorber for Bio-Sensing Applications	10.1080/03772063.2021.1920853
+206675	A polarization-independent and ultra-broadband terahertz metamaterial absorber studied based on circular-truncated cone 	10.7498/aps.62.237801
+207837	Selective terahertz absorber for angle and polarization-independent spectral sensing	10.1364/ol.449308
+209009	An ultra-wideband absorber based on graphene	10.7498/aps.65.054101
+209551	Multifunctional Terahertz Spoof Plasmonic Devices	10.1002/admt.202202050
+211784	A Dual Band Polarization-insensitive Tunable Absorber Based on Terahertz MEMS Metamaterial	10.1080/10584587.2014.901115
+211839	Sensitive Detection of Aspartame and Vanillin by Combining Terahertz Fingerprinting With a Metamaterial	10.1109/jsen.2022.3192527
+211878	An Energy Efficient CMOS THz Inter-chip Interconnect with Spoof Surface Plasmon Polariton (SSPP) Waveguide and SSPP Osci	10.1109/piers62282.2024.10618416
+211883	Metamaterial formalism approach for advancing the recognition of glioma areas in brain tissue biopsies	10.1364/ome.393604
+211919	Trace Determination of Dimethyl Phthalate Based on Double F-type Multi-frequency Resonant Metamaterial Sensor	10.1109/irmmw-thz61557.2025.11319718
+212088	Strong and broadband terahertz absorber using SiO 2 -based metamaterial structure	10.1088/1674-1056/23/4/047803
+212173	Dual-Band Terahertz Metamaterial Absorber and Its Refractive-Index-Sensing Application for Material Films	10.1021/acsaom.3c00140
+212174	Highly Sensitive Circle Enclosed D-Pad Resonator-Based Narrowband Metamaterial Absorber for Biosensing Applications	10.1109/jsen.2025.3586352
+212206	Comment on “Dual-Band Perfect Metamaterial Absorber Based on an Asymmetric H-Shaped Structure for Terahertz Waves [Mater	10.3390/ma12233914
+212215	Novel quad-band terahertz metamaterial absorber based on single pattern U-shaped resonator	10.7567/apex.10.034301
+212232	Terahertz cut-wire-pair metamaterial absorber	10.1063/5.0053648
+212317	High-Sensitivity Multiband Detection Based on the Local Enhancement Effect of an Electric Field at Terahertz Frequency	10.1155/2022/1533866
+212370	Terahertz metamaterial absorbers with an embedded resistive layer	10.1364/ome.3.001020
+212441	High-Efficiency Narrowband THz Absorber for Integration in 6G, Radar, and Optical Sensing Systems	10.1109/qpain66474.2025.11171625
+215613	Dual-Band Perfect Absorber Based on All-Dielectric GaAs Metasurface for Terahertz Wave	10.1007/s11468-022-01783-9
+218843	Microtopography-Guided Chessboard-like Structure for a Broadband Terahertz Absorber	10.1021/acsaelm.2c00325
+220474	Analytical design of all-dielectric grating as a narrowband absorber	10.1016/j.optcom.2019.07.019
+220859	High sensitive biosensor based on aSRR and high-impedance microstrip line	10.1109/mic.2013.6757955
+221227	UWB Frequency-Selective Surface Absorber Based on Graphene Featuring Wide-Angle Stability	10.3390/s23052677
+221982	CMOS THz On-chip surface plasmon polariton T-lines and converter	10.1109/apmc.2015.7413034
+223306	Miniaturized Spoof Surface Plasmon Polaritons Load for Planar Terahertz Circuit Application on Thick Substrate	10.1109/tcsii.2021.3121068
+224078	Simulation and fabrication of a single-band tunable absorber in 20-50 THz range based on cross array metamaterials	10.1016/j.infrared.2020.103322
+224219	Improvement of Response Time and Heat-Transfer Capacity of Metamaterial Absorber for Terahertz Detector Applications	10.1109/jsen.2023.3238320
+224220	Thermally tunable ultra-thin metamaterial absorber at P band	10.1080/09205071.2019.1610080
+224241	A 10 GHz Metamaterial Sensor to Detect SARS COV-2 and Dust Particles in Free Space	10.1109/jsen.2022.3178049
+224265	Near-ideal absorption high oblique incident angle stable metamaterial structure for visible to infrared optical spectrum	10.1007/s11082-023-05412-5
+224322	Using terahertz spectroscopy to quantify bioactive flavonoids in Moxa Wool as predictor of rheumatoid arthritis treatmen	10.1016/j.phymed.2024.155927
+224381	Broad-band terahertz metamaterial absorber with stacked electric ring resonators	10.1080/09205071.2017.1308839
+224385	Regression Methods for Ophthalmic Glucose Sensing Using Metamaterials	10.1155/2011/953064
+224454	Sensing Performance of Triple-Band Terahertz Metamaterial Absorber Based on Snowflake-Shaped Resonators	10.3390/photonics9100777
+224457	Analysis of a New High-Performed Terahertz Metamaterial Absorber for Refractive Index Sensor Applications	10.1109/icaeee62219.2024.10561731
+224489	Terahertz wide-angle metamaterial absorber fabricated by printed circuit board technique	10.1063/1.5046520
+224526	Ultra-high sensitivity terahertz sensor based on a five-band absorber	10.1088/2040-8986/ac5b4f
+224771	Polarization insensitive and wideband terahertz absorber using high-impedance resistive material of RuO2	10.1038/s41598-024-70251-7
+224877	Polarization-insensitive dual-band terahertz metamaterial absorber based on asymmetric arrangement of two rectangular-sh	10.1016/j.ijleo.2021.167669
+224948	Metallic mesh devices-based terahertz parallel-plate resonators: characteristics and applications.	10.1364/oe.26.024992
+224953	A Perfect Metamaterial Absorber (MMA) Using SiO2 Substrate with High Absorption for Terahertz Applications: Design and E	10.1007/s11664-024-11238-y
+225013	Modeling of a Metamaterial Biosensor Based on Split Ring Resonators for Cancer Cells Detection	10.1109/ssd52085.2021.9429326
+225092	Ultra-narrowband metamaterial absorbers based on interlaced T-shaped all-dielectric resonators for sensing application	10.1364/josab.470475
+227085	Photonic Non-Invasive mmW and THz Imaging for Non-Melanoma Skin Cancer Detection	10.1109/iwmts54901.2022.9832443
+228392	Combined Mie Resonance Metasurface for Wideband Terahertz Absorber	10.3390/app8091679
+228763	Frequency selective metasurface based radio frequency glucose sensor with a periodic array of meta cells	10.1038/s41598-024-76741-y
+228871	Ultra-Wideband Terahertz Wave Absorber Using Vertically Structured IGIGIM Metasurface	10.3390/cryst14010022
+231628	Polarization Insensitive Broadband Zero Indexed Nano-Meta Absorber for Optical Region Applications	10.32604/cmc.2022.021435
+232281	Research progress of metamaterials powered advanced terahertz biochemical sensing detection techniques	10.7498/aps.70.20211752
+232775	Ultra wideband terahertz absorbers	10.1002/mop.26059
+233681	Ultranarrowband perfect terahertz absorber based on a metal- and insulator-stacked structure	10.1364/josab.33.002602
+237387	Ultra-Wideband and Compact Terahertz Planar Load Based on Spoof Surface Plasmon Polaritons With Nickel	10.1109/tcsii.2020.3043800
+238289	Metamaterial-based sensor for hemoglobin measurements	10.1109/lapc.2012.6403007
+238325	A metamaterial sensor for detecting the location of a sub-wavelength object	10.1063/5.0090146
+238531	Terahertz biosensing of protein based on a metamaterial	10.1109/3m-nano.2016.7824992
+238571	Dual-Band Terahertz Metamaterial Absorber Based on LC Resonance and Dipolar Response and Its Applications	10.1002/adts.202300918
+238656	Terahertz-wave absorber based on metamaterial	10.1002/mop.27405
+238665	High absorption terahertz-wave absorber consisting of dual-C metamaterial structure	10.1002/mop.27468
+238717	Metamaterial-Inspired Sensor on Porous Substrate for Detection of Volatile Organic Compounds in Air	10.1109/ectc.2016.338
+238740	A Novel Miniaturized THz Refractive Index-Based Electric Permittivity Sensor	10.1109/tps.2024.3351434
+238841	A novel terahertz power meter using metamaterial-inspired thin-film absorber	10.1109/irmmw-thz.2011.6105232
+238969	Design of Ultra-Sensitive Metamaterial Sensor Device for Environmental Sensing	10.1007/s42341-024-00555-y
+238999	Tunable terahertz wave broadband absorber based on metamaterial	10.7498/aps.68.20191216
+239041	A Suspended Array of Square Patch Metamaterial Absorbers for Terahertz Applications	10.1016/j.proeng.2015.08.557
+239101	Quad-band terahertz absorption enabled using a rectangle-shaped resonator cut with an air gap	10.1039/c7ra02768k
+239105	Modulation of single-band to multi-band based on tunable metamaterial absorber in terahertz range	10.1016/j.infrared.2020.103264
+239305	Square-package arrays for efficient trapping of terahertz waves.	10.1063/5.0153313
+239460	Terahertz Biaxial Strain Sensor Based on Double-Upright Cross Metamaterial	10.3390/mi14040816
+243176	Wideband terahertz absorber based on Mie resonance metasurface	10.1063/1.5000393
+250059	Pantoscopic and temperature-controlled dual-band perfect absorber based on strontium titanate material	10.1088/2053-1591/aacc36
+250966	Tunable optically transparent graphene-ITO patterning-based millimeter-wave absorber	10.1063/5.0232688
+251253	Absorptive Surface Based on Graphene Composite for Advanced EMI Suppression	10.1109/emccompo.2019.8919936
+251766	The microwave sensing of DNA hybridization using carbon nanotubes decorated with gold nanoislands	10.1063/1.4704369
+253591	Optimization of Terahertz Spoof Surface Plasmon Polariton Waveguides for Maximum °/dB Performance	10.1109/jlt.2021.3085488
+254598	Design of a seven-band perfect metamaterial absorber for THz sensing applications	10.1007/s12043-022-02443-7
+254669	Terahertz Metamaterial Absorber Sensor Based on Three-Dimensional Split-Ring Resonator Array and Microfluidic Channel	10.3788/aos202040.1904001
+254801	Lithographic fabrication and spectroscopic characterization of a THz metamaterial absorber	10.15625/2525-2518/59/1/15415
+254809	Route to flexible metamaterial terahertz biosensor based on multi-resonance dips.	10.1364/oe.463161
+254859	Broadband terahertz absorber with gradient ring resonators based on a discrete spiral topological distribution	10.1364/josab.415928
+254864	Optimization and Fabrication of Highly Sensitive Metamaterial Sensor Using Dividing Rectangles Based Kriging Surrogate M	10.1109/jsen.2024.3356662
+254865	A Noncontact Feed Microwave Temperature Sensor for Industry Device Based on Metamaterial	10.1109/jsen.2024.3423832
+254967	A low-cost microwave metamaterial-inspired sensing platform for quantitative paper microfluidic analytical devices	10.1016/j.sna.2023.114684
+255080	Sensitivity Enhancement and Probiotic Detection of Microfluidic Chips Based on Terahertz Radiation Combined with Metamat	10.3390/mi13060904
+255103	Dual-Mode Metamaterial Absorber for Independent Sweat and Temperature Sensing	10.1007/s11664-023-10388-9
+255208	An air-spacer terahertz metamaterial perfect absorber for sensing and detection applications	10.1109/transducers.2017.7994463
+255253	Design and preparation of a single-band tunable metamaterial absorber in terahertz frequency	10.1088/1402-4896/ab7681
+255301	Ultra Thin Highly Sensitive Metamaterial Absorber Based Refractive Index Sensor for Detecting Adulterants in Alcohol	10.2528/pierm23103003
+255477	Simple and Cost-Effective Design of a THz-Metamaterial-Based Hybrid Sensor on a Single Substrate	10.3390/s25123660
+255499	Dual-Band Terahertz Perfect Absorber Based on Metal Micro-Nano Structure	10.3390/coatings12050687
+255556	Design and Realization of a Perfect Metamaterial Absorber in Terahertz Band	10.1007/s11468-020-01211-w
+255743	Terahertz Metamaterial Absorber and Equivalent Circuit Model for Refractive Index Sensing	10.3390/ma18040765
+255854	Control of absorption properties of ultra-thin metal-insulator-metal metamaterial terahertz absorbers	10.35848/1347-4065/abc925
+260613	Design and verification of a single band metasurface based on cross-shaped metal array	10.1016/j.jmrt.2020.11.015
+269378	D-Band Absorber Comprising Tantalum Nitride-Based Resistively-Loaded High Impedance Surfaces	10.23919/eucap60739.2024.10501722
+269451	Ultra-multiband terahertz perfect absorber via a metal groove structure	10.1088/1361-6463/ab85e3
+269961	A Two-Band Terahertz Absorber Based on Pyramid-Shaped Groove and Sensor Application	10.1109/lpt.2016.2623350
+273568	Method for designing ultra-wideband absorbers based on water-filled Fabry-Perot cavity with continuously varying cavity 	10.1364/ol.498354
+274122	Optimized absorption performance of a terahertz single mode metamaterial for gas and liquid detection	10.1117/1.jnp.17.026009
+274176	Trace determination of uric acid based on double C-type five-frequency resonant metamaterial sensor	10.1007/s11082-024-07992-2
+274233	Progress of advanced Terahertz biochemical detection techniques enabling by metamaterials	10.7498/aps.70.20211752
+274414	Simple quad-band terahertz metamaterial absorber based on high-order plasmon resonance for sensing applications	10.1117/1.jnp.16.016010
+274431	Simultaneous realization of the single-band and broadband terahertz perfect absorber using one piece of metamaterial res	10.1007/s42452-020-2193-6
+274577	Multi-band absorption induced by near-field coupling and defects in metamaterial	10.1016/j.ijleo.2017.12.025
+274686	Metamaterial Biosensor for ISM Band Biomedical Applications	10.1109/ismsit50672.2020.9255114
+274706	Quad-Spectral Perfect Metamaterial Absorber at Terahertz Frequency Based on a Double-Layer Stacked Resonance Structure	10.1007/s11664-019-06968-3
+274724	Numerical investigation of polarization-insensitive multiband metamaterial for terahertz solar absorber	10.15251/djnb.2021.162.593
+274732	Wide band ultrathin polarization insensitive electric field driven metamaterial absorber	10.1016/j.optcom.2019.03.032
+274951	Exploring the Application of Terahertz Metamaterials Based on Metallic Strip Structures in Detection of Reverse Micelles	10.3390/bios14070338
+274972	Sensors for simultaneous measurement of temperature and humidity based on all-dielectric metamaterials.	10.1364/oe.459562
+275244	A Comprehensive Review of Terahertz Time-Domain Spectroscopy for Agri-Food Safety Detection: Enhanced Sensing Performanc	10.1080/10408347.2025.2527748
+275269	Swelling of polydimethylsiloxane in toluene solutions on electromagnetic resonance of metamaterials	10.1063/1.5123538
+280658	Narrowband perfect terahertz absorber based on polar-dielectrics metasurface	10.1088/1674-1056/ab81fa
+281452	CGMM: Non-Invasive Continuous Glucose Monitoring in Wearables Using Metasurfaces	10.1145/3680207.3723474
+282112	Broadband THz Absorption of Microbolometer Array Integrated with Split-Ring Resonators	10.1186/s11671-020-03454-2
+282207	A tunable frequency selective surface integrated high isolation MIMO antenna for THz applications	10.1088/2631-8695/ac92c6
+287790	Synergistic effect of porous structure and gradient structure in carbon foam to boost terahertz absorption	10.1016/j.jmat.2024.03.008
+292009	Polarization-insensitive terahertz ultra-wideband absorber with an actively tunable bandwidth	10.1364/ao.525092
+292154	A metal-free polarization-insensitive ultrathin and ultra-wideband terahertz absorber with wide incident angle	10.1088/1402-4896/ad241d
+296292	Metamaterial-based sensor for skin disease diagnostics	10.1117/12.2017561
+296314	Metamaterial Microwave Biosensor Based on CSRR for Monitoring of Leukemia Blood Cancer	10.1109/ic_aset61847.2024.10596170
+296333	Liquid metal-based metamaterial with high-temperature sensitivity: Design and computational study	10.1515/phys-2021-0086
+296450	Liquid metal-based terahertz metamaterial sensors with integrated microfluidic channels for sensitive biosensing applica	10.1364/oe.562765
+296554	Humidity sensor based on perfect metamaterial absorber	10.1109/nusod.2016.7547014
+296648	An ultra-broadband terahertz metamaterial absorber based on split rings array and island-shape structures	10.1142/s0217984918501890
+296667	Broadband terahertz metamaterial absorber enabled by using high-loss dielectric materials	10.1088/2053-1591/ab422d
+296687	Enhanced wavelength-selective absorber for thermal detectors based on metamaterials	10.5194/jsss-5-171-2016
+296692	Efficient metamaterial-based plasmonic sensors for micromixing evaluation	10.1088/0022-3727/49/3/035501
+296744	Asymmetric metamaterial sandwich structure with NIM characteristics for THz imaging application	10.1038/s41598-024-56723-w
+296752	Ultra-thin single band metamaterial inspired absorber with suppressed higher order modes for terahertz applications	10.1364/ome.435817
+297029	Design, simulation, and analysis of an ultra-broadband polarization-insensitive terahertz metamaterial absorber	10.1364/josab.403841
+297100	Terahertz Metamaterial Sensor With Embedded Microfluidic Channels for Real-Time Liquid Analytes Sensing	10.1109/tthz.2025.3548847
+297279	Terahertz metamaterial absorber based on a square ring for sensing applications	10.1117/1.jnp.19.026003
+297670	Terahertz Metamaterial Absorber Sensor Based on Double-opening Metal Ring	10.7498/aps.71.20212303
+297839	Dual-Band Polarization-Independent Terahertz Absorber Based on F-Shaped Multimode Structure	10.1109/lpt.2024.3454175
+297840	Optimization of THz absorption in thin films	10.1109/icsens.2011.6127394
+297957	High FoM quad-band THz perfect metamaterial absorber-based RI sensor for gas sensing applications	10.1049/ell2.13223
+297968	Stretchable MWCNTs-OH/PDMS composite elastomer with hierarchical porous structure for wideband THz absorption.	10.1364/oe.532809
+297969	Optimal Design of a Lightweight Terahertz Absorber Featuring Ultra-Wideband Polarization-Insensitive Characteristics	10.3390/photonics12080787
+298112	Review on terahertz metamaterial absorbers	10.2174/2210298103666221123090912
+298122	Equivalent Circuit Model Research of Terahertz Wave Absorber Based on Metamaterial	10.1002/mop.27797
+298154	Broadband perfect absorption enabled by using terahertz metamaterial resonator	10.1016/j.spmi.2019.106240
+298169	Mid-infrared to terahertz ultra-broadband absorber based on all-dielectric metamaterial	10.1007/s11082-024-06364-0
+304508	Design of a Fractal Metasurface Based Terahertz Broadband Absorber	10.1109/piers-spring46901.2019.9017639
+306664	Detection of Low Sugar Concentration Solution Using Frequency Selective Surface (FSS)	10.32604/cmc.2022.022694
+311537	Simulation and experiments for a broadband terahertz absorber	10.3788/col201109.s10402
+313551	Cascaded plasmon-induced transparency in spoof surface plasmon polariton waveguide	10.1016/j.rinp.2022.106044
+316791	Flexible and dynamically tunable spoof surface plasmon polaritons attenuator integrated with graphene	10.7567/1882-0786/ab25fb
+316961	A Windmill-Shaped SSPP Waveguide for High-Efficiency Microwave and Terahertz Propagation	10.3390/electronics11091293
+318538	THz metamaterials for label-free microbial detection	10.1109/irmmw-thz.2017.8067131
+318603	A micromachined freestanding terahertz absorber with an array of metallic patches	10.1063/1.4945417
+318604	Design of a Photo-Excited Tunable Metamaterial Absorber with Polarization-Insensitive and Wide-Angle Absorption in Terah	10.1109/compem.2018.8496708
+318610	Polarization insensitive flexible ultra-broadband terahertz metamaterial absorber.	10.1364/ao.505226
+318750	Computational Investigation of Multiband EMNZ Metamaterial Absorber for Terahertz Applications	10.32604/cmc.2022.022027
+318869	Electrically tunable metamaterial absorber with independent frequency and amplitude modulation	10.1109/apcap47827.2019.9472080
+318931	Misalignments among stacked layers of metamaterial terahertz absorbers	10.1007/s12200-013-0380-4
+319042	An ultra-thin terahertz broad-band metamaterial absorber based on a rhombus ring resonator	10.1088/1361-6463/ac2531
+319107	Ultra-broadband and Wide-angle Metamaterial Absorber Based on Vertical Three-square Patches Structure Gallium Nitride fo	10.1007/s11664-025-12241-7
+319110	Study on Absorption Enhancement Mechanism and Application of Terahertz Combined Metamaterial	10.1109/jsen.2024.3439749
+319122	Simulated Microfluidic Device Constructed Using Terahertz Metamaterial for Sensing and Switching Applications	10.3390/photonics12030194
+319239	Ultra-broadband metamaterial absorber in Terahertz regime	10.1364/acpc.2012.af4a.25
+319387	Highly efficient, polarization insensitive terahertz metamaterial perfect absorber and imaging	10.1109/ipcon.2012.6358575
+319425	Broadband and perfect terahertz absorber based on multilayer metamaterial with cross-ring patterned structures	10.1007/s11801-025-3270-2
+319436	Design and verification of a tunable metamaterial and its sensing application	10.1049/iet-opt.2020.0086
+319721	The Study of the Altering Substrate Refractive Index on Single Symmetry Split-Ring Resonator Unit Cell Metamaterial	10.1007/s11468-021-01446-1
+319789	Development of microwave metamaterial-inspired sensors with multiple-band reactivity for mercury contamination detection	10.1080/09205071.2021.1973914
+319853	Development of metamaterial based low cost passive wireless temperature sensor	10.1117/12.2045242
+319861	Sensor Based on Infrared Dual-Band Polarization Insensitive Metamaterial Absorber	10.1007/s13320-025-0743-7
+319926	Soft Computing for Terahertz Metamaterial Absorber Design for Biomedical Application	10.3970/cmc.2013.037.135
+320032	Polarization dependent five-band terahertz metamaterial using two resonators	10.1002/mop.31691
+320100	All-silicon terahertz metamaterials absorber and pesticides sensing	10.1051/tst/2021142031
+320161	Ultrathin High Q-Factor Perfect Metamaterial Absorber for Sensing Applications	10.1109/wams57261.2023.10242878
+320174	Ultrawideband Terahertz Absorption Induced by Pyramidal 3-D Metamaterial	10.1109/tps.2024.3377185
+320239	Identification of liquids in different containers using a microwave planar metamaterial	10.15407/rej2017.04.069
+320242	Terahertz Metamaterial Absorber for Biomedical Sensing and EMI/EMC Applications Using Concentric Resonators	10.1109/blackseacom54372.2022.9858253
+320312	Novel Design of SSPP based Metamaterial Inspired THz Biosensor	10.1109/imarc.2018.8877125
+320536	Double-Layered Metamaterial Resonator Operating At Millimetre Wave FOR Detection Of Dengue Virus	10.1016/j.aeue.2022.154134
+320540	POLARIZATION-INDEPENDENT WIDE-ANGLE TERAHERTZ METAMATERIAL ABSORBER: DESIGN, FABRICATION AND CHARACTERIZATION	10.2528/pierm19081605
+320564	The Discrete Analysis of the Tissue Biopsy Images With Metamaterial Formalization: Identifying Tumor Locus	10.1109/jstqe.2021.3061960
+320572	An adaptive assisted method based on MOPSO for THz MMA effective designing	10.1088/1361-6463/ad8755
+320707	Refractive index sensing characteristics of electromagnetic metamaterial absorber in terahertz band	10.7498/aps.70.20201054
+320892	Symmetry breaking of dark-mode metamaterials for voltage-switchable infrared absorption.	10.1364/ol.484163
+326729	Editorial: Terahertz technologies for biosensing and biomedical analysis	10.3389/fbioe.2023.1268427
+329766	Polarization-Insensitive, Wideband Terahertz Absorber Comprised of Fan-like Metasurface	10.3390/sym15061258
+330164	A dual-band polarization independent dielectric metasurface-based absorber for sensing application in the visible light 	10.1088/1402-4896/ad75c7
+330710	Ultrasensitive terahertz metasensor integrated with EIT-like coupling and liquid flow micro-channels for organic solvent	10.1016/j.saa.2025.125996
+336781	Terahertz Metamaterial with Multiple Resonances for Biosensor Application	10.1109/oecc48412.2020.9273609
+337864	Tissue optical clearing in the terahertz range	10.1201/9781003025252-28
+338633	Electron-injection-induced Fe atomic valence transition for efficient terahertz shielding in α-Fe2O3@carbon microtubes	10.1039/d4ta01616e
+339145	Study on sensing characteristics of I-shaped terahertz metamaterial absorber	10.7498/aps.64.117801
+339527	An optimization method for terahertz metamaterial absorber based on multi-objective particle swarm optimization	10.7498/aps.74.20241684
+340568	Sensor design for cancer tissue diagnostics	10.1117/12.922094
+340969	High performance lightweight shield made by thin flexible tunable graphene-polymer laminate	10.1109/apemc.2016.7523030
+341355	Broadband Silicon Absorber of Terahertz Radiation	10.1134/s1027451019060466
+344711	Compact and Low-Crosstalk Terahertz On-Chip Spoof Surface Plasmon Polaritons Based on InP Technology	10.1109/tps.2023.3292818
+344720	Terahertz On-chip Tunable Spoof Surface Plasmon Polaritons Transmission Lines Based on Vanadium Dioxide	10.1109/imws-amp53428.2021.9643897
+344726	Terahertz CMOS High-Sensitivity Sensor Based on Hybridized Spoof Surface Plasmon Resonator	10.3390/photonics12020102
+346626	A Design of Terahertz Metamaterial Device for Capturing and Analyzing Cancer Cells	10.1364/asa.2017.asu5a.4
+346779	SU-8 based planar metamaterials with fourfold symmetry as selective terahertz absorbers	10.1016/j.opelre.2018.10.006
+346884	Five narrow bands terahertz metamaterial absorber based on metal and Dirac semi-metal for high sensitivity refractive in	10.1088/2040-8986/ad6334
+346890	Novel polarization independent multiband THz perfect metamaterial	10.1002/mop.33181
+346966	Constrained Multi-Objective Optimization Problem Model to Design Multi-Band Terahertz Metamaterial Absorbers	10.1364/ome.478544
+347259	Metamaterial application in sensing for living cells	10.1109/transducers.2013.6626988
+347275	A Triple-Band THz Metamaterial Absorber Based on Symmetrical Split Rings	10.1109/kbei.2019.8734999
+347356	Perfect metamaterial absorber based on the circular or elliptical cavity with one side open in the terahertz region	10.1080/09205071.2019.1676831
+347444	A Triple-Band Terahertz Metamaterial Absorber Using Two Double Rectangular Patches Connected by Two Identical Gold Strip	10.1007/s11664-022-09750-0
+347480	A Terahertz Narrowband Metamaterial Absorber for Terahertz Sensing Applications	10.1109/devic63749.2025.11012573
+347547	Triple-band terahertz metamaterial absorber using surface structure of two metallic split rings of same-size connected b	10.1007/s11082-022-03753-1
+347783	Dual-Band and Polarization-Free Metamaterial Perfect Absorber for MIR/NIR Applications	10.1109/pn.2019.8819541
+347808	A Proposed Long Wavelength Infra-red Metamaterial Absorber for THz Detection	10.1109/apusncursinrsm.2018.8608291
+347883	A Simple Triple-Band Terahertz Metamaterial Absorber Based on Multi-Mode Resonance for Sensing Applications	10.1142/s1793984421500045
+347942	Study on the effect of protein buffer solution on hydrogen bonding of water molecules based on terahertz metamaterial ab	10.1016/j.ijleo.2021.166771
+348428	Effects of substrate phonon absorption on the resonance behavior of metal-insulator-metal metamaterial terahertz absorbe	10.35848/1882-0786/ac3bd8
+348470	A broadband, polarisation-insensitive and wide-angle coplanar terahertz metamaterial absorber	10.1140/epjb/e2014-41072-y
+348595	Sugar and Salt Concentration Detection in Water Employing ENZ Metamaterial Microwave Sensor	10.1007/s11277-024-10899-6
+348797	An Ultrathin Wide Angle Polarization Insensitive Mid-Infrared Metamaterial Absorber for THz Detection	10.1109/imarc.2018.8877169
+348933	A Dual Band THz Metamaterial based Absorber for Gas Refractive Index Sensing	10.1109/icetems56252.2022.10093544
+348982	Ultrathin Flexible Terahertz Metamaterial Absorber With High Sensitivity for Bending Strain Sensing	10.1109/jsen.2024.3477709
+349064	Tunable quintet ultra-narrowband metamaterial absorber based on Pi-inverted-Pi structures	10.1007/s00339-023-07095-x
+349098	Qualitative and Quantitative Detection of Typical Reproductive Hormones in Dairy Cows Based on Terahertz Spectroscopy an	10.3390/molecules29102366
+349285	Terahertz Microfluidic Metamaterial Biosensor for Tiny Volume Liquid Samples	10.1109/irmmw-thz.2018.8510436
+349305	Metamaterial-based terahertz dual-band sensor integrated with microfluidic channels	10.1117/1.oe.61.6.067103
+349410	Design of dual narrow-band terahertz absorber based on metamaterials	10.1088/1757-899x/612/2/022096
+349471	Refractive Index Sensor Based on Terahertz Metamaterial Absorber with High Sensitivity and Quality Factor for Sensing Ap	10.46810/tdfd.1412214
+349478	Quad-band perfect absorption of the terahertz light using the simple metamaterial resonator	10.1088/1402-4896/ac0e04
+349592	Polarization-insensitive metamaterial perfect absorber in near-infrared band based on trapezoidal silver array	10.1088/1555-6611/ace70f
+349604	A symmetric dual-ring cross stub based dual-band THz metamaterial absorber design for permittivity sensing applications	10.1016/j.rio.2025.100917
+349986	Human cell sensing based on symmetric terahertz metamaterials	10.1117/12.2244278
+350192	Highly sensitive triple-band terahertz perfect metamaterial absorber for sensing applications in organic substance	10.1088/1402-4896/adda9c
+354290	Microwave-to-terahertz dielectric resonators for liquid sensing in microfluidic systems	10.1117/12.2238545
+354722	Terahertz time-domain spectroscopy for human gastric cancer diagnosis	10.1117/12.2526630
+361974	Metasurface-based antennas integrated with carbon nanotubes for DNA sensors applications	10.1109/nmdc50713.2021.9677558
+362350	Temperature Controlled Terahertz Absorbers based on Omega Resonators	10.13052/2023.aces.j.380508
+362938	Microfluidic Sensor Based on Substrate-Free Non-Uniform Metagrating	10.1109/jlt.2024.3405198
+364690	A Highly Sensitive RF Biosensor Based on Splitter/Combiner Configuration for Single-Cell Characterization	10.1109/imbioc.2018.8428863
+364821	Sensing living cells using a terahertz split-ring resonator with reflection spectroscopy	10.1109/ursigass.2014.6930086
+370868	Design of a novel polarization insensitive pentabandTHzmetamaterial	10.1002/mop.33060
+372035	Integrated Terahertz Biophotonics: Terahertz Spectroscopy of Proteins in Microfluidic Devices	10.1109/leosst.2007.4288337
+372799	Study on the THz spectra of four kinds of Nipagin esters	10.3788/col201109.s10503
+375247	Design, Fabrication and Characterization of a Wideband Metamaterial Absorber for THz Imaging	10.3390/ecsa-10-16210
+375261	Double-opening metal ring based terahertz metamaterial absorber sensor	10.7498/aps.71.20212303
+375581	Miniaturization of the THz Perfect Absorber Based on Various Spoof Topologies	10.1109/tps.2025.3572789
+377883	Terahertz narrowband absorber based on miniaturized elements	10.1109/irmmw-thz.2016.7758995
+378146	Grid composite meta-surface absorber with thermal isolation structure for terahertz detection	10.1364/oe.509580
+382924	Design and Simulation of Fixed Physical Length Planar Spoof Surface Plasmon Polariton-mode Delay Lines for a 3-bit 360° 	10.1109/apusncursinrsm.2018.8608455
+382977	Terahertz CPS-based Spoof Surface Plasmon Polariton Filter on Silicon Nitride Substrate	10.1109/irmmw-thz57677.2023.10299293
+382986	Spoof surface plasmon analysis based on Marcatili’s method	10.1364/josab.402160
+384036	Dynamically spectral-tuning filter with Ag nanograting via microfluidics	10.1016/j.optcom.2019.125085
+385834	Highly Sensitive detection of Optical tunable terahertz multi-band absorber based on all-dielectric grating	10.1109/irmmw-thz46771.2020.9370936
+385849	Dynamic modeling of the hydrogel molecular filter in a metamaterial biosensing system for glucose concentration estimati	10.1109/embc.2014.6944026
+385894	Review on the terahertz metamaterial biosensor	10.1049/icp.2022.0998
+386007	Stacked Chip-Based Terahertz Metamaterials and Their Application	10.3390/photonics10111226
+386265	A Hexa-Band Terahertz Metamaterial Absorber Using a Symmetrical Boss Cross Structure with Biomedical Applications	10.3390/engproc2025087114
+386678	Optimization of three-dimensional metamaterials for terahertz energy harvesting	10.1116/6.0001106
+386707	Detection of sub-microliter liquid droplets using a metamaterial mesh sensor	10.1109/icsens.2014.6985056
+386842	Human Health Hazards: Planar Resonant Carbon Nano Tube Coated Metamaterial Inspired Gas sensor	10.1109/imarc45935.2019.9118735
+387089	A Machine Learning-Assisted Double-Negative Metamaterial Absorber for Prostate Cancer Detection	10.1155/ijo/3827514
+387502	Dual-band terahertz metamaterial absorber based on H-shape and double-SRR structure	10.1109/iccps.2015.7454128
+387624	InSb-based five-band terahertz metamaterial thermally tunable absorbers	10.1117/12.2590723
+387954	Integer-PSO-Optimized Checkerboard Dual-Band Terahertz Metamaterial Absorber for Biomedical Sensing Applications	10.3390/ecsa-12-26497
+388336	A Novel Terahertz Integrated Sensor Based on Metamaterial and Embedded Microfluidic Channels	10.1109/irmmw-thz50927.2022.9895669
+388354	Broadband metamaterial absorber using multi-disk structure working for THz region	10.15625/0868-3166/22113
+388572	Broadband terahertz perfect light absorber based on the modes of fundamental response and surface lattice resonance	10.1364/osac.1.000213
+388610	A Polarization-Insensitive and Highly Sensitive THz Metamaterial Multi-Band Perfect Absorber	10.3390/mi15111388
+388748	Quantitative exploration of the absorber behavior of metal-insulator-metal metamaterials within terahertz via an asymmet	10.1140/epjp/s13360-022-02940-z
+388758	Copper-silicon based THz metamaterial structure design for explosive detection	10.1007/s00542-025-05898-x
+388797	Graphene Oxide Nanoparticle-Infused Metamaterial Sensor for Low Permittivity Characterization	10.1016/j.jsamd.2026.101101
+389153	Integrating Metamaterial and Microchannel onto Flexible Paper as Miniaturized Biochemical Sensing Platform	10.1109/transducers.2019.8808312
+389366	A Miniaturized Penta-band Metamaterial THz Absorber for Sensing and Imaging Applications	10.1007/s11468-023-01914-w
+389380	Detection of Cervical Cancers via Dual-Band Metamaterial Biosensor: A Simulation Study	10.1007/s11220-026-00717-7
+389437	Metamaterial-enhanced terahertz slot high Q-factor antenna for wideband microfluidic sensing of water permittivity chara	10.1117/1.jnp.19.036004
+389504	Flexible Microfluidic Metamaterial Absorber for Remote Chemical Sensor Application	10.5515/kjkiees.2016.27.2.123
+389621	A highly sensitive multi-resonant metamaterial absorber for wideband hydrocarbon and gas detection	10.1007/s00339-026-09512-3
+389819	Planar broadband terahertz metamaterial absorber using single nested resonator	10.1364/cleo_at.2014.jw2a.118
+389879	Chiral Metamaterial Based Microfluidic Sensor	10.1109/metamaterials.2018.8534061
+389946	Cellulose nanoporous foam filled multi-layered split ring THz sensor	10.1117/12.2516005
+390023	Double-layered Metamaterial Structure for Chemical Concentration and Strain Sensing	10.1109/ieeeconf35879.2020.9330089
+390284	An All-Metal Terahertz Metamaterial Absorber Using Concentric Octagonal Rings for Refractive Index Sensing	10.1109/tps.2025.3582610
+390287	Polarization insensitive four pentagonal ring-shaped metamaterial absorber for solar energy harvesting	10.1109/eict54103.2021.9733718
+390440	Experimental demonstration of trapping waves with terahertz metamaterial absorbers on flexible polyimide films	10.1117/12.2217423
+390824	Simulation on biomarker sensor miniaturization based on metamaterial	10.1142/s0217984919501355
+391141	Bandwidth improvement in copper-based terahertz metamaterial absorbers by structural engineering.	10.1364/oe.569535
+391142	A microelectromechanical system-based terahertz spiral metamaterial for pneumatic pressure sensing applications	10.1039/d5na00384a
+391146	Design of tunable terahertz metamaterial absorber	10.1117/12.2576463
+404809	Ultrathin photonic absorber with wideband polarization independency characteristics using fractal combinations of ring r	10.1117/1.oe.63.11.115102
+409733	Labyrinth Absorber based on Metageometries Metasurface for Fungi Detection	10.23919/eucap48036.2020.9135266
+411615	Analytical Design of Optically Transparent, Wideband, and Tunable Microwave Absorber Based on Graphene Spiral Resonator 	10.3390/photonics12101006
+411696	Detection of food additives based on an integrated self-injected metasurface microfluidic sensor.	10.1364/oe.530393
+417659	Perfect sub-wavelength metamaterial fishnet-like film absorbers for THz applications	10.1109/icimw.2009.5324739
+424945	Experimental demonstration of a broadband terahertz absorber using SiO2 based metamaterial structures	10.1109/ucmmt.2013.6641561
+428751	APPLICATION OF THERAHERTZ TECHNOLOGIES IN BIOPHOTONICS. Part 2:Spectroscopy and imaging of malignant neoplasmsПрименение	10.22184/1993-7296.fros.2019.13.8.736.742
+429357	Double CSRR for water content detection in biological matter
+431894	An Insulating Oil Refractive Index Sensor Based on Multiband High-Q Terahertz Metamaterials	10.1109/jsen.2024.3431696
+431910	A Plasmonic Refractive Index Sensor Using a Water-Based Metamaterial Absorber
+434458	Demonstration of terahertz spoof surface plasmon polariton waveguides using coplanar striplines with internal corrugatio	10.1364/oe.542756
+435572	Perfect Terahertz Absorber Using Fishnet Based Metafilm	10.1364/cleo.2010.ctubb4
+436657	Dual-Band THz Absorption Based Refractive Index Sensor for Bio-Sensing	10.1007/978-3-031-54547-4_27
+444822	Dynamic Terahertz Modulator Based on Tunable Dispersion of Spoof Surface Plasmon Polaritons	10.1109/irmmw-thz50926.2021.9567515
+444944	Active Spoof Surface Plasmon Polaritons with Integrated Graphene	10.1109/iws61525.2024.10713608
+444947	A Novel Broadband Sub-Terahertz T-Junction Frequency Doubler Utilizing Spoof Surface Plasmon Polaritons	10.1109/tmtt.2024.3488833
+444965	Spoof Localized Surface Plasmon Polariton for Sensing Applications	10.1109/imbioc63524.2025.10989720
+444977	Optimizing the performance of the CPW-to-spoof surface plasmon polariton waveguides for 0.3 THz band	10.1117/12.2620946
+445307	Reconfigurable terahertz stretchable spoof surface plasmon polariton waveguide for filter applications	10.1088/1402-4896/ad619f
+449466	An Ultrasensitive Dual-Band Terahertz Metamaterial Absorber Supported by QBIC and Surface-Relief Design	10.1364/cleo_at.2025.jps200_98
+449681	Ultrathin Polarization Insensitive Terahertz Metamaterial Absorber	10.1109/conecct52877.2021.9622728
+449755	3D-Printed Ultra-Wideband Terahertz Metamaterial Absorber based on SiC	10.23919/aces-china66523.2025.11332662
+449814	Liquid Sensing with a Metamaterial Biosensor Featuring a Split-Ring Resonator	10.1109/irmmw-thz60956.2024.10697597
+449825	Flexible THz Metamaterials Bonded to Paper for Chemical Sensing	10.1109/irmmw-thz.2019.8873893
+449907	All-GaAs Broadband Terahertz Absorber Based on Deep Etched High-Aspect-Ratio Metamaterials	10.1109/imws-amp57814.2023.10381142
+450431	High-Performance Biosensor Based on SRR for Early Breast Cancer Detection	10.1109/icee67339.2025.11213643
+450527	Ultranarrow dual-band polarization insensitive terahertz metamaterial perfect absorber for RI-based cancer detection	10.1088/1402-4896/ae5854
+450537	Ultra-broadband, polarization-robust terahertz metamaterial absorber based on concentric quarter-circle resonators	10.1007/s42452-026-08287-9
+450562	Polarization-insensitive meta-absorbers operating at terahertz frequencies	10.1117/12.3042784
+450575	Multi-band terahertz absorption structure based on nonpolarized metamaterial	10.1117/12.2646116
+450576	Absorption Enhancement Mechanism of Multifrequency Resonant Terahertz Metamaterial Absorber and Detection of Forchlorfen	10.1109/jsen.2026.3664477
+450707	Terahertz Broadband Absorber with Ultra-thin Thickness Based on Spoof Localized Surface Plasmons	10.1109/imws-amp62793.2024.10966774
+450800	Broadband polarization-insensitive terahertz absorber based on Ta2O5 snowflake-like structure	10.1088/1402-4896/ad9124
+450809	Metamaterial Enhanced Metal Halide Perovskite's Absorption in Terahertz Regime	10.1109/piers-spring66516.2025.11276241
+450950	Design and simulation of a four-band polarization-insensitive terahertz absorption metamaterial	10.1117/12.3046434
+452053	Polarization and angle independent high Q-factor THz metamaterials	10.1109/irmmw-thz.2011.6104820
+452185	Dumbbell Metamaterial with Absorbance in Terahertz Frequency Range	10.33130/ajct.2023v09i01.003
+452211	An Ultra-Sensitive Glucose Sensor by Using Metamaterial-Based Microfluidic Chip	10.1109/omn.2018.8454547
+452223	A high-Q three-dimensional terahertz metamaterial perfect absorber	10.1109/transducers.2017.7994456
+452275	A flexible multi-layer metamaterial for filter and biosensor at THz	10.1109/irmmw-thz.2014.6956209
+452279	Dual-band metamaterial absorbers at terahertz frequency based on gold/parylene-C/silicide structure	10.1109/apmc.2013.6695067
+452376	Terahertz sensor for highly sensitive detection and distinction of food additives based on TDS technology	10.1109/irmmw-thz50926.2021.9567581
+452476	EIT Metamaterial Biosensor for Sensitive Detection of Glioma Cells	10.1109/csrswtc52801.2021.9631641
+452669	TeraHertz Metamaterial Absorber using Circular Split Ring Resonator for Biomedical Applications	10.1109/rfcon62306.2025.11085359
+452671	Terahertz Switchable Single-/ Dual-band Metamaterial Absorber based on nested circular-shaped structure	10.1109/apmc46564.2019.9038262
+452673	An Ultrathin Terahertz Hexa-Band Fractal Meta-Absorber for Chemical Sensing Applications	10.1109/icmac64768.2025.11003254
+452892	Thermal-sensitive Dual-band Metamaterial Absorber for Temperature Sensing Applications	10.1134/s1063783425602899
+453147	Highly sensitive, gain and efficient metamaterial THz antenna for biosensing	10.1007/s12596-025-03004-y
+453238	Ultrasensitive refractive index sensor based on stainless steel metamaterial.	10.1364/ao.501793
+453242	Simulation of terahertz metamaterial absorbers with microbolometer structure	10.1117/12.2068152
+453249	Numerical Analysis of a Terahertz Metamaterial Sensor Enabled by Conference Matrix for Cancer Cell Detection	10.1109/icctdc64446.2025.11158727
+453348	Design of a Multiband THz Metamaterial Absorber for Refractive Index Sensing	10.1109/compas67506.2025.11381833
+453494	Reformative EIT Inspired Ultra-sensitive Terahertz Sensing on Micro-volumetric Microfluidic Metamaterial	10.1109/piers-fall48861.2019.9021496
+453570	Design of a tunable terahertz metamaterial absorber for compact multifunctional communication and biosensing platforms	10.1088/1402-4896/ae6d47
+453583	Recent Developments and Prospects of Electromagnetically Active Metamaterials in Biosensing	10.32996/jmcie.2024.5.3.1
+454391	Metamaterials based broadband THz absorber	10.1109/irmmw-thz.2013.6665474
+454700	Experimental Demonstration of Concentration Detection of Liquid Sensor Based on Terahertz Metamaterials	10.1109/iwem53379.2021.9790599
+454728	A NOVEL METAMATERIAL MICROFLUIDIC SENEOR FORBIOCHEMICAL SENSING	10.3390/optofluidics2017-04421
+454887	Metamaterial-Based Complementary Ring Resonator for Sensing of Anaemia	10.1109/isap62502.2024.10846062
+455041	A Three-Dimensional Metamaterial Resonator in Low Terahertz Frequency	10.1109/icsmd50554.2020.9261656
+455113	Differential Transmission Spectra of Terahertz Metamaterial Resonances for Sensing Microorganisms	10.3807/kjop.2016.27.6.229
+455277	Bi-functional absorption performance of metamaterial structure based on metallic-square with U-shaped slot	10.1007/s12596-024-01834-w
+455403	Design of Terahertz Absorber Based On T-Shaped Metamaterial	10.1109/icstsn57873.2023.10151515
+455434	Design and verification of a tunable single-band metamaterial based on Polymeric Methyl Methacrylate and its feasibility	10.1080/09205071.2023.2285773
+455559	A broadband Terahertz metamaterial absorber enabled by a water-assisted square-pyramid architecture with optical transmi	10.1038/s41598-026-47406-9
+455638	Ultrabroadband hybridized-resonance terahertz metamaterial absorber in a multilayer composite architecture	10.1038/s41598-025-32736-x
+455642	Detection of raffinose hydration state at different temperatures using terahertz metamaterials	10.1117/12.3048717
+455742	Highly sensitive detection of 4-mercaptohydrocinnamic acid proportion using terahertz metamaterial	10.1117/12.2602312
+455805	Detection of Wheat Scab Spores Using Terahertz Metamaterial Sensor	10.3390/agriculture16111166
+455889	Paper-based ultra-narrowband metamaterial absorber for low-cost terahertz sensing	10.1088/1402-4896/ae3cc7
+457079	APPLICATION OF TERAHERTZ METAMATERIALS FOR STEROID HORMONE DETECTION	10.25205/978-5-4437-1843-9-180
+457286	Terahertz metamaterial sensor integrated with microfluidic channel	10.1109/csqrwc.2019.8799239
+457389	Thermal Impact on Metamaterial Absorber in Traveling-Wave Tube	10.1109/ivec45766.2020.9520563
+457397	Design and Measurement of the Absorption and Sensing Properties of a Terahertz Tunable Metamaterial Based on Multiferroi	10.1007/s11468-025-03100-6
+457424	X-Shaped Metamaterial Biosensor Combined with Microfluidic System for Different IPA Concentration Measurement	10.1109/irmmw-thz.2019.8873860
+457457	Metamaterial-Based Label-Free Chemical Sensors for the Detection of Volatile Organic Solutions	10.1109/nano.2018.8626254
+457491	Active Plasmonic Sensors for High-sensitivity Microwave Measurements	10.1109/piers-fall48861.2019.9021852
+457539	Microfluidic Sensor Based on Metamaterial for Sensitive Detection	10.1109/icmmt58241.2023.10277320
+457543	Ionic Liquid-based Temperature Sensor Using Metamaterials for Terahertz Applications	10.1541/ieejsmas.146.2
+457630	Terahertz metamaterial absorber based on asymmetric dual “U” structure	10.1117/12.3052631
+457645	Modified Minkowski fractal shaped metamaterial absorber for THz Sensing and Detection Systems	10.1109/icort56052.2023.10249103
+457658	Ziggurat Temple Shape Broadband Perfect Metamaterial Absorber for Terahertz Applications	10.1109/icaeee62219.2024.10561716
+457839	Terahertz All-Metal Metamaterial Humidity Sensor Based on Silk Fibroin	10.1109/lpt.2025.3564596
+457881	Temperature, Pressure, and Strain Metamaterial Sensor Based on High-Temperature Co-Fired Ceramic for Extreme Environment	10.1109/tim.2026.3666020
+457951	Comprehensive designs and analyses of multiband terahertz metamaterial absorbers based on MIM structures	10.1117/12.3081598
+458044	Advances in terahertz solution-phase sensing for food analysis: Principles, metamaterial-enhanced microfluidics, and fun	10.1016/j.foodchem.2026.148839
+458205	Wafer-level substrate-free low-stress silicon nitride platform for THz metadevices and monolithically integrated narrowb
+458265	Design and Analysis of a Terahertz Antenna for Next-Generation Bio-Sensing Applications	10.1109/rmkmate64874.2025.11042673
+458299	Enhanced THz Absorption via Controllable, Polarization-Independent Metamaterials	10.1109/icsss66939.2025.11346238
+458350	Double Rectangular Enclosed Hexagram Shape Metamaterial Absorber for Refractive Index Sensor Applications.	10.1109/icece64886.2024.11025019
+458517	A Novel Binary Black Widow Optimization for Synthesizing Ultrathin Metamaterial Absorber Toward Health Application for S	10.1109/tps.2026.3673405
+458563	Zn-Ca-Co Ferrite Nanoparticle-Embedded Highly Sensitive Metamaterial Sensor for Saccharin Detection in Baby Food Product	10.1109/jsen.2026.3670239
+459457	An Ultrasensitive Dual-band Terahertz Metamaterial Microfluidic Sensor	10.1364/isuptw.2018.tuk25
+459615	High-Sensitivity Multi-Band Terahertz Metamaterial Absorber	10.12677/app.2025.1512083
+459760	Control of absorption properties of MEMS terahertz bolometers using metamaterials	10.1109/iciprm.2019.8819309
+459809	Effects of Substrate Phonon Absorption on the Resonance Properties of Ultrathin Metamaterials in the Terahertz Range	10.1109/irmmw-thz.2019.8874334
+459862	Sensing Characteristics of Cylindrical Metamaterial Array with Toroidal Modes	10.12783/dtetr/icca2016/6029
+459875	Ultra-narrow-band Polarization-sensitive Perfect Absorber on Metamaterial	10.1109/icmmt45702.2019.8992160
+459977	Experimental realization of double-sided perfect metamaterial absorber through stochastic design process at terahertz ga	10.1109/irmmw-thz.2015.7327403
+460010	Efficient THz Absorber based on Polymer-Hexaferrite Composite Films	10.1364/jsapo.2025.10p_n203_5
+460389	Bi-Metal Metamaterial Absorber for Wearable Sweat Sensing and Energy Harvesting Applications	10.1109/embc53108.2024.10782957
+460404	Development of Multilayer Metamaterial Absorber for Medical Applications	10.1109/iceaa61917.2024.10701654
+460609	An Ultra-thin and Ultra-Broadband Terahertz Metamaterial Absorber Based on ITO Resistive Films	10.1109/aetcse69203.2026.11504125
+460704	Dual-Band Terahertz Metamaterial Absorber with Near-Unity Absorption for Explosive Identification	10.1109/ictp68765.2025.11415011
+460713	From a design strategy for metamaterial sensors to interdigitated metamaterial sensors	10.1109/irmmw-thz60956.2024.10697574
+460721	Ultrathin Broadband Terahertz Metamaterial Absorber Based on Multimode Spoof Localized Surface Plasmon Resonators	10.1002/adpr.202500252
+460987	Properties of split ring resonators metamaterials terahertz sensor on flexible substrates	10.1117/12.2575328
+461004	Study of the Response Characteristics of Metamaterial Multilayer Structures in the Terahertz and Visible Light Bands	10.12677/mos.2024.133298
+461886	Metamaterial Filters for Terahertz Cancer Therapy	10.1364/noma.2025.notu1d.3
+461912	Modeling and experimental demonstration of terahertz frequency tunable metamaterial absorber	10.1088/1742-6596/735/1/012087
+461938	Negative-Index Terahertz Metamaterial Sensor with Merged Circular SRRs for Ultra-Sensitive Refractive Index Detection	10.1364/lsc.2025.lsw4c.4
+462169	Highly Sensitive Terahertz Sensing of Glycerol-Water Mixtures with Metamaterials	10.1007/s10762-013-0036-x
+462187	THz Biosensing Based on Interdigitated Metamaterials	10.1109/irmmw-thz61557.2025.11320134
+462255	Tissue Morphology and Bio-metamaterials as the Driving Mechanism of Electromagnetic Response in the sub THz frequency Ra	10.1364/ltst.2012.sf3b.4
+462293	A Meander Trace Inserted Metamaterial Perfect Absorber for a Sub-Terahertz CMOS Image Sensor Pixel On-Chip Antenna	10.1109/irmmw-thz50927.2022.9895993
+462324	A Polarization-Insensitive, Metamaterial-based Sensor for Permittivity Measurement of Liquids	10.1109/iccem60619.2024.10559177
+462360	Inverted bracket-shaped refractive index sensor with high Q-factor for biomedical applications	10.1109/icetems56252.2022.10093472
+462400	Design of an Improved Microfluidic Structure with Double Spilt-Ring Resonator	10.1109/icmmt49418.2020.9386686
+462593	On the study of the THz metamaterials to deal with the dielectric response of the cancerous biological tissues	10.1117/12.2632733
+462759	A Metamaterial-Inspired Low-Temperature Microwave Sensor for Real-Time Temperature Monitoring	10.1109/mapcon65020.2025.11425858
+462888	Broadband all-dielectric absorber based on supercell cylindrical metamaterials	10.1088/1612-202x/ac9597
+462922	An Ultra-thin, Switchable Ultra-narrow Band Absorber for High-performance Terahertz Sensing	10.1088/1742-6596/2470/1/012018
+462982	Design and Performance Comparison of THz Slow Wave Spoof Plasmonic Metamaterial Based Transmission Lines	10.1109/incap47789.2019.9134556
+463045	Design of a Quadruple Band Metamaterial Absorber for Sensing in the Terahertz Region	10.1109/spicscon64195.2024.10940522
+463056	Highly-selective dual-band Terahertz metamaterial absorber with integrated circular split-ring resonators	10.1117/12.3081164
+463157	Tunable Plasmon-Enhanced Wide-Angle Terahertz Perfect Absorption via Lorentz Media	10.1002/nap2.70150
+463198	A Novel Terahertz-Based Metamaterial System for the Detection of Multidrug-Resistant Mycobacterium tuberculosis.	10.7754/clin.lab.2025.250471
+463379	Triple band terahertz metamaterial absorber within (0.4-0.46thz) frequency range	10.1088/1742-6596/2484/1/012020
+463420	Hexagonal Resonator Loaded Star Shaped Polarization Insensitive Compact Broadband Zero Indexed Nano-Meta Absorber for Op	10.21203/rs.3.rs-151084/v1
+463484	Design and analysis of a terahertz metamaterial sensor with cross-shaped resonators for alkene detection	10.1038/s41598-026-41228-5
+463550	Past, present and future of in vivo THz skin sensing	10.1088/2515-7647/ae4b7a
+464790	AN TERAHERTZ SENSOR USING METAMATERIAL ABSORBER FOR METHANOL SENSING	10.3390/optofluidics2017-04422
+464893	Dual-Band Metamaterial Absorber for Terahertz Sensitivity Applications	10.1109/usnc-ursi52151.2023.10237577
+464911	A novel flexible terahertz metamaterial absorber for sensing applications	10.1109/iccem60619.2024.10559112
+465288	Terahertz metamaterial narrowband absorber based on metal split ring	10.1117/12.3008045
+465457	Design and Simulation of a polarization insensitive Terahertz Metamaterial Absorber for Enhanced Refractive Index Sensin	10.1109/iciset62123.2024.10941578
+465728	Sensitivity Analysis of Dual Band Metamaterial Absorber at Terahertz Frequency	10.1109/icasst68917.2026.11484506
+465795	Highly sensitive detection of glycerol proportion using asymmetric terahertz metamaterial	10.1117/12.2537535
+465872	High Performance Dual-Band THz Metamaterial Absorber for Versatile Biosensing Applications	10.1109/mapcon61407.2024.10923544
+498844	Investigating biological response of human foreskin fibroblasts to sub THz waves	10.1117/12.2650127
+501564	Terahertz Absorber for Precise Refractive Index Sensing	10.1109/irmmw-thz61557.2025.11319573
+502872	Cross-complementary photonic band gap structure-based terahertz fractal antenna for detection of cardiac troponins	10.1007/s11082-024-07406-3
+511799	Research Progress of Terahertz Technology in Microbiology
+518942	Fractal Metasurface Absorbers with Octave-Spanning Bandwidth	10.13140/rg.2.2.20779.95520
+521156	Optimization of metasurface design in terahertz microfluidic chips	10.1364/jsap.2021.12a_n405_5
+522318	Process Variation in Spoof Plasmon Interconnect: Consequences and Compensations	10.1109/rws45077.2020.9050129
+523023	Terahertz Metasurface-Based Breast Cancer Cell Sensor	10.1109/icocn67308.2025.11145709
+523839	Combined L-shaped Broadband Metasurface Absorber	10.1109/isap62502.2024.10846331
+523900	Cells density-sensitive terahertz biosensor based on ITO metasurface array	10.1109/irmmw-thz50926.2021.9567189
+524695	Broadband absorber of SrTiO3 microspheres with coupling mechanism	10.1117/12.2673487
+524982	Wearable Radiofrequency Metasurface for Inflammatory Process Monitoring	10.23919/eucap57121.2023.10133346
+525311	A Novel Particle in Liquid Biosensor Based on Terahertz Spoof Surface Plasmon Polariton Transmission Line	10.1109/piers59004.2023.10221340
+526144	A Liquid Concentration Sensor Based on Frequency-Selective Surface	10.23919/aces-china66523.2025.11333043
+528364	Metasurface Sensor with Type-Ⅰ Magnetic Hyperbolic Characteristics at Sub-GHz	10.1109/jiot.2026.3695154
+528400	A Wave-Transparent Anti-Icing Graphene Electro-Thermal Membrane Structure	10.1109/icmtae66890.2025.11427913
+528908	Mathematical Modeling and Parametric Analysis of Terahertz Wideband Absorber Comprising RuO2-Based Resistive Metasurface	10.1007/s11664-025-12536-9
+529211	Engraved Microwave Metasurfaces for Potential Application in Honey Quality Control	10.1021/acsomega.5c04380
+531892	Optimization of the metal-dielectric metasurface unit cell for sensitivity enhancement in determination of IgG concentra	10.1063/10.0034647
+535059	Graphene-based narrow band-pass frequency selective surface	10.23919/aces-china52398.2021.9581877
+535195	A Highly Sensitive Microwave Biosensor for Single Biological Cell Characterization	10.1109/apusncursinrsm.2018.8608785
+535800	Design of a Field-Enhanced Terahertz Biosensor Based on an SSPP-CPS-SRR Structure	10.1109/ucmmt67044.2025.11287810
+536375	A Terahertz Permittivity Sensor Based on an SSPPs-SRR Coupled Structure	10.3390/photonics13050417
+536415	Simulated Comparison of On-Chip Terahertz Filters for Sub-Wavelength Dielectric Sensing	10.3390/s26010129
+544575	The design of a terahertz metamaterial absorber basing on LTCC technology	10.1109/icept.2009.5270701
+568978	Biological Testing with Terahertz Focal-Plane Imaging Based on a Metamaterial Chip	10.1007/978-981-96-4886-3_71
+569687	Contactless Glucose Sensing at Sub-Micromole Level Using a Deep-Subwavelength Decimeter-Wave Plasmonic Resonator (Laser 	10.1002/lpor.202270047
+569775	Terahertz metamaterial-based biosensors	10.1088/978-0-7503-5462-2ch6
+570184	Design and analysis of 0.64 THz metamaterial absorber for sensing applications	10.21203/rs.3.rs-3223121/v1
+570185	MATRIX STRUCTURE OF METAMATERIAL ABSORB- ERS FOR MULTISPECTRAL TERAHERTZ IMAGING	10.2528/pier11101401
+570323	Flexible metasurface sensor for real-time sub-terahertz non-invasive imaging of skin conditions	10.21203/rs.3.rs-8254223/v1
+570472	Comprehensive analysis of THz metasurface imaging for glioblastoma in orthotopic xenograft mouse model	10.21203/rs.3.rs-1950844/v1
+572467	An Ultrawideband Microwave Absorber Based on Graphene Frequency-Selective Surfaces	10.1109/usnc-ursi52151.2023.10238094
+573652	Simple Fabrication of Porous Nanocomposites with Gradient Composition for High-Performance Terahertz Absorbers	10.1002/admt.202501354
+574825	Polarization Controlled Discrete Frequency-tunable Terahertz Absorber	10.1109/irmmw-thz.2019.8873786
+575672	Large-area ground-free terahertz absorbers	10.1109/gsmm.2016.7500303
+575986	Photothermal Meta-surface Absorber with Ultra-low Profile Designed for Terahertz Micro-bolometer	10.1109/ap-s/usnc-ursi47032.2022.9886824
+576008	Impact of Tip-Shape in Water-Based Broadband THz Pyramidal Absorbers	10.1109/irmmw-thz61557.2025.11320016
+587043	A Novel Design of Ultrathin Metasurface Structure for Terahertz Time-Domain Spectroscopy (THz-TDS) Applications	10.23919/eucap51087.2021.9411362
+603462	Effects of Variation in Geometric Parameters and Structural Configurations on the Transmission Characteristics of Terahe	10.3390/electronics12173719
+604411	Design of Compact Terahertz On-Chip Spoof Surface Plasmon Polaritons Transmission Line Based on GaAs Technology	10.1109/ucmmt67044.2025.11287106
+604461	Design and simulation of spoof surface plasmon polariton delay lines at 1 THz (Conference Presentation)	10.1117/12.2554985
+604482	THz analog to digital converter using single sided spoof surface plasmon polariton waveguide	10.1109/nano.2016.7751513
+604567	Terahertz Spoof Surface Plasmon Polaritons and Devices	10.1109/apcap56600.2022.10069785
+604653	Design of coplanar terahertz spoof surface plasmonic waveguide and its application in low pass filter	10.1109/imarc45935.2019.9118626
+605091	Spoof Surface Plasmon Polariton Based Ultra-Wideband Filters in Terahertz Region: A Finite Element Method Study	10.1109/ictp60248.2023.10490973
+605212	Investigation of the loss performance of the spoof surface plasmon polariton waveguides at 1 THz band	10.1117/12.2622091
+605333	Spoof Surface Plasmon based Planar Terahertz Dielectric Sensor	10.23919/ursiap-rasc.2019.8738128
+605415	SSPP Line Splitter Based Planar THz Sensor for Subsurface Defect Detection	10.1109/mapcon65020.2025.11426313
+605763	Optimization of the metal-dielectric metasurface unit cell for sensitivity enhancement in determination of IgG concentra
+612165	Terahertz CMOS High Sensitivity Sensor based on Hybridized Spoof Surface Plasmons Resonator	10.20944/preprints202412.0640.v1

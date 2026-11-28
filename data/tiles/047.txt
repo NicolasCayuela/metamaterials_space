@@ -1,0 +1,505 @@
+848	Generative Model for the Inverse Design of Metasurfaces	10.1021/acs.nanolett.8b03171
+1051	Deep-Learning-Enabled On-Demand Design of Chiral Metamaterials.	10.1021/acsnano.8b03569
+1464	Physics-informed neural networks for inverse problems in nano-optics and metamaterials.	10.1364/oe.384875
+1539	A Generative Model for Inverse Design of Metamaterials	10.1021/acs.nanolett.8b03171
+1916	A programmable diffractive deep neural network based on a digital-coding metasurface array	10.1038/s41928-022-00719-9
+3251	Global optimization of dielectric metasurfaces using a physics-driven neural network	10.1021/acs.nanolett.9b01857
+3391	Free-Form Diffractive Metagrating Design Based on Generative Adversarial Networks	10.1021/acsnano.9b02371
+4305	Making an Invisibility Cloak: Real World Adversarial Attacks on Object Detectors	10.1007/978-3-030-58548-8_1
+4578	Deep learning for accelerated all-dielectric metasurface design.	10.1364/oe.27.027523
+5977	Data-driven metasurface discovery	10.1021/acsnano.9b02371
+8370	Machine-learning-assisted metasurface design for high-efficiency thermal emitter optimization	10.1063/1.5134792
+8504	Deep learning approach based on dimensionality reduction for designing electromagnetic nanostructures	10.1038/s41524-020-0276-y
+10128	Artificial Intelligence in Meta-optics	10.1021/acs.chemrev.2c00012
+10768	Scientific machine learning benchmarks	10.1038/s42254-022-00441-7
+13259	Deep Physical Informed Neural Networks for Metamaterial Design	10.1109/access.2019.2963375
+14408	MaxwellNet: Physics-driven deep neural network training based on Maxwell’s equations	10.1063/5.0071616
+14417	Intelligent metaphotonics empowered by machine learning	10.29026/oea.2022.210147
+15452	Machine learning-assisted global optimization of photonic devices	10.1515/nanoph-2020-0376
+15670	Neural network based design of metagratings	10.1063/1.5033327
+17645	Migrating Knowledge between Physical Scenarios Based on Artificial Neural Networks	10.1021/acsphotonics.8b01526
+18081	Efficient spectrum prediction and inverse design for plasmonic waveguide systems based on artificial neural networks	10.1364/prj.7.000368
+21155	Migrating Knowledge between Physical Scenarios based on Artificial Neural Networks	10.1021/acsphotonics.8b01526
+21277	Inverse Design of Materials by Machine Learning	10.3390/ma15051811
+21499	Dynamic recognition and mirage using neuro-metamaterials	10.1038/s41467-022-30377-6
+23393	Knowledge Discovery in Nanophotonics Using Geometric Deep Learning	10.1002/aisy.201900132
+23398	Multichannel meta-imagers for accelerating machine vision	10.1038/s41565-023-01557-2
+25296	Smart inverse design of graphene-based photonic metamaterials by an adaptive artificial neural network.	10.1039/c9nr01315f
+25389	Robust Freeform Metasurface Design Based on Progressively Growing Generative Networks	10.1021/acsphotonics.0c00539
+26093	Deep Convolutional Mixture Density Network for Inverse Design of Layered Photonic Structures	10.1021/acsphotonics.0c00630
+26517	Equivariant Contrastive Learning
+28593	Multiplexed supercell metasurface design and optimization with tandem residual networks	10.1515/nanoph-2020-0549
+30465	Dataless training of generative models for the inverse design of metasurfaces
+31851	Deep-Learning Empowered Customized Chiral Metasurface for Calibration-Free Biosensing	10.1002/adma.202411490
+32368	A Hybrid Strategy for the Discovery and Design of Photonic Structures	10.1109/jetcas.2020.2970080
+34678	Global Inverse Design across Multiple Photonic Structure Classes Using Generative Deep Learning	10.1002/adom.202100548
+35404	Inverse design of metasurface optical filters using deep neural network with high degrees of freedom	10.1002/inf2.12116
+40943	Inverse design of plasmonic metasurfaces by convolutional neural network.	10.1364/ol.387404
+41121	On-demand design of spectrally sensitive multiband absorbers using an artificial neural network	10.1364/prj.415789
+41199	Liquid RF MEMS Wideband Reflective and Absorptive Switches	10.1109/tmtt.2007.910011
+41304	Predicting Scattering From Complex Nano-Structures via Deep Learning	10.1109/access.2020.3012132
+43146	Automated multi-layer optical design via deep reinforcement learning	10.1088/2632-2153/abc327
+44175	Neuromorphic metasurface	10.1364/prj.8.000046
+45864	Physics-Based Approach for a Neural Networks Enabled Design of All-Dielectric Metasurfaces	10.1021/acsphotonics.0c00663
+46775	OptoGPT: A Foundation Model for Inverse Design in Optical Multilayer Thin Film Structures	10.48550/arxiv.2304.10294
+47151	Neural-Network-Enabled Design of a Chiral Plasmonic Nanodimer for Target-Specific Chirality Sensing	10.1021/acsnano.2c08867
+48507	Benchmarking deep inverse models over time, and the neural-adjoint method	10.48550/arxiv.2009.12919
+48554	Multitask deep-learning-based design of chiral plasmonic metamaterials	10.1364/prj.388253
+48760	Deep neural network enabled active metasurface embedded design	10.1515/nanoph-2022-0152
+49602	A deep learning approach to the forward prediction and inverse design of plasmonic metasurface structural color	10.1063/5.0055733
+49883	Curriculum learning for ab initio deep learned refractive optics	10.1038/s41467-024-50835-7
+55350	General Inverse Design of Layered Thin-Film Materials with Convolutional Neural Networks	10.1021/acsphotonics.1c01498
+59352	Learning the Physics of All-Dielectric Metamaterials with Deep Lorentz Neural Networks	10.1002/adom.202200097
+62589	Establishing exhaustive metasurface robustness against fabrication uncertainties through deep learning	10.1515/nanoph-2021-0428
+63723	Exploiting deep learning network in optical chirality tuning and manipulation of diffractive chiral metamaterials	10.1515/nanoph-2020-0194
+64213	Structural Optimization of a One-Dimensional Freeform Metagrating Deflector via Deep Reinforcement Learning	10.1021/acsphotonics.1c00839.s001
+67467	A mixture-density-based tandem optimization network for on-demand inverse design of thin-film high reflectors	10.1515/nanoph-2021-0392
+71520	Neural Operator-Based Surrogate Solver for Free-Form Electromagnetic Inverse Design	10.1021/acsphotonics.3c00156
+73015	A unique physics-inspired deep-learning-based platform introducing a generalized tool for rapid optical-response predict	10.1039/d2nr03644d
+79178	A cyclical deep learning based framework for simultaneous inverse and forward design of nanophotonic metasurfaces	10.1038/s41598-020-76400-y
+79197	Deep Learning Enabled Strategies for Modeling of Complex Aperiodic Plasmonic Metasurfaces of Arbitrary Size	10.1021/acsphotonics.1c01556
+80834	Maximized Frequency Doubling through the Inverse Design of Nonlinear Metamaterials.	10.1021/acsnano.1c09298
+80902	DeepAdjoint: An All-in-One Photonic Inverse Design Framework Integrating Data-Driven Machine Learning with Optimization 	10.1021/acsphotonics.2c00968
+82982	Physics-Informed Machine Learning for Inverse Design of Optical Metamaterials	10.1002/adpr.202300158
+85541	Deep Learning for the Modeling and Inverse Design of Radiative Heat Transfer	10.1103/physrevapplied.16.064006
+87015	Deep learning for the design of 3D chiral plasmonic metasurfaces	10.1364/ome.449152
+87582	What Helps Where - And Why? Semantic Relatedness for Knowledge Transfer	10.1109/cvpr.2010.5540121
+88978	Equivalent-circuit-intervened deep learning metasurface	10.1016/j.matdes.2022.110725
+91789	Deep Learning Design for Multiwavelength Infrared Image Sensors Based on Dielectric Freeform Metasurface	10.1002/adom.202302200
+97700	Graph Neural Networks for Metasurface Modeling	10.1021/acsphotonics.2c01019
+99868	How to See Hidden Patterns in Metamaterials with Interpretable Machine Learning	10.1016/j.eml.2022.101895
+100567	Artificial Neural Network-Based Prediction of the Optical Properties of Spherical Core-Shell Plasmonic Metastructures	10.3390/nano11030633
+101805	Instantaneous Property Prediction and Inverse Design of Plasmonic Nanostructures Using Machine Learning: Current Applica	10.3390/nano12040633
+103390	Machine learning and evolutionary algorithm studies of graphene metamaterials for optimized plasmon-induced transparency	10.1364/oe.389231
+103922	WaveY-Net: physics-augmented deep-learning for high-speed electromagnetic simulation and optimization	10.1117/12.2612418
+105710	Deep-learning-enabled inverse engineering of multi-wavelength invisibility-to-superscattering switching with phase-chang	10.1364/oe.422119
+106689	Optical circular dichroism engineering in chiral metamaterials utilizing a deep learning network.	10.1364/ol.386980
+106866	Deep neural networks for the prediction of the optical properties and the free-form inverse design of metamaterials	10.1103/physrevb.106.085408
+107503	Surrogate- and invariance-boosted contrastive learning for data-scarce applications in science	10.1038/s41467-022-31915-y
+107893	Dual-band optical collimator based on deep-learning designed, fabrication-friendly metasurfaces	10.1515/nanoph-2023-0329
+107907	Metasurface Enabled Multi-Target and Multi-Wavelength Diffraction Neural Networks	10.1002/lpor.202401178
+108901	Adjoint method in machine learning: A pathway to efficient inverse design of photonic devices	10.1016/j.matdes.2024.112737
+115459	Optical multilayer thin film structure inverse design: From optimization to deep learning	10.1016/j.isci.2025.112222
+115661	All-optical diffractive neural networked terahertz hologram.	10.1364/ol.394046
+115741	Broadband achromatic metalens design based on deep neural networks.	10.1364/ol.427221
+116700	Matrix Diffractive Deep Neural Networks Merging Polarization into Meta-Devices (Laser Photonics Rev. 18(2)/2024)	10.1002/lpor.202470013
+119495	Design of optical meta-structures with applications to beam engineering using deep learning	10.1038/s41598-020-76225-9
+122120	Physics-Informed Neural Networks With Embedded Analytical Models: Inverse Design of Multilayer Dielectric-Loaded Rectang	10.1109/tmtt.2023.3343028
+122819	On the Use of Neural Networks for Full Waveform Inversion	10.1016/j.cma.2023.116278
+123458	Machine Learning for Engineering Meta-Atoms with Tailored Multipolar Resonances	10.1002/lpor.202300855
+124199	A multi-agentic framework for real-time, autonomous freeform metasurface design	10.1126/sciadv.adx8006
+126681	Exploiting graph neural networks to perform finite-difference time-domain based optical simulations	10.1063/5.0139004
+127620	Vector vortex beams sorting of 120 modes in visible spectrum	10.1515/nanoph-2023-0482
+128919	Inverse design of ultra-narrowband selective thermal emitters designed by artificial neural networks	10.1364/ome.430306
+129344	Inverse design of generic metasurfaces for multifunctional wavefront shaping based on deep neural networks	10.1016/j.optlastec.2022.109038
+131283	Inverse design with flexible design targets via deep learning: Tailoring of electric and magnetic multipole scattering f	10.1016/j.photonics.2022.101066
+133160	Real-Time On-Demand Design of Circuit-Analog Plasmonic Stack Metamaterials by Divide-and-Conquer Deep Learning	10.1002/lpor.202100738
+133937	Long short-term memory neural network for directly inverse design of nanofin metasurface.	10.1364/ol.458453
+135365	Electromagnetic Architectures: Structures, Properties, Functions and Their Intrinsic Relationships in Subwavelength Opti	10.1002/adpr.202100023
+139535	Harnessing the Missing Spectral Correlation for Metasurface Inverse Design	10.1002/advs.202308807
+139852	Artificial neural network discovery of a switchable metasurface reflector.	10.1364/oe.400360
+140012	Efficient Gradient-Based Metasurface Optimization toward the Limits of Wavelength-Polarization Multiplexing.	10.1021/acs.nanolett.5c01292
+142744	Inverse Design of Plasmonic Nanohole Arrays by Combing Spectra and Structural Color in Deep Learning	10.1002/aisy.202300121
+144391	Solving partial differential equations with waveguide-based metatronic networks	10.1117/1.apn.3.5.056007
+145769	A Novel Modeling Approach for All-Dielectric Metasurfaces Using Deep Neural Networks
+145990	Nanophotonic device design based on large language models: multilayer and metasurface examples	10.1515/nanoph-2024-0674
+148203	A Deep-Learning Enabled Discrete Dielectric Lens Antenna for Terahertz Reconfigurable Holographic Imaging	10.1109/lawp.2022.3149861
+151874	Wide-angle deep ultraviolet antireflective multilayers via discrete-to-continuous optimization	10.1515/nanoph-2023-0102
+151930	Data-driven design of thin-film optical systems using deep active learning.	10.1364/oe.459295
+152465	Inverse design of metalenses with polarization and chromatic dispersion modulation via transfer learning.	10.1364/ol.540475
+152526	Physics-informed deep learning for 3D modeling of light diffraction from optical metasurfaces.	10.1364/oe.544116
+155480	Deep-learning-enabled inverse engineering of multi-wavelength invisibility-to-superscattering switching with phase-chang	10.1364/oe.422119
+155502	Normalizing Flows for Efficient Inverse Design of Thermophotovoltaic Emitters	10.1021/acsphotonics.2c01803
+156909	Auxiliary physics-informed neural networks for forward, inverse, and coupled radiative transfer problems	10.1063/5.0167155
+158614	Machine learning assisted plasmonic metascreen for enhanced broadband absorption in ultra-thin silicon films	10.1038/s41377-024-01723-8
+159213	Synergy between AI and Optical Metasurfaces: A Critical Overview of Recent Advances	10.3390/photonics11050442
+161096	Nested deep transfer learning for modeling of multilayer thin films	10.1117/1.ap.6.5.056006
+162601	Physics-driven tandem inverse design neural network for efficient optimization of UV-Vis meta-devices	10.1016/j.apsadv.2023.100503
+164036	Optimization of metamaterials and metamaterial-microcavity based on deep neural networks	10.1039/d2na00592a
+166330	Deep learning to accelerate Maxwell’s equations for inverse design of dielectric metasurfaces	10.1364/cleo_at.2021.jth3a.104
+166359	Deep learning for circular dichroism of nanohole arrays	10.1088/1367-2630/ac71be
+166469	Adjoint method-based Fourier neural operator surrogate solver for wavefront shaping in tunable metasurfaces	10.1016/j.isci.2024.111545
+166544	Revolutionary Integration of Artificial Intelligence with Meta-Optics-Focus on Metalenses for Imaging	10.3390/technologies12090143
+166568	High-Efficiency Transmissive Tunable Metasurfaces for Binary Cascaded Diffractive Layers	10.1109/tap.2024.3385112
+172129	Artificial neural networks used to retrieve effective properties of metamaterials.	10.1364/oe.427778
+173854	Region-specified inverse design of absorption and scattering in nanoparticles by using machine learning	10.1088/2515-7647/acc7e5
+174543	Deep Learning for design of 3D ChiralPlasmonic Metasurfaces	10.1364/ome.449152
+174661	A learning based approach for designing extended unit cell metagratings	10.1515/nanoph-2021-0540
+176833	Applications of Deep Learning in Electromagnetics: Teaching Maxwell's equations to machines	10.1049/sbew563e
+183534	Time-Effective Simulation Methodology for Broadband Achromatic Metalens Using Deep Neural Networks	10.3390/nano11081966
+184108	Ultrawideband Schiffman Phase Shifter Designed With Deep Neural Networks	10.1109/tmtt.2022.3189655
+185452	Predictive modeling of MXene-based solar absorbers using a deep neural network	10.1364/josab.550317
+189662	Three-focal-spot terahertz diffractive optical element-iterative design and neural network approach.	10.1364/oe.418059
+189881	An Agentic Framework for Autonomous Metamaterial Modeling and Inverse Design	10.48550/arxiv.2506.06935
+189928	Flexible design of chiroptical response of planar chiral metamaterials using deep learning.	10.1364/oe.510656
+193229	Neural networks enabled forward and inverse design of reconfigurable metasurfaces.	10.1364/oe.430704
+194968	Inverse design of coupled subwavelength dielectric resonators with targeted eigenfrequency and Q factor utilizing deep l	10.1364/ol.463040
+195717	Dynamic multifunctional metasurfaces: an inverse design deep learning approach	10.1364/prj.505991
+197809	Inverse design of core-shell particles with discrete material classes using neural networks	10.1038/s41598-022-21802-3
+197854	Physics-informed learning in artificial electromagnetic materials	10.1063/5.0232675
+200546	Design by neural network of concentric multilayered cylindrical metamaterials	10.35848/1882-0786/ab7cf1
+201033	Performance Analysis of an Optimization Algorithm for Metamaterial Design on the Integrated High-Performance Computing a
+202480	Sample-efficient deep learning for accelerating photonic inverse design	10.1364/osac.420977
+203174	Integrating deep convolutional surrogate solvers and particle swarm optimization for efficient inverse design of plasmon	10.1515/nanoph-2024-0195
+203261	Inverse design of photonic surfaces via multi fidelity ensemble framework and femtosecond laser processing	10.1038/s41524-025-01518-4
+204019	Physics-Informed Deep Operator Network for 3-D Time-Domain Electromagnetic Modeling	10.1109/tmtt.2024.3521389
+212182	A deep learning approach to the measurement of long-lived memory kernels from generalized Langevin dynamics.	10.1063/5.0149764
+214173	Inverse Design of Distributed Bragg Reflectors Using Deep Learning	10.3390/app12104877
+214545	Machine learning enabled rational design for dynamic thermal emitters with phase change materials	10.1016/j.isci.2023.106857
+215634	Prediction of metasurface spectral response based on a deep neural network.	10.1364/ol.468277
+215807	Deep-learning based design and modeling for chiro-optical dielectric metasurfaces	10.1117/12.2685855
+216411	Metagrating-based acoustic wavelength division multiplexing enabled by deterministic and probabilistic deep learning mod	10.1103/physrevresearch.4.033165
+217771	Inverse design paradigm for fast and accurate prediction of a functional metasurface via deep convolutional neural netwo	10.1364/ome.470819
+217958	Multi-receptive-field physics-informed neural network for complex electromagnetic media	10.1364/ome.533643
+218686	MaxwellNet: Physics-driven deep neural network training based on\n Maxwell's equations	10.48550/arxiv.2107.06164
+219612	Miniaturized, Wide Stopband Filter Based on Shielded Capacitively Loaded SIW Resonators	10.23919/cje.2023.00.057
+221281	End-to-end differentiability and tensor processing unit computing to accelerate materials’ inverse design	10.1038/s41524-023-01080-x
+223664	Neural Network-Based Design of Two-Focal-Spot Terahertz Diffractive Optical Elements	10.1109/tthz.2023.3344020
+224235	Chiral Metasurface Multifocal Lens in the Terahertz Band Based on Deep Learning	10.3390/mi14101925
+224268	Developing Neural Networks for Inverse Design of Chiral Metamaterials	10.1002/lpor.202500051
+227026	Algorithm-Driven Paradigms for Freeform Optical Engineering	10.1021/acsphotonics.2c00612
+227174	A Machine Learning-Based Approach to Model Highly-Thermally Robust Metasurface Absorber	10.1109/cleo-pr62338.2022.10431909
+228496	Bidirectional cascaded deep neural networks with a pretrained autoencoder for dielectric metasurfaces	10.1364/prj.428425
+228783	Dynamic Multifunctional Metasurfaces: Inverse Design Deep Learning Approach	10.1364/prj.505991
+231867	Achieving efficient inverse design of low-dimensional heterostructures based on a vigorous scalable multi-task learning 	10.1364/oe.426968
+232382	Inverse design of plasmonic nanoantenna using generative adversarial network	10.1088/1361-6528/acddee
+237895	Modified variational autoencoder for inversely predicting plasmonic nanofeatures for generating structural color	10.1038/s41598-023-30069-1
+238971	Rapid Inverse Design of High Degree of Freedom Meta-Atoms Based on the Image-Parameter Diffusion Model	10.1109/jlt.2024.3391924
+239340	Multiscale Physics-Informed Neural Networks for the Inverse Design of Hyperuniform Optical Materials	10.1002/adom.202403304
+241793	Deep Learning based Sequence Modeling for Optical response retrieval of photonic nanostructures	10.1109/ibcast51254.2021.9393225
+241800	Neural-network based approach to optimize THz computer generated holograms	10.4302/plp.v13i4.1124
+243399	Design of All-Dielectric Metasurface-Based Subtractive Color Filter by Artificial Neural Network	10.3390/ma15197008
+243454	Inverse design paradigm for fast and accurateprediction of functional metasurface via DeepConvolutional Neural Networks	10.1364/ome.470819
+243524	Chiral Metasurface for Near-Field Imaging and Far-Field Holography Based on Deep Learning	10.3390/mi14040789
+243681	Deep learning aids simultaneous structure-material design discovery: a case study on designing phase change material met	10.1117/1.jnp.17.036006
+243807	Inverse Design of Diffractive Metasurfaces Using Diffusion Models	10.48550/arxiv.2506.21748
+251732	Inverse design of microwave waveguide devices based on deep physics-informed neural networks	10.7498/aps.72.20230031
+254805	Physics-Guided Hierarchical Neural Networks for Maxwell’s Equations in Plasmonic Metamaterials	10.1021/acsphotonics.5c00552
+255778	Reliable, efficient, and scalable photonic inverse design empowered by physics-inspired deep learning	10.1515/nanoph-2024-0504
+258966	Freeform surface topology prediction for prescribed illumination via semi-supervised learning.	10.1364/oe.510808
+259561	Multi-Solution Inverse Design in Photonics using Generative Modelling	10.1364/josab.502923
+260527	Deep learning assisted design of high reflectivity metamirrors.	10.1364/oe.446442
+260638	Intelligent design of the chiral metasurfaces for flexible targets: combining a deep neural network with a policy proxim	10.1364/oe.471629
+260641	Structure-embedding network for predicting the transmission spectrum of a multilayer deep etched grating.	10.1364/ol.476383
+260909	Chat to chip: large language model based design of arbitrarily shaped metasurfaces	10.1515/nanoph-2025-0343
+261008	Multiplexed metasurfaces for diffractive optics via a phase correlation method.	10.1364/ol.553470
+261019	Freeform metasurface design with a conditional generative adversarial network	10.1007/s00339-024-07694-2
+261062	MetasurfaceViT: A generic AI model for metasurface inverse design
+265377	A deep learning-driven forward and inverse cooperative network for circular dichroism in chiral metasurfaces	10.1039/d4tc05140h
+273667	Prediction of optical properties of uniaxial hyperbolic nanospheres via artificial neural network	10.1088/1402-4896/ad7fa2
+274163	A machine learning strategy for modeling and optimal design of near-field radiative heat transfer	10.1063/5.0103363
+275163	Data-driven investigation of thickness variations in multilayer thin film coatings	10.1088/2515-7647/ad8614
+279247	Meent: Differentiable Electromagnetic Simulator for Machine Learning	10.48550/arxiv.2406.12904
+279439	Photonic-structure optimization using highly data-efficient deep learning: Application to nanofin and annular-groove pha	10.1103/physreva.109.013514
+280530	Generating high performance, topologically-complex metasurfaces with neural networks	10.23919/cleo.2019.8749273
+280569	Deep learning approach for inverse design of metasurfaces with a wider shape gamut.	10.1364/ol.458746
+280812	An Overview of Deep Learning Techniques for Inverse Design of Metasurface	10.1109/nemo56117.2023.10202522
+281080	Exploring the limits of metasurface polarization multiplexing capability based on deep learning.	10.1364/oe.490002
+281154	Probabilistic inverse design of metasurfaces using mixture density neural networks	10.1088/2515-7647/ad9b82
+281510	Deep learning-enabled gradient-based optimization of near-field enhancement in nano-plasmonic structures	10.1063/5.0252572
+282164	Deep Interactive Video Inpainting: An Invisibility Cloak for Harry Potter	10.1145/3474085.3475262
+284862	Total transmission from deep learning designs	10.1016/j.jnlest.2021.100146
+290091	Reducing Complexity and data-set-Size Through Physics Inspired Tandem Neural Network	10.1109/iscas46773.2023.10181524
+291628	Electromagnetically large cylinders with duality symmetry by hybrid neural networks	10.1016/j.optlastec.2023.109935
+292416	Neural Networks for Generating Better Local Optima in Topology Optimization	10.48550/arxiv.2407.17957
+295313	Transfer Learning Enhanced Full Waveform Inversion*	10.1109/aim46323.2023.10196158
+296293	Fixed-attention mechanism for deep-learning-assisted design of high-degree-of-freedom 3D metamaterials.	10.1364/oe.557837
+296461	Generative Adversarial Networks to Design Metamaterials Based Nano-Photonics Devices	10.1109/aisp61711.2024.10870742
+296538	Design of metamaterials using neural networks	10.1117/12.2538870
+297622	Towards a Quantum Field Theory for Optical Artificial Intelligence	10.33166/aetic.2019.03.001
+298946	Deep-learning-based polarization-dependent switching metasurface in dual-band for optical communication	10.1515/nanoph-2025-0370
+301333	Global Inverse Design across Multiple Photonic Structure Classes Using Generative Deep Learning (Advanced Optical Materi	10.1002/adom.202170079
+301408	Neural network aided diffractive metagratings for efficient beam splitting at terahertz frequencies	10.1088/1361-6463/ac472a
+302731	Inverse Design of Reflectionless Thin-Film Multilayers with Optical Absorption Utilizing Tandem Neural Network	10.3390/photonics11100964
+302909	Meta-photonics: A bridge between physical association and digital models in photonics	10.1063/5.0203698
+303134	Deep learning-driven spectral exploration for metal-insulator-metal plasmonic metasurfaces.	10.1364/oe.565179
+303642	TMMax: High-performance modeling of multilayer thin-film structures using transfer matrix method with JAX	10.21105/joss.09088
+305189	Multimodality Image Segmentation Embedded with Metasurface Encoder	10.1002/andp.202400017
+305307	On-demand Quick Metasurface Design with Neighborhood Attention Transformer
+305346	Polarization Multiplexing Bifunctional Metalens Designed by Deep Neural Networks	10.1002/apxr.202200105
+305348	Deep-Learning-Enabled Inverse Design of Large-Scale Metasurfaces With Full-Wave Accuracy	10.1002/lpor.202503115
+305394	An Enhanced Diffractive Neural Network for Metasurface Holograms With High Resolution, Low Noise, and Uniform Intensity	10.1109/tap.2024.3460179
+305399	Learning incoherent light emission steering from metasurfaces using generative models	10.1109/wacv56688.2023.00376
+305549	Quantum Annealing for Electromagnetic Engineers-Part II: Examples of electromagnetic problems solved by quantum annealin	10.1109/map.2025.3530408
+305625	Review of Generative Models for the Inverse Design of Nanophotonic Metasurfaces	10.5757/asct.2023.32.6.141
+305681	Synergizing deep learning and phase change materials for four-state broadband multifunctional metasurfaces in the visibl	10.1016/j.optlastec.2024.111730
+310533	Machine-learning-assisted topology optimization for highly efficient thermal emitter design	10.1364/cleo_qels.2019.fth3c.2
+312906	Solving Inverse Problems with Deep Learning	10.23919/aces66556.2025.11052472
+312941	Physics-agnostic inverse design using transfer matrices	10.1063/5.0179457
+313425	A novel guided deep learning algorithm to design low-cost SPP films	10.48550/arxiv.1912.03452
+318774	Machine Accelerated Nano-Targeted Inhomogeneous Structures	10.1109/rapid.2019.8864295
+319073	Multitask Learning Deep Neural Networks Enable Embedded Design of Active Metamaterials.	10.1021/acsami.4c01730
+320315	Design of chiral plasmonic metamaterials based on interpretable deep learning	10.1088/1361-6463/ad0567
+320458	Informed Deep Learning in Metamaterials	10.23919/aces57841.2023.10114734
+322156	Analog dual classifier via a time-modulated neuromorphic metasurface	10.1103/s22f-n7w8
+324284	Automated Optical Multi-layer Design via Deep Reinforcement Learning
+327863	TorchGDM: A GPU-accelerated Python toolkit for multi-scale electromagnetic scattering with automatic differentiation	10.21468/scipostphyscodeb.60
+329255	Metasurface Smart Glass for Object Recognition	10.1364/cleo_qels.2022.fm2h.6
+329264	Machine-Iearning-Assisted Topology Optimization for Highly Efficient Thermal Emitter Design	10.23919/cleo.2019.8749547
+329636	Metasurface design optimization via D-Wave based sampling	10.1364/cleo_qels.2021.fth2m.2
+329866	Intelligent Multi-channel Meta-imagers for Accelerating Machine Vision	10.48550/arxiv.2306.07365
+329906	MCP-enabled LLM for meta-optics inverse design: leveraging differentiable solver without LLM expertise	10.1515/nanoph-2025-0507
+330423	Self-driving lab discovers principles for steering spontaneous emission beyond conventional Fourier optics	10.1038/s41467-025-66916-0
+330444	Automatic inverse design of second-order differential metasurfaces based on reinforcement learning	10.1016/j.engappai.2025.110812
+330699	High-capacity directional information processor using all-optical multilayered neural networks	10.1126/sciadv.adu0904
+330799	Active learning for efficient nanophotonics inverse design in large and diverse design spaces.	10.1364/oe.559669
+335425	General Inverse Design of Thin-Film Metamaterials With Convolutional Neural Networks	10.48550/arxiv.2104.01952
+336950	Machine Learning at the (Nano)materials-biology Interface	10.1039/9781839160233-00206
+338716	Circular polarization multiplexing holography based on dielectric metasurface	10.5768/jao202445.0302002
+347013	Bayesian optimization of neural networks for the inverse design of all-dielectric metasurfaces	10.1117/12.2567754
+347505	Analysis and design of transition radiation in layered uniaxial crystals using Tandem neural networks	10.1364/josab.481956
+350113	Deep Learning-Assisted Design of Bilayer Nanowire Gratings for High-Performance MWIR Polarizers	10.1002/admt.202302176
+350616	A General Framework for Knowledge Integration in Machine Learning for Electromagnetic Scattering Using Quasinormal Modes	10.1002/lpor.202502769
+356965	Neural Optimizer for Inverse Design of Complex-Modulated Hologram Implemented by Plasmonic Metasurfaces	10.1002/adpr.202200085
+357997	Prediction of toroidal dipole resonance in dielectric metasurface by deep learning	10.1063/5.0252353
+358043	Bidirectional Adversarial Autoencoders for the design of Plasmonic Metasurfaces	10.48550/arxiv.2405.04056
+359167	Advancing photonic design with topological latent diffusion generative model	10.1364/fio.2024.jw5a.58
+359303	Enhancing inverse design of nanophotonic devices through generative deep learning, Bayesian latent optimization, and tra	10.1117/12.3001999
+359564	Thermal emission modulation of fabrication-friendly, free-form metasurfaces via explainable deep-learning Bayesian optim	10.1063/5.0250273
+359731	AI-Driven Optimization of Multilayer Thin-Film Structures for Advanced Optical Applications	10.1109/access.2025.3591001
+362053	Physics Compliance as a Metric for Neural Network Uncertainty	10.1109/ssci51031.2022.10022196
+362341	Advances in Deep Learning-Driven Metasurface Design and Application in Holographic Imaging	10.3390/photonics12100947
+362653	Deep Learning-Assisted Design for High-Q-Value Dielectric Metasurface Structures	10.3390/ma18071554
+362754	Inverse design of polarization-insensitive all-dielectric BIC metasurface with dual Fano-resonances by deep learning	10.1016/j.optcom.2025.131964
+363183	Deep learning-assisted inverse design of metasurfaces for active color image tuning.	10.1039/d4nr02378a
+363191	Neural Network-Assisted End-to-End Design for Dispersive Full-Parameter Control of Meta-Optics
+363212	PISC-Net: A Comprehensive Neural Network Framework for Predicting Metasurface Infrared Emission Spectra.	10.1021/acsami.4c05709
+363539	Deep learning-enabled inverse design of polarization-selective structural color based on coding metasurface	10.1088/1674-1056/adb94a
+363736	Physics-data-driven intelligent optimization for large-scale meta-devices
+364437	Neural Invisibility Cloak: Concealing Adversary in Images via Compromised AI-driven Image Signal Processing
+374626	Fano resonances design of metamaterials based on deep learning	10.37188/co.2022-0208
+375768	Machine learning-driven prediction of optical responses and inverse design of annular aperture arrays	10.1063/5.0276411
+376543	A PINN framework for inverse physical design of metal-loaded electromagnetic devices	10.1063/5.0230627
+384521	THz diffractive optics designed with neural networks	10.1109/irmmw-thz50927.2022.9895944
+384830	Diffractive magic cube network with super-high capacity enabled by mechanical reconfiguration	10.1038/s41467-026-68310-w
+386827	Inverse design of lateral hybrid metasurfaces structural colour: an AI approach	10.1039/d4ra04981k
+387802	Map Optical Properties to Subwavelength Structures Directly via a Diffusion Model	10.48550/arxiv.2404.05959
+387913	Intelligent on-demand inverse design of high-degree-of-freedom meta-atoms: multi-constraint-latent diffusion model and c	10.1364/oe.557592
+388158	Elucidating the Physics of Nanophotonic Structures Through Explainable Machine Learning Algorithms	10.1364/fio.2020.fm2a.2
+388777	Multi-objective Optimization Design of Bidirectional Metamaterial Absorber based on Hybrid Semi-Supervised Learning and 	10.1364/ome.573375
+390803	Second harmonic generation enhanced with inversely designed plasmonics for nonlinear metamaterials	10.1117/12.2607644
+390825	Photonic upconversion maximization for nonlinear meta-material enabled by deep learning	10.1117/12.2651695
+390973	Inverse Design of Dual-Layer Chiral Metasurfaces Through Tandem Deep Learning Network	10.1109/lawp.2025.3582540
+391204	GiBS: Generative Input-side Basis-driven Structures
+400756	Generative Adversarial Network for Data Augmentation in Photonic-based Microwave Frequency Measurement	10.1109/mwp54208.2022.9997615
+401027	Sample-efficient dataset generation for Deep-Learning based inverse design of photonic nanostructures	10.1109/cleo/europe-eqec52157.2021.9542078
+402318	Neural Operators for Solving PDEs and Inverse Design	10.1145/3569052.3578911
+403465	AutoTandemML: Active Learning Enhanced Tandem Neural Networks for Inverse Design Problems	10.48550/arxiv.2502.15643
+403484	Latent space-based modeling for spectral prediction in generative photonics design.	10.1364/ol.558056
+404051	Advancing Machine Learning Optimization of Chiral Photonic Metasurface: Comparative Study of Neural Network and Genetic 	10.1002/apxr.202500223
+404789	MxDiffusion: A Physics-Aware Maxwell’s Law-Guided Diffusion Model Strategy for Inverse Photonic Metasurface Design	10.1021/acs.nanolett.6c00943
+405043	Inverse design epsilon-near-zero-based broadband nonreciprocal thermal emitter using hybrid deep learning framework	10.1063/5.0323320
+405155	Efficient Inverse Design of Plasmonic Patch Nanoantennas using Deep Learning
+405494	Cost-Efficient Deep Learning Method for Mass Inverse Design of Photonic Devices	10.1109/sbfotoniopc62248.2024.10813471
+405519	Integrating CBAM-CNN architectures with K-means clustering algorithms for high-efficiency and accurate metasurface optic	10.1364/ao.570063
+406353	Data-Efficient Electromagnetic Surrogate Solver Through Dissipative Relaxation Transfer Learning
+409314	Inverse Design of Free-Form Metasurfaces with Deep Neural Networks	10.1364/cleo_qels.2022.fm5h.7
+410004	Efficient Design of 3D Chiral Plasmonic Metasurfaces Assisted by Intelligent Algorithms	10.1109/piers53385.2021.9695023
+410123	Ultra-Fast Optimization of Aperiodic Metasurface Superpixels Using Conditional Physics-Augmented Deep Learning	10.1364/flatoptics.2023.fth1b.3
+410152	Exploring Bound States in the Continuum in Metasurfaces Using Deep Reinforcement Learning	10.1109/pn62551.2024.10621769
+410420	Deep Learning and Evolutionary Optimization Methods for Electromagnetic Devices	10.1109/emts57498.2023.10925327
+410453	Efficient design of structural parameters and materials of plasmonic fano-resonant metasurfaces by a tandem neural netwo	10.1117/12.2644518
+410516	Physics-informed latent diffusion model for high-efficiency metasurface optimization	10.1117/12.3065521
+411116	Inverse design of bright, dielectric metasurfaces color filters based on back-propagation and multi-valued artificial ne	10.1117/12.3016617
+411399	Physics-inspired autoencoder for inverse design of achromatic polarization-multiplexed varifocal metalenses	10.1088/1402-4896/ae116e
+411786	Physics-Constrained Neural Network for Metasurface Optical Response Prediction
+411870	PTLOR-Net: Physical Transfer Learning Based Optical Response Prediction Network of Metasurfaces	10.1021/acsphotonics.5c00104
+411965	A Self-Evolving Agentic Framework for Metasurface Inverse Design
+411971	Beyond application-specific design: a generalized deep learning framework for optical property prediction in TiO2/GaN na	10.1039/d5na00550g
+412315	Ultra-fast metalens optimization using conditional physics-augmented deep learning surrogate solvers	10.1117/12.3005029
+412828	Deep learning-driven inverse design of all-dielectric silicon metasurfaces with targeted spectral response	10.1063/5.0288038
+412849	Physics-informed Neural Operators for Predicting 3D Electromagnetic Fields Transformed by Metasurfaces
+414273	Physics-informed neural network for predicting electric field distributions and permittivities of circular split-ring re	10.1117/12.2609446
+414621	Artificial intelligence supported material design for tailored image transformations	10.1117/12.2557939
+422808	A deep neural network for generalized prediction of the near fields and far fields of arbitrary 3D nanostructures	10.1117/12.2568624
+426651	A neural operator-based surrogate solver for free-form electromagnetic inverse design	10.48550/arxiv.2302.01934
+428399	Deep-learning empowered unique and rapid optimization of meta-absorbers for solar thermophotovoltaics	10.1364/ome.519077
+431727	Gradient-based optimization of core-shell particles with discrete materials for directional scattering	10.1117/12.3099094
+432074	Deep learning enabled strategies for modelling of complex aperiodic plasmonic metasurfaces of arbitrary size	10.48550/arxiv.2110.02109
+432215	Deep Learning for Metasurfaces and Metasurfaces for Deep Learning	10.1002/9781119853923.ch10
+432301	Beyond application-specific design: a generalized deep learning framework for optical property prediction in TiO 2 /GaN 	10.1039/d5na00550g
+432530	Ultrabroadband and band-selective thermal meta-emitters by machine learning	10.1038/s41586-025-09102-y
+433095	Metasurface information processor based on 4D bionic hardware and software for ultralow energy consumption computing	10.26434/chemrxiv.10001688/v1
+434537	Inverse design of waveguide grating mode converters using artificial neural networks	10.1088/2040-8986/adaf3c
+435651	Building Multi-functional Meta-optic Systems through Deep Learning	10.1364/cleo_qels.2021.ftu4h.3
+436702	Deep Learning for Engineering Optical Scattering from Plasmonic Nanostructures	10.1364/flatoptics.2021.jw2d.4
+440897	Solving Maxwell's equations with Non-Trainable Graph Neural Network Message Passing	10.48550/arxiv.2405.00814
+446468	High-Speed Multiwavelength Adjoint Optimization with Surrogate Solver	10.1109/cleo-pr60912.2024.10676462
+447667	Generation of Orthogonal THz Pulses for Wireless Communications Based on Diffractive Autoencoder Neural Networks	10.1109/tmlcn.2025.3630589
+447810	Impact of data variety on physics-informed neural network lens design	10.1117/12.2661856
+448441	Machine Learning for Mie-Tronics
+449481	Physics-Guided Hierarchical Neural Networks for Maxwell's Equations in Metamaterials	10.1364/cleo_fs.2024.fw4q.2
+449880	Inverse Design of Metamaterials and Photonic Crystals Using Machine Learning	10.1109/metamaterials62190.2024.10703328
+450017	Generative Inverse Design of Metamaterials Enhanced by Physics-Informed Neural Network	10.1109/metamaterials65622.2025.11174196
+450332	Interfacing photonics with artificial intelligence: a new design strategy for photonic metamaterials based on deep learn	10.1117/12.2594169
+452903	AI-based optical materials discovery	10.1117/12.3017154
+452942	Deep Learning the Future of Metamaterials	10.1117/12.3016504
+453356	Deep learning enabled moiré chiral metasurfaces.	10.1364/oe.564818
+453389	Blaschke Product Neural Networks (BPNN): A Physics-Infused Neural Network for Phase Retrieval of Meromorphic Functions
+454741	Accelerating the Design of Photonic Metamaterials by Artificial Intelligence	10.1109/rapid49481.2020.9195680
+455002	Deep learning and inverse design of artificial electromagnetic materials	10.1117/12.2593081
+455155	Inverse design of optical metamaterials using generative neural networks	10.1117/12.3094444
+455664	Deep Learning and Natural Language Processing for Accelerated Inverse Design of Optical Metamaterials	10.2172/2382699
+455792	Photon density of states engineering with generative inverse design for scalable 3D photonic metamaterials
+455838	Decoding multimodal spectra of chiral plasmonic nanoantennas using deep learning	10.1117/1.jnp.19.036011
+455914	Solving Numerical Green’s Function of 3-D Randomly Distributed Dielectric Targets Using Kolmogorov-Arnold Networks	10.1109/tap.2025.3621535
+457403	Metamaterial design with physics informed neural networks	10.1117/12.2661089
+457849	Specific wavelength peak emulation with amorphous metastructures.	10.1364/ol.527384
+457959	Adaptive multi-spectral mimicking with 2D-material nanoresonator networks	10.1088/2040-8986/ad4722
+458535	Model Agnostic Data Enhancement Algorithm in 2D Chiral Metamaterials: From Prediction to Inverse Design	10.1109/piers62282.2024.10618683
+459522	Synergy between photonic metamaterials and AI	10.1038/s43588-024-00675-8
+460056	Optimization and Deep Learning Techniques for Nanophotonic Inverse-Design	10.1109/metamaterials54993.2022.9920895
+460445	Near-Field Microwave Holographic Imaging Using a Metamaterial-Based Diffraction Neural Network With Angular Spectrum-Ass	10.1002/mop.70313
+460835	Physics-Informed Uncertainty Enables Reliable AI-driven Design	10.48550/arxiv.2601.18638
+463361	Inverse design and optimization of graphene metamaterial for multi-peak plasmon induced transparency based on machine le
+463504	AI-Powered Adaptive Metamaterials for Reconfigurable Optoelectronics	10.52088/ijesty.v5i2.1491
+463506	Optimization of broadband metamaterial absorber using twin delayed deep deterministic policy gradient reinforcement lear	10.1038/s41598-026-41716-8
+464913	Deep Learning Enabled Inverse Design of Interlayer-Coupled Chiral Metamaterials	10.1109/csrswtc60855.2023.10427280
+465067	Metasurfaces, Metadevices, and Metasystems: Hierarchical Photonics via Machine Learning	10.1109/ipc47351.2020.9252384
+467595	Informed Deep Learning for Electromagnetic Scattering Using Quasinormal Modes	10.1109/metamaterials65622.2025.11174147
+468032	Invariant multiscale neural networks for data-scarce scientific applications	10.48550/arxiv.2406.08318
+468652	Deep learning based inverse design of nonreciprocal multilayer photonic structures	10.1088/2040-8986/ae709e
+468734	A3SA: Advanced Data Augmentation via Adjoint Sensitivity Analysis
+471028	Artificial Intelligence-Driven Metasurfaces Spanning Multidimensional Light Field Control and Free Space Computing	10.3390/mi17060667
+489059	A deep convolutional mixture density network for the inverse design of layered photonic structures	10.1117/12.2568021
+493322	Opening the black box for data efficiency and inverse design in photonics	10.1117/12.2592805
+493711	Accelerated design of arbitrary meta-optics using a computational graph.
+493985	Machine Learning Assisted Photonics: From Metasurface Design and Materials to Quantum Photonics	10.52843/meta-mat.rv39gg
+494646	Conditional Machine Learning-Based Inverse Design Across Multiple Classes of Nanophotonic Structures	10.1364/cleo_qels.2021.aw3e.6
+497386	An overview of deep-learning models for metasurface design and optimization	10.1117/12.2686202
+497983	Photonic Structures Optimization Using Highly Data-Efficient Deep Learning: Application To Nanofin And Annular Groove Ph	10.48550/arxiv.2309.01995
+499061	A physics-driven neural network framework for end-to-end inverse design of metasurface-based holograms	10.1109/irmmw-thz57677.2023.10299251
+499587	Predicting the extinction peak wavelength of SERS-active dimer based on deep learning	10.1063/5.0150471
+501360	Terahertz Metasurfaces For Mathematic Operation	10.1109/irmmw-thz60956.2024.10697685
+502384	Conditional Diffusion Model for One-Shot Metasurface Design in Scalable Ion-Trap Quantum Computing	10.1051/epjconf/202533505002
+502387	Multiscale simulation frameworks for light-matter interaction in AI-designed materials	10.1117/12.3094172
+502609	Inverse design of photonic surfaces on Inconel via multi-fidelity machine learning ensemble framework and high throughpu	10.48550/arxiv.2406.01471
+503012	Spontaneous Wrinkle Collapse in Anisotropic Condensed Matter Predicted by Deep Learning.	10.1002/smll.202510844
+503676	Meta-Training of Diffractive Meta-Neural Networks for Super-Resolution Direction of Arrival Estimation	10.1002/lpor.202502608
+503680	AIML-Based Accounting of Physical Constraints: Transformer Optimization for Biomedical PhC Systems	10.1109/rcsm67767.2025.11507684
+504930	High Data-Rate Sub-THz Coherent Near-Field Wireless Links Enabled by Spline-profile Bessel Launchers	10.46620/ursiatrasc24/jyvg7392
+505363	Implicit Adaptive Moment Estimation Method for On-Chip Metasurface Design and Optimization	10.1109/lpt.2024.3447027
+505653	Diffractive optical neural network for dual-wavelength vectorial vortex beams de-/multiplexing.	10.1364/ol.564618
+505803	Enhanced spectrum prediction using deep learning models with multi-frequency supplementary inputs	10.1063/5.0203931
+506431	Attention-Enhanced Surrogate Modeling for Robust and Interpretable Multilayer Photonic Film Design	10.1109/icsp69961.2026.11540978
+506491	Inverse Design of Optical Multilayer Thin Films using Robust Masked Diffusion Models
+506535	Meta-GPT: Decoding the Metasurface Genome with Generative Artificial Intelligence	10.48550/arxiv.2512.12888
+507102	Artificial intelligence-generated photonics: mapping optical properties to subwavelength structures directly via a diffu	10.37188/lam.2026.037
+507322	Chapter VIІ. Accelerating scientific hypothesis testing through multi-model ai reasoning: case studies in optics	10.33407/lib.naes.id/748238
+508098	Time-Domain MaxwellNet: Predict Dynamic Electromagnetic Fields for Structures With Variable Materials and Geometries Und	10.1109/tap.2025.3624255
+508469	Hybrid Neural Network Model Based on CNN+Transformer for Predicting the Spectral Properties of Multilayer Structures	10.26565/2304-6201-2025-68-01
+509363	Inverse Design of Multilayer thin film Using Surrogate Modeling and Multi-Objective Optimization	10.1364/fio.2025.jd1a.60
+509376	Physics-Conditioned Diffusion Model for the Inverse-Design of High-Efficiency Thermophotovoltaic Metasurface	10.1364/cleo_at.2025.jps200_72
+509678	Deep Learning Optimization of Plasmonic Tetramer Metasurfaces for Dual-BIC Resonance	10.23919/aces-china66523.2025.11333164
+509773	Towards Large-Scale AI-driven Inverse Design in Metaphotonics: Experimental Generation of Million-Scale Datasets	10.1109/cleo/europe-eqec65582.2025.11110693
+510158	Machine-learning assisted surrogate annealing for photonic device inverse design	10.1117/12.3065659
+510426	Reinforcement Learning-Based Inverse Design of Multilayer Particles	10.3390/computation14040091
+510749	Diffusion-Based Electromagnetic Inverse Design of Scattering Structured Media	10.48550/arxiv.2511.05357
+510988	Physics-Informed Neural Cellular Automata for Efficient Electromagnetic Wave Simulation	10.1109/aespc67542.2025.11326814
+511344	Ultrahigh-Q chiral resonances empowered by multi-head attention deep learning
+511493	MOCLIP: A Foundation Model for Large-Scale Nanophotonic Inverse Design	10.48550/arxiv.2511.18980
+511566	Codebase release 0.56 for TorchGDM	10.21468/scipostphyscodeb.60-r0.56
+511606	Reinforcement Learning-Optimized Freeform Metasurface for Light Output Enhancement of Scintillators	10.1109/tns.2025.3619065
+512124	Unified, Verifiable Neural Simulators for Electromagnetic Wave Inverse Problems	10.48550/arxiv.2404.00545
+512143	Inverse design and spectral reconstruction of computational multispectral metasurfaces using deep learning and genetic a	10.1364/oe.576847
+512370	Adaptive continuous-discrete variables optimization for active learning with extremely sparse data in optical material d	10.1088/2632-2153/adf68d
+512617	On-demand customization of visible-infrared compatible anti-counterfeiting materials empowered by deep learning	10.1088/1742-6596/3243/1/012018
+512652	Inverse design of cloaking for cylinder with arbitrary cross section based on physics-informed neural networks	10.1117/12.3074800
+512716	A NEAT Approach to Evolving Neural-Network-based Optimization of Chiral Photonic Metasurfaces: Application of a Neuro-Ev
+512724	Meta-training of diffractive meta-neural networks for super-resolution direction of arrival estimation	10.48550/arxiv.2509.05926
+512761	Data-driven intelligent design and optimization of chiral meta-devices	10.1117/12.3022048
+514284	Inverse Design of Photonic Metasurfaces through Physics-informed Deep Learning using a Rigorous Point-dipole Scattering 	10.1364/fio.2025.fm3c.7
+519093	High-Freedom Inverse Design with Deep Neural Network for Metasurface Filter in the Visible
+519682	MxDiffusion: A Physics-Aware Maxwells Law-Guided Diffusion Model Strategy for Inverse Photonic Metasurface Design	10.1021/acs.nanolett.6c00943.s001
+521060	A Design Framework for Metasurface Optics-based Convolutional Neural Networks: Supplemental Document
+521135	Supplementary Information: Learning incoherent light emission steering from metasurfaces using generative models 1. Expe
+521194	Deep Neural Networks for the Topological Optimization of Metasurfaces	10.1364/noma.2022.nom3c.4
+521318	Predicting Long - and Variable-Distance Coupling Effects in Metasurface Optics	10.1109/ipc48725.2021.9593086
+521672	Accelerating Electromagnetic Inverse-Design using Deep Learning	10.23919/eucap53622.2022.9769171
+522064	Deep Learning for Nanoscale Arbitrary Meta-element Robustness	10.1109/ieeeconf35879.2020.9329496
+522103	Global topology optimization neural networks for metasurface design (Conference Presentation)	10.1117/12.2551469
+522413	A route to experimental artificial intelligence metasurfaces: from components to integrated systems	10.1117/12.2620305
+522767	Discovering metasurface robustness through deep learning	10.1117/12.2593465
+523069	Meta-Optics: Multifunctionality and Neural Computing	10.1364/ls.2023.lth1f.1
+523238	Autonomous Machine-Learning Framework for Interpretable Scientific Discovery in Ultrafast Nanophotonics	10.1364/cleo_si.2025.ss150_8
+523383	Diffraction efficiency prediction in 2-D metasurface using artificial neural network	10.1049/icp.2023.3180
+523694	Observing sequential aspects of metasurface with deep neural networks	10.1117/12.2676322
+523758	Structural colors designed by deep learning	10.1117/12.2671706
+524539	Forward performance prediction for all-dielectric metasurface sensors via deep learning.	10.1364/oe.566457
+525198	AI Assisted Next Gen Outdoor Optical Networks: Camera Sensing for Monitoring and User Localization
+525230	Deep learning-assisted design for metasurfaces with purified single resonant peak	10.1117/12.3006742
+525669	Single-layer metasurface-enabled multi-distance diffractive neural network for image classification and encryption	10.1016/j.optcom.2026.133282
+525808	Deep Learning-Based Metasurface Design Platform with Self-Data Generation	10.1109/cleo-pr60912.2024.10676933
+525895	Neural Level Set Representation for High-Q Nonlocal Metasurface Design	10.1364/flatoptics.2025.fth1a.3
+526029	Inverse Design of Chiral Metasurfaces Based on Collaborative Optimization of Neural Networks and Differential Evolution	10.7498/aps.75.20260375
+526731	Microwave Polarization Angle Detector Based on Diffraction Neural Network	10.1109/icmmt61774.2024.10671685
+527242	Highly Efficient Forward and Inverse Design of Metasurface-Based Colors Using LSTM Networks	10.1109/eict68394.2025.11355519
+527475	Inverse design of polarization-independent structural color based on a coding metasurface via a bidirectional artificial	10.1364/josab.530686
+527615	High Circular Dichroism Response Predicted by Deep-Learning in Chiral Metasurfaces	10.1364/ao.596450
+527619	Automated and high speed freeform metasurface design using an agentic large language model framework	10.1117/12.3043991
+527653	CNN-Transformer Hybrid Network for Efficient Performance Prediction of Metasurfaces	10.1155/mmce/5531494
+527678	Neural network driven optimization of targeted metasurface colors (Conference Presentation)	10.1117/12.3030111
+527753	A Hybrid Neural-Evolutionary Design Framework of All-Dielectric Magnetic-Toroidal Fano Metasurfaces	10.1109/lpt.2026.3666808
+527782	Generative-model inverse design of plasmonic chiral metasurfaces	10.1117/12.3099853
+527885	Physics-Informed PointNets for Modeling Electromagnetic Scattering from All-Dielectric Metasurfaces with Inclined Nanopi
+527962	Metasurface inverse design via latent space optimization	10.1117/12.3099014
+528081	Forward prediction and inverse design of metasurface via deep neural network integrating multi-task deep learning with g	10.1016/j.rio.2026.100988
+528139	Optimizing the design of birefringent metasurfaces with deep learning neural networks	10.1117/12.3000591
+528245	Inverse Design of Metasurfaces Using Reinforcement Learning Combined with Physics-Informed Neural Networks	10.23919/piers-fall62445.2025.11394399
+528320	MetaDiT: Enabling Fine-grained Constraints in High-degree-of Freedom Metasurface Design	10.1609/aaai.v40i1.37025
+528523	Hybrid Quantum-Classical Inverse Design of Metasurfaces for Tailored High Q-factor Response	10.1007/s00339-026-09503-4
+528634	Deep learning model for dynamic color design of all-dielectric metasurfaces.	10.1364/ao.509939
+528746	Next-Generation Multi-layer Metasurface Design: Hybrid Deep Learning Models for Beyond-RGB Reconfigurable Structural Col
+528865	Forward prediction and inverse design of exceptional topological phase in dynamic metasurfaces based on Kolmogorov-Arnol	10.1088/1361-6463/ae4360
+528874	A reconfigurable metasurface enabled by ferroelectric superdomain for AI-driven shape completion	10.1364/oe.589098
+528914	Target-depth sensing with metasurface-encoder integrated optoelectronic neural network
+529083	Generative-AI-assisted knowledge-based augmented exploration in nanophotonics	10.1080/27660400.2025.2596940
+529159	Deep Learning-Empowered Inverse Design of Metasurfaces for Tailored Superchiral Fields and Enhanced Chiral Sensing	10.2738/engtm.2026.0008
+529187	Spectral prediction of all dielectric nanopore metasurface based on DBO-DNN model	10.1088/1402-4896/ad79a6
+529235	Inverse Design of Metasurfaces Using Physics-Informed Diffusion Models with Spectral Constraints	10.71465/fapm546
+529379	Multi-Objective design of interlocking metasurfaces using conditional diffusion models	10.1016/j.engappai.2025.113691
+529448	3D aperture-engineered diffractive neural networks for super-resolution electromagnetic wave computing
+529481	Inverse Design using Physics-Informed Quantum GANs for Tailored Absorption in Dielectric Metasurfaces
+529507	Enhanced bidirectional neural network for tailoring high-Q Fano resonances in a Y-shaped metasurface array	10.1088/1361-6463/ae611f
+529559	High-performance Chiral Metasurface Sensors Optimized by a Target-driven Active Learning Framework	10.1016/j.rineng.2026.110173
+530377	SegMet: Inverse Full LH-Surface Design Using Classification-Based Segmentation Algorithm	10.1364/cleo_at.2025.jps100_40
+530389	AI-Based Inverse Design of Diffractive Metasurfaces Using Diffusion Models	10.1109/ipc65510.2025.11282143
+530646	Reconfigurable Terahertz Holography Generated by Diffractive Neural Networks	10.1109/nemo62710.2025.11215521
+530772	AI for accelerated simulations of plasmonic nanostructures	10.1117/12.3094143
+530982	Inverse design method of extended depth of focal metalens based on lightweight network	10.1109/imws-amp66175.2025.11136801
+531136	Bayesian Design of Metasurface Routers for CMOS Image Sensors via MetaRGBX-Net	10.1109/led.2025.3584027
+531412	Inverse design of hole-type trimer metasurface based on RP-CNN-DBN	10.1088/1402-4896/ade6ac
+531834	Data efficient meta-atom BSDF via hybrid neural and physical representation	10.1117/12.3067746
+531883	Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal	10.48550/arxiv.2511.17353
+536310	Invisibility Cloak: Hiding Anomalies in Videos via Adversarial Machine Learning Attacks	10.1109/wacvw65960.2025.00041
+536339	Invisibility Cloak: Personalized Smartwatch-Guided Camera Obfuscation	10.1145/3746059.3747601
+537045	Metagrating Design based on Reinforcement Learning	10.1364/cleo_fs.2023.fw4c.1
+538122	Deep reinforcement learning enables freeform structure optimization of 1D metagrating deflector	10.1117/12.2631138
+562657	Exploiting machine learning to design nanophotonic scatterers	10.1117/12.3017367
+564838	Inverse Engineering of Absorption and Scattering in Nanoparticles: A Machine Learning Approach	10.1109/ipc57732.2023.10360618
+565892	TPP Riboswitch Design Using Secondary-Structure-Informed Geometric GNN	10.1109/cibcb66090.2025.11177100
+566115	Neural Adjoint Method for Meta-optics: Accelerating Volumetric Inverse Design via Fourier Neural Operators
+566162	High-accuracy forward prediction and inverse design of deep learning assisted reflecting color filter	10.1364/josab.598881
+566251	A 2-D Physics-Informed Neural Network-Based Inverse-Design Method of Antenna Superstrate for Radiation and Scattering Pr	10.1109/tap.2026.3656730
+566259	Efficient Inverse Design of Long-Wave Infrared Metalenses: Frequency-Domain Physics-Model-Informed Neural Networks	10.1364/oe.584085
+566322	Physics-Informed Neural Networks for Solving Maxwell’s Equations in Electromagnetic Wave Propagation	10.21070/acopen.10.2025.12939
+570807	Active Learning-Driven Framework for Efficient Inverse Design in Large Nanophotonic Design Spaces	10.36227/techrxiv.174076840.03503519/v1
+572835	Inversely designed free-form plasmonics with machine learning	10.1117/12.3106034
+573264	On-demand design of spectrally selective multi-band absorbers using deep learning	10.1117/12.2582953
+573413	Meta-atom design enabled by the synergy of machine learning and Mie-resonance theory	10.1117/12.2679549
+573435	Stacked neural networks for predicting scattering spectra of core-(multi)shell particles	10.1109/cleo/europe-eqec52157.2021.9542637
+573662	Design of multifunctional color routers with Kerker switching using generative adversarial networks	10.48550/arxiv.2309.04104
+574400	Deep Learning for the Prediction of Multi poles	10.1109/pn52152.2021.9597995
+588525	Deep learning methodolody for designing large scale matelenses in reflection
+591949	Tunable Plasmonic Absorption in Metal-Dielectric Multilayers via FDTD Simulations and an Explainable Machine Learning Ap	10.48550/arxiv.2508.04014
+604695	Inverse design of waveguide grating mode converters using artificial neural networks	10.1088/2040-8986/adaf3c
+609488	Deep Learning-Driven Design of Plasmonic Optical Coloring Filters	10.1109/niles63360.2024.10753255
+610670	Reinforcement Learning for Multi-Well SAGD Optimization: A Policy Gradient Approach	10.2118/213104-ms
+611667	Terahertz beam manipulation through control of multiple degrees of freedom in diffractive neural networks	10.1117/12.3069142
+611739	The best of both worlds: fast and accurate prediction of meta-optics with physics-guided machine learning	10.1117/12.3027630
+612234	Privacy-Aware Meta-Optics for Person Detection	10.1021/acsphotonics.5c02358
+612438	Multi-mode vector vortex beams generation enabled by a rotatable D2NN.	10.1364/oe.581951
+612667	Terahertz all-optical analog differential operator based on diffractive neural networks	10.1186/s43074-025-00211-5
+612870	Low-Loss Wax-Imprinted Diffractive Neural Network for Orbital Angular Momentum Terahertz Holography	10.23919/inc-usnc-ursi61303.2024.10632433
+612904	Wide-Gamut Structural Color Filters: Machine-Learning-Assisted Optimization	10.1007/s11468-026-03359-3
+614583	Solitonic Construction of Artificial Neural Networks from Nonlinear Field Theory

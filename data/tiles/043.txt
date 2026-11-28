@@ -1,0 +1,597 @@
+7332	Photonics-based broadband radar for high-resolution and real-time inverse synthetic aperture imaging.	10.1364/oe.25.016274
+12893	Demonstration of a microwave photonic synthetic aperture radar based on photonic-assisted signal generation and stretch 	10.1364/oe.25.014334
+15470	Photonics-based real-time ultra-high-range-resolution radar with broadband signal generation and processing	10.1038/s41598-017-14306-y
+16315	Toward a New Generation of Radar Systems Based on Microwave Photonic Technologies	10.1109/jlt.2019.2894224
+17576	Photonics for Radars Operating on Multiple Coherent Bands	10.1109/jlt.2015.2482390
+18701	Ka-band microwave photonic ultra-wideband imaging radar for capturing quantitative target information	10.1364/oe.26.020708
+22832	Photonics-based MIMO radar with high-resolution and fast detection capability	10.1364/oe.26.017529
+25024	Multi-Band Software-Defined Coherent Radar Based on a Single Photonic Transceiver	10.1109/tmtt.2014.2386877
+25351	All-optical central-frequency-programmable and bandwidth-tailorable radar	10.1038/srep19786
+28127	Microwave Photonic Array Radars	10.1109/jmw.2020.3034583
+28979	High-resolution W-band ISAR imaging system utilizing a logic-operation-based photonic digital-to-analog converter.	10.1364/oe.26.001978
+34037	Chip-Based Microwave-Photonic Radar for High-Resolution Imaging	10.1002/lpor.201900239
+36584	Photonics-based radar with balanced I/Q de-chirping for interference-suppressed high-resolution detection and imaging	10.1364/prj.7.000265
+40872	Photonics-based integrated communication and radar system	10.1109/mwp.2019.8892218
+45024	Integrated lithium niobate photonic millimetre-wave radar	10.1038/s41566-024-01608-7
+50723	Radar-Centric Photonic Terahertz Integrated Sensing and Communication System Based on LFM-PSK Waveform	10.1109/tmtt.2023.3267546
+50888	Full-Aperture Processing of Airborne Microwave Photonic SAR Raw Data	10.1109/tgrs.2023.3323947
+51951	Integration of Rotation Estimation and High-Order Compensation for Ultrahigh-Resolution Microwave Photonic ISAR Imagery	10.1109/tgrs.2020.2994337
+52341	In-band Full-duplex Wireless Systems Handbook
+53127	Microwave Photonic Imaging Radar With a Sub-Centimeter-Level Resolution	10.1109/jlt.2020.3000488
+54337	Photonic Millimeter-Wave Joint Radar Communication System Using Spectrum-Spreading Phase-Coding	10.1109/tmtt.2021.3138069
+55845	Direction-of-arrival estimation of broadband microwave signals in phased-array antennas using photonic techniques	10.1109/jlt.2006.875945
+57852	Training large-scale optoelectronic neural networks with dual-neuron optical-artificial learning	10.1038/s41467-023-42984-y
+58190	Simultaneous Radar Detection and Frequency Measurement by Broadband Microwave Photonic Processing	10.1109/jlt.2020.2965113
+58205	On-chip photonic diffractive optical neural network based on a spatial domain electromagnetic propagation model.	10.1364/oe.435183
+61123	Millimeter-wave joint radar and communication system based on photonic frequency-multiplying constant envelope LFM-OFDM.	10.1364/oe.461508
+63006	Photonics-based wideband distributed coherent aperture radar system	10.1364/oe.26.033783
+65644	High-resolution phased array radar imaging by photonics-based broadband digital beamforming.	10.1364/oe.27.013194
+69084	Novel RF-source-free reconfigurable microwave photonic radar.	10.1364/oe.386285
+70927	Coherent detection-based photonic radar for autonomous vehicles under diverse weather conditions	10.1371/journal.pone.0259438
+74469	Joint communication and radar sensing functions system based on photonics at the W-band.	10.1364/oe.449153
+74811	Microwave Photonic MIMO Radar for High-Resolution Imaging	10.1109/jlt.2021.3070591
+76935	Microwave Photonics Empowered Integrated Sensing and Communication for 6G	10.1109/tmtt.2025.3532810
+76937	Nonparametric Full-Aperture Autofocus Imaging for Microwave Photonic SAR	10.1109/tgrs.2024.3411392
+79007	A Photonics-Assisted Multi-Band MIMO Radar Network for the Port of the Future	10.1109/jstqe.2021.3092880
+80870	Photonic-Based W-Band Integrated Sensing and Communication System With Flexible Time- Frequency Division Multiplexed Wav	10.1109/jlt.2024.3354070
+81072	In-Field Experiments of the First Photonics-Based Software-Defined Coherent Radar	10.1109/jlt.2014.2322904
+81261	11-GHz-Bandwidth Photonic Radar using MHz Electronics	10.1002/lpor.202100549
+81268	Very High Resolution Synthetic Aperture Radar Systems and Imaging: A Review	10.1109/jstars.2024.3374429
+83612	Photonic Radar for 3D Imaging: From Millimeter to Terahertz Waves	10.1109/jstqe.2023.3298933
+84280	Demonstration of ultra-high-resolution photonics-based Ka-band inverse synthetic aperture radar imaging	10.1364/ofc.2018.th3g.5
+86118	Photonic-Enabled RF Canceller for Wideband In-Band Full-Duplex Wireless Systems	10.1109/tmtt.2019.2896564
+88671	Photonics-based real-time and high-resolution ISAR imaging of non-cooperative target	10.3788/col201715.112801
+88770	Ultra-Wideband Frequency Modulated Continuous Wave Photonic Radar System for Three-Dimensional Terahertz Synthetic Apert	10.1109/jlt.2022.3193397
+88816	Spectral-Efficient Frequency-Division Photonic Millimeter-Wave Integrated Sensing and Communication System Using Improve	10.1109/jlt.2023.3265799
+91408	Reconfigurable multi-band microwave photonic radar transmitter with a wide operating frequency range.	10.1364/oe.27.034519
+91470	Centralized Fiber-Distributed Data Communication and Sensing Convergence System Based on Microwave Photonics	10.1109/jlt.2019.2935903
+91547	A Processing Framework for Airborne Microwave Photonic SAR With Resolution Up To 0.03 m: Motion Estimation and Compensat	10.1109/tgrs.2022.3229302
+97568	Extreme Ultra-Wideband Optoelectronic Frequency-Modulated Continuous-Wave Terahertz Radar	10.1002/lpor.202300396
+100091	Dual-use system combining simultaneous active radar & communication, based on a single photonics-assisted transceiver	10.1109/irs.2016.7497379
+100581	Multi-Functional Microwave Photonic Radar System for Simultaneous Distance and Velocity Measurement and High-Resolution 	10.1109/jlt.2021.3101312
+100648	Field Experiment of Photonic Radar for Low-RCS Target Detection and High-Resolution Image Acquisition	10.1109/access.2021.3075388
+103551	Towards High-Resolution Imaging With Photonics-Based Time Division Multiplexing MIMO Radar	10.1109/jstqe.2022.3146862
+103953	Microwave photonic radar system with ultra-flexible frequency-domain tunability.	10.1364/oe.423952
+104019	Microwave Photonic SAR High-Precision Imaging Based on Optimal Subaperture Division	10.1109/tgrs.2022.3192583
+107555	Demonstration of photonics-based flexible integration of sensing and communication with adaptive waveforms for a W-band 	10.1364/oe.472693
+107622	Photonics-Based Integrated Radar Jamming and Secure Communication System at Ka-Band	10.1109/jlt.2024.3362254
+111166	Photonic Deramp Receiver for Dual-Band LFM-CW Radar	10.1109/jlt.2019.2905853
+111314	Photonics-aided integrated sensing and communications in mmW bands based on a DC-offset QPSK-encoded LFMCW.	10.1364/oe.474055
+111321	High-Resolution Microwave Photonic Radar With Sparse Stepped Frequency Chirp Signals	10.1109/tgrs.2022.3208112
+111344	Simulative investigation of FMCW based optical photonic radar and its different configurations	10.1007/s11082-022-03578-y
+115120	Field evaluation of a photonics-based radar system in a maritime environment compared to a reference commercial sensor	10.1049/iet-rsn.2014.0513
+115159	Microwave photonic radar with a fiber-distributed antenna array for three-dimensional imaging.	10.1364/oe.393502
+115271	A Cost-Effective Photonic Radar Under Adverse Weather Conditions for Autonomous Vehicles by Incorporating a Frequency-Mo	10.3389/fphy.2021.747598
+118848	Attributed Scattering Center Extraction Method for Microwave Photonic Signals Using DSM-PMM-Regularized Optimization	10.1109/tgrs.2022.3183855
+119092	High-depth-resolution 3-dimensional radar-imaging system based on a few-cycle W-band photonic millimeter-wave pulse gene	10.1364/oe.21.014109
+119544	Photonic super-resolution millimeter-wave joint radar-communication system using self-coherent detection.	10.1364/ol.472155
+123739	Fully Coherent S- and X-Band Photonics-Aided Radar System Demonstration	10.1109/lmwc.2015.2479842
+124126	Image Defocus in an Airborne UWB VHR Microwave Photonic SAR: Analysis and Compensation	10.1109/tgrs.2021.3108571
+124269	Microwave Photonic Cognitive Radar With a Subcentimeter Resolution	10.1109/tmtt.2024.3381601
+125824	120 GHz radar mixed-signal transceiver
+128241	Microwave-photonics direction finding system for interception of low probability of intercept radio frequency signals	10.1117/1.oe.57.2.024103
+128628	Photonics-Based High-Resolution 3D Inverse Synthetic Aperture Radar Imaging	10.1109/access.2019.2921802
+129002	Photonics-assisted Millimeter-Wave Multiband Integrated Sensing and Communication System Using Coherent Receiving	10.1109/jstqe.2023.3276903
+130260	Analysis of a Coherent Distributed MIMO Photonics-Based Radar Network	10.23919/eurad.2018.8546607
+133689	Coherent dual-band radar system based on a unique antenna and a photonics-based transceiver	10.1049/iet-rsn.2018.5046
+133801	Distributed coherent microwave photonic radar with a high-precision fiber-optic time and frequency network.	10.1364/oe.405465
+133996	An RF-Source-Free Reconfigurable Microwave Photonic Radar With High-Resolution and Fast Detection Capability	10.1109/jlt.2022.3142992
+134097	Dual-Band Coherent Microwave Photonic Radar Using Linear Frequency Modulated Signals With Arbitrary Chirp Rates	10.1109/jstqe.2023.3272108
+134139	A Photonics-Assisted Wideband Radar Jamming Signal Generator With Flexible Tunability and Multidimensional Optimization	10.1109/tmtt.2023.3276201
+138466	A Photonics-Based Coherent Dual-Band Radar for Super-Resolution Range Profile	10.1109/jphot.2019.2929210
+139352	Photonics-based simultaneous distance and velocity measurement of multiple targets utilizing dual-band symmetrical trian	10.1364/oe.390063
+139376	Range detection assessment of photonic radar under adverse weather perceptions	10.1016/j.optcom.2020.125891
+139557	Multi-Channel Photonic THz-ISAC System Based on Integrated LFM-QAM Waveform	10.1109/jlt.2024.3392282
+144999	Microwave photonic video imaging radar with widely tunable bandwidth for monitoring diverse airspace targets	10.1016/j.optcom.2019.06.073
+145023	In-Field Demonstration of a Photonic Coherent MIMO Distributed Radar Network	10.1109/radar.2019.8835849
+145173	Photonics-based 3D radar imaging with CNN-assisted fast and noise-resistant image construction.	10.1364/oe.427889
+145361	Advanced Photonics-Based Radar Signal Generation Technology for Practical Radar Application	10.1109/jlt.2021.3066588
+145413	Photonic THz InISAR for 3D Positioning With High Resolution	10.1109/jlt.2023.3240507
+147354	Enlarged Range and Filter-Tuned Reception in Photonic Time-Stretched Microwave Radar	10.1109/lpt.2018.2828459
+147358	Ultrahigh Range Resolution ISAR Processing by Using KT-TCS Algorithm	10.1109/jsen.2018.2867071
+147401	Photonic-Based Flexible Integrated Sensing and Communication With Multiple Targets Detection Capability for W-Band Fiber	10.1109/tmtt.2024.3355936
+150845	Enhancing autonomous vehicle navigation using SVM-based multi-target detection with photonic radar in complex traffic sc	10.1038/s41598-024-66850-z
+151512	Photonics for Coherent MIMO Radar: an Experimental Multi-Target Surveillance Scenario	10.23919/irs.2019.8768096
+151586	60-GHz photonic millimeter-wave joint radar-communication system	10.1109/icmmt52847.2021.9618314
+151668	Design and Performance Estimation of a Photonic Integrated Beamforming Receiver for Scan-on-Receive Synthetic Aperture R	10.1109/jlt.2021.3119225
+151734	Photonics-assisted joint communication-radar system based on a QPSK-sliced linearly frequency-modulated signal.	10.1364/ao.456287
+151755	Photonics-enabled distributed MIMO radar for high-resolution 3D imaging	10.1364/prj.459762
+151913	Tunable radar compound coherent jamming signal generation based on microwave photonics.	10.1364/ol.500356
+152014	Photonics-Based MIMO Radar With Broadband Digital Coincidence Imaging	10.1109/tmtt.2024.3411120
+157395	Photonics radar based LSS targets’ postures’ m-D and cadence frequency imaging using empirical wavelet transform techniq	10.1080/13682199.2023.2221052
+157444	Millimeterwave Radar Systems for In-Line Thickness Monitoring in Pipe Extrusion Production Lines	10.1109/lsens.2020.2991778
+158089	Photonic-Assisted Leakage Cancellation for Wideband Frequency Modulation Continuous-Wave Radar Transceiver	10.1109/jlt.2019.2954402
+158149	Widely Distributed Photonics-Based Dual-Band MIMO Radar for Harbour Surveillance	10.1109/lpt.2020.3012731
+158245	Microwave Photonic MIMO Radar for Short-Range 3D Imaging	10.1109/access.2020.3000801
+158426	Coherent Dual-Band Radar-Over-Fiber Network With VCSEL-Based Signal Distribution	10.1109/jlt.2020.3011800
+158507	Photonics-Based Radar Jamming Signal Generation and Self-Interference Cancellation	10.1109/jlt.2023.3273573
+158560	Distributed Microwave Photonic MIMO Radar With Accurate Target Position Estimation	10.1109/tmtt.2022.3218287
+158656	Millimeter-wave over fiber integrated sensing and communication system using self-coherent OFDM.	10.1364/oe.513686
+161637	Test systems for automotive radar	10.1109/vetecs.2000.851506
+165206	ISAR imaging of non-cooperative targets via dual band photonics-based radar system	10.1109/irs.2016.7497319
+165701	Simultaneous detection of the distance and direction for a noncooperative target based on the microwave photonic radar.	10.1364/oe.439486
+165713	Field Trial of a Coherent, Widely Distributed, Dual-Band Photonics-Based MIMO Radar With ISAR Imaging Capabilities	10.1109/jlt.2022.3182421
+166046	Modulated-symbol domain matched filtering scheme for photonic-assisted integrated sensing and communication system based	10.1364/ol.518695
+167888	Ultra-high range resolution demonstration of a photonics-based microwave radar using a high-repetition-rate mode-locked 	10.3788/col201816.062801
+168396	Single Channel Microwave Photonics Digital Beamforming Radar Imaging System	10.1109/jlt.2017.2775661
+171575	Compact eternal diffractive neural network chip for extreme environments	10.1038/s44172-024-00211-6
+173337	Photonics-Based Radar for Sub-mm Displacement Sensing	10.1109/jstqe.2016.2635800
+173392	Optical network solution to the synchronization of distributed coherent aperture radar.	10.1364/ol.44.002121
+173435	Chip-based photonic radar for high-resolution imaging
+173706	Photonic Sensor for Multiple Targets Detection under Adverse Weather Conditions in Autonomous Vehicles	10.3390/jsan11040060
+176508	Photonics based microwave dynamic 3D reconstruction of moving targets	10.1364/oe.26.027659
+176741	Integrated photonic RF self-interference cancellation on a silicon platform for full-duplex communication	10.1364/prj.485157
+181348	Coherent MIMO radar network enabled by photonics with unprecedented resolution.	10.1364/ol.391296
+181405	Novel Architecture for a Photonics-Assisted Radar Transceiver Based on a Single Mode-Locking Laser	10.1109/lpt.2011.2120605
+182087	A microwave photonics-based inverse synthetic aperture radar system	10.1364/cleo_at.2017.jw2a.144
+182565	Millimeter-Wave Multiplexed Wideband Wireless Link Using Rectangular-Coordinate Orthogonal Multiplexing (ROM) Antennas	10.1109/jlt.2021.3093445
+182937	Analysis and Compensation for Systematical Errors in Airborne Microwave Photonic SAR Imaging by 2-D Autofocus	10.1109/jstars.2023.3245827
+183109	Space-time domain equalization algorithm based on complex-valued neural network in a long-haul photonic-aided MIMO THz s	10.1364/ol.512416
+191455	Tracking of a naval target with a dual-band photonic-based coherent radar system	10.1109/radar.2016.7485221
+191821	X-Band Photonic-Based Pulsed Radar Architecture with a High Range Resolution	10.3390/app10186558
+192116	Impact of Bandwidth on Range Resolution of Multiple Targets Using Photonic Radar	10.1109/access.2022.3171255
+192156	Towards small target recognition with photonics-based high resolution radar range profiles.	10.1364/oe.439610
+192351	Integrated Photonic RF Self-Interference Cancellation on Silicon Platform for Full-Duplex Communication	10.1364/prj.485157
+192529	Optical Filter-Less Photonic FMCW Radar for Multi-Target Detection	10.1109/lpt.2022.3224219
+192562	Multibeam Beamforming Demonstration of a Hybrid Integrated Photonic Module for a Synthetic Aperture Radar Receiver	10.1109/jlt.2024.3441711
+192579	Demonstration of radar-aided flexible communication in a photonics-based W-band distributed integrated sensing and commu	10.3788/col202422.043901
+192676	Seamlessly merging radar ranging and imaging, wireless communications, and spectrum sensing for 6G empowered by microwav	10.1038/s44172-024-00279-0
+193636	A Novel Reconfigurable Duplexer Supporting FDD, TDD, and FD Operation With Controllable Center Frequency and Enhanced Se	10.1109/tmtt.2023.3322865
+195343	Photonics-Based Dual-Band Radar for Landslides Monitoring in Presence of Multiple Scatterers	10.1109/jlt.2018.2814638
+201199	Field trial of a photonics-based dual-band fully coherent radar system in a maritime scenario	10.1049/iet-rsn.2016.0172
+201222	Microwave Photonic Radar Lost Bandwidth Spectrum Recovery Algorithm Based on Improved TSPN-ADMM-Net	10.1109/tgrs.2023.3286888
+202257	Photonics-based multi-band/multi-mode radar signal generation	10.1007/s11107-019-00859-7
+202340	Photonics-Assisted Broadband Distributed Coherent Aperture Radar for High-Precision Imaging of Dim-Small Targets	10.1109/jphot.2019.2934472
+202607	Photonic ADC-based scheme for joint wireless communication and radar by adopting a broadband OFDM shared signal.	10.1364/ol.473975
+202632	Frequency-domain versus time-domain imaging for photonics-based broadband radar	10.1049/el.2020.2273
+202703	Photonics-Assisted Analog Wideband Self-Interference Cancellation for In-Band Full-Duplex MIMO Systems With Adaptive Dig	10.1109/jlt.2023.3235018
+210007	Phase and amplitude phase restoration in synthetic aperture radar imaging	10.1109/83.136599
+212570	Photonic-assisted high-resolution incoherent back projection synthetic aperture radar imaging	10.1016/j.optcom.2020.125633
+213585	High-resolution and real-time inverse synthetic aperture imaging based on a broadband microwave photonic radar	10.1109/mwp.2017.8168724
+213902	Integrated Wireless Communication and mmW Radar Sensing System for Intelligent Vehicle Driving Enabled by Photonics	10.1109/icocn53177.2021.9563796
+214055	Microwave Photonic Wideband Distributed Coherent Aperture Radar With High Robustness to Time Synchronization Error	10.1109/jlt.2020.3030668
+214190	High Resolution-Based Coherent Photonic Radar Sensor for Multiple Target Detections	10.3390/jsan11030049
+214420	Development of a networked photonic-enabled staring radar testbed for urban surveillance	10.1049/rsn2.12524
+214452	Maritime Field Trial of a Dual-Band Silicon Integrated Photonics-Based Radar	10.1109/jstqe.2022.3176103
+214587	Performance analysis of the coherent FMCW photonic radar system under the influence of solar noise	10.3389/fphy.2023.1215160
+214637	W-Band Photonics-aided ISAC Wireless System Sharing OFDM Signal as Communication and Sensing	10.1364/ofc.2024.tu3k.4
+214823	Wideband Photonic Radar Target Simulator Based on All-Optical IQ Upconverter	10.1109/tmtt.2024.3450891
+214856	Advances in and Applications of Microwave Photonics in Radar Systems: A Review	10.3390/photonics12060529
+214872	Microwave photonics promotes emerging integrated sensing and communication technology	10.1063/5.0225373
+220004	Predistorter based K-band FMCW radar for vehicle speed detection	10.1109/irs.2016.7497326
+226598	Ultra-high resolution microwave photonic radar with post-bandwidth synthesis	10.3788/col202018.072501
+226845	Information Diversity in Coherent MIMO Radars	10.1109/radarconf2147009.2021.9455283
+227178	An Ultrahigh-Resolution Continuous Wave Synthetic Aperture Radar with Photonic-Assisted Signal Generation and Dechirp Pr	10.1109/eurad48048.2021.00015
+227254	Hybrid fiber-THz fronthaul supporting up to 16384-QAM-OFDM with the delta-sigma modulation.	10.1364/ol.466080
+227336	Development of RF-Photonic System for Automatic Targets' Nonlinear Rotational/Flapping/Gliding Signatures Imaging Applic	10.1142/s0218126623501311
+227430	Performance enhancement of photonic radar sensor for detecting multiple targets by incorporating mode division multiplex	10.1007/s11082-022-03812-7
+227559	High-Precision ISAR Imaging for Microwave Photonic Radar: Compensating Spatial-Variant RCM and Component Phase Errors	10.1109/taes.2024.3405930
+227589	Dual-chirp-based photonic THz-ISAC system with adaptive frequency synchronization.	10.1364/ol.530911
+227649	Enhancing Sustainable Transportation with Advancements in Photonic Radar Technology with MIMO and IIR Filtering for Adve	10.3390/su16135426
+227805	High-resolution 3D imaging by microwave photonic time division multiplexing-multiple-input-multiple-output radar with br	10.1049/rsn2.12590
+227846	Fiber-based diffractive deep neural network.	10.1364/ol.570135
+227872	A Photonics-Assisted Radar Jamming System With Nonuniform Interrupted Sampling	10.1109/taes.2025.3540834
+227884	THz Integrated Sensing and Communication With Full-Photonic Direct LFM Reception and De-Chirping for D-Band Fiber-Wirele	10.1109/tmtt.2025.3549729
+227899	Highly efficient photonic radar by incorporating MDM-WDM and machine learning classifiers under adverse weather conditio	10.1371/journal.pone.0300653
+227920	Field Trial of Cluster Target Detection by Broadband Microwave Photonic MIMO Radar	10.1109/jmw.2025.3553507
+227922	High-Resolution Imaging of Maneuvering Targets in Microwave Photonic ISAR With Improved Variable Mode Decomposition Tech	10.1109/trs.2024.3353968
+229319	Dual-band System composed by a Photonics-based Radar and a Focal-Point/Cassegrain Parabolic Antenna	10.1590/2179-10742018v17i41545
+239405	Photonic Systems and Devices for Linear Cell Radar	10.3390/app9030554
+241131	5.6-GHz-Bandwidth Photonic Stepped-Frequency Radar using MHz-Level Frequency-Shifting Modulation	10.1364/cleo_at.2020.af3m.5
+241598	High-resolution Near-field Imaging with a Microwave Photonic Broadband Array Radar	10.1109/mwp54208.2022.9997730
+241640	Modelling of dual-band (S-band and X-band) RF-Photonics radar system in Opti-system environment	10.1109/icaccs54159.2022.9785211
+241683	W-Band Photonic Receiver for Compact Cloud Radars	10.3390/s22030804
+241943	Photonics-Based Broadband Radar With Coherent Receiving for High-Resolution Detection	10.1109/lpt.2023.3275958
+242263	Photonics-assisted integrated sensing and communication with ranging resolution improvement by multiple signal classific	10.1364/oe.525854
+242632	A Mode-Switchable Photonic Radar System for Aerial LSS Targets Detection and Classification	10.1109/taes.2024.3486257
+256391	All Photonic Radar System based on Laser Frequency Sweeping and Leaky-Wave Antennas	10.1109/mwp.2018.8552839
+257360	Data fusion in a fully coherent photonics-aided dual-band radar system	10.1109/eurad.2015.7346283
+257382	Photonics-based dual-band radar demonstration for maritime traffic detection	10.1109/mwp.2015.7356729
+257565	Pandora: Single unit fully coherent S and X band software defined radar	10.1109/irs.2015.7226243
+257630	High-speed photonic device technologies in optical fiber connected millimeter-wave radar system for foreign object debri	10.1109/ursigass.2014.6929492
+258120	Range-speed mapping and target-classification measurements of automotive targets using photonic-radar	10.1007/s11082-020-02557-5
+258450	Photonics Radar Modeling and Simulation in Opti-system Platform for High Resolution Target Detection	10.1109/smartgencon51891.2021.9645780
+258630	MIMO-employed coherent photonic-radar (MIMO-Co-PHRAD) for detection and ranging	10.1007/s11276-021-02605-2
+258712	Photonics-based Multiband Radar Fusion with Millimeter-level Range Resolution	10.1364/ofc.2022.th3g.2
+258898	Highly efficient frequency modulated continuous wave based photonic radar by incorporating electronic equalization schem	10.1007/s11082-023-05104-0
+259085	Processing of Airborne Microwave Photonic SAR Raw Data With Inaccurate RSF	10.1109/jmass.2022.3226183
+259124	Evaluating the effects of material reflectivity and atmospheric attenuation on photonic radar performance in free space 	10.1515/joc-2023-0176
+259607	Multi-Radar Interference Mitigation in Photonics-Based Radar With Sliding Window LSTM Recurrent Neural Network	10.1109/jlt.2024.3402329
+259786	High-Resolution Microwave Photonic Sparse Imaging Radar	10.1109/tmtt.2025.3538545
+259811	Long-Distance 20.1 km THz Wireless Transmission Using CVMSO NN Equalizer by Photonics-Aided Technology	10.1109/tmtt.2025.3566200
+263965	Ultra-high resolution radar imaging based on microwave photonics	10.23919/irs.2018.8448141
+265270	Speed-Direction Sensing under Multiple Vehicles Scenario Using燩hotonic燫adars	10.32604/cmc.2022.031173
+275385	Photonic fractional Fourier transformer for chirp radar with ghost target elimination.	10.1364/ol.399386
+276723	Planar Ultrawideband Antenna with Photonically Controlled Notched Bands	10.1155/2013/924768
+276918	Field trial of the first photonic-based radar for maritime border security and harbor protection	10.1109/irs.2014.6869234
+277146	Wideband direction finding using a photonic robust symmetrical number system technique	10.1117/1.oe.53.11.114109
+277251	Photonics-based millimeter-wave radar system for handheld applications	10.1109/cama.2017.8273443
+277371	3D Radar Localization via Photonic Chirp Leaky-Wave Antenna Beam Scanning	10.1109/mwp.2019.8892214
+277407	A Novel Photonic-Based MIMO Radar Architecture With All Channels Sharing a Single Transceiver	10.1109/access.2019.2953105
+277565	Microwave Photonic Bistatic Radar for Real-Time and High-Resolution Imaging	10.1109/lpt.2020.3026776
+277677	Photonic-Radar Based Multiple-Target Tracking Under Complex Traffic-Environments	10.1109/access.2020.3045055
+278116	Design and Analysis of LFMCW Radar with the Signal based on Microwave Photonic Generation	10.23919/ciss51089.2021.9652226
+278400	Dual-band high range-resolution microwave photonic radar based on coherent fusion processing	10.1109/radar53847.2021.10028431
+278493	Optical Multi-Tap RF Canceller for In-Band Full-Duplex Wireless Communication Systems	10.1109/jphot.2022.3207787
+278706	Microwave Photonic System for Nonuniform Frequency Diverse Array Radar	10.1109/oecc56963.2023.10209882
+278891	Photonics-Based Broadband Single-Input-Multiple- Output-OAM Coincidence Imaging	10.1109/trs.2024.3418461
+279287	A VMD-Assisted Spectral Segmentation Technique for LSS Targets’ Accurate r-D/m-D Imaging Photonic Radar System	10.1109/tim.2024.3436058
+279458	Deep Spectral Sensing and Reconstruction for High-Resolution Imaging of MWP-SAR in Complex Electromagnetic Environments	10.1109/tgrs.2024.3409892
+279584	Photonic-Assisted Distributed MIMO Chaotic Radar Based on Multidimensional Multiplexing	10.1109/tmtt.2024.3478773
+279632	Photonic-Assisted Dot-Shaped Beamforming for Frequency Diverse Array With Nonfixed Frequency Offset	10.1109/tap.2024.3454751
+281771	A 3.4-4.6GHz In-Band Full-Duplex Front-End in CMOS Using a Bi-Directional Frequency Converter	10.1109/rfic49505.2020.9218445
+281894	Combining Polarization-Division Multiplexing and Ferromagnetic Nonreciprocity to Achieve In-Band Ultra-High Isolation fo	10.1016/j.eng.2024.02.007
+285831	A Promising Outlook for Imaging Radar: Imaging Flash Radar Realized Using Photonic Spatial Beam Processing	10.1109/mmm.2018.2801639
+297959	Phase-Coded Passive Jamming Suppression via Squaring Nonlinear Transform and Fractional Fourier Transform	10.1109/taes.2024.3464578
+298180	Photonic-Assisted Frequency Diverse Array	10.1109/tmtt.2024.3383959
+298356	Coherent dual-band 2x4 MIMO radar experiment exploiting photonics	10.23919/ursigass49373.2020.9232155
+298934	High-resolution Detection by Multiband Fusion of Photonics-based Radars	10.1109/piers53385.2021.9695145
+301135	Demonstration of a Microwave Photonic Radar for High-resolution Vehicle SAR/ISAR Imaging	10.1109/mwp.2019.8892002
+301892	A large-range autofocus microwave photonic radar based on adaptive spatial filtering along the range direction	10.1016/j.optcom.2020.126354
+302160	Scalable distributed microwave photonic MIMO radar based on a bidirectional ring network.	10.1364/oe.437658
+302477	Wideband FMCW radar for long-distance target detection based on photonic chirp pulse stitching.	10.1364/ol.537710
+302508	Design and Analysis of ISAR System based on Microwave Photonic Generated Signal and Electronic Receiving Link	10.1109/ciss57580.2022.9971453
+302533	Microwave photonic sparse radar with a high range resolution	10.1117/12.2617696
+302843	Photonic-assisted W-band flexible integrated sensing and communication system for fiber-wireless network based on CE-LFM	10.1364/ol.528335
+302854	Robustness of Photonics-based Coherent Multi-Band MIMO Radar to Fiber-based Signal Distribution	10.23919/eurad58043.2023.10289478
+302858	RF Photonic Inverse Synthetic Aperture Radar Imaging With Motion Compensation	10.1109/jlt.2023.3310504
+302952	Enhancing Detection Performance of Multi-band Photonic Radars Through Band Fusion With Coherent Processing	10.1109/mwp58203.2023.10416566
+303273	An NCS-Based WLS Estimator for Airborne Microwave Photonic SAR Autofocus	10.1109/lgrs.2024.3454489
+303344	Zero-Padding 2D-DFT Scheme for Photonics-Assisted W-Band Fiber-Wireless ISAC System With Orthogonal Time Frequency Space	10.1109/jlt.2025.3602312
+303372	Target Detection in Challenging Environments: Photonic Radar with a Hybrid Multiplexing Scheme for 5G Autonomous Vehicle	10.3390/su16030991
+303461	Photonic-Assisted Joint Radar and Communication System Using Overlapped Spectrum for High-Resolution Ranging and High-Sp	10.1109/tmtt.2025.3556855
+303469	Multiple-In-One Photonic Integrated Transceiver for Multi-Chirp-Rate & Multi-Band ISAR System and Coherent Fusion Proces	10.1109/jlt.2024.3474649
+303702	Multi-Band Radar Based on a Cavity-Less Ultra-Short Optical Pulse Source for Simultaneous Measurement of Distance and Ve	10.1109/jlt.2024.3360149
+308197	An X-band phased array microwave/photonic beamforming network	10.1109/mwsym.1993.276771
+310701	Frequency multiplexing spatial super-resolved sensing for RADAR applications	10.1002/mop.29687
+320791	Photonic integrated sensing and communication system with multi-target detection capability	10.1117/12.2672752
+321075	Broadband array radar based on microwave photonic frequency multiplication and de-chirp receiving ( Invited )	10.3788/irla20211051
+321182	A Photonics-Assisted D-Band ISAC System Based on A Time-Frequency Efficient Waveform	10.1109/acp/ipoc63121.2024.10809716
+321427	Tunable Dual - Band RF Exciter-Receiver Design For Realizing Photonics Radar	10.1109/icscan53069.2021.9526498
+321456	A Photonic Dechirp-on-Receive Pulse Synthetic Aperture Radar Using a Phase Correlated Optical Reference Signal in a DSP-	10.1109/access.2021.3134409
+321458	Optical Beamforming Concepts for Wide-Swath Synthetic Aperture Radar Systems	10.1109/piers59004.2023.10221395
+321569	Design of Wideband FMCW Radar Transceiver System Using Photonic Elements	10.3390/mi14071296
+323137	High-resolution 3-dimensional radar imaging based on a few-cycle W-band photonic millimeter-wave pulse generator	10.1364/ofc.2013.otu2h.5
+323199	A photonic-assisted transceiver with wavelength reuse for distributed UWB radar	10.1109/mwp.2014.6994539
+323550	Photonics in coherent multiband radar systems	10.1109/icocn.2015.7203731
+323570	Photonic-assisted dual band coherent radar system	10.1109/eurad.2014.6991228
+323957	Photonic based marine radar demonstrator	10.1109/radar.2015.7131000
+324016	High precision displacement measurements in presence of multiple scatterers using a photonics-based dual-band radar	10.1049/cp.2017.0413
+324041	Microwave photonic network for active electronically scanned array radar	10.1017/s1759078716000295
+324350	Maintenance of broadband detection in photonic time-stretched coherent radar employing phase diversity.	10.1364/oe.27.032892
+324856	A terahertz photonic imaging radar system based on inverse synthetic aperture technique	10.1364/oecc.2021.m3e.4
+324908	Field Trial of a Coherent Widely Distributed Dual-Band Photonics-Based Radar Network in a Real Maritime Environment	10.1109/mwp53341.2021.9639385
+324931	Microwave-Photonic Radars: Chip-Based Microwave-Photonic Radar for High-Resolution Imaging (Laser Photonics Rev. 14(10)/	10.1002/lpor.202070059
+324964	High-resolution 3D imaging with a photonics-based broadband MIMO radar	10.1109/icmmt52847.2021.9618214
+324990	Target RCS Modeling and CFAR Detection Performance with Photonics-based Distributed Multi-Band MIMO Radars	10.23919/irs51887.2021.9466202
+325008	Using of microwave photonic transversal filter for broadband signal direction estimation in microwave photonic beamformi	10.1088/1742-6596/1236/1/012078
+325321	UWB Microwave Photonic Noise MIMO Radar for Through-Wall Ranging and Imaging	10.1109/icait56197.2022.9862709
+325365	Indoor field-trial in X band of a photonics-based multiband radar on a packaged silicon chip	10.1109/mwp53341.2021.9639397
+325389	Concepts for SAR Systems with Photonic Beamforming	10.23919/eurad54643.2022.9924806
+325393	Experimental Dual-band Coherent Photonics-based Radar Network with ISAR Imaging	10.1109/radarconf2248738.2022.9763913
+325469	5G-NR based Joint RADAR and Communication System Using Low-Cost Photonic Fronthaul	10.1109/mwp53341.2021.9639422
+325777	Photonics-assisted joint radar and communication system in W band using electromagnetic polarization multiplexing	10.23919/ofc49934.2023.10117221
+325800	Ultrawide-band Millimeter-wave Photonic Radar Mounted on Drone	10.1109/apmc57107.2023.10439926
+325983	Performance investigation of an ambiguity function-shaped waveform (AFSW) using a photonics-based radar system.	10.1364/oe.478413
+326101	Performance Evaluation of Photonics-Based Coherent MIMO Radar Systems for Maritime Surveillance	10.3390/inventions8040099
+326122	High-resolution imaging of a high-speed target based on a reconfigurable photonic fractional Fourier transformer.	10.1364/oe.430630
+326137	Impact of laser phase noise on the ranging accuracy of a cooperative MIMO FMCW photonic radar system.	10.1364/ao.505755
+326158	Mathematical Analysis and Modelling of a Novel Photonic based FMCW Signal Generation for Long Range Radar Applications	10.1109/conecct55679.2022.9865719
+326349	Photonics-assisted joint radar jamming and secure communication in the millimeter-wave band based on CE-LFM-OFDM	10.3788/col202422.063902
+327191	Target Detection Using Fused Unidentical Photonics-Based LFM Sub-Band Radar Signals With an Adaptive Feed Forward Networ	10.1109/access.2025.3535472
+327414	Real-Time Photonic Radar With Multi-Band Agility Based on Mode Locked Laser	10.1109/lpt.2023.3338613
+327525	Multi-band reconfigurable microwave photonic transceiver towards high-performance integrated radar.	10.1364/oe.547863
+327861	Photonics-Aided THz Integrated Sensing and Communication System Based on a Subcarrier-Chirp Inter-Embedded Waveform	10.1109/ojcoms.2025.3545896
+327872	Multiband microwave photonic radar with increased target detection ability.	10.1364/ol.566671
+336780	Ultra-high resolution real-time radar imaging based on microwave photonics	10.1109/oecc.2018.8730109
+336952	Photonics-based Radar Transceiver For Full-Polarimetric Inverse Synthetic Aperture Imaging	10.1109/mwp.2018.8552850
+349762	RF photonic components for miniature Doppler radar	10.1109/avfop.2014.6999440
+349789	Ultra-stable radar signal from a photonics-assisted transceiver based on single mode-locking laser	10.1364/ofc.2011.otha2
+350023	Microwave Photonic SAR High-Resolution Pseudo-Color Image Generation Algorithm	10.1109/igarss53475.2024.10640638
+350403	Drone-mounted Optical Fiber-fed Millimeter-wave Radar	10.1109/irmmw-thz50926.2021.9567059
+350404	Photonic integrated wireless communication and sensing with OFDM modulation	10.1117/12.3021938
+350440	NIR Emulation of Microwave Backscattering Measurement Using RF Photonics	10.1109/jlt.2022.3187646
+350522	A Silicon Integrated Photonics-based Radar Operating in Multiple Bands	10.23919/mwp48676.2020.9314602
+350608	2D Mono Detection Spatially Super-resolved Microwave Imaging for Radar Applications	10.1109/piers59004.2023.10221451
+350711	Photonics joint radar and communication system using dual-band LFM-based signals with opposite chirp polarities	10.1007/s11082-024-07224-7
+353733	Design and Validation of Rugged Microwave Photonic Network for Phased-Array Radar	10.1080/01468030.2015.1117166
+354062	Fully photonics-based radar demonstrator: Concept and field trials	10.1364/ofc.2015.m3e.6
+354241	Research on technology of microwave-photonic-based multifunctional radar	10.1109/radar.2016.8059550
+354579	Synthetic aperture radar based on photonic-assisted signal generation and processing	10.1109/oecc.2017.8114844
+354710	Photonics-based super-resolution phased array radar detection applying two-dimensional multiple signal classification (2	10.1109/mwp.2019.8892153
+354960	Photonics Enabling Coherent MIMO Radar Networks	10.1109/icton51198.2020.9203179
+355462	An Integrated Wireless Communication and Sensing System at U-band Based on Heterodyne Detection	10.1364/acpc.2021.t4a.257
+355465	Demonstration of a RF-Source-Free Microwave Photonic Radar Based on an Optically Injected Semiconductor Laser	10.1364/ofc.2021.th1a.11
+355574	Photonics-based FMCW Radar Localization using Direct Laser Modulation and Leaky-Wave Antenna Beam Scanning	10.1109/irmmw-thz46771.2020.9370727
+355615	Distributed Coherent Radars Enabled by Fiber Networks	10.1109/icton.2019.8839994
+356153	Fast and multi-band RCS measurement based on a microwave photonic inverse synthetic aperture radar	10.1109/icocn55511.2022.9901080
+356208	Photonics-Assisted Joint Digital and Analog Self-Interference Cancellation and De-Chirping for Frequency-Modulated Conti	10.1109/ciss57580.2022.9971221
+356530	Optical Filter-less Photonic Dechirping of a Frequency Modulated Continuous-Wave Radar	10.1109/cleo-pr62338.2022.10432650
+356714	Investigation on 600-GHz-Band FMCW Photonic Radar System for a Flexible Inspection Distance	10.1109/apmc52720.2021.9661657
+356880	Photonic-Assisted Wideband Frequency Down-Converter With Leakage Cancellation and Image Rejection for FMCW Radar Receive	10.1109/jqe.2021.3131708
+357323	Photonics-based array radar imaging using an optically injected semiconductor laser	10.1109/ciss57580.2022.9971388
+357333	W-band Photonic-based Integration of Sensing and Communication with Frequency-division Multiplexed Waveforms in Fiber-wi	10.1109/acp55869.2022.10088790
+357358	Dual-Chirp Waveforms with Optical Filter-Less Photonic Dechirping for Distance and Velocity Measurement in FMCW RADARs	10.1109/cleo/europe-eqec57999.2023.10231641
+357486	Analysis of Adaptive Beamforming Techniques for Photonics-based Coherent MIMO Radars	10.1109/techdefense59795.2023.10380917
+357595	Seamlessly merging radar ranging/imaging, wireless communications, and spectrum sensing, for 6G empowered by microwave p	10.1038/s44172-024-00279-0
+357687	Photonic-assisted space-frequency two-dimensional compressive radar receiver for high-resolution and wide-range detectio	10.1364/oe.460295
+357719	UAV-based photonic-FMCW radar for distance and velocity measurement of aerial targets	10.1007/s12596-024-02313-y
+357751	Enabling Block-Sparse Recovery in Photonics-Based Radars With Multi-Waveform Transmission	10.1109/jlt.2023.3339710
+357852	Demonstration of PDM-2048QAM W-Band Signal Delivery over 4.6 km Wireless transmission Employing One bit DSM	10.23919/ofc49934.2023.10116739
+358151	A Unified OFDM-ISAC Signal Generation Architecture in W-Band via Photonics-Aided Frequency Multiplication and Phase Nois	10.3390/photonics12111052
+358220	Photonics-Assisted Millimeter-Wave Integrated Sensing and Communication Based on OTFS	10.1109/jlt.2025.3613544
+358506	A Time-Domain Processing Framework for Airborne and Vehicle-Borne Microwave Photonic SAR With a Resolution of 0.02 m	10.1109/tgrs.2025.3565299
+358522	Multi-wavelength diffractive optical neural network integrated with 2D photonic crystals for joint optical classificatio	10.1515/nanoph-2025-0168
+358540	Performance Enhancement of Photonic-Assisted Distributed MIMO Radar Deployed on a Swarm of Drones	10.1109/access.2025.3601004
+358683	Multiple-Input Multiple-Output Microwave Tomographic Imaging for Distributed Photonic Radar Network	10.3390/rs16213940
+358956	Multiband Radar Using Microwave Photonic Time-Frequency Limiter for Real-Time Detection in Interference Scenarios	10.1109/jphot.2025.3537684
+358968	Simultaneous Range and Velocity Detection With Asymmetric Dual-Chirped Photonic Radar	10.1109/jlt.2024.3481657
+359006	Analysis of bistatic multiphoton quantum radar cross section for the cylindrical surface.	10.1364/oe.520224
+359193	Demonstration of High-Speed Target Detection with Broadband Microwave Photonic Radar	10.1109/apcap62011.2024.10881119
+359369	Microwave Photonic Joint Radar and Secure Communication via Radar Signal Masking	10.1109/lmwt.2025.3578137
+359472	Microwave Photonic Distributed Radar System for Target Positioning Based on Joint Polarization and Sideband Multiplexing	10.1109/tmtt.2024.3456092
+359716	Development of an Integrated Communication and Sensing System Using Spread Spectrum and Photonics Technologies	10.3390/photonics11090861
+359733	Wideband and Flexible Beamforming of Frequency Diverse Array Based on Microwave Photonic Dual-Carrier Signal Generation	10.1109/tmtt.2025.3559552
+373616	Integrated lithium niobate photonic millimeter-wave radar	10.48550/arxiv.2311.09857
+373623	Development of a spectrum-efficient OFDM MIMO radar for future urban air mobility applications
+373958	Dual-band Microwave Photonic Radar based on a Photonic-Assisted Stretch Processing Receiver	10.1109/mwp.2018.8552864
+374386	Low-power multimode-fiber projector outperforms shallow-neural-network classifiers	10.1103/physrevapplied.21.064027
+375080	Dual-band LFM-CW Radar Scheme Based on Photonic Stretch Processing	10.12000/jr18119
+384588	Compact planar-waveguide integrated diffractive optical neural network chip	10.1117/1.apn.4.1.016010
+390847	Photonic-Assisted Radar for Simultaneous Detection of Velocity, Distance and Angle of Arrival of Multiple Targets	10.1109/acp/ipoc63121.2024.10809665
+390961	Construction of photonic rotman-lens module for radar phased array antennas	10.1109/comcas.2011.6105816
+391515	Photonic THz Sensing-assisted Multipath Channel Estimation for ISAC	10.1364/ofc.2025.th2a.23
+391635	High-Resolution and Real-Time W-Band Imaging Radar Based on Photonics for Security Check	10.1364/cleo_at.2018.af2m.8
+391707	Photonics in radar networks	10.1049/sbra516e_ch6
+392531	On-Chip Photonic MMW Joint Communication and Radar System	10.1109/mwp58203.2023.10416619
+392950	The Concept of Building a Radar Station Based on the Microwave Photonics Components	10.7463/0516.0840246
+395103	Photonics-enabled Ka-band subscale radar ranging feasibility demonstration	10.1109/ipcon.2012.6358571
+395990	Dual-band photonic transceiver for coherent radars	10.1109/ecoc.2014.6963944
+398465	Dual-band linear frequency-modulated continuous wave radar receiver with high image rejection based on microwave photoni	10.1109/mwp.2017.8168715
+398581	Photonics-based inverse synthetic aperture radar for near-field RCS calculation	10.1117/12.2550112
+398914	Microwave Photonics for a Radar Network	10.1364/networks.2019.neth2d.2
+398937	Ultra-Broadband Photonic Monopulse-Like Radar for Remote Sensing	10.23919/cleo.2019.8749204
+399058	Full-Duplex Communication Demonstration with Photonic-Enabled RF Self-Interference Cancellation by Using a Compact Dual-	10.23919/mwp48676.2020.9314454
+399123	Multi-channel Microwave-Photonic link for Antenna remoting in Multifunctional Phased-Array Radar	10.1109/radarconf2043947.2020.9266351
+399205	A Photonics Radar with Remoting Antenna based on Photonic Assisted Signal Generation and Stretch Processing	10.1109/radar.2019.8835512
+399437	RF photonics for simultaneous beam imaging RADAR	10.1109/avfop.2017.8169764
+399736	A field trial of microwave photonic radar system based on photonic arbitrary waveform generator	10.1117/12.2606889
+399939	Research of Broadband Imaging Technique Based on a Microwave Photonic Radar	10.1109/apsar46974.2019.9048271
+399940	Solving the Phase Dispersion Issue in FMCW Photonic Time Multiplexed Radar Imaging	10.23919/eucap51087.2021.9411472
+400091	A Photonic-Based Self-Interference Cancellation Approach for Continuous-Wave Radar Systems	10.23919/ciss51089.2021.9652265
+400207	Advancement of photonic integration technology for space applications: a x-band scan-on-receive synthetic aperture radar	10.1117/12.2601247
+400696	Extended Target Tracking with a Photonics-Based Radar on a Packaged Silicon Chip	10.23919/irs54158.2022.9905045
+400927	Coherent MIMO Radar Systems in Three-Dimensional Surveillance Scenarios	10.1109/eurad48048.2021.00093
+401191	LFM-PSK-based integrated sensing and communication system in the THz band	10.1109/oecc56963.2023.10209671
+401229	Millimeter-level Resolution Photonic Multiband Radar Using a Single MZM and Sub-GHz-Bandwidth Electronics	10.23919/ofc49934.2023.10117278
+401326	Microwave photonic radar with a microwave photonic analog image-reject de-chirp processing receiver	10.1109/csrswtc56224.2022.10098427
+401335	A Field Trial of Broadband Photonic Beam Processor Based on Space-Time-Frequency Mapping	10.1109/isemc58300.2023.10368603
+401663	First Multi-chirp-rate & Multi-band Converged ISAR Powered by Photonic Integrated Circuit	10.1109/mwp58203.2023.10416624
+402182	Compact Ultra-Broadband Terahertz Radar-Based 3D Imaging System	10.23919/eurad61604.2024.10734948
+402401	Microwave photonic radar imaging processing problem analysis and measured data processing results	10.1117/12.2656087
+402419	Photonic-Assisted Multifunctional Radar for Simultaneous Measurement of Distance, Direction and Velocity	10.1109/acp/poem59049.2023.10369227
+403072	Integrated Photonic Millimeter-Wave Radar Based on Thin-Film Lithium Niobate	10.1364/cleo_at.2024.am3j.1
+403265	A microwave photonic radar system with coherent dual band and large bandwidth	10.1117/12.2655003
+403391	Analysis and Simulation of a Photonic Multiband FMCW Radar Sensor System Using Nyquist Pulses	10.23919/gemic59120.2024.10485320
+403600	An X-Band Photonics Radar-Based Autonomous Technique for Parameter Measurement of sUAV Targets Using Micro-Doppler TF Im	10.1109/taes.2025.3586597
+403770	An Edge Restoration Method for Microwave Photonic Inverse Synthetic Aperture Radar Based on Morphological Theory	10.1109/igarss53475.2024.10642931
+404090	A microwave photonic prototype for concurrent radar detection and spectrum sensing over an 8 to 40 GHz bandwidth	10.1117/1.apn.4.2.026008
+404135	Photonics-assisted self-interference cancellation for in-band full-duplex integrated sensing and communication transceiv	10.1364/oe.541229
+404144	Photonics-Based Multifunction System for Radar Signal Transmit-Receive Processing and Frequency Measurement	10.3390/mi15091080
+404172	TRENDS OF THE MICROWAVE PHOTONIC RADARS	10.20535/1970.67(1).2024.306719
+404179	Multiple target detection using photonic radar for autonomous vehicles under atmospheric rain conditions	10.1371/journal.pone.0322693
+404277	PS-16QAM-OFDM with Nonlinear Equalization Based on RBF Neural Network by 350GHz Photonic Terahertz System	10.1109/acp/ipoc63121.2024.10809890
+404337	Integrated sensing and communication with LFM-ASK waveform generation by P1 laser dynamics	10.1117/12.3075849
+405082	An Information Interaction Method for Autonomous Train Operation Protection Based on Detection and Communication Integra	10.1109/tim.2026.3654714
+405109	Microwave Photonic Radar Structured Imaging Based on Scattering Inversion and Structure Reconstruction	10.1109/piers62282.2024.10617949
+405115	Photonics-Assisted Vivid False Target Imaging Deceptive Jamming Signal Generator Against SAR	10.1109/tmtt.2025.3574249
+405154	Considerations on Sensor Fusion of Multiple Ultrawideband Radar Sensors Operating in Non-Adjacent Frequency Bands	10.1109/jmw.2025.3575844
+405241	Microwave Photonic Multiformat Jamming Signal Generation System	10.1109/tmtt.2025.3599924
+405268	Joint Optimization of Spectrum Recovery and Target Scattering Parameter Estimation in Microwave Photonic Radar	10.1109/taes.2024.3424788
+405577	Photonics-based broadband radar target simulator for generating micro-Doppler signatures.	10.1364/ol.565322
+405598	A Systematical Error Compensation Method for an Ultra-Wideband Microwave Photonic SAR System	10.1109/igarss53475.2024.10642838
+405704	Photonic-Assisted Wideband Irregular Radar Compound Jamming Signal Generation	10.1109/jlt.2025.3588609
+405750	Integrated sensing and communication system based on a photonic integrated broadband multi-beamformer.	10.1364/oe.555053
+405823	Photonics-aided integrated sensing and communication system in W-band using probabilistic shaping DMT waveform with full	10.1364/ol.566191
+406363	A Photonic-Assisted 2-D ISRJ Jamming Strategy for SAR With Self-Interference Cancellation	10.1109/taes.2025.3571690
+406425	A Space-Time-Frequency Adaptive Processing Method for Dual-Band Airborne Radar in Complex Electromagnetic Environments	10.1049/rsn2.70132
+406479	Target Detection Using Photonics-Driven Robust Waveforms in Interference-Prone Radar Networks	10.1109/tmtt.2025.3647286
+406515	Enhancing resolution with LSTM-RNN-based band fusion in microwave photonic radar systems	10.1117/12.3041908
+411562	IR-UWB antenna with built-in impulse-like waveform generator for impulse radar applications	10.1063/5.0278857
+426334	A Microwave Photonics Phase Synchronization Network for Distributed Coherent Aperture Radar	10.1109/acp.2018.8596279
+427831	Intelligent remote sensing systems based on microwave photonic technologies	10.1364/ofc.2018.m2g.1
+432099	Distributed Coherent Aperture Radar Enabled by Microwave Photonics	10.12000/jr19024
+447504	Scalability of On-chip Diffractive Optical Neural Networks
+462781	All-optical bandwidth-tailorable radar	10.1038/srep19786(2016).
+464444	Photonic-aid dual-band radar using LFM waveforms with opposite chirp polarities	10.1109/acp66871.2025.11349957
+464596	Photonics-Enabled Full-Duplex Millimeter-Wave Integrated Sensing and Communication	10.1109/acp/ipoc63121.2024.10810000
+464714	Microwave photonic MIMO radar based on Doppler division multiplexing (DDM) for high-resolution imaging	10.1117/12.3086634
+465263	All-Photonic FM-CW Terahertz Radar System with Bistatic Configuration Using Optical Combs	10.1109/cama65664.2025.11335216
+466046	Microwave photonic radar for distance and direction measurement of multiple targets	10.1117/12.2643568
+467045	Experimental Demonstration of a Photonics-Assisted mmWave ISAC System Using ODDM Waveform	10.1364/ofc.2026.w4c.5
+467318	Demonstration of a Widely Distributed Multistatic Multiband Coherent Photonics-Based MIMO Radar in a Costal Surveillance	10.23919/eumc65286.2025.11235245
+467731	High-resolution microwave photonic radar based on coherent fusion of time-coded LFM signal	10.1109/isemc58300.2023.10370404
+467791	Integrated Photonic Processing Core for Dual-band Microwave Radar Imaging	10.1109/piers62282.2024.10618803
+467889	Nonlinear Effects of RF-Photonic Cancellation in IBFD Systems	10.1109/iccworkshops49005.2020.9145417
+467892	Proposal of anti-radiation missile decoy assisted by microwave photonics	10.17563/rbav.v39i3.1178
+468249	Photonic Generation of Dual-Carrier Signals Using Optical Frequency Comb Pair for Frequency Diverse Array	10.1109/jlt.2025.3583073
+468280	Field Demonstration of a Dual-Band Photonic Radar for Real-Time ISAR Drone Classification	10.1109/jsen.2025.3626971
+468313	Watershed YOLO: Method for Ordered Recognition of Microwave Photonic Radar Scatter Points Based on YOLO and Peak-Constra	10.3390/electronics15040811
+468352	An Amplitude-Phase Hybrid Modulation Approach for Radar Jamming Based on Dual-Drive Mach-Zehnder Modulator	10.1109/jlt.2025.3640110
+468385	Parallel Fiber Loop Interferometer-Based Self-Interference Cancellation for IBFD Distributed Antenna Systems	10.1109/aicera/icis59538.2023.10420172
+468530	Photonic-aided Doppler-robust ISAC system based on index modulation and chirp multiplexing.	10.1364/oe.564416
+468760	Microwave photonic direction finding with miniaturized antenna arrays: overcoming spatial constraints	10.1117/12.3048119
+469775	Photonic Generation of Dual-Band Coherent Radar Signals in S- and X-Band	10.1364/ofc.2019.th1c.3
+469822	The first fully photonics-based radar demonstrator: concept and field trial	10.1364/ofc.2014.th3d.5
+469991	Performance Enhancement of GS-16QAM OTFS Signal in Photonics-Assisted MMW Systems	10.1109/icait66450.2025.11353319
+470246	Photonics-based MIMO Radar for High-resolution 2D and 3D Imaging	10.1109/radar53847.2021.10028265
+470374	Dual-DDS based Microwave Photonic Coherent Radar System	10.1109/radar53847.2021.10027994
+470664	Ultra-Wideband Sub-THz FMCW Radar with Chirp Linearization	10.1109/gemic71240.2026.11516344
+471169	Diffractive Optical Neural Networks: Pathways Toward Intelligent and Scalable Photonic Computing	10.1002/nap2.70098
+471296	Linewidth Enhancement of Range Profile in Multi-Chirp Radar via Beat Signal Chirp and Phase Normalization	10.1109/access.2026.3693996
+481994	Photonically enabled Ka-band radar and infrared sensor subscale testbed	10.1117/12.2068251
+483562	Photonics-based Coherent Multiband Radars	10.1364/acpc.2015.am2g.1
+484071	Photonics-based dual-use Transceiver based on a single dual-band Antenna Array	10.14209/sbrt.2016.239
+486209	Experimental Demonstration of Photonics Based Wideband SAR	10.1364/acpc.2017.m2e.2
+486723	Progress towards a “FLASH” imaging RADAR using RF photonics	10.1109/avfop.2016.7789928
+487002	Microwave photonics for multi-target detection	10.1109/piers.2016.7734741
+488465	A photonic receiver based on stretch processing for synthetic aperture radar	10.1109/ipcon.2017.8116279
+488890	Short range imaging system based on a new microwave photonic multiplexing technique	10.1117/12.2558239
+489003	Microwave photonics based radar TRx modules and their application in ISAR	10.1109/icocn.2017.8121556
+489132	Photonic Components for Signal Generation and Distribution for Large Aperture Radar in Autonomous Driving	10.1515/freq-2019-0143
+490439	2/3D imaging based on photonics-enabled multi-band MIMO radar system	10.1109/pn50013.2020.9166998
+491067	Radio-Beam DOA Estimation Using All-Optical Ultra-Wideband Processing	10.1109/iceaa.2019.8879092
+491347	Photonics-based radar hardware circuit analysis of 1300nm and 1550nm multiplexing "4 channel" optical fiber link using W	10.23919/ursircrs49211.2020.9113535
+491514	Photonics-based radars	10.1049/sbra516e_ch4
+492403	THz-wave radar system based on photonics technologies	10.1109/cama49227.2021.9703585
+492693	Photonics-Enabled 2Tx/2Rx Coherent MIMO Radar System Experiment with Enhanced Cross Range Resolution	10.1364/ofc.2020.th2a.41
+492939	Fast-moving Target Detection and Imaging in Microwave photonic SAR	10.1109/radar53847.2021.10028435
+493230	Multiband radar based on integrated photonics	10.1109/icmmt52847.2021.9618205
+493787	An Electromagnetic Parameter Estimation Method for Microwave Photonic Signal Based on PSO	10.1109/radar53847.2021.10028297
+494453	Photonic Radar-based Tracking of Automotive Multiple-Targets	10.1364/fio.2020.fw5f.5
+494625	Multi-target Detection with an Optical Filter-less Photonic FMCW Radar	10.1364/fio.2022.jw4b.32
+495379	Radiophotonic Amplitude-Phase Modulation Solutions for Angle of Arrival Estimation Using L-Shaped Antenna Structures	10.1109/ieeeconf53456.2022.9744275
+495407	Navigation microwave photonic radar for ports of Arctic zone	10.30898/1684-1719.2022.9.3
+495438	Requirements for radar navigation aids for operational safety of autonomous navigation of facilities of the Arctic oil a	10.1088/1757-899x/1201/1/012073
+495556	Azimuth Super-resolution Imaging using Photonics-based Inverse Synthetic Aperture Radar	10.1109/icspcc55723.2022.9984621
+495573	Multi-Static Multi-Band Synthetic Aperture Radar (SAR) Constellation Based on Photonic Processing	10.1109/mwp54208.2022.9997654
+495640	Design of Photonics-Based FMCW Radar Transceiver System	10.5515/kjkiees.2021.32.10.933
+495693	Photonic-enabled RF self-interference cancellation technology for in-band full-duplex communications	10.1117/12.2607077
+495698	Microwave photonic radar Backscatter Simulation for 3D model based on LCIM algorithm and NVAF	10.1109/radar53847.2021.10028156
+495883	Analysis of disturbances in the multi-radar environment and mitigation approaches	10.1117/12.2642320
+496469	High-accuracy Small Target Recognition with Photonics-Based Radar HRRP	10.1364/acpc.2021.w1d.2
+496935	Microwave Photonic-Based High-Speed Target Detection Using Hyperbolic Frequency Modulation Wave	10.1109/isemc58300.2023.10370734
+496943	A Compact Photonic Radar Based on Single Polarization Multiplexing Modulator	10.1109/mwp58203.2023.10416588
+496964	Demonstrating a low-frequency-band microwave photonic radar with large bandwidth	10.1117/12.2587223
+497012	Microwave photonic based high-resolution ISAR imaging system for high-speed target	10.1117/12.2606216
+497254	Design of Photonics-Based FMCW Transceiver System for High-Resolution ISAR	10.5515/kjkiees.2021.32.3.215
+497341	Microwave Photonic Crystal Video Receiver for Radar Interception	10.1109/lpt.2022.3216517
+497569	Some Reflections and Simulations on the Resolution and Focusing Approach of Microwave Photonic SAR with an Across-Band B	10.1109/igarss52108.2023.10282708
+497623	Performance analysis of photonics-based RF transceiver for high-speed data transmission	10.26634/jpr.10.1.19783
+498754	A Photonic Terahertz Interferometric Inverse Synthetic Aperture Radar Scheme for High Resolution 3D Positioning	10.1109/oecc56963.2023.10209976
+498813	Broadband Terahertz Radar with Photonics-enabled mm-Scale Resolution	10.1109/ucmmt62975.2024.10737785
+498873	Moving Target Trajectory Tracking Based on High-resolution Microwave Photonics Radar	10.1109/mwp58203.2023.10416611
+498957	Microwave Photonics in Networked Staring Radar	10.1109/mwp58203.2023.10416574
+499084	Study on integrated optical beamforming network for microwave photonics network radar	10.1117/12.2644157
+499229	Integrated Radar Jamming and Secure Wireless Communication Based-on Photonics at Ka-Band	10.1109/acp/poem59049.2023.10368944
+499278	Exploring the Past, Present, and Future of In-Band Full-Duplex Wireless Systems [Book/Software Reviews]	10.1109/mmm.2022.3203941
+499364	Radar Receiver with Intrinsic Power Limiter Assisted by Microwave Photonics	10.55972/spectrum.v24i1.397
+499450	A Photonics-aided MMW OFDM Joint Radar and Communication System with Velocity Accuracy Improvement	10.1109/apscon56343.2023.10101228
+499456	RFSoC Based Beam Squint Mitigation Technique for Wideband Digital Active Phased Array Radar Applications	10.1109/mapcon65020.2025.11425031
+499591	Microwave photonic pulse radar system based on optical frequency operation modulation for high-resolution target detecti	10.1117/12.3007324
+499680	Anti-Nonlinear Support Vector Machine Based Geometrically Shaping Photonic Terahertz Communication System	10.1109/nnice61279.2024.10498883
+499694	Effect of principal environmental parameters on performance of LFMCW photonic radar during transmission	10.1088/1361-6501/aca9e9
+499756	Analysis of Sea Clutter with a Dual-Band Photonics-based Coherent Radar Network	10.1109/oceanslimerick52467.2023.10244616
+499828	Broadband Photonic Integrated Transceiver Circuit for High-Range Resolution Frequency-Modulated Continuous-Wave Radar	10.46620/24-0025
+500335	Coherent Radar waveform Generation and IF signal detection using single laser source for Multi band Sensor Network Appli	10.1109/conecct55679.2022.9865685
+500768	Microwave Photonic Imaging Radar Based on Polarization Multiplexing Coherent Receiving	10.1109/acp/poem59049.2023.10369140
+500821	Distance and Velocity Measurement Using a Single Asymmetric Dual-Chirp with FMCW RADARs	10.1109/cleo-pr60912.2024.10676885
+500942	Cluster Target Detection with Broadband Microwave Photonic MIMO Radar	10.1109/icocn67308.2025.11145377
+501258	Scaled Reflection Cross-Section/ISAR Measurement using Photonic IC	10.1109/mwp65272.2025.11371858
+501377	Symbol-Level Channel Modeling for 300 GHz Photonic-Assisted THz Communication Systems Using CGAN with Attention	10.1109/acp66871.2025.11350581
+501448	Performance Investigation of a Compact Microwave Photonic Radar	10.1109/icmmt65948.2025.11187619
+501495	Photonics-Assisted Interpulse modulation for LFM radar Jamming	10.1109/aces-china62474.2024.10699525
+501602	Full-Duplex Integrated Sensing and Communication System Based on Microwave Photonics	10.1109/acp/ipoc63121.2024.10809573
+501667	Photonics Assisted FMCW Radar for ISAR Imaging of Model s UAV Targets	10.1109/icspcre62303.2024.10675108
+501769	A photonic-assisted joint radar and communication system based on LFM-DCSK waveform.	10.1364/ol.585209
+501804	Multi-Subimage 2d-PGA Integrated With GCBP for Airborne UHR-MWP SAR Autofocusing	10.1109/igarss55030.2025.11242557
+501811	Wideband Radar Cross Section measurement and diagnostic imaging using microwave photonic technique	10.1109/icocn67308.2025.11145513
+501892	Performance analysis of an LFM-based FMCW photonic RADAR for multi-target detection	10.1109/conecct65861.2025.11306640
+501959	Multi-Purpose Handheld Photonic Terahertz FMCW Radar for Nondestructive Inspection of Thin and Thick Layers of Paint-Coa	10.23919/eurad65285.2025.11233876
+502142	Silicon-photonic-chip-based microwave photonic radar for simultaneous range and azimuth measurement	10.1117/12.3091860
+502349	Implementation Analysis of Indoor Tracking with Millimeter-Wave Radar Sensing System	10.1109/ipat66470.2025.11434602
+502669	Performance Analysis of Microwave Photonics Assisted Joint Radar Communications	10.1109/wispnet61464.2024.10533153
+502919	Radio Front-End for Frequency Agile Microwave Photonic Radars	10.3390/electronics13234662
+503212	X-Band Photonics Radar System for Autonomous sUAV Target Parameter Estimation Using Micro-Doppler TF Analysis	10.1002/mop.70468
+503356	A Photonic Radar Aided DCNN-Based Classification of LSS Targets Using their ISAR-Images: DIAT-ISAR-sATIs	10.14445/23488549/ijece-v12i11p108
+503363	Experimental demonstration of MWP radar in urban background based on MWP generated signal and electronic receiving link	10.1117/12.3047923
+503544	Microwave photonic radar jamming and target detection integration based on advanced waveform editing, forwarding, and se
+503737	Integration of endogenous sensing and communication based on photonics-enabled cellular base station networks with a spe	10.1364/oe.533917
+504529	High-Sensitivity and High-Resolution Microwave Photonic Radar Based on Optical Coherent Receiving	10.1109/cleo-pr60912.2024.10676440
+504546	Photonically-Generated Multiband Complementary Dual Chirp Waveforms for Range and Velocity Detection	10.1109/cleo-pr60912.2024.10676776
+504958	Dual-Band Microwave Photonic Imaging Radar Based on Optical Frequency Combs and Polarization Multiplexing	10.1109/acp/ipoc63121.2024.10809689
+505067	Hybrid Strip-Line/Spotlight-Mode SAR Based on Photonic Beamforming	10.1109/cisa60639.2024.10576419
+505194	Photonics-Assisted Frequency Modulated Continuous Wave Harmonic Radar System	10.1109/acp/ipoc63121.2024.10809723
+505594	Sliding Window-Based LSTM Scheme for PAM-4 Photonics-Assisted W-Band ISAC Systems	10.1109/lpt.2025.3614902
+505671	A Cross-Correlation MUSIC Scheme Based on OFDM for Photonics-Aided W-Band ISAC Systems	10.1109/lpt.2026.3651116
+505765	Brillouin-Enhanced Photonic Stepped-Frequency Radar
+505816	Photon-Assisted Real-Time Full-Duplex Integrated Sensing and Communication System	10.1109/jlt.2026.3651844
+505948	Interference Mitigation and Visualization by PSO Optimized Multi-chirp Waveform and Selective Spectral Filtering in a Ph	10.1109/ictp67998.2026.11485394
+506064	Experimental Validation of Photonics based Dechirping Approach for FMCW Radar Receivers	10.1109/conecct62155.2024.10677070
+506146	Multiband radar based on photonic-assisted transceiver and coherent fusion for high-resolution range measurement	10.1117/12.3106897
+506251	Radar Target Simulator Based on Swept-Wavelength Optical Source	10.1109/lpt.2025.3574313
+506255	Photonics radar system for sUAV targets’ identity-parameters measurement	10.1007/s12596-025-02905-2
+506305	Photonics-Assisted System for Joint Radar Ranging, Wireless Communications, and Spectrum Sensing	10.1109/jlt.2025.3632104
+506373	Evolutionary Developments in 3D ISAR Imaging: From Early Techniques to Modern Solution	10.46610/jovdsp.2024.v10i03.004
+506380	Photonics based Multiple Transmit Beam Steering Network for Radar and Communication Applications	10.1109/ictp67998.2026.11485250
+506499	Photonics-Enabled Simultaneous Self-Interference and Cooperative-Jamming Cancellation for Joint Full-Duplex and Physical	10.1109/jlt.2026.3660480
+506537	A Compact Broadband Radar Jamming System With Photonic Multidimensional Modulation	10.1109/tmtt.2025.3639615
+506623	Integrated Thin-Film Lithium Niobate Receiver for Both Frequency Demultiplexing and Modulation De-chirping Functions in 	10.1109/mwp65272.2025.11372001
+506637	Signal-Signal Beating Interference: From Destructive to Constructive for Photonic THz Integrated Sensing and Communicati	10.1109/tmtt.2025.3638469
+506647	Microwave photonic beamforming in MIMO radar antenna systems	10.17725/j.rensit.2026.18.179
+506707	A Microwave Photonic FMCW Radar With Suppressed Phase Noise Based on Equal Phase Interval Sampling	10.1109/lpt.2025.3528316
+506708	A Novel Comb Based Multi-Function Architecture for ISAC System	10.1109/jlt.2026.3654105
+506751	Photonic-assisted integrated system for communication and sensing based on time-frequency division flexibly multiplexing	10.1364/ao.579698
+506827	Photonics-Based Automatic Modulation and State Recognition System for Multifunction Radar	10.1109/tmtt.2025.3628636
+506844	Photonic dual-band radar receiving processing technology based on a SLFM signal	10.1117/12.3048161
+507211	Reducing the Risk of Misidentification for ATR Based on Photonic ISAR Imaging via Analyzing Neural Network	10.1109/lgrs.2025.3533564
+507256	Experimental Demonstration of NN-Based NL Mitigation for PCS-QAM Photonic THz Wireless Transmission	10.1109/lpt.2026.3691877
+507283	Dual-functional microwave photonic system for concurrent radar and secure communication via radar signal masking
+507442	A Dual-Band Microwave Photonic Radar Based on Photonic Frequency Doubling and Data Fusion	10.1109/acp66871.2025.11350011
+507773	Probabilistic Shaping with Bit-Weighted Distribution Matching for Photonics-Assisted mmWave Dual-Functional OFDM ISAC Sy	10.1109/jlt.2026.3690699
+507796	Simultaneous Full-Photonic Dechirping and Demodulation THz-ISAC System Based on Thin-Film Lithium Niobate Modulator	10.1109/jlt.2026.3672125
+507935	Fiber-based photonic integrated sensing and communication: enabling technologies and key challenges	10.1364/jocn.584969
+507988	Microwave Photonics Empowered Minimalist Base Station for Integrated Sensing and Communication via Cascaded Intensity an	10.1109/jlt.2026.3692563
+508130	Photonics-based Super-resolution Radar Imaging with Space-time-frequency Coincidence Processing	10.1109/trs.2026.3699825
+508253	Efficient Back-Projection Technique for Multiple Objects Detection and 2D Imaging Through Photonics-Based LFM Radar	10.1109/access.2025.3622227
+508321	Blind equalizer with deep neural network employing MIMO and MRC technology for photonic-assisted terahertz systems.	10.1364/oe.582599
+508324	Photonics Terahertz Dual-Band Anti-Jamming Integrated Sensing and Communication System Empowered by Permutation Frequenc	10.1109/jlt.2026.3651745
+508449	Mathematical modeling of microwave channels of a semi-active radar homing head	10.32362/2500-316x-2024-12-2-48-56
+509178	A Novel Photonic Radar Jamming Technique Based on Gate-controlled Dual Modulation	10.1364/ofc.2026.th2a.61
+509197	Photonics-enabled Code-Division Multiplexing FMCW Distributed Radar	10.1364/ofc.2025.m2j.3
+509265	Heterogeneous Integrated III-V-on-Soi Transmitter for 6G FiWi mmWave/FSO Integrated Sensing and Communication	10.1109/ecoc66593.2025.11263375
+509418	Implementing Bidirectional LSTM Recurrent Neural Network for Addressing Multi-Interference in a Photonics-Based Radar Sy	10.1109/ipc65510.2025.11282145
+509475	Field Trial of a Coastal Surveillance System Exploiting a Multistatic Multiband Photonics-Based Radar in Coherent Sparse	10.1109/ims40360.2025.11103783
+509552	A Distributed Network of Multi-Position Ultra-Wideband Radars Based on Microwave Photonics Technologies	10.1134/s1062873825714229
+509592	Integrated Communication and Radar Detection Based-on Single Modulator at W-Band	10.1109/icicsp62589.2024.10809149
+509770	Advancements of Photonics-based MIMO Radar in High-Resolution Detection of Small Cluster Targets	10.1109/acp66871.2025.11350494
+509792	Microwave photonics-based dual-band radar system with computational-efficient ISAR imaging	10.1117/12.3101102
+510089	Imaging technology of Birds based on Microwave Photonics	10.1109/eeice65049.2025.11034288
+510123	Velocity Estimation for FMCW Radars Using Large Time-Bandwidth Product Signals	10.1109/icmmt65948.2025.11188853
+510214	Photonics-assisted mmW integrated sensing and communication system with polarization-insensitive capability	10.1117/12.3058779
+510237	Verification of detection advantages of microwave photonics linear-frequency-modulated continuous wave radar based on el	10.1117/12.3060114
+510322	An Orthogonal Time Frequency Space Waveform With W-MUSIC Scheme for Photonic-Aided ISAC System	10.1109/lpt.2026.3681817
+510650	Ultra-Broadband Photonic THz Transceiver IC for High Range Resolution FMCW RADAR	10.46620/ursiatrasc24/nwph7947
+510876	Computational optimization for microwave photonic synthetic aperture radar imaging without 2D ambiguity	10.1117/12.3102712
+510896	A Novel Ultrawideband Photonic Radar for High-Resolution ISAR Imaging of Concealed Targets in a Field Experiment	10.1109/lmwt.2025.3599392
+510924	Photonics-assisted mmW integrated sensing and communication system based on non-orthogonal multiple access	10.1117/12.3093640
+510932	A Computational Signal Algebra Framework for Microwave Photonics Radar Integrated Sensing and Communications	10.1109/icaccs60874.2024.10716942
+511022	Microwave Photonics Computational Signal Algebra Framework for Radar Integrated Sensing and Communication Applications	10.1109/lamc63321.2025.10880541
+511222	Tree Micro-Motion Characteristic Extraction Algorithm and Data Validation in Centimeter-Level Microwave Photonic SAR Dat	10.1109/igarss55030.2025.11242520
+511377	High-Resolution Radar Level Measurement and Vibration Monitoring System Based on Microwave Photonic Technology	10.1109/ciss67974.2025.11482992
+511394	Microwave photonic radar system for high-resolution and fast detection of small unmanned aerial vehicles based on photon	10.1117/12.3083008
+511446	Multiband complementary dual-chirp waveform for the simultaneous range and velocity detection.	10.1364/ao.565037
+511524	Microwave photonic chaotic radar with frequency up/down conversion capability	10.1016/j.measen.2026.101996
+511615	Probabilistic Shaping Based on Single-Layer LUT Combined with RBFNN Nonlinear Equalization in a Photonic Terahertz OFDM 	10.3390/electronics14132677
+511743	Microwave Photonic ISAR Imaging Algorithm Based on Improved TSPN-TV-ADMM Algorithm	10.1109/piers62282.2024.10618618
+511765	Photonic chip-based Reconfigurable Radar Compound Jamming Signal Generator
+511813	Photonics millimeter-wave joint radar-communication signal generation based on frequency permutations	10.1117/12.3032285
+511816	Field-trial Demonstration of a Broadband Microwave Photonic TDM-MIMO Radar	10.1109/radar58436.2024.10994046
+511910	Bit Inversion Probabilistic Shaping Enabling Performance Tradeoff in Photonics-Aided Millimeter-Wave OFDM Integrated Sen	10.1109/tmtt.2025.3643433
+512001	A Modified 2-D Autofocus Approach for 2-D Frequency-Dependent Residual Motion Error in Ultrahigh-Resolution Airborne SAR	10.1109/tgrs.2025.3622327
+512013	Fast and adaptive multiband fusion processing for photonics super-resolution imaging radar	10.1117/12.3108792
+512025	Symbolized sequence embedding for arbitrary-order QAM schemes in photonics-aided fiber wireless seamless integrated tran	10.1364/oe.578077
+512029	Decoding Coherent Patterns from Arrayed Waveguides for Free-Space Optical Angle-of-Arrival Estimation	10.3390/s25237231
+512289	Systematical Error Estimation and Compensation for Ultrawideband Microwave Photonic SAR Based on the Coarse-Focused Imag	10.1109/tgrs.2025.3564122
+512315	Millimeter-Wave Integrated Sensing and Communication System Based on a Photonics-Assisted Phased Array	10.1002/lpor.202502350
+512356	LFM-FDA Signal Generation and Range-Dependent Beamforming Based on Optical Delay Line	10.1109/tmtt.2026.3666958
+512379	Photonics-Based RF Signal Amplitude, Frequency and Phase Controller for Frequency Diverse Array Radar Systems	10.1109/jlt.2026.3672054
+512781	Recent Advances in Photonics Radar: A Review	10.14445/23488549/ijece-v12i5p122
+512860	300-GHz Photonics-Aided Wireless 2 × 2 MIMO Transmission over 200 m Using GMM-Enhanced Duobinary Unsupervised Adaptive C	10.3390/s26030842
+514272	Photonics-Aided THz ISAC System Based on A Spectral Overlapping Multi-Carrier 16QAM-LFM Waveform	10.1364/ofc.2025.th2a.27
+515022	Performance Analysis of Photonic Architectures for Radio Frequency Self Interference Cancellation in Frequency Modulated	10.1109/mapcon65020.2025.11426543
+531584	Ultra-Wideband Multidomain Modulation for Pulse LFM Radar Deception	10.1155/ijap/5286330
+533072	A Wideband Frequency-Converting Mixer Circulator for Full-Duplex Antennas	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266083
+556465	Performance issues with photonic beamformers	10.1109/comcas.2009.5385983
+566116	Efficient training for optical computing	10.1088/2632-2153/ae59ed
+611548	Optical Training Framework for Optical Diffractive Deep Neural Network via Direct Feedback Alignment	10.1364/fio.2021.jw7a.27

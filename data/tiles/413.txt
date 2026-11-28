@@ -1,0 +1,433 @@
+1124	Optimized piezoelectric energy harvesting circuit using step-down converter in discontinuous conduction mode	10.1109/psec.2002.1023106
+3438	An Efficient Piezoelectric Energy Harvesting Interface Circuit Using a Bias-Flip Rectifier and Shared Inductor	10.1109/jssc.2009.2034442
+3768	An improved analysis of the SSHI interface in piezoelectric energy harvesting	10.1088/0964-1726/16/6/028
+5531	Improved Design and Analysis of Self-Powered Synchronized Switch Interface Circuit for Piezoelectric Energy Harvesting S	10.1109/tie.2011.2167116
+8417	Efficiency Enhancement of a Piezoelectric Energy Harvesting Device in Pulsed Operation by Synchronous Charge Inversion	10.1177/1045389x05053150
+10903	Piezoelectric Energy Harvesting using a Synchronized Switch Technique	10.1177/1045389x06057533
+11119	Revisit of series-SSHI with comparisons to other interfacing circuits in piezoelectric energy harvesting	10.1088/0964-1726/19/12/125009
+12312	A Self-Powered and Optimal SSHI Circuit Integrated With an Active Rectifier for Piezoelectric Energy Harvesting	10.1109/tcsi.2016.2608999
+15851	An Inductorless Bias-Flip Rectifier for Piezoelectric Energy Harvesting	10.1109/jssc.2017.2725959
+16006	Array of piezoelectric energy harvesting by the equivalent impedance approach	10.1088/0964-1726/21/8/082001
+16525	Self-Powered 30 µW to 10 mW Piezoelectric Energy Harvesting System With 9.09 ms/V Maximum Power Point Tracking Time	10.1109/jssc.2015.2456880
+17244	Analysis of synchronized charge extraction for piezoelectric energy harvesting	10.1088/0964-1726/20/8/085022
+17245	A Parallel-SSHI Rectifier for Piezoelectric Energy Harvesting of Periodic and Shock Excitations	10.1109/jssc.2016.2615008
+18862	An Autonomous Piezoelectric Energy Harvesting IC Based on a Synchronous Multi-Shot Technique	10.1109/jssc.2014.2325555
+22486	A Highly Efficient P-SSHI Rectifier for Piezoelectric Energy Harvesting	10.1109/tpel.2015.2422717
+26153	Fully Integrated Inductor-Less Flipping-Capacitor Rectifier for Piezoelectric Energy Harvesting	10.1109/jssc.2017.2750329
+27338	An Integrated High-Performance Active Rectifier for Piezoelectric Vibration Energy Harvesting Systems	10.1109/tpel.2011.2162078
+29533	A Nanopower Synchronous Charge Extractor IC for Low-Voltage Piezoelectric Energy Harvesting With Residual Charge Inversi	10.1109/tpel.2015.2417352
+33627	Switching Delay in Self-Powered Nonlinear Piezoelectric Vibration Energy Harvesting Circuit: Mechanisms, Effects, and So	10.1109/tpel.2018.2845701
+34208	A Fully Integrated Split-Electrode SSHC Rectifier for Piezoelectric Energy Harvesting	10.1109/jssc.2019.2893525
+35446	Synchronized Triple Bias-Flip Interface Circuit for Piezoelectric Energy Harvesting Enhancement	10.1109/tpel.2018.2815922
+38048	An Efficient SSHI Interface With Increased Input Range for Piezoelectric Energy Harvesting Under Variable Conditions	10.1109/jssc.2016.2594943
+40245	Self-powered optimized synchronous electric charge extraction circuit for piezoelectric energy harvesting	10.1177/1045389x13517315
+42560	21.2 A 4µW-to-1mW parallel-SSHI rectifier for piezoelectric energy harvesting of periodic and shock excitations with ind	10.1109/isscc.2016.7418059
+47856	An Efficient Self-Powered Piezoelectric Energy Harvesting CMOS Interface Circuit Based on Synchronous Charge Extraction 	10.1109/tcsi.2017.2731795
+48882	A Self-Powered High-Efficiency Rectifier With Automatic Resetting of Transducer Capacitance in Piezoelectric Energy Harv	10.1109/tvlsi.2014.2312532
+53305	A Self-Powered Piezoelectric Energy Harvesting Circuit With an Optimal Flipping Time SSHI and Maximum Power Point Tracki	10.1109/tcsii.2019.2924963
+54490	Modeling, analysis and comparison of four charging interface circuits for piezoelectric energy harvesting	10.1016/j.ymssp.2020.107476
+58446	A Cold-Startup SSHI Rectifier for Piezoelectric Energy Harvesters With Increased Open-Circuit Voltage	10.1109/tpel.2018.2815536
+59858	An Adaptable Interface Circuit With Multistage Energy Extraction for Low-Power Piezoelectric Energy Harvesting MEMS	10.1109/tpel.2018.2841510
+59865	An Efficient Inductorless Dynamically Configured Interface Circuit for Piezoelectric Vibration Energy Harvesting	10.1109/tpel.2016.2587757
+59866	A self-powered switching circuit for piezoelectric energy harvesting with velocity control	10.1051/epjap/2012110355
+61318	A Self-Powered Power Conditioning IC for Piezoelectric Energy Harvesting From Short-Duration Vibrations	10.1109/tcsii.2012.2208672
+61329	An efficient self-powered synchronous electric charge extraction interface circuit for piezoelectric energy harvesting s	10.1177/1045389x15624796
+62793	Multi-Input SECE Based on Buck Structure for Piezoelectric Energy Harvesting	10.1109/tpel.2020.3022424
+64321	An Efficient Piezoelectric Energy Harvesting Circuit With Series-SSHI Rectifier and FNOV-MPPT Control Technique	10.1109/tie.2020.3007054
+67725	A Passive Design Scheme to Increase the Rectified Power of Piezoelectric Energy Harvesters	10.1109/tie.2018.2798567
+69388	Self-powered piezoelectric energy harvesting device using velocity control synchronized switching technique	10.1109/iecon.2010.5675406
+70125	An energy-adaptive MPPT power management unit for micro-power vibration energy harvesting	10.1109/iscas.2008.4541981
+71201	A Low-Profile Autonomous Interface Circuit for Piezoelectric Micro-Power Generators	10.1109/tcsi.2021.3053503
+73113	A Single-Inductor Dual-Input Dual-Output DC-DC Converter for Photovoltaic and Piezoelectric Energy Harvesting Systems	10.1109/tcsii.2019.2921349
+77187	On the Influence of Transducer Internal Loss in Piezoelectric Energy Harvesting with SSHI Interface	10.1177/1045389x11401447
+78014	An improved self-powered switching interface for piezoelectric energy harvesting	10.1109/icinfa.2009.5205054
+78277	Optimized laser-written ZBLAN fiber Bragg gratings with high reflectivity and low loss.	10.1364/ol.44.000423
+81572	An Efficient Piezoelectric Energy Harvesting Interface Circuit Using a Sense-and-Set Rectifier	10.1109/jssc.2019.2945262
+83962	Revisit of synchronized electric charge extraction (SECE) in piezoelectric energy harvesting by using impedance modeling	10.1088/1361-665x/ab38fb
+84995	Maximize piezoelectric energy harvesting using synchronous charge extraction technique for powering autonomous wireless 	10.1109/icset.2008.4747175
+86561	Analysis and Design of a Multi-Step Bias-Flip Rectifier for Piezoelectric Energy Harvesting	10.1109/jssc.2019.2917158
+89174	Adaptive Self-Configurable Rectifier for Extended Operating Range of Piezoelectric Energy Harvesting	10.1109/tie.2019.2908610
+91968	MPPT controled piezoelectric energy harvesting circuit using synchronized switch harvesting on inductor	10.1109/iecon.2015.7392250
+91971	Analysis and Simulation of Synchronous Electric Charge Partial Extraction Technique for Efficient Piezoelectric Energy H	10.1109/jsen.2018.2846256
+91978	A fully integrated split-electrode synchronized-switch-harvesting-on-capacitors (SE-SSHC) rectifier for piezoelectric en	10.1109/isscc.2018.8310229
+94938	Series Synchronized Triple Bias-Flip Circuit: Maximizing the Usage of a Single Storage Capacitor for Piezoelectric Energ	10.1109/tpel.2020.3038634
+97975	Self-Powered Multi-Input Serial SSHI Interface Circuit With Arbitrary Phase Difference for Piezoelectric Energy Harvesti	10.1109/tpel.2021.3054982
+99603	Femtosecond laser direct-written fiber Bragg gratings with high reflectivity and low loss at wavelengths beyond 4 µm.	10.1364/ol.399329
+101117	A unified N-SECE strategy for highly coupled piezoelectric energy scavengers	10.1088/1361-665x/aac3b6
+101135	An SECE array of piezoelectric energy harvesting	10.1088/1361-665x/abe033
+108128	Piezoelectric energy harvesting circuit using full-wave voltage doubler rectifier and switched inductor	10.1109/ecce.2014.6953711
+110076	Zero-Voltage Switching Control of an Interleaved Bi-Directional Buck-Boost Converter With Variable Coupled Inductor	10.1109/tpel.2019.2893703
+111946	A rectifier for piezoelectric energy harvesting system with series Synchronized Switch Harvesting Inductor	10.1109/asscc.2013.6691034
+111955	An Efficient Power Management Circuit Based on Quasi Maximum Power Point Tracking With Bidirectional Intermittent Adjust	10.1109/tpel.2019.2892457
+111973	A high efficiency piezoelectric energy harvesting system	10.1109/isocc.2011.6138792
+111979	30.3 A Bias-Flip Rectifier with a Duty-Cycle-Based MPPT Algorithm for Piezoelectric Energy Harvesting with 98% Peak MPPT	10.1109/isscc42615.2023.10067284
+114054	Slit Beam Shaping for Femtosecond Laser Point-by- Point Inscription of High-Quality Fiber Bragg Gratings	10.1109/jlt.2021.3082566
+115953	Self-Powered Dual-Inductor MI-PSSHI-VDR Interface Circuit for Multi-PZTs Energy Harvesting	10.1109/tpel.2021.3124828
+120256	Low-cost capacitor voltage inverter for outstanding performance in piezoelectric energy harvesting	10.1109/tuffc.2010.1408
+122669	All-Fiber Fourth-Order OAM Mode Generation Employing a Long Period Fiber Grating Written By Preset Twist	10.1109/jlt.2022.3165708
+124855	A piezoelectric vibration energy harvesting system with improved power extraction capability	10.1109/asscc.2016.7844196
+124858	Tunable interface for piezoelectric energy harvesting	10.1109/ssd.2014.6808750
+124863	A Self-Powered Rectifier-Less Synchronized Switch Harvesting on Inductor Interface Circuit for Piezoelectric Energy Harv	10.1109/tpel.2021.3052573
+124868	A Synchronized Switch Harvesting Rectifier With Reusable Storage Capacitors for Piezoelectric Energy Harvesting	10.1109/jssc.2023.3260145
+124899	A high-efficiency, self-powered nonlinear interface circuit for bi-stable rotating piezoelectric vibration energy harves	10.3233/jae-150093
+124903	A self-powered piezoelectric energy harvesting interface circuit with efficiency-enhanced P-SSHI rectifier	10.1088/1674-4926/39/4/045002
+129675	Optimization of piezoelectric energy harvesting systems by using a MPPT method	10.1109/cce.2014.6916720
+129690	An autonomous piezoelectric energy harvesting IC based on a synchronous multi-shots technique	10.1109/esscirc.2013.6649157
+129692	22.2 A 1.7mm2 inductorless fully integrated flipping-capacitor rectifier (FCR) for piezoelectric energy harvesting with 	10.1109/isscc.2017.7870416
+129702	A Single-Stage Rectifier-Less Boost Converter Circuit for Piezoelectric Energy Harvesting Systems	10.1109/tec.2021.3103879
+129714	Comparative Case Study on the Self-Powered Synchronous Switching Harvesting Circuits With BJT or MOSFET Switches	10.1109/tpel.2018.2790965
+129717	An Active Diode Full-Wave Charge Pump for Low Acceleration Infrastructure-Based Non-Periodic Vibration Energy Harvesting	10.1109/tcsi.2017.2764878
+129727	A Bidirectional Energy Conversion Circuit Toward Multifunctional Piezoelectric Energy Harvesting and Vibration Excitatio	10.1109/tpel.2021.3083256
+132375	A Nonisolated High Step-Down DC-DC Converter With Low Voltage Stress and Zero Voltage Switching	10.1109/tpel.2022.3222693
+134844	Piezoelectric Energy Harvesting Interface Using Self-Bias-Flip Rectifier and Switched-PEH DC-DC for MPPT	10.1109/jssc.2023.3341865
+134849	A Self-Powered Hybrid SSHI Circuit with a Wide Operation Range for Piezoelectric Energy Harvesting	10.3390/s21020615
+134866	A Multi-Beam Shared-Inductor Reconfigurable Voltage/SECE Mode Piezoelectric Energy Harvesting Interface Circuit	10.1109/tbcas.2019.2942261
+140291	A Novel MPPT Technique Based on the Envelope Extraction Implemented With Passive Components for Piezoelectric Energy Har	10.1109/tpel.2021.3077040
+140302	Low-Cost Fully Autonomous Piezoelectric Energy Harvesting Interface Circuit with up to 6.14x Power Capacity Gain	10.1109/cicc.2019.8780232
+140318	Optimized design of self-powered SSHI interface circuit for enhanced vibration energy harvesting	10.1088/1361-665x/ada504
+140324	Self-Powered Single-Inductor Rectifier-Less SSHI Array Interface With the MPPT Technique for Piezoelectric Energy Harves	10.1109/tie.2021.3139175
+140339	Self-Powered Synchronized Switching Interface Circuit for Piezoelectric Footstep Energy Harvesting	10.3390/s23041830
+146384	Modified parallel SSHI AC-DC converter for piezoelectric energy harvesting power supplies	10.1109/intlec.2011.6099799
+146386	A high efficient dual-output rectifier for piezoelectric energy harvesting	10.1016/j.aeue.2019.152922
+146391	Real-world evaluation of a self-startup SSHI rectifier for piezoelectric vibration energy harvesting	10.1016/j.sna.2017.07.050
+146393	Powering wearable sensors with a low-power CMOS piezoelectric energy harvesting circuit	10.1109/memea.2017.7985894
+146403	Fully Integrated Frequency-Tuning Switched-Capacitor Rectifier for Piezoelectric Energy Harvesting	10.1109/jssc.2023.3261301
+146418	Unipolar synchronized electric charge extraction for piezoelectric energy harvesting	10.1088/1361-665x/aaca58
+149741	A Low-Cost Battery-Balancing Auxiliary Power Module With Dual-Active Half Bridge Links and Coreless Transformers	10.1109/tte.2023.3236610
+152851	A Single-Input Four-Output (SIFO) AC-DC Rectifying System for Vibration Energy Harvesting	10.1109/tpel.2013.2283883
+152854	An Inductorless Self-Controlled Rectifier for Piezoelectric Energy Harvesting	10.3390/s151129192
+152873	A series-SSHI-Phi interface circuit for piezoelectric energy harvesting with 163% improvement in extracted power at off-	10.1109/asscc.2016.7844127
+152884	A Clockless Synergistic Hybrid Energy Harvesting Technique With Simultaneous Energy Injection and Sampling for Piezoelec	10.1109/tcsi.2022.3233111
+152888	Voltage Flip Efficiency Optimization of SSHC Rectifiers for Piezoelectric Energy Harvesting	10.1109/iscas51556.2021.9401330
+152903	Performance Optimization of SSHC Rectifiers for Piezoelectric Energy Harvesting	10.1109/tcsii.2022.3224033
+159694	Energy management based on fractional open circuit and P-SSHI techniques for piezoelectric energy harvesting	10.1515/teme-2017-0121
+159704	MPPT Multiplexed Hybrid Energy Harvesting Interface With Adaptive Switching Cycle and Single-Cycle Sampling for Wearable	10.1109/tcsi.2023.3277870
+162636	High Efficiency DC-DC Converters Including a Performed Recovering Leakage Energy Switch	10.1016/j.egypro.2013.07.074
+163404	High-quality fiber Bragg grating inscribed in ZBLAN fiber using femtosecond laser point-by-point technology.	10.1364/ol.464006
+163436	Magnetically Coupled High-Voltage-Boost Split Y-Source Inverter Without Leakage-Induced Voltage Spikes	10.1109/tie.2019.2931227
+167024	A Self-Powered Piezoelectric Energy Harvesting Interface Circuit Based on Adaptive SSHI with Fully Integrated Switch Con	10.1109/iscas45731.2020.9180969
+175259	Power Supply Switch Circuit for Intermittent Energy Harvesting	10.3390/electronics8121446
+175262	Self-powered ultra-low-power low-threshold synchronous circuit for weak piezoelectric energy harvesting	10.1016/j.sna.2021.112632
+175264	Study of a Low-Power-Consumption Piezoelectric Energy Harvesting Circuit Based on Synchronized Switching Technology	10.3390/en12163166
+175268	Microwatt power consumption maximum power point tracking circuit using an analogue differentiator for piezoelectric ener	10.1088/1742-6596/660/1/012022
+175278	A 1.5-Cycle Fast Sampling P-SSHC Piezoelectric Energy Harvesting Interface	10.1109/tcsii.2022.3181263
+175285	Efficiency Evaluation of a MOSFET bridge rectifier for Powering LEDs using Piezo-electric Energy Harvesting Systems	10.7305/automatika.2016.10.959
+175286	Synchronized triple bias-flip circuit for piezoelectric energy harvesting enhancement: Operation principle and experimen	10.1109/ecce.2016.7855487
+175295	A Single-Stage Bias-Flip Regulating Rectifier With Fully Digital Duty-Cycle-Based MPPT for Piezoelectric Energy Harvesti	10.1109/jssc.2024.3495232
+175320	Numerical modeling and analysis of self-powered synchronous switching circuit for the study of transient charging behavi	10.1088/1361-665x/ab070f
+184310	A nano-power power management IC for piezoelectric energy harvesting applications	10.1109/prime.2013.6603169
+184326	MPPT Technique With Improved FOCV Control Applied to a Full Active Rectifier for Low-Voltage Piezoelectric Energy Harves	10.1109/tcsii.2023.3308956
+184337	A Bias-Flip Rectifier With Duty-Cycle-Based MPPT for Piezoelectric Energy Harvesting	10.1109/jssc.2023.3313733
+184362	Adaptive Capacitor Charging Circuit With Simplified Configuration for Efficient Piezoelectric Energy Harvesting	10.1109/tpel.2022.3162947
+193966	An AC-DC Rectifier With Active and Non-Overlapping Control for Piezoelectric Vibration Energy Harvesting	10.1109/tcsii.2019.2927167
+193972	Multiple Charge Extractions with Bias-Flip Interface Circuit for Piezoelectric Energy Harvesting	10.1109/iscas45731.2020.9180492
+194025	A Highly Adaptive and Flipping-Time Optimized Piezoelectric Energy Harvesting Interface IC With Synchronized Triple Bias	10.1109/tpel.2022.3190433
+194050	A Self-Powered and Area Efficient SSHI Rectifier for Piezoelectric Harvesters	10.1109/access.2021.3107365
+204672	A direct AC-DC converter integrated with SSHI circuit for piezoelectric energy harvesting	10.1587/elex.14.20170431
+204682	A piezoelectric energy harvesting interface circuit using one-shot pulse transformer boost converter based on water buck	10.1109/iscas.2014.6865554
+204723	A 0.25-μm HV-CMOS Synchronous Inversion and Charge Extraction Interface Circuit With a Single Inductor for Piezoelectric	10.1109/tpel.2023.3311453
+204732	Best voltage bias-flipping strategy towards maximum piezoelectric power generation	10.1088/1742-6596/476/1/012025
+210388	Enhanced performance of Cr,Yb:YAG microchip laser by bonding Yb:YAG crystal.	10.1364/oe.20.024803
+216486	Design of self-powering part of SSHI interface for piezoelectric energy harvesting	10.1049/el.2012.3898
+216488	A Single Inductor, Single Input Dual Output (SIDO) Piezoelectric Energy Harvesting System	10.1109/vlsid.2017.61
+216498	A self-powered PSSHI and SECE hybrid rectifier for piezoelectric energy harvesting	10.1587/elex.17.20200269
+216523	High gain, load-tolerant self-powered series-parallel Synchronized Switching technique for piezoelectric energy harvesti	10.1109/tpel.2022.3150410
+216528	A 0.25μm HV-CMOS Synchronous Inversion and Charge Extraction (SICE) Interface Circuit for Piezoelectric Energy Harvestin	10.1109/iscas.2018.8351700
+216539	Series Synchronized Triple Bias-Flip (S-S3BF) Interface Circuit for Piezoelectric Energy Harvesting	10.1109/iscas.2019.8702617
+216552	Impedance analysis of piezoelectric energy harvesting system using synchronized charge extraction interface circuit	10.1117/12.2261095
+216556	Parallel synchronized septuple bias-flip circuit for piezoelectric energy harvesting enhancement	10.1109/iecon.2017.8216442
+216563	Design and Application of a Self-Powered Dual-Stage Circuit for Piezoelectric Energy Harvesting Systems	10.1109/access.2021.3089697
+216612	A Voltage Doubler Boost Converter Circuit for Piezoelectric Energy Harvesting Systems	10.3390/en16041631
+223135	Design of coupled inductors using split winding scheme for bridgeless SEPIC	10.1049/iet-pel.2019.1227
+229650	An adaptive boost converter for low voltage piezoelectric energy harvesting	10.1080/00150193.2016.1234912
+229673	A Novel Discontinuous Mode Piezoelectric Energy Harvesting Circuit for Low-Voltage Applications	10.1109/aupec52110.2021.9597733
+229686	A Self-Powered Multi-Input Bridgeless Series-SSHI Circuit for Piezoelectric Energy Harvesting	10.1109/iscas51556.2021.9401519
+229711	An optimized self-powered P-SSHI circuit for piezoelectric energy harvesting	10.1109/i2mtc.2017.7969755
+229720	Bridgeless active rectifier for piezoelectric energy harvesting	10.1049/iet-cds.2018.5576
+229723	A Bias-Flip Interface and Dual-Input DC-DC Converter for Piezoelectric and RF Energy Harvesting	10.1109/iscas51556.2021.9401590
+229732	Low-cost energy management circuit base on primary feedback self-oscillating flyback converter for piezoelectric energy 	10.1109/icems.2015.7385190
+229744	Analysis and Optimization of Switched-Capacitor Piezoelectric Energy Harvesting Interface Circuits	10.1109/tvlsi.2023.3284429
+229758	Design and Analysis of Piezoelectric Energy Harvesting Circuit for Rechargeable Ultra - Low Weight Lithium - Ion Batteri	10.25103/jestr.114.10
+229789	Analysis and optimization of self-powered parallel synchronized switch harvesting on inductor circuit for piezoelectric 	10.1088/1361-665x/ac83fe
+229922	Growth, spectroscopy and laser operation of monoclinic Nd:CsGd(MoO4)2 crystal with a layered structure	10.1016/j.jlumin.2020.117793
+235677	Comparisons between parallel- and series-SSHI interfaces adopted by piezoelectric energy harvesting systems	10.1117/12.815323
+244734	A parallel-SSHI rectifier for ultra-low-voltage piezoelectric vibration energy harvesting	10.1587/elex.13.20160539
+244740	A Two-stage CMOS Integrated Highly Efficient Rectifier for Vibration Energy Harvesting Applications	10.1080/22348972.2014.11011893
+244742	A self-powered zero-quiescent-current active rectifier for piezoelectric energy harvesting	10.1587/elex.15.20180739
+244761	A 40-nm CMOS Piezoelectric Energy Harvesting IC for Wearable Biomedical Applications	10.3390/electronics10060649
+244763	A Single-Stage Bias-Flip Regulating Rectifier with Fully-Digital Fast-MPPT for Piezoelectric Energy Harvesting Achieving	10.1109/cicc60959.2024.10528996
+244768	A 2V 3.8µW Fully-Integrated Clocked AC-DC Charge Pump with 0.5V 500Ω Vibration Energy Harvester	10.1109/apccas47518.2019.8953130
+244775	A Fully Autonomous SSHIC Interface Circuit With Configurable Multi-Step Bias-Flip for Piezoelectric Energy Harvesting	10.1109/tcsii.2022.3221480
+244834	Resonant Rectifier ICs for Piezoelectric Energy Harvesting Using Low-Voltage Drop Diode Equivalents	10.3390/s17040901
+244880	A Scalable N-Step Equally Split SSHI Rectifier for Piezoelectric Energy Harvesting With Low-Q Inductor	10.1109/jssc.2023.3304303
+244883	Enhancing Efficiency in Piezoelectric Energy Harvesting: Collaborative-Flip Synchronized Switch Harvesting on Capacitors	10.1109/jssc.2024.3452113
+244896	Multimodal piezoelectric energy harvesting on a thin plate integrated with SSHI circuit: an analytical and experimental 	10.1088/1361-665x/ace9a0
+244905	30.1 A Scalable N-Step Equal Split SSHI Piezoelectric Energy Harvesting Circuit Achieving 1170% Power Extraction Improve	10.1109/isscc42615.2023.10067389
+262109	Efficient parallel-SSHI interface circuit for piezoelectric energy harvesting	10.1109/newcas.2013.6573658
+262126	Multi-Step Bias-Flip Rectification for Piezoelectric Energy Harvesting	10.1109/esscirc.2018.8494272
+262128	An Integrated Circuit Design of High Efficiency Parallel-SSHI Rectifier for Piezoelectric Energy Harvesting	10.1088/1742-6596/773/1/012029
+262172	A High-Efficiency Piezoelectric Energy Harvesting and Management Circuit Based on Full-Bridge Rectification	10.3390/jlpea14040049
+262199	Self-powered piezoelectric energy harvesting with ultra-low power consumption for low-amplitude ambient vibrations	10.1007/s43236-024-00766-9
+262207	A self-powered tunable unipolar synchronized electric charge extraction interface circuit for piezoelectric energy harve	10.1177/1045389x221113063
+262213	Simulation Analysis of Interface Circuits for Piezoelectric Energy Harvesting with Damped Sinusoidal Signals and Random 	10.12928/telkomnika.v13i3.2093
+262234	A 0.24mm2 Bridge-less Hybrid SSHI Interface Circuit for Piezoelectric Energy Harvesting with a Wide Load Range and Up to	10.1109/cicc57935.2023.10121268
+262236	A Fully Integrated Sequential Synchronized Switch Harvesting on Capacitors Rectifier Based on Split- Electrode for Piezo	10.1109/tpel.2024.3369728
+262250	A Self-Powered Dual-Stage Boost Converter Circuit for Piezoelectric Energy Harvesting Systems	10.3390/en16052490
+262266	A Recursive N-Path Switched-Capacitor Rectifier for Piezoelectric Energy Harvesting	10.1109/jssc.2024.3447280
+262284	A Switched-Mode Self-Sensing Solution for Piezoelectric Synchronous Electric Charge Extraction	10.1109/tie.2022.3204962
+262299	A Self-Powered H-Bridge Joule Theory Circuit for Piezoelectric Energy Harvesting Systems	10.1016/j.pedc.2022.100015
+262333	A Self-Powered P-SSHI Interface Circuit with Adaptive On-Resistance Active Diode for PEH	10.1142/s021812661950155x
+267936	Parameter reconstruction of materials with off-diagonal anisotropy using the state transition matrix method	10.1016/j.aeue.2014.04.007
+272192	An All-in-One Magnetic Structure for Entire ZVS Range Auxiliary Power Module in Electrical Vehicles	10.1109/tpel.2024.3412135
+272247	Modulated Coupled Inductor-Based IPOP-DAB Converter With Optimized Modulation Trajectory Considering the Phase-Shift Ang	10.1109/jestpe.2023.3311132
+272526	Origin of arbitrary patterns by direct laser writing in a telluride thin film	10.1039/c5ra23627d
+282588	Vibration Energy Harvesting System with MPPT for IoT Applications	10.1109/wipdaasia.2018.8734594
+282619	A high-performance AC-DC rectifier with fully actively controlled switches for vibration energy harvesting	10.1109/wpt.2017.7953888
+282621	A Multi-Input Noninterruptive MPPT Technique Based on FCPV Method for Piezoelectric Energy Harvesting	10.1109/tie.2023.3331126
+282646	A High Efficiency Self-Powered Rectifier for Piezoelectric Energy Harvesting Systems	10.1142/s0218126616501644
+282668	Self-Powered Extensible S-SSHI Based on RC Differential Circuit for Piezoelectric Energy Harvesting	10.1109/melecon53508.2022.9842926
+282677	A Low-Power High-Efficiency Adaptive Energy Harvesting Circuit for Broadband Piezoelectric Vibration Energy Harvester	10.3390/act10120327
+282678	A compact self-powered inductor-less piezoelectric energy harvesting circuit using gyrator	10.1088/1361-665x/ad46a1
+282696	A Self-Powered FBRJT AC-DC Conversion Circuit for Piezoelectric Energy Harvesting Systems	10.3390/en16041734
+282704	A Multistep Charge Extractions and Voltage Bias-Flip (MCEBF) Interface Circuit for Piezoelectric Energy Harvesting Enhan	10.1109/jestpe.2022.3170151
+282711	A Fully Integrated Clocked AC-DC Charge Pump for Mignetostrictive Vibration Energy Harvesting	10.3390/electronics9122194
+282730	Design of an inductor-less step-up ac/dc converter for 0.3 V@1 MHz vibration energy harvesting	10.1016/j.egyr.2019.11.057
+282750	A Self-Bias-Flip With Charge Recycle Interface Circuit With No External Energy Reservoir for Piezoelectric Energy Harves	10.1109/tpel.2023.3286399
+282774	A high effectiveness impact-optimized piezoelectric energy harvesting interface system	10.1049/pel2.12831
+282780	Electrical efficiency of SECE-based interfaces for piezoelectric vibration energy harvesting	10.1088/1361-665x/ac3ebe
+286785	Ultrafast Laser-Oriented Mo6+-Doped Double Tungstates: Decoding Lattice-Driven Spectral Broadening and Thermal Transport	10.1021/acs.cgd.5c00825
+294655	Simultaneous generation of first- to fourth-order OAM modes based on a cascaded preset-twist long-period fiber grating	10.1515/nanoph-2024-0042
+307099	A Tunable Hybrid SSHI Strategy for Piezoelectric Energy Harvesting with Enhanced Off-resonance Performances	10.1088/1742-6596/1407/1/012060
+307121	Power Management IC Design for Microwatts Vibration Piezoelectric Energy Harvesting Based on Parallel-SSHI	10.1109/icam.2018.8596592
+307129	IMPLEMENTATION OF SINGLE SUPPLY PRE-BIASING WITH SUB-35μW CONTROL OVERHEAD FOR PIEZOELECTRIC ENERGY HARVESTING
+307133	Vibration Energy Harvesting IC Design with Incorporation of Two Maximum Power Point Tracking Methods	10.1109/mwscas54063.2022.9859451
+307145	A Multiple Charge Extractions and Multiple Precharge Interface Circuit for Piezoelectric Energy Harvesting	10.1109/iscas48785.2022.9937900
+307154	An Active Rectifier with P-SSHI for Piezoelectric Energy Harvesting System	10.1109/icsict.2018.8565693
+307164	Synchronous Switch Current Reversion (SSCR) Technique for Motor Braking Enhancement	10.1109/ecce50734.2022.9947813
+307165	An 85.5% PCE and 99.31% TE Piezoelectric Energy Harvesting Interface With Sub-One-Cycle Sampling and Dual-Loop MPPT	10.1109/tcsii.2025.3530088
+307179	An Ultra-Efficient and Compact Flipping-Input Synchronized Switch Harvesting on Inductor and Capacitors Interface Circui	10.1109/tcsii.2024.3376545
+307199	A Calibration Technique for P-SSHI-Phi Interface for Piezoelectric Energy Harvesting	10.1109/iscas45731.2020.9180966
+307211	A Single-Input Multi-Output Piezoelectric Energy Harvesting System Combining with P-SSHI and Cold Startup Circuit	10.1109/apccas47518.2019.8953081
+307224	AC-DC Single Phase Rectifiers for Nanocomposite based Flexible Piezoelectric Energy Harvesters	10.1109/ssd52085.2021.9429291
+307238	An Adaptive Two-Mode Bias-Flip Rectifier With Lowered Cold-Startup Voltage Requirement for Multiple Piezoelectric Energy	10.1109/tpel.2025.3532856
+307284	A Voltage-Feedback-Based Maximum Power Point Tracking Technique for Piezoelectric Energy Harvesting Interface Circuits	10.1109/jiot.2024.3371191
+307297	A Rectifier-Less Piezoelectric Energy-Harvesting Interface with a Sense & Track MPPT Achieving Single-Cycle Convergence 	10.1109/isscc49661.2025.10904749
+307365	Analysis and Design of Low-Power Piezoelectric Energy Harvesting Circuit for Wearable Battery-Free Power Supply Devices	10.3390/electronics14010046
+307370	Piezoelectric energy harvesting using a series synchronized switch technique	10.1117/12.2044899
+307589	Spectroscopy and efficient laser operation of cleaving Yb:KY(MoO4)2 crystal	10.1364/ome.400894
+316277	Numerical Investigation of Mechanically and Electrically Switching SSHI in Highly Coupled Piezoelectric Vibration Energy	10.1088/1742-6596/1052/1/012073
+316460	Phase derivative thermo-spatiogram for distributed temperature sensing based on chirped grating-Michelson Interferometer	10.1016/j.sna.2018.05.029
+316503	Impact of Rotor Flux-Barriers on Coupling Coefficient in a Brushless Doubly-Fed Reluctance Machine	10.1109/tec.2022.3230628
+332265	An N-Path Switched-Capacitor Rectifier for Piezoelectric Energy Harvesting Achieving 13.9× Power Extraction Improvement	10.1109/vlsicircuits18222.2020.9162847
+332277	Two-Stage Converter for Piezoelectric Energy Harvesting using Buck Configuration	10.1109/siitme50350.2020.9292138
+332302	Loosely power flow control scheme for piezoelectric energy harvesting	10.1049/el.2010.2515
+332325	Trigger Circuits in Battery-less Multi-source Power Management Electronics for Piezoelectric Energy Harvesters☆	10.1016/j.proeng.2014.11.682
+332353	High Precision Hysteresis Controlled MPPT Circuit for Vibration Energy Harvesting	10.1109/apccas55924.2022.10090322
+332400	A Self-powered Multi-input P-SSHI Interface Circuit for Piezoelectric Energy Harvesting with Arbitrary Phase Difference	10.1109/iciea54703.2022.10006079
+332419	An active rectifier with optimal flip timing for the internal capacitor for piezoelectric vibration energy harvesting	10.1109/mwscas.2015.7282121
+332443	Comparison of Four Electrical Interfacing Circuits in Frequency Up-Conversion Piezoelectric Energy Harvesting	10.3390/mi13101596
+332457	A Resonant Synchronized Switch Harvesting Rectifier with Bias-Flip Charge Recycling for Piezoelectric Energy Harvesting 	10.1109/cicc60959.2024.10528989
+332469	A Bridge-Less Hybrid SSHI Rectifier With High Efficiency Over Wide Load Range for Piezoelectric Energy Harvesting	10.1109/jssc.2024.3520175
+332493	An Optimum Design of Clocked AC-DC Charge Pump Circuits for Vibration Energy Harvesting	10.3390/electronics9122031
+332511	A Self-Powered SICE Circuit for Piezoelectric Energy Harvesting With a Complete Charge Extraction Electronic Breaker	10.1109/tpel.2025.3560190
+332525	A Low-Power MCU-Based MPPT Architecture With a Fast Impedance Measurement for Broadband Piezoelectric Energy Harvesting	10.1109/tpel.2024.3434548
+332529	Correction to: Direct Parallel and Hybrid Power Control Scheme of a Low-Power PV and Piezoelectric Energy Harvesting Mod	10.1007/s42835-021-00722-8
+332530	A Synchronous Current Inversion and Energy Extraction Circuit for Electromagnetic Energy Harvesting Enhancement	10.1109/tcsi.2024.3430055
+332537	A Self-Powered DSSH Circuit with MOSFET Threshold Voltage Management for Piezoelectric Energy Harvesting	10.3390/mi14081639
+332548	A comparative analysis of parallel SSHI and SEH for bistable vibration energy harvesters	10.1088/1361-665x/ad0d10
+332561	An Efficient Interface Circuit for Miniature Piezoelectric Energy Harvesting with P-SSHC	10.1142/s0218126620200042
+332610	Three terminal piezoelectric energy harvester based on novel MPPT design	10.1109/powermems49317.2019.92321107155
+344541	Simultaneous Efficient Excitation of Multiple Higher-Order OAM Modes Using a Single Long-Period Fiber Grating	10.1109/jlt.2023.3284486
+365724	A High-Efficiency Parallel-SSHI Rectifier for Piezoelectric Energy Harvesting	10.1109/isocc50952.2020.9333099
+365745	Phase Delay Analysis of SP-SECE for Piezoelectric Vibration Energy Harvesting and Optimization	10.1109/ipemc-ecceasia60879.2024.10567584
+365746	Flipping Rectifiers for Piezoelectric Vibration Energy Harvesting	10.1109/isocc47750.2019.9027758
+365748	Piezoelectric Energy Harvesting using SSHI Technique	10.1109/siitme53254.2021.9663643
+365752	Adaptive FOCV MPPT for Piezoelectric Energy Harvesting Circuit	10.1109/newcas57931.2023.10198164
+365761	A Self-powered Extensible SECE Rectifier For Piezoelectric Energy Harvesting	10.23919/ipec-himeji2022-ecce53331.2022.9807178
+365765	Quasi-synchronous Charge Extraction for Improved Energy Harvesting from Highly Coupled Piezoelectric Transducers☆	10.1016/j.proeng.2014.11.589
+365770	A synchronous charge extraction piezoelectric energy harvesting circuit based on precision active control peak detection	10.1109/asicon.2017.8252466
+365778	An SSHC Circuit Integrated with an Active Rectifier for Piezoelectric Energy Harvesting	10.1109/mwscas.2019.8885264
+365799	Effect of Varying Threshold Voltage on Efficiency of CMOS Rectifiers for Piezoelectric Energy Harvesting Applications	10.1109/ccece47787.2020.9255679
+365801	A Self-Powered Multi-Input Interface Circuit for Piezoelectric Energy Harvesting Using SECE and One Shared Coupled Induc	10.1109/peas58692.2023.10394937
+365803	A Cross Regulation Reduced Multi-Output and Multi-VCR Piezoelectric Energy Harvesting System Using Shared Capacitors	10.1109/iscas48785.2022.9937938
+365805	A multi-input single-output Dickson-type AC/DC converter for vibration energy harvesting	10.1016/j.egyr.2021.08.070
+365815	A subthreshold digital maximum power point tracker for micropower piezoelectric energy harvesting applications	10.1109/vlsisoc.2011.6081610
+365820	A hybrid rectifier with dual-modes SECE method for piezoelectric energy harvesting	10.1587/elex.22.20250086
+365831	Design of power management chip for piezoelectric energy harvesting	10.1109/edssc.2014.7061123
+365876	A Reconfigurable Cold-Startup SSHI Rectifier with 4X Lower Input Amplitude Requirement for Piezoelectric Energy Harvesti	10.1109/iscas48785.2022.9937838
+365892	Self-powered SECE-based piezoelectric energy harvesting for sensor supply under shock excitations	10.1117/12.2557998
+365921	A Self-Powered Piezoelectric Energy Harvesting Interface with Wide Input Range in 65 nm CMOS Process	10.1080/03772063.2017.1375439
+365965	Optimized multi-step synchronous electric charge extraction via accurate electrical efficiency analysis	10.1088/1361-665x/ada599
+365981	A Self-Sensing Synchronous Electric Charge Extraction (SECE) Solution for Piezoelectric Energy Harvesting Enhancement	10.1109/apec42165.2021.9487209
+365996	A CMOS-Based Power Management Circuit with a Reconfigurable Rectifier and an LDO Regulator for Piezoelectric Energy Harv	10.3390/nanoenergyadv5020007
+366008	Practical implementation of piezoelectric energy harvesting synchronized switching schemes	10.1117/12.2009809
+366019	An Integrated Piezoelectric Energy Harvesting Interface Circuit with Adaptive S3BF Control	10.1109/iscas51556.2021.9401145
+366040	Optimization of Capacitor for Piezoelectric Energy Harvesting	10.1109/pedes.2018.8707531
+366075	A Self-Powered VDJT AC-DC Conversion Circuit for Piezoelectric Energy Harvesting Systems	10.3390/designs7040094
+366076	Design and Analysis of AMSCC for Piezoelectric Energy Harvesting	10.1142/s0218126617500839
+366098	An Efficient SSHI Interface circuit with Self-adaptive Switch Control for Piezoelectric Energy Harvesting	10.1145/3592307.3592343
+366111	A comparative study on the mechatronic and electronic self-powered synchronized switch interfaces for piezoelectric ener	10.1117/12.2219347
+366115	A mechanical solution of self-powered SSHI interface for piezoelectric energy harvesting systems	10.1117/12.2084208
+366144	An inductorless piezoelectric energy harvesting interface circuit using gyrator induced voltage flip technique	10.1108/cw-08-2020-0188
+366171	Topology network effects for DSSH circuit on vibration energy harvesting using piezoelectric materials	10.11591/ijeecs.v25.i2.pp721-731
+366269	Deep-red laser operation of cleaved single-crystal plates of Eu:CsGd(MoO4)2 molybdate.	10.1364/ol.491583
+366387	Efficient laser operation in cleaved single-crystal plates of Yb:KY(MoO4)2: A novel molybdate compound	10.1117/12.2555416
+376794	Second harmonic generation in single-crystal thin membranes of LiNbO3 fabricated by patterned He+ ion implantation	10.1109/cleo.2008.4551858
+381929	Improving a Piezoelectric Energy Harvester Output Using a Synchronized Switch Harvesting Design	10.1109/ppc40517.2021.9733126
+382465	Coupled Inductor Design Methodology to Improve Energy Transfer Efficiency in Active Cell Balancing Circuit using Multi-W	10.23919/icpe2019-ecceasia42246.2019.8797171
+382600	Si/WBG Hybrid Half-Bridge Converter Using Coupled Inductors for Power Quality Improvement and Control Simplification	10.1109/tpel.2023.3342133
+382604	Design of Fully Decoupled Planar Magnetic Integrated Three-Phase Harmonic Filter for the Grid-Connected Inverter System	10.1002/cta.4565
+382754	Experimental Study of a Two-Stage Interleaved Boost Converter with Litz Wire Inductor and Zero-Current Switching for Pho	10.3390/electronics14244929
+382783	CALCULATION OF THE RESONANT CONVERTERS CONTROL CHARACTERISTICS BY THE SUPERPOSITION METHOD	10.15407/techned2024.04.024
+415743	A Parellel-SSHI Rectifier for Piezoelectric Energy Harvesting	10.1109/icce-china.2018.8448404
+415752	Multi-input SECE circuit with isolated active rectifier for piezoelectric energy harvesting	10.1587/elex.20.20230157
+415760	A single-input dual-output rectifier for piezoelectric energy harvesting	10.1109/iecon.2017.8216123
+415782	An Adjustable-delay SSHC Method for Inductorless Load Regulation for Piezoelectric Energy Harvesting	10.1109/isne48910.2021.9493632
+415791	A triple-bias parallel SSHI rectifier for piezoelectric energy harvesting	10.1587/elex.16.20190025
+415803	A Fast Sampling Open-circuit Voltage Algorithm for Piezoelectric Energy Harvesting	10.1109/icta56932.2022.9963027
+415807	An Energy Harvester Circuit with Clock Booster for Piezoelectric Energy Harvesting	10.1109/icce-china.2018.8448412
+415811	A 8-channel Rectifier-Free SECE Circuit with 15nA/ch Quescient Current and 580% Efficiency Improvement for Ambient Vibra	10.1109/a-sscc48613.2020.9336133
+415812	A CMOS Power Management Unit with Undervoltage Lockout Circuit as Startup for Piezoelectric Energy Harvesting Applicatio	10.1109/isocc53507.2021.9613995
+415815	Reducing Power Losses with Piezoelectric Energy Harvesting Interface Circuit	10.1109/itc-cscc62988.2024.10628361
+415832	A Switched Capacitor Converter with Open Circuit Voltage MPPT Method for Piezoelectric Energy Harvesting	10.1109/icicm63644.2024.10814326
+415837	Ltspice Simulation of Non Linear Technique SSHI Serial and SSHI Parallel of Piezoelectric Vibration Energy Harvesting	10.35940/ijeat.b3266.0210321
+415838	Modeling and simulation of piezoelectric energy harvesting device coupled with self powered interface circuits	10.1063/1.5120922
+415852	An MPPT-Integrated Bias-Flip Rectifier for Piezoelectric Energy Harvesting	10.1109/esserc62670.2024.10719584
+415873	Design of a multi-input single-output step-up ac/dc converter with bipolar structure	10.1016/j.egyr.2020.10.041
+415876	Piezoelectric energy harvesting circuit using full-wave voltage doubling rectifier type series-synchronized switch harve	10.1109/iecon.2017.8216241
+415889	A 40 nA, 84% Efficient, PLL-based Rectifier-Less Power Switching Converter for Low-Voltage Piezoelectric Energy Harvesti	10.1109/newcas57931.2023.10198200
+415911	Zero Loss Active Rectifier with Op-Amp for Piezoelectric Acoustic Energy Harvesting Applications in 22nm FDSOI Technolog	10.1109/iscit63075.2024.10793666
+415915	A Modified Self-Powered S-SSHI Circuit with Dual Inductor for Piezoelectric Energy Harvesting	10.1109/indicon63790.2024.10958435
+415929	Self-Start Piezoelectric Energy Harvesting Circuit With Adjustable UVLO Converter for Wireless Sensor Network	10.1115/smasis2017-3796
+415943	Charge-biased Synchronized Triple Bias Flip Circuit for Piezoelectric Energy Harvesting	10.1109/iciea51954.2021.9516398
+415976	A Novel Rectifier Design for Piezoelectric Energy Harvesting Using Cross-Coupled Topology	10.1142/s0218126625503207
+415983	Bidirectional Thermoelectric Assisted Synchronous Charge Extraction Circuit Based on Buck Structure for Piezoelectric En	10.1088/1742-6596/2584/1/012096
+415990	A Miniature and High-efficiency Interface Circuit Based on SSHC for Piezoelectric Energy Harvesting	10.1109/edssc.2019.8754463
+416015	Auto-Tuned Transition Scheme in Bias-Flip Rectifier for Piezoelectric Energy Harvesting	10.1109/mwscas.2019.8885092
+416038	Design of Switched-Capacitor AC-DC Voltage Down-Converters for Micro-Watt Electrostatic Vibration Energy Harvesting	10.1109/newcas64648.2025.11106956
+416047	A Self-Powered P-SSHI Active Rectifier With Energy-Efficient Adaptive Switch Control for Piezoelectric Energy Harvesting	10.1109/iscas58744.2024.10558697
+416063	Self-powered synchronous asymmetric voltage flip and charge extraction technique for piezoelectric energy harvesting	10.1515/teme-2023-0171
+416068	A Sub-μA Quiescent Current Power Management System with SAR-based Adaptive MPPT for Piezoelectric Energy Harvesting	10.1109/mwscas.2019.8885146
+416069	Extensible piezoelectric energy harvesting circuit based on synchronous electric charge extraction with single inductor	10.1109/edssc.2019.8754252
+416092	IoT Enabled Smart Electric Vehicle System Integrating Energy Harvesting Adaptive Speed Control and Driver Safety Monitor	10.1109/aimla63829.2025.11040269
+416121	Design and Analysis of Double Voltage Self-Powered Synchronous Switch Interface Circuit for High Impedance Piezoelectric	10.1109/tim.2025.3553953
+416154	A Self-Powered Bipolar Rectifierless Series-SSHI Circuit With Dual-Polarity Energy Extraction for Piezoelectric Energy H	10.1109/tpel.2025.3577521
+416255	Comparative analysis of the effects of voltage drops in diodes and transistors on piezoelectric energy harvesting effici	10.1088/1361-665x/add06a
+416282	A Novel Centrally Symmetric Spiral-Nested Piezoelectric Energy Harvesting System and Its Management Circuit	10.1109/jsen.2025.3578615
+416285	A unified system-level simulation framework for energy harvesting, management, and application in plucking piezoelectric	10.1088/1361-665x/add8d4
+443037	Fascinating Structures within Slices from Dark Tourmaline Crystals	10.1080/00357529.2023.2213151
+443116	An Autonomous Interface Circuit Based on Self-Investing Synchronous Energy Extraction for Low Power Piezoelectric Energy	10.1088/1742-6596/1407/1/012043
+443130	Increased Piezoelectric Coupling Force in Autoparametric Excitation Harvester connecting to Self-powered Series and Para	10.1088/1742-6596/1407/1/012120
+443209	Investigation of High gain MIC power converter for multicrystal PV module employing fuzzy logic technique	10.7305/automatika.2017.02.953
+443293	Sun Tracking and Control Design for PV Solar energy system	10.33411/ijist/2022040507
+443814	Refractive index sensing at one wavelength via an active plasmonic device	10.1117/1.jnp.12.046011
+444034	Inductor Current Ripples Minimization in Coupled Inductor Single Input Triple Output Boost Converter by Gate Pulse Shift	10.1109/pedes49360.2020.9379760
+444087	Optimized Design for the 12-Pulse Uncontrolled Rectifier With a Coupling Interphase Reactor	10.1109/iciba50161.2020.9277173
+468898	A Review Paper on Battery Energy Storage System to Stabilize Transient Voltage and Frequency and Enhance Power Export Ca	10.55041/isjem05322
+539575	Corrections to "A Synchronized Switch Harvesting Rectifier With Reusable Storage Capacitors for Piezoelectric Energy Har	10.1109/jssc.2024.3349888
+539648	A self-resetting piezoelectric energy harvesting rectifier	10.1109/commad.2014.7038686
+539727	Piezoelectric Energy Harvesting Using Fully Integrated SECE Method: An Analytical Study of the Residual Voltage	10.1109/icecs66544.2025.11270520
+539728	An Inductor-less Step-Up Multi-Input Single-Output AC/DC Converter for Vibration Energy Harvesting	10.1002/tee.23281
+539759	A Cold-Start SECE and BUCK-SECE Hybrid Rectifier for Piezoelectric Energy Harvester	10.1109/asicon52560.2021.9620303
+539764	16.2 A Bias-Flip-Based Piezoelectric Energy Harvesting Interface with a Digital Track-and-Lock MPPT Achieving Sampling-F	10.1109/isscc49663.2026.11409246
+539800	A three-port integrated DC-DC converter for piezoelectric energy harvesting	10.1080/00150193.2021.1980333
+539810	Piezoelectric Energy Harvesting Interface Circuits based on The Synchronized Switch Harvesting on Inductor Technique	10.26182/cvwm-fz12
+539813	Design of Energy Harvesting Circuit for Low Power Application	10.51983/ajes-2018.7.2.2277
+539826	Implementation of Multi-Step Bias-Flip Rectifier for Piezoelectric Energy Harvesting	10.1109/icm52667.2021.9664914
+539870	Detailed analysis and optimized design of piezoelectric energy harvesting circuit	10.1109/spawda.2013.6841069
+539876	An Interface for Shock Inputs in Piezoelectric Energy Harvesting using Synchronous Electric Charge Extraction	10.1109/isocc50952.2020.9332936
+539881	Optimizing the Output Voltage of Piezoelectric Energy Harvesting with DC-DC Booster Circuit	10.1109/icaee58583.2023.10331500
+539895	A Synchronized Multiple Bias-Flip Interface Circuit for Piezoelectric Energy Harvesting Using Optimized Switched-Capacit	10.1109/peas58692.2023.10394710
+539902	A Self-Powered Voltage Doubling S-SSHI Circuit for Piezoelectric Energy Harvesting	10.1109/sgai64825.2025.11009903
+539907	A Fully Integrated Dual-Phase Switched-Capacitor Rectifier for Piezoelectric Energy Harvesting With High Power Extractio	10.1109/tcsii.2026.3691068
+539924	Self-Powered Parallel SSHI Interface for Bistable Piezoelectric Energy Harvesting	10.1109/newcas64648.2025.11107139
+539929	A 66.077-mW Output-Power PZE Energy Harvesting Circuit with Boost Converter Using Impedance Matching PWM/PFM Control	10.1109/iscaie61308.2024.10576449
+539962	Development of Hybrid Power System using Photovoltaic Generation and Piezoelectric Energy Harvesting Module	10.5370/kiee.2021.70.9.1413
+539978	A Single-Stage Synchronous Switch Regulating Rectifier with 93.3% End-to-End Efficiency and 15mV Output Ripple for Piezo	10.1109/cicc65509.2026.11509554
+540001	An Inductor-Less AC/DC Converter Using a Bipolar Cockcroft-Walton Multilier and a Cross-Coupled Charge Pump	10.1109/icpea49807.2020.9280117
+540027	Development and optimization of a CMOS-based energy management circuit for piezoelectric energy harvesting in IoT applic	10.1088/1742-6596/2938/1/012004
+540037	Parallel and Series Piezoelectric Circuit Energy Harvesting	10.1109/andescon61840.2024.10755711
+540052	Development of Op-Amp Based Piezoelectric Rectifier for Low Power Energy Harvesting Applications	10.1051/matecconf/201815001012
+540057	Analysis and Optimization of Sense-and-Set Piezoelectric Energy Harvesting Interface Circuits	10.1109/tvlsi.2024.3409668
+540065	A Zero-Crossing Detection Circuit for Energy Harvesting	10.1109/icsict49897.2020.9278357
+540067	An Improved Cold Startup Strategy with Bias-Flip Rectifier for Piezoelectric Energy Harvesting System	10.1109/iceaai64185.2025.10957509
+540077	SSHC With One Capacitor For Piezoelectric Energy Harvesting	10.1109/niles56402.2022.9942379
+540080	An Eigenvector-Based Computational Method for Power and Efficiency Analysis of Bias-Flip Circuits	10.1109/icecer65523.2025.11401046
+540091	A Self-Feeding-Priority SECE for Piezoelectric Energy Harvesting From Diverse Kinetic Energy	10.1109/tvlsi.2026.3687854
+540125	A Self-powered Synchronous Electric Charge Complete Extraction Interface Circuit With Superior Load-Independency for Pie	10.1109/ius62464.2025.11201854
+540140	A Synchronized Switch Harvesting on Capacitor and Inductor (SSHCI) Circuit for Piezoelectric Energy Harvesting	10.1587/elex.23.20250708
+540141	A Continuous MPPT Technique Independent of Inversion Factor for Piezoelectric Energy Harvesting	10.1109/jestpe.2025.3562852
+540147	An SSHI Rectifier with Energy-Investing Technique for Piezoelectric Energy Harvesting	10.1109/iscas56072.2025.11043648
+540158	Performance Enhancement with a Capacitor-Scaling Design for SSHC Piezoelectric Energy Harvesting Interfaces	10.1109/iscas48785.2022.9937764
+540167	A Scalable Piezoelectric Energy Harvesting Circuit with Single-Inductor Based on P-SSHI	10.1109/ciycee67631.2025.11309122
+540183	2kV SiC Full-Bridge Converter Power Stage Design for SST-Based Extreme Fast Chargers	10.1109/apec51134.2026.11516713
+540185	Analysis and Validation of Duty-Cycle-Based MPPT for Piezoelectric Energy Harvesting: Impact of Nonideal Losses on Optim	10.1109/tvlsi.2026.3689112
+540187	Fast FOCV MPPT Technique for Self-Powered PEH: Achieving Rapid Response and 99.99% Peak TE	10.1109/icta68203.2025.11329624
+540192	Load-Independent Split-S-SSHI With Envelope Tracking MPPT for Piezoelectric Energy Harvesting	10.1109/tcsi.2025.3635679
+540197	Optimization Study on Piezoelectric Energy Harvesting Interface Circuit	10.1109/ceepe62022.2024.10586327
+540206	Autonomous Self-Powered Bias-Flip Rectifier with On-Chip Flip Switch Timing Controller for Piezoelectric Energy Harvesti	10.1587/elex.23.20260026
+540216	A One-Step-Adjusting MPPT With 0.5-Cycle FOCV Sampling and DCB Monitoring for Self-Powered PEHs	10.1109/tcsi.2026.3671260
+540232	A Synchronous Current Inversion and Energy Extraction Circuit for Electromagnetic Energy Harvesting	10.1109/iscas58744.2024.10558233
+540239	Development of Self-Powered SSHI Interface Circuits Integrated with Low-Power Monolithic AC-DC Converters for Piezoelect	10.1109/mocast65744.2025.11083929
+540247	A 2-Mode Reconfigurable SSHI Rectifier with 3.2X Lower Cold-Start Requirement for Piezoelectric Energy Harvesting*	10.1109/icecs202256217.2022.9970776
+540253	An Efficient Review on MPPT Schemes Used in Piezoelectric Energy Harvesting	10.1109/ciscon66933.2025.11337274
+540255	Design of a Vibration Energy Harvesting Circuit With MPPT Control	10.6109/jkiice.2011.15.11.2457
+540263	Self-powered micro-watt level piezoelectric energy harvesting system with wide input voltage range	10.1007/s10470-018-1259-5
+540291	A MPPT Technique With Both Simultaneous and Individual Voltage Regulation for Multiinput Piezoelectric Energy Harvesting	10.1109/tie.2025.3539331
+540319	A Low-Power Flip signal Pulse Width Self-Adaptive Circuit for Piezoelectric Energy Harvesting	10.1109/icicm66614.2025.11315941
+540336	Study and implementation of a novel high-efficiency piezoelectric energy harvesting circuit	10.1002/cta.3852
+540337	Reduction of the Number of Circuit Blocks in the Control Signal Generation Circuits for the Piezoelectric Energy Harvest	10.1109/itc-cscc66376.2025.11137710
+540339	Analysis on One-Stage SSHC Rectifier for Piezoelectric Vibration Energy Harvesting
+540391	An energy conversion device with four-stroke structure based on saddle vibration	10.1088/1361-665x/ae16ee
+540406	Experimental Performance of a Two-Stage Cross-Coupled MOS-Based Circuit in the Solar and Piezoelectric Energy Harvesting	10.14483/23448393.23272
+540408	A Load-Independent Rectifier With Indirect Electric Charge Extraction for Piezoelectric Energy Harvesting	10.1109/tpel.2026.3682127
+540442	Multiparameter-Adaptive Hill-Climbing MPPT Based on Current Accumulation for Capacitor-Free Full Bridge Rectifier in Pie	10.1109/a-sscc67472.2025.11349523
+540445	Improvement of Power in Piezoelectric Energy Harvesting Systems Using the Synchronized Switch Harvesting Inductor (SSHI)	10.31763/simple.v6i1.103
+540450	Piezoelectric energy harvesting interface with fast open-circuit voltage sampling	10.55493/5003.v14i2.5062
+540475	A Self-Regulating Bias-Flip Rectifier for Piezoelectric Energy Harvesting	10.1109/tpel.2025.3616400
+540488	A Self-Sensing Synchronized-Switch Circuit for Multi-Input Piezoelectric Energy Harvesting	10.1109/apec51134.2026.11517017
+540539	Fully Integrated CSCR-based Single-Stage Piezoelectric Energy Harvesting Interface with Independent Positive-/Negative-C	10.1109/cicc65509.2026.11509603
+540559	An Inductor-Less Flipping-Capacitor S&P-SSHC Rectifier for Piezoelectric Energy Harvesting	10.1002/cta.4593
+540565	Research on the Optimization of Synchronous Switch Energy Harvesting Circuit Based on Capacitor	10.3390/electronics12194070
+540574	A Switched-Mode Time-Sharing Solution for Piezoelectric Energy Harvesting and Vibration Sensing	10.1109/iscas51556.2021.9401604
+540690	A Generalized Design Methodology for Multi-Input Collaborative-Flip Synchronized Switch Harvesting on Capacitors: From T	10.1109/tvlsi.2026.3680100
+540705	A High-Efficiency Energy Harvesting System for Low-Power Vibration Energy Sources	10.1109/jsen.2026.3651814
+540709	Piezoelectric Energy Harvesting at Circuit Resonance with Active Inductor (CRAI).	10.2174/2352096515666220603163301
+540717	Design and Analysis of Modified Diode Rectifier Circuit Suitable for Piezoelectric Energy Harvester for Biomedical Appli	10.14419/ijet.v7i3.16.16185
+540720	Impedance Modeling of Switched-Inductor Bias-Flip Piezoelectric Energy Harvesting Circuits	10.1109/iscas56072.2025.11043709
+540824	A Biased-SECE Interface for Piezoelectric Energy Harvesting with Geometric-Mean-Computational MPPT Achieving 99.9% MPPT 	10.1109/isscc49661.2025.10904519
+540830	A self-powered ultra-low-power intermittent-control SSHI circuit for piezoelectric energy harvesting	10.1108/cw-11-2020-0320
+540852	Edge-AI Powered Intelligent Waste Bins for Autonomous Urban ‎Waste Segregation and Recycling	10.14419/crxt0n36
+540872	Performance Analysis of SSHC Rectifiers used in Ultrasonic Wireless Power Transfer
+540927	ESO-based adaptive sliding mode control for DC-DC buck converters in track vibration energy harvesting	10.1063/5.0315664
+540930	A Fast Start-Up Dual Energy Harvesting IC with BatteryIndependent Synchronous Accumulated Electric Charge Extraction (SA	10.1109/a-sscc67472.2025.11349577
+540938	Synchronized switch piezoelectric energy harvesting using rotating magnetic ball and reed switches	10.1088/1361-665x/ac1f62
+540947	Self-powered maximum power point tracking system for ultralow-frequency piezoelectric energy harvesting	10.1063/5.0311471
+540985	A Fully Integrated Adaptive-MPP-Shifting Rectifier for Piezoelectric Energy Harvesting Outputting 580µW at 10V-VOC	10.1109/cicc63670.2025.10983131
+541028	Numerical Analysis of Comparison Highly Efficient Active Rectifier for Energy Harvesting Application	10.1109/isiea58478.2023.10212276
+541039	Optimization of an SSHC-based full active rectifier for piezoelectric energy harvesting	10.1007/s10470-023-02176-6
+542503	Deep-Red Laser Operation of Cleaved Single-Crystal Plates of Eu:$\text{CsGd}(\text{MoO}_{4})_{2}$ Molybdate	10.1109/cleo/europe-eqec57999.2023.10232217
+565147	Ultra-low-power intelligent PWM controller for vibration energy harvesting power supplies	10.1109/dcas.2009.5505734
+585598	Direct optimal resistance calculation MPPT algorithm for piezoelectric energy harvesting
+586345	A Self-Powered Parallel SSHI Interface for Vibration Energy Harvesting
+586570	Resistive Short-Circuit (RSC) strategy for wideband piezoelectric energy harvesting
+587736	A Comprehensive Analysis and Modeling of the Self-Powered Synchronous Switching Harvesting Circuit With Electronic Break	10.1109/tie.2017.2762640
+589200	A novel method of Peak Detecting for Self-Powered Synchronized Switch Harvesting on Inductance Using Reed Switch
+590456	Contactless Power Transfer System for High Power Piezoelectric Actuators in Aeronautical Applications	10.1109/apec.2013.6520754
+590836	An Integrated Magnetics Design for an Isolated ZVS Cuk Converter
+591749	Comparison of Two Autonomous AC-DC Converters for Piezoelectric Energy Scavenging Systems	10.1007/978-3-642-12267-5_4
+597142	Phase-matched second harmonic generation of an Nd: YAG laser in a 2-methyl-4-nitroaniline (MNA) single-crystal thin-film	10.1002/ecjb.4420710306
+599057	Performance enhancement by an improved compact design for self-powered synchronous switching harvesting circuits	10.1088/1742-6596/1052/1/012071
+600084	Performance of surge-induced synchronized switch harvesting on inductor as an efficient technique under strong electrome	10.1088/1361-665x/ad6366
+600150	Modified charge inversion and extraction switching strategies for a strongly coupled piezoelectric vibration energy harv	10.1177/1045389x251375743
+600355	Design and Development of Low Cost Solar Powered Automobile System for Eco-friendly Transportation	10.21921/jas.v8i04.7753
+601481	Phase Winding Configurations for Reduced Phase Current Ripple in a Multiphase Full-Bridge Inverter With Coupled Air-Core	10.1109/compel57166.2025.11121277
+601687	Power Gyrator for EV Charging Applications	10.1109/apec51134.2026.11517109
+601963	Coupled Inductor-Based ZVS Interleaved Buck Converter with Optimal Coupling Coefficient and Fully Digital BCM Control	10.3390/math14040643
+602065	Adjustment of the Coupling Coefficient in Transformers of LLC Resonant Converter Using Winding for Reducing Copper Losse	10.14243/jsaem.34.34
+602319	Optimization for Reconfigurable Six-Switch DAB Converter Based on Modulated Coupled Inductor	10.1109/ifeea66847.2025.11388261
+603137	Variable Coupling Coefficient Integrated Inductor	10.1109/tia.2023.3319310
+603187	Soft-Switching, Duty-Cycle-Extended Two-Phase Interleaved Buck with Positive Inductor Coupling for High-Density Consumer	10.3390/sym17122126
+603316	Use of Artificial Neural Network to Predict Duty Ratio in Two Sub-Modes of CI-SIDO Boost Converter	10.1109/pedes61459.2024.10961669
+603318	Geometric Algebra-Based Harmonic Analysis and Adaptive Virtual Resistance Control for Electric Vehicle Charging Converte	10.3390/wevj17050262
+603399	Improving the operation of an asymmetric inverter with magnetically coupled inductors for energy storage systems	10.20998/2074-272x.2025.4.07

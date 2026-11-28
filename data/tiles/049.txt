@@ -1,0 +1,563 @@
+717	Training Deep Neural Networks for the Inverse Design of Nanophotonic Structures	10.1021/acsphotonics.7b01377
+851	Deep learning for the design of photonic structures	10.1038/s41566-020-0685-y
+912	Nanophotonic particle simulation and inverse design using artificial neural networks	10.1126/sciadv.aar4206
+1607	Plasmonic nanostructure design and characterization via Deep Learning	10.1038/s41377-018-0060-7
+2073	Deep learning enabled inverse design in nanophotonics	10.1515/nanoph-2019-0474
+2181	Deep neural networks for the evaluation and design of photonic devices	10.1038/s41578-020-00260-1
+2393	Towards real-time photorealistic 3D holography with deep neural networks	10.1038/s41586-020-03152-0
+4236	Deep learning in nano-photonics: inverse design and beyond	10.1364/prj.415960
+5415	High-isolation CPW MEMS shunt switches. 2. Design	10.1109/22.904744
+5683	Simultaneous Inverse Design of Materials and Structures via Deep Learning: Demonstration of Dipole Resonance Engineering	10.1021/acsami.9b05857
+5711	Metasurface-enabled on-chip multiplexed diffractive neural networks in the visible	10.1038/s41377-022-00844-2
+6272	Deep Learning Meets Nanophotonics: A Generalized Accurate Predictor for Near Fields and Far Fields of Arbitrary 3D Nanos	10.1021/acs.nanolett.9b03971
+9824	Diffractive optical computing in free space	10.1038/s41467-024-45982-w
+10240	Tackling Photonic Inverse Design with Machine Learning	10.1002/advs.202002923
+10797	A Bidirectional Deep Neural Network for Accurate Silicon Color Design	10.1002/adma.201905467
+13591	Machine learning inverse problem for topological photonics	10.1038/s42005-018-0058-8
+14659	Learned rotationally symmetric diffractive achromat for full-spectrum computational imaging	10.1364/optica.394413
+17368	Geometric deep optical sensing	10.1126/science.ade1220
+19940	Single-shot Hyperspectral-Depth Imaging with Learned Diffractive Optics	10.1109/iccv48922.2021.00265
+22309	Benchmarking Five Global Optimization Approaches for Nano-optical Shape Optimization and Parameter Reconstruction	10.1021/acsphotonics.9b00706
+22453	Deep learning: a new tool for photonic nanostructure design	10.1039/c9na00656g
+23165	Deep Learning Reveals Underlying Physics of Light-Matter Interactions in Nanophotonic Devices	10.1002/adts.201900088
+23958	Elucidating the Behavior of Nanophotonic Structures through Explainable Machine Learning Algorithms	10.1021/acsphotonics.0c01067
+25198	Plasmonic colours predicted by deep learning	10.1038/s41598-019-44522-7
+25364	Intelligent designs in nanophotonics: from optimization towards inverse creation	10.1186/s43074-021-00044-y
+25743	High Speed Simulation and Freeform Optimization of Nanophotonic Devices with Physics-Augmented Deep Learning	10.1021/acsphotonics.2c00876
+28131	Free-form optimization of nanophotonic devices: from classical methods to deep learning	10.1515/nanoph-2021-0713
+30315	All-Optical Signal Processing of Vortex Beams with Diffractive Deep Neural Networks	10.1103/physrevapplied.15.014037
+30476	Meta-optic accelerators for object classifiers	10.1126/sciadv.abo6410
+31859	Plasmonic nanoparticle simulations and inverse design using machine learning.	10.1039/c9nr03450a
+33253	A data-efficient self-supervised deep learning model for design and characterization of nanophotonic structures	10.1007/s11433-020-1575-2
+34733	Deep neural network for plasmonic sensor modeling	10.1364/ome.9.003857
+34758	Benchmarking deep learning-based models on nanophotonic inverse design problems	10.29026/oes.2022.210012
+35363	Emerging role of machine learning in light-matter interaction	10.1038/s41377-019-0192-4
+36158	An improved tandem neural network for the inverse design of nanophotonics devices	10.1016/j.optcom.2020.126513
+37953	Deep learning-enabled compact optical trigonometric operator with metasurface	10.1186/s43074-022-00062-4
+38525	Physics-informed neural networks for imaging and parameter retrieval of photonic nanostructures from near-field data	10.1063/5.0072969
+40769	Physics-informed deep learning for fringe pattern analysis	10.29026/oea.2024.230034
+44869	Photonics Inverse Design: Pairing Deep Neural Networks With Evolutionary Algorithms	10.1109/jstqe.2019.2933796
+47450	Toward Ultralightweight Remote Sensing With Harmonic Lenses and Convolutional Neural Networks	10.1109/jstars.2018.2856538
+48726	Interfacing photonics with artificial intelligence: an innovative design strategy for photonic structures and devices ba	10.1364/prj.417693
+48769	Large-scale photonic inverse design: computational challenges and breakthroughs	10.1515/nanoph-2024-0127
+50933	Physics-informed recurrent neural network for time dynamics in optical resonances	10.1038/s43588-022-00215-2
+52971	Multiobjective and categorical global optimization of photonic structures based on ResNet generative neural networks	10.1515/nanoph-2020-0407
+53157	A newcomer’s guide to deep learning for inverse design in nano-photonics	10.1515/nanoph-2023-0527
+55587	InP-Based THz Beam Steering Leaky-Wave Antenna	10.1109/tthz.2020.3039460
+56832	MetaNet: a new paradigm for data sharing in photonics research.	10.1364/oe.388378
+59622	The inverse design of structural color using machine learning.	10.1039/c9nr06127d
+59646	Black-Box Optimization Revisited: Improving Algorithm Selection Wizards Through Massive Benchmarking	10.1109/tevc.2021.3108185
+60738	Orbital angular momentum-mediated machine learning for high-accuracy mode-feature encoding	10.1038/s41377-024-01386-5
+61150	Deep reinforcement learning empowers automated inverse design and optimization of photonic crystals for nanoscale laser 	10.1515/nanoph-2022-0692
+61625	Advancing statistical learning and artificial intelligence in nanophotonics inverse design	10.1515/nanoph-2021-0660
+62205	РЕКОНСТРУКЦИЯ ИЗОБРАЖЕНИЙ В ДИФРАКЦИОННО-ОПТИЧЕСКИХ СИСТЕМАХ НА ОСНОВЕ СВЕРТОЧНЫХ НЕЙРОННЫХ СЕТЕЙ И ОБРАТНОЙ СВЕРТКИ	10.18287/2412-6179-2017-41-6-875-887
+64626	A deep learning method for empirical spectral prediction and inverse design of all-optical nonlinear plasmonic ring reso	10.1038/s41598-024-56522-3
+65306	Applied Artificial Intelligence in Materials Science and Material Design	10.1002/aisy.202400986
+69195	Optical generative models	10.1038/s41586-025-09446-5
+69215	Full and Partial Cloaking in Electromagnetic Scattering	10.1007/s00205-016-1035-6
+70495	Unlabeled Far-Field Deeply Subwavelength Topological Microscopy (DSTM)	10.1002/advs.202002886
+71942	Accurate inverse design of Fabry-Perot-cavity-based color filters far beyond sRGB via a bidirectional artificial neural 	10.1364/prj.415141
+72317	Learning Wavefront Coding for Extended Depth of Field Imaging	10.1109/tip.2021.3060166
+72800	Mapping the design space of photonic topological states via deep learning.	10.1364/oe.398926
+72846	Deep Neural Networks for Inverse Design of Nanophotonic Devices	10.1109/jlt.2021.3050083
+72868	Manifold Learning for Knowledge Discovery and Intelligent Inverse Design of Photonic Nanostructures: Breaking the Geomet	10.1021/acsphotonics.1c01888
+73377	Deep learning for the design of nano-photonic structures	10.1109/iccphot.2018.8368462
+74717	Topological encoding method for data-driven photonics inverse design.	10.1364/oe.387504
+74733	Data-driven acceleration of photonic simulations	10.1038/s41598-019-56212-5
+74853	Inverse design of nanophotonic devices enabled by optimization algorithms and deep learning: recent achievements and fut	10.1515/nanoph-2024-0536
+75330	Enhancing Adjoint Optimization-Based Photonic Inverse Design with Explainable Machine Learning	10.1021/acsphotonics.1c01636
+75351	Design of Compact Meta-Crystal Slab for General Optical Convolution	10.1021/acsphotonics.1c02005
+75952	Inverse design of structural color: finding multiple solutions via conditional generative adversarial networks	10.1515/nanoph-2022-0095
+76571	Deep Learning for Design and Retrieval of Nano-photonic Structures	10.48550/arxiv.1702.07949
+78407	Information hiding cameras: optical concealment of object information into ordinary images	10.1126/sciadv.adn9420
+79683	Artificial Intelligence for Conjugated Polymers	10.1021/acs.chemmater.3c02358
+80637	Orbital angular momentum detection based on diffractive deep neural network	10.1016/j.optcom.2019.03.059
+83494	Photonic Inverse Design with Neural Networks: The Case of Invisibility in the Visible	10.1103/physrevapplied.14.024054
+84510	MEMS single-pole double-throw (SPDT) X and K-band switching circuits	10.1109/mwsym.2001.966897
+85456	Advanced beam shaping for laser materials processing based on diffractive neural networks.	10.1364/oe.459460
+85466	Diffractive Deep Neural Network for Optical Orbital Angular Momentum Multiplexing and Demultiplexing	10.1109/jstqe.2021.3077907
+85479	Orbital angular momentum deep multiplexing holography via an optical diffractive neural network.	10.1364/oe.447337
+87023	Strategical Deep Learning for Photonic Bound States in the Continuum	10.1002/lpor.202100658
+88783	Deep learning for topological photonics	10.1080/23746149.2022.2046156
+88801	Inverse design of grating couplers using the policy gradient method from reinforcement learning	10.1515/nanoph-2021-0332
+90765	Hybrid diffractive optics design via hardware-in-the-loop methodology for achromatic extended-depth-of-field imaging.	10.1364/oe.461549
+91585	Enhancing adjoint optimization-based photonics inverse design with explainable machine learning	10.1021/acsphotonics.1c01636
+94580	Digital optics and optical intelligent agent	10.1063/5.0271341
+96140	Towards smart optical focusing: deep learning-empowered dynamic wavefront shaping through nonstationary scattering media	10.1364/prj.415590
+97508	Deep Learning for Photonic Design and Analysis: Principles and Applications	10.3389/fmats.2021.791296
+97743	Design framework for metasurface optics-based convolutional neural networks.	10.1364/ao.421844
+98383	Nanophotonic inverse design with deep neural networks based on knowledge transfer using imbalanced datasets	10.1364/oe.435427
+98616	Predictability of Localized Plasmonic Responses in Nanoparticle Assemblies	10.1002/smll.202100181
+98628	Inverse design in quantum nanophotonics: combining local-density-of-states and deep learning	10.1515/nanoph-2022-0746
+100618	SurCo: Learning Linear Surrogates For Combinatorial Nonlinear Optimization Problems	10.48550/arxiv.2210.12547
+100675	A comprehensive deep learning method for empirical spectral prediction and its quantitative validation of nano-structure	10.1038/s41598-023-28076-3
+100930	Polarization-selective unidirectional and bidirectional diffractive neural networks for information security and sharing	10.1038/s41467-025-59763-6
+102123	122-GHz chip-to-antenna wire bond interconnect with high repeatability	10.1109/mwsym.2012.6258339
+104026	Hybrid Inverse Design of Photonic Structures by Combining Optimization Methods with Neural Networks	10.1016/j.photonics.2022.101073
+104957	Wide-angle spectral filter for energy-saving windows designed by quantum annealing-enhanced active learning	10.1016/j.xcrp.2024.101847
+105924	Dynamic mutation enhanced particle swarm optimization for optical wavefront shaping.	10.1364/oe.425615
+107479	Simultaneous inverse design continuous and discrete parameters of nanophotonic structures via back-propagation inverse n	10.1016/j.optcom.2020.126641
+108651	Deep neural network for designing near- and far-field properties in plasmonic antennas	10.1364/ome.428772
+110330	Orbital angular momentum optical communications enhanced by artificial intelligence	10.1088/2040-8986/ac8108
+111117	Multifunctional inverse sensing by spatial distribution characterization of scattering photons	10.29026/oea.2019.190019
+111303	Deep Learning for Bayesian Optimization of Scientific Problems with High-Dimensional Structure
+111379	Secure Optical Image Communication Using Double Random Transformation and Memristive Chaos	10.1109/jphot.2022.3233129
+111703	Metasurface-Based Optical Neural Network and its Application in Next-Generation Optical Communications and Networks	10.1109/jlt.2025.3592022
+118935	Learning and Predicting Photonic Responses of Plasmonic Nanoparticle Assemblies via Dual Variational Autoencoders.	10.1002/smll.202205893
+119615	Strategical Deep Learning for Photonic Bound States in the Continuum (Laser Photonics Rev. 16(10)/2022)	10.1002/lpor.202100658
+119637	Deep Learning and Adjoint Method Accelerated Inverse Design in Photonics: A Review	10.3390/photonics10070852
+121089	Using a Neural Network to Improve the Optical Absorption in Halide Perovskite Layers Containing Core-Shells Silver Nanop	10.3390/nano9030437
+121143	Metric Learning: Harnessing the Power of Machine Learning in Nanophotonics	10.1021/acsphotonics.2c01331
+121144	Sample-efficient inverse design of freeform nanophotonic devices with physics-informed reinforcement learning	10.1515/nanoph-2023-0852
+121163	Machine learning-enabled globally guaranteed evolutionary computation	10.1038/s42256-023-00642-4
+122876	Deep Learning-Based Imaging using Single-Lens and Multi-Aperture Diffractive Optical Systems	10.1109/iccvw.2019.00491
+124256	Nanophotonic structure inverse design for switching application using deep learning	10.1038/s41598-024-72125-4
+124288	Accelerated photonic design of coolhouse film for photosynthesis via machine learning	10.1038/s41467-024-54983-8
+124525	On-chip integration of metasurface-doublet for optical phased array with enhanced beam steering	10.1515/nanoph-2022-0697
+125667	Inverse design of an on-chip optical response predictor enabled by a deep neural network	10.1364/oe.480644
+127626	Deep learning-based video stream reconstruction in mass-production diffractive optical systems	10.18287/2412-6179-co-834
+128959	Time Reversal Differentiation of FDTD for Photonic Inverse Design	10.1021/acsphotonics.3c00694
+129013	Merging automatic differentiation and the adjoint method for photonic inverse design	10.1088/2632-2153/ad5411
+129380	Hybrid Frameworks Integrating Deep Learning and Optimization Methods for Inverse Design in Nanophotonics.	10.1021/acsami.5c03196
+130390	Robust inverse-design of scattering spectrum in core-shell structure using modified denoising autoencoder neural network	10.1364/oe.27.036276
+132597	Hybrid Refractive-Diffractive Lens with Reduced Chromatic and Geometric Aberrations and Learned Image Reconstruction	10.3390/s23010415
+138418	Efficient inverse design and spectrum prediction for nanophotonic devices based on deep recurrent neural networks	10.1088/1361-6528/abff8d
+139560	Quantum-inspired genetic algorithm for designing planar multilayer photonic structure	10.1038/s41524-024-01438-9
+143717	Polarized deep diffractive neural network for classification, generation, multiplexing and de-multiplexing of orbital an	10.1364/oe.463137
+145113	Deep learning in photonics: introduction	10.1364/prj.428702
+145355	Physics-Guided Neural-Network-Based Inverse Design of a Photonic-Plasmonic Nanodevice for Superfocusing.	10.1021/acsami.2c05083
+147458	Applying Machine Learning to the Optics of Dielectric Nanoblobs	10.1002/adpr.202000068
+150051	Design of Cascaded Diffractive Optical Elements for Optical Beam Shaping and Image Classification Using a Gradient Metho	10.3390/photonics10070766
+151499	Topological nanophotonics and artificial neural networks	10.1088/1361-6528/abd508
+152429	Meta-Optics Based Parallel Convolutional Processing for Neural Network Accelerator	10.1002/lpor.202300984
+156322	Rapid all-in-focus imaging via physical neural network optical encoding	10.1016/j.optlaseng.2023.107520
+156606	Compensating the distorted OAM beams with near zero time delay	10.1063/5.0096303
+158228	Inverse design of photonic nanostructures using dimensionality reduction: reducing the computational complexity.	10.1364/ol.425627
+158653	Asymmetric CycleGANs for inverse design of photonic metastructures	10.1063/5.0159264
+158662	A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures	10.1117/12.3052639
+158724	Semi-Supervised Learning Leveraging Denoising Diffusion Probabilistic Models for the Characterization of Nanophotonic De	10.1002/lpor.202300998
+160623	Comparison of Different Neural Network Architectures for Plasmonic Inverse Design	10.1021/acsomega.1c02165
+160800	Machine Learning in Interpolation and Extrapolation for Nanophotonic Inverse Design	10.1021/acsomega.2c04526
+163794	Optical diffractive deep neural network-based orbital angular momentum mode add-drop multiplexer.	10.1364/oe.441905
+163804	Diffractive deep neural network based adaptive optics scheme for vortex beam in oceanic turbulence.	10.1364/oe.462241
+164420	Deep Learning Enabled Nanophotonics	10.5772/intechopen.93289
+165625	Deep learning in light-matter interactions	10.1515/nanoph-2022-0197
+165757	An illustrated tutorial on global optimization in nanophotonics	10.1364/josab.506389
+166506	Physics-informed reinforcement learning for sample-efficient optimization of freeform nanophotonic devices
+169633	Reconfigurable 4 pole bandstop filter based on RF-MEMS-loaded split ring resonators	10.1109/mwsym.2010.5517736
+170143	Data-driven concurrent nanostructure optimization based on conditional generative adversarial networks	10.1515/nanoph-2022-0005
+170255	Prediction and Inverse Design of Structural Colors of Nanoparticle Systems via Deep Neural Network	10.3390/nano11123339
+171535	Compressed Meta-Optical Encoder for Image Classification	10.48550/arxiv.2406.06534
+173776	Engineering of multiple bound states in the continuum by latent representation of freeform structures	10.1364/prj.415655
+174045	Benchmarking of Machine Learning Methods for Multiscale Thermal Simulation of Integrated Circuits	10.1109/tcad.2022.3216549
+174559	Cylindrical vector beam multiplexing for radio-over-fiber communication with dielectric metasurfaces.	10.1364/oe.406300
+180287	Camera Geometric Calibration Using Dynamic Single-Pixel Illumination With Deep Learning Networks	10.1109/tcsvt.2019.2927550
+182842	Measuring complex refractive index through deep-learning-enabled optical reflectometry	10.1088/2053-1583/acc59b
+183007	Vision transformer empowered physics-driven deep learning for omnidirectional three-dimensional holography.	10.1364/oe.519400
+185652	Nanophotonic Inverse Design Using Artificial Neural Network	10.1364/fio.2017.fth4a.4
+188166	Projecting colorful images through scattering media via deep learning.	10.1364/oe.504156
+189673	Focus shaping of high numerical aperture lens using physics-assisted artificial neural networks.	10.1364/oe.421354
+189701	Power-balanced hybrid optics boosted design for achromatic extended depth-of-field imaging via optimized mixed OTF.	10.1364/ao.434852
+192037	A general machine learning-based approach for inverse design of one-dimensional photonic crystals toward targeted visibl	10.1016/j.optcom.2022.127920
+192167	Photonic-assisted 2-D terahertz beam steering enabled by a LWA array monolithically integrated with a BFN.	10.1364/oe.468200
+192268	Open-Source Computational Photonics with Auto Differentiable Topology Optimization	10.3390/math10203912
+192554	HiLAB: A Hybrid Inverse-Design Framework	10.1002/smtd.202500975
+195388	Physical Information-Embedded Deep Learning for Forward Prediction and Inverse Design of Nanophotonic Devices	10.1109/jlt.2021.3103758
+196801	Integrated active antennas on silicon	10.1109/sbmomo.1997.646862
+199920	Cryptoanalysis of the modified diffractive-imaging-based image encryption by deep learning attack	10.1080/09500340.2020.1862329
+202390	Prediction of optical specifications through ANN model to design a monochromatic optical filter for all three optical wi	10.1016/j.ijleo.2019.163314
+203014	Hybrid Supervised and Reinforcement Learning for the Design and Optimization of Nanophotonic Structures	10.48550/arxiv.2209.04447
+203287	Inverse Design of FBG-Based Optical Filters Using Deep Learning: A Hybrid CNN-MLP Approach	10.1109/jlt.2025.3534275
+206046	Inverse Design of Unidirectional Transmission Nanostructures Based on Unsupervised Machine Learning	10.1002/adom.202200127
+206198	Inverse design of an optical film filter by a recurrent neural adjoint method: an example for a solar simulator	10.1364/josab.424724
+206271	Deep-learning enabled photonic nanostructure discovery in arbitrarily large shape sets via linked latent space represent	10.1039/d4dd00107a
+209247	CSRR DGS-Based Bandpass Negative Group Delay Circuit Design	10.1109/access.2023.3249968
+209675	An asymmetric image encryption algorithm based on integer wavelet transformation and elliptic curve cryptography	10.37190/oa/210109
+214464	Predictive AI platform on thin film evaporation in hierarchical structures	10.1016/j.ijheatmasstransfer.2021.121116
+214534	Deep learning for nano-photonic materials - The solution to everything!?	10.1016/j.cossms.2023.101129
+214869	Active Physics-Informed Deep Learning: Surrogate Modeling for Nonplanar Wavefront Excitation of Topological Nanophotonic	10.1021/acs.nanolett.4c05120
+218545	A Hybrid Strategy for the Discovery and Design of Photonic Nanostructures	10.48550/arxiv.1902.02293
+218717	Deep learning-driven forward and inverse design of nanophotonic nanohole arrays: streamlining design for tailored optica	10.1039/d4nr03081h
+221762	Machine learning enables the design of a bidirectional focusing diffractive lens.	10.1364/ol.489535
+221886	Employing Artificial Neural Networks to Identify Reaction Coordinates and Pathways for Self-Assembly.	10.1021/acs.jpcb.2c02232
+223659	Application of a neural network for calculating the surface relief of a different level two-zone lens with an increased 	10.1117/12.2565993
+223774	Top three intelligent algorithms for OAM mode recognitions in optical communications	10.1088/2631-8695/ad61bc
+224107	Convolutional neural network-based colloidal self-assembly state classification.	10.1039/d3sm00139c
+224412	Data driven approaches in nanophotonics: A review of AI-enabled metadevices	10.1039/d5nr02043c
+224866	Ultra-compact integrated photonic devices enabled by machine learning and digital metamaterials	10.1364/osac.417729
+227374	Potential of edge machine learning for instrumentation.	10.1364/ao.445798
+227504	Neural Inverse Design of Nanostructures (NIDN)	10.1038/s41598-022-26312-w
+227796	Tight Focusing Holographic Network Enables 3D Real Time and Accurate Light Field Modulation	10.1002/lpor.202401742
+227917	Physics-guided and fabrication-aware inverse design of photonic devices using diffusion models	10.48550/arxiv.2504.17077
+227918	Artificial intelligence-empowered functional design of semi-transparent optoelectronic and photonic devices via deep Q-l	10.1038/s41598-025-94586-x
+231284	Designing nanophotonic structures using conditional-deep convolutional generative adversarial networks	10.48550/arxiv.1903.08432
+232065	Toward Machine-Learning-Accelerated Design of All-Dielectric Magnetophotonic Nanostructures	10.1021/acsami.4c06740
+232187	Inverse Design of Nanophotonic Devices Using Generative Adversarial Networks with the Sim-NN Model and Self-Attention Me	10.3390/mi14030634
+232290	Inverse design of octagonal plasmonic structure for switching using deep learning	10.1016/j.rinp.2025.108197
+236605	NIDN: Neural Inverse Design of Nanostructures	10.1038/s41598-022-26312-w
+237902	Diffraction deep neural network based orbital angular momentum mode recognition scheme in oceanic turbulence	10.1088/1674-1056/ac935e
+237914	Low-Loss Parowax-Imprinted Diffractive Neural Network for Orbital Angular Momentum Terahertz Holographic Imaging	10.1002/adpr.202400169
+237963	Design and experimental research of orbital angular momentum multiplexing holography based on optical diffraction neural	10.1364/oe.538350
+237982	Depth Estimation From a Single Optical Encoded Image Using a Learned Colored-Coded Aperture	10.1109/tci.2024.3396700
+239682	Adaptive Kernel Design for Bayesian Optimization Is a Piece of CAKE with LLMs	10.48550/arxiv.2509.17998
+241451	Optimized Design of Multi-layer Nano-photonic Structures for Selective Absorption Applications by Artificial Neural Netw	10.1007/s11468-020-01327-z
+241900	On the Importance of Calibration in Semi-supervised Learning	10.48550/arxiv.2210.04783
+243364	Inverse design of ultracompact multi-focal optical devices by diffractive neural networks.	10.1364/ol.460186
+243698	Neural network-assisted meta-router for fiber mode and polarization demultiplexing	10.1515/nanoph-2024-0338
+246339	Machine Learning Optimization of Surface-Normal Optical Modulators for SWIR Time-of-Flight 3-D Camera	10.1109/jstqe.2018.2854566
+247246	Graphic-processable deep neural network for the efficient prediction of2D diffractive chiral metamaterials	10.1364/ao.428581
+254068	Elimination of varying chromatic aberrations based on diffractive optics.	10.1364/oe.480628
+254135	Depth of field expansion method for integral imaging based on diffractive optical element and CNN.	10.1364/oe.503056
+255764	Digital Modeling on Large Kernel Metamaterial Neural Network	10.48550/arxiv.2307.11862
+256062	Machine learning to optimize additive manufacturing for visible photonics	10.1515/nanoph-2022-0815
+258845	Tackling multimodal device distributions in inverse photonic design using invertible neural networks	10.1088/2632-2153/acd619
+259008	Deep Learning Empowered Synthetic Dimension Dynamics	10.1117/1.ap.6.2.026005
+259332	Physics-model-based neural networks for inverse design of binary phase planar diffractive lenses.	10.1364/ol.484739
+259426	Optical color routing enabled by deep learning.	10.1039/d4nr00105b
+259464	Recent advances in the inverse design of silicon photonic devices and related platforms using deep generative models	10.7717/peerj-cs.2895
+259563	Inverse Design of Plasmonic Nanostructures Using Machine Learning for Optimized Prediction of Physical Parameters	10.3390/photonics12060572
+259730	Optimizing Photonic Structures with Large Language Model Driven Algorithm Discovery	10.1145/3712255.3734288
+259770	Artificial intelligence driven laser parameter search: Inverse design of photonic surfaces using greedy surrogate-based 	10.1016/j.engappai.2024.109971
+259796	Photonics-Driven Real-Time Holography: Generating Holograms with Extended Depth of Focus Using Diffractive Neuron Networ	10.1021/acsphotonics.4c01425
+260490	Intelligent metasurfaces can recognize objects	10.1038/s41377-022-00902-9
+260725	Reconfigurable optical neural networks with Plug-and-Play metasurfaces	10.29026/oea.2024.240057
+264064	Mapping the global design space of nanophotonic components using machine learning pattern recognition	10.31219/osf.io/xmnjs
+265413	PCA-Enhanced Autoencoders for Nonlinear Dimensionality Reduction in Low Data Regimes	10.21428/594757db.05a13011
+268404	Virtual draw of microstructured optical fiber based on physics-informed neural networks	10.1364/oe.518238
+270381	Evaluation and Design of Colored Silicon Nanoparticle Systems Using a Bidirectional Deep Neural Network	10.3390/nano12152715
+273179	Deep optics: joint design of optics and image recovery algorithms for domain specific cameras	10.1145/3388769.3407486
+274763	Terahertz Technology-Emerging Trends and Application Viewpoints	10.1016/b978-0-12-818556-8.00005-7
+274940	Hybrid inverse design scheme for nanophotonic devices based on encoder-aided unsupervised and supervised learning.	10.1364/oe.505089
+277958	Spectral splitting and concentration of broadband light using neural networks	10.1063/5.0042532
+279181	EngiBench: A Framework for Data-Driven Engineering Design Research	10.48550/arxiv.2508.00831
+279319	Accurate Design of Topological Rainbow Concentrator Using Deep Neural Networks	10.1109/lpt.2023.3331978
+279447	Transfer Learning-Assisted Inverse Modeling in Nanophotonics Based on Mixture Density Networks	10.1109/access.2024.3383790
+285950	Scaling Up Wave Calculations with a Scattering Network	10.34133/icomputing.0098
+286307	Simultaneous inverse design of materials and parameters of core-shell nanoparticle via deep-learning: Demonstration of d	10.48550/arxiv.1904.02848
+286369	Multi-solution inverse design in photonics using generative modeling	10.1364/josab.502923
+286971	Unified neural network model for predicting optical responses in gold nanostructures	10.1063/5.0249206
+291496	Dual-band electro-optically steerable antenna	10.1088/2040-8986/acf1ae
+292406	Scaling Up Wave Calculations with a Scattering Network	10.34133/icomputing.0098
+295441	Efficiently Access Diffusion Fisher: Within the Outer Product Span Space	10.48550/arxiv.2505.23264
+295624	Towards multi-aperture imaging using diffractive lens	10.1117/12.2526923
+295635	Color imaging using a system based on 3 diffractive lenses	10.18287/2412-6179-co-1258
+295792	Port-controllable routing of orbital angular momentum modes using a rotatable diffractive neural network	10.1007/s11433-024-2637-4
+301223	High-accuracy inverse optical design by combining machine learning and knowledge-depended optimization	10.1088/2040-8986/abb1ce
+303201	AI-Based Photonic Inverse Design: Hugely Polarization-Selective Multilayered Scatterers	10.1364/josab.545930
+303246	Photonic modes prediction via multi-modal diffusion model	10.1088/2632-2153/ad743f
+303332	Combining Bayesian Optimization, Singular Value Decomposition, and Machine Learning for Advanced Optical Design	10.1021/acsphotonics.4c02157
+303697	Bounds as blueprints: towards optimal and accelerated photonic inverse design.	10.1364/oe.585505
+305323	Metasurface-generated large and arbitrary analog convolution kernels for accelerated machine vision	10.48550/arxiv.2409.18614
+305461	Metasurface-based single-pixel recognition through scattering media	10.1063/5.0250589
+305612	A Neuro Metasurface Mode-Router for Fiber Mode Demultiplexing and Communications	10.1016/j.eng.2024.11.012
+309716	Finding discrete symmetry groups via machine learning.	10.1103/physreve.110.045304
+309909	Forward Prediction and Inverse Design of Nanophotonic Devices Based on Capsule Network	10.1109/jphot.2022.3182050
+311043	Inverse Design of Nanophotonic Devices using Deep Neural Networks	10.1364/acpc.2020.su1a.1
+311621	A nested U-shaped network for accurately predicting directional scattering of all-dielectric nanostructures	10.1364/ol.472133
+311762	Color optimization of a core-shell nanoparticles layer using machine learning techniques	10.1016/j.rio.2022.100334
+311902	From maxwell’s equations to artificial intelligence: The evolution of physics-guided AI in nanophotonics and electromagn	10.1016/j.optlastec.2025.113828
+312025	Applications of Terahertz Technology: A Comprehensive Review of Advances and Future Prospects	10.5772/intechopen.1008569
+312346	Transfer Learning for Nanophotonics	10.1109/phosst.2019.8794982
+312529	Two-photon nanolithography of sub-micrometer thickness microlenses designed by NPCC assisted Rayleigh Sommerfeld diffrac	10.1364/oe.551770
+312852	Scoring-Based Genetic Algorithm for Wavefront Shaping to Optimize Multiple Objectives	10.3390/jimaging9020049
+312977	Tandem neural network-assisted inverse design of highly efficient diffractive slanted waveguide grating.	10.1364/oe.514502
+317762	Computational Multifocal Near-Eye Display with Hybrid Refractive-Diffractive Optics	10.1109/icmew46912.2020.9106014
+317853	Tailoring optical vortex beams based on diffractive neural networks for high-quality ring-core fiber coupling.	10.1364/ol.560885
+317855	Tailoring Perfect Optical Vortex Combs Based on Diffractive Neural Networks	10.1002/lpor.202502383
+318915	Spectral domain inverse design for accelerating nanocomposite metamaterials discovery	10.1364/ome.9.004765
+320962	Forward modeling for metamaterial design using feature-based machine learning	10.1117/12.2621890
+321087	Physics-Informed Neural Networks in Electromagnetic and Nanophotonic Design
+324578	Chapter 9. Machine Learning at the (Nano)materials-biology Interface	10.1039/9781839160233-00206
+325609	The accelerated design of the nanoantenna arrays by deep learning	10.1088/1361-6528/ac8109
+326042	Discovering nonlinear resonances through physics-informed machine learning	10.1364/josab.430206
+326116	Machine-Engineered Active Disorder for Digital Photonics	10.1002/adom.202102642
+326767	Inverse Design of Photonic Structures Using Automatic Differentiable Rigorous Diffraction Interface Theory	10.1364/cleo_at.2023.jtu2a.119
+327276	Inverse Design of One-Dimensional Topological Photonic Systems Using Deep Learning	10.3103/s1541308x24010047
+327828	Accelerated time-domain simulation of complex photonic structures with a Data-Aware Fourier Neural Operator	10.1016/j.optcom.2025.132838
+329986	Feature-enhanced X-ray imaging using fused neural network strategy with designable metasurface	10.1515/nanoph-2023-0402
+330257	Deep neural network for color prediction from dielectric metasurface and inverse design of corresponding color filter	10.1364/ome.570813
+335565	Inverse Design of Nanophotonic Structures Using a Hybrid Dimensionality Reduction Technique	10.1364/fio.2020.fm2a.1
+335993	Artificial neural networks for inverse design of resonant nanophotonic components with oscillatory loss landscapes	10.1515/9783110710687-029
+336648	AutoSciLab: A Self-Driving Laboratory for Interpretable Scientific Discovery	10.1609/aaai.v39i1.31990
+337755	Deep learning framework for predicting the optical properties of aperture structures	10.1364/josab.557381
+338603	Deep Learning Driven Data Processing, Modeling, and Inverse Design for Nanophotonics	10.1002/9783527833030.ch7
+338928	A Quick Method for Predicting Reflectance Spectra of Nanophotonic Devices via Artificial Neural Network	10.3390/nano13212839
+338948	Inverse binary optimization of convolutional neural network in active learning efficiently designs nanophotonic structur	10.1038/s41598-025-99570-z
+340050	Hybrid design of spectral splitters and concentrators of light for solar cells using iterative search and neural network	10.1016/j.photonics.2021.100987
+340111	Large-Area Fabrication-aware Computational Diffractive Optics	10.1145/3763358
+340666	Physics-informed deep learning for plasmonic sensing of nanoscale protein dynamics in solution	10.1126/sciadv.adw0783
+342889	Self-driving lab discovers principles for steering spontaneous emission	10.1038/s41467-025-66916-0
+345816	Deep learning-based image reconstruction for multi-aperture diffractive lens	10.1088/1742-6596/1368/5/052031
+345891	End-to-end hybrid infrared imaging system design with thermal analysis.	10.1364/oe.550309
+345900	Sub-THz 3D printed lens based on diffractive neural network for low-cost detection of orbital angular momentum states	10.1002/mop.33700
+345953	End-to-end physics-informed deep neural network optimization of sub-Nyquist lenses.	10.1364/oe.498217
+345959	Machine learning meets singular optics: speckle-based structured light demultiplexing	10.1117/12.3013401
+345976	Learning Point Spread Function Invertibility Assessment for Image Deconvolution	10.23919/eusipco63174.2024.10715342
+347571	Elucidating the Design and Behavior of Nanophotonic Structures through Explainable Convolutional Neural Networks
+347676	Physics at Boeing runs the gamut from lightning strikes to neuromorphic processors, with a dash of metamaterials	10.1063/pt.3.4316
+348288	Inverse design nanorod hyperbolic metamaterial by transformer	10.1117/12.2625336
+348498	Machine learning driven inverse design of devices and components for optical communication and sensing systems: a compre	10.1117/1.apn.5.1.014002
+350401	Machine learning design of subwavelengh integrated photonic devices	10.1109/nusod.2019.8806835
+350555	Inverse design of a valley-Hall photonic topological insulator based on tandem residual neural networks	10.1016/j.isci.2025.112276
+350594	Interdisciplinary analysis and optimization of digital photonic devices for meta-photonics	10.1016/j.isci.2024.109838
+351089	PearSAN: A Machine Learning Method for Inverse Design Using Pearson Correlated Surrogate Annealing	10.1002/adom.202500249
+354619	Machine learning assisted plasmonics and quantum optics	10.1117/12.2567310
+355413	Machine Learning with Integrated Metasystem	10.1364/cleo_si.2020.sf2o.8
+355467	Genetic Deep Learning for Photonic Device Inverse Design	10.1109/ipc48725.2021.9593021
+355851	A universal deep learning strategy for designing high-quality-factor photonic resonances
+356592	Double-Check Tandem Neural Network for Inverse Design of Photonic Band Structures	10.1109/icmmt55580.2022.10022386
+357070	Data-Enhanced Deep Greedy Optimization Algorithm for the On-Demand Inverse Design of TMDC-Cavity Heterojunctions	10.3390/nano12172976
+357241	The transformational dive of nanophotonics inverse design from deep learning to artificial general intelligence	10.1063/5.0226592
+357791	“Machine Scientist of Micro/Nano Optics”: application and development of artificial intelligence in micro/nano optical d	10.7498/aps.72.20230208
+358450	Active learning concept for materials process optimization of non-fullerene organic photovoltaic using small datasets	10.1117/12.3016560
+358469	Diffusion model-based inverse design of photonic crystals for customized refraction	10.1515/nanoph-2025-0499
+358731	Experimental machine learning for aperiodic wafer-scale photonics inverse design	10.1117/12.3017331
+359263	Advances in Machine Learning Inverse Design for Photonics and Quantum Nanophotonics	10.1364/josab.507268
+359344	Small data in model calibration for optical tissue phantom validation	10.1117/12.3021367
+362154	Co-designed metaoptoelectronic deep learning.	10.1364/oe.479038
+362618	Multichannel meta-imagers based on electrically tunable metasurfaces for accelerating matrix operations.	10.1364/oe.537622
+362857	A Single-layer Microwave Logic Operator Based on Diffraction Neural Network	10.1109/iwem58222.2023.10234957
+370428	Nanophotonics Design Platform Based on Double-step Dimensionality Reduction	10.1364/fio.2019.jtu3a.4
+370781	Convolutional neural networks used for random structure SPP gratings spectral response prediction	10.1364/ol.480210
+371044	PCA-Boosted Autoencoders for Nonlinear Dimensionality Reduction in Low Data Regimes	10.48550/arxiv.2205.11673
+373354	Application of deep learning for nanophotonic device design	10.1117/12.2579104
+373358	Automatic reconstruction and separation of each constituent’s absorption and scattering properties using a customized au	10.1117/12.3021547
+374638	A Universal Approach to Nanophotonic Inverse Design through Reinforcement Learning	10.1364/cleo_si.2023.sth4g.3
+374647	Bayesian Optimization for Nested Adversarial Variational Autoencoder in Tunable Nanophotonic Device Design	10.1364/cleo_fs.2023.fw4c.7
+374857	Inverse Design Local-Density-of-States via Deep Learning in Quantum Nanophotonics	10.1109/acp55869.2022.10088983
+375006	Design of Planar Multilayer Devices for Optical Filtering Using Surrogate Model Based on Artificial Neural Network	10.3390/opt5010009
+375112	Efficiency of machine learning optimizers and meta-optimization for nanophotonic inverse design tasks	10.1063/5.0238444
+375163	Tandem neural networks for designing nanoplasmonic structures to manipulate quantum dynamics	10.1364/oe.553233
+375292	“Machine micro/nano optics scientist”: Application and development of artificial intelligence in micro/nano optical desi	10.7498/aps.72.20230208
+375661	Accelerating finite-difference frequency-domain simulations of inverse designed structures in nanophotonics using deep l	10.1364/josab.506159
+376284	Machine Learning Applications in Plasmonics	10.1109/pn.2018.8438845
+376298	Machine Learning-Enabled Inverse Design of Subwavelength Waveguide Gratings using Environment-Aware Effective Medium App	10.1109/pn58661.2023.10222959
+376830	Nanophotonic Particle Simulation and Inverse Design Using Artificial\n Neural Networks	10.48550/arxiv.1712.03222
+378230	Schrödinger's Red Beyond 65,000 Pixel-Per-Inch by Multipolar Interaction in Freeform Meta-Atom through Efficient Neural 	10.1002/advs.202303929
+384211	Predictive design of plasmonic color.	10.1016/j.jcis.2025.137408
+384280	Terahertz Deep-Optics Imaging Enabled by Perfect Lens-Initialized Optical and Electronic Neural Networks	10.1109/jlt.2024.3449644
+384639	Computed Tomography Using Meta-Optics	10.1021/acsphotonics.4c02362
+384665	End-to-End Optimization of an Achromatic Diffractive Optical Element Array for Integral Imaging Three-Dimensional Displa	10.1109/jphot.2022.3198817
+384698	Versatile manipulation of orbital angular momentum combs enabled by diffractive neural networks.	10.1364/oe.549872
+384765	Learned Binocular-Encoding Optics for RGBD Imaging Using Joint Stereo and Focus Cues	10.1109/cvpr52734.2025.01476
+384768	On design of hybrid diffractive optics for achromatic extended depth-of-ﬁeld (EDoF) RGB imaging	10.1117/12.2621041
+384776	An efficient neural optimizer for resonant nanostructures: demonstration of highly-saturated red silicon structural colo
+390011	Machine Learning enables Ultra-Compact Integrated Photonics through Silicon-Nanopattern Digital Metamaterials
+390782	Optimization of Multilayer Photonic Structures using Artificial Neural Networks to Obtain a Target Optical Response	10.1134/s0021364021180119
+391596	Advancing photonics with machine learning	10.1117/12.2589478
+392061	SuperPhys-Net: A Physics-Informed Super-Resolution Electromagnetic Simulator for Nanophotonic Devices	10.23919/date69613.2026.11539629
+398928	Cracking the Design Complexity of Nanostructures using Geometric Deep Learning	10.1364/cleo_si.2020.sf1r.4
+399564	Novel deep learning techniques for photonics	10.1117/12.2593843
+399591	Deep Convolutional Neural Network for the Inverse Design of Layered Photonic Structures	10.1364/cleo_at.2020.jw2d.14
+399594	Manifold Learning for Reducing the Design Complexity of Photonic Nanostructures	10.1364/cleo_at.2021.jtu3a.115
+400564	Nonlinear Dimensionality Reduction for Low Data Regimes in Photonics Design	10.1109/pn56061.2022.9908251
+401245	Inverse Design of Silicon Photonics Components: A Study from Deep Learning Perspective	10.1109/ipc57732.2023.10360603
+402049	Deep Transfer Learning for Nanophotonic Device Design	10.1109/cleo-pr62338.2022.10431918
+402198	AI for photonics and topological physics	10.1117/12.2678581
+402312	Addressing Data Scarcity in Optical Matrix Multiplier Modeling Using Transfer Learning	10.48550/arxiv.2308.11630
+402387	Differential Shape Optimization with Image Representation for Photonic Design	10.48550/arxiv.2410.13074
+402935	AI inference of multiphysics properties using hyperspectral data	10.1117/12.3005526
+403149	Nanowire design by deep learning for energy efficient photonic technologies	10.1088/2399-1984/ade4a6
+403340	Wafer-thick GaAs Photonic-electronic Platform for Fast Terahertz Beam Steerers	10.1109/piers62282.2024.10618727
+403545	Advanced Simulation Datasets for Deep Learning-Based Photonic and Electromagnetic Research using FDTD Methods	10.37745/ijeats.13/vol12n4116
+403889	XG-Attention-WGAN PIC: Utilizing XGboost-Attention-WGAN for Photonics Integrated Circuit Design
+404569	Deep learning approaches to photonic computer aided design	10.1117/12.3043509
+404605	Deep Learning Based Inverse Design of Nanoscale Optical Bandpass Filter for Sub-THz 6G Network	10.1109/tnano.2025.3584854
+404711	Metalens Array for Complex-Valued Optical Discrete Fourier Transform	10.1002/adom.202503016
+405004	Large Language Model for Intuitive Control of Robots in Micro-Assembly	10.1109/case59546.2024.10711830
+405077	Adaptive Federated Learning With Local Large Language Models for Modeling Photonic and Chemical Systems	10.1109/access.2025.3606855
+405287	Toward Integral Field Tomography of Living Systems	10.65649/j2mx4727
+405428	Photonic Inverse Design Through Machine Learning and Correlated Surrogate Annealing	10.1364/cleo_fs.2025.ff129_3
+405626	Deep learning based on the loss metric for inverse design of photonic resonators.	10.1364/oe.523652
+405711	Inverse Modeling for Artifact Removal in Photonic Data: A Computational Physics and Transfer Learning-Based Approach	10.1021/acs.jcim.5c02055
+405843	Deep learning in photonic device development: nuances and opportunities	10.1038/s44310-025-00097-y
+406442	High precision, full-vector optical mode solving in waveguides via fourth-order derivative physics-informed neural netwo	10.1364/oe.571156
+406504	SP2RINT: Spatially-Decoupled Physics-Inspired Progressive Inverse Optimization for Scalable, PDE-Constrained Meta-Optica	10.48550/arxiv.2505.18377
+408158	Multi-Directional Cloak Design by All-Dielectric Unit-Cell Optimized Structure	10.3390/nano12234194
+410114	Ultra-Compact Optical Convolutional Accelerators Based on Polarization-Independent Metasurfaces	10.1364/cleo_si.2023.sm3j.1
+412076	Metalens: Federated Meta-Learning Ensemble Using Flexible Classifiers on Non-IID Data
+412388	Massively parallel pixel-by-pixel nanophotonic optimization using a Green's function formalism
+412400	Metasurface-enabled intelligent recognition and visualization for fiber modes	10.3788/col202523.113601
+413619	Hybrid Deep Reconstruction for Vignetting-Free Upconversion Imaging through Scattering in ENZ Materials
+417675	Employing artificial neural networks to find reaction coordinates and pathways for self-assembly	10.33774/chemrxiv-2021-9t07w
+423431	Inverse Design of Nanophotonics Structures with Minimal Computation Using a Pruning Approach	10.1364/cleo_at.2022.jw3b.132
+423846	Manifold learning: A promising tool for knowledge discovery and inverse design in nanophotonics	10.1117/12.2617486
+423987	Datasets and Benchmarks for Nanophotonic Structure and Parametric Design Simulations	10.48550/arxiv.2310.19053
+425181	Machine learning for efficient inverse design of nanophotonics structures	10.1117/12.2617485
+425644	Activation Function Dependence of Data-Driven Spectra Prediction of Nanostructures	10.1002/adts.202200867
+426671	Feature-Based Inverse Modeling of Nanophotonic Devices	10.1109/piers59004.2023.10221406
+427420	A deep learning approach to the measurement of long-lived memory kernels from Generalised Langevin Dynamics	10.48550/arxiv.2302.13682
+428653	Active Physics Informed Deep Learning: Surrogate Modeling for Non Planar Wavefront Excitation of Topological Nanophotoni	10.48550/arxiv.2410.16905
+428711	Combining Bayesian Optimization, SVD and Machine Learning for Advanced Optical Design	10.48550/arxiv.2411.05496
+428792	Dimensionality Reduction via Geometric Modeling of Topology-Optimized Devices for Machine Learning-based Inverse Design	10.1109/nnice61279.2024.10498642
+428865	Inverse Design in Nanophotonics via Representation Learning	10.1002/adom.202502062
+430628	Inverse design of free-form nanophotonic devices
+430718	Phase unwrapping using Deep Learning in Holographic Tomography - dataset.	10.5281/zenodo.7773979
+430991	Variational MineGAN: A data-efficient knowledge transfer architecture for generative AI-assisted design of nanophotonic 	10.1016/j.optlastec.2025.113685
+431509	Data-efficient and Ultra-fast Surrogate Models for Simulating Nanophotonic Power-splitters	10.1109/ap-s/inc-usnc-ursi52054.2024.10686685
+432195	Machine learning of all-dielectric core-shell nanostructures: the critical role of the objective function in inverse des	10.1039/d3nr04392d
+432814	Finding discrete symmetry groups via machine learning	10.1103/physreve.110.045304
+433183	Accelerating Finite-Difference Frequency-Domain Simulations for Inverse Design Problems in Nanophotonics using Deep Lear	10.1364/opticaopen.24147402.v1
+433376	Hybrid deep learning for design of nanophotonic quantum emitter lenses	10.1088/2632-959x/ad6e09
+433471	Harnessing physics-guided neural networks for tailoring the orbital angular momentum spectrum in second harmonic generat	10.1364/ao.538888
+434405	Generative model for multiple-purpose inverse design and forward prediction of disordered waveguides in linear and nonli	10.1117/12.3017130
+434578	Inverse design and uniformity optimization of diffractive waveguides for AR-HUD using neural networks.	10.1364/ao.555741
+434764	Ultraprecision, high-capacity, and wide-gamut structural colors enabled by a mixture probability sampling network	10.1038/s41377-025-02122-3
+434848	IDToolkit: A Toolkit for Benchmarking and Developing Inverse Design Algorithms in Nanophotonics	10.1145/3580305.3599385
+434863	End-to-end differentiable design of geometric waveguide displays	10.48550/arxiv.2601.04370
+434909	Focusing Scattering Light Field with Different States Based on Iterative Algorithm	10.7498/aps.73.20231991
+436131	Predicting resonant properties of plasmonic structures by deep learning	10.48550/arxiv.1805.00312
+436642	Deep Learning for Design and Retrieval of Plasmonic Nanostructures	10.1364/cleo_qels.2019.ftu4c.3
+440933	Bayesian Optimization for Function-Valued Responses under Min-Max Criteria	10.48550/arxiv.2512.07868
+447392	Computed tomography using meta-optics	10.48550/arxiv.2411.08995
+447422	Deep Learning Based Remote Sensing using Convolutional Neural Networks	10.35940/ijeat.e1026.0785s319
+447440	Holographic Mapping of Orbital Angular Momentum using a Terahertz Diffractive Optical Neural Network	10.1002/aidi.202500222
+447576	Learning to See Through Flare	10.1109/iccvw69036.2025.00770
+447584	End-to-End Optimized DOE for Spatial Classification in Agricultural Imaging	10.1109/stsiva66383.2025.11156815
+447606	Deep diffractive optical neural networks for detecting Skyrmionic topologies of light
+447611	Minimalist infrared computational imaging with double-sided diffractive single-lens system.	10.1364/oe.550503
+447627	Image Reconstruction for Lensless Imaging Using a Phase Congruency Perception Model	10.1109/cac59555.2023.10449980
+447769	Dual Optical Design for VIS-NIR Classification based on Single Pixel and Diffractive Cameras	10.1109/c358072.2023.10436309
+449855	Machine-learning dimensionality reduction for multi-objective design of photonic devices	10.1117/12.2586717
+454876	Reconfigurable optical computing based on graphene
+455749	Terahertz Communication's Future Potential for Impacting Telemedicine: A Visionary Perspective	10.1109/c-code67372.2025.11204171
+459849	Deep learning to explain and design complex nanophotonic structures	10.1117/12.2595477
+463433	ExtremeMETA: High-speed Lightweight Image Segmentation Model by Remodeling Multi-channel Metamaterial Imagers	10.2352/j.imagingsci.technol.2025.69.4.040406
+467201	Global optimization networks for inverse design of photonic devices	10.1117/12.2578771
+468363	CVT Archives and Chemical Embedding Measures for Multi-Objective Quality Diversity in Molecular Design
+468526	Inverse design of topological valley-locked slow light rainbow trapper based on physics-aware latent diffusion model.	10.1364/oe.573199
+470918	Harnessing artificial intelligence for the design and discovery of next-generation optical materials	10.1117/12.3094164
+471008	A POD-DeepONet Framework for Forward and Inverse Design of 2D Photonic Crystals	10.48550/arxiv.2601.00199
+471316	Harnessing deep learning for predicting nonlinear optical responses in 0D and 2D materials	10.1117/12.3094165
+489088	Deep learning assisted photonics	10.1117/12.2567198
+489827	Machine Learning and the Analysis of High-Power Electromagnetic Interaction with Subsurface Matter	10.2118/195118-ms
+491661	Spectra2pix: Generating Nanostructure Images from Spectra
+493041	On-demand design of nanophotonic gratings using artificial neural network	10.1109/icocn.2019.8933941
+493080	Inverse Design of Dual-resonant Absorption Photonic Structure based on Deep Learning	10.1109/iceict51264.2020.9334209
+493235	Smart design of photonic structures with artificial intelligence and neural networks (Conference Presentation)	10.1117/12.2551495
+493240	Breaking the geometric complexity of nanostructures using manifold learning	10.1117/12.2590200
+495268	Advancing photonic design and measurements with artificial intelligence	10.1117/12.2594790
+496424	Data-Driven Engineering of Active Photonic Disorder	10.1364/fio.2022.jw4a.20
+496703	Integrated Metasystem for Fourier Optics and Machine Learning	10.1109/piers55526.2022.9793202
+496999	Disrupting the photonics innovation cycle with data- and physics-driven algorithms	10.1117/12.2595667
+497162	Revealing the hidden capacity of artificial intelligence in nanoscience: physics-driven metric learning	10.1117/12.2590756
+497178	Minimal memory differentiable FDTD for photonic inverse design	10.1117/12.2677131
+498169	Generative Deep Learning for Inverse Design: Photonics and Beyond
+498832	Advancing photonic design with machine learning	10.1117/12.2624334
+499687	dCG-differentiable connected geometries for AI-compatible multi-domain optimization and inverse design	10.1088/2632-2153/adb3ef
+499915	New paradigms in manifold learning for knowledge discovery and inverse design of photonic nanostructures	10.1117/12.2662754
+500999	Photonics × Machine Learning	10.1364/ls.2024.fw7b.1
+501399	Terahertz Beam-steering Leaky-wave Antennas Applied to Photonic Integrated Transmitter Chips	10.1109/icocn63276.2024.10648490
+501548	A general neural network structure based on KAN-transformer for the electromagnetic response prediction of micro/nano-op	10.1117/12.3074275
+502097	Accurate nano-photonic device spectra calculation using data-driven methods	10.1007/s00339-024-07629-x
+502243	Machine learning-driven analysis of thickness variations in multilayer thin film coatings for photonics	10.1117/12.3060414
+502392	Clustering-enhanced supervised learning for nanophotonic design	10.1007/s11082-025-08580-8
+502498	Inverse Design for Femtosecond-Laser Photonic Surfaces with Direct Gradient Optimization	10.1051/epjconf/202533501011
+502545	AI-driven hierarchical binarization and aggregation for efficient data preparation in optoelectronic imaging systems	10.1117/12.3084421
+502555	Deep learning enabled inverse design of ultracompact silicon metadevices for mode conversion.	10.1364/oe.577558
+502583	Prediction of Transmission Spectrum From Photonic Energy Band via Autoencoder Network	10.1109/lpt.2025.3562386
+502880	OptiInverse: a generative AI tool for optical device reverse design	10.1117/12.3087364
+503480	AI improved Response Surface Methodology Workflow for Laser-Welding Optimization with Confidence-Based Routing	10.1109/itt69610.2025.11352909
+503722	Computation cost reduction in 3D shape optimization of nanophotonic components	10.1088/2040-8986/ad3a76
+503871	Research on high-precision intelligent measurement method for grating microstructure parameters based on diffraction spe	10.1117/12.3074124
+503890	Deep learning for inverse design of dielectric nanostructures with distinguishable RGB color signatures on dark-field mi	10.1117/12.3014728
+504624	Ultra-Compact On-Chip Metalens Fourier Processor for High-Density Photonic AI Computing	10.1364/ofc.2026.m1g.5
+504929	Photonics Inverse Design Over Localized Spectral and Spatial Regions	10.1109/pn62551.2024.10621805
+505195	Wavelength-dependent responses and machine learning in nanophotonics modeling	10.1117/12.3025138
+505641	Emerging terahertz sciences and technologies	10.1016/j.fmre.2024.12.003
+505753	AI Driven Laser Parameter Search: Inverse Design of Photonic Surfaces using Greedy Surrogate-based Optimization	10.48550/arxiv.2407.03356
+505964	Inverse Design of Topological Waveguide-Cavity Coupling and Rainbow-Trapping via Deep Learning	10.1109/lpt.2026.3690717
+506186	Machine learning-enabled photonic simulation	10.1117/12.3004505
+506188	Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design
+506224	Inverse design of optical devices for generating photonic hooks based on physics-informed neural networks	10.1117/12.3074787
+506284	Photonic Terahertz Phased Array
+506475	Tensorized Quantum Genetic Algorithm With Selective Evolution Strategy for Thin-Film Optical Inverse Problems	10.1002/lpor.202501880
+506619	Decoding Orbital Angular Momentum in Turbid Tissue-like Scattering Medium via Fourier-Domain Deep Learning
+506724	Simplifying nano-photonic structure inverse design with neural networks: a study of statistical and computational comple	10.1117/12.3012748
+506863	Computation of waveguide eigenmodes by physics-informed neural networks	10.1088/3049-4761/ae510e
+506893	A Hierarchical Particle Swarm Optimization Framework for Multi-Scale Design of Spectrally Selective Glazing Systems	10.61173/s0hwqj91
+507060	Deep learning assisted inverse design of nonreciprocal multilayer photonic structures	10.1088/2040-8986/ae709e
+507208	Active learning for photonic crystals	10.1364/oe.589388
+507274	Design of transient plasma photonic structure mirrors for high-power lasers using deep kernel Bayesian optimisation	10.1038/s42005-026-02505-x
+508183	Physics-Informed Neural Network on Thin Film Evaporation	10.1109/itherm55375.2024.10709585
+508333	Data-Driven Inverse Design of Hybrid Waveguide Gratings Using Reflection Spectra via Tandem Networks and Conditional VAE	10.3390/opt6040061
+508370	Investigating the Optical Properties of Gold Nanorods Using Forward and Inverse Design	10.1021/acsomega.5c05623
+509492	Contrastive, multimodal, and interpretable machine learning for photonics and beyond	10.1117/12.3024708
+509615	Optimization of Optical Sensors Using Machine Learning Techniques	10.1109/elexcom67950.2025.11451360
+509968	New machine learning paradigms for knowledge discovery and inverse design of photonic nanostructures	10.1117/12.3013800
+510307	Inverse design of topological Fano resonance via deep learning based multi-objective optimization.	10.1364/ol.584145
+510434	Inverse design method of optical devices for generating target near-fields via physics-informed neural networks.	10.1364/ol.586379
+510449	Deep neural networks for inverse design of multimode integrated gratings with simultaneous amplitude and phase control	10.1515/nanoph-2024-0667
+510478	Efficient optical coating design using an autoencoder-based neural network model	10.1088/2515-7647/ae1b53
+510586	FieldSeer I: Physics-Guided World Models for Long-Horizon Electromagnetic Dynamics under Partial Observability	10.48550/arxiv.2512.05361
+510994	On-Demand Inverse Design for Narrowband Nanophotonic Structures Based on Generative Model and Tandem Network
+511352	A physics-inspired nonlinear momentum method for gradient descent with applications to inverse photonic design	10.1088/1402-4896/ae5350
+511474	AI-guided optimization of integrated waveguide polarizers with 2D reduced graphene oxide	10.1364/josab.583661
+511658	Effective grating prediction based on the attention mechanism	10.1117/12.3073875
+511716	Synergistic Generative Networks: A Closed-Loop Approach for Parameter Inversion in Broadband Coherent Light Sources	10.1109/jlt.2026.3657095
+512230	Hallucination-Resistant, Domain-Specific Research Assistant with Self-Evaluation and Vector-Grounded Retrieval	10.48550/arxiv.2510.02326
+512472	Accelerating and enabling the design of complex diffractive gratings using physics-informed neural networks to evaluate 	10.1117/12.3063950
+512525	Physics-Guided Inverse Design of Optical Waveforms for Nonlinear Electromagnetic Dynamics
+512674	GED-Net: A Multi-modal Reconstruction Network for CAD Parametric Models based on Grouped Entity Decoding	10.1145/3806057
+512707	Deep learning across optical system workflow: a comprehensive review from design to assembly	10.1088/2515-7647/ae3f6b
+512776	Physics-informed neural network framework for fast and accurate nanofluid heat-transfer prediction in microchannel heat 	10.3389/fphy.2026.1779002
+515054	Towards Photonic Band Diagram Generation with Transformer-Latent Diffusion Models	10.48550/arxiv.2510.01749
+515475	Quasi-periodic optical key-enabled hybrid cryptography: merging diffractive physics and deep learning for high-dimension	10.1117/1.apn.5.3.036006
+520032	Gradient-Informed Bayesian and Interior Point Optimization for Efficient Inverse Design in Nanophotonics	10.1364/oe.600198
+522309	End-to-End Framework for Efficient Deep Learning Using Metasurfaces Optics
+522425	Latent learning for design and knowledge discovery in nanophotonics	10.1117/12.2595199
+524854	Accelerated Optimization of Robust Nanophotonic Devices via Deep Learning	10.1109/pn62551.2024.10621788
+528222	Polarization-Sensitive Al Metasurfaces for Optical Neural Networks and Polarization-Based Encryption	10.1109/ucmmt67044.2025.11287631
+528878	A Comprehensive Survey on Wide-Angle Optical Wireless Communication	10.55041/ijsrem52746
+529399	Optical image compression for computer vision via a metasurface implementation of the Radon transform	10.1117/12.3079529
+529463	Random-phase metasurface-assisted optical phased arrays for large-FoV and high-resolution beam steering	10.1364/oe.585677
+531736	Advantages of Broadband Metalenses for Generalizable Image Classification	10.1021/acsphotonics.5c02965.s001
+531928	Integrating Deep Learning and Topology Optimization for Next-Generation Nanophotonic Devices	10.1109/piers-spring66516.2025.11276528
+532561	Indium Tin Oxide Metatronic Circuit Board for Analog Computing	10.1364/noma.2019.noth2b.4
+533606	Deep learning enabled inverse design of bound states in the continuum with ultrahigh Q factor	10.1364/josab.499287
+537901	Reinforcement learning enabled high-efficiency DUV aluminum nitride metagrating	10.1016/j.apsadv.2025.100883
+540848	Color2Struct: efficient and accurate deep-learning inverse design of structural color with controllable inference	10.1364/oe.588226
+555867	Intelligent hyper-spectral mm-wave illumination techniques for feature extraction of hidden objects in indoor security a
+562615	Metric learning: a new approach for defining similarity measures for nanophotonics	10.1117/12.2661572
+562639	Manifold learning for knowledge discovery and design in nanophotonics	10.1117/12.2590199
+564785	Fully Unsupervised Deep-Learning Using Dimension Expansion for Nanophotonic Design	10.1364/cleo_fs.2025.ff131_6
+564817	Neural Adjoint, Inverse Design for Arbitrary Unitary Matrix Recreation in Coupled Waveguide Arrays Using Programmable Ph	10.1364/quantum.2024.qw3a.39
+565019	Inverse design of the transmission matrix in a random system using Reinforcement Learning	10.48550/arxiv.2506.13057
+565135	Plasmonic Hybrid Resonances Inverse Design in Asymmetric Core-Shell Silver Nanowires with Artificial Neural Networks	10.1109/elnano54667.2022.9927027
+565156	Approaching the theoretical optimum of wavefront shaping by a genetic algorithm with ant colony optimization	10.1117/12.2601261
+565493	Advances in Terahertz Wireless Systems: Power-Efficient Architectures, Near-Field Communication, and New Use Cases	10.1109/irmmw-thz61557.2025.11320057
+565647	Orbital Angular Momentum Mapping with Terahertz Diffractive Optical Network	10.1109/irmmw-thz61557.2025.11319936
+568842	Deep-Learning-Enabled Applications in Nanophotonics	10.1007/978-3-031-20473-9_5
+568850	Nanophotonic and Optical Platforms for Deep Learning	10.1007/978-3-031-20473-9_6
+568917	Deep learning enabled design of free-space and integrated nanophotonic devices	10.1364/flatoptics.2021.jw2d.3
+568952	Fully Unsupervised Deep-Learning with Dimension Expansion for Nanophotonic Design	10.1364/fio.2024.fw6d.2
+569797	Generative Machine Learning for Photonic Design	10.1002/9781119853923.ch6
+587662	AI based design of integrated waveguide polarizers based on 2D partially reduced graphene oxide
+596443	Towards inverse nanophotonic design by predicting plasmonic responses in nanoparticle assemblies with deep learning
+609228	Application of deep learning to direct and inverse problems in plasmonic coloring	10.23919/cleo.2019.8750346
+611090	Neural Network Application in Hyperspectral and Multilevel Diffractive Lens Imaging
+611527	Concealment of secret messages into ordinary images using diffractive processors	10.1364/fio.2024.fm4b.2
+611592	3D Holographic Imaging Using Diffractive Deep Neural Networks with Wavelength Division Multiplexing	10.1109/acp/ipoc63121.2024.10809872
+611672	Efficiency and Uniformity Improvement of Micro-LED-Based Diffractive Waveguide Using Neural Network	10.1109/sslchinaifws64644.2024.10835396
+611822	Meta-optics for edge computing	10.1117/12.3046827
+611906	Orbital angular momentum terahertz holography and computing enabled by low-loss wax-imprinted diffractive optical neural	10.1109/irmmw-thz60956.2024.10697638
+611970	Simultaneously Sorting of Fractional Vortex Beams (FVBs) Based on Diffractive Optical Neural Network	10.1109/aisomt64170.2024.10992198
+611976	All-Optical Image Encryption Using Deep Learning for Secure AR Data Streams	10.1364/fio.2025.jw5a.28
+612023	Angle-multiplexed holography based on optical diffractive neural networks	10.1364/ol.589518
+612167	3D Holography Based on D2NN with Random Phase Image Target	10.1109/piers62282.2024.10618210
+612261	Diffractive Efficiency Prediction of Surface Relief Grating Waveguide Using Artificial Neural Network	10.46604/ijeti.2024.13434
+612267	Superposition of two fractional optical vortices and the orbital angular momentum measurement by a deep-learning method.	10.1364/ao.444798
+612333	Learning to See: Applying Inverse Recurrent Inference Machines to See through Refractive Scattering	10.3847/1538-4357/adcabf
+612379	Diffractive neural networks for robust laser beam shaping with B-spline-parameterized phase masks	10.1117/12.3099112
+612448	Diffraction deep neural network-based classification for vector vortex beams	10.1088/1674-1056/ad0142
+612497	Dynamic Beam Shaping Using a Wavelength-Adaptive Diffractive Neural Network for Laser-Assisted Manufacturing
+612553	Learning to See Through Flare	10.1109/iccvw69036.2025.00770
+612718	Broadband laser-damage-resistant diffractive camera with high imaging quality.	10.1364/ol.571252
+612781	D2NN-enabled generation of Poincaré sphere vector vortex beams with light-controlled polarization and topological charge	10.1088/1402-4896/ae6e9e
+612811	Multi-Dimensional Encrypted FSO Communication via Generalized Polygonal Non-Diffractive Vortex Beams and Intelligent Dec	10.1109/jlt.2026.3666195
+612826	HDSR: Image Super-Resolution Method for Harmonic Diffraction Optical Imaging System Based on Plug and Play Technology	10.1109/tgrs.2025.3542150
+612924	On-demand holographic VCSELs with integrated nano-printed diffractive neural networks	10.1364/optica.587491
+612929	Super-resolution focusing spots generation using diffractive neural networks	10.1117/12.3063214
+612947	Super-resolution image projection over an extended depth of field using a diffractive decoder	10.1038/s41377-026-02320-7
+612966	Color-resolved light field shaping via diffractive-electronic U-shape network with wavelength-aware virtual branching	10.1016/j.neunet.2025.108502
+613700	Recognition of fractional vortex optical modes with a lightweight convolutional neural network	10.1088/1555-6611/ad9897

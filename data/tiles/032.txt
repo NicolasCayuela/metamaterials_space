@@ -1,0 +1,1393 @@
+559	A metamaterial for directive emission.	10.1103/physrevlett.89.213902
+1933	Deep-learning-enabled self-adaptive microwave cloak without human intervention	10.1038/s41566-020-0604-2
+2097	Balanis' Advanced Engineering Electromagnetics	10.1002/9781394180042
+2385	Optical Design of Reflectionless Complex Media by Finite Embedded Coordinate Transformations	10.1103/physrevlett.100.063903
+2486	Optical design of reflectionless complex media by finite embedded coordinate transformations.	10.1103/physrevlett.100.063903
+3556	Proceedings of the 36th European Microwave Conference	10.1109/eumc.2006.281106
+3931	Human-competitive results produced by genetic programming	10.1007/s10710-010-9112-3
+4608	Three metamaterial-based gap waveguides between parallel metal plates for mm/submm waves
+6704	Electromagnetic Characterization of Textured Surfaces Formed by Metallic Pins	10.1109/tap.2007.915442
+6898	Metamaterial electromagnetic energy harvester with near unity efficiency	10.1063/1.4916232
+7961	Transformation Electromagnetics: An Overview of the Theory and Applications	10.1109/map.2010.5466396
+8468	Hybrid FE/BI modeling of 3-D doubly periodic structures utilizing triangular prismatic elements and an MPIE formulation 	10.1109/8.774139
+8810	A Tunable Metasurface with Switchable Functionalities: From Perfect Transparency to Perfect Absorption	10.1002/adom.201901548
+9648	Metamaterial-Inspired, Electrically Small Huygens Sources	10.1109/lawp.2010.2051311
+9698	A new heuristic UTD diffraction coefficient for nonperfectly conducting wedges	10.1109/8.884489
+9704	Parallel Plate Cavity Mode Suppression in Microstrip Circuit Packages Using a Lid of Nails	10.1109/lmwc.2009.2035960
+13296	Reconfigurable Metasurface Cloak for Dynamical Electromagnetic Illusions	10.1021/acsphotonics.7b01114
+14299	Waveform-dependent absorbing metasurfaces.	10.1103/physrevlett.111.245501
+14981	A microwave metamaterial with integrated power harvesting functionality	10.1063/1.4824473
+17115	Artificial Tensor Impedance Surface Waveguides	10.1109/tap.2013.2254433
+17310	Discrete Coordinate Transformation for Designing All-Dielectric Flat Antennas	10.1109/tap.2010.2078475
+17677	Efficient computation of the 2-D Green's function for 1-D periodic structures using the Ewald method	10.1109/tap.2005.854556
+17733	Spatial Power Combination for Omnidirectional Radiation via Anisotropic Metamaterials.	10.1103/physrevlett.108.213903
+17736	An octave-bandwidth negligible-loss radiofrequency metamaterial.	10.1038/nmat2950
+18147	Smart Doppler Cloak Operating in Broad Band and Full Polarizations	10.1002/adma.202007966
+18423	High-Power Transistor-Based Tunable and Switchable Metasurface Absorber	10.1109/tmtt.2017.2681650
+18498	Effective Surface Impedance of a Printed-Circuit Tensor Impedance Surface (PCTIS)	10.1109/tmtt.2013.2252362
+18732	Doppler cloak restores invisibility to objects in relativistic motion	10.1103/physrevb.95.075113
+18811	Metamaterial-Inspired Antennas: A Review of the State of the Art and Future Design Challenges	10.1109/access.2021.3091479
+19532	Pixelated Metasurface for Dual-Band and Multi-Polarization Electromagnetic Energy Harvesting	10.1038/s41598-018-31661-6
+20795	Ultradirective antenna via transformation optics	10.1063/1.3131843
+23750	Combinations of low/high permittivity and/or permeability substrates for highly directive planar metamaterial antennas	10.1049/iet-map:20050353
+24169	The transition region between bound-wave and leaky-wave ranges for a partially dielectric-loaded open guiding structure	10.1109/22.64563
+24500	Characteristics of space and surface waves in a multilayered structure (microstrip antennas)	10.1109/8.56959
+24798	Design and experimental demonstration of a high-directive emission with transformation optics	10.1103/physrevb.83.155108
+26688	A full-wave numerical approach for modal analysis of 1-D periodic microstrip structures	10.1109/tmtt.2006.871353
+26696	Designing Three-Dimensional Transformation Optical Media Using Quasiconformal Coordinate Transformations	10.1103/physrevlett.105.193902
+26927	Tri-band miniaturized wide-angle and polarization-insensitive metasurface for ambient energy harvesting	10.1063/1.4999327
+27233	Narrowband and Wideband Metamaterial Antennas Based on Degenerate Band Edge and Magnetic Photonic Crystals	10.1109/jproc.2011.2115230
+27860	Mode-matching and point-matching techniques applied to the analysis of metal-strip-loaded dielectric antennas	10.1109/8.56992
+28208	Synthesis design of artificial magnetic metamaterials using a genetic algorithm.	10.1364/oe.16.012806
+29676	Bloch Analysis of Artificial Lines and Surfaces Exhibiting Glide Symmetry	10.1109/tmtt.2019.2916821
+30156	Fundamental properties of the field at the interface between air and a periodic artificial material excited by a line so	10.1109/tap.2004.840518
+30508	Experimental demonstration of conformal phased array antenna via transformation optics	10.1038/s41598-018-22165-4
+31121	Quality Assessment of Computational Techniques and Software Tools for Planar-Antenna Analysis	10.1109/map.2009.4939017
+31992	An Optically Transparent Near-Field Focusing Metasurface	10.1109/tmtt.2021.3061475
+32210	Smart meta-device powered by stray microwave energies: A green approach to shielding external interference and detection	10.1016/j.apenergy.2024.124770
+32492	Self-Complementary Metasurface for Designing Narrow Band Pass/Stop Filters	10.1109/lmwc.2013.2258001
+33081	Reciprocity between the effects of resonant scattering and enhanced radiated power by electrically small antennas in the	10.1103/physreve.72.036602
+33581	Waveform-Selective Mantle Cloaks for Intelligent Antennas	10.1109/tap.2019.2948736
+33781	Layered high-gain lens antennas via discrete optical transformation	10.1063/1.3040307
+34155	Circuit-based nonlinear metasurface absorbers for high power surface currents	10.1063/1.4809535
+34228	New Concept Conformal Antennas Utilizing Metamaterial and Transformation Optics	10.1109/lawp.2008.2002537
+34376	High-directivity antenna with small antenna aperture	10.1063/1.3264085
+34850	Directive Leaky-Wave Radiation From a Dipole Source in a Wire-Medium Slab	10.1109/tap.2008.922620
+35026	Wiener-Hopf Solution for Impenetrable Wedges at Skew Incidence	10.1109/tap.2006.880723
+35474	Theory and Simulations of a Conformal Omni- Directional Subwavelength Metamaterial Leaky-Wave Antenna	10.1109/tap.2007.898615
+35662	Computational Analysis and Verifications of Characteristic Modes in Real Materials	10.1109/tap.2016.2539387
+36074	Near-field plane-wave-like beam emitting antenna fabricated by anisotropic metamaterial	10.1063/1.3077128
+36206	Asymptotic boundary conditions for strip-loaded and corrugated surfaces	10.1002/(sici)1098-2760(19970205)14:2<99::aid-mop7>3.0.co;2-g
+37125	A perspective on the next generation of invisibility cloaks-Intelligent cloaks	10.1063/5.0049748
+37289	Simulation-Assisted Efficient Computation of the Dispersion Diagram of Periodic Structures: A comprehensive overview wit	10.1109/map.2020.3003210
+37501	An improved heuristic UTD solution for multiple-edge transition zone diffraction	10.1109/8.982446
+37574	A Three-Dimensional Time-Domain Finite-Element Formulation for Periodic Structures	10.1109/tap.2005.861547
+38682	A High-Performance Nonlinear Metasurface for Spatial-Wave Absorption	10.1002/adfm.202109544
+40199	Realizing transmitted metasurface cloak by a tandem neural network	10.1364/prj.418445
+40431	Efficient direct and iterative electrodynamic analysis of geometrically complex MIC and MMIC structures	10.1002/jnm.1660020306
+40523	Modal properties of surface and leaky waves propagating at arbitrary angles along a metal strip grating on a grounded sl	10.1109/tap.2004.840529
+41183	Triangular prisms for edge-based vector finite element analysis of conformal antennas	10.1109/8.575623
+41241	A New Brillouin Dispersion Diagram for 1-D Periodic Printed Structures	10.1109/tmtt.2007.900304
+42522	Terahertz Pseudo-Waveform-Selective Metasurface Absorber Based on a Square-Patch Structure Loaded with Linear Circuit Co	10.1002/adpr.202300303
+42582	Directive emission based on anisotropic metamaterials	10.1103/physreva.77.053821
+42769	Design consideration for modeless integrated circuit substrates using planar periodic patches	10.1109/22.898969
+42862	Construction of Green's functions of parallel plates with periodic texture with application to gap waveguides - a plane-	10.1049/iet-map.2009.0399
+43677	Design of electromagnetic refractor and phase transformer using coordinate transformation theory	10.1364/oe.16.006815
+43927	Mechanical 144 GHz beam steering with all-metallic epsilon-near-zero lens antenna	10.1063/1.4903865
+45399	Analytical Formulas for Artificial Dielectrics With Nonaligned Layers	10.1109/tap.2017.2738064
+45433	Electromagnetic Concentrators with Reduced Material Parameters Based on Coordinate Transformation	10.1364/oe.16.011431
+45445	Modelling of electromagnetic waves in periodic media with finite elements	10.1016/j.cam.2003.07.002
+45680	Design and experimental demonstration of a high-directive emission with optical transformations	10.1103/physrevb.83.155108
+45703	Miniaturization of 3-D Anistropic Zero-Refractive-Index Metamaterials With Application to Directive Emissions	10.1109/tap.2014.2314475
+47186	A Transmission Line Method to Compute the Far-Field Radiation of Arbitrarily Directed Hertzian Dipoles in a Multilayer D	10.1109/tap.2006.882164
+48257	Electromagnetic field representations and computations in complex structures I: complexity architecture and generalized 	10.1002/jnm.433
+48276	Full-wave characterization of the mode conversion in a coplanar waveguide right-angled bend	10.1109/22.473174
+50255	A new acceleration technique with exponential convergence rate to evaluate periodic Green functions	10.1109/tap.2004.838793
+50259	GUIDED AND LEAKY WAVE CHARACTERISTICS OF PERIODIC DEFECTED GROUND STRUCTURES	10.2528/pier07031701
+50668	Broadband High Directivity Multibeam Emission Through Transformation Optics-Enabled Metamaterial Lenses	10.1109/tap.2012.2207685
+50932	Broadband cross-circular polarization carpet cloaking based on a phase change material metasurface in the mid-infrared r	10.1007/s11467-021-1148-8
+51369	Technological Process to Control the Foam Dielectric Constant Application to Microwave Components and Antennas	10.1109/tcpmt.2013.2294871
+52053	Tri-state Metasurface-Based Electromagnetic Screen with Switchable Reflection, Transmission, and Absorption Functionalit	10.1021/acsaelm.0c01038
+52427	Theory of microstrip lines on artificial periodic substrates	10.1109/22.763165
+52513	Theory of line-source radiation from a metal-strip grating dielectric-slab structure	10.1109/8.843669
+54766	Efficient Computation of Generalized Scattering Matrix for Analyzing Multilayered Periodic Structure	10.1109/tap.1995.481174
+55694	Metasurface-Based Microwave Power Detector for Polarization Angle Detection	10.1109/jsen.2023.3306462
+56916	Ultrawideband Anisotropic Glide-Symmetric Metasurfaces	10.1109/lawp.2019.2922238
+57385	Bistatic scattering characterization of complex objects	10.1109/36.868867
+57546	A novel dimension-reduction technique for the capacitance extraction of 3-D VLSI interconnects	10.1109/22.704944
+58819	Full-wave analysis of bound and leaky modes propagating along 2D periodic printed structures with arbitrary metallisatio	10.1049/iet-map:20050321
+58884	Nonscattering Waveguides Based on Tensor Impedance Surfaces	10.1109/tap.2015.2401051
+59367	Nonlinear Grounded Metasurfaces for Suppression of High-Power Pulsed RF Currents	10.1109/lawp.2011.2182593
+59727	Mimicking glide symmetry dispersion with coupled slot metasurfaces	10.1063/1.5000222
+59734	Scattering engineering in continuously shaped metasurface: An approach for electromagnetic illusion	10.1038/srep30154
+60268	TWO-DIMENSIONAL ELECTROMAGNETIC SCATTERING OF NON-PLANE INCIDENT WAVES BY PERIODIC STRUCTURES	10.2528/pier07050902
+60330	Combined fictitious-sources-scattering-matrix method	10.1364/josaa.21.001417
+61702	Closed-Form Analysis of Artificial Dielectric Layers-Part II: Extension to Multiple Layers and Arbitrary Illumination	10.1109/tap.2014.2365236
+61708	Efficient calculation of the dispersion diagram of planar electromagnetic band-gap structures by the MoM/BI-RME method	10.1109/tap.2004.840522
+61774	Analysis of antennas on board arbitrary structures modeled by NURBS surfaces	10.1109/8.585754
+62249	Generalized QCTO for Metamaterial-Lens-Coated Conformal Arrays	10.1109/tap.2014.2327643
+62770	Quasi-Conformal Transformation Optics Lenses for Conformal Arrays	10.1109/lawp.2012.2218092
+65788	Multi-polarisation electromagnetic energy harvesting with high efficiency	10.1049/iet-map.2018.5011
+65801	High efficient and ultra-wideband polarization converter based on I-shaped metasurface for RCS reduction	10.1016/j.optcom.2022.129101
+65977	AXIALLY SLOTTED ANTENNA ON A CIRCULAR OR ELLIPTIC CYLINDER COATED WITH METAMATERIALS	10.2528/pier04082301
+66514	Generalized Characteristic-Mode Formulation for Composite Structures With Arbitrarily Metallic-Dielectric Combinations	10.1109/tap.2018.2829843
+66615	Topology optimization for three-dimensional electromagnetic waves using an edge element-based finite-element method	10.1098/rspa.2015.0835
+67085	Electromagnetic Scattering of the Field of a Metamaterial Slab Antenna by an Arbitrarily Positioned Cluster of Metallic 	10.2528/pier10123006
+67605	3D Intelligent Cloaked Vehicle Equipped with Thousand-Level Reconfigurable Full-Polarization Metasurfaces	10.1002/adma.202400797
+68153	Rigorous Modal Analysis of Structures Containing Inhomogeneous Dielectric Cylinders	10.1109/tmtt.2004.827030
+68411	Analytic theory of an edge mode between impedance surfaces	10.1103/physreva.99.033842
+68832	Pushing the Limits of Metasurface Cloak Using Global Inverse Design	10.1002/adom.202202130
+69434	EFFECT OF CYLINDRICAL SCATTERER WITH ARBITRARY CURVATURE ON THE FEATURES OF A METAMATERIAL SLAB ANTENNA	10.2528/pier07021103
+69669	Electromagnetic source transformations using superellipse equations	10.1063/1.3130182
+69802	Reflection and transmission coefficients of a thin strip grating for antenna application	10.1109/tap.1987.1144112
+69974	Illusion optics: Optically transforming the nature and the location of electromagnetic emissions	10.1063/1.4913596
+70589	Omnidirectional Metamaterial Antennas Based on $\varepsilon$-Near-Zero Channel Matching	10.1109/tap.2012.2214994
+71633	The propagation characteristics of signal lines embedded in a multilayered structure in the presence of a periodically p	10.1109/22.3621
+71746	Design of acoustic devices with isotropic material via conformal transformation	10.1063/1.3467852
+71759	High frequency scattering by a double impedance wedge	10.1109/8.192144
+71798	An Efficient and Simple Analytical Model for Analysis of Propagation Properties in Impedance Waveguides	10.1109/tmtt.2008.925236
+73813	The Effects of Spatial Dispersion on Power Flow Along a Printed-Circuit Tensor Impedance Surface	10.1109/tap.2013.2294196
+74956	Polarization-Insensitive Metasurface Cloak for Dynamic Illusions with an Electromagnetic Transparent Window.	10.1021/acsami.2c21565
+75620	An asymptotic closed-form representation for the grounded double-layer surface Green's function	10.1109/8.202713
+75624	Calculating the mutual coupling between apertures on a convex circular cylinder using a hybrid UTD-MoM method	10.1109/8.923330
+77263	Design of photonic band-gap substrates for surface waves suppression	10.1109/mwsym.1998.700603
+77551	Controlling the Emission of Electromagnetic Source	10.2529/piers071229161355
+78617	Experimental demonstration of metamaterial-assisted antenna beam deflection through folded transformation optics	10.1088/2040-8986/aacdc1
+79296	Topology optimization of microwave waveguide filters	10.1002/nme.5551
+79414	Frequency Domain Hybrid Finite Element Methods for Electromagnetics	10.2200/s00038ed1v01y200606cem010
+79646	Controlling the Emission of Electromagnetic Sources by Coordinate transformation	10.48550/arxiv.0712.3776
+79951	Determination of the microwave permittivities of nematic liquid crystals using a single-metallic slit technique	10.1063/1.1507615
+80638	Determination of Green's Function Matrix for Multiconductor and Anisotropic Multidielectric Planar Transmission Lines: A	10.1109/tmtt.1985.1133152
+83712	A Compact Dual-Band EMI Metasurface Shield With an Actively Tunable Polarized Lower Band	10.1109/temc.2012.2210899
+83811	Evolutionary Games-Assisted Synchronization Metasurface for Simultaneous Multisource Invisibility Cloaking	10.1002/adfm.202401909
+83893	General Metallic-Dielectric Structures: A Characteristic Mode Analysis Using Volume-Surface Formulations	10.1109/map.2019.2907876
+84801	Coordinate-transformation-based ultra-directive emission	10.1049/el.2011.0463
+84819	Periodic structure analysis using a hybrid finite element method	10.1029/96rs00869
+84938	Radiation and scattering features of patch antennas with bianisotropic substrates	10.1109/tap.2003.809837
+85691	A Printed Beam-Shifting Slab Designed Using Tensor Transmission-Line Metamaterials	10.1109/tap.2012.2226228
+87199	Calculation of multi-port parameters of electronic packages using a general purpose electromagnetics code	10.1109/epep.1993.394596
+87221	Ray theory for scattering by two-dimensional quasiperiodic plane finite arrays	10.1109/8.486307
+87293	Periodic Green's function for skewed 3-D lattices using the Ewald transformation	10.1002/mop.22429
+88263	Conceptual design of a beam steering lens through transformation electromagnetics.	10.1364/oe.23.012942
+88290	Multi-Functional Metasurface: Visibly and RF Transparent, NIR Control and Low Thermal Emissivity	10.1002/adom.202100176
+89721	Finite element modelling of electromagnetic waves in doubly and triply periodic structures	10.1049/ip-opt:19990603
+90035	Generalized Surface-Integral-Equation-Based Sub-Structure Characteristic-Mode Solution to Composite Objects	10.1109/tap.2023.3237160
+90175	Shape Synthesis Based on Topology Sensitivity	10.1109/tap.2019.2902749
+91000	Form Invariance of Maxwell's Equations: The Pathway to Novel Metamaterial Specifications for Electromagnetic Reshaping	10.1109/map.2010.5586575
+92432	A recursive T-matrix algorithm for strips and patches	10.1029/91rs03054
+92742	Three-dimensional Green’s function for planar rectangular phased dipole arrays	10.1016/s0165-2125(01)00091-9
+94708	Surface Susceptibility Synthesis of Metasurface Skins/Holograms for Electromagnetic Camouflage/Illusions	10.1109/access.2020.3045753
+94717	Optically transparent coding metasurfaces based on indium tin oxide films	10.1063/1.5027589
+95623	Electromagnetic Scattering by Layered Cylindrical Arrays of Circular Rods	10.1109/tap.2011.2143674
+95695	Hybrid technique for analysing scattering from periodic structures	10.1049/ip-h-2.1993.0011
+95720	Self-focusing of electromagnetic surface waves on a nonlinear impedance surface	10.1063/1.4921913
+95865	Massively Parallel Electromagnetic-Thermal Cosimulation of Large Antenna Arrays	10.1109/lawp.2020.3009164
+96019	Iterative technique for analysis of periodic structures at oblique incidence in the finite-difference time-domain method	10.1364/ol.33.001491
+96023	On Wire-Grid Representation of Solid Metallic Surfaces	10.1109/temc.2004.838230
+97673	Active metasurface for controlling reflection and absorption properties	10.7567/apex.7.112204
+97757	Electromagnetic Metasurface with Object Information and Position Illusion in Radar Vision at Microwave Frequencies	10.1002/adom.202300318
+98367	2005 European Microwave Conference	10.1109/eumc.2005.1608767
+101209	Highly-directive planar leaky-wave antennas: a comparison between metamaterial-based and conventional designs
+101268	Scattering of Obliquely Incident Plane Wave by an Array of Parallel Concentric Metamaterial Cylinders	10.2528/pier07082102
+101864	Characteristic modes for a slot in a conducting plane, TM case	10.1109/tap.1987.1144083
+101948	Characteristic mode analysis of a slot in a conducting plane separating different media	10.1109/8.52265
+102049	Propagation of electromagnetic fields between non-parallel planes: a fully vectorial formulation and an efficient implem	10.1364/ao.55.000529
+103366	Exploiting Intrinsic Dispersion of Metamaterials for Designing Broadband Aperture Antennas: Theory and Experimental Veri	10.1109/tap.2016.2521871
+103451	Demonstration of enhanced broadband unidirectional electromagnetic radiation enabled by a subwavelength profile leaky an	10.1103/physrevb.86.125131
+105327	Generalized soft-and-hard surface	10.1109/tap.2002.800698
+105566	Characteristic mode analysis of composite metal-dielectric structure, based on surface integral equation/moment method	10.1109/eucap.2014.6902414
+105813	Electromagnetic Fields of Hertzian Dipoles in Layered Media of Moderate Thickness Including the Effects of All Modes	10.1109/lawp.2007.899917
+105819	Homogenized Green's Functions for an Aperiodic Line Source Over Planar Densely Periodic Artificial Impedance Surfaces	10.1109/tmtt.2010.2049917
+106727	Silicon-Based 0.450-0.475 THz Series-Fed Double Dielectric Resonator On-Chip Antenna Array Based on Metamaterial Propert	10.1109/metamaterials.2019.8900949
+106879	An efficient, compact, wide-angle, wide-band, and polarization-insensitive metamaterial electromagnetic energy harvester	10.1016/j.aej.2023.10.015
+107855	Fluidically Switchable Metasurface for Wide Spectrum Absorption	10.1038/s41598-018-28574-9
+108254	Efficient Electrically Small Prolate Spheroidal Antennas Coated with a Shell of Double-Negative Metamaterials	10.2528/pier08031604
+109452	A Practical Guide to 3D Electromagnetic Software Tools	10.5772/14756
+109502	Multilevel Green's function interpolation method for analysis of 3-D frequency selective structures using volume/surface	10.1364/josaa.27.000308
+110576	A Novel 0.3-0.31 THz GaAs-Based Transceiver with On-Chip Slotted Metamaterial Antenna Based on SIW Technology	10.1109/apmc46564.2019.9038371
+110657	Composite metamaterial antenna with super mechanical and electromagnetic performances integrated by three-dimensional we	10.1016/j.compositesb.2024.111265
+111853	Impedance-matched three-dimensional beam expander and compressor designs via transformation optics	10.1063/1.3383057
+112468	Waveguide Dispersion Tailoring by Using Embedded Impedance Surfaces	10.1103/physrevapplied.10.064024
+112777	EM Programmer's Notebook-CARLOS-3D: a general-purpose three-dimensional method-of-moments scattering code	10.1109/74.207666
+113058	Spiral-like multi-beam emission via transformation electromagnetics	10.1063/1.4858432
+113083	A two-dimensional time-domain finite element formulation for periodic structures	10.1109/tap.2005.844405
+113166	Broadband acoustic concentrator with multilayered alternative homogeneous materials	10.1121/1.3679004
+113260	Characteristic Mode Equations for Impedance Surfaces	10.1109/tap.2017.2772873
+113322	Simulation and Experimental Verification for a 52 GHz Wideband Trapped Surface Wave Propagation System	10.1109/tap.2019.2905657
+113388	Wideband analytical equivalent circuit for one-dimensional periodic stacked arrays	10.1103/physreve.93.013306
+114459	High-permittivity ceramics enabled highly homogeneous zero-index metamaterials for high-directivity antennas and beyond	10.1186/s43593-023-00059-x
+114534	Autonomous aeroamphibious invisibility cloak with stochastic-evolution learning	10.1117/1.ap.6.1.016001
+116923	Modal characteristics of planar transmission lines with periodical perturbations: their behaviors in bound, stopband, an	10.1109/tap.2004.840536
+117128	A Practical Technique for Accurately Modeling reconfigurable Lumped Components in Commercial Full-Wave Solvers [EurAAP C	10.1109/map.2012.6348181
+117379	Analysis of Electromagnetic Wave Diffraction By a Semi-Infinite Strip Grating and Evaluation of End-Effects - Abstract	10.1163/156939399x01177
+117383	FE-BI Formulations for Characteristic Modes	10.1109/tmtt.2016.2549012
+117402	A Transmission Line Method to Compute the Far-Field Radiation of Arbitrary Hertzian Dipoles in a Multilayer Structure Em	10.1109/tap.2007.908836
+118736	Mitigating Field Enhancement in Metasurfaces and Metamaterials for High-Power Microwave Applications	10.1109/tap.2016.2623643
+118811	Broadband microstrip antenna using epsilon near zero metamaterials	10.1049/iet-map.2014.0789
+120909	Transformation media based super focusing antenna	10.1088/0022-3727/42/21/212002
+121241	A MATRIX APPROACH FOR THE EVALUATION OF THE INTERNAL IMPEDANCE OF MULTILAYERED CYLINDRICAL STRUCTURES	10.2528/pierb11021505
+121260	Approximate analytical evaluation of the continuous spectrum in a substrate-superstrate dielectric waveguide	10.1109/tmtt.2002.805132
+121352	DESIGN AND APPLICATION OF A BEAM SHIFTER BY TRANSFORMATION MEDIA	10.2528/pier08040703
+121364	Paraxial space-domain formulation for surface fields on a large dielectric coated circular cylinder	10.1109/tap.2002.803955
+121436	The nature of the spectral gap for leaky waves on a periodic strip-grating structure	10.1109/22.643833
+121497	Electromagnetic Wave Diffraction By Planar Periodic Gratings of Wavy Metal Strips	10.1163/156939302x01263
+121751	Improvements on Slope Diffraction for Multiple Wedges	10.1080/02726340903577541
+121754	Use of isorefractive media to improve prompt aperture efficiency in a lens IRA	10.1109/8.704816
+121772	Transformation Media for Thin Planar Retrodirective Reflectors	10.1109/lawp.2008.2003541
+121847	Wire and Loop Antennas	10.1007/978-1-4615-6459-1_7
+122078	Circuit model for mode conversion in coplanar waveguide asymmetric series-impedances	10.1049/el:19991275
+123208	Low-Cost Air Gap Metasurface Structure for High Absorption Efficiency Energy Harvesting	10.1155/2019/1727619
+123246	Transformation Electromagnetics Miniaturization of Sectoral and Conical Metamaterial-Enhanced Horn Antennas	10.1109/tap.2016.2522465
+123660	A New Calculation Method for the Characteristic Impedance of Transmission Lines with Modified Ground Structures or Pertu	10.2528/pier10052602
+124581	Design of a Dual-Band Waveform-Selective Metasurface Absorber Based on the Combination of Two Resonator Structures Loade	10.1002/adts.202300590
+126021	Fast Analysis of Parallel-Plate Cylindrical Luneberg Lens Antennas Through Dyadic Green’s Functions	10.1109/tmtt.2018.2856239
+126420	Diffraction by a randomly rough knife edge	10.1109/tap.2002.804019
+126566	A Uniform Geometrical Theory of Diffraction for predicting fields of sources near or on thin planar positive/negative ma	10.1029/2007rs003689
+127781	Nature Inspired Optimization Techniques for Metamaterial Design	10.1007/978-94-007-6664-8_5
+128020	Optimum topological design of negative permeability dielectric metamaterial using a new binary particle swarm algorithm	10.1016/j.advengsoft.2015.10.011
+129232	Equivalent Circuit Model for Coupled Complementary Metasurfaces	10.1109/tap.2018.2860052
+129342	Multilayer metasurface-based sandwich composites for wideband radar cross section reduction	10.1016/j.compscitech.2023.110159
+129550	Three-dimensional multiway power dividers based on transformation optics	10.1038/srep24495
+130667	AN ENABLING NEW 3D ARCHITECTURE FOR MICROWAVE COMPONENTS AND SYSTEMS
+130792	Electromagnetic wave propagation in multilayer dielectric periodic structures	10.1109/8.247784
+131332	Study of Fabry-Perot Cavities with Metal Mesh Mirrors Using Equivalent Circuit Models. Comparison with Experimental Resu	10.1023/a:1021771327991
+131701	Mode conversion due to discontinuities in modified grounded coplanar waveguide	10.1109/mwsym.1988.22013
+132837	A Self-Adaptive Switchable Transparency/Invisibility Cloak Based on Programmable Metasurface	10.1002/lpor.202500057
+132907	High-Performance 50µm Silicon-Based On-Chip Antenna with High Port-to-Port Isolation Implemented by Metamaterial and SIW	10.1109/metamaterials.2019.8900874
+133132	Planar Dual Polarized Metasurface Array for Microwave Energy Harvesting	10.3390/electronics9121985
+134316	Enhanced RF Behavior Multi-Layer Thermal Insulation	10.1038/s41598-017-18337-3
+134381	Illusion electromagnetics for free-standing objects using passive lossless metasurfaces	10.1103/physrevb.101.235135
+134438	Anisotropic impedance surfaces activated by incident waveform	10.1515/nanoph-2021-0659
+134503	Optimal design of subwavelength broadband acoustic porous composite metasurface based genetic algorithm	10.1016/j.jsv.2024.118498
+134724	Poynting Localized Energy: Method and Applications to Gain Enhancement in Coupled Antenna Systems	10.1109/tap.2019.2951992
+135825	Equivalent Characteristic Impedance and Propagation Constant for Multi-Layer Via Structures
+135946	Calculation of Higher Order Diffracted Fields for Multiple-Edge Transition Zone Diffraction	10.1109/tap.2004.827489
+136094	S-matrix solution of electromagnetic scattering from periodic arrays of metallic cylinders with arbitrary cross section	10.1109/lawp.2004.827894
+136137	Integral-Equation Analysis of Scattering From Doubly Periodic Array of 3-D Conducting Objects	10.1109/tap.2011.2165466
+136145	Filtering Chiral Particle for Rotating the Polarization State of Antennas and Waveguides Components	10.1109/tap.2016.2640143
+136235	Linearly Polarized Converters for Reflected and Transmitted Waves Based on Double-Split Ring Resonator	10.1007/s11468-016-0456-2
+136307	T-matrix implementation of forward scattering from rigid structures	10.1121/1.407198
+136330	Modeling Pyramidal Absorbers Using the Fourier Modal Method and the Mode Matching Technique	10.1109/temc.2016.2533720
+136379	Electromagnetic energy transport along Yagi arrays	10.1016/s0928-4931(01)00401-5
+136385	Optimization of Tapered Bragg Reflectors in Microstrip Technology	10.1023/a:1006600901190
+136588	Equivalence of the King and Norton-Bannister Theories of Dipole Radiation Over Ground With Extensions to Plasmonics	10.1109/tap.2016.2618542
+136643	Transformation Electromagnetics for Antennas With an Illusion on the Radiation Pattern	10.1109/lawp.2014.2362956
+136780	Single-Source Surface Integral Equation Formulations for Characteristic Modes of Fully Dielectric-Coated Objects	10.1109/tap.2019.2911318
+138091	High performance antenna-on-chip inspired by SIW and metasurface technologies for THz band operation	10.1038/s41598-022-27364-8
+138436	Transformation-Optics-Based Design of a Metamaterial Radome for Extending the Scanning Angle of a Phased-Array Antenna	10.1109/jmmct.2017.2713826
+139834	Equivalent Circuit Models for Metasurfaces Using Floquet Modal Expansion of Surface Current Distributions	10.1109/tap.2021.3069590
+139904	A 4D-Printed Electromagnetic Cloaking and Illusion Function Convertible Metasurface	10.1002/admt.202202020
+140090	A Flexible FEM-BEM-DDM for EM Scattering by Multiscale Anisotropic Objects	10.1109/tap.2021.3091196
+140099	Application of AIM and MBPE Techniques to Accelerate Modeling of 3-D Doubly Periodic Structures with Nonorthogonal Latti	10.1109/tap.2014.2322903
+140134	Exploiting transformation optics for arbitrary manipulation of antenna radiation pattern	10.1049/iet-map.2018.5207
+141754	Novel design of a 2.1-2.9 GHz negative capacitance using a passive non-Foster circuit	10.1587/elex.13.20160955
+141873	Physical optics expressions for the fields scattered from anisotropic impedance flat plates	10.1002/(sici)1098-2760(19970420)14:6<316::aid-mop2>3.0.co;2-l
+142078	Finite-Element Modeling of Evanescent Modes in the Stopband of Periodic Structures	10.1109/tmag.2007.916490
+142605	Bloch Analysis of Electromagnetic Waves in Twist-Symmetric Lines	10.3390/sym11050620
+143956	Analytical study of two-dimensional degenerate metamaterial antennas.	10.1364/oe.19.013899
+144054	Single-Layer Dual-Band Polarization-Selective Metafilm With Independently Controlled and Closely Spaced Shielding Bands	10.1109/tap.2019.2948574
+144133	Superdirectivity from arrays of strongly coupled meta-atoms	10.1063/1.5033937
+145762	Design and characterisation of a screen-printed millimetre-wave flexible metasurface using copper ink for communication 	10.1088/2058-8585/aaf0eb
+147673	Microwave tunable split ring resonator bandpass filter using nematic liquid crystal materials	10.1016/j.ijleo.2016.08.034
+147676	Plasma-Based Artificial Magnetic Conductor for Polarization Reconfigurable Dielectric Resonator Antenna	10.1007/s11468-020-01189-5
+147703	Analysis of microstrip lines in multilayer structures of arbitrarily varying thickness	10.1109/75.843098
+147778	Geodesic Computation on NURBS Surfaces for UTD Analysis	10.1109/lawp.2013.2245291
+147808	Heuristic UTD Diffraction Coefficient for Three-Dimensional Dielectric Wedges	10.1109/tap.2021.3060079
+147928	Skew Incidence Plane-Wave Scattering From 2-D Dielectric Periodic Structures: Analysis by the Mortar-Element Method	10.1109/tmtt.2014.2373360
+148115	TM-polarized electromagnetic scattering from a periodic strip array on a grounded dielectric	10.1002/(sici)1098-2760(199601)11:1<41::aid-mop13>3.0.co;2-g
+148234	Controlling electromagnetic surface waves with scalar and tensor impedance surfaces
+148327	ASYMMETRICAL EFFECTS OF BI-ANISOTROPIC SUBSTRATE-SUPERSTRATE SANDWICH STRUCTURE ON PATCH RESONATOR	10.2528/pierb13012115
+148657	Equivalent Circuit Approach for Practical Applications of Meander-Line Gratings	10.1109/lawp.2017.2756438
+148692	A cone-shaped concentrator with varying performances of concentrating	10.1364/oe.16.006809
+148950	Design of Planar Microstrip-to-Waveguide Transitions Using Topology Optimization	10.1109/rws.2019.8714566
+151984	Review of Recent Advancement on Nature/Bio-Inspired Antenna Designs	10.1109/access.2024.3372864
+152210	Creation of an Arbitrary Electromagnetic Illusion Using a Planar Ultrathin Metasurface	10.1109/jphot.2017.2733044
+152318	On the Use of Absorbing Metasurfaces in Microwave Imaging	10.1109/tap.2021.3098588
+152368	Invisibility cloaking with passive and active Huygens's metasurfaces	10.1063/5.0041996
+152720	Conformal mapping for multiple terminals	10.1038/srep36918
+153062	RADIATION FROM SURFACE WITH PERIODIC BOUNDARY OF METAMATERIALS EXCITED BY A CURRENT	10.2528/pier06072504
+153729	A PLANAR FOCUSING ANTENNA DESIGN WITH THE QUASI-CONFORMAL MAPPING	10.2528/pierm10053102
+154282	Scattering Analysis of Large-Scale Periodic Structures Using the Sub-Entire Domain Basis Function Method and Characteris	10.1163/156939307783152957
+154283	Quasi-tem spectral domain technique for multiconductor structures with rectangular and trapezoidal conductor cross secti	10.1002/mop.4650030103
+154318	Resonant Effects and Near-Field Enhancement in Perturbed Arrays of Metal Dipoles	10.1109/tap.2010.2050416
+154525	Full-wave analysis of multiconductor multislot planar guiding structures in layered media	10.1109/tmtt.2003.808624
+154577	Wave Propagation in Periodic Metallic Structures with Equilateral Triangular Holes	10.3390/app10051600
+154963	Rapid Surface-Wave Dispersion and Plane-Wave Reflection Analyses of Planar Corrugated Surfaces by Asymptotic Corrugation	10.1109/tap.2013.2237742
+154967	Application of Wire Media in Antenna Technology	10.1007/978-1-4020-9407-1_10
+155140	A ray-tracing/PMM hybrid approach for determining wave propagation through periodic structures	10.1109/25.933313
+156756	Capacitance Value Control for Metamaterial Reflectarray using Multi-layer Mushroom Structure with Parasitic Patches
+156947	High efficiency and triple-band metamaterial electromagnetic energy hervester	10.1109/eleco.2015.7394527
+157194	Design of multi-beam antennas based on Epsilon-Near-Zero metamaterials	10.1016/j.aeue.2010.08.002
+158967	Characteristic Mode Analysis of Composite Metallic-Dielectric Structures Using Impedance Boundary Condition	10.1109/tap.2019.2934902
+158982	A Fast Macromodeling Approach to Efficiently Simulate Inhomogeneous Electromagnetic Surfaces	10.1109/tap.2020.3000857
+159096	An ultra-wideband phase gradient metasurface for anomalous reflection and RCS reduction	10.1016/j.optcom.2023.129704
+159163	Active Metasurface Absorber for Intensity- Dependent Surface-Wave Shielding	10.1109/tap.2023.3269160
+160402	Method of Lines Numerical Analysis of Conformal Antennas	10.1109/tap.2004.829403
+161257	An Analysis of Elliptical-Rectangular Multipatch Structure on Dielectric-Coated Confocal and Nonconfocal Elliptic Cylind	10.1109/tap.2014.2365573
+161432	Backscattering from Square Plates Illuminated With Vertical Polarization	10.1109/tap.2005.861506
+161466	Application of the substructure-frontal method for repeated solution of large sparse matrix equations to field problems	10.1109/20.43923
+161476	One-Plane Glide-Symmetric Holey Structures for Stop-Band and Refraction Index Reconfiguration	10.3390/sym11040495
+162239	Plane-wave scattering from cylinders withtransverse corrugations	10.1049/el:19950311
+162558	Topology optimization of compact wideband coaxial-to-waveguide transitions with minimum-size control	10.1007/s00158-017-1844-8
+163978	Arbitrarily shaped homogeneous concentrator and its layered realization	10.1016/j.optcom.2018.11.028
+164044	Design and Analysis of Active Metamaterial Modulated by RF Power Level	10.1038/s41598-020-65318-0
+166329	An optically transparent unequal proportional coding metasurface with absorption and diffusion integrated mechanism for 	10.1016/j.optmat.2022.112801
+166380	3D-Printed Metasurface Units for Potential Energy Harvesting Applications at the 2.4 GHz Frequency Band	10.3390/cryst11091089
+166397	Perfect Conversion of a TM Surface Wave Into a TM Leaky Wave by an Isotropic Periodic Metasurface Printed on a Grounded 	10.1109/tap.2020.2985067
+166495	Multiplexing Meta-Illusion with High Correlation in Both Near- and Far-Field Region	10.1002/lpor.202400517
+167532	Full-Wave Characterization of Three-Dimensional Photonic Bandgap Structures	10.1109/tnano.2006.880488
+168203	Parallel Computation Applied to Electromagnetic Scattering and Radiation Analysis	10.1080/02726349008908227
+168641	Analysis of radius-periodic cylindrical structures	10.1109/aps.2003.1219359
+168677	3D-printed λ/4 phase plate for broadband microwave applications	10.1364/oe.26.029068
+168724	Uniform Analytical Representation of the Continuous Spectrum Excited by Dipole Sources in a Multilayer Dielectric Struct	10.1109/tap.2004.825099
+168741	High frequency scattering from polygonal impedance cylinders and strips	10.1109/8.192145
+169374	Guidance and scattering of electromagnetic waves by layered cylindrical arrays of circular rods	10.1109/aemc.2009.5430590
+169378	Numerical and analytical characteristic modes for conducting elliptic cylinders	10.1002/(sici)1098-2760(199711)16:4<243::aid-mop14>3.0.co;2-6
+169382	Superdirectivity by virtue of coupling between meta-atoms	10.1109/metamaterials.2013.6808965
+169404	Electromagnetic Transmission Through Multiple Circular Apertures in a Thick Conducting Plane	10.1109/tap.2004.825679
+169882	Electromagnetic concentrators with arbitrary geometries based on Laplace’s equation	10.1364/josaa.27.001994
+169923	Efficient 3-d capacitance extraction considering lossy substrate with multilayered green's function	10.1109/tmtt.2006.873630
+170032	Surface corrugation for broadband matching of windows in powerful microwave generators	10.1080/00207219108925531
+170038	Electromagnetic modeling of planar almost periodic structures	10.1109/imoc.2009.5427552
+170043	Extending shooting-and-bouncing rays method with uniform theory of diffraction for installed antennas	10.1109/aps.2014.6905426
+170077	Etude des structures périodiques planaires et conformes associées aux antennes. Application aux communications mobiles
+172225	Active Self-Tuning Metasurface With Enhanced Absorbing Frequency Range for Suppression of High-Power Surface Currents	10.1109/tap.2020.3032834
+172461	Antenna miniaturization for vehicular platforms using printed coupled lines emulating magnetic photonic crystals	10.1016/j.metmat.2010.03.001
+174504	Illusion mechanisms with cylindrical metasurfaces: A general synthesis approach	10.1103/physrevb.100.165418
+175510	Quasi-periodic planar metamaterial substrates	10.1063/1.1887822
+177025	Design of a planar, high-gain, substrate-integrated Fabry-Perot cavity antenna at terahertz frequency	10.1016/j.cap.2015.06.019
+177069	Electromanetic modeling and analysis of wireless communication antennas	10.1109/mmw.2003.1188236
+177153	Alternative Material Parameters for Transformation Electromagnetics Designs	10.1109/tmtt.2013.2248018
+177461	Multi-Conductor Spectral Domain Analysis of the Mutual Coupling Between Printed Dipoles Embedded in Stratified Uniaxial 	10.1109/tap.2012.2186274
+177898	Application of the finite element method to the design of transitions between coaxial lines	10.1049/ip-h-2.1990.0043
+177941	FASTHENRY: A MultipoleAccelerated 3D Inductance Extraction Program	10.1109/9780470546413.ch20
+177992	Modeling of Glide-Symmetric Dielectric Structures	10.3390/sym11060805
+178481	Numerical computation of the scattering matrix of an electromagnetic resonator	10.1103/physreve.66.026602
+178501	Application of an algebraic tool to fast analysisand synthesis of conformal printed antennas	10.1049/el:19961360
+178563	Fast computation of macro basis functions interactions in non uniform arrays	10.1109/aps.2008.4618949
+179057	Genealogy of Leaky, Surface, and Plasmonic Modes in Partially Open Waveguides	10.1103/physrevapplied.17.034038
+180455	Inverse design of cooperative electromagnetic interactions	10.1364/oe.22.00a577
+180559	Design and synthesis of innovative metamaterial-enhanced arrays	10.1109/aps.2013.6711145
+183676	MicroSurf: Guiding Energy Distribution inside Microwave Oven with Metasurfaces	10.1145/3636534.3690697
+183927	Integrated epsilon-near-zero antenna for omnidirectional radiation	10.1063/5.0068151
+184092	An Efficient 3-D Stochastic HIE-FDTD Algorithm for Investigation of Statistical Variation in Electromagnetic Field	10.1109/tap.2020.2986060
+184097	A Hybrid SESI Method for Electromagnetic Scattering by Objects in Multiregion Cylindrically Layered Media	10.1109/tmtt.2021.3089821
+184730	LTCC for wireless and photonic packaging applications	10.1109/emap.2002.1188869
+185819	Metamaterial antennas - The most successful metamaterial technology?	10.1109/metamaterials.2015.7342460
+186103	The ridge gap waveguide as a wideband rectangular hard waveguide
+186316	Surface-wave suppression of resonance-type periodic structures	10.1109/tap.2003.811470
+187120	A feasible approach to field concentrators of arbitrary shapes	10.1007/s11467-018-0771-5
+187164	Numerical Analysis of Plane Wave Diffraction by a Semi-Infinite Grating	10.1541/ieejfms1990.121.10_905
+187181	Analysis of finite-size coated electromagnetic bandgap structure by an efficient scattering matrix method	10.1109/jstqe.2005.845619
+187370	Radiation from an infinite aperiodic array of parallel plate waveguides	10.1109/aps.1966.1150363
+187487	Rigorous analysis finite length insulated antenna in air	10.1109/8.56963
+187757	Accurate analysis of electromagnetic scattering from periodic circular cylinder array with defects	10.1364/oe.20.010646
+187787	Uniaxial anisotropy estimation of the modem artificial dielectrics for antenna applications	10.1109/imws-amp.2017.8247430
+187936	A uniform geometrical theory of diffraction for the radiation and mutual coupling associated with antennas on a material
+188138	High efficient multi-bands circular polarization convertor based on spoof surface plasmon polariton	10.1002/mop.31846
+189966	Design of metamaterial based wide angle impedance matching layers for active phased arrays
+190123	Study on Circularly Polarized Patch Antenna With Asymmetric Chiral Metamaterial	10.1109/lawp.2018.2822820
+190348	Dual-Polarized Multi-Band Infrared Energy Harvesting Using h-Shaped Metasurface Absorber	10.2528/pierc17042105
+190565	Optimization Design of Metamaterial Absorbers Based on an Improved Adaptive Genetic Algorithm
+191145	Generalized eigenfunction expansion and singularity expansion methods for two-dimensional acoustic time-domain wave scat	10.1098/rspa.2023.0845
+193211	High-Efficiency and Flexible Inkjet-Printed Quasi Metasurface Harvester for Microwave Power Transfer Application	10.1109/lawp.2023.3260822
+193282	Al2O3 based ceramic with polarization controlled meta-structure for high-temperature broadband backward scattering manip	10.1016/j.jallcom.2020.157168
+193670	An Efficient 2.5-D Finite-Element Approach Based on Transformation Optics for the Analysis of Elliptical Horns	10.1109/tap.2018.2851289
+194236	Analysis of Radiation in a Metamaterial Leaky Wave Antenna Based on Complementary Split Ring Resonator
+195167	Recursive T-matrix algorithms for the solution of electromagnetic scattering from strip and patch geometries	10.1109/8.210120
+196122	Electromagnetic scattering from infinite periodic structures with a localized impurity	10.1109/8.929623
+196208	Scattering of Electromagnetic Waves by Multilayered Inhomogeneous Columnar Dielectric Gratings Loaded Rectangular Dielec	10.1093/ietele/e90-c.2.295
+196235	A Fast Parallel Solution Technique for Large Periodic Structures Based on FEM-DDM	10.1109/lawp.2020.3014349
+196298	Skew Incidence Diffraction by an Anisotropic Impedance Half Plane With a PEC Face and Arbitrarily Oriented Anisotropy Ax	10.1109/tap.2004.823966
+196531	Efficient Analysis of Open-Ended Coaxial Line Using Sommerfeld Identity and Matrix Pencil Method	10.1109/lmwc.2007.911971
+196731	Surface waves and leaky waves in integrated circuit structures with planar periodic dipole loading	10.1109/aps.2000.873833
+197063	Very Thin and Flat Lens Antenna Made of Artificial Dielectrics	10.1109/kjmw.2007.4402269
+197742	A Note on the Plane Wave Diffraction by a Soft/Hard Half-Plan	10.1002/zamm.19950750217
+197942	Conductive Layer Modeling by Improved Second-Order Artificial Material Single-Layer Method	10.1109/tap.2018.2854413
+200348	Singular Integral Formulations for Electrodynamic Analysis of Metamaterial-Inspired Antenna Array	10.1109/lawp.2020.3043380
+200415	A Dual-Band Metamaterial Design using Double SRR Structures
+203646	Towards Waveform-Selective Cloaking Devices Exploiting Circuit-Loaded Metasurfaces	10.1109/apusncursinrsm.2018.8609411
+203965	Low-Profile Metasurface-Based Diaphragm for Compartment Shielding of Microwave Cavities	10.1109/tmtt.2021.3057641
+204454	Dielectric properties of two high birefringence liquid crystal mixtures in the Sub-THz band	10.1080/02678292.2019.1630490
+207117	EFFICIENT SIMULATIONS OF PERIODIC STRUCTURES WITH OBLIQUE INCIDENCE USING DIRECT SPECTRAL FDTD METHOD	10.2528/pierm11012501
+207131	Advancements in Doppler cloak technology: Manipulation of Doppler Effect and invisibility for moving objects	10.1109/metamaterials.2016.7746521
+207363	PLANE WAVE DIFFRACTION BY A FINITE PARALLEL-PLATE WAVEGUIDE WITH FOUR-LAYER MATERIAL LOADING: PART II - THE CASE OF H PO	10.2528/pierb08031220
+207524	A Fast Modeling Algorithm for Quasi-Periodic Array	10.1109/tap.2020.3000574
+207832	Heuristic Solution to the Diffraction Problem on a Superconducting Half-Plane	10.1134/s1064226920040014
+207855	Integral Equation Modeling of Doubly Periodic Structures With an Efficient PMCHWT Formulation	10.1109/tap.2011.2167898
+207888	DYADIC GREEN'S FUNCTION OF AN ELEMENTARY POINT SOURCE ABOVE A PERIODICALLY-DEFECTED-GROUNDED DIELECTRIC SLAB	10.2528/pierb08011001
+208030	A simple analysis procedure for dielectric grating antennas of finite width	10.1109/aps.1984.1149328
+208173	Errata to "A UAPO solution for the field diffracted by building corners in wireless radio environments"	10.1109/lawp.2003.812231
+208402	Theory and measurement of bistatic scattering of X-band microwaves from rough dielectric surfaces.
+208813	Rigorous Asymptotic Models of Wave Scattering by Finite Flat Gratings of Electrically Narrow Impedance Strips	10.1109/mmet.2018.8460275
+208836	Radiation from modulated surface wave structures - II	10.1109/irecon.1957.1150573
+208865	Scattering from stacked gratings and dielectrics for various angles of wave incidence	10.1109/8.8631
+209120	GTD solution with higher order terms to the diffraction by an edge: towards a uniform solution	10.1049/ip-map:19960117
+209406	A Novel Design Space Decomposition Technique to Accelerate FEM-Based Electromagnetic Topology Optimization for Waveguide	10.1109/tmtt.2024.3374371
+211040	Achieving Large Effective Aperture Antenna with Small Volume Based on Coordinate Transformation	10.2528/pier10081303
+212114	Highly Directional Small-Size Antenna Designed with Homogeneous Transformation Optics	10.1155/2014/891620
+212277	Smart Switch Metamaterials for Multiband Radio Frequency Antennas	10.1177/1045389x11414085
+215550	Enhancing long-range radar (LRR) automotive applications: Utilizing metasurface structures to improve the performance of	10.1016/j.aeue.2024.155134
+215621	Developing a carpet cloak operating for a wide range of incident angles using a deep neural network and PSO algorithm	10.1038/s41598-023-27458-x
+215678	Quasi-Static Homogenization of Glide-Symmetric Holey Parallel-Plate Waveguides With Ultra-Wideband Validity	10.1109/tap.2022.3187527
+215787	FlexSARCloak: A Flexible SAR Cloak Driven by Task-Oriented Learning.	10.1021/acsami.4c14770
+216202	Non-contact method to freely control the radiation patterns of antenna with multi-folded transformation optics	10.1038/s41598-017-13318-y
+216241	Sensitivity analysis of 3-D composite structures through linear embedding via green's operators	10.2528/pier09120108
+216802	Composite Right/Left-Handed Metamaterial Antennas	10.1109/iwat.2006.1609061
+218028	Superdirective “meta-molecules”	10.1109/metamaterials.2014.6948671
+219487	Fast ray-tracing for computing n-bounces between curved surfaces	10.1109/aps.2008.4619472
+219714	Broadband and low-beam squint leaky wave radiation from a uniaxially anisotropic grounded slab	10.1029/2010rs004530
+219796	Passive arrays in a stratified dielectric medium scattering matrix formulation	10.1109/aps.1983.1148995
+219902	Improvement in heuristic UTD diffraction coefficient	10.1049/el:20030089
+220144	Analytical Study and Experimental Verification of the Refraction Angle as a Function of Frequency Due to Surface Waves I	10.1109/tap.2019.2905779
+220384	Diffraction of high-frequency electromagnetic waves by curved strips	10.1109/8.24187
+220605	FDTD analysis of rectangular dielectric resonator antenna	10.1016/j.jeurceramsoc.2006.11.053
+220696	Classifying characteristic mode crossing avoidances with symmetry and energy coupling	10.1109/aps.2016.7695715
+220807	A full-wave characterization of an interconnecting line printed on a dielectric slab backed by a gridded ground plane	10.1109/15.536052
+220839	Mutual coupling calculations on a dielectric coated PEC cylinder using a UTD-based Green's function	10.1109/aps.1997.631462
+220852	Scattering from a double-strip grating: rigorous equivalent network formulation	10.1109/8.97379
+221097	FDTD scattered field formulation for scatterers in stratified dispersive media	10.1364/oe.18.004380
+221158	Optimization for nonmagnetic concentrator with minimized scattering	10.1364/josaa.30.001563
+224155	Metamaterial inspired improved antennas and circuits
+224482	Complex Permittivity Measurements of Liquid Crystals Using Epsilon-Near-Zero Metamaterials	10.1109/tap.2023.3310006
+224610	Broadband, Wide-Angle, and Versatile Metasurface Illusions with Inverse Synthetic Aperture Radar Imaging	10.1002/advs.202416172
+224658	Updatable Closed-Form Evaluation of Arbitrarily Complex Multi-Port Network Connections
+224688	Emerging Trends in Soft Computing Techniques for Metamaterial Design and Optimization: A Review	10.3970/cmc.2012.031.201
+224894	Broadband meta-surface with polarization-insensitive and wide-angle for electromagnetic energy harvesting	10.1109/iwat.2017.7915335
+224933	Optically transparent and microwave diffusion coding metasurface by utilizing ultrathin silver films.	10.1364/oe.442512
+228357	Observation of Zenneck-Like Waves over a Metasurface Designed for Launching HF Radar Surface Wave	10.1155/2016/6184959
+228364	Selective wave-transmitting electromagnetic absorber through composite metasurface	10.1063/1.5000404
+228631	Active electromagnetic absorption metasurface with a switchable reflection band	10.1063/5.0166442
+228655	Metasurface-enabled electromagnetic illusion with generic algorithm	10.3389/fmats.2023.1289250
+228799	Experimental validation of the horizontal resolution improvement by ultra-wideband metasurfaces for GPR systems	10.1016/j.ndteint.2024.103179
+229323	Designing retrodirective reflector on a planar surface by transformation optics	10.1063/1.4789406
+230000	Nano-metamaterial antennas at microwave frequencies
+232622	A negative-refractive-index transmission-line (NRI-TL) leaky-wave antenna with reduced beam squinting	10.1109/aps.2007.4396874
+232628	Diffraction of a plane E-polarized wave on the multimode waveguide Van-Atta array	10.1109/radio.2015.7323383
+232653	High-speed 3D electromagnetic simulation for MIC/MMIC CAD using the spectral operator expansion (SOE) technique	10.1109/mwsym.1991.147204
+232719	On the Computation of the Free-Space Doubly-Periodic Green's Function of the Three-Dimensional Helmholtz Equation	10.1163/156939302x00372
+232749	Finite-element time-domain modelling of plane wave scattering by a periodic structure using an exact boundary condition	10.1049/iet-map:20050339
+233086	On the spectral efficiency of a sphere
+233116	On-axis diffraction by perfectly conducting capacitive grids	10.1163/156939396x01198
+233203	Calculation of pattern in UTD method based on NURBS modeling with the source on surface	10.1002/mop.22727
+233538	Foamy-dielectric lens transmission lines for millimeter and submillimeter wavelength range	10.1134/s1063785008100234
+233563	Impact of Coated Ground-Plane Edge Diffractions on Amplitude Patterns of Circular Apertures	10.1109/lawp.2014.2360193
+233594	PERIODIC/sup 3/: a software package for the analysis of artificially anisotropic surfaces	10.1109/74.382353
+233673	A Source-Model Technique for the Analysis of Transient Electromagnetic Scattering by a Periodic Array of Cylinders	10.1109/tap.2007.904134
+233970	Diffraction by a Resistive Sheet Attached to a Two-sided Impedance Plane	10.1080/02726349808908589
+234510	Electromagnetic coupling between two half-space regions separated by multiple slot-perforated parallel conducting screen	10.1109/15.350249
+234573	TD-UTD slope diffraction for a perfectly conducting curved wedge	10.1109/aps.1995.530152
+234578	The Match Game: Numerical De-Embedding of Field Simulation and Parameter Extraction of Circuit Models for Electromagneti	10.1109/mmm.2016.2514658
+234601	A new class of artificial dielectrics	10.1109/wescon.1958.1150207
+235263	Sparsity of radiating characteristic modes on infinite periodic structures	10.1109/lawp.2021.3129765
+235264	Radiation Characteristics of Microstrip Antennas on Cylindrical Bianisotropic Substrates	10.1080/02726349508908438
+235347	Artificial Material Single-Layer Method Applied to Model the Electromagnetic Field Propagation Through Anisotropic Shiel	10.1109/tmtt.2018.2840975
+235351	Excitation of Space Wave, Leaky Wave, and Creeping Waves in Cylindrical Media	10.1109/tap.2018.2869612
+235493	Chiral Meta-Coder for Spin Switchable Electromagnetic Camouflage and Information Authentication	10.1002/lpor.202301084
+237174	Scattering Analysis of Multiobject Electromagnetic Systems Using Stepwise Method of Moment	10.1109/tap.2018.2883631
+238433	Metamaterial ridged waveguides with wavelength control for array antenna applications
+238547	High Suppression of Electromagnetic Wave Scattering Realized by Composite Absorption-Scattering Random Coding Metamateri	10.1109/lawp.2021.3112516
+238736	Spectral-Element Spectral-Integral (SESI) Method for Doubly Periodic Problems With 3-D Scatterers Embedded in Multiple R	10.1109/tmtt.2022.3219424
+238873	Experimental verification of broadband antennas loaded with metamaterials	10.1109/aps.2015.7305257
+238983	Superdirective dimers of coupled self-resonant split ring resonators: Analytical modelling and numerical and experimenta	10.1038/s41598-019-56988-6
+239093	Wide-Angle Transmission Enhancement of Metamaterial-Doped Fiber-Reinforced Polymers	10.1109/access.2019.2920901
+239210	Design of metamaterial-coated arrays through quasi-conformal transformation optics	10.1109/eucap.2014.6902462
+243147	RCS reduction characteristics of thin wave absorbers composed of flat and curved metasurfaces
+243418	Fabrication of Metasurfaces on Building Construction Materials for Potential Electromagnetic Applications in the Microwa	10.3390/ma15207315
+243513	Wide-Coverage Suspended Metasurface Energy Harvester for ISM Band Applications	10.1109/scored53546.2021.9652779
+243835	Design of Highly Directive GRIN MS Lens Integrated DFHA for Deep Tissue Biomedical Imaging	10.1109/tap.2022.3222808
+244280	Design of polarization-insensitive polarization converter based on frequency selective surface	10.1016/j.optcom.2022.129127
+245205	Exact radiation for slotted circular or elliptical antenna coated by a concentric isorefractive metamaterials	10.3233/jae-2007-901
+246697	Artificial Impedance Surfaces	10.1002/9781394180042.ch16
+246846	Soft Computing in Electromagnetics	10.1017/cbo9781316402924
+248117	Optimum design by waveguide model and mode-matching technique of microstrip line taper shapes for satellite broadcast pl	10.1109/aps.1999.789125
+248177	Fabrication of wideband antireflective coatings using fused deposition modelling	10.1049/el.2015.3326
+248304	SPHERICAL SLOTTED ANTENNA COATED WITH DOUBLE LAYER OF MATERIALS HAVING COMBINATIONS OF SINGLY AND DOUBLY NEGATIVE PARAME	10.2528/pierb12081102
+248412	A new approach in electromagnetic plane wave diffraction by two concentric slotted cylinders with variably placed slits:	10.1049/mia2.12252
+248440	Analysis of Electromagnetic Scattering from a Slot-Perforated Conducting Cylindrical Shell Using a Multifilament Current	10.1163/156939391x00473
+248597	Study of periodic dielectric surfaces : simulation with anisotropic layers and application to high frequency scattering 
+248605	Propagation des ondes radioélectriques	10.51257/a-v1-e6130
+248645	Finite element analysis of electromagnetic scattering from periodic cylindrical structures at oblique incidence	10.1049/el:19930566
+248717	A surface equivalence-based method to enable rapid design and layout iterations of coupled electromagnetic components in	10.1109/epep.2004.1407542
+248899	High-frequency radio wave diffraction from singly curved, convex surfaces - a heuristic approach	10.1049/ip-map:20040089
+249037	Helical dipole	10.1134/1.1831533
+249316	Efficient finite-difference time-domain modeling of driven periodic structures	10.1109/aps.2007.4396730
+249352	Diffraction and Reflection of a Plane Electromagnetic Wave by a Right-Angled Impedance Wedge	10.1109/tap.2009.2019902
+249365	Reconfigurable Surface Wave Platform Using Fluidic Conductive Structures	10.1109/aps/ursi47566.2021.9704809
+249488	Mutual coupling modeling of NFC antennas by using open-source CAD/FEM tools	10.1109/rfid-ta.2012.6404553
+249908	Analysis of printed periodic structures on a grounded substrate: a new Brillouin dispersion diagram	10.1109/mwsym.2005.1517110
+249915	Wire-medium loaded planar structures: modal analysis, near fields, and radiation features	10.1017/s1759078716000490
+249933	Light manipulation with flat and conformal inhomogeneous dispersive impedance sheets: an efficient FDTD modeling	10.1364/ao.55.002967
+249968	Electric Dyadic Green's Functions for Modeling Resonance and Coupling Effects in Waveguide-Based Aperture-Coupled Patch 
+250216	Exact and simple calculation of mutual impedance for coplanar-skew dipoles	10.1049/el.2012.0420
+250240	WIDE-ANGLE REFLECTION WAVE POLARIZERS USING INHOMOGENEOUS PLANAR LAYERS	10.2528/pierm09070301
+250279	Variational method of coupled strip lines with an inclined dielectric substrate	10.1109/apmc.2009.5384296
+250284	Modal quasistatic parameters for coplanar multiconductor structures in multilayered substrates with arbitrary transverse	10.1049/ip-h-2.1989.0015
+250289	Analysis of Asymmetric Broad-Side Coupled Lines by Conformal Mapping Technique	10.1109/sibcon.2019.8729591
+250361	Properties of waves guided between parallel, artificially hard surfaces	10.1109/aps.1993.385324
+250392	Efficient calculation of 1-D periodic Green's functions for leaky-wave applications	10.1109/ursi-emts.2010.5637089
+250405	Research on an artificial dielectric material for millimeter-wave imaging application	10.1364/ao.56.001947
+250422	Cavity Perturbation Method for Temperature Controlled Characterization of Liquid Crystals at 38 GHz
+250477	A Periodically Loaded Transmission Line Excited by an Aperiodic Source-A Green's Function Approach	10.1109/tmtt.2007.897667
+250488	Full wave edge element based analysis of 3D metal-dielectric structures for high clock rate digital and microwave applic	10.1049/ip-map:20000678
+250526	Hybrid methods - Efficient EM CAD and optimization of microwave components and antennas	10.1109/nemo.2015.7415067
+250908	General boundary mapping method and its application in designing an arbitrarily shaped perfect electric conductor reshap	10.1364/oe.19.019740
+250919	Uniform Theory of Diffraction	10.1002/9781119127444.ch8
+251310	Modeling Thin 3-D Material Surfaces Using a Spectral-Element Spectral- Integral Method With the Surface Current Boundary	10.1109/tap.2021.3112542
+252318	On the development of a new coplanar transmission line based on Gap Waveguide	10.3390/s23062909
+254186	Tunable low-pass Ka-band MEMS filter based on Electromagnetic-Bandgap Structure	10.1016/j.sna.2016.05.028
+254541	Doppler cloaking based on time-varying metamaterials: Theory and design	10.1109/apusncursinrsm.2018.8608894
+254688	Beam scanning antenna enabled by a spatially reconfigurable near-zero index metamaterial
+255168	Optimization of Passive Metamaterial design with High Effective Medium Ratio for Wireless Communications	10.1016/j.jmmm.2021.168912
+255191	A metamaterial transition layer for free-space radiation from a slot-line leaky-wave antenna	10.1109/aps.2014.6904709
+255444	QUASI-NEWTON MODEL-TRUST REGION APPROACH TO SURROGATE-BASED OPTIMISATION OF PLANAR METAMATERIAL STRUCTURES	10.2528/pierb12100507
+255907	Realization of bifunction: dual-band absorption and broad band polarization conversion by zigzag birefringent reflective	10.1088/1361-6463/aa65e2
+256733	Ultra-wideband GCPW-MS transitions for characterising microwave and photonic components based on thin polymer	10.1049/el.2010.3745
+260584	Metasurface-tuning: A camouflaging technique for dielectric obstacles	10.1063/5.0040238
+260769	Engraved complementary toroidal metasurfaces for potential energy harvesting applications in microwave band	10.1063/5.0190763
+260787	Polarization-Independent Dual-Band Metasurface Absorber for Wireless Power Transmission	10.1088/1742-6596/2469/1/012003
+260953	Broadband metasurface bandpass filter with wide angular stability for the Ku-band	10.1016/j.ijleo.2024.171918
+261072	Adaptive transparent cloaking tunnel enabled by Meta-Reinforcement-Learning Metasurfaces	10.1186/s43074-025-00224-0
+261675	Strictly conformal transformation optics for directivity enhancement and unidirectional cloaking of a cylindrical wire a	10.1038/s41598-022-20503-1
+261707	A dielectric-only superstrate inspired from transformation optics for complete reorientation of electromagnetic waves in	10.1051/epjam/2016009
+262681	Leaky-Wave Metamaterial Antennas: Conical and Pencil Beam Radiation	10.1049/ic.2007.1445
+264304	Extrapolation Within the Time-Stepping Loop of FDTD Models	10.1109/tap.2024.3366969
+265742	FASANT: A Versatile tool to analyze antennas and propagation in complex environments
+266045	Computational Analysis and Validation of the Cylindrical TLM Approach on IMCP Antennas	10.1007/s11277-019-06230-3
+266137	Flat retroreflector based on transformation electromagnetics	10.1109/atc.2016.7764759
+266185	DIFFRACTION BY DIELECTRIC-LOADED MULTIPLE SLITS IN A CONDUCTING PLANE: TM CASE	10.2528/pier12081311
+266205	Analysis of a Conformal Archimedean Spiral Antenna Printed Within Layered Dielectric Cylindrical Media Using the Method 	10.1109/tap.2012.2201117
+266790	Cylindrical irregularity on a half-space and equivalent radiators	10.1134/s1064226913030030
+267017	Efficient analysis of scattering from periodic structures composed of arbitrary inhomogeneous and anisotropic materials 	10.1109/aps.2003.1219207
+267045	Spectral-domain MOM for Planar Meta-materials of Arbitrary Aperture Wave-guide Array	10.1109/nemo.2019.8853816
+267564	Accelerated Modal Network Synthesis for Arbitrary Interconnection Structures Through a Model-Order Reduction by a Static	10.1109/emceurope51680.2022.9900996
+267608	Experimental demonstration of superdirectivity for coupled dimers of meta-atoms	10.1109/metamaterials.2016.7746388
+267998	Electromagnetic Engineered Surface Gratings at 5G Bands Using Printed Electronics	10.1109/ifetc.2018.8583977
+268171	Spatio-temporal modulated Doppler cloak for antenna matching at relativistic velocity	10.1109/metamaterials.2017.8107918
+268245	Analytical modeling of a printed-circuit tensor impedance surface	10.1109/mwsym.2012.6259605
+268312	An asymptotic boundary condition for corrugated surfaces and its application to calculate scattering from circular cylin	10.1109/aps.1996.549959
+268620	Electromagnetic scattering from multilayered crossed-arrays of circular cylinders	10.1117/12.560056
+268660	Synthesis of the anisotropic impedance cylinder on the given polarization of the scattered field	10.1109/telfor.2014.7034535
+268890	Multiple diffractions among polygonal impedance cylinders	10.1109/8.24196
+268934	Fully Coupled Multi-Hybrid FEM-PO/PTD-UTD Method for the Analysis of Scattering and Radiation Problems	10.1109/cefc-06.2006.1632960
+268960	A validation of the IEM surface scattering model	10.1109/igarss.1995.521100
+269199	Analysis of the Effect of Ground Plane Size on the Performance of a Probe-fed Cavity Resonator Microstrip Antenna	10.1007/s11277-012-0889-7
+269515	Diffraction of electromagnetic waves by periodic arrays of rectangular cylinders	10.1364/josaa.23.000306
+269696	High frequency electromagnetic scattering by conducting polyhedral structures /
+269743	An approximate UTD development for the radiation by antennas near or on thin material coated metallic wedges
+269756	Recursive de-embedding procedure for computation of mutual coupling between bianisotropic or complex sources and scatter	10.1016/s0920-5489(99)91110-8
+273502	Thin metamaterial lens for directive radiation	10.1109/aps.2011.5997131
+273540	Enhancement of the radiation properties of a linear array of planar antennas with a chiral metamaterial cover	10.1109/cde.2013.6481383
+273687	Self-Adaptive Intelligent Metasurface Cloak System with Integrated Sensing Units	10.3390/ma17194863
+273727	Design methodology of antennas based on metamaterials and the theory of characteristic modes : application to cognitive 	10.70675/5fc2859fzdd29z4a2ezbdf3z5495a2351e73
+273937	Topology optimization of patch-typed left-handed metamaterial configurations for transmission performance within the rad	10.1088/2040-8978/14/10/105101
+273999	Antenna directivity enhancement using a metamaterial parabolic lens
+274035	Using natural optimization algorithms and artificial neural networks in the design of effective permittivity of metamate	10.1109/imoc.2013.6646572
+274228	A Fully Additive Approach for the Fabrication of Split-Ring Resonator Metasurfaces	10.1109/ectc51906.2022.00288
+274818	Microwave antenna applications of metasurfaces	10.1109/iwem.2015.7365092
+274921	Realizable design of field taper via coordinate transformation.	10.1364/oe.26.000505
+280502	Metafilm focusing incident plane waves for energy harvesting	10.1063/1.5098117
+280620	Flip-component metasurfaces for camouflaged meta-domes.	10.1364/oe.456655
+280732	Multifunction Metasurface Structure for Absorption and Polarization Conversion Application	10.1109/wams54719.2022.9848075
+280752	Switchable Metasurface With Broadband and Highly Efficient Electromagnetic Functionality	10.3389/fphy.2020.00090
+280990	Liquid Metal-Based Microfluidic Metasurface for Controllable Electromagnetic Wave Reflection Attenuation	10.1109/jeds.2022.3194120
+281060	PEEC Model Based on a Novel Quasi-Static Green's Function for Two-Dimensional Periodic Structures	10.1109/jmmct.2023.3263686
+281260	A Single-Layer Spin-Multiplexed Metasurface for Chameleon-Like Electromagnetic Camouflage and Low Detectability	10.1002/lpor.202402051
+281905	Wideband flat reflector antenna based on conformal transformation optics	10.1016/j.ijleo.2022.169429
+281954	Remesh-Free Shape Optimization by Transformation Optics	10.1109/tap.2016.2607763
+281965	Conformal array design on arbitrary polygon surface with transformation optics	10.1063/1.4954181
+282104	Two-dimensional concentrators using transformation optics via rotated-layered systems	10.1002/mop.28445
+282109	Interface-Flattening Transform for EM Field Modeling in Tilted, Cylindrically Stratified Geophysical Media	10.1109/lawp.2014.2379677
+282148	TO-FDTD Method for Arbitrary Skewed Periodic Structures at Oblique Incidence	10.1109/tmtt.2019.2953899
+283134	A compact directive antenna using ultrarefractive properties of metamaterials
+283139	Bandwidth Limitations in Small Antennas Composed of Negative Permittivity Materials and Metamaterials
+283143	Method of moments simulation of infinite and finite periodic structures and application to high-gain metamaterial antenn
+283146	A PATH TO AN EFFICIENT ELECTRICALLY SMALL ANTENNA: A DIPOLE ANTENNA ENCLOSED IN A DOUBLE NEGATIVE (DNG) OR A SINGLE-NEGA
+283166	Synthesis of Metamaterial Coatings for Cylindrical Structures by an Ant-Colony Optimization Algorithm	10.1109/ist.2006.1650792
+283198	Planar N-way metamaterial power divider	10.1109/apmc.2009.5384356
+283340	Radiation enhancement due to metamaterial substrates from an inverse source theory.	10.1103/physreve.77.046605
+285068	The Wiener-Hopf method applied to multiple angular region problems: The penetrable wedge case	10.1109/aps.2009.5172090
+285613	Flexible Metamaterials for Energy Harvesting Applications	10.1002/9781119847564.ch10
+285905	Fundamentals of Method of Moments for Artificial Materials	10.1201/9781420054262-5
+286295	Indirect modelling of the scattering from two-dimensional composite uniaxial bianisotropic cylinders of arbitrary cross-	10.1002/jnm.409
+286678	Reconfigurable Waveguides Using Glide-Symmetric Bed of Nails: Design of\n an All-Metal Switch at Millimetre-Wave Band	10.48550/arxiv.2007.08021
+286682	Design and study of a multi-funtional electromagnetic device with functions of field rotating and concentrating	10.7498/aps.63.154102
+286839	DIRECT PLATED COPPER METALLIZED SUBSTRATE AND ITS APPLICATION ON MICROWAVE CIRCUITS
+286840	Reflection properties of infinite periodic arrays of rectangular conducting patches.
+286946	Closed-Form Analysis of Artificial Dielectric Layers with Non-Periodic Characteristics
+287386	Scattering properties of circular cylinders with periodical corrugations in the azimuthal direction	10.1109/8.725297
+287395	Generalized Spectral Domain Method for Multi-Conductor Printed Lines and its Application to Tunable Suspended Microstrip	10.1109/mwsym.1978.1123792
+287406	Genetic algorithm synthesis of impedance-matched infrared ZIMs with wide FOV using a generalized inversion algorithm	10.1109/aps.2010.5561934
+287567	Surface wave diffraction by a finite metal grating and numerical model for design of leaky-wave antennas	10.1109/75.89096
+287578	Radar cross section enhancement using semicylindrical retroreflector based on transformation electromagnetics	10.1109/icmim.2017.7918845
+287756	An efficient method using finite elements and the surface integral equation to solve the problem of scattering from infi	10.1029/2010rs004466
+287834	Nouveaux concepts d'antenne à base de matériaux BIE métalliques : application aux réseaux de télécommunications
+287909	Advanced Engineering Electromagnetics (Balanis, C.A.; 2012) [Book Review]	10.1109/memc.2015.7407175
+287981	The edge admittance model for the study of microstrips on uniaxial substrate	10.1007/bf01597596
+288029	Microwave slot transmission lines based on ferroelectric films tunable through low bias voltage	10.1007/s10832-006-9347-9
+288205	Expansion of existing EM workbench for multiple computational electromagnetics codes	10.1109/map.2003.1232168
+288337	Electromagnetic Scattering and Absorption by Arrays of Lossless/Lossy Metallic or Dielectric Strips	10.1163/1569393053303956
+288361	Exploiting Cloud Computing for Algorithm Development	10.1109/cyberc.2011.60
+288393	Spatio-temporal modulated doppler cloak restores invisibility of moving cloaked objects	10.1109/apusncursinrsm.2017.8072079
+288664	Mutual Coupling in Arrays of Planar Chiral Structures	10.1007/978-94-011-5734-6_26
+288832	Tapered periodic edge treatments for diffraction reduction	10.1109/aps.1994.407684
+288837	Scattered field properties of symmetric periodic structures	10.1109/8.299572
+288855	Analysis of Electromagnetic Bandgap Based Filters in a Rectangular Waveguide	10.1093/ietele/e89-c.9.1324
+288872	Extraordinary Transmission surfaces as superstrate	10.1109/mms.2009.5409802
+288888	Efficient technique for mutual coupling calculations between apertures on a PEC circular cylinder covered with a dielect	10.1109/aps.2001.960079
+288973	Finite Element Approach for Coupled Striplines Embedded in Dielectric Material	10.12928/telkomnika.v11i1.881
+289011	Efficient Analytical Evaluation of Complex Dispersion Relations of a Multiple-Row Periodic Array of Magnetodielectric Ci	10.1109/tap.2018.2816655
+289064	Analysis of 3D microwave cavities using hierarchal vector finite elements	10.1049/ip-map:19952048
+289109	Numerical and experimental demonstration of a coordinate transformation-based azimuthal directive emission	10.1002/mop.27122
+289157	A general theory on the graphical representation of antenna-radiation fields	10.1109/8.45117
+289163	Analyses électromagnétiques et méthodologies de conception associées, dédiées à l’optimisation de composants et modules 
+289186	Stable semi-analytical method for analysis of plasmonic propagation on periodically patterned metal plates	10.1117/12.840071
+289447	Designing antenna systems with CORPS (coherently radiating periodic structures)
+289546	Analysis Method for Generalized Suspended Strip Lines	10.1109/mwsym.1986.1132164
+289604	Series form of space domain Green's function on the conductor plane of microstrip antennas	10.1109/aps.1993.385263
+289631	A total inverse scattering operator formulation for solving large structures with LEGO	10.1109/iceaa.2009.5297424
+289730	Numerical diffraction coefficients for surface waves	10.1109/8.220977
+289741	Compression of a pyramidal absorber using multiple discrete coordinate transformation	10.1364/oe.22.009033
+289889	Plane wave scattering by edges in unidirectionally conducting screens	10.1029/1999rs002248
+289947	Efficient MoM analysis of polarization selective surfaces using trefoil knot arrays	10.1109/aps.1999.789529
+290302	Computation of capacitance matrix of integrated-circuit interconnects using on-surface MEI method	10.1109/apmc.1999.829892
+290495	BaSrTiO 3 ceramic-polymer composite material lens antennas at 220-330 GHz telecommunication applications	10.1049/el.2020.1875
+290543	WIDE BAND PROPERTIES OF A BICONICAL STRUCTURE WITH AN ELEMENT OF FINITE LENGTH	10.1615/telecomradeng.v74.i4.20
+290574	Novel Microstrip Antenna Design Upon Transformation Medium	10.1109/lawp.2014.2367122
+290578	New smart materials for adaptive microwave signature control	10.1117/12.148466
+290935	NEURAL MODELS FOR THE BROADSIDE-COUPLED V-SHAPED MICROSHIELD COPLANAR WAVEGUIDES	10.1007/s10762-006-9132-5
+291910	Radiation characteristics of microstrip antenna on the superstrate-loaded cylindrical bianisotropic substrates	10.1109/tencon.1999.818466
+292316	Topology optimization and experimental verification of compact E-plane waveguide filters	10.1002/mop.31741
+292325	Level Set-Based Topology Optimization for the Design of a Ferromagnetic Waveguide	10.1109/tmag.2012.2196268
+295925	500-750 GHz Contactless Rotating MEMS Single-Pole Double-Throw Waveguide Switch	10.1109/jmems.2024.3418335
+296184	Investigation of Radiation Characteristics for Metamaterial Microstrip Leaky-Wave Antennas
+296321	Time-varying metamaterial Doppler cloak: applications to invisibility and antennas	10.1109/apusncursinrsm.2018.8608293
+296497	A fast and slow wave combined-mode metamaterial ridged waveguide for array antenna applications
+296784	Metamaterial Design and its Application for Antennas
+296803	Development of a Radar-Frequency Metamaterial Measurement and Characterization Apparatus
+296896	Evanescent-mode phase-injection mode-coupled (EMPIMC) metamaterial resonator based tunable signal sources	10.1109/wamicon.2014.6857753
+297184	Design optimization of metamaterial units using a genetic algorithm based optimization methodology	10.1108/compel-03-2020-0107
+297263	A bifunctional metamaterial with broadband properties of absorption and linear-to-linear polarization conversion	10.1088/1361-6463/ad465e
+297403	Beam scanning leaky wave CRLH-TL metamaterial antenna by frequency sweep or at fixed frequency with capacitor placement	10.1016/j.aeue.2024.155431
+297410	Metamaterials and Metamaterial-Based Antenna Technology	10.3969/j.issn.1007-2861.2014.03.011
+297712	New metamaterial structure with reconfigurable refractive index at 5G candidate band
+298225	Coordinate Transformations-Based Antenna Elements Embedded in a Metamaterial Shell with Scanning Capabilities	10.3390/electronics10091081
+304727	Spacetime-Modulated Metasurface Camouflaging	10.1109/ieeeconf35879.2020.9330301
+304774	Manipulation of the terahertz leaky wave by metal-dielectric-metal metasurface	10.7567/1882-0786/ab27d1
+305012	All-Ceramic Coding Metastructure for High-Temperature RCS Reduction	10.1002/adem.202101503
+305075	Dual-broadband flexible metasurface based on the staggered triangular checkerboard layout for RCS reduction	10.1016/j.optcom.2024.130351
+305194	Modified Semi-Additive Manufacturing of PCBs for Enabling Accurate Device Measurements at Millimeter-Wave and Sub-Terahe	10.1109/arftg61196.2024.10660794
+307824	Towards HF metamaterials	10.1109/lapc.2009.5352552
+307837	Comparative study of radiation enhancement due to metamaterials	10.1029/2007rs003803
+307957	Radiation characteristics of a prolate spheroidal antenna coated with a double-negative metamaterial radome	10.1080/17455030902725622
+311154	Asymptotic Approach For Rectangular Microstrip Patch Antenna With Magnetic Anisotropy And Chiral Substrate	10.5281/zenodo.1056816
+311191	SUITABLE IMPEDANCE BOUNDARY CONDITION APPLIED TO THE ENHANCEMENT OF THE ELECTRIC FIELD RADIATED BY A HIGH FREQUENCY SURF	10.2528/pierc18051805
+311648	Adaptive integral method for hybrid FE/BI modeling of 3D doubly periodic structures	10.1109/aps.1998.690907
+311873	Tunable UWB Metasurface Absorber for Smart City Compatible IoT Applications	10.1007/978-3-031-48891-7_20
+311931	Handbook of Research on Emerging Designs and Applications for Microwave and Millimeter Wave Circuits	10.4018/978-1-6684-5955-3
+312305	Meta-antenna: principle, device and application	10.7498/aps.66.147802
+312490	On efficient simulation of self-assembling diblock copolymers using a peridynamic-enhanced Fourier spectral method	10.1016/j.cma.2025.117878
+312764	Topology optimization of antennas and waveguide transitions
+313039	An LUR-Based Fast Frequency Sweep Technique to Expedite the EM Topology Optimization for Waveguide Structures	10.1109/tmtt.2025.3535526
+313301	Mode-matching Analysis of Loaded Transmission Lines with Twist Symmetries	10.23919/eucap48036.2020.9135930
+313303	Fast analysis of 3-D doubly periodic structures with complex geometry and anisotropic materials using the adaptive integ	10.1109/aps.2010.5562230
+313336	Equivalent circuits for conventional and extraordinary reflection in dipole arrays	10.1109/mwsym.2011.5972674
+313412	Dispersion analysis of printed-circuit tensor impedance surfaces	10.1109/aps.2012.6349408
+313422	Transformation-optics antenna lens design using complex coordinate transformation	10.1109/aps.2014.6904361
+313429	SPECTRAL DYADIC GREEN'S FUNCTION OF INTEGRATED STRUCTURES WITH HIGH IMPEDANCE GROUND PLANES	10.1163/156939303322519658
+313460	Validation of the asymptotic corrugation boundary condition for circular cylinders with dielectric filled corrugations	10.1109/aps.1997.631840
+313491	Investigations of Three-Dimensional Concentrators Based on the Analytical Field-Transformation Theory	10.1163/156939309789932368
+314092	Beam controller using nonlinear embedded optical transformation	10.1007/s00340-011-4445-z
+318411	Metamaterials-based Antennas: From Concepts To Technology
+318444	Rectangular waveguide radiator miniaturization using electromagnetic infinity-shaped metamaterial resonator
+318473	Metamaterial-enhanced arrays by innovative QCTO approaches	10.1109/aps.2014.6904708
+318831	Voltage beam-steerable leaky-wave antenna using magnet-less non-reciprocal metamaterial (MNM)
+318835	Synthesis of Microwave Circuits Based on Metamaterials Using Aggressive Space Mapping Algorithms
+319621	Reciprocal and non-reciprocal signal manipulation through horn antennas loaded with metamaterial-inspired particles	10.1109/aps.2015.7304905
+319783	Novel antenna concepts via coordinate transformation	10.7716/aem.v2i1.84
+319904	An Optically Transparent Transmissive Metasurface for User-Defined Broadband Electromagnetic Illusion Generation	10.1002/sstr.202500351
+319940	Graphene metamaterials array based reconfigurable antenna
+319941	Advanced Antennas Enabled by Electromagnetic Metamaterials
+319964	Analysis and design of metamaterial-inspired microwave structures and antenna applications
+319987	Challenge B : An environmentely friendly railway METAMATERIAL FOR TRAINBORNE ANTENNA INTEGRATION AND REDUCTION OF EMI BE
+320075	Equivalence principle algorithm for analysis of metamaterials and reconfigurable pixelled antennas	10.1109/aps.2015.7304868
+320223	A Method for Optimising Superdirectivity of Coupled Meta-Atoms via Planar Directivity Evaluation	10.1109/ojap.2020.3001579
+320327	Multi-band multi-service sensing: metamaterials myth and reality	10.1117/12.2044094
+320382	Using a 3D Metamaterial to Enhance the Surface Wave Propagation for High Frequency Over-the-Horizon Radars: from Simulat	10.2528/pierc21061704
+320462	Meta-ports: Wideband Matching in Subwavelength Volumes	10.1109/metamaterials54993.2022.9920833
+320803	Planar microwave lens based on complementary metamaterials	10.1109/aps.2010.5561784
+320869	A chiral metamaterial with high reflectance for antenna applications	10.1002/mop.32812
+323091	Hemispherical Dielectric Resonator Antenna loaded with a novel Sierpinski Carpet Fractal based Photonic Band Gap structu
+329316	IE-GSTC Analysis of Metasurface Cavities and Application to Redirection Cloaking	10.1109/metamaterials49557.2020.9285164
+329377	On Microwave Imaging with Absorbing Metasurface Enclosure	10.1109/ieeeconf35879.2020.9329652
+329431	BI-ANISOTROPIC PARTICLES AND CHIRAL INCLUSIONS FOR HIGHLY-EFFICIENT ELECTROMAGNETIC ENERGY HARVESTING	10.2528/pierm20040105
+329469	Terahertz On-Chip Antenna Based on Metasurface and SIW with Stacked Layers of Resonators on GaAs Substrate	10.1109/apcap47827.2019.9472144
+329640	Investigating the Use of Matching Metasurfaces in Microwave Imaging	10.1109/aps/ursi47566.2021.9704509
+329681	Metasurface based Polarization-Insensitive Reflection mode Band-reject Filters for 6G Applications	10.1109/gcon58516.2023.10183550
+329927	Multifunctional Adaptive Invisibility Cloak Based on 3-bit Reconfigurable Metasurface	10.1109/tap.2025.3589718
+330063	Design of metasurface structures compatible with multiple detection methods for stealth applications	10.1016/j.physleta.2025.130487
+330102	Meta-Covers for Antennas	10.1109/techdefense59795.2023.10380822
+331359	Microwave Superdirectivity with Dimers of Helical Elements	10.1103/physrevapplied.13.044012
+331755	Design of millimeter-wave wideband gap waveguide transitions considering integration into the antenna system
+332974	Three-dimensional CRLH metamaterials for microwave applications
+332980	Miniaturization of waveguide antennas using electromagnetic metamaterials
+332982	Plenary lecture I: metamaterial antennas and finlines using full wave analysis
+332996	Reflection and transmission coefficients of nano-metamaterial antennas at microwave frequencies
+333007	Caracterización de nuevos resonadores metamaterial, líneas de transmisión artificiales y aplicación en el diseño de circ
+333039	Finite-difference time-domain analysis of metamaterial-based leaky-wave antennas	10.1109/aps.2005.1551724
+333124	Enhanced Performance of Corner Reflector Antennas using Metamaterial Cylinders	10.1049/ic.2007.1110
+334905	Antenna miniaturization using coupled microstrip lines emulating magnetic photonic crystals	10.1109/aps.2009.5172038
+336030	Angularly Dispersionless Scattering Patterns for Impenetrable Surfaces: A straightforward design based on transformation	10.1109/map.2020.3021400
+336381	U-patch antenna loaded by complex substrates for multifrequency operation	10.1002/mop.10074
+336731	CRLH Metamaterial Antennas, Part II	10.1201/9781420054248.ch16
+337060	Matériaux composites pour antenne miniature intégrée
+337889	2004 IEEE MTT-S International Microwave Symposium Digest (IEEE Cat. No.04CH37535)	10.1109/mwsym.2004.1338793
+337987	Development and Application of Genetic Programming for Advanced Metamaterial Designs	10.1007/978-3-031-39824-7_21
+338107	Full-wave modelling of microstrip line and its sensitivities on lossy multilayer dielectric substrate and superstrate wi	10.1002/jnm.454
+338173	NUMERICALLY EFFICIENT TECHNIQUE FOR METAMATERIAL MODELING	10.2528/pier13051313
+338722	Optimization of metamaterial based weighted real-coded genetic algorithm	10.7498/aps.63.087804
+340438	Quasi-conformal transformation electromagnetics enabled flat collimating lenses	10.1109/aps.2012.6349313
+340490	Efficient Mode-Matching Analysis of 2-D Scattering by Periodic Array of Circular Cylinders	10.1109/tap.2012.2227661
+340498	Radiation from Fibonacci-type Quasiperiodic Arrays on Dielectric Substrates	10.1163/156939307794731187
+340499	An accurate analytical representation of the continuous spectrum excited on multilayer stripline structures in spectral-	10.1109/mwsym.2003.1212493
+340521	Superdirectivity for coupled dimers of meta-atoms at MHz	10.1109/metamaterials.2017.8107913
+340604	Capacitive coupling of discrete micro-sized gaps for radiofrequency applications	10.1049/iet-map.2012.0420
+340622	Modal Analysis of Arbitrary-shaped 2D Periodic Structures Printed on a Grounded Dielectric Slab: Real and Complex Soluti	10.1109/mwsym.2006.249567
+340661	Acceleration of periodic FEBI simulations for general bi-anisotropic media using a model-based parameter estimation tech	10.1109/aps.2008.4619421
+340676	Asymptotic analysis of bound-mode and free-space residual-wave currents excited by a delta-gap source on a microstrip li	10.1029/2003rs002918
+340681	Impedance and complex power of radiating elements under electromagnetic source transformation	10.1002/mop.26077
+340811	Structures 3-D planaires en milieux stratifiés: fonctions de Green et application à des antennes incluant des parois ver	10.5075/epfl-thesis-1569
+340871	Method of moments solution for wires attached to perfect electric conducting surfaces using floating attachment modes	10.1109/aps.2001.959575
+340887	Accelerated computation of the propagation constants of multiconductor planar lines	10.1109/75.850365
+340979	Near-zero-index-featured multi-band highly directional radiator with large Purcell factors	10.1016/j.rinp.2022.105875
+341020	On the Physical Meaning of the Spectral Decomposition	10.1109/lmwc.2009.2024823
+341024	Simulation Methodologies for Electromagnetic Compatibility (EMC) and Signal Integrity (SI) for System Design	10.1109/eptc.2005.1614438
+344590	A Dual-band Leaky Wave Antennas Based on Oddmode Spoof Surface Plasmon Polaritons
+346591	Synthesizing broadband low-loss artificially engineered materials (Aka Metamaterials) for antenna applications
+346643	Miniaturized circular waveguide probe antennas using ENNZ metamaterial liners	10.1109/aps.2014.6904501
+347077	Surface wave suppression for coplanar antennas using magnetic metamaterial
+347231	Numerically Efficient Technique for Metamaterial Modeling (Invited Paper)	10.2528/pier13051313
+347242	Antenna Optimization Using Metamaterials	10.1088/1742-6596/2837/1/012018
+347305	An efficient robust optimization methodology for metamaterial unit design	10.3233/jae-220168
+347411	Transformation Optics Methodology for Changing the Appearance of an Object	10.3807/josk.2016.20.2.321
+347463	Toward Modeling of Complimentary Metamaterial Elements using Higher-order Moments for Metasurface Antenna Design	10.1109/metamaterials49557.2020.9285155
+347595	Grand challenges in metamaterial antennas	10.3389/fanpr.2022.1032205
+347606	Metamaterial Inspired Frequency Tunable Planar Patch Antenna
+347647	Enhancing field strength in HF propagation by using a transition between a metamaterial and the sea
+347666	The gap waveguide as a metamaterial-based electromagnetic packaging technology enabling integration of MMICs and antenna
+347790	An Improved Multi-Objective GA for Low Frequency Metamaterial Unit Robust Optimization under Uncertainty	10.1109/cefc61729.2024.10585791
+348130	Metamaterial-inspired reconfigurable series-fed arrays
+348210	Anisotropic metamaterial unit-cell for millimeter-wave applications	10.1109/antem.2016.7550179
+348216	Hexagonal-shaped metamaterial energy harvester design	10.1109/metamaterials.2016.7746443
+348382	Radiation Patterns of Double DNA-Like Helices as Elements of Metamaterials and Antenna Systems	10.1007/978-3-030-36841-8_14
+348653	Enhance efficiency of High Frequency antennas using lossy metamaterials
+348656	Electronically steerable, low-sidelobe, CRLH-metamaterial leaky-wave antenna
+348685	Analysis of Periodic and Random Capacitively-Loaded Loop (CLL) Metamaterial Structures for Antenna Enhancement Applicati
+348747	Calculation of the total Q-factor for electrically small antennas with metamaterials using characteristic modes	10.1109/eucap.2016.7481901
+348764	Effect of Surface Impedance on Radiation Fields of Spherical Antennas	10.2528/pierl17090102
+348888	Paraffin wax-based dielectric lens for metamaterial measurement in the S-band	10.1049/iet-map.2015.0667
+348934	Physical Optics and full-wave simulations of transmission of electromagnetic fields through electrically large planar me	10.5194/ars-15-29-2017
+349147	A new technique for the simulation of periodic structures including EBGs and Metamaterials	10.1109/iwat.2010.5464679
+349160	Metamaterials in Reconfigurable Antennas	10.1002/9781119535096.ch9
+349170	Mu and epsilon-near-zero metamaterial-assisted horn antenna
+349325	Directional emissions achieved with anomalous reflection phases of metamaterials	10.1063/1.3289720
+349694	A Novel Single-Sided Wideband Metamaterial
+349849	Efficient Analysis of Rectangular-Shape Metamaterials Using P-CBFM/P-FFT Method	10.2528/pierm15092602
+358305	Ceramic-Based High-Q Retroreflectors for Sub-mm Localization in High-Temperature Environments	10.1109/icmmts62835.2025.10926020
+360662	Use of a Modal Model in Predicting Propagation from a Point Source Over Grooved Ground	10.1093/qjmam/hbaa018
+361035	Numerical analysis of strongly coupled antenna arrays and metasurfaces
+361049	Circularly Polarized Low Side Lobe Level Composite Right/Left-Handed SIW Leaky Wave Antenna and Blazed Metasurface
+361361	Metasurface-loaded dielectric rod leaky wave antenna	10.1080/09205071.2016.1190302
+361432	Theoretical analysis of nonlinear surface wave absorbing metasurfaces.	10.1364/oe.26.000797
+361699	Broadband metasurfaces loaded with non-Foster elements	10.1088/1742-6596/2015/1/012061
+361807	Latest developments on Non-linear and Time-varying Metasurfaces and Topological Antennas	10.23919/eucap48036.2020.9135967
+362108	Combining of Phase Cancellation and Absorption for Broadband High RCS Reduction Metasurface Design	10.2528/pierm24091103
+362220	A Frequency Reconfigurable metasurface based on liquid metal	10.1109/isap53582.2022.9998616
+362301	Reconfigurable metasurface design with hallucination and stealth capabilities	10.1140/epjd/s10053-024-00938-z
+362306	Simultaneous Transmit-Receive Horn Antenna Based on a Nonreciprocal Metasurface with Embedded Magnetic Bias	10.1109/iwat57102.2024.10535783
+362332	Electromagnetic Illusion in Smart Environments	10.23919/at-ap-rasc54737.2022.9814300
+362333	Broadband cross circularly polarized carpet invisibility cloak based on Pancharatnam-Berry phase reflective metasurface	10.1088/1612-202x/acd7e1
+362481	Flexible and Polarization-Insensitive Metasurface Array for Microwave Power Transfer	10.1109/lawp.2024.3404965
+362742	Wideband RCS reduction of circularly polarized flexible antenna using polarization conversion metasurface	10.1016/j.aeue.2026.156206
+362752	Design and Performance Evaluation of a Narrow-Band Metasurface Radomes for Reduction of RCS in Stealth Applications	10.2528/pierc25111403
+362806	An open invisible space enabled by reconfigurable metasurfaces and self-play reinforcement learning	10.1038/s41377-025-01944-5
+362852	Glide-Symmetric Reconfigurable Substrate-Integrated Holey Waveguide	10.23919/eucap60739.2024.10501498
+362882	Review of progress in microwave electromagnetic stealth metasurfaces	10.1016/j.cja.2025.103711
+363063	Intelligent metasurface cloak reaches a new plateau	10.34133/research.1130
+363277	A Multi-layer Metasurface-enabled Design of Bandpass Filter Screens with Reconfigurable Transmission Bandwidth	10.2528/pierc23062907
+363790	Design of a Broadband Microwave Power Detector Based on Metasurfaces With Linear Response and Thermal Sensing	10.1109/jsen.2025.3612421
+363883	Gyro-Chirality Effect of Bianisotropic Substrate on the Resonant Frequency and Half-power Bandwidth of Rectangular Micro
+364340	A Generalized Dispersion Equation Combining Coupled Modes, Parity-Time Symmetry, and Leaky Waves Describing Non-Decaying
+364466	Analysis of Elliptical Structures with Constant Axial Ratio by 2.5D Finite Element Method and Transformation Optics	10.23919/eumc.2018.8541577
+364472	Design of Radome with Different Structures Based on Transformation Optics	10.4236/jemaa.2011.311070
+364534	A novel design of a spherical conformal array antenna via transformation optics	10.1109/icmtce.2013.6812456
+364678	Transformation optics collimating lenses for multi-beam antenna applications	10.1109/mape.2011.6156192
+364709	On the use of Multiple Beam-Shifters Developed using Transformation Electromagnetics to Control Propagation Characterist	10.1109/rapid49481.2020.9195696
+364998	Angularly Dispersionless Scattering Patterns for Impenetrable Surfaces: A straightforward design based on transformation	10.1109/map.2020.3021400
+365191	A Scattering Matrix Method for Parallel Cylinders Above a Planar Perfect Electric Conductor	10.1109/ap-s/inc-usnc-ursi52054.2024.10687280
+366647	New Metamaterial Using Dynamic Analysis at Millimeter Waves
+366649	Enhancement of directivity by using metamaterial substrates	10.1201/9781420054248.ch19
+366652	STUDY OF λ / 4 MONOPOLE ANTENNAS IN A LEFT-HANDED METAMATERIAL
+366656	Loop Antennas At Microwave Frequencies Using Nano-metamaterials
+366659	Macromodeling of Parabolic Double Negative Metamaterial Antennas	10.1515/freq.2008.62.3-4.67
+366671	CRLH Metamaterial Antennas, Part I: Theory and Antenna-Related Concepts	10.1201/9781420054248.pt4
+366675	MEMS tunable metamaterials for beam steering millimeter wave applications
+366729	First Call for Papers International Workshop on Antenna Technology: Small Antennas and Novel Metamaterials	10.1109/map.2004.1374043
+366772	Nature-based optimization of 2d negative-index metamaterials	10.1109/aps.2007.4395813
+366852	Spherical shell of ENG metamaterial surrounding a dipole antenna	10.1109/milcom.2008.4753045
+366891	Physical limitations on antennas - isoperimetric inequalities and the effect of metamaterials	10.1109/icecom.2007.4544423
+366949	CoMetAs: Design of Conformal Omnidirectional Metamaterial Antennas	10.1109/icecom.2005.204984
+369691	Design of High-power Metamaterial-based Scanning Leaky-wave Antenna
+370318	Development and characterization of metamaterials in cavities : applications to the design of compact antennas	10.70675/1c285b00zeeacz4705zbd91z2e3d23b8058e
+370692	Microwave devices based on tunable metasurfaces	10.1109/eumc.2007.4405234
+371192	Design of Performance Enhanced Metamaterial-Enabled Absorber for Low-Power IoT Networks	10.1007/978-3-031-37139-4_4
+371911	Fundamental Bounds on Performance of Periodic Electromagnetic Radiators and Scatterers
+372094	New method with exponential convergence to evaluate the periodic Green function	10.1109/aps.2003.1219357
+373067	A Method to Synthesize the Multiple-Pattern Frequency-Invariant Conformal Arrays	10.1002/tee.23616
+373983	A finite element domain decomposition technique for the analysis of large electromagnetic problems	10.1109/aps.2005.1552771
+376320	Advanced EM Topology Optimization of the Symmetrical Two-pole Waveguide Filter Using Matrix Dimensionality Reduction Tec	10.1109/iws58240.2023.10222031
+377143	Transformation Electromagnetics for Cloaking, Lensing, and Radiation Applications	10.1007/978-1-4471-4996-5_2
+377182	Electromagnetic scattering from corrugated cylinders	10.1109/aps.1995.529953
+377202	Synthesis of Versatile Functionalities in Arrangements of 3D Unit-Cells	10.1109/cama49227.2021.9703586
+377270	Leaky modes at backward endfire on periodic printed structures	10.1029/2007rs003811
+377313	The Nature of the Radiation at Low Frequencies from a Class of Periodic Structures	10.1109/euma.2000.338844
+377332	Phase and power flow along printed-circuit tensor impedance surfaces	10.1109/aps.2014.6904711
+377356	Transformation electromagnetics devices based on tensor impedance surfaces	10.1109/usnc-ursi.2013.6715441
+377449	Nonlinear, active, and anisotropic impedance surfaces
+377459	The UTD analysis to EM scattering by arbitrarily convex objects using ray tracing of creeping waves on numerical meshes	10.1109/aps.2008.4619475
+377568	Analysis of electromagnetic scattering by nearly periodic structures: an LDRD report.	10.2172/896283
+377595	Efficient Modelling Method for Artificial Materials Using Digital Filtering Techniques and EMC Applications	10.1587/transcom.e93.b.1760
+377915	Analytical models for artificial dielectrics with non-aligned layers	10.1109/apusncursinrsm.2017.8073020
+377957	Analysis, simulation and measurement of square periodic H-guide structures	10.1049/iet-map.2010.0091
+378168	Fast Preconditioner Computation for BICGSTAB-FFT Method of Moments with NURBS in Large Multilayer Structures	10.3390/electronics9111938
+378218	Glide-Shifted Dielectric Gratings for Independent Leakage and Phase Tuning in Leaky-Wave Antennas	10.1109/ojap.2025.3584459
+378488	Application of the FEM to the analysis of the electromagnetic scattering from complex periodic structures	10.1109/antem.1992.7854221
+385558	Study of microstrip antennas on double negative metamaterials
+385574	Field Theory of Metamaterials and Its Application in Antenna: A Review
+385683	Metamaterial computational ghost imaging	10.23919/moc.2017.8244625
+385824	Dielectric Coated Slotted Elliptic Antenna Embedded Partly in Infinite Ground Plane	10.7716/aem.v6i3.545
+385885	Amalgamation of Metamaterial and SIW Technologies for Realizing Wide-Bandwidth and High-Radiation Properties of On-Chip 	10.1109/apcap47827.2019.9472184
+385908	Material-based high-impedance surfaces for infrared photonic technologies	10.53792/roe/2022.1/21010
+385967	Directional emission of a three-dimensional connection-type metamaterial.	10.1364/ol.518314
+386068	On False Radiation Enhancement of Small Antennas Coated with Materials and Metamaterials	10.1109/antem.2018.8572874
+386323	Étude et conception de métamatériaux accordables pour la miniaturisation d'antennes aux fréquences micro-ondes. (Study a	10.70675/7ef93230z564bz4726z9c2czef52659fcf66
+386517	A new technique for the numerical simulation of periodic structures including EBGs, FSSs and Metamaterials	10.1109/iceaa.2010.5651662
+386549	Perforate-arrays as an all-dielectric gradient index metamaterial for HPM lens	10.1002/mop.29457
+386573	Direction enhancing lens design through quasi-conformal transformation optics	10.1109/metamaterials.2015.7342459
+386585	Mutual Coupling in Arrays of Metamaterial Loaded Horns	10.1109/apmc52720.2021.9661611
+386766	Metamaterials meeting industrial products: A successful example in Italy	10.1109/aps.2016.7696355
+387033	Measurement-Based Characterization of Subterahertz Metasurfaces Designed to Work in a 300-GHz Band: Suitability for broa	10.1109/map.2024.3360855
+387227	Metamaterials for Antennas and RCS Reduction Structures
+387278	A CRLH-TL Inspired Multi-Functional Metamaterial and Its Application in Reconfigurable Antennas
+387313	A simulation tool for the analysis and design of leaky wave antennas in laterally shielded planar technology with applic
+387329	Design of Miniaturized Metamaterial Circular Patch Antennas Using A 4x4 Array Split Ring Resonator For Bio-Medical Appli	10.26634/jcs.6.2.13471
+387348	Erratum to “Ultraminiaturized Metamaterial-Inspired SIW Textile Antenna for Off-Body Applications” [2017 3155-3158]	10.1109/lawp.2018.2803858
+387436	Novel Metamaterial Lined Probe for High Precision Planar Near-Field Measurements	10.1109/tap.2022.3218760
+387524	Spline-enhanced synthesis of metamaterial lenses for linear array miniaturization by the SbD-QCTO	10.1109/aps.2015.7304863
+388001	Self-Optimizing Metamaterial Antennas
+388052	Improvement of the Horn Antenna's Wave-front Phase Using Zero-index Metamaterial
+388841	Antenna Performance Control using Metamaterials
+388843	Non-Foster Circuits for Antennas and Metamaterials
+388895	On-chip low profile metamaterial antennas for wireless millimetre-wave communications
+389185	An Experimental System for the Measurement of Electromagnetic Propagation on Curved Surfaces	10.23919/eucap57121.2023.10133035
+389239	Broadband stealth devices based on encoded metamaterials.	10.1364/ao.471262
+389293	Parallel FETI-EM Domain Decomposition Methods optimized for antenna arrays and metamaterials periodic structures	10.1109/aps.2010.5561925
+389413	Electromagnetic scattering analysis of metamaterials based on non-conformal FEM-BEM-DDM method	10.1063/5.0302531
+389663	Metamaterial-based reconfigurable antenna	10.1504/ijscc.2022.10048346
+389773	Discussion of a leaky-wave metamaterial design and the effects of membrane thickness on the dispersion direction	10.1121/2.0001740
+389888	A Review on Antenna Application of Metamaterials
+389898	Optimizing the directional radiation of metamaterial antenna	10.1109/metamaterials.2013.6808968
+390017	Large permeability metamaterial design optimization for low frequency applications	10.3233/jae-209342
+390110	Transformation optics and its application to the design of broadband antennas: Experimental demonstration	10.1109/usnc-ursi.2013.6715318
+390118	Shape-Morphing Polymers for Tunable Frequency Selective Surfaces and Reflectarray Elements	10.1109/imoc57131.2023.10379691
+390526	Circularly Polarized Patch Antenna Based on Chiral Metamaterial
+390565	Advances in Emerging Electromagnetics Topics: Metamaterials and Wireless Power Transfer.
+390683	Directive radiation of electromagnetic waves based on anisotropic metamaterials	10.1109/apcap.2012.6333168
+390947	Manipulating electromagnetic radiation through metamaterial structures designed by coordinate transformation	10.1109/iwat.2010.5464684
+391860	Investigation of Electromagnetic Wave Propagation in Photonic-like Welded Materials Using the Finite Element Method	10.3390/ma17225498
+393152	Nonlinear Metasurface Antenna Radome for Power Protection Application	10.1109/apcap47827.2019.9472033
+397010	Broadband capacitively grounded coplanar to coupled microstrip transition for planar microwave photonic components	10.1017/s1759078716000969
+398894	RECENT ADVANCEMENT ON PHOTONIC FEEDING ANTENNAS FOR MICROWAVE BEAM STEERING	10.26634/jcs.8.1.15888
+408381	Ultra-wideband metasurface for radar cross section reduction
+408399	Printed annular metasurface for omnidirectional dual-pol leaky-wave antennas
+408622	Manipulating Propagation and Scattering of Microwave by Optically Transparent Metasurface	10.1109/compem.2018.8496607
+408666	Electronically switchable metasurface for absorption and reflection modes	10.1109/aps.2014.6905378
+408796	Design and Characterization of Ultrathin Wide Band Transmission and Reflection Type Metasurface	10.1109/incap.2018.8770822
+408822	A metasurface assisted half-mode leaky waveguide	10.23919/eumc.2017.8230963
+409395	Study and Optimization of a Non-Foster Circuit for the Design of Wideband Metasurfaces	10.1109/iceaa.2019.8879230
+409507	Numerical Investigation of the Enhanced Propagation for Electromagnetic Nondestructive Testing by Metasurface-based Impe	10.1109/metamaterials49557.2020.9285041
+409784	Programmable Metasurface Cloaking for Arbitrarily External Object	10.1109/nemo49486.2020.9343649
+409827	Waveform-Selective Devices for Antenna Applications	10.23919/ursigass49373.2020.9232253
+410227	A Glide-Symmetric Reconfigurable Metasurface in Substrate-Integrated-Waveguide Technology	10.23919/eumc58039.2023.10290226
+410338	BALANIS’ ADVANCED ENGINEERING ELECTROMAGNETICS, 3RD EDITION [BOOK REVIEW]	10.56850/jnse.1410548
+410428	Ultra-wideband Absorber/reflector based on Reconfigurable Metasurface	10.1109/apcap59480.2023.10469781
+411101	Stealth-Communication Switching via A Resistive Metasurface with Dynamically Reconfigurable Transmission Window	10.30919/es1833
+411263	Miniaturized Ka-Band Metasurface Filter With Wide Out-of-Band Rejection up to the 5th Harmonic	10.23919/eumc61614.2024.10732666
+411367	Metasurface based Hybrid Plasmonic Waveguide fed THz Antenna for On-Chip Wireless Communication	10.1109/wispnet64060.2025.11005073
+411476	Investigation of a Transparent and Wide-Angle Reception Metasurface for Microwave Power Transfer	10.1109/led.2025.3549968
+411784	A Highly Compact Metasurface Absorber Incorporating Piezoelectrics for Hybrid RF-Vibration Energy Harvesting	10.1109/tmtt.2026.3652088
+411829	Analysis and Mitigation of Discretization Errors in the Orthogonalized Integral-Based Subgridding FDTD Algorithm	10.1109/tap.2025.3617134
+411980	Integrating Dynamic Chiral Radiation with Full-Polarization Invisibility via Cooperative Metasurface Ensembles	10.1002/adma.202523247
+412012	A reconfigurable metasurface with independent dynamic modulation of transmission and absorption	10.1016/j.matdes.2025.114973
+412618	Liquid metal-based electromagnetic metasurface for continuous RCS reduction adjustment.	10.1364/oe.563225
+412843	Polarization Characteristics of a Metasurface with a Single via and a Single Lumped Resistor for Harvesting RF Energy	10.3390/app15158561
+413514	Application of AIM and MBPE techniques to accelerate modeling of 3-D periodic structures with non-orthogonal lattices co	10.1109/aps.2011.5997066
+413853	Compression technique for retrodirective reflectors using transformation optics	10.1109/mecap.2016.7790081
+413863	Practical Realization of a Transformation Optics based Dielectric Superstrate for Patch Antenna using 3D printing
+413956	All-dielectric microwave devices for controlling the path of electromagnetic waves	10.1088/1757-899x/198/1/012001
+414078	A combination of transformation optics and surface impedance modulation to design compact retrodirective reflectors	10.1063/1.5020204
+414185	Non-Euclidean conformal devices with continuously varying refractive-index profiles based on bispheres	10.1103/physreva.109.063506
+414246	Lenses, cloaks and Transformation Optics (TO) -Myths, mysteries and practical realities	10.1109/lapc.2012.6402935
+414308	A Phased Array Antenna with New Elements Designed Using Source Transformations	10.3390/app11073162
+414395	A THz Polarization Conversion Based on Sinusoidal Cross Pattern with Wide Angular Response	10.1109/kbei.2019.8735039
+414722	Controlling radiation pattern of patch antenna using Transformation Optics based dielectric superstrate	10.70675/32b3c7ffz142fz4fddzb39fz1d5c9e9d89f8
+417096	Analysis of Metamaterial Unit Cells Based on Grounded Patch
+417132	Two dimensional control of metamaterial parameters for radiation directivity
+417134	Salient Features of Cylindrical Leaky-Wave Antennas with Metamaterial Loadings
+417148	Engineering applications of metamaterials in electromagnetics: filters and antennas
+417200	Electromagnetic design optimization: Application to a patch antenna reflection loss on a textured material (metamaterial
+417303	The myth and mysteries of Metamaterials - separating the facts from fiction?	10.1109/aemc.2007.4638067
+417389	Planar metamaterials and applications in directive antennas	10.1109/apmc.2005.1606218
+417412	Far-Field Properties of a Line Source-Excited Electrically Small Quadrupolar Metamaterial Cylindrical Shell	10.1109/iwat.2007.370153
+417447	Efficient software tool for the analysis of planar-based metamaterial structures	10.1049/ic.2007.0886
+417514	Transformation optics-inspired metamaterial coatings for controlling the scattering response of wedge/corner-type struct	10.1002/mop.24720
+422269	A Novel Pixelated Approach for Synthesis of Wideband Metamaterial Cross Polarizer Using Wind-Driven Optimization Algorit	10.1007/978-981-19-0707-4_59
+424660	Análisis, diseño y prototipado de una lente plana basada en estructuras metamateriales para antenas
+424682	In Memoriam: Professor Joshua Le-Wei Li	10.1002/2015rs005774
+428408	RF, Microwave, and Millimeter Wave Devices and Circuits and Their Applications	10.3390/books978-3-7258-4744-0
+428946	Etude et conception de guides d'onde et d'antennes cornets à métamatériaux	10.70675/5dbfd471zb20cz4caaza742z636d7a79df64
+429163	CRLH Metamaterial Antennas, Part I	10.1201/9781420054248.pt4
+429463	‘Poynting vector optics’ for superdirective dimers	10.1109/metamaterials.2015.7342604
+429517	Chapter 10 Experiments on Cloaking in Electromagnetism, Mechanics, and Thermodynamics	10.1201/9781315364742-11
+430827	Metamaterial-FSS for Energy Harvesting in the Railway Environment	10.1007/978-981-15-8597-5_21-1
+430932	Ultra-wideband dual-polarized shared aperture antenna with gradient refractive index metamaterial lens	10.1016/j.aeue.2025.155958
+431034	Calculation of Polarization Conversion Ratio (PCR) of Proposed Polarization Conversion Metamaterials (PCM) is Employed i	10.1007/978-981-99-5994-5_10
+431644	Modeling a tunable plate in a leaky wave antenna	10.1121/10.0039553
+431992	Intelligent Metasurface Cloak Reaches a New Plateau: AI-Assisted Surface Engineering for Self-Adaptive Supportive Invisi	10.34133/research.1130
+432114	Design, Simulation, and Validation of a Flexible Liquid Metal Reconfigurable Metasurface	10.1002/admt.202401857
+432160	MIIM Rectenna with a Meta-lens for Enhanced IR Energy Scavenging at 28.3 THz	10.20944/preprints202308.1094.v1
+432433	On the use of absorbing and matching metasurfaces for microwave imaging
+432923	Theory and Simulations of a Conformal Omni-Directional Sub-Wavelength Metamaterial Leaky-Wave Antenna	10.1109/tap.2007.898615
+433644	Reconfigurable Antennas Using Liquid Crystalline Elastomers	10.25148/etd.fidc006536
+434067	Properties of cavity-backed patch antennas with homogeneous and inhomogeneous ferromagnetic, bianisotropic, and chiral s	10.1117/12.432955
+434334	Application of Topology Optimization to H-Plane Waveguide Component	10.1093/ietele/e90-c.2.282
+434550	Compact Microstrip Line to Rectangular Waveguide Transition Using Corrugated Substrate Integrated Waveguide	10.3390/electronics12030614
+435475	Analysis and Design of 1D and 2D High-Gain Leaky-Wave Antennas using Metallodielectric FSS and AMC
+435617	Design for Simplified Materials in Transformation Electromagnetics	10.1007/978-1-4471-4996-5_4
+435678	Approaches to Transformation Optical Design in 3D
+435679	Anisotropic surface boundary conditions and their implementations
+435775	Transformation Electromagnetics for Microwave Antennas and Radar Illusion	10.1109/lawp.2014.2363235
+435965	A highly-confined dielectric waveguide enabled by conformal anisotropic impedance surfaces	10.1109/apusncursinrsm.2017.8072789
+436003	Parallel algorithm for the effective electromagnetic properties of heterogeneous materials on 3D RC network model	10.1109/isape.2012.6408997
+436017	3D-printed Optical Devices with Refractive Index Control for Microwave Applications
+436158	Application of coordinate transformation for novel antenna design techniques	10.1109/eucap.2012.6206661
+436200	Improving modal analysis of ID-periodic lines based on the simulation of finite structures	10.1109/aps.2010.5561119
+436213	Mapping directivity of coupled dimers of meta-atoms	10.1109/metamaterials.2017.8107812
+436368	Computational issues in electromagnetic coupling to a slit cylinder enclosing an off-set cylinder
+436418	Fine scale simulations of patch antennas with heterogeneous substrates	10.1109/usnc-ursi.2013.6715527
+436479	Investigation on Ferromagnetic Nanowired Substrates for Leaky-Wave Antennas
+436519	Full wave analysis of electric and magnetic line sources in the presence of a strip grating over a grounded dielectric s	10.1049/ic.2007.1179
+436658	A Metallic Wire Electromagnetic Crystal Structure for Radar Applications	10.1007/978-0-387-77845-7_48
+436698	Bandpass Grids With Annular Apertures	10.1117/12.941735
+436823	Effect of geometry modulation on the full dispersion diagram of a 2D periodic structure built in stripline technology	10.1109/aps.2016.7696687
+436998	Application of an Extended Spectral FDTD Method for the Analysis of Periodic Structures with Lumped Elements	10.1109/apmc.2005.1606721
+437089	Fast Eigenmode Mapping in Printed Periodic Structures	10.23919/eucap53622.2022.9768894
+437157	Calculation of the dispersion diagram for planar electromagnetic bandgap structures	10.1109/aps.2008.4619774
+437243	Closed-form analysis of the decoupling properties of artificial dielectric layers	10.1109/aps.2014.6904447
+437259	Efficient MoM simulation of 3D metallic antenna connected to finite ground plane	10.1109/comcas52219.2021.9629009
+437315	Electromagnetic scattering from multiple sub-wavelength apertures in metallic screens using the surface integral equatio	10.1364/josaa.27.000815
+437338	Accelerating the Full-wave Simulation of Pyramidal Absorbers Using the Structure Symmetries	10.23919/eucap51087.2021.9411227
+437416	Accurate Full-Wave Bloch Analysis of General 1D-Periodic Open Structures	10.1109/tap.2025.3587901
+440507	Non-Euclidean conformal devices with continuously varying refractive index profiles based on bi-spheres	10.1103/physreva.109.063506
+446405	THEORETICAL ANALYSIS OF A NEW GRATING LEAKY WAVE ANTENNA BASED ON LEFT-HANDED MATERIALS
+448106	Multiphysics Topological Optimization of a 3D-Printable THz Polymer Leaky Wave Antenna	10.1109/ap-s/inc-usnc-ursi52054.2024.10686553
+448750	Metamaterial and antenna housing made of same
+448792	Synthesis of Metamaterial-Enhanced Radiating Devices
+448819	Metamaterials Structure Method for High-Gain Horn Antenna
+448839	Millimeter Wave On-chip Antennas and Metamaterial in Silicon
+448905	Resonant Antennas Based on Coupled Transmission-Line Metamaterials
+448977	Spatial Power Combination for Omnidirectional Radiation via Metamaterial
+449002	Research of PAE and linearity of Power amplifier Using EER and Metamaterial
+449017	Metamaterial leaky-wave antenna based on complementary split-ring resonators
+449055	Broadband high-wave transmission metamaterial antenna housing and antenna system
+449071	The effect of biasing line in frequency reconfigurable metamaterial antenna design	10.1063/5.0123201
+449086	Scanning-Beam Antenna on Metamaterials Coplanar Structure for Wireless Applications
+449140	Wide-band high-wave transmission metamaterial, antenna housing thereof and antenna system
+449187	Modified 3D SCN Transmission Line Matrix Method For Metamaterials Frequency Selective Surfaces
+449243	Novel Pattern Reconfigurable Antenna Arrays Using Engineered Metamaterials and Microfluidic Principles
+449353	Progress report on developing metamaterial EBG-based gap waveguide components and packaging solutions between 1 GHz and 
+449367	Decision letter for "Compact antipodal Vivaldi antenna design with gain enhancement and notched-band characteristics bas	10.1088/2053-1591/ac4f84/v1/decision1
+449388	Special Issue on Metamaterials and Metasurfaces	10.1109/map.2020.3023318
+449391	3. Nonreciprocal Metamaterial Technologies and Their Applications to Wireless Communications( Investigations of the Appl
+449543	Application of metamaterials for the microwave antenna realizations	10.2298/sjee1201001a
+449754	Simple Laminated PCB Artificial Dielectrics for mm-Wave Quasioptical Lenses	10.23919/eumc.2019.8910787
+449910	Microwave antennas based on metamaterials and metasurfaces	10.1049/sbew543f_ch11
+450046	TE10 transmission enhancement for X-band guided waves using multi-mode metamaterial array and multi-mode extractor-conve	10.1109/icmmt.2012.6230436
+450141	Bi-functional metamaterial quadrilateral array with non-interfering anisotropy	10.1209/0295-5075/ac0f10
+450279	Session List	10.1109/rws.2018.8304921
+450710	Special Section Proposal Tunable Devices for Modern Communications: Materials, Integration, Modeling, and Applications	10.1109/access.2018.2855259
+451268	Recent Advances in Metamaterial Leaky-Wave Antennas
+451385	Modeling of metamaterial structure for design of planar antennas
+451388	Metamaterial-based Electrically Small Antennas and Alvarez Lenses
+451416	Electromagnetic Energy Transduction Using Metamaterials and Antennas
+451535	Metamaterial RF antenna and a method for preparing a multilayer substrate having
+451665	Diseño, simulación, fabricación y medida de lentes de metamaterial acopladas a antenas de bocina
+451778	Frequency reconfigurable metamaterial antennas using interdigital capacitors (IDCs) and split ring resonators (SRRs)
+451796	Signal-to-Noise Ratio Enhancement of High Frequency Ground Wave Radar Based on a Metamaterial-Based Transition Structure	10.1049/cp.2018.1063
+451825	Manufacturing method for metamaterial board, metamaterial antenna housing and manufacturing method for metamaterial ante
+451958	Genetic Programming for Advanced Metamaterial Design: A Legacy of a Perfectionist	10.1109/ap-s/usnc-ursi47032.2022.9886990
+452052	A Voltage Tunable Metamaterial for Phase Shifting at U-band Based on Liquid Crystal	10.1109/apusncursinrsm.2018.8608273
+452263	Arthur Yaghjian Scientific Contributions in Antennas, High-Frequency Diffraction, and Metamaterials	10.1109/ap-s/inc-usnc-ursi52054.2024.10686002
+452356	Nonlinear metamaterial surfaces for absorption of high power microwave surface currents	10.1109/aps.2013.6711832
+452362	Integration of decoupling capacitors in the structure of controlled metamaterial	10.1088/1742-6596/1902/1/012067
+452402	Pixelated Metamaterial Design with Binary Genetic Algorithm	10.23919/usnc-ursinrsm66067.2025.10907223
+452612	Test-Driven Development of a Substructuring Technique for the Analysis of Electromagnetic Finite Periodic Structures	10.3390/app112411619
+452862	Antenna reflector emulation by simplified metamaterial-coated plates	10.1080/09205071.2014.959621
+452880	Assessment of “Reduced Basis” Formulations for Electromagnetic Finite Element Tearing and Interconnecting (FETI) Frequen	10.1109/iceaa65662.2025.11305972
+453461	The development of cloaking techniques based on phase-modulated metasurfaces	10.1088/1742-6596/2798/1/012042
+453563	Space and Spectrum Engineered High Frequency Components and Circuits	10.12794/metadc801923
+453614	Antennas and Metamaterials
+453622	Microwave Metamaterial Antennas
+453644	Metamaterials power amplifier system
+453697	Metamaterial-based narrow beam antenna radiator
+453748	Electromagnetic Metamaterials for Antenna Applications
+453896	Dispersion Engineered Metamaterial-Based Conformal Leaky-Wave Antennas
+453897	Active Integrated Metamaterial-based Antennas and Microwave Components
+454134	Polarization Control of Leaky Wave Radiation from Phase-Shifting Nonreciprocal CRLH Metamaterials
+454218	Parametric study of chiral metamaterial structures for enhancing radiation characteristics of planar antennas
+454236	Metamaterials, Metasurfaces, and Nanotechnology, and their Applications to Antennas, Sensors, and Cognitive Radar
+454240	Analysis and measurement of Metamaterial Reflect Array using Diode for environment improvement of lo T radio wave
+454253	Development and Application of Genetic Programming in the Design and Optimization of Ultra-Wideband 3D Metamaterials
+454265	Progress report on developing the metamaterial EBG-based gap waveguide technology for millimeter and submillimeter waves
+454293	A switchable magnetic low-index metamaterial for use in a dynamically reconfigurable beam-scanning lens antenna with a s
+454331	Metamaterial Approaches for Patch Antennas	10.52202/083082-0068
+454364	Wireless microwave energy harvester uses electromagnetic metamaterials to power electrical devices	10.1063/10.0021707
+454367	A Review on Miniaturized Microstrip Technology along with Metamaterial for Low Pass filter application	10.26634/jele.5.4.3539
+454564	Dispersion engineering of nonreciprocal metamaterials and their applications to leaky wave antennas	10.1109/ursiap-rasc.2016.7601271
+454572	Evolutionary Algorithm based design approach for Metamaterials in Terahertz Regime	10.1109/wrap54064.2022.9758302
+454678	Experimental verification of an ultra-directive emission based on transformation optics concept	10.1109/ursigass.2011.6050684
+454806	Metamaterial-based zero-phase-shift-line loop antennas	10.1049/sbew543f_ch12
+454826	Generalising the Yagi-Uda Antenna: Designing Disordered Metamaterials to Manipulate Antenna Radiation
+454892	A tunable microwave metamaterial absorber/cross-polarization reflector	10.1109/piers.2017.8262189
+455067	Digtial Metasurface with Simultaneous EM Absorption and Scattering	10.1109/csqrwc.2018.8455790
+455287	Tailor-Made Metasurface Camouflage
+455327	New trends in antenna design: transformation optics approach	10.1088/1757-899x/44/1/012012
+455341	Metamaterial waveguide modeling by a genetic algorithm-based artificial neural network	10.1117/12.2612161
+455384	Metaelement Parameters Optimization for Creation Metamaterial with Given Electromagnetic Properties	10.1109/rusautocon52004.2021.9537325
+455619	Loss Analysis of the Electromagnetic Metamaterial Applied to Antenna Size Reductions	10.1088/1742-6596/2755/1/012002
+455666	Transformation electromagnetics : applications on beam controlled antenna design	10.70675/6a9d9c95z1c02z40dez9881z24246e9778f8
+455721	An Improved Multi-Objective GA for Low-Frequency Metamaterial Unit Robust Optimization Under Uncertainty	10.1109/tmag.2024.3518557
+455833	Model of Antenna Modified by Regular Wire Media for Control of its Main Characteristics	10.23939/lea2018.01.034
+455923	Leaky-wave antennas with anisotropic metamaterials	10.1109/aps.2010.5561208
+456163	Cassegrain metamaterial antenna
+456408	Metamaterial radio frequency antenna and manufacture method thereof
+456498	Tunable metamaterials for the slotted waveguide antenna stiffened structure
+456571	Metamaterial microwave antenna using rotating hyperboloid as sub-reflecting surface
+456586	Enhancement of linear arrays through MbD metamaterial coatings	10.1109/aps.2016.7696252
+456629	Negative Refractive Lens Antenna Using Dielectric Metamaterial for Wide Angle Beam Scanning
+456633	Study of Millimeter Wave Metamaterial Development Using the Design of Experiments Technique
+456657	Reconfigurable metamaterial-based antenna using a novel class of miniaturized agile unit-cells.
+456671	Microwave antenna adopting metal ellipsoid and similar hyperbolic type metamaterial subreflector
+456685	Tunable Liquid Crystal Metamaterial Ground Plane for 2-D Sub- Wavelength Cavity Leak- Wave Antenna
+456689	Substrate Integrated Waveguide Based Metamaterial Components and Novel Miniaturized Planar Antennas
+456699	Metamaterial panel, method for manufacturing same, antenna housing and method for manufacturing same
+456869	Improving the electromagnetic compatibility of a group of radio electronic equipment through the use of metamaterials in	10.18127/j00338486-202206-06
+456944	Finding Metamaterial Trick	10.1587/bplus.2010.15_25
+457054	A Survey of Metamaterial Applications in Antenna Loading	10.1109/southeastcon44009.2020.9249676
+457196	Design of electromagnetic metamaterial devices based on transformation optics	10.1109/csqrwc.2011.6036925
+457366	LEAKY WAVES IN METAMATERIALS FOR ANTENNA APPLICATIONS	10.21236/ada547597
+457370	Recent Advances in Electromagnetic Optimization Methods for Metamaterial Absorbers	10.1109/aces-china62474.2024.10699453
+457470	PT-Symmetric Metasurfaces and Their Beamshaping and Beamfomring Applications	10.1109/iceaa61917.2024.10701811
+457685	Reflection and Transmission Control Devices Using Metamaterial Made with Plating and Printing Technologies	10.4139/sfj.72.423
+457698	Topology Optimization of Active Metamaterial Unit Based on Genetic Algorithm	10.1109/icmmt55580.2022.10023176
+458110	Bio-Inspired Computational Methods and Artificial Intelligence: Paving the Way for a New Era in Applied Electromagnetics	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266475
+458327	Plane Wave Discontinuous Galerkin methods for scattering by periodic structures	10.48550/arxiv.2312.12045
+458661	Metamaterial antenna reconfigurable
+458680	One kind metamaterial antenna Cassegrain
+458789	Metamaterial Polarizers for Practical Antenna Applications
+458798	High performance microwave antennas based on metamaterials
+458839	PARTICLE SWARM OPTIMIZATION FOR A METAMATERIAL SPIRAL RESONATOR
+458848	Millimeter-wave metamaterial antenna in standard CMOS technology
+458937	Circular polarization metamaterial superstrates excited by a CRLH antenna
+458989	Metamaterial Lenses For Antenna Arrays Circular To Linear Array Transformation
+459014	The application of Quasi-Conformal Transformation Optics to antenna array design
+459046	Enhancement of the Performance of BPF on a Single Unit Cell Metamaterial Substrate
+459067	Leaky-wave antenna structure utilising MNM (Magnet-less Non-reciprocal Metamaterial)
+459157	Metamaterial plate, reflector antenna system and electromagnetic wave reflection adjusting method
+459163	Metamaterial Lens with Both Electric and Magnetic Resonance Structure for Antenna Gain Enhancement
+459177	Microwave antenna with subreflectors made of metallic hyperboloid and hyperboloid-like metamaterials
+459179	Beam Squint Reduction in Pseudo-Traveling Wave Resonant Antenna Based on Nonreciprocal Metamaterials
+459225	Analytical Modeling of Metamaterial Antennas and Their Equivalent Properties: A Characteristic Mode Approach	10.2528/pierb26030510
+459344	Electromagnetic environment compatibility optimization scheme in metro tunnels by using metamaterial-based dual-band min	10.1016/j.measurement.2025.119816
+459420	Experimental validation of several metamaterial-engineered antennas	10.1109/aps.2010.5561034
+459504	High performance finite elements for the electromagnetic characterization of metamaterials and antenna arrays	10.1109/cem.2011.6047340
+459559	Research on a Metamaerial for electromagnetic protection of UAV	10.1109/imws-amp49156.2020.9199702
+459589	Radiation performance of metamaterial cylindrical reflector antenna having a conic section profile illuminated by An E-p	10.1109/mmet.2014.6928734
+459653	Metamaterial-inspired Solution to Lackluster On-Chip Antenna Performance	10.1109/metamaterials.2019.8900814
+459660	300-GHz-band metamaterial-based phase shifting integrated circuit in high-resolution 3D printed waveguide packaging for 	10.1109/metamaterials65622.2025.11174218
+460088	On the Convergence of Finite Element Domain Decomposition Methods for Discontinuous Subdomain Interfaces	10.1109/tap.2025.3541864
+460560	Metamaterials in the Onboard Wireless Reception Systems and Conversion of the Microwave Energy of the Mobile Autonomous 	10.17587/mau.17.615-620
+460623	Automated design of infrared digital metamaterials by genetic algorithm	10.1117/12.2273607
+460672	Design and fabrication of multi-band six-port phase correlator using metamaterial	10.6109/jkiice.2010.14.12.2615
+460720	Fast Analysis of Periodic Antennas and Metamaterial-Based Waveguides	10.1007/978-1-4614-4382-7_3
+461111	Based metamaterial lens antenna
+461135	Microwave antenna made of metamaterials
+461163	New NRI Metamaterial for Multi-band Operation
+461207	Plasma-enhanced metamaterial for antenna application	10.1063/5.0078519
+461208	Antenna based on metamaterial and metamaterial plate
+461211	Metamaterials per a una telefonia mòbil més eficient
+461236	FDTD Analysis of Metamaterial Coated Microwave Antenna
+461350	Metamaterial Lenses For Antenna Arrays Linear Array Miniaturization
+461388	DESIGN AND ANALYSIS OF METAMATERIAL UNIT CELLS FOR ANTENNA ENGINEERING
+461461	Antenna array directivity enhanced by metamaterial-based subwavelength cavity
+461479	Metamaterial Lenses For Antenna Arrays Conforma To Circular Array Transformation
+461504	Development of double-positive metamaterial composites for antenna volume reduction
+461527	RF MEMS Tuneable High-Impedance Metamaterial Surfaces for Millimeter-Wave Applications
+461607	Ellipsoid metamaterial microwave antenna with subsidiary reflecting surface as metal hyperboloid
+461713	Microwave antenna with metal elliptical surface and elliptical-like metal metamaterial as sub-reflecting surfaces
+461741	Electromagnetic Metamaterial Design using Finite Element Based Optimization Technique: A Case Study for a SATCOM Antenna
+461776	Inverse Design of Three-Dimensional Frequency Selective Structures and Metamaterials using Multi-Objective Lazy Ant Colo
+461957	Highly homogeneous zero-index metamaterials make devices more compact and perform better	10.1038/s41377-024-01458-6
+461985	Infrared Metamaterial Spectral Feature Design Utilizing Genetic Algorithm Optimization	10.1109/rapid54473.2023.10264759
+462042	Tunable Electromagnetic Metallic Wire Crystal for Reconfigurable Antennas and Phase Shifters	10.1109/piers53385.2021.9694912
+462098	Design of hyperbolic metamaterials by genetic algorithm	10.1117/12.2060338
+462218	Innovative antenna architectures exploiting metamaterials for new generation radars	10.1109/eucap.2016.7481762
+462482	Changing the polarization of microstrip antenna by metamaterial and transformation optics	10.1109/apcap.2014.6992524
+462737	Metamaterials for MIMO	10.23919/ursigass.2017.8105303
+462865	An Efficient Topology-based Optimization Method of Broadband Absorbing Material	10.23919/icact53585.2022.9728874
+462964	Effect of External Source Impedance on the Input Impedance of Digital Impedance Circuits	10.1109/iscas45731.2020.9180570
+463279	Metasurface-based illusion optics	10.1109/piers.2016.7734953
+463460	Structure-Circuit Integrated Manufacturing of Conformal Conductive/Dielectric Electromagnetic Metamaterials for Aircraft	10.1109/icmtim69588.2026.11526715
+463957	Metamaterial Based Reconfigurable and Tunable Antenna for Wireless Applications
+464025	A System-by-Design Approach for the Synthesis of Metamaterial Microstrip-Printed WAIMs	10.1109/aps.2015.7304904
+464086	Optimal design of metamaterial-inspired devices for improving the performances of horn antennas
+464168	Metamaterial antenna manufacturing method, the substrate and the metamaterial antenna metamaterial antenna
+464680	Nonreciprocal Metamaterial Coupled Line for Leaky Wave Antennas in Full-Duplex Communication Systems	10.1109/apmc57107.2023.10439703
+464736	Wireless Sensors: Wireless-Powered VOCs Sensor Based on Energy-Harvesting Metamaterial (Adv. Electron. Mater. 5/2021)	10.1002/aelm.202170013
+464948	Epsilon-Near-Zero (ENZ) Antennas	10.1109/iwat57102.2024.10535826
+464953	Flattening Design and Simulations to the Metamaterial-Based Hyperbolic Reflector	10.1109/icct56141.2022.10072661
+464980	Tunable Topological Metasurface with Leaky-wave Features	10.1109/metamaterials65622.2025.11174176
+465170	Analytically Regularized TE-scattering from Ensembles of Slotted Cylinders	10.1109/iceaa57318.2023.10297794
+466153	Novel Strategies for Efficient Computational Electromagnetic (CEM) Simulation of Microstrip Circuits, Antennas, Arrays, 	10.13052/2024.aces.j.400601
+476356	Session List	10.1109/ims30576.2020.9223985
+487145	Coplanar waveguide to microstrip transition in thin polymer film for characterization and packaging of microwave photoni	10.1109/telfor.2015.7377537
+499733	Design of single-ended CPW to rectangular waveguide transition on InP at 300 GHz for 5G applications	10.1515/joc-2023-0150
+502144	An Approach for Obtaining Hours of GIC Predictions from a Single, Short FDTD Simulation Having a Time-Step Increment on 	10.23919/usnc-ursinrsm66067.2025.10907162
+503098	Photonic doping of epsilon-near-zero waveguide cavities for high-gain millimeter-wave antenna arrays	10.1063/5.0296722
+504411	Leaky- Wave Phenomena in Modern Electromagnetics and Photonics	10.23919/inc-usnc-ursi61303.2024.10632475
+505366	Layered Media Integral Equations: Advanced applications in modeling of high-speed interconnects, power systems, and remo	10.1109/map.2026.3655609
+506761	Characterization of Electromagnetic Field Interaction with a Cylinder Situated Between Two Half-Spaces	10.3390/magnetism6020017
+517886	Application of Huygens’ Metasurfaces to the Arbitrary Design of a Leaky-Wave Antenna
+517962	Wideband microwave radar cross section reduction by orientation distributed digital metasurfaces
+518006	Polarizable Particles and their Two-Dimensional Arrays: Advances in Small Antenna and Metasurface Technologies.
+518444	Ultrathin Metasurface-Based Electromagnetic Illusion	10.1109/compem.2018.8496465
+518623	Radiation from vertical dipoles in the presence of homogenized omnidirectional metasurfaces	10.1109/eucap.2014.6902119
+518667	On the reflection efficiency of metasurface	10.1109/iwat.2015.7365372
+518705	Study of integrated THz antenna geometries using metasurface for imaging applications	10.1109/isanp.2017.8228763
+519330	External cloaking and illusion with metasurfaces (Conference Presentation)	10.1117/12.2297063
+519880	Modeling and optimization of MEMS microphone dust protection mesh for improved for acoustic performance using finite ele	10.1117/12.3055243
+520772	Selective wave-transmitting absorber through combined metasurfaces	10.1109/piers.2016.7735294
+520982	On the use of bianisotropic huygens' metasurfaces to build leaky-wave antennas
+521553	A Reconfigurable Metasurface with Switchable Functionalities from Perfect Transparency to Perfect Absorption	10.1109/icmmt52847.2021.9618415
+521563	Metasurface-based Electromagnetic Screen for Tunable Reflection, Transmission and Absorption Characteristics	10.1109/iwat48004.2020.1570596691
+521611	Analysis of the Surface Impedance of a Sinusoidally Modulated Metasurface	10.1109/iceaa.2019.8879149
+521644	Liquid metal microfluidic electromagnetic wave reflection attenuator	10.1109/edtm53872.2022.9798211
+521824	Silicon-based High Gain Terahertz Metasurface Antennas working at 1 THz	10.1109/iwem53379.2021.9790656
+521994	Implementation of a Miniaturized Cylindrical Anechoic Chamber Based on an Angle-dependent PML Surface	10.1109/rws45077.2020.9050016
+521996	Enhancing the Incident Angle Band in Carpet Cloaking using Deep Neural Networks	10.1109/icee55646.2022.9827261
+522084	Antenna Applications of Frequency-and Time-Domain Selective Devices	10.1109/metamaterials49557.2020.9285014
+522096	Experimental validation of camouflaging a high-index dielectric scatterer with metasurfaces	10.23919/eucap53622.2022.9769228
+522119	A New Scheme of Applying Multilevel Green’s Function Interpolation Method for the Analysis of Metasurface Antennas	10.1109/ieee-iws.2019.8803974
+522210	Smart Cloaking Metasurfaces for Next-Generation Antenna Systems	10.1109/aps/ursi47566.2021.9704231
+522302	From Advanced Cloaking Metasurfaces to a New Generation of Intelligent Antennas	10.1109/metamaterials49557.2020.9285061
+522307	Efficient analysis of high impedance metasurface with an interstitial-currents approach	10.1063/5.0032095
+522898	Radar cross section reduction of microstrip patch antenna using metasurface	10.1063/5.0129260
+522967	Metasurface Absorber for Reduction of Specific Absorption Rate (SAR) at 5G n78 and n258 Communication Frequencies	10.14209/sbrt.2025.1571151726
+523104	Metasurfaces for Band-Pass Filter in Ka-Band	10.1007/978-981-13-3381-1_9
+523218	Some Possibilities for Utilizing Metasurfaces in Microwave Imaging	10.1109/emts57498.2023.10925305
+523362	Realization of Illusion with A Smaller Device	10.1109/metamaterials58257.2023.10289530
+523424	Silicon Microfabricated Metasurface Antennas working at Terahertz Region	10.1109/imws-amp54652.2022.10107290
+523518	Wideband transmission/absorption active metasurface	10.23919/aces-china52398.2021.9581354
+523980	Finite Array Decomposition Domain Method Applied to Large Low Profile Metasurface-Based Antenna	10.23919/eucap51087.2021.9411458
+524038	Metasurface Bandwidth Enhancement with a Non-Foster Load	10.23919/isap47053.2021.9391433
+524333	Improving Heating Uniformity of Microwave Oven Using Diffusing Metasurfaces	10.1109/apcap62011.2024.10881487
+524375	MLFMA-slotFFT for the electromagnetic solution of densely packed finite periodic structures	10.1109/iceaa57318.2023.10297934
+524727	Excitation of flatland surface-wave leakage on an equivalent reactance surface by a single-wire transmission line	10.1063/5.0190759
+524838	Dispersion Curve Calculation Using the Method of Moments: The Impact of Macro Basis Functions	10.23919/eucap60739.2024.10500922
+524929	Metasurface-Loaded Wideband Transmission Structure with Inherent Common-Mode Suppression and Reflectionless Differential	10.1109/imws-amp54652.2022.10107271
+524931	Ultra-Wideband Dual-Polarization Absorber/Reflector Based on Reconfigurable Metasurface	10.1109/csrswtc60855.2023.10427107
+524956	A New Hybrid Algorithm Based on PSO and Fireworks Algorithm for Optimal Design of Metasurface Absorber in RF Energy Harv	10.1109/tmag.2024.3519201
+524975	Equivalent Circuit Modeling and Design of a Reconfigurable Loaded Dogbone Metasurface Element
+525014	Guided-Wave Properties of Slow-Wave Substrate-Integrated Waveguide Patterned with Non-Uniform Metasurface Unit Cells wit	10.3390/photonics10040482
+525090	Numerical Investigation of a Polarizationinsensitive Energy Harvesting Metasurface	10.5815/ijwmt.2021.03.01
+525400	Wideband Low RCS Metasurface Conformal Sheet for Stealth Applications	10.2528/pierc25092306
+525458	Optimized Low-Profile Coding Metasurface for Broadband and Wide-Angle RCS Reduction	10.2528/pierm25123003
+525486	Single-fed Dielectric Resonator Antenna with Large Frequency Ratio Based on Metasurface	10.2528/pierl25101704
+525567	Design of metasurface broadband absorber based on genetic algorithm and physical model constraints	10.1016/j.rinp.2025.108432
+525690	A 3-D-printed antenna array with integrated all-metal stealth metasurface for S-band radiation and X-band RCS reduction	10.1016/j.aeue.2026.156408
+525707	Designing of miniaturized conformal band stop X-band metasurface for antenna gain enhancement and SAR reduction applicat	10.1016/j.measurement.2026.121553
+526197	Single Negative Metasurface for 6G-FR3 band	10.1109/silcon67893.2025.11327273
+526267	Bifunctional Flexible Metasurface with Absorption and Polarization Conversion	10.1109/icmmt61774.2024.10671900
+526298	Metasurface-Enabled Dual-Polarized Microwave Illusion	10.1109/icmmt61774.2024.10672075
+526988	Modeling, Simulation and Measurement of AlGaN/GaN MSM-2DEG Switches for the Reconfigurable Metasurface Applications	10.1109/led.2026.3693723
+527262	An Accelerated GSTC-Based Integral Equation Method Using Characteristic Basis Functions for Metasurface-Based Radar Abso	10.1109/lawp.2025.3593991
+527679	Reconfigurable metasurface for dynamic electromagnetic illusion and deception	10.1088/1742-6596/3221/1/012010
+527685	Liquid Metal-Enabled Reconfigurable Metasurface Using Waveguide Excitation	10.1109/ucmmt67044.2025.11287950
+528266	Deep-Subwavelength Slot-Enhanced Broadband Dynamic Camouflage Metasurface Across the S, C, X, and Ku Bands	10.1002/nap2.70026
+528286	A 285-310 GHz CMOS Switch Using Inductive Matching and Floating-Body Techniques for Metasurfaces: Design and Equivalent 	10.1109/tthz.2025.3570057
+528444	High-Contrast Subsurface Nearfield Microwave Imaging for Anomaly Detection Using Metasurface-Loaded Patch Antenna	10.1109/mapcon65020.2025.11426489
+528492	Dynamic Realization of Broadband Microwave Illusion Using Programmable Metasurfaces	10.1002/admt.71037
+528694	NSGA-II-Driven Design of Multispectral Compatible Metasurface with Broadband Microwave Polarization Conversion and Low I	10.1364/prj.572334
+528809	A Flexible and Polarization-Insensitive Metasurface Harvester Featuring a Dual-Ring Unit with a T-Shaped-Gap Outer Ring 	10.3390/mi17030319
+529010	Circuit-Based Analysis of Cross-Linked Metasurfaces: A Compact Model for Top and Side Incidence	10.1109/iwat66946.2026.11501891
+529168	Broadband Achromatic Programmable Electromagnetic Camouflage via Fluidic-Accessible Metasurface	10.1002/advs.202523971
+529231	Low loss passband-tunable flexible metasurface with polarization-insensitive and angle-stable characteristics	10.1016/j.matdes.2026.115946
+529434	Analytical Solution of Electromagnetic Fields in a Huygens Bianisotropic Metasurface Energy Harvester Under Vertical Dip	10.1109/access.2025.3601897
+530720	Broadband Transparent Coding Metasurface with Low Infrared Emissivity	10.1109/nemo62710.2025.11215203
+530764	Application of Electromagnetic Simulations for Antenna Analysis	10.1109/apace62360.2024.10877300
+531009	Vector field transformation-based wavefront synthesis for conformal metasurface cloak design.	10.1364/oe.554297
+531394	A Liquid-Metal-Based Reconfigurable Metasurface for Switchable Broadband Achromatic Focusing and In-Phase Reflection	10.1109/csrswtc67757.2025.11384287
+531550	Integrated Microwave and Mechanical Energy Harvesting Based on a Metasurface Perfect Absorber Incorporating Piezoelectri	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266139
+531607	Metasurface-Engineered Glass for Green Buildings	10.3390/app152011062
+532011	Synthesis of bianisotropic arrays
+533134	Generalized transition matrix for analysis of electromagnetic scattering from inhomogeneous bianisotropic bodies	10.1109/apemc.2010.5475506
+533696	Bistatic Analysis using the Real Representation Scattering Matrix Eigen-classification	10.1109/tgrs.2022.3175475
+535056	Investigation of emission illusion at the angle	10.1109/dd46733.2019.9016495
+535131	A Skeletonization accelerated MLFMA for Volume-Surface Integral Equation	10.1109/nemo49486.2020.9343568
+535152	Designing planar electromagnetic wave reflectors through transformation optics	10.1109/meta.2012.6464932
+535311	Reducing and increasing the apparent size of electromagnetic sources through transformation optics	10.1109/metamaterials.2013.6808988
+535360	An Effective Stretched Coordinate TLM-PML Suitable for Analyzing Planar Periodic Structures	10.1109/lmwc.2020.3006193
+535411	A conformal antenna design using transformation optics theory	10.1109/icmtce.2013.6812457
+535473	Transient Electromagnetic Simulation for Periodic Structures with a Modified Parallel DGTD Method	10.1109/iws58240.2023.10222227
+535630	Periodic Structures with Glide Symmetry and their Application to Antenna Design	10.1109/iwat48004.2020.1570607128
+535707	Geodesic conformal transformation optics: manipulating light with continuous refractive index profile
+536303	360° Tunable Waveguide Phase Shifter Based on Anisotropic Artificial Electromagnetic Materials	10.1109/tmtt.2025.3603894
+536328	Topology optimization of array of split-ring resonators in two-dimensional acoustic waveguide for low-frequency transmis	10.1121/10.0023223
+536499	Limitation on far-field super directivity using transformation optics	10.1109/usnc-ursi.2013.6715470
+536650	Compound Reflection Metagrating for Wideband Backscattering Reduction	10.1049/cp.2018.0657
+538040	Fast Analysis of Scattering from Parallel Cylinders in the presence of Perfect Electric Conductors	10.1109/iceaa61917.2024.10701755
+543191	Magneto-dielectric metamaterial 소형 안테나 연구
+543226	Control of radar reflections with metamaterials
+543229	Reconfigurable Metamaterials in Mobile Stations
+543294	Metamaterials technology and its antenna applications
+543328	Millimeter-Wave HEMT MMICs Integrated with Metamaterials
+543381	On possible use of metamaterials in broadband phase shifters
+543385	Electromagnetic Metamaterials for Communications Applications
+543404	Full Wave Analysis for Finlines and Antennas with Metamaterial
+543436	High data rate modulation issues in millimeter-wave metamaterials
+543469	Micromachined and MEMS-reconfigurable Ku-band TL-based Metamaterials
+543489	Enhanced radiation from resonator-slot antenna with metamaterial shell
+543530	Highly Miniaturized RF components employing metamaterial structure on MMIC
+543598	Polarization-Dependent Dielectric-Resonator-Based Metamaterial Leaky Wave Antenna
+543603	Multiband Properties of the Metamaterials and its Application in Antenna Substrate
+543649	Time-domain analysis of radiation characteristics of planar antenna using metamaterial
+543664	Metamaterial antenna using spiral loading and communication apparatus using the antenna
+543704	Metamaterial-Inspired CMOS Tunable Microwave Integrated Circuits For Steerable Antenna Arrays
+543710	Planar arrays covered by metamaterial surfaces for micro-wave adn millimeter-wave applications
+543746	Directive emissions of antennas on metamaterial ground planes: Role of anomalous reflection phases
+543760	Planar electromagnetic metamaterials and their application to microwave and millimeter-wave antennas
+543878	The synthesis of planar negative-index-of-refraction metamaterials from frequency selective surfaces using genetic algor
+543884	Metamaterial-inspired electrically small radiators: it is time to draw preliminary conclusions and depict the future cha
+543898	Challenges When Developing the New Wideband Metamaterial EBG-based Gap Waveguide Technology for Millimeter and Submillim
+543914	Theoretical and experimental challenges when developing the metamaterial EBG-based gap waveguide technology for millimet
+543927	Spheroidal antennas with metamaterials coatings and phase mode processing for wireless communications	10.32657/10356/41414
+544220	Improvement on two-dimensional experimental platform for metamaterials	10.1109/meta.2008.4723627
+544231	Highly directive antenna based on one-dimensional anisotropic metamaterials	10.1109/meta.2008.4723603
+544243	Electromagnetic reshaping via anisotropic metamaterials	10.1109/aps.2008.4619735
+544336	New formulations of the characteristic basis function method for the analysis of metamaterials	10.1109/iceaa.2009.5297290
+544608	Radiation of slotted circular or elliptical antenna coated with Isorefractive metamaterials layer	10.1109/ieeegcc.2006.5686231
+544639	GIFFT: A Fast Solver for Modeling Sources in a Metamaterial Environment of Finite Size	10.1109/aps.2006.1711660
+546786	Applications of photonic bandgap structures with arbitrary surface impedance to Luneburg lenses for automotive radar
+548268	Development of micro-structured metamaterials for innovative antenna layouts	10.1109/eumc.2007.4405238
+562969	Frequency selective structures on a bianisotropic substrate
+562998	Theory of microstrip lines on multilayered bianisotropic substrates
+563076	Two-dimensional-periodic microstrip grating on a multilayer bianisotropic substrate
+563107	Parallel FDTD Simulation of Infrared Frequency Selective Surfaces Based on SMP Clusters
+563203	Efficient numerical evaluation of microstrip rectangular structures over bianisotropic media in a wide frequency range
+563207	A new finite element formulation for the study of cavity backed microstrip patch antennas with lossy bianisotropic slabs
+563215	Radiation Characteristics of the Bianisotropic Superstrate-Loaded Microstrip Antenna on Cylindrical Bianisotropic Substr
+563216	Radiation Characteristics of Microstrip Antenna on the Cylindrical Bianisotropic Substrates Loaded bianisotropic Superst
+563257	RADIATION PATTERNS OF A DIPOLE ANTENNA ARRAY ON BIANISOTROPIC SUBSTRATES WITH A SOFT- AND HARD-SURFACE: THE CLARIFICATIO
+563381	On the effects of bianisotropic covers on PCB radiation	10.1109/elmagc.1997.617172
+563966	Mode conversion waveguide adapter quasi-optical grid array
+564342	HFSS Investigation of a Microwave Filter Response and Mode Conversion of Corrugated Waveguides
+564378	Analysis of The Mode Conversion Type Bandstop Filter in Rectangular Waveguide by Using FDTD method
+565131	A Brief Review of Fast Solvers Used in Electromagnetic Topology Optimization For Multi-Iris Waveguide Filter	10.1109/imfw64610.2026.11418944
+565136	A Genetic Algorithm and Model Order Reduction Method Based EM Topology Optimization for a Four-pole Waveguide Filter	10.1109/piers62282.2024.10618239
+565330	Recent Advances in Acceleration Algorithms of EM Topology Optimization for Multi-Iris Waveguide Structures	10.1109/csrswtc67757.2025.11383971
+565479	Novel Design Dimension Reduction Technique for Internal Acceleration of 3-D EM Topology Optimization for Waveguide Struc	10.23919/eumc65286.2025.11235065
+565600	Broadband Microstrip-to-Waveguide Inline Transition Using Vivaldi Antenna Excitation	10.1109/icmmt58241.2023.10277270
+565781	EM Topology Optimization For Waveguide Filter	10.1109/iwrfat61200.2024.10594639
+565819	Mathematical Analysis of Electromagnetic Guided Propagation and Scattering in Millimeter-Wave and Optical Fields	10.23919/piers.2018.8597638
+566674	Metamaterial waveguide and antenna
+566907	Metamaterials with low effective permittivity for directive antennas
+567370	Time-modulated metasurfaces for stealth at VHF-UHF frequencies
+567489	Metamaterials and metasurfaces for industrial antenna applications
+567624	Electromagnetic Metamaterial-based Transmission Line Resonators and Their Antenna Applications
+567993	Design Optimization of Dielectric Metamaterials using Topology Optimization Method
+568320	Reconfigurable phase-shifter based on glide-symmetric substrate-integrated holes and high-impedance metasurfaces
+568462	Design of Transitions and Calibration Kit in New Wideband Metamaterial-based Gap Waveguide Transmission Line Technology 
+568464	Desfasadores para microstrip empleando metamateriales
+568519	Dipolos y metamateriales: mejora de las características de radiación
+569632	Transformation-Optics-Based Design of a Metamaterial Radome for\n Extending the Scanning Angle of a Phased Array Antenna	10.48550/arxiv.1703.03793
+570666	Surface Susceptibility Synthesis of Metasurface Skins/Holograms for\n Electromagnetic Camouflage/Illusions	10.48550/arxiv.2007.07317
+570816	Global Evolutionary Optimized Metasurface for Broad-angle Multisource Invisibility Cloaking	10.21203/rs.3.rs-3502829/v1
+570995	Study and design of waveguides and horn antennas with metamaterials
+571107	Spiral Leaky-Wave Antennas Based on Modulated
+571194	High Frequency Scattering by Edges in Penetrable Anisotropic Screens
+571206	Analysis of Corugated Surface Wave Antenna Using Hybrid MOM/UTD Method
+571231	Ligne de transmission composite équilibrée fonctionnant en bandes Ku et K
+571274	Planar volumetric and integrated millimetre-wave antennas
+571283	Etude d'antennes résonateurs BIE compactes à parois magnétiques
+571331	A full-wave numerical approach for leaky modes in EBG structures
+571353	Slot Based Electromagnetic Band-Gap Structures for Surface Wave Suppression (abstract only)
+571404	Analisi dispersiva di antenne leaky 1D-periodiche tramite simulazione full-wave di strutture troncate
+571417	Full-wave analysis of leaky modes in EBG structures by the lattice sum technique
+571447	Dispersive analysis of 1D-periodic leaky-wave antennas through full-wave simulations of truncated structures
+571494	Leaky Wave Radiation from Dielectric-Coated Parallel-Plate Waveguied Periodic Slot with Finite Thickness : H-polarizatio
+571574	Application of Transformation Electromagnetics Concept to Delocalize Emissions
+571582	Dispositifs de propagation, de filtrage et de rayonnement électromagnétiques basés sur les structures périodiques
+572101	Surface Electromagnetics and Its Application in Antenna Array Design
+572386	Beam steering lens based on transformation electromagnetics concept	10.1109/metamaterials.2015.7342458
+572408	Superdirective Antennas of Coupled Helical Elements	10.1109/metamaterials.2019.8900936
+572423	Design of an ultra-directive antenna using spatial coordinate transformation	10.1109/iwat.2009.4906905
+572441	Design of a phase transformer using coordinate transformation theory	10.1109/ipgc.2008.4781366
+572557	Low-profile embedded array design for endfire scanning using transformation electromagnetics	10.1109/aps.2010.5560993
+572598	Boundary versus core conditions for the control of electromagnetic waves by electromagnetic transformations
+572711	Investigation of bound and leaky modes on periodic bidimensional structures using mixed-potential integral equations	10.1109/iceaa.2010.5652132
+572763	Coordinate transformation applied to change physical appearance of radiating sources	10.1109/aps.2013.6711608
+572778	A Heuristic UTD Solution for Scattering by a Multilayer Anisotropic Slab	10.1109/metamaterials52332.2021.9577085
+572875	Compact polarization rotator for antennas and waveguide components	10.1109/aps.2016.7695950
+572895	A frequency-independent method of truncated wedge incremental length diffraction coefficients for large complex polygona	10.1109/mape.2015.7510436
+572969	Surface and Leaky Waves of a Metal Strip Grating on a Grounded Slab	10.1109/icecom.2005.205023
+572991	A Scattering and Polarization Manipulation Method Based on Illusion Optics and Field Transformation Approaches	10.1109/icmmt55580.2022.10023131
+573081	Efficient evaluation of near-field PO scattering from PEC objects illuminated by arbitrary far-field sources	10.1109/mape.2015.7510437
+573089	Caratterizzazione analitica della regione di transizione in strutture dielettriche multistrato
+573260	Analisi di Bloch di strutture periodiche monodimensionali mediante la simulazione di un numero finito di celle
+573298	Approximate Analytical Evaluation of the Continuous Spectrum in a Substrate-Superstrate
+573300	ModalAnalysis ofArbitrary-shaped 2DPeriodic Structures Printed on aGrounded Dielectric Slab: RealandComplex Solutions	10.1109/mwsym.2006.249567
+573346	Representation of the Continuous Spectrum Excited by a Dipole in a Multilayer Configuration through Weighted Cylindrical	10.1109/euma.2002.339367
+573486	Suppression des directions aveugles d’une antenne réseau grâce aux métamatériaux	10.23723/1301:2015-5/14956
+573989	Electromagnetic Homogenization of a Composite Reflector Antenna Surface
+574040	Plane wave scattering by a large and finite strip array on dielectric substrate
+574093	Nouvelle Méthodologie de Conception d'Antennes Cornets à Métaparois
+574187	Experimental ceramic models of electromagnetic bandgap structures operating at microwave frequencies
+574232	Analysis of planar multi-layered structures using the combination of MoM codes and multi-resolution functions
+574880	A review of some UTD developments - past and present	10.1109/apwc.2012.6324899
+575028	Solution by SVD of Ill-Conditioned Matrix Equations in Periodic Structure Analysis	10.1109/aps.2006.1711668
+575029	Surface waves modes on artificial anysotropic boundary conditions	10.1109/ursi-emts.2010.5637005
+575052	Radiation from a planar printed curvilinear strip gratings excited by a surface wave	10.1109/iceaa.2007.4387496
+575106	A technique to extract dispersion characteristics of one-dimensional periodic structures	10.1109/aps.2012.6348836
+575131	Analysis and design of polarization sensitive planar guides	10.1109/usnc-ursi.2015.7303315
+575247	Analysis of radiation from a line source in a grounded dielectric slab covered by a metal strip grating	10.1109/comcas.2008.4562797
+575249	Analysis of the reflection properties of rectangular elements printed on a dielectric slab	10.1109/antem.1992.7854296
+575349	Directive Radiation from Grounded Wire-Medium Slabs Covered with Metal Strip Gratings
+575424	Computing electromagnetic fields in engineering applications: A diakoptic approach
+575459	Full wave analysis of a metal grounded dielectric slab periodically loaded with thick metal strips	10.1109/aps.1989.135006
+575493	One-Plane Glide-Symmetric Structures Over Dielectric Substrate
+575532	Closed-form solutions for the analysis of artificial dielectric layers under generic field incidence	10.1109/aps.2015.7304907
+575603	Applications of G-E closed-form Green's functions for modelling substrate based antennas	10.1109/isape.2003.1276782
+575803	Analysis of new polarizing properties of negative indexed materials at microwave frequencies	10.23919/eumc.2009.5296246
+575805	A contribution to the efficient computation of multilayered periodic Green's functions
+576041	UTD representation of surface field produced by a conformal array on a convex metallic surface	10.1109/aps.2013.6711549
+576293	Analytical Study of Artificial Dielectrics Composed of Non-Aligned Layers
+577151	Monolityczne mikrofalowe układy scalone : zastosowania, modelowanie i projektowanie
+577700	A wave finite element approach for the analysis of periodic structures covered with electrically interconnected piezoele
+578150	A Topology Optimisation of Wave Absorbers in Two-Dimentional Electro-Magnetic Field with an Accelerated BEM by the $${\m	10.1007/978-3-319-67988-4_36
+578689	A finite element analysis of a radiating slot in guiding structures	10.1109/sbmomo.1995.509670
+583340	Application of Transformation Electromagnetics for Omnidirectional Emission	10.1109/eucap.2014.6902376
+584270	Metamaterials for non-radiative microwave functions and antennas, in Metamaterials and wave control, Eric Lheurette (ed)
+585230	Analytical method to compute Metallic Photonic Bang-Gap radar cross section
+585695	Influence of Material Parameters in a Superstrate Made by Transformation Optics to Drastically Change the Radiation Patt
+585757	Conformai transformation of linear arrays through QCTO-based design tools	10.1109/aps.2016.7696249
+586246	Comprehensive study of ultra broadband GCPW-MS transition on thin films	10.1002/mop.29273
+587022	ÉTUDE DES STRUCTURES PÉRIODIQUES PLANAIRES ET CONFORMES ASSOCIÉES AUX ANTENNES. APPLICATION AUX COMMUNICATIONS MOBILES
+587917	1-D Periodic Lattice Sums for Complex and Leaky Waves in 2-D Structures Using Higher Order Ewald Formulation	10.1109/tap.2019.2894280
+588000	Analyse circuit équivalent d'un absorbant radar à métasurface
+589392	Antenne miniature en cavité circulaire à base de métasurface
+589405	Réseau circulaire compact de quatre antennes à base de métasurface
+589406	Métasurfaces pour les radômes : Camouflage de joints diélectriques
+608749	Analysis of a Special Screws-loaded Circular Polarizer by Using Moment Method
+608840	Scattering by Circular Polarizer Composed of Double Screens of Photoetched Dipole Array
+613169	Metamateriales para elementos radiantes en comunicaciones inalámbricas
+614550	Simultaneous band gap and energy harvesting in a metabeam with periodically attached electromagnetic resonators	10.1088/1361-6463/ae4241

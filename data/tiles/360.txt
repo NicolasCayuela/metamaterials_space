@@ -1,0 +1,766 @@
+141	Thermal conductivity of carbon nanotubes and their polymer nanocomposites: A review	10.1016/j.progpolymsci.2010.11.004
+336	A General-Purpose Machine Learning Framework for Predicting Properties of Inorganic Materials	10.1038/npjcompumats.2016.28
+1348	Negative poisson’s ratio in single-layer black phosphorus	10.1038/ncomms5727
+1499	Flexible Thermoelectric Materials and Generators: Challenges and Innovations	10.1002/adma.201807916
+1694	Universal fragment descriptors for predicting properties of inorganic crystals	10.1038/ncomms15679
+2105	Thermal conductivity of 2D nano-structured boron nitride (BN) and its composites with polymers	10.1016/j.pmatsci.2018.10.002
+2490	Quantum acoustics with superconducting qubits	10.1126/science.aao1511
+3103	Lattice dynamics and vibrational spectra of the orthorhombic, tetragonal, and cubic phases of methylammonium lead iodide	10.1103/physrevb.92.144308
+3366	Thermal Conductivity of Graphene-Polymer Composites: Mechanisms, Properties, and Applications	10.3390/polym9090437
+4113	Boron nitride nanoresonators for phonon-enhanced molecular vibrational spectroscopy at the strong coupling limit	10.1038/lsa.2017.172
+5005	Multi-fidelity machine learning models for accurate bandgap predictions of solids	10.1016/j.commatsci.2016.12.004
+5314	Nano-acoustic resonator with ultralong phonon lifetime	10.1126/science.abc7312
+6631	Topologically Guided, Automated Construction of Metal-Organic Frameworks and Their Evaluation for Energy-Related Applica	10.1021/acs.cgd.7b00848
+7017	Molecular streaming and its voltage control in ångström-scale channels	10.1038/s41586-019-0961-5
+7442	Single-Layer Ag2S: A Two-Dimensional Bidirectional Auxetic Semiconductor	10.1021/acs.nanolett.8b04761
+7704	Auxetic Black Phosphorus: A 2D Material with Negative Poisson's Ratio.	10.1021/acs.nanolett.6b03607
+8049	Novel Two-Dimensional Silicon Dioxide with in-Plane Negative Poisson's Ratio.	10.1021/acs.nanolett.6b03921
+8661	Role of Pore Chemistry and Topology in the CO2 Capture Capabilities of MOFs: From Molecular Simulation to Machine Learni	10.1021/acs.chemmater.8b02257
+9299	Exploring phononic properties of two-dimensional materials using machine learning interatomic potentials	10.1016/j.apmt.2020.100685
+10937	Continuous mode cooling and phonon routers for phononic quantum networks	10.1088/1367-2630/14/11/115004
+10938	Nonreciprocal control and cooling of phonon modes in an optomechanical system	10.1038/s41586-019-1061-2
+11655	Multifidelity deep neural operators for efficient learning of partial differential equations with application to fast in	10.48550/arxiv.2204.06684
+11757	High-throughput predictions of metal-organic framework electronic properties: theoretical challenges, graph neural netwo	10.1038/s41524-022-00796-6
+12912	Negative Poisson's ratio in 1T-type crystalline two-dimensional transition metal dichalcogenides	10.1038/ncomms15224
+16985	Accurate Force Field for Molybdenum by Machine Learning Large Materials Data	10.1103/physrevmaterials.1.043603
+17210	Active tuning of surface phonon polariton resonances via carrier photoinjection	10.1038/s41566-017-0069-0
+18199	Intrinsic Negative Poisson's Ratio for Single-Layer Graphene.	10.1021/acs.nanolett.6b02538
+18339	Stochastic growth of quantum fluctuations during slow-roll inflation	10.1103/physrevd.82.064020
+18910	Auxetic B4N Monolayer: A Promising 2D Material with in-Plane Negative Poisson’s Ratio and Large Anisotropic Mechanics	10.1021/acsami.9b10472
+19549	The adsorption of bromomethane onto the exterior surface of aluminum nitride, boron nitride, carbon, and silicon carbide	10.1016/j.comptc.2018.10.001
+23740	Highly Efficient Cool-White Photoluminescence of (Gua)3Cu2I5 Single Crystals: Formation and Optical Properties.	10.1021/acsami.1c02503
+24649	Designing heat transfer pathways for advanced thermoregulatory textiles	10.1016/j.mtphys.2021.100342
+24724	BP5 monolayer with multiferroicity and negative Poisson’s ratio: a prediction by global optimization method	10.1088/2053-1583/aa8abd
+24919	BP_5 Monolayer with Multiferroicity and Negative Poisson's Ratio: A Prediction by Global Optimization Method	10.1088/2053-1583/aa8abd
+24965	Outstanding Performance of Transition-Metal-Decorated Single-Layer Graphene-like BC6N Nanosheets for Disease Biomarker D	10.1021/acsomega.0c05495
+26051	Splitting phonons: Building a platform for linear mechanical quantum computing	10.1126/science.adg8715
+26231	The mechanical, electronic and optical properties of two-dimensional transition metal chalcogenides MX2 and M2X3 (M = Ni	10.1039/c9tc04933a
+26408	Machine learning for predicting thermal transport properties of solids	10.1016/j.mser.2021.100642
+26858	Decoherence spectroscopy with individual two-level tunneling defects	10.1038/srep23786
+27751	δ-Phosphorene: a two dimensional material with a highly negative Poisson's ratio.	10.1039/c6nr08550d
+27752	Two-Dimensional Carbon-Based Auxetic Materials for Broad-Spectrum Metal-Ion Battery Anodes.	10.1021/acs.jpclett.9b00905
+27976	{\delta}-phosphorene: a two dimensional material with high negative Poisson's ratio	10.1039/c6nr08550d
+27987	Twisted-layer boron nitride ceramic with high deformability and strength	10.1038/s41586-024-07036-5
+28072	Direct Prediction of Phonon Density of States With Euclidean Neural Networks	10.1002/advs.202004214
+28308	Predicting Novel 2D MB2 (M = Ti, Hf, V, Nb, Ta) Monolayers with Ultrafast Dirac Transport Channel and Electron-Orbital C	10.1021/acs.jpclett.9b00762
+28715	Negative Poisson's ratio in puckered two-dimensional materials	10.1103/physrevmaterials.3.054002
+28899	Electronic and mechanical properties of few-layer borophene	10.1103/physrevb.98.054104
+29743	Data-driven discovery of high performance layered van der Waals piezoelectric NbOI2	10.1038/s41467-022-29495-y
+30381	Coupling a Superconducting Quantum Circuit to a Phononic Crystal Defect Cavity	10.1103/physrevx.8.031007
+30499	Thermal conductivity of graphene kirigami: ultralow and strain robustness	10.1016/j.carbon.2016.03.043
+30869	Hot carrier solar cell absorber prerequisites and candidate material systems	10.1016/j.solmat.2014.11.015
+31252	A Stillinger-Weber potential for single-layered black phosphorus, and the importance of cross-pucker interactions for a 	10.1039/c4nr07341j
+31816	Feasibility of pristine, Al-doped and Ga-doped Boron Nitride nanotubes for detecting SF4 gas: A DFT, NBO and QTAIM inves	10.1016/j.apsusc.2020.145490
+32343	Machine learning of phase transitions in the percolation and XY models.	10.1103/physreve.99.032142
+32819	Influence of the Surface of a Nanocrystal on its Electronic and Phononic Properties	10.1021/acs.nanolett.7b04729
+34054	Parametric amplification of optical phonons	10.1073/pnas.1809725115
+35299	Superconducting circuit quantum computing with nanomechanical resonators as storage	10.1088/2058-9565/aadc6c
+35894	Topological phonon transport in an optomechanical system	10.1038/s41467-022-30941-0
+36189	Anisotropic mechanical and optical response and negative Poisson’s ratio in Mo2C nanomembranes revealed by first-princip	10.1088/1361-6528/aa5c29
+36401	Negative Poisson’s ratios in few-layer orthorhombic arsenic: First-principles calculations	10.7567/apex.8.041801
+36473	Stable single-layer honeycomblike structure of silica.	10.1103/physrevlett.112.246803
+37014	Symmetric Teleparallel Gravity: Some exact solutions and spinor couplings	10.1142/s0217751x13501674
+37781	Transfer learning for materials informatics using crystal graph convolutional neural network	10.1016/j.commatsci.2021.110314
+37863	Nonlinear multi-frequency phonon lasers with active levitated optomechanics	10.1038/s41567-022-01857-9
+38543	Reconfigurable long-range phonon dynamics in optomechanical arrays.	10.1103/physrevlett.112.133604
+38697	Negative Poisson’s ratio in two-dimensional honeycomb structures	10.1038/s41524-020-0313-x
+38851	Theoretical discovery of novel two-dimensional VA-N binary compounds with auxiticity	10.1039/c8cp04158j
+39604	Resonant Enhancement of Second-Harmonic Generation in the Mid-Infrared Using Localized Surface Phonon Polaritons in Subd	10.1021/acs.nanolett.6b03014
+40636	On locality, holography and unfolding	10.1007/jhep11(2015)044
+40697	An invertible, invariant crystal representation for inverse design of solid-state materials using generative deep learni	10.1038/s41467-023-42870-7
+41567	Thermal management and non-reciprocal control of phonon flow via optomechanics	10.1038/s41467-018-03624-y
+42057	The signature of fibre-bundles	10.1515/9781400871230-004
+43063	Two-dimensional metal carbide comrade for tracing CO and CO2	10.1016/j.apsusc.2019.143685
+43065	Hybrid neural network potential for multilayer graphene	10.1103/physrevb.100.195419
+43292	Stretchable Thermoelectric Generators for Self-Powered Wearable Health Monitoring	10.1002/adfm.202404861
+43377	Planar Hypercoordinate Motifs in Two-Dimensional Materials.	10.1021/acs.accounts.0c00025
+44210	δ-CS: A Direct-Band-Gap Semiconductor Combining Auxeticity, Ferroelasticity, and Potential for High-Efficiency Solar Cel	10.1103/physrevapplied.14.044015
+44678	Resonant enhancement of second harmonic generation in the mid-infrared using localized surface phonon polaritons in sub-	10.1021/acs.nanolett.6b03014
+45976	Rigorous coherent-structure theory for falling liquid films: Viscous dispersion effects on bound-state formation and sel	10.1063/1.3572061
+46883	Stone-Wales defects preserve hyperuniformity in amorphous two-dimensional networks	10.1073/pnas.2016862118
+47118	Gallium Thiophosphate: An Emerging Bidirectional Auxetic Two-Dimensional Crystal with Wide Direct Band Gap	10.1021/acs.jpclett.9b01611
+48496	Electromagnetic Flow of SWCNT/MWCNT Suspensions in Two Immiscible Water- and Engine-Oil-Based Newtonian Fluids through P	10.3390/sym14020406
+50736	A first principle investigation of the non-synthesized cubic perovskite LiGeX3 (X=I, Br, and Cl)	10.1016/j.mssp.2021.105858
+51673	The adsorption of chlorofluoromethane on pristine and Ge-doped silicon carbide nanotube: a PBC-DFT, NBO, and QTAIM study	10.1080/08927022.2020.1834103
+54177	A phononic interface between a superconducting quantum processor and quantum networked spin memories	10.1038/s41534-021-00457-4
+54181	Remote near-field spectroscopy of vibrational strong coupling between organic molecules and phononic nanoresonators	10.1038/s41467-022-34393-4
+55420	Strong coupling of single emitters interacting with phononic infrared antennae	10.1088/1367-2630/16/1/013052
+55701	The normal-auxeticity mechanical phase transition in graphene	10.1088/2053-1583/aa61e5
+58041	Mixed phononic and non-phononic transport in hybrid lead halide perovskites: glass-crystal duality, dynamical disorder, 	10.1039/c8ee02820f
+58674	Mechanical properties of non-reconstructed defective single-wall carbon nanotubes	10.1088/0022-3727/42/14/142002
+60076	Intermolecular interactions in solid benzene	10.1063/1.2145926
+60656	New insights into interface interactions of CNT-reinforced epoxy nanocomposites	10.1016/j.compscitech.2020.108638
+61521	Auxetic, flexible, and strain-tunable two-dimensional th-AlN for photocatalytic visible light water splitting with aniso	10.1039/d1tc00467k
+62740	Magic auxeticity angle of graphene	10.1016/j.carbon.2019.04.057
+62784	Cavity piezomechanical strong coupling and frequency conversion on an aluminum nitride chip	10.1103/physreva.94.013812
+63866	Quantum electromechanics of a hypersonic crystal	10.1038/s41565-019-0377-2
+63875	A review on thermalization mechanisms and prospect absorber materials for the hot carrier solar cells	10.1016/j.solmat.2021.111073
+63876	Hot-carrier optoelectronic devices based on semiconductor nanowires	10.1063/5.0038263
+66882	Negative Poisson's ratio and high-mobility transport anisotropy in SiC6 siligraphene.	10.1039/c7nr06932d
+66989	Deep learning tight-binding approach for large-scale electronic simulations at finite temperatures with ab initio accura	10.1038/s41467-024-51006-4
+67205	Engineering multimode interactions in circuit quantum acoustodynamics	10.1038/s41567-023-02377-w
+68534	Probing electron beam induced transformations on a single defect level via automated scanning transmission electron micr	10.1021/acsnano.2c07451
+68677	Mechanically robust, self-healing graphene like defective SiC: A prospective anode of Li-ion batteries	10.1016/j.apsusc.2020.148417
+70399	Highly negative Poisson's ratio in a flexible two-dimensional tungsten carbide monolayer.	10.1039/c8cp01353e
+70481	Dynamic construction of refractive index-dependent vibrations using surface plasmon-phonon polaritons	10.1038/s41467-023-43127-z
+70691	Dynamically induced robust phonon transport and chiral cooling in an optomechanical system	10.1038/s41467-017-00247-7
+71104	First-principles screening of novel ferroelectric MXene phases with a large piezoelectric response and unusual auxeticit	10.1039/d0nr06609e
+71584	Transferability of neural network potentials for varying stoichiometry: Phonons and thermal conductivity of MnxGey compo	10.1063/5.0009550
+73036	Two-dimensional materials with intrinsic auxeticity: progress and perspectives.	10.1039/c9nr03546j
+74277	Interfacial thermal transport properties of polyurethane/carbon nanotube hybrid composites	10.1016/j.ijheatmasstransfer.2020.119565
+76246	Origin of anisotropic negative Poisson's ratio in graphene.	10.1039/c8nr00696b
+76334	Accurate Bandgap Predictions of Solids Assisted by Machine Learning	10.1016/j.mtcomm.2021.102932
+76350	High-performance piezoresistive sensors based on transfer-free large-area PdSe2 films for human motion and health care m	10.1002/inf2.12484
+76356	Enhancing Structure-Property Relationships in Porous Materials through Transfer Learning and Cross-Material Few-Shot Lea	10.1021/acsami.3c10323
+78301	Negative Poisson's ratio in monolayer PdSe2	10.1016/j.commatsci.2019.01.024
+79331	First-Principles Investigation of the Adsorption Behaviors of CH2O on BN, AlN, GaN, InN, BP, and P Monolayers	10.3390/ma12040676
+80547	Negative Poisson Ratio in Two-Dimensional Tungsten Nitride: Synergistic Effect from Electronic and Structural Properties	10.1021/acs.jpclett.0c02703
+81460	A novel two-dimensional C36 fullerene network; An isotropic, auxetic semiconductor with low thermal conductivity and rem	10.1016/j.mtnano.2022.100280
+81468	Half-Auxeticity and Anisotropic Transport in Pd Decorated Two-Dimensional Boron Sheets.	10.26434/chemrxiv.13116866.v1
+82041	Half-negative Poisson’s ratio in graphene+ with intrinsic Dirac nodal loop	10.1016/j.xcrp.2022.100790
+83843	Tunable auxetic properties in group-IV monochalcogenide monolayers	10.1103/physrevb.98.184104
+83961	Conversion of pyrolytic non-condensable gases from polypropylene co-polymer into bamboo-type carbon nanotubes and high-q	10.1016/j.jenvman.2021.113791
+84393	Engineering interactions between superconducting qubits and phononic nanostructures	10.1103/physreva.94.063864
+84490	Theoretical Screening of Metal Borocarbide Sheets for High-Capacity and High-Rate Li- and Na-Ion Batteries	10.1103/physrevapplied.16.024031
+85502	Recent Developments in Carbon Nanotubes-Reinforced Ceramic Matrix Composites: A Review on Dispersion and Densification T	10.3390/cryst11050457
+85810	Cavity control of nonlinear phononics	10.1103/physrevresearch.3.l032046
+86869	Design and fabrication of a tunable infrared metamaterial absorber based on VO2films	10.1088/1361-6463/aa8338
+87974	Synergistic Behavior of Tubes, Junctions, and Sheets Imparts Mechano-Mutable Functionality in 3D Porous Boron Nitride Na	10.1021/jp5044706
+88073	Spin-dependent graph neural network potential for magnetic materials	10.1103/physrevb.109.144426
+88101	A rule-free workflow for the automated generation of databases from scientific literature	10.1038/s41524-023-01171-9
+89047	Auxetic two-dimensional transition metal selenides and halides	10.1038/s41524-020-00424-1
+89057	A novel two-dimensional sp-sp2-sp3 hybridized carbon nanostructure with a negative in-plane Poisson ratio and high elect	10.1016/j.commatsci.2020.109904
+90440	Phase-Controlled Phonon Laser	10.1088/1367-2630/aadc9f
+90465	Atomic mechanisms for the Si atom dynamics in graphene: chemical transformations at the edge and in the bulk	10.1002/adfm.201904480
+90466	Density dependence of the nuclear energy-density functional	10.1103/physrevc.97.014312
+90780	Multihyperuniform long-range order in medium-entropy alloys	10.1016/j.actamat.2023.118678
+91158	Quantum squeezing induced nonreciprocal phonon laser	10.1007/s11433-023-2340-7
+91178	A quantum electromechanical interface for long-lived phonons	10.1038/s41567-023-02080-w
+91203	Structural, electronic, magnetic and mechanical properties of three LaMnO3 phases: Theoretical investigations	10.1016/j.cocom.2021.e00592
+93521	Tuning the effective coupling of an AFM lever to a thermal bath	10.1088/0957-4484/18/47/475502
+93599	Anisotropic mechanical strength, negative Poisson's ratio and fracture mechanism of borophene with defects	10.1016/j.tsf.2020.138197
+93728	Interpretable discovery of semiconductors with machine learning	10.1038/s41524-023-01066-9
+93756	Automatic Prediction of Band Gaps of Inorganic Materials Using a Gradient Boosted and Statistical Feature Selection Work	10.1021/acs.jcim.3c01897
+94076	Reconfigurable quantum phononic circuits via piezo-acoustomechanical interactions	10.1038/s41534-022-00526-2
+94097	Non-equilibrium dynamics, materials and structures for hot carrier solar cells: a detailed review	10.1088/1361-6641/ab8171
+94126	Insight into the structural, elastic and electronic properties of tetragonal inter-alkali metal chalcogenides CsNaX (X=S	10.1016/j.matchemphys.2018.09.024
+94892	Gold-gold bonding: the key to stabilizing the 19-electron ternary phases LnAuSb (Ln = La-Nd and Sm).	10.1021/ja511394q
+96581	Two-Dimensional Be2C with Octacoordinate Carbons and Negative Poisson’s Ratio	10.1021/acs.jpcc.7b12758
+96733	Bridging the Thermal Divide: Nano-Architectonics and Interface Engineering Strategies for High-Performance 2D Material-B	10.1021/acsnano.5c02539
+96742	Agents for sequential learning using multiple-fidelity data	10.1038/s41598-022-08413-8
+97952	Fast Screening Suitable Doping Transition Metals to Na3V2(PO4)2F3 for Sodium-Ion Batteries with High Energy Density in W	10.1002/adma.202505093
+98017	A Two-Dimensional Hybrid Perovskite With Heat Switching Birefringence.	10.1002/anie.202311086
+99640	Highly Negative Poisson's Ratio in Thermally Conductive Covalent Organic Frameworks.	10.1021/acsnano.1c09833
+99806	Piezoelectric modulus prediction using machine learning and graph neural networks	10.1016/j.cplett.2022.139359
+100163	Studying phonon coherence with a quantum sensor	10.1038/s41467-024-48306-0
+100188	Nonreciprocal Frequency Conversion and Mode Routing in a Microresonator.	10.1103/physrevlett.130.013601
+100201	A first principle study of the perovskite lanthanum aluminate	10.1088/2053-1591/aad15f
+100938	Four-penta-graphenes: Novel two-dimensional fenestrane-based auxetic nanocarbon allotropes for nanoelectronics and optoe	10.1016/j.carbon.2022.04.018
+101061	Pentadiamond: A Hard Carbon Allotrope of a Pentagonal Network of sp^{2} and sp^{3} C Atoms.	10.1103/physrevlett.125.016001
+101734	Electronic and phononic properties of cinnabar:Ab initiocalculations and some experimental results	10.1103/physrevb.82.085210
+103544	Multi-objective parametrization of interatomic potentials for large deformation pathways and fracture of two-dimensional	10.1038/s41524-021-00573-x
+103563	On-chip phonon-enhanced IR near-field detection of molecular vibrations	10.1038/s41467-024-53182-9
+103581	A strongly coupled Λ-type micromechanical system	10.1063/1.4945741
+104414	van der Waals Graphene Kirigami Heterostructure for Strain-Controlled Thermal Transparency.	10.1021/acsnano.8b05868
+105229	Single-Layer PtI2: A Multifunctional Material with Promising Photocatalysis toward the Oxygen Evolution Reaction and Neg	10.1021/acsami.9b07300
+106589	Computational study of elastic, structural stability and dynamics properties of penta-graphene membrane	10.1016/j.chemphys.2020.111052
+106856	Design and fabrication of a tunable infrared metamaterial absorber based on VO2 films	10.1088/1361-6463/aa8338
+106973	Nonreciprocal topological phononics in optomechanical arrays	10.1103/physrevb.101.085108
+106995	Hot carrier relaxation and inhibited thermalization in superlattice heterostructures: The potential for phonon managemen	10.1063/5.0052600
+110778	A Quantum-Chemical Bonding Database for Solid-State Materials	10.1038/s41597-023-02477-5
+111758	Single-Layer PtI2: A Multifunctional Material with Promising Photocatalysis toward Oxygen Evolution Reaction and Negativ	10.1021/acsami.9b07300
+114068	Global minimum of two-dimensional FeB6 and an oxidization induced negative Poisson's ratio: a new stable allotrope	10.1039/c6tc03710k
+114088	Effect of Angle, Temperature and Vacancy Defects on Mechanical Properties of PSI-Graphene	10.3390/cryst9050238
+114193	Boron and Nitrogen Co-Doped Porous Graphene Nanostructures for the Electrochemical Detection of Poisonous Heavy Metal Io	10.3390/nano14090806
+114261	Machine Learning Accelerated Discovery of Promising Thermal Energy Storage Materials with High Heat Capacity.	10.1021/acsami.2c11350
+115755	Prediction of 2D IV-VI semiconductors: auxetic materials with direct bandgap and strong optical absorption.	10.1039/d2nr00818a
+118179	The electronic, mechanical properties and in-plane negative Poisson’s ratio in novel pentagonal NiX2 (X = S, Se, Te) mon	10.1016/j.commatsci.2022.111873
+118378	Rapid prediction of phonon structure and properties using the atomistic line graph neural network (ALIGNN)	10.1103/physrevmaterials.7.023803
+118385	Multi-task graph neural networks for simultaneous prediction of global and atomic properties in ferromagnetic systems	10.1088/2632-2153/ac6a51
+118465	Machine Learning Accelerated Discovery of Functional MXenes with Giant Piezoelectric Coefficients.	10.1021/acsami.3c14610
+118620	Broadband thin-film and metamaterial absorbers using refractory vanadium nitride and their thermal stability.	10.1364/oe.439546
+118746	Negative and near-zero Poisson's ratios in 2D graphene/MoS2 and graphene/h-BN heterostructures	10.1039/c9tc06424a
+122924	Adsorption properties of dopamine derivatives using carbon nanotubes: A first-principles study	10.1016/j.apsusc.2019.144249
+122941	Adsorption behaviour of sulfisoxazole molecules on tricycle arsenene nanoribbon - a first-principles study	10.1016/j.molliq.2021.117635
+122963	MOFGPT: Generative Design of Metal-Organic Frameworks using Language Models	10.1021/acs.jcim.5c01625
+123554	Electronic and phononic properties of cinnabar: Ab initio calculations and some experimental results	10.1103/physrevb.82.085210
+125399	First-principles study of the structural, electronic and thermal properties of CaLiF3	10.1088/0031-8949/88/03/035702
+125542	Comparison of alpha and beta tin for lithium, sodium, and magnesium storage: Anab initiostudy including phonon contribut	10.1063/1.4936284
+127180	Formula graph self-attention network for representation-domain independent materials discovery	10.1002/advs.202200164
+127456	Uniaxial Negative Thermal Expansion, Negative Linear Compressibility, and Negative Poisson's Ratio Induced by Specific T	10.1021/acs.inorgchem.7b02416
+127671	Charting the low-loss region in electron energy loss spectroscopy with machine learning.	10.1016/j.ultramic.2021.113202
+127676	Molecular adsorption studies of diethyl sulfide and ethyl methyl sulfide vapors on ζ-phosphorene nanoribbon - A first-pr	10.1016/j.apsusc.2020.147597
+128294	Comparison of alpha and beta tin for lithium, sodium, and magnesium storage: An ab initio study including phonon contrib	10.1063/1.4936284
+129466	Anisotropic mechanical behavior and auxeticity of penta-graphene: Molecular statics/molecular dynamics studies	10.1016/j.carbon.2019.02.042
+130587	A case study on entropy generation in MHD nanofluid flow in L- shaped triangular corrugated permeable enclosure	10.1016/j.csite.2024.104487
+130598	Electronic structure, optical and thermodynamic properties of ternary hydrides MBeH3 (M = Li, Na, and K)	10.1139/cjp-2016-0299
+131755	Measurement of coupled cavities' optomechanical coupling coefficient using a nanoelectromechanical actuator	10.1063/1.4793580
+132402	High-Contrast Thermochromism in Room-Temperature Transparent Layered Perovskite PEA2PbBr4 with a High Temperature-Induce	10.1021/jacs.4c09090
+132535	Complex Three-Dimensional Microscale Structures for Quantum Sensing Applications	10.1021/acs.nanolett.3c02251
+132617	Phase Diagrams of Alloys and Their Hydrides via On-Lattice Graph Neural Networks and Limited Training Data.	10.1021/acs.jpclett.3c03369
+132621	Chemical-motif characterization of short-range order with E(3)-equivariant graph neural networks	10.1038/s41524-024-01393-5
+132670	Multi-reward Reinforcement Learning Based Bond-Order Potential to Study Strain-Assisted Phase Transitions in Phosphorene	10.1021/acs.jpclett.1c03551
+133293	Protecting superconducting qubits from phonon mediated decay	10.1063/1.5096182
+137965	Bidirectional Modulation of Contact Thermal Resistance between Boron Nitride Nanotubes from a Polymer Interlayer.	10.1021/acs.nanolett.1c02504
+137983	First-principles study of sensing SO2 adsorption on III-V nitride nanoribbons	10.1016/j.matchemphys.2019.122437
+138677	Fano interference for tailoring near-field radiative heat transfer	10.1103/physrevmaterials.1.062201
+139179	Triple Solutions of Carreau Thin Film Flow with Thermocapillarity and Injection on an Unsteady Stretching Sheet	10.3390/en13123177
+139966	Two-dimensional V-shaped PdI2: Auxetic Semiconductor with Ultralow Lattice Thermal Conductivity and Ultrafast Alkali ion	10.1016/j.apsusc.2022.154176
+141202	Theoretical Prediction of Janus TQ-Graphene as a Metallic Two-Dimensional Carbon Allotrope with Negative Poisson’s Ratio	10.1021/acsanm.3c01925
+142221	Correlation properties, critical parameters and critical light scattering in finite-size systems	10.1016/s0167-7322(99)00187-7
+142248	A penta-BCP sheet with strong piezoelectricity and a record high positive Poisson's ratio	10.1039/d2tc02053j
+143739	Screening outstanding mechanical properties and low lattice thermal conductivity using global attention graph neural net	10.1016/j.egyai.2023.100286
+144521	Experimental Realization of Nonreciprocal Adiabatic Transfer of Phonons in a Dynamically Modulated Nanomechanical Topolo	10.1103/physrevlett.129.215901
+144535	Giant enhancement of nonlinear harmonics of an optical-tweezer phonon laser	10.1186/s43593-024-00064-8
+145357	Emerging advances in thermal conductivity of polymeric nanoarchitectures	10.1080/25740881.2023.2240404
+146152	Mechanical properties of single-walled penta-graphene-based nanotubes: A DFT and Classical molecular dynamics study	10.1016/j.chemphys.2021.111187
+147281	Single-Layer MX2 (M = Zn, Cd and X = Cl, I): Auxetic Semiconductors with Strain-Tunable Optoelectronic Properties	10.1021/acs.jpcc.1c02736
+147648	Structural, electronic, optical, mechanical, and phononic bulk properties of tetragonal trirutile antimonate MSb2O6 (M =	10.1088/1402-4896/ad897c
+149655	Spin-controlled nanoelectromechanics in magnetic NEM-SET systems	10.1088/1367-2630/7/1/242
+150142	In silico investigation on sensing of tyramine by boron and silicon doped C60 fullerenes	10.1038/s41598-023-49414-5
+150159	State-of-the-Art Carbon-Nanotubes-Reinforced Copper-Based Composites: The Interface Design of CNTs and Cu Matrix	10.3390/ijms252312957
+150718	Nanolayered CoCrFeNi/Graphene Composites with High Strength and Crack Resistance	10.3390/nano12122113
+150927	Degeneracy-breaking and long-lived multimode microwave electromechanical systems enabled by cubic silicon-carbide membra	10.1038/s41467-025-56497-3
+150935	Electro-optic transduction in silicon via GHz-frequency nanomechanics	10.1364/optica.479162
+152175	Simultaneous Brillouin and piezoelectric coupling to high-frequency bulk acoustic resonator	10.1364/optica.474022
+156350	Stress-sign-tunable Poisson’s ratio in monolayer blue phosphorus oxide	10.1088/1361-648x/ab16fc
+156668	Density functional study of glycine adsorption on single-walled BN nanotubes	10.1016/j.apsusc.2020.147686
+156736	Accelerating Quantum Materials Development with Advances in Transmission Electron Microscopy.	10.1021/acs.chemrev.2c00917
+157389	Tutorial: AI-assisted exploration and active design of polymers with high intrinsic thermal conductivity	10.1063/5.0201522
+157428	Multifaceted exploration of structural, optoelectronic, mechanical, bader charge, phononic, and hydrogen storage propert	10.1016/j.ijhydene.2025.03.137
+157504	Manipulation of planar oxygen defect arrangements in multifunctional magnèli titanium oxide hybrid systems: from energy 	10.1039/d0ee02550j
+157558	Optomechanical control of long-lived bulk acoustic phonons in the quantum regime	10.1038/s41567-025-02989-4
+159294	A Novel Hyperbolic Two-Dimensional Carbon Material with an In-Plane Negative Poisson’s Ratio Behavior and Low-Gap Semico	10.1021/acsomega.0c00182
+159305	Penta-SiCN: A Highly Auxetic Monolayer	10.1021/acsaelm.2c00265
+159338	Intrinsic Ultrahigh Negative Poisson's Ratio in Two-Dimensional Ferroelectric ABP2X6 Materials	10.3866/pku.whxb201812037
+159545	Three-dimensional porous borocarbonitride BC2N with negative Poisson's ratio	10.1039/d0tc03832f
+160554	Simultaneous Brillouin and piezoelectric coupling to a high-frequency bulk acoustic resonator	10.1364/optica.474022
+161062	Coexistence of Normal and Auxetic Behavior in a Thermally and Chemically Stable sp3 Nanothread: Poly[5]asterane	10.1002/chem.201702775
+163787	Lattice Convolutional Networks for Learning Ground States of Quantum Many-Body Systems	10.48550/arxiv.2206.07370
+163855	Graphamine: Amine-Functionalized Graphane for Intrinsic Anhydrous Proton Conduction	10.1021/acs.jpcc.8b09001
+163863	Irradiation-driven molecular dynamics: a review	10.1140/epjd/s10053-021-00223-3
+164699	Plasphonics: local hybridization of plasmons and phonons.	10.1364/oe.21.004551
+164707	A single-photon emitter coupled to a phononic-crystal resonator in the resolved-sideband regime	10.1038/s41467-024-53882-2
+164735	Quantum Capacitance Based Amplified Graphene Phononics for Studying Neurodegenerative Diseases.	10.1021/acsami.8b15893
+164839	Doping-driven electronic and lattice dynamics in the phase-change material vanadium dioxide	10.1103/physrevb.102.115148
+166588	An emerging bidirectional auxetic post-phosphorene ε-SnO monolayer: A promising Janus semiconductor with photocatalytic 	10.1016/j.ijhydene.2022.05.236
+166628	Emerging negative Poisson's ratio driven by strong intralayer interaction response in rectangular transition metal chalc	10.1016/j.apsusc.2022.155478
+167064	Two-dimensional pulse dynamics and the formation of bound states on electrified falling films	10.1017/jfm.2018.592
+171085	Strain-correlated Piezoelectricity in Quasi-two-dimensional Zinc-oxide Nanosheets	10.1021/acs.nanolett.3c01728
+171684	The performance of the single-walled carbon nanotube covalently modified with polyethylene glycol to delivery of Gemcita	10.1080/07391102.2020.1719204
+171706	Predicting lattice thermal conductivity of semiconductors from atomic-information-enhanced CGCNN combined with transfer 	10.1063/5.0142150
+172815	Piezo-optomechanical coupling of a 3D microwave resonator to a bulk acoustic wave crystalline resonator	10.1063/1.5127997
+174798	Prediction of nonlayered oxide monolayers as flexible high-κ dielectrics with negative Poisson’s ratios	10.1038/s41467-023-42312-4
+176832	Electro-optic transduction in silicon via gigahertz-frequency nanomechanics	10.1364/optica.479162
+179403	Measurements of a quantum bulk acoustic resonator using a superconducting qubit	10.1063/5.0023827
+179469	Tachyonic cosmology with cubic contractions of the Riemann tensor	10.1140/epjc/s10052-022-11023-3
+179960	Strain-induced effects in zigzag-edged blue phosphorene nanoribbons with edge sulfur passivation	10.1088/1361-648x/aadd3b
+180282	AtomVision: A Machine Vision Library for Atomistic Images	10.1021/acs.jcim.2c01533
+180610	Perfect coherent transfer in an on-chip reconfigurable nanoelectromechanical network	10.1103/physrevb.101.174303
+181524	Optical modulation of coherent phonon emission in optomechanical cavities	10.1063/1.5040061
+181543	Phonon-based scalable platform for chip-scale quantum computing	10.1063/1.4972568
+183811	Single-Layer MoS2: A Two-Dimensional Material with Negative Poisson’s Ratio	10.3390/coatings13020283
+183845	Large Negative Poisson’s Ratio and Anisotropic Mechanics in New Penta-PBN Monolayer	10.1021/acsomega.2c03567
+183873	Graphullerene: A Fully Atomistic Analysis of the Tensile Characteristics Under Temperature Variation	10.1002/adem.202301128
+183935	Giant negative Poisson's ratio in two-dimensional V-shaped materials	10.1039/d1na00212k
+183952	Structural, mechanical, electronic and optical properties of half-metallic XFeSi2O6 (X = Li, Na, K) clinopyroxenes: A fi	10.1016/j.mseb.2020.115026
+183976	Low-Temperature Centimeter-Scale Growth of Layered 2D SnS for Piezoelectric Kirigami Devices.	10.1021/acsnano.3c08826
+184224	Two-dimensional carbon dioxide with high stability, a negative Poisson's ratio and a huge band gap.	10.1039/c8cp02742k
+184349	Ground-state Pulsed Cavity Electro-optics for Microwave-to-optical Conversion	10.1103/physreva.103.053504
+185718	DFT study on thermo-elastic properties of Ru2FeZ (Z = Si, Ge, Sn) Heusler alloys	10.1142/s0217979218500455
+185898	Pentagonal CmXnY6-m-n (m = 2, 3; n = 1, 2; X, Y = B, N, Al, Si, P) Monolayers: Janus Ternaries Combine Omnidirectional N	10.1021/acs.jpclett.3c00058
+188264	Characterizing entanglement entropy produced by nonlinear scalar interactions during inflation	10.1103/physrevd.80.023523
+188803	PSALTer: Particle Spectrum for Any Tensor Lagrangian
+189222	Interacting Rényi Holographic Dark Energy in the Brans-Dicke Theory	10.1155/2021/6658862
+189282	Penta-CN2 revisited: Superior stability, synthesis condition exploration, negative Poisson’s ratio and quasi-flat bands	10.1016/j.apsusc.2022.152536
+189790	Two dimensional MnPSe3 layer stacking composites with superior storage performance for alkali metal-ion batteries.	10.1016/j.jcis.2022.12.082
+189840	Investigation of phonon transport and thermal boundary conductance at the interface of functionalized SWCNT and poly (et	10.1063/1.4961604
+190069	Tension-Induced Phase Transformation and Anomalous Poisson Effect in Violet Phosphorene	10.1016/j.mtphys.2022.100755
+190824	Honeycomblike Phononic Networks of Spins with Closed Mechanical Subsystems	10.1103/physrevapplied.11.064037
+191753	Significance of thermophoresis, thermal-diffusion and diffusion-thermo on the flow of Maxwell liquid film over a horizon	10.1088/1402-4896/ab120d
+195026	ELECTRONIC BAND STRUCTURE, OPTICAL, THERMAL AND BONDING PROPERTIES OF XMg2O4(X = Si, Ge) SPINEL COMPOUNDS	10.1142/s0217979213500823
+198270	Anderson Localization of Phonons in Thermally Superinsulating Graphene Aerogels with Metal-Like Electrical Conductivity	10.1002/smtd.202301536
+199446	Oxidation-induced negative Poisson’s ratio of phosphorene	10.1088/1361-648x/aacfd1
+199490	Experimental Observation of Highly Anisotropic Elastic Properties of Two-Dimensional Black Arsenic.	10.1021/acs.nanolett.3c02515
+199928	From cavity optomechanics to cavity-less exciton optomechanics: a review.	10.1039/d2nr03784j
+199992	The effect of temperature and topological defects on H2 adsorption on carbon nanotubes	10.1016/j.ijhydene.2010.08.086
+200058	Efficient thermal management of electronic devices by constructing interlayer phonon bridges	10.1038/s41467-025-65554-w
+200625	Discovery of highly anisotropic dielectric crystals with equivariant graph neural networks.	10.1039/d4fd00096j
+200660	Ductile (Ag,Cu)2(S,Se,Te)-based auxetic metamaterials for sustainable thermoelectric power generation	10.1016/j.nanoen.2024.110392
+201271	Active energy transport and the role of symmetry breaking in microscopic power grids	10.1103/physreva.100.012129
+201325	Controllable nonreciprocal phonon laser in a hybrid photonic molecule based on directional quantum squeezing.	10.1364/oe.512280
+201340	Evidence for a large phononic band gap leading to slow hot carrier thermalisation	10.1088/1757-899x/68/1/012002
+204062	Two-dimensional vanadium tetrafluoride with antiferromagnetic ferroelasticity and bidirectional negative Poisson's ratio	10.1039/d0tc04846a
+204107	Intralayer Negative Poisson's Ratio in 2D Black Arsenic by Strain Engineering	10.1002/sstr.202300178
+204118	THFS-carbon: a theoretical prediction of metallic carbon allotrope with half-auxeticity, planar tetracoordinate carbon, 	10.1039/d3cp01499a
+204565	Theoretical description of optical and x-ray absorption spectra of MgO including many-body effects	10.1103/physrevb.103.195128
+205870	Strain-dependent near-zero and negative Poisson ratios in a two-dimensional (CuI)P4Se4 monolayer	10.1103/physrevb.109.075402
+206267	A multifunctional Mg2Si monolayer with negative Poisson's ratio and ultrahigh thermoelectric performance at room tempera	10.1039/d3ta06260k
+206879	Three-dimensional auxetic properties in group V-VI binary monolayer crystals X3M2 (X = S, Se; M = N, P, As)	10.1039/c8cp05260c
+209461	High-Speed Quantum Transducer with a Single-Photon Emitter in a 2D Resonator	10.1002/andp.202000233
+210169	Heisenberg machines with programmable spin-circuits	10.1103/physrevapplied.22.014014
+210636	Unified treatment for photoluminescence and scattering of coupled metallic nanostructures: I. Two-body system	10.1088/1367-2630/ac57e9
+210969	Study on structural, mechanical, electronic, vibrational, optical and thermo-dynamical behaviour of ZB Structured BeZ (Z	10.30544/475
+211254	Multimodal learning of heat capacity based on transformers and crystallography pretraining	10.1063/5.0201755
+211382	Machine Learning-Based Predictions for Half-Heusler Phases	10.3390/inorganics12010005
+211455	Generative AI for discovering porous oxide materials for next-generation energy storage	10.1016/j.xcrp.2025.102665
+211465	In silico investigation of metalophthalocyanine substituted in carbon nanocones (TM-PhCCNC, TM= Sc2+, Cr2+, Fe2+and Zn2+	10.1016/j.molstruc.2023.135263
+211473	High-order nonlinear mechanical properties of g-SiC	10.1016/j.mechmat.2020.103473
+212669	Quantum model of gain in phonon-polariton lasers	10.1103/physrevb.97.075402
+212696	Phonon local non-equilibrium at Al/Si interface from machine learning molecular dynamics	10.1063/5.0243641
+212744	Artificial Intelligence-Assisted Workflow for Transmission Electron Microscopy: From Data Analysis Automation to Materia	10.1002/adma.202506785
+214750	Disordered hyperuniformity and thermal transport in monolayer amorphous carbon	10.1007/s11433-024-2523-4
+215966	High-Throughput Discovery and Investigation of Auxetic Two-Dimensional Crystals	10.1021/acs.chemmater.1c04229
+215981	Correction to Single-Layer Ag2S: A Two-Dimensional Bidirectional Auxetic Semiconductor.	10.1021/acs.nanolett.9b02792
+216001	Intrinsic auxeticity and negative piezoelectricity in two-dimensional group-IV dipnictide monolayers with in-plane aniso	10.1039/d1tc00966d
+216135	Promising Bialkali Bismuthides Cs(Na, K)2Bi for High-Performance Nanoscale Electromechanical Devices: Prediction of Mech	10.3390/nano11102739
+217490	Phononic engineering with nanostructures for hot carrier solar cells
+217895	The quest for a bidirectional auxetic, elastic, and enhanced fracture toughness material: Revisiting the mechanical prop	10.1002/jcc.26875
+222277	Cosmological solutions of time varying speed of light theories	10.1016/j.physletb.2009.01.042
+223093	A machine-learning framework for accelerating spin-lattice relaxation simulations	10.1038/s41524-025-01547-z
+223199	C3Al: A tunable bandgap semiconductor with high electron mobility and negative Poisson’s ratio	10.1016/j.physe.2021.115082
+223304	Doping at sp2-Site in Graphene+ Monolayers as High-Capacity Nodal-Line Semimetal Anodes for Na-Ion Batteries: A DFT Stud	10.1021/acsomega.4c09865
+223853	High-Temperature Ferroelasticity and Photoluminescence in a 2D Monolayer Perovskite Compound: (C5NH8Br)2PbBr4.	10.1021/acs.inorgchem.3c01552
+223910	Density of States Prediction of Crystalline Materials via Prompt-guided Multi-Modal Transformer	10.48550/arxiv.2311.12856
+223960	Controlled Growth of Graphene-Skinned Al2O3 Powders by Fluidized Bed-Chemical Vapor Deposition for Heat Dissipation	10.1002/advs.202503388
+223964	Lifetime-limited Gigahertz-frequency Mechanical Oscillators with Millisecond Coherence Times
+224755	Tunable Negative Poisson's Ratio in Van der Waals Superlattice	10.34133/2021/1904839
+225382	Electronic and phononic properties of V2AlC via first principles	10.1139/cjp-2012-0475
+225410	Nonadiabatic topological transfer in a nanomechanical phononic lattice	10.1103/physrevb.109.125123
+225606	Near-field nano-spectroscopy of strong mode coupling in phonon-polaritonic crystals	10.1063/5.0087489
+228935	Auxetic γ-SnO monolayer as a high-performance catalyst for light-driven water splitting and oxygen reduction: Unveiling 	10.1016/j.jpowsour.2025.236811
+228968	Negative Poisson's ratio in 2D life-boat structured crystals	10.1039/c8na00352a
+228972	Boron arsenate and its pressure-dependent auxetic properties	10.1063/5.0106074
+229038	Three-dimensional auxetic properties in group V-VI binary monolayer crystals X3M2 (X = S, Se; M = N, P, As).	10.1039/c8cp05260c
+229203	First-principles prediction of ferroelasticity tuned anisotropic auxeticity and carrier mobility in two-dimensional AgO	10.1039/d0tc06021f
+229634	Deep learning interatomic potential for thermal and defect behaviour of aluminum nitride with quantum accuracy	10.1016/j.commatsci.2023.112656
+231853	Investigation of thermal control in phase-changing ABO3 perovskites via first-principles predictions: general mechanism 	10.1039/d2cp05693c
+236291	Non-Gaussianity of a single scalar field in general covariant Ho\v{r}ava-Lifshitz gravity	10.1103/physrevd.86.103523
+237434	Factors affecting the negative Poisson's ratio of black phosphorus and black arsenic: electronic effects.	10.1039/d0cp05005a
+237468	A new Dirac nodal-ring semimetal made of 3D cross-linked graphene networks as lithium ion battery anode materials.	10.1039/d0nr01674h
+237973	Exploring Structure Diversity in Atomic Resolution Microscopy With Graph	10.1002/adma.202417478
+238029	Xtal2DoS: Attention-based Crystal to Sequence Learning for Density of States Prediction	10.48550/arxiv.2302.01486
+238059	CTGNN: Crystal Transformer Graph Neural Network for Crystal Material Property Prediction
+238082	Quantum-Mechanically Enhanced Water Flow in Subnanometer Carbon Nanotubes	10.1021/acs.jpcc.2c07170
+238359	Machine learning boosting the discovery of porous metamaterials with an abnormal thermal transport property	10.1063/5.0137665
+239737	High thermal properties of cubic MgO: DFT study of stability, electronic, phononic, and optical properties using hybrid 	10.1016/j.physleta.2025.130483
+239852	Multimode phonon-polaritons in lead-halide perovskites in the ultrastrong coupling regime	10.1038/s41467-025-63810-7
+243959	Janus graphene: A two-dimensional half-auxetic carbon allotrope with a nonchemical Janus configuration	10.1103/physrevb.109.l121402
+244181	Novel Braceletlike BiSbX3 (X = S, Se) Monolayers with an In-Plane Negative Poisson's Ratio and Anisotropic Photoelectric	10.1021/acs.jpclett.1c02995
+246877	Phononic engineering with nanostructures for hot carrier solar cells	10.48550/arxiv.cond-mat/0611045
+247239	Prediction of 2D group-11 chalcogenides: insights into novel auxetic M2X (M = Cu, Ag, Au; X = S, Se, Te) monolayers	10.1039/d3cp04397e
+247983	Explore the correlation between intervalley scattering and phonon bottleneck effect on the hot carrier relaxation in bul	10.1063/5.0065677
+252616	Janus-graphene: a two-dimensional half-auxetic carbon allotropes with non-chemical Janus configuration	10.1103/physrevb.109.l121402
+253449	Obtaining a scalar fifth force via a symmetry-breaking coupling between the scalar field and matter	10.1103/physrevd.101.044020
+253990	Miniaturized magnetic-field sensor based on nitrogen-vacancy centers	10.1103/lbqj-d5zv
+254295	Decoupled trends for electrical and thermal conductivity in phase-confined CNT co-continuous blends	10.1080/20550324.2018.1503782
+254399	Exploring the potential of boron-nitride nanobelts in environmental applications: Greenhouse gases capture	10.1016/j.surfin.2024.104874
+256254	Optomechanical Measurements of Ultra-Long-Lived Microwave Phonon Modes in a Phononic Bandgap Cavity
+256362	Investigating Electronic, Optical, and Phononic Properties of Bulk γ-M2ON2 and β-M7O8N4 (M = Hf and Zr) Insulators Using	10.1021/acsomega.1c05649
+256502	Effects of longitudinal optical phonon lifetimes on hot-carrier solar cells: a theoretical study	10.1088/2053-1591/aaddd2
+256541	Engineering phonon-phonon interactions in multimode circuit quantum acousto-dynamics
+256669	Comparative study of chemically deposited CdS thin films and of the non-synthesized CdSO4 under pressure and temperature	10.1016/j.mtcomm.2020.101518
+261231	On the Behavior of β-Cristobalite-like Boron Arsenate when Subjected to Uniaxial Loading in Its [001] Direction and the 	10.1002/pssb.202000326
+261256	Chirality-Dependent and Intrinsic Auxeticity for Single-Walled Carbon Nanotubes	10.3390/ma15248720
+261339	From empirical to machine learning potentials: Unraveling the physical properties of grapheneplus -A novel half-auxetic 	10.1016/j.commatsci.2025.113996
+261416	Shearing Deformations of β-Cristobalite-Like Boron Arsenate	10.3390/sym13060977
+261951	Extreme pressure conditions of bas based materials: Detailed study of structural changes, band gap engineering, elastic 	10.2298/pac1904401z
+262256	Oxygen-Doped 2D In2Se3 Nanosheets with Extended In-Plane Lattice Strain for Highly Efficient Piezoelectric Energy Harves	10.1002/advs.202410851
+264348	Exploring electronic, optical, and phononic properties of MgX (X = C, N, and O) monolayers using first principle calcula	10.1142/s1793604723510086
+264884	High out-of-plane negative Poisson's ratios and strong light harvesting in two-dimensional SiS2 and its derivatives	10.1039/d3nr04483a
+265205	Two-Dimensional Multiferroic δ-PbO Monolayer with a Large In-Plane Negative Poisson’s Ratio	10.1021/acsaelm.2c00087
+265966	Electronic and elastic correlations in AlB2-type two-dimensional hexagonal MBenes	10.1088/1361-648x/ad1291
+270361	CrystalGRW: Generative Modeling of Crystal Structures with Targeted Properties via Geodesic Random Walks	10.48550/arxiv.2501.08998
+270404	AI-driven Inverse Design System for Organic Molecules
+270968	Vibrating Superconducting Island in a Josephson Junction	10.1103/physrevlett.101.067202
+272132	Optimized interfacial thermal coupling between two nonlinear systems	10.1088/1361-648x/ab6e95
+272276	An Efficient Simulated Oscillator-Based Ising Machine on FPGAs	10.1109/nano61778.2024.10628658
+272383	Variation in the electronic, mechanical, and structural properties among the polymorphs of bismuth ferrite: a first-prin	10.1140/epjp/s13360-023-04102-1
+272423	Reversible and high-contrast thermal conductivity switching in a flexible covalent organic framework possessing negative	10.1039/d3mh01417g
+273027	Charting Lattice Thermal Conductivity of Inorganic Crystals
+273146	GNN-Assisted Phase Space Integration with Application to Atomistics	10.48550/arxiv.2303.16088
+273173	Enabling accurate modelling of materials for a solid electrolyte interphase in lithium-ion batteries using effective mac	10.1039/d5mh01343g
+273189	Enhancing Predictions of Experimental Band Gap Using Machine Learning and Knowledge Transfer	10.1016/j.mtcomm.2024.110717
+273196	Constructing a link between multivariate titanium-based semiconductor band gaps and chemical formulae based on machine l	10.1016/j.mtcomm.2023.106299
+273236	A Novel Two-Dimensional ZnSiP2 Monolayer as an Anode Material for K-Ion Batteries and NO2 Gas Sensing	10.3390/molecules27196726
+273389	Research Progress on the Preparation and Properties of Graphene-Copper Composites	10.3390/met15101117
+274241	Recent advances in molecular simulation	10.1080/08927022.2019.1643095
+275597	Advanced Light Trapping for Hot-Carrier Solar Cells	10.1109/pvsc.2018.8547374
+275806	Phononic Quantum Networks of Solid-State Spins with Alternating and Frequency-Selective Waveguides
+275820	Better qubits through phononic engineering	10.1038/s41567-024-02775-8
+275874	Quantum acoustic Fano interference of surface phonons	10.1103/physreva.108.l010601
+281517	Two-dimensional multifunctional metal-organic frameworks with large in-plane negative Poisson ratios and photocatalytic 	10.1039/d4mh01275e
+282273	The influence of cations and anions on some structural and electronic properties of single-walled zigzag boron nitride a	10.1007/s11224-015-0560-5
+286703	Intrinsic auxeticity and mechanical anisotropy of Si9C15 siligraphene	10.1039/d3nr00026e
+293603	Kinetic Inductive Electromechanical Transduction for Nanoscale Force Sensing	10.1103/physrevapplied.20.024022
+293627	Unified Treatment for Scattering, Absorption, and Photoluminescence of coupled Metallic Nanoparticles with Vertical Pola	10.1088/1367-2630/acc5a8
+294767	Tailoring Soft-Flexible Negative Poisson's Ratio Support to Boost Photocatalytic Efficiency: From Dissociation to Anchor	10.2139/ssrn.4041848
+294768	AlO2: A novel two-dimensional material with a high negative Poisson's ratio for the adsorption of volatile organic compo	10.1016/j.cclet.2024.109586
+294845	Design and Prediction of a Novel Two-Dimensional Carbon Nanostructure with In-Plane Negative Poisson’s Ratio	10.1155/2019/8618159
+295615	Wilson punctured network defects in 2D q-deformed Yang-Mills theory	10.1007/jhep12(2016)063
+295728	Predicting Lattice Vibrational Frequencies Using Deep Graph Neural Networks	10.1021/acsomega.2c02765
+295744	Learning the Electronic Hamiltonian of Large Atomic Structures
+295887	A multiporous carbon family with superior stability, tunable electronic structures and amazing hydrogen storage capabili	10.1039/d0cp00469c
+295902	Band-Gap Regression with Architecture-Optimized Message-Passing Neural Networks	10.1021/acs.chemmater.4c01988
+295952	Nonstationary thermophysical characterization of exfoliated graphite with carbon nanotubes composites	10.1063/10.0017817
+295983	Machine learning based prediction of specific heat capacity for half-Heusler compounds	10.1063/5.0239714
+296033	TopoMAS: Large Language Model Driven Topological Materials Multi-Agent System	10.1002/mgea.70045
+298798	Sub-wavelength field enhancement in the mid-IR: photonics versus plasmonics versus phononics.	10.1364/ol.43.004465
+298902	Intrinsic phononic dressed states in a nanomechanical system	10.1038/s41567-026-03225-3
+303931	Structural, electronic, and elastic properties of orthorhombic NaB3H8: A first-principles investigation	10.1016/j.ssc.2019.113653
+305842	Two-Dimensional Carbon Networks with a Negative Poisson’s Ratio	10.3390/cryst13030442
+305845	Electric field modulation in the auxetic effect of BP-analog monolayer As and Sb by first-principles calculations.	10.1039/c9cp06933j
+306132	Auxetic Carbon Honeycomb: Strain-Tunable Phase Transitions and Novel Negative Poisson’s Ratio	10.1021/acsomega.1c00718
+306253	High-throughput computational screening of auxetic two-dimensional metal dichalcogenides and dihalides.	10.1063/5.0245745
+306806	Novel carbon-rich B-C compounds in orthorhombic phase: First-principles calculations	10.1016/j.jssc.2021.122263
+306967	Multihyperuniformity in high-entropy MXenes	10.1063/5.0246719
+310005	Hot Carrier Solar Cell Absorbers	10.4229/24theupvsec2009-1bo.8.3
+311303	Machine Learning Speeds up Predicting the Mechanical Properties of SiC Nanophononic Heterostructures	10.1021/acs.jpcc.5c04526
+312304	Kohn-Sham DFT and ligand-field theory - Is there a synergy?	10.1139/v09-061
+316196	Superconducting Nanoelectromechanical Transducer Resilient to Magnetic Fields.	10.1021/acs.nanolett.0c04845
+316572	High-dielectric constant enhanced photon-exciton coupling in an evanescent vacuum	10.1364/josab.35.001475
+316767	Flexible transparent penta-CdO2 monolayer with negative Poisson's ratio and excellent solar light utilization for photoc	10.1016/j.ijhydene.2024.07.157
+317010	Predicting an ideal 2D carbon nanostructure with negative Poisson's ratio from first principles: implications for nanome	10.1007/s42823-021-00246-1
+317032	Thermal and mechanical properties and the structural phase transition under pressure in AIn2As2	10.1103/physrevb.108.094111
+317051	Strain-dependent near-zero and negative Poisson ratios in a two-dimensional (CuI)P4<	10.1103/physrevb.109.075402
+317230	Unusual anisotropic thermal expansion in multilayer SnSe leads to positive-to-negative crossover of Poisson's ratio	10.1063/1.5142639
+317927	Learning Ordering in Crystalline Materials with Symmetry-Aware Graph Neural Networks	10.48550/arxiv.2409.13851
+318000	Applicability of universal machine learning interatomic potentials to the simulation of steels	10.1088/1361-651x/adb483
+318293	Systematic Simulations of Structural Stability, Phonon Dispersions, and Thermal Expansion in Zinc-Blende ZnO	10.3390/nano15040308
+318300	Long-Range Hot-Carrier Transport in Topologically Connected HgTe Quantum Dots	10.1002/advs.202307396
+318391	Bond-Network Entropy Governs Heat Transport in Coordination-Disordered Solids	10.1103/w4p6-b9mp
+321846	Observation of interface piezoelectricity in superconducting devices on silicon	10.1038/s41467-025-67066-z
+321864	Cation Disorder-Driven d-Band Center Engineering and Dual-Mode Phonon Coupling Enable Ultrastable, High-Rate K+ Storage 	10.1002/adfm.202518968
+321997	Acoustical characteristics of single-walled noncarbon nanotubes: Longitudinal and torsional waves	10.1016/j.cocom.2018.e00350
+322023	Mechanical anisotropy and ideal strength of ThBC	10.1016/j.jpcs.2018.06.030
+322256	Hot carrier exploitation strategies and model for efficient solar cell applications	10.15251/cl.2021.1811.745
+326717	Mathematical analysis of magnetized Jeffery fluid through a nonlinear stretchable surface with mass analysis and chemica	10.1080/17455030.2022.2125599
+330572	Negative out-of-plane Poisson’s ratio of bilayer graphane	10.1088/1361-6528/ac5da0
+330624	Auxetic ographene: a new 2D Dirac nodal-ring semimetal carbon-based material with a high negative Poisson's ratio.	10.1039/d2cp01469f
+330679	Concurrence of auxetic effect and topological phase transition in a 2D phosphorous nitride	10.1063/5.0096247
+330967	Two-dimensional arsenene polymorph beyond the auxetic foam: high mechanical sensitivity and large, negative NPR.	10.1039/d0cp05604a
+331031	A promising auxetic material of CaAs3 monolayer with anisotropic electro-mechanical and optical properties	10.1063/5.0059811
+332049	Amorphous Kane-Mele model in disordered hyperuniform two-dimensional networks	10.1103/physrevb.106.195150
+332050	Hafnium and zirconium nitrides with rock-salt and Th3P4 structures: electronic and phonon band structure calculations to	10.1088/2516-1075/ab8d18
+332422	Multidomain simulations of aluminum nitride with machine-learned force fields	10.1103/physrevb.110.035204
+332476	A new high capacity cathode material for Li/Na-ion batteries: dihafnium sulfide (Hf2S).	10.1039/d2cp05041b
+336035	Ingénierie phononique pour les cellules solaires à porteurs chauds	10.70675/3284d776zd246z4287z94ecz0348c030ce92
+336646	Multiferroic ScLaX2 (X=P, As, and Sb) monolayers: Bidirectional negative Poisson's ratio effects and phase transformatio	10.1103/physrevmaterials.8.084407
+338317	Reduction of discontinuity for derivations on Fréchet algebras	10.1112/jlms/jdm018
+339106	Application of Halides Complexes of Ruthenium (II) in Metallopharmaceuticals and in Material Science: Part-I	10.33696/pharmacol.4.042
+340261	High-speed quantum transducer with a single-photon emitter in an atomically thin resonator
+342352	Coupling coefficient in three dimensional higher spin holography	10.1103/physrevd.99.046018
+342714	The particle spectra of parity-violating theories: A less radical approach and an upgrade of PSALTer
+343851	Covalent three-dimensional carbon nanotube and derived B-C-N polymorphs with superhardness and zero Poisson’s ratio	10.1016/j.isci.2022.105563
+344236	Enhancing coupling coefficient in a hybrid nanotoroid-nanowire system	10.3788/col201917.032702
+344535	Planck length in classical and quantum Hamiltonian formulations of general relativity	10.1140/epjc/s10052-023-11909-w
+344848	Penta-graphene and phagraphene: thermal expansion, linear compressibility, and Poisson’s ratio	10.1088/1361-648x/ac9c3e
+345102	Complex band structure in neutron-deficient 178 Hg	10.1103/physrevc.61.011303
+345181	Zero Poisson's ratio in single-layer arsenic.	10.1039/d1nr06292a
+345256	On the use of complex band structure to study valley photovoltaics: toward efficient hot carrier extraction	10.1117/1.jpe.15.012502
+346011	Graph Attention Neural Networks for Interpretable and Generalizable Prediction of Janus III-Vi Van Der Waals Heterostruc	10.1002/aidi.202500061
+346127	Improving photovoltaics by adding extra terminals to extract hot carriers
+346231	Spectral operator representations	10.1038/s41524-024-01446-9
+346294	Nanotube Derived Ordered Carbons Predicted by Neural Network Potential	10.1021/prechem.5c00020
+346470	First-principles studies of the SCl2 adsorption on the doped boron phosphide monolayer	10.1007/s00894-025-06333-8
+346485	Text to Band Gap: Pre-trained Language Models as Encoders for Semiconductor Band Gap Prediction	10.48550/arxiv.2501.03456
+346492	Optimal Design of Wearable Micro Thermoelectric Generator Working in a Height-Confined Space	10.3390/app13106156
+346529	Cu2Zn(Sn1-xSix)Se4: Structural Characterization, Vibrational and Physical Properties of CZTSe-Derivatives	10.3390/inorganics11010007
+346530	Building-Block Aware Generative Modeling for 3D Crystals of Metal Organic Frameworks	10.48550/arxiv.2505.08531
+350781	Strong coupling of a transmon qubit and a phononic crystal cavity array
+350791	A New Face of the Multiverse Hypothesis: Bosonic-phononic Inflaton Quantum Universes
+350865	Author Correction: A chip-integrated coherent photonic-phononic memory	10.1038/s41467-017-02506-z
+350941	Suppressing nonradiative transition of luminescent materials using phononic cavity	10.1088/2053-1591/3/5/055015
+350955	Geometric motion transfer between two indirectly coupled mechanical resonators	10.1063/5.0060300
+351068	Proposal of cavity quantum acoustodynamics platform based on lithium niobate-on-sapphire chip	10.1063/5.0307570
+351225	Coherent Transfer of Lattice Entropy via Extreme Nonlinear Phononics in Metal Halide Perovskites	10.1103/prxenergy.3.023009
+351265	Semianalytical Treatment of Collective Vibrational Strong Coupling in Infrared Phononic and Plasmonic Nanoantennas	10.1021/acs.jpcc.5c00458
+351505	Circuit Quantum Acoustodynamics in a Scalable Phononic Integrated Circuit Architecture
+351686	A quasi-mode theory of chiral phonons
+351736	Anisotropic Optical Response of Ti-Doped VO2 Single Crystals	10.3390/ma17133121
+351804	Vibrational properties of disordered stealthy hyperuniform 1D atomic chains	10.1088/1361-648x/ad3b5c
+355880	Multiscale Modeling on the Enhanced Heat Transfer Behavior of Thermal Interface Materials Based on Graphene	10.1109/ectc32696.2021.00341
+358512	Why Physics Still Matters: Improving Machine Learning Prediction of Material Properties with Phonon-Informed Datasets	10.48550/arxiv.2511.15222
+363353	Metal halide HgI2 monolayer with auxetic property and photocatalysis application	10.1016/j.commatsci.2023.112007
+363532	ω-Graphene: A Graphene Allotrope with Desirable Auxeticity and Dirac Cone	10.1002/adts.202300059
+363572	Auxeticity of monolayer, few-layer, vdW heterostructure and ribbon penta-graphene.	10.1039/d2cp03275a
+363619	Nonlinearity induced negative Poisson’s ratio of two-dimensional nanomaterials	10.1088/1361-6528/ad0481
+363740	Monolayer Ge2S: An auxetic semiconductor with high carrier mobility for metal (Na, K, Mg)-ion battery anodes	10.1063/5.0099890
+364348	Multifunctional potential of SrMoN 3 nitride perovskite: A DFT study of structural, optical, electronic, thermoelectric,	10.1142/s0217979225502960
+365402	First principles studies on structural, elastic, acoustic, and optoelectronic properties of hexagonal calcium oxide (CaO	10.1139/cjp-2024-0230
+365414	Janus monolayer PXC (X = As/Sb) for photocatalytic water splitting with a negative Poisson's ratio.	10.1039/d3cp04930b
+365587	Two-Dimensional Aluminum Boride AlB4 Nanosheets as a Platform to Architecture Very Rare Semiconducting Phase and Superco	10.1002/sus2.70019
+370208	Growth and study of triglycine sulfate (TGS) crystals in low-G for infrared detector applications	10.1103/physrevlett.112.246803
+371909	Study on III-V materials for hot carrier solar cell absorbers
+372584	Non-reciprocal frequency conversion and mode routing in a microresonator	10.48550/arxiv.2111.07030
+372604	Alloying enhanced negative Poisson's ratio in two-dimensional aluminum gallium nitride (AlxGa1-xN)	10.1039/d3cp05031a
+376504	Accelerated discovery of extreme lattice thermal conductivity by crystal graph attention networks and chemical bonding	10.1038/s41524-025-01871-4
+379591	Spinor coupling to the weak Poincare gauge theory of gravity in three dimensions	10.1103/physrevd.86.124033
+379725	Stability and chaos of a driven nano-electromechanical Josephson junction	10.1103/physrevb.85.195439
+380240	Understanding photoluminescence of coupled metallic nanostructures based on a coupling classic harmonic oscillator model
+380385	Constraints on real scalar inflation from preheating of LATTICEEASY	10.1088/1674-1137/ad34bd
+382089	Ab-initio analysis of CrX2 (X = S, Se and Te) monolayers as bifunctional electrocatalysts for oxygen reduction and evolu	10.1016/j.jcis.2025.138775
+382381	Particle spectra of parity-violating theories: A less radical approach and an upgrade of the particle spectrum for any t	10.1103/sghn-mc81
+382632	Modification of Gravitational Field Equation due to Invariance of Light Speed and New System of Universe Evolution	10.1155/2021/5579060
+382761	Observation of a Strongly Enhanced Relaxation Time of an In-situ Tunable Transmon on a Silicon Substrate up to the Purce	10.3938/jkps.76.1029
+382890	An ab-initio study of two-dimensional MSeO3 (M = Ru, Rh, Pd and Pt) with high Néel-temperature intrinsic antiferromagnet	10.1016/j.ijhydene.2025.03.139
+382938	Fluorite-type materials in the monolayer limit	10.1103/physrevmaterials.8.094002
+382974	Negative Poisson's ratio effect of P2/m phosphine	10.1063/5.0120091
+383033	A topological nodal line semi-metal with a negative Poisson's ratio in a three-dimensional carbon network with sp2 hybri	10.1039/d4nr01298d
+383166	Atomistic understanding of the anisotropic tensile response and zero-stiffness of carbon honeycomb nanostructure	10.1080/08927022.2022.2056602
+384539	Rapid Assessment of Stable Crystal Structures in Single-Phase High-Entropy Alloys via Graph Neural Network-Based Surroga	10.3390/cryst14121099
+384601	Predicting Lattice Phonon Vibrational Frequencies Using Deep Graph Neural Networks	10.1021/acsomega.2c02765
+384746	Searching High Temperature Superconductors with the assistance of Graph Neural Networks
+384977	Defective boron carbide monolayer as a chemical sensor for dopamine drug	10.1016/j.comptc.2020.112948
+385022	Electron-phonon couplings in polymorphous crystals	10.1103/n52n-g9nr
+385132	Bond order redefinition needed to reduce inherent noise in molecular dynamics simulations	10.1038/s41598-020-80217-0
+385241	Molecular simulation of thermoelectric materials: polyaniline/graphyne/polypyrrole ternary composites	10.1080/09276440.2024.2448891
+385306	Predicting band gap from chemical composition: A simple learned model for a material property with atypical statistics	10.48550/arxiv.2501.02932
+385346	Conceptual Examination of Pt Atom-Adorned WTe2 for Improved Adsorption and Identification of CO and C2H4 in Dissolved Ga	10.3390/ma17225487
+385407	Flexible High Strength and Thermally Conductive Nanocomposite Films for Effective Electromagnetic Interference Shielding	10.1002/lpor.202500549
+385448	Interpretable machine learning boosting the discovery of targeted organometallic compounds with optimal bandgap	10.1016/j.mtadv.2024.100520
+385457	Machine learning predictive model for electronic slurries for smart grids	10.3389/fenrg.2022.1031118
+385459	Intelligent screening of porous materials: A review of active-learning approaches in MOF research	10.1063/5.0295283
+387145	High-Performance Photodetectors of Quasi-2-Dimensional Epitaxially-Connected Quantum Dot Superlattices	10.1002/adom.202503565
+389529	Translation Groups for arbitrary Gauge Fields in Synthetic Crystals with real hopping amplitudes
+392463	Controllable Phononic Low-Pass Filter via Optomechanical Interactions	10.3389/fphy.2022.904467
+392499	Phononic Engineering for Hot Carrier Solar Cells	10.4018/978-1-4666-1927-2.ch012
+392677	Advancing high thermal conductivity: novel theories, innovative materials, and applications in thermal management techno	10.1088/1361-648x/ad7086
+392751	Piezoelectrically driven diamond phononic nanocavity by phonon-matching scheme for quantum applications	10.1103/physrevapplied.21.064064
+392780	Generating entanglement of two acoustic modes by driving the qubit in a circuit quantum acoustodynamics system	10.1103/physreva.111.052412
+392796	First-principles calculations of structural, electronic and thermal properties of Zn1-xMgxS ternary alloys	10.2478/s11534-013-0322-1
+392821	Linking quantum mechanical features to structural phase-transformation in inorganic solids
+392839	Discovering invariant spatial features in electron energy loss spectroscopy images on the mesoscopic and atomic levels	10.1063/5.0193607
+392972	Structural and Optical Properties of Nonstoichiometric Titanium Hydride, Vanadium Hydride and Zirconium Hydride as Hot C	10.1109/pvsc43889.2021.9518423
+393061	Exploring Structural, Optoelectronic, and Thermo-Phononic Properties of AcClO Using DFT and AIMD	10.1016/j.physleta.2025.130584
+393627	Giant enhancement of higher-order harmonics of an optical-tweezer phonon laser
+393862	Ultrafast Dynamics of Photoexcited Carriers and Phonons in Tailored 1D Acoustic Phonon Potentials	10.1109/pvsc48320.2023.10359540
+412128	Computational screening of 2D ternary penta-materials with auxetic properties and efficient photocatalytic CO2 reduction	10.1016/j.apsusc.2024.161743
+412526	Elastic and Fracture Properties of Single Walled Pentagraphene Nanotubes
+412567	Manipulation of giant negative Poisson's ratios in three-dimensional graphene networks	10.1103/physrevb.102.184116
+412592	Fully auxetic and multifunctional of two-dimensional δ -GeS and δ -GeSe	10.1103/physrevb.106.035426
+412760	Bottom-up strategy: A typical way to create multi-directional auxeticity in Si2O-based layered material	10.1016/j.vacuum.2024.113068
+412847	Negative Poisson’s Ratios of Layered Materials by First-Principles High-Throughput Calculations	10.1088/0256-307x/40/12/124601
+413183	Two-dimensional C6B4 and C8B4 monolayers: a new family of non-classical systems with planar tetracoordinate carbon atoms	10.71267/mencom.7595
+413237	Prediction by density functional theory of auxetic behaviour in hydroxyl-terminated Mo2B2 MBenes	10.1088/1361-6528/ae0e2a
+413370	High-Throughput Calculations of Two-Dimensional Auxetic M4X8 (M = Transition Metals, X = Halogens) with Magnetism, Elect	10.1021/acsami.5c06108
+413439	Controlling the Thermal Conductivity of Monolayer Graphene with Kirigami Structure	10.3390/membranes12111128
+413468	A Quantum-Mechanical Study of Antiphase Boundaries in Ferromagnetic B2-Phase Fe2CoAl Alloy	10.3390/magnetochemistry7100137
+415239	Enhanced Electronic Transport in Disordered Hyperuniform Two-Dimensional Amorphous Silica
+415262	Application of Electron-Cloud Equivalent Volume in Analyzing the Effect of Composition on Band Gap	10.1088/1742-6596/2350/1/012010
+415264	Thermochromic Hybrid Ferroelastic Semiconductor with Thermal/Electrical/Optical Switching Responses.	10.1021/acs.inorgchem.5c06053
+415326	Transition from surface phonon-polariton to surface phonon-plasmon-polariton by thermal injection of free carriers	10.1088/1361-648x/ac671e
+415462	Composition dependence of phonon scattering rates in InAs/AlSb superlattices: application toward quantum well hot carrie	10.1117/1.jpe.15.022508
+416174	Designing Hydrogen Permeation Barriers in Titanium Aluminium Nitride through First Principles Density Functional Theory 	10.1515/htm-2024-0020
+425778	The giant acoustic atom -- a single quantum system with a deterministic time delay	10.48550/arxiv.1612.00865
+425779	Stone-Wales Defects Preserve Hyperuniformity in Amorphous Two-Dimensional Materials	10.48550/arxiv.2006.03765
+428490	A Time-Dependent Model of Dark Energy Based on Four-Dimensional Continuous Deformation Theory	10.5506/aphyspolb.57.7-a2
+429046	Ab-initio Research on Hot Carrier Solar Cell Materials
+432149	Charge-induced atomic strain as a predictor of structural phase transformation in rare-earth intermetallics	10.1103/bbfp-mhl8
+434630	Fully Analytic Implementation of Density Functional Theory for Efficient Calculations on Large Molecules	10.1002/9780470191675.ch9
+439534	Materials discovery acceleration by using conditional generative methodology	10.1038/s41524-025-01930-w
+440267	Strong mechanically-induced effects in DC current-biased suspended Josephson junctions	10.1103/physrevb.97.014526
+443062	Numerical Study of Duffing Nonlinearity in the Quantum Dot Embedded Nanomechanical Resonator	10.1155/2021/2717507
+443154	Establishing the morphotropic phase boundary in van der Waals ferroelectrics	10.1088/2053-1583/ad4ef0
+443208	Electromechanical coupling effect in the detection of nanomechanical motion	10.1140/epjb/s10051-021-00114-x
+444397	Numerical Study of the Effect of Temperature on the Performance of a Silicon Heterojunction Solar Cell (HIT) in the Pres	10.11648/j.ijmsa.20190804.11
+444558	Light Speed Invariant Solution and Its Enlightenment of Field Equation of General Relativity	10.1155/2020/3930947
+444701	Half-Negative Poisson's Ratio in Graphene+ With Intrinsic Dirac Cone: A Competitor to Graphene?	10.2139/ssrn.3976476
+444716	Novel two-dimensional R-C3N with negative Poisson’s ratio and high theoretical photovoltaic efficiency	10.1016/j.surfin.2025.106880
+444788	A Multifunctional Beryllium Silicide Monolayer with Negative Poisson's Ratio and High-Capacity Sodium-Ion Storage	10.1039/d5ta03645c
+444949	Intrinsic negative Poisson’s ratio of the monolayer semiconductor β- TeO2	10.1088/1361-648x/ad4249
+445001	Phases and Morphology of CuFeSe2 Films Prepared by Electrodeposition	10.1080/10584587.2022.2072132
+445004	Mechanical Enhancement and Weakening in Mo6S6 Nanowire by Twisting	10.1088/1674-1056/aca7e7
+445061	Electrical Switch of Poisson's Ratio in IV-VI Monolayers via Pseudophase Transitions.	10.1021/acs.jpclett.1c00427
+445111	Unveiling the Mechanism of Negative Poisson's Ratio in Phosphorus-like 2D MX Materials Driven by Geometric and Electroni	10.1021/acs.jpclett.5c01362
+445153	Optically Detected Magnetic Resonance Imaging and Sensing Within Functionalized Additively Manufactured Microporous Stru
+445680	A near-zero Poisson's ratio of Si with ordered nanopores.	10.1039/c6cp03248f
+446993	QuantumChem-200K: A Large-Scale Open Organic Molecular Dataset for Quantum-Chemistry Property Screening and Language Mod	10.48550/arxiv.2511.21747
+447538	Graph neural network force fields for adiabatic dynamics of lattice Hamiltonians
+447683	A Methodological Study on Data Representation for Machine Learning Modelling of Thermal Conductivity of Rare-Earth Oxide
+447691	Equivariant Atomic and Lattice Modeling Using Geometric Deep Learning for Crystal Structure Optimization	10.1609/aaai.v40i33.39996
+447768	Rapid Prediction of Hot-Carrier Relaxation by Learning of Nonadiabatic Hamiltonians with Graph Neural Networks.	10.1021/acs.jctc.5c02178
+447997	Electronic structure and adsorption behavior of 2PANI with selected gases: a DFT approach	10.1515/zna-2025-0148
+448064	High-temperature-resilient hyperbolicity in a mixed-dimensional superlattice	10.1016/j.matt.2025.102290
+448130	Interpretable machine learning for thermoelectric materials design with Kolmogorov-Arnold networks	10.1038/s41598-026-44723-x
+448162	MEIDNet: Multimodal generative AI framework for inverse materials design	10.48550/arxiv.2601.22009
+448168	Transferable machine learning interatomic potential for carbon hydrogen systems.	10.1039/d4cp02300e
+448169	Efficient and Accurate Machine Learning Interatomic Potential for Graphene: Capturing Stress-Strain and Vibrational Prop	10.1021/acs.jpcc.5c03470
+448317	Learning simple heuristic rules for classifying materials based on chemical composition	10.48550/arxiv.2505.02361
+448369	Domain-specific large language model for predicting band gap and formation energy of III-VIIIB and III-IVA nitrides base	10.1088/2632-2153/adf374
+448388	Employing the DFT engineering to tune the optoelectronic properties and mechanical performance of Europium-doped Barium 	10.1088/1402-4896/ad6e41
+448462	AI-enhanced discovery and accelerated synthesis of metal phosphosulfides
+448476	Agentic Design of Compositional Descriptors via Autoresearch for Materials Science Applications
+448521	A first-principles study of hydrogen storage on MXene Mo2C monolayer.	10.1016/j.jmgm.2026.109283
+448547	A Generalizable Machine Learning Framework for Identifying Sustainable Multi-Ion Garnet Electrolytes.	10.1021/acsami.5c03645
+448559	Physico-Chemical Study of the Anti-Diabetic Drug of [BzN-EJJ-amide] for Treatment Type2 Diabetes Using CNT Sensor by Dru	10.21926/obm.genet.2402245
+448585	Low dimensional fragment-based descriptors for property predictions in inorganic materials with machine learning
+460080	Extreme structural stability of Ti0.5Sn0.5O2 nanoparticles: synergistic effect in the cationic sublattice.	10.1039/d2nr03441g
+460430	Prediction of Negative Thermal Expansion in 2D-Materials by Multistep Machine Learning Using Structural Descriptors.	10.1002/asia.70604
+461090	(Invited) Two-Dimensional Molecular Auxetic Materials and Their Characterization via Nanophotonics Imaging Tools	10.1149/ma2025-02341692mtgabs
+463129	Extreme Thermal Insulation in Nano-Bubble Wrap Materials
+469068	Multimode Optomechanical Systems and Phononic Networks
+469087	Phononic Crystal Based Spin-Mechanical Systems in Diamond
+469114	Quantum control of phononic modes via Rabi-sideband resonance
+469451	Towards strong coupling between a heavy fluxonium qubit and a phononic crystal membrane resonator
+469582	Thermal Design Simulation for High Power Silicon Membrane Thermoelectric Generator with Phononic Nano-structures	10.1299/jsmeted.2019.0137
+469590	Author Correction: A single-photon emitter coupled to a phononic-crystal resonator in the resolved-sideband regime	10.1038/s41467-025-57869-5
+469624	Coupling of transmon qubits to ultra-high Q phononic bandgap acoustic resonators via an intermediate piezoelectric reson
+469631	Optomechanics in guided wave structures: photonic control of phonons and phononic control of photons (Conference Present	10.1117/12.2297562
+469709	Towards Single Phonon-Photon Interactions with Quantum Dots in Phononic Crystal Cavities	10.1364/cleo_fs.2025.ff112_2
+469717	Optomechanical microgear cavity	10.1364/cleo_at.2023.jw2a.99
+469861	In Hot Pursuit: Tracking Ionic and Phononic Heat Carriers in Li3OCl Across Temperatures	10.1039/d5ta05593h
+469863	Dynamical gauge fields for phonons in an optomechanical system	10.23919/cleo.2019.8750341
+470180	A noncollinear density functional theory ansatz for the phononic and thermodynamic properties of α-Pu	10.1016/j.jnucmat.2025.156151
+470234	Giant-atom quantum acoustodynamics in hybrid superconducting-phononic integrated circuits
+470259	Quartz phononic crystal resonators for hybrid acoustic quantum memories
+470315	A Nanomechanical Atomic Force Qubit
+470353	Hot carriers and thermalization properties of type-II In As/AlAsSb MQW and superlattice solar cells	10.1109/pvsc43889.2021.9518517
+470475	Controlling Photoexcited Carrier Relaxation Through Phonon Management in GaAs/AlAs Superlattices	10.1109/pvsc48320.2023.10359937
+470509	High-Fidelity Transmon Reset with a Multimode Acoustic Resonator
+470608	Polaritonic Behaviors of SiC, cBN and GaN for Spectrally-Selective Nano-Optics Applications	10.35414/akufemubid.873404
+470839	Analysis of germanium waveguide laser performance under external phonon injection.	10.1364/oe.27.004157
+470877	Thermal-fluctuator driven decoherence of an oscillator resonantly coupled to a two-level system
+470934	Microscale Thermal Inhomogeneity Enabled Bandgap Engineering in Perovskite Nanowire Arrays.	10.1002/smll.202510282
+470942	Phononic Bragg Reflectors for Thermal Insulation of Scalable Cryogenic Control Electronics from Qubits
+470953	Localisation of vibrational modes in high-entropy oxides	10.1088/1361-648x/ad2ff1
+470970	Is Pbam-32 thermodynamically stable compared with diamond and graphite under variable pressure and temperature condition	10.1039/d2cp04178b
+471104	Structure Disorder in Carbon Monofluoride and Its Effect on Electronic, Phononic and Mechanical Properties	10.1149/ma2025-013385mtgabs
+471108	Imaging Hybrid Plasmon-Phonon Modes in Mid-Infrared Antennas	10.1017/s1431927621005456
+471273	How unconventional oxidation state Au$^{2+}$ is stabilized in halide perovskite Cs$_4$Au$_3$Cl$_{12}$: a first-principle
+472095	Sub-wavelength field enhancement in mid-IR: Photonics vs Plasmonics vs Phononics	10.1364/cleo_qels.2018.ff2f.5
+472112	Scalable Phononic Quantum Networks of Spins in Diamond	10.23919/cleo.2019.8749499
+472125	Phononic bandgaps protect superconducting qubits from phonon mediated decay	10.1063/1.5110720
+472138	Phononically Oscillating Dissipative Kerr Solitons in a Brillouin-Kerr Microcavity	10.1364/nlo.2023.w2b.2
+472469	LOCALIZED NEAR-FIELD RADIATIVE HEAT TRANSFER IN BIOMIMICRY DESIGNS INSPIRED BY NEON TETRA FISH	10.1615/rad-19.480
+472968	Structural and elastic properties, Vickers hardness and Debye temperature of (B1) BP: DFT study	10.14419/ijpr.v8i1.30695
+472981	Gigahertz-frequency Lamb wave resonator cavities on suspended lithium niobate for quantum acoustics
+472996	Piezomechanical scattering loss in electro-optics quantum transducers	10.1103/r9lb-yj86
+473071	Near-Field Enhancement via Plasmon-Phonon Polariton Coupling with CdO Stripes	10.1002/adom.202502974
+473473	Lattice thermal conductivity based on the scaling features of vibrational spectra at high pressure and temperature	10.1088/1402-4896/ae1a1e
+473500	Nonlinear phonon laser with dissipation-governed levitated optomechanics	10.21203/rs.3.rs-1252606/v1
+473644	Vibrational Properties of One-Dimensional Disordered Hyperuniform Atomic Chains
+473772	Mechanical and dielectric properties of (ZnSn)1-xMxO (M = Co, Cu) quaternary nanocomposites for promising applications	10.1038/s41598-025-20212-5
+473839	Investigation of Mg2XH6 (X= Cu, Zn, Cd) Hydrides for Practical Hydrogen Storage Applications with Moderate Desorption Te	10.1142/s0217984926501344
+476648	E. Cartan’s and A. Connnes’ Supersymmetry and Differences of Understanding Physical Phenomena	10.17265/2159-5291/2018.01.002
+507843	Computational study of Darcy-Forchheimer Prandtl-Eyring nanofluid flow model with second-order slip condition	10.1080/01430750.2025.2533383
+515420	DFT validated machine learning model for elastic property prediction and mechanical classification of ternary cubic allo	10.1088/1402-4896/ae296e
+519825	Generating entanglement of two acoustic modes by driving the qubit in circuit quantum acoustodynamics system	10.1103/physreva.111.052412
+529688	A new 2D auxetic CN2 nanosheet with high energy and strength
+529996	Fourpentagraphenes: Novel Two-Dimensional Fenestrane-Based Auxetic Nanocarbon Allotropes for Optoelectronics	10.2139/ssrn.3999030
+530015	Revealing the mechanism of the electron-transfer induced and enhanced intrinsic auxeticity in 2D penta-materials	10.1016/j.actamat.2024.120207
+530085	Prediction of a Rippled and Auxetic Two-Dimensional Sn9C15 Layers with Tunable Electronic Band Structure: A First-Princi	10.1016/j.mtcomm.2024.109905
+530154	C6N2S monolayer: an auxetic material with ultralow diffusion barrier and high storage capacity for potassium-ion batteri	10.1039/d4ta02238f
+530623	Single-layer Cu2X (X = O, S, Se): auxetic materials modulated by strain engineering	10.35848/1882-0786/acf185
+531019	Electric field modulation on negative Poisson's ratio of Two-dimensional arsenic and antimony monolayers by first-princi
+531057	Theoretical prediction of a novel 2D TiOBr monolayer with negative Poisson's ratio using first-principles calculations	10.1039/d5ra04655f
+531135	Inserting auxeticity into graphene oxide via bottom-up strategy.	10.1039/d3nr04849g
+531351	Role of defects in the mechanical properties of graphene-copper heterostructures	10.1088/1361-6528/ac6cf9
+531418	Wave-graphene: a full-auxetic carbon semiconductor with high flexibility and optical UV absorption
+531479	Intralayer Negative Poisson's Ratio in Two-Dimensional Black Arsenic by Strain Engineering
+531523	Auxetic α-Li2O: A Novel 2D Materials with Negative Possion's Ratio	10.1007/s11837-024-06389-6
+531571	Two-dimensional CSiO and CGeO: direct-band-gap semiconductors with normal/anomalous auxeticity for solar cells and alkal	10.1088/1361-648x/ac7d2e
+531579	Lithium stabilizes square-two-dimensional metal sheets: a computational exploration.	10.1039/d2nr02079c
+531617	Giant auxetic behavior in remote-plasma synthesized few-layer tungsten semicarbide.	10.1039/d3mh02193a
+531675	Peculiar-Bonding Quasi-Planar Beryllium Nitride Monolayer with Reversible Crystalline-Amorphous Phase Transition, Auxeti	10.1021/acsami.5c19617
+531835	Auxeticity of monolayers induced by superimposed effect of hinged hexagons and tetragons with various bonding characteri	10.1007/s00466-024-02563-4
+531918	Silicon Prismanes: Calculation And Comparison Of Heats Of Formation	10.2174/2405520416666230102113231
+532266	Band gap engineering and auxetic behavior in Cu-substituted ZnO: A first-principles analysis	10.1016/j.physe.2026.116519
+532804	Dual-color detection using two quasi-bound states in the continuum in an InGaAs/InAlAs superlattice	10.1109/sbmicro55822.2022.9881050
+533666	A Three-Dimensional Dodecaphenylyne-Derived Carbon Allotrope with Anisotropic and Auxetic-Like Mechanical Behavior
+533681	Strain-engineered tunable negative Poisson's ratio and anisotropic mechanics in tellurene	10.1063/5.0288996
+533825	High-throughput calculations of two-dimensional auxetic $M_4X_8$ with magnetism, electrocatalysis, and alkali metal batt
+533915	Suppression of auxetic behavior in black phosphorus with sulfur substitution	10.1103/w7yt-r91s
+536826	First principles study of 2D gallium nitride and aluminium nitride in square-octagon structure
+537716	Hyperuniform Structure and Mobility Edge in the Random Truchet Tiling	10.2320/matertrans.mt-md2025006
+538705	First-Principles HSE06 Study of Band-Gap Engineering in Cs 2 MBiX 6 (M = Au, Li; X = Cl, Br) for Optoelectronic and Ther	10.1142/s0217979226501365
+538728	Theoretical investigation of mechanical, optoelectronic and thermoelectric properties of K 2 TlInY 6 (Y = Cl, Br and I) 	10.1142/s0217984926500041
+539609	Bound State Formation and Self-organization in Interfacial Turbulence	10.1007/978-3-319-00395-5_122
+540267	Diffusion-based Generative Machine Learning Model for Predicting Crack Propagation in Aluminum Nitride at the Atomic Sca
+540889	Photon conversion integrated	10.1038/s41928-018-0141-x
+565728	Quantum-Enabled AI Stethoscope for Predicting Heart Attacks Months in Advance	10.36948/ijfmr.2025.v07i06.64438
+566286	LLM-driven discovery for carbon allotropes with bond-network entropy	10.1063/5.0314279
+567635	Two-Dimensional Nitrogen-Containing Sumanenes: Auxeticity, Dirac Node Line and Robust Plasmons	10.2139/ssrn.5623785
+567759	Coherent control of mechanical states in surface-coupled phononic resonators
+568867	Evanescent-Vacuum-Induced Coupling Coefficient Enhancement in Nanocavity	10.1364/fio.2015.fth1g.7
+585674	Negative potentials and collapsing universes	10.1088/0264-9381/32/3/035009
+586124	Electric quadrupole moment of the neutron-rich 33Al	10.1140/epja/i2009-10885-3
+586256	Thermal properties of carbon nanowall layers measured by a pulsed photothermal technique	10.1063/1.4791686
+587214	Nanomechanics-based thermodynamics : from molecules to mesoscopic phonons	10.70675/0c18a6fczeaacz4a24z899azb6ee6d1d9438
+587374	$\boldsymbol{\eta}$-$\boldsymbol{^4{\rm He}}$ interaction from the $\boldsymbol{d d \to \eta ^4{\rm He}}$ reaction near 
+588970	Tunable phonon nanocapacitor built by carbon schwarzite based host-guest system	10.1103/physrevb.101.081402
+589259	Radio-frequency fluxonium superconducting qubit for AC-charge sensing applications	10.70675/f6109caczee9cz4226z9682z9f1ba03e033e
+589645	Electromechanical phenomena in normal and superconducting nanostructures based on a movable quantum dot
+589783	Equations over Polyhedral Semirings
+590152	Classic Harmonic Oscillator Model of Coupled Metal Nanoparticles with Arbitrary Configuration in Plane
+590191	A noncollinear density functional theory ansatz for the phononic and thermodynamic properties of $\alpha$-Pu	10.1016/j.jnucmat.2025.156151
+591431	Design, fabrication and characterization of kinetic-inductive force sensors for scanning probe applications	10.3762/bjnano.15.23
+591975	Autonomous oscillations in quantum electromechanics: tensor network treatment
+592096	Epitaxial MgSnN2 on 4H-SiC (0001): An Earth-Abundant Nitride for Green Optoelectronics and Photovoltaics
+592108	Solutocapillary instability in slipping falling films
+597936	Jumping in the deep end: 1970s structural challenges and their impact for a career in crystallography teaching and resea	10.1107/s0108767321099402
+598795	A Quantum Statistical Calculation of Nuclear Quadrupole Moment in Metallic Zinc	10.21275/v5i1.nov152737
+599025	Electron Transfer between Ruthenium (II)-(trisbipyridine) Ru and Cobalt(III)-(polypyridyl) Co at , , and Acetone Solvent	10.32792/utq/utjsci/vol3/4/22
+599072	Собственные частоты изгибных колебаний углеродных нанотрубок	10.21883/jtf.2021.11.51536.127-21
+599459	Surprising behaviour during dissipation and collision of flexural waves in carbon nanotubes	10.1088/0022-3727/46/48/485502
+599567	Three-dimensional porous borocarbonitride composed of pentagonal motifs as a high-performance pyroelectric material.	10.1039/d3cp02997b
+601306	Effectively enhancing photon-exciton coupling via a gap whispering gallery modes	10.23919/cleo.2019.8749874
+601575	Theoretical study on luminescence properties of a series of iridium complexes with high spin orbit coupling coefficients	10.1002/poc.4552
+602081	Control of amplitude homogeneity in coherent Ising machines with artificial Zeeman terms	10.1038/s42005-022-00927-x
+602130	Controllable second-order sideband generation via photon and phonon interactions in multimode optomechanical systems	10.1088/1612-202x/adf39f
+602336	Ultrafast Dual-Mode Ising Machine with Real Time Sensing-Storage-Computation Paradigm	10.1109/iedm50572.2025.11353718
+603572	Machine Learning Potential Function Generation for ab initio Electronic Structure Calculations	10.1145/3569951.3597581
+604303	Negative Poisson’s ratio in a nonplanar phagraphene	10.1134/s106378341706018x
+604362	Negative Poisson’s Ratio of a Two-Dimensional Copper-Based Hybrid Perovskite	10.1134/s1070363225604855
+604656	Negative Poisson's ratio of sulfides dominated by strong intralayer electron repulsion.	10.1039/d4cp02174f
+604970	Metallic-semiconducting transition and spin polarized-unpolarized transition in a single molecule with a negative Poisso	10.1039/d2cp00816e
+605074	The structural, electronic, optical, and mechanical properties of carbon-based halides: An ab initio DFT approach	10.1063/5.0196334
+605078	Experimental Research Progress on Black Arsenic and Puckered Arsenene: A Brief Review	10.1002/qute.70295
+605110	Quantum Sensing in Micro-Architected Scaffolds.	10.1021/acsami.5c22109
+605174	In-plane Negative Poisson’s Ratios in 1T-Type Crystalline Two-Dimensional Transition Metal Dichalcogenides	10.1038/ncomms15224
+605202	Two-dimensional MnBX monolayer as promising anode with record-high capacity and fast diffusion for Na-ion battery
+605446	Exceptional elastic anisotropy of hybrid organic-inorganic perovskite CH3NH3PbBr3 measured by laser ultrasonic technique	10.1002/pssr.201600156
+605488	Ultralow Poisson's Ratios in Ultrahard Crystals across Finite Strains	10.1115/1.4070999
+605918	Tensile and fracture behaviours in layered transition metal compounds: a hybrid model using modified Lennard-Jones and S	10.1088/1402-4896/ae60b3
+607318	Negative effective-mass transition and anomalous transport in power-law hopping bands	10.1103/physrevb.79.205101
+607421	Stochastic growth of quantum fluctuations during inflation	10.1063/1.4728003
+607993	Strain-invariant near-zero Poisson's ratio emerging in 2D (CuX)2P8Se3 (X = Br, I) hybrid structures.	10.1039/d5dt02751a
+609492	Multi-Core Fiber Tip Optical Excitation/Collection of NV-diamond Quantum Magnetic Resonance Sensor	10.1109/omn61224.2024.10685270
+610074	Giant Negative Compressibility in 2D Hybrid Perovskites via Configuration Transition and Rotation of Carbon Chains	10.1002/adfm.202505304
+610611	3-D pillar-and-scaffold nanostructures for integrating nitrogen-vacancy doped nanodiamonds	10.1039/d6ra00555a
+611277	Optimizing Thermodynamic Properties of High Entropy Alloys and Hydrides with Lattice Graph Neural Network Models	10.2172/2431627
+611476	Photon-Phonon Coupling: Cavity Optomechanics	10.1007/978-3-319-69431-3_4
+611544	Graph Neural Networks for 3D Bravais Lattices Classification	10.1007/978-3-319-08201-1_8
+611894	Graph Neural Network Approach to Predicting Magnetization in Quasi-One-Dimensional Ising Systems	10.2139/ssrn.5521763
+612210	Dataset of Random Relaxations for Crystal Structure Search of Li-Si System
+612235	Equivariant Many-body Message Passing Interatomic Potentials for Magnetic Materials
+612506	Equivariant graph neural network surrogates for predicting the properties of relaxed atomic configurations
+612555	Crystal Fractional Graph Neural Network for Energy Prediction of High-Entropy Alloys
+612745	RamanGPT: Bidirectional Mapping Between Crystal Structures and Raman Spectra with Graph Neural Networks and Generative T
+612819	Exploring structure diversity in atomic resolution microscopy with graph neural networks	10.48550/arxiv.2410.17631
+612907	Resolving Abrikosov vortex entry in superconducting nano-string resonators via displacement-noise spectroscopy in cavity
+612943	An Efficient High-Degree, High-Order Equivariant Graph Neural Network for Direct Crystal Structure Optimization
+612946	Data-driven Prediction of Ionic Conductivity in Solid-State Electrolytes with Machine Learning and Large Language Models	10.1063/5.0307954
+612985	In context learning foundation models for materials property prediction with small datasets	10.1038/s41524-026-02089-8
+613250	Inverse Design of Inorganic Materials with Targeted Band Gaps Using Neural Networks and Knowledge-Informed Genetic Algor	10.1016/j.nexres.2026.101823
+613672	Composition-Weighted Symbolic Regression for General-Purpose Property Prediction
+613930	Interpretation of Crystal Energy Landscapes with Kolmogorov-Arnold Networks	10.1021/acs.nanolett.6c00039
+614108	Graph Neural Network for Unified Electronic and Interatomic Potentials: Strain-tunable Electronic Structures in 2D Mater
+614159	Tuning Vibrational Coupling Strength Between Hyperbolic Media and Organic Molecules	10.1002/nap2.70051
+614291	Electronic, structural, mechanical, and piezoelectric properties of bulk NbOX2 (X = Cl, Br, I): A DFT study	10.1063/5.0286042
+614349	Theoretical Investigation of the Adsorption Behavior of Caffeine, Nicotine, and Dopamine Molecules Using 2D Monolayers	10.1021/acsomega.5c10976
+614377	High-Performance Double Perovskites of A 2 MgGeI 6 (A = K, Rb) Structural, Electronic, Mechanical, Thermodynamic and The	10.1002/ente.70513
+614396	A Synergistic Strategy for Data-Constrained Deep Learning in Materials Science	10.1002/mgea.70065
+614418	Synergy between Charge Transfer and Spatial Descriptors in Determining the Band Gap of hP4-Na: An Interpretable Machine 	10.1021/acs.inorgchem.6c00324
+614498	Advances in Nanocarbon/Metal Hybrid Materials for Interconnect Applications	10.1002/adem.202501788
+614512	Phonon-Bridge Engineering in Vertically Aligned Graphene Paper Composites Enables Efficient and Reliable Thermal Interfa	10.1002/adfm.74794
+614526	Microwave-Assisted Fabrication of Point-to-Plane Bridged Graphene/Copper Hybrid Fillers for High-Performance Thermal Con	10.1002/adfm.76199
+614528	Platinum Atom-Functionalized Carbon Nanotubes as Efficient Sensors for CO and CO2: A Theoretical Investigation	10.3390/inventions10050086
+614615	Generative Discovery of Magnetic Insulators under Competing Physical Constraints
+614616	Comparation of Graph Neural Networks and Traditional Machine Learning for Property Prediction in All-Inorganic Perovskit	10.3390/inorganics14020058
+614633	Physics Enhanced Deep Surrogates for the Phonon Boltzmann Transport Equation	10.1115/1.4071904
+614720	Hybrid Graph-Machine Learning Framework for Accurate and Interpretable Band Gap Prediction	10.1021/acs.jcim.6c00365
+614820	Study of interaction of BCn-type borocarbon nanotubes with alkali metal atoms	10.1063/5.0033073
+614909	Rotationally Invariant Crystallographic Representation for Enhancing the Inverse Design of Materials	10.1002/crat.70043
+614925	Comparative analysis of adsorption and gas-sensing performance in metal oxide-functionalized GaN nanotubes for real-time	10.3389/fchem.2026.1820485
+614926	Stability and Symmetry-Assured Crystal Structure Generation for Inverse Design of Photocatalysts in Water Splitting

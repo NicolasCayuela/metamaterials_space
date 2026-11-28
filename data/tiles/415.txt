@@ -1,0 +1,54 @@
+22790	Hydrodynamics of random-organizing hyperuniform fluids	10.1073/pnas.1911596116
+112443	Recent developments in turbomachinery component materials and manufacturing challenges for aero engine applications	10.1088/1757-899x/314/1/012012
+113520	Materials for Gas Turbines â An Overview	10.5772/20730
+118291	Aerodynamic adjoint optimization of turbomachinery with direct control on blade design parameters	10.1016/j.cja.2023.09.022
+121685	Shape optimization of piezoelectric energy harvesters of variable thickness	10.1016/j.jsv.2021.116503
+126586	Topological interface state formation in an hourglass lattice sandwich meta-structure	10.1016/j.ijmecsci.2023.108170
+141949	Recent Applications of Dynamical Mean-Field Methods	10.1146/annurev-conmatphys-040721-022848
+142538	Modeling action potential generation and propagation in NRK fibroblasts	10.1152/ajpcell.00220.2003
+147958	Shape Modeling of Microstrip Filters Based on Convolutional Neural Network	10.1109/lmwc.2022.3162414
+148912	Towards Higher-order Topological Consistency for Unsupervised Network Alignment	10.1109/icde55515.2023.00021
+171412	Constraints handling in Nash/Adjoint optimization methods for multi-objective aerodynamic design	10.1016/j.cma.2013.12.006
+201269	Reversible Self-Assembly (fcc-bct) Crystallization of Confined Granular Spheres via a Shear Dimensionality Mechanism.	10.1103/physrevlett.121.074302
+221575	A Case Study on Designing a Sliding Mode Controller to Stabilize the Stochastic Effect of Noise on Mechanical Structures	10.1155/2020/9321928
+223526	Adjoint Optimization of a Wing Using the CSRT Method	10.2514/6.2011-3804
+223542	Tutorial: a beginner’s guide to building a representative model of dynamical systems using the adjoint method	10.1038/s42005-024-01606-9
+233187	Noise Harvesting	10.1063/1.3140558
+237783	Development of an ensemble-adjoint optimization approach to derive uncertainties in net carbon fluxes	10.5194/gmd-4-1011-2011
+237829	Tuning of Generalized K-Omega Turbulence Model by Using Adjoint Optimization and Machine Learning for Gas Turbine Combus	10.1115/gt2023-103649
+253897	Adjoint Optimization Method for Head Shape of High- ‎Speed Maglev Train	10.47176/jafm.14.06.32227
+282126	Tunable multi-source energy harvesting via frequency selective structures	10.1088/2631-8695/ab2de8
+289936	Experimental Modal Analysis of Fractal-Inspired Multi-Frequency Piezoelectric Energy Converters	10.1115/smasis2011-4913
+295479	Adjoint-Based Online Learning of Two-Layer Quasi-Geostrophic Baroclinic Turbulence	10.1029/2024ms004857
+295712	Emergent Kelvin waves in chiral active matter
+316687	Feasibility of Multiplex Communication in a 2D Mesh Asynchronous Neural Network with Fluctuations	10.3934/neuroscience.2016.4.385
+317571	Design Improvement of a BWB Aerodynamic Performance at Cruise and Take-Off Speeds	10.1155/2022/5216387
+345678	Model-Based Optimal Adaptive Monitoring of Oil Spills	10.1109/tcst.2021.3139942
+383994	Aerodynamic Optimization of the Head Shape of a High-speed Train Based on Adjoint Method	10.12783/dtetr/icia2017/15670
+384222	diffSPH: Differentiable Smoothed Particle Hydrodynamics for Adjoint Optimization and Machine Learning	10.48550/arxiv.2507.21684
+384316	JANC: A cost-effective, differentiable compressible reacting flow solver featured with JAX-based adaptive mesh refinemen	10.1016/j.cpc.2025.109915
+390484	Antoniadis, I. and Chronopoulos, Dimitrios and Spitas, V. and Koulocheris, D. (2015) Hyper-damping properties of a stiff
+417558	Toward User-Preference Enabling State Estimation: Theory and Method	10.1109/pesgm46819.2021.9637917
+446372	Data Assimilation in Fluid Dynamics using Adjoint Optimization
+446610	Adjoint Method Shape Optimization of a Vertical Axis Wind Turbine	10.1088/1742-6596/2818/1/012023
+446690	An improved ABC algorithm approach for shape optimization of the blood centrifugal pump impeller	10.1088/1742-6596/1486/3/032041
+446918	Integrated Aerodynamic Shape and Aero-Structural Optimization: Applications from Ahmed Body to NACA 0012 Airfoil and Win	10.3390/fluids9080170
+447000	Comparison of Common Research Model Wing Meshes for Drag Minimization Using Fluent Adjoint Optimization	10.2514/6.2024-3864
+516151	Dynamic features of a non-polarized Erbium-doped fiber ring laser subjected to external cavity-loss modulation	10.1016/j.ijleo.2020.165846
+545362	Potential-energy gating for robust state estimation in bistable stochastic systems	10.48550/arxiv.2602.11712
+566912	Topological gaps in 2D locally resonant meta-structures via twisting
+608740	Adjoint-optimization algorithm for spatial reconstruction of a scalar source
+608867	Reconstruction of initial state for 3D time dependent Euler flow using adjoint optimization
+608972	Seasonal Forecast of El Nino using the ECCO Ocean State Estimation with an Adjoint Optimization Approach.
+609589	Extension of PE-adjoint optimization to multiple frequencies	10.1109/oceanse.2005.1513169
+609603	Adjoint Optimization of an Airfoil for Light STOL Freighter Aircraft	10.14311/tpfm.2024.001
+609667	Adjoint Optimization of the BGK Equation with an Embedded Neural Network for Reduced-Order Modeling of Hypersonic Flows	10.2514/6.2024-2859
+609790	Optimizing High-Lift Airfoils for Formula Student Vehicles	10.4271/2024-01-5059
+609962	Adjoint Optimization of Self-Consistent Particle Trajectories Due to External Fields	10.1109/icops45740.2023.10481299
+610132	Asymmetric Coupled-Adjoint Optimization Using a Structural Surrogate Under Wing Sizing and Cruise Conditions	10.2514/1.j064485
+610166	Supersonic Aircraft Drag Reduction Optimization Design in a Wide Speed Range Based on the Adjoint Method	10.1109/meae62008.2024.11026549
+610328	Adjoint Optimization of Centrifugal Compressor Rotor Accounting for Manufacturing Uncertainties	10.1115/gt2022-82848
+610366	Overall Cooling Effectiveness With Internal Serpentine Channels and Optimized Film Cooling Holes	10.1115/gt2023-104171
+610543	Design method of aircraft boundary characteristics based on upwind adjoint equation	10.59782/aai.v1i3.324
+610654	Adjoint-Based Optimization of Overwing Nacelle and Wing Configuration	10.3390/aerospace13040348
+610680	Flow distortion reduction by blade cascades, Part 1: Adjoint optimization	10.2514/6.2024-1197

@@ -1,0 +1,696 @@
+4454	DeepShip: An underwater acoustic benchmark dataset and a separable convolution based autoencoder for classification	10.1016/j.eswa.2021.115270
+4506	An initial demonstration of underwater acoustic communication using time reversal	10.1109/joe.2002.1040942
+5045	Aloha-Based MAC Protocols with Collision Avoidance for Underwater Acoustic Networks	10.1109/infcom.2007.263
+8270	A Review on Practical Considerations and Solutions in Underwater Wireless Optical Communication	10.1109/jlt.2019.2960131
+9955	Underwater acoustic communications using time reversal	10.1109/joe.2005.862137
+10095	Acoustic (Underwater) Communications	10.1002/0471219282.eot110
+14774	Energy-Efficient Data Collection Over AUV-Assisted Underwater Acoustic Sensor Network	10.1109/jsyst.2017.2789283
+14967	Temporal resolutions of time-reversal and passive-phase conjugation for underwater acoustic communications	10.1109/joe.2003.811895
+17455	Infrasound associated with 2004-2005 large Sumatra earthquakes and tsunami	10.1029/2005gl023893
+21371	MACA-U: A Media Access Protocol for Underwater Acoustic Networks	10.1109/glocom.2008.ecp.165
+21773	Multiple-input-multiple-output coherent time reversal communications in a shallow-water acoustic channel	10.1109/joe.2005.850911
+25482	The source of infrasound associated with long-period events at Mount St. Helens	10.1029/2008jb006128
+25624	Battery-free wireless imaging of underwater environments	10.1038/s41467-022-33223-x
+25786	Energy Harvesting Hybrid Acoustic-Optical Underwater Wireless Sensor Networks Localization	10.3390/s18010051
+29495	Greedy Routing in Underwater Acoustic Sensor Networks: A Survey	10.1155/2013/701834
+35392	FDM Simulation of Seismic Waves, Ocean Acoustic Waves, and Tsunamis Based on Tsunami-Coupled Equations of Motion	10.1007/s00024-011-0430-z
+38153	Estimation of the rupture length and velocity of the Great Sumatra earthquake of Dec 26, 2004 using hydroacoustic signal	10.1029/2005gl022695
+38461	Time Reversal Receivers for High Data Rate Acoustic Multiple-Input-Multiple-Output Communication	10.1109/joe.2011.2166660
+40311	Development of Underwater Acoustic Modems and Networks	10.5670/oceanog.1993.06
+42245	Underwater acoustic communication using time reversal	10.1109/oceans.2001.968345
+43013	Evaluation of Redoubt Volcano's sulfur dioxide emissions by the Ozone Monitoring Instrument	10.1016/j.jvolgeores.2012.03.002
+43482	Heating of Jupiter's thermosphere by the dissipation of upward propagating acoustic waves	10.1016/s0019-1035(03)00078-2
+43570	Distributed CDMA-based MAC Protocol for Underwater Sensor Networks	10.1109/lcn.2007.98
+46798	Toward the Internet of Underwater Things: Recent Developments and Future Challenges	10.1109/mce.2020.2988441
+47621	A Cooperative Routing Protocol Based on Q-Learning for Underwater Optical-Acoustic Hybrid Wireless Sensor Networks	10.1109/jsen.2021.3128594
+51999	Underwater acoustic communication and the general performance evaluation criteria	10.1631/fitee.1700775
+53315	Enabling Sustainable Underwater IoT Networks With Energy Harvesting: A Decentralized Reinforcement Learning Approach	10.1109/jiot.2020.2990733
+55353	Fundamentals and Advancements of Magnetic-Field Communication for Underwater Wireless Sensor Networks	10.1109/tap.2020.3001451
+60728	Passive Time Reversal Acoustic Communications Through Shallow-Water Internal Waves	10.1109/joe.2010.2060530
+62208	OTFS underwater acoustic communications based on passive time reversal	10.1016/j.apacoust.2021.108386
+62209	Time-reversal processing for an acoustic communications experiment in a highly reverberant environment.	10.1121/1.1646397
+69225	Distributed Crash Free Media Access Control Protocol for Underwater Sensor Network	10.1109/icoei51242.2021.9452819
+69641	T waves from the great 1994 Bolivian deep earthquake in relation to channeling of S wave energy up the slab	10.1029/97jb02718
+72940	Recent Developments and Applications of Acoustic Infrasound to Monitor Volcanic Emissions	10.3390/rs11111302
+73884	Underwater-Art: Expanding Information Perspectives With Text Templates For Underwater Acoustic Target Recognition	10.1121/10.0015053
+74145	Sources and Levels of Ambient Ocean Sound near the Antarctic Peninsula	10.1371/journal.pone.0123425
+77569	Zones ofT-wave excitation in the NE Indian ocean mapped using variations in backazimuth over time obtained from multi-ch	10.1111/j.1365-246x.2004.02301.x
+79345	Energy Harvesting Techniques for Sustainable Underwater Wireless Communication Networks: A Review	10.1016/j.prime.2023.100265
+82928	Physical Layer Node Authentication in Underwater Acoustic Sensor Networks Using Time-Reversal	10.1109/jsen.2022.3142160
+83675	Should tsunami simulations include a nonzero initial horizontal velocity?	10.1186/s40623-017-0701-8
+83700	An Efficient Scalable Scheduling MAC Protocol for Underwater Sensor Networks	10.3390/s18092806
+84295	A peer-to-peer communication protocol for underwater acoustic communication	10.1109/oceans.1997.634374
+85469	Examination of time-reversal acoustics in shallow water and applications to noncoherent underwater communications.	10.1121/1.1570831
+86794	Observation and inversion of seismo-acoustic waves in a complex arctic ice environment	10.1121/1.401000
+88061	Time reversal receivers for underwater acoustic communication using vector sensors	10.1109/oceans.2008.5152072
+88072	Time reversal multiple-input/multiple-output acoustic communication enhanced by parallel interference cancellation.	10.1121/1.3664085
+88074	Intersymbol interference in underwater acoustic communications using time-reversal signal processing.	10.1121/1.1841692
+88913	Received signal strength based localization in inhomogeneous underwater medium	10.1016/j.sigpro.2018.08.004
+88919	Energy-Aware and Reliability-Based Localization-Free Cooperative Acoustic Wireless Sensor Networks	10.1109/access.2020.3006194
+88922	Energy-Efficient Target Tracking With UASNs: A Consensus-Based Bayesian Approach	10.1109/tase.2019.2950702
+90606	Effects of Pacific Summer Water layer variations and ice cover on Beaufort Sea underwater sound ducting.	10.1121/10.0003929
+93704	Basic Research on Time-Reversal Waves in Deep Ocean for Long Acoustic Communication	10.1143/jjap.44.4722
+93708	Chaos-Based Underwater Communication With Arbitrary Transducers and Bandwidth	10.3390/app8020162
+94162	Asymmetric Satellite-Underwater Visible Light Communication System for Oceanic Monitoring	10.1109/access.2019.2936422
+94648	Using Fast Frequency Hopping Technique to Improve Reliability of Underwater Communication System	10.3390/app10031172
+98382	Hydro-acoustic and tsunami waves generated by the 2012 Haida Gwaii earthquake: Modeling and in situ measurements	10.1002/2014jc010385
+99762	Time Reversal Based MAC for Multi-Hop Underwater Acoustic Networks	10.1109/jsyst.2018.2890101
+100790	CELR: Connectivity and Energy Aware Layering Routing Protocol for UANs	10.1109/jsen.2020.3039808
+100804	Single-Source Aided Semi-Autonomous Passive Location for Correcting the Position of an Underwater Vehicle	10.1109/jsen.2019.2892840
+101121	On the Lifetime of Compressive Sensing Based Energy Harvesting in Underwater Sensor Networks	10.1109/jsen.2019.2900427
+102959	Temporal and spatial dependence of a yearlong record of sound propagation from the Canada Basin to the Chukchi Shelf.	10.1121/10.0001970
+103110	Bionic Morse Coding Mimicking Humpback Whale Song for Covert Underwater Communication	10.3390/app10010186
+104205	Underwater Cooperative MIMO Communications using Hybrid Acoustic and Magnetic Induction Technique	10.1016/j.comnet.2020.107191
+104543	Throughput analysis of cognitive wireless acoustic sensor networks with energy harvesting	10.1016/j.future.2017.07.032
+106556	Experimental studies of applications of time-reversal acoustics to noncoherent underwater communications.	10.1121/1.1570832
+106568	Frequency-Domain Decision Feedback Equalization for Single-Carrier Transmissions in Fast Time-Varying Underwater Acousti	10.1109/joe.2020.3000319
+107109	M-ary Cyclic Shift Keying Spread Spectrum Underwater Acoustic Communications Based on Virtual Time-Reversal Mirror	10.3390/s19163577
+107762	Dual-Hop TDA-MAC and Routing for Underwater Acoustic Sensor Networks	10.1109/joe.2019.2933130
+108155	Energy Harvesting in Underwater Acoustic Wireless Sensor Networks: Design, Taxonomy, Applications, Challenges and Future	10.1109/access.2022.3230600
+108852	E 2 MR: energy-efficient multipath routing protocol for underwater wireless sensor networks	10.1049/iet-net.2018.5203
+110155	Optimal path shape for range-only underwater target localization using a Wave Glider	10.1177/0278364918802351
+110290	UNDERWATER ACOUSTIC COMMUNICATION USING A "VIRTUAL" ELECTRONIC TIME-REVERSAL MIRROR APPROACH
+111496	An underwater acoustic MAC protocol using reverse opportunistic packet appending	10.1016/j.comnet.2013.06.007
+111517	Underwater Wireless Optical Communication Systems: A Survey	10.1109/icsss49621.2020.9202150
+111528	Radius-based multipath courier node routing protocol for acoustic communications	10.1049/iet-wss.2017.0165
+111537	An Efficient and Robust Underwater Image Compression Scheme Based on Autoencoder	10.1109/joe.2023.3249243
+114225	Acoustic communications in an enclosure using single-channel time-reversal acoustics	10.1063/1.1445479
+114899	Autonomous underwater vehicles support for enhanced performance in the Internet of underwater things	10.1002/ett.4225
+115527	Comparison of Localization Free Routing Protocols in Underwater Wireless Sensor Networks	10.14569/ijacsa.2017.080356
+115553	Bayesian Multidimensional Scaling for Location Awareness in Hybrid-Internet of Underwater Things	10.36227/techrxiv.16571076
+118344	Multiuser underwater acoustic communication using single-element virtual time reversal mirror	10.1007/s11434-009-0155-x
+119066	E2MR: energy-efficient multipath routing protocol for underwater wireless sensor networks	10.1049/iet-net.2018.5203
+122656	Seismic airgun sound propagation in Arctic Ocean waveguides	10.1016/j.dsr.2018.09.003
+124316	EM-Based High Speed Wireless Sensor Networks for Underwater Surveillance and Target Tracking	10.1155/2017/6731204
+125711	Cognitive MIMO sonar based robust target detection for harbor and maritime surveillance applications	10.1109/aero.2009.4839469
+127633	Iterative channel estimation-based soft successive interference cancellation for multiuser underwater acoustic communica	10.1121/10.0005476
+127646	Symmetry Oriented Covert Acoustic Communication by Mimicking Humpback Whale Song	10.3390/sym11060752
+129142	Relationship between pressure variations at the ocean bottom and the acceleration of its motion during a submarine earth	10.1186/s40623-018-0874-9
+129201	High-Data-Rate Long-Range Underwater Communications via Acoustic Reconfigurable Intelligent Surfaces	10.1109/mcom.002.2200058
+129709	Acoustic sensor networks in the Internet of Things applications	10.1016/j.future.2018.05.019
+130308	CBDS2R: A Cluster-Based Depth Source Selection Routing for Underwater Wireless Sensor Network	10.1109/tsipn.2023.3299108
+130394	Energy-Efficient Routing Protocol in Underwater Acoustic Sensor Networks	10.1109/euc.2008.14
+132450	Probabilistic Spatially-Divided Multiple Access in Underwater Acoustic Sparse Networks	10.1109/tmc.2018.2877683
+132616	M-ary nonlinear sine chirp spread spectrum for underwater acoustic communication based on virtual time-reversal mirror m	10.1186/s13638-021-01995-3
+132626	Wireless information and power transfer for underwater acoustic time-reversed NOMA	10.1049/iet-com.2020.0053
+132633	A New IDMA System Based on CSK Modulation for Multiuser Underwater Acoustic Communications	10.1109/tvt.2020.2967429
+134258	Deep Joint Source-Channel Coding and Modulation for Underwater Acoustic Communication	10.1109/globecom46510.2021.9685931
+134277	Error probability analysis of OOK and variable weight MPPM coding schemes for underwater optical communication systems a	10.1364/osac.1.001131
+134859	Joint Relay Selection and Power Allocation for Time-Varying Energy Harvesting-Driven UASNs: A Stratified Reinforcement L	10.1109/jsen.2022.3203028
+135662	A TDMA MAC protocol for underwater acoustic sensor networks	10.1109/ycict.2009.5382438
+136996	Secret Key Generation From Route Propagation Delays for Underwater Acoustic Networks	10.1109/tifs.2023.3280040
+137927	Wideband multichannel time-reversal processing for acoustic communications in highly reverberant environments	10.1121/1.2211588
+138778	Enhanced Fully Generalized Spatial Modulation for the Internet of Underwater Things	10.3390/s19071519
+139613	Hybrid Acoustic, Wireless Optical and Fiber-optic Underwater Cellular Mobile Communication Networks	10.1109/icct.2018.8599957
+139650	Reliable and Opportunistic Transmissions for Underwater Acoustic Networks	10.1109/mnet.2018.1700280
+139759	A Routing Algorithm for Underwater Acoustic- Optical Hybrid Wireless Sensor Networks Based on Intelligent Ant Colony Opt	10.1109/jsen.2024.3386892
+140294	Design, Development, and Testing of a Smart Buoy for Underwater Testbeds in Shallow Waters	10.1109/ieeeconf38699.2020.9389065
+140819	Hybrid Windowing Adaptive FIR Filter Technique In Underwater Communication
+141043	A Directional Selective Power Routing Protocol for the Internet of Underwater Things	10.1155/2022/3846621
+141436	Analysis of Pressure and Acceleration Signals from the 2011 Tohoku Earthquake Observed by the DONET Seafloor Network	10.20965/jdr.2017.p0163
+143510	Quantifying iceberg calving fluxes with underwater noise	10.5194/tc-2019-247
+145736	6G: Ubiquitous Extending to the Vast Underwater World of Oceans	10.1016/j.eng.2021.07.017
+147284	Remote control system of a 6 DOF underwater robot	10.1109/iccas.2008.4694290
+150046	Multichannel time-reversal processing for acoustic communications in a highly reverberant environment.	10.1121/1.2011167
+150055	Time Reversal Signal Processing for Ultrasonic Communication through Metal Channels	10.1109/ultsym.2019.8926138
+151078	Massive MIMO for Underwater Industrial Internet of Things Networks	10.1109/jiot.2021.3073197
+151085	Secure Routing in Underwater Acoustic Sensor Networks based on AFSA-ACOA Fusion Algorithm	10.1109/icc45855.2022.9838802
+152177	Optimal geometric configuration of sensors for received signal strength based cooperative localization of submerged AUVs	10.1016/j.oceaneng.2020.107785
+155497	A mechanism of topology optimization for underwater acoustic sensor networks based on autonomous underwater vehicles	10.1177/1550147716686979
+156278	Improving Packet Delivery Performance in Water Column Variations through LOCAN in Underwater Acoustic Sensor Network	10.1155/2020/7960654
+156594	Time reversal acoustic communication for multiband transmission.	10.1121/1.3690965
+156599	A time-reversal based digital cancelation scheme for in-band full-duplex underwater acoustic systems	10.1109/oceansap.2016.7485471
+156609	Evaluation of effects of multipath and co-channel interference on time reversal multiple-input/multiple-output in underw	10.7567/jjap.57.07lg01
+158905	Mobile target localization based on iterative tracing for underwater wireless sensor networks	10.1177/1550147720940634
+158923	EEMCCP - A Novel Architecture Protocol Design for Efficient Data Transmission in Underwater Acoustic Wireless Sensor Net	10.22247/ijcna/2020/195674
+159700	Deep Q-Network-Based Cooperative Transmission Joint Strategy Optimization Algorithm for Energy Harvesting-Powered Underw	10.3390/s20226519
+166106	Study of Seasonal Acoustic Properties of Sea Water in Selected Waters of the Southern Baltic	10.1515/pomr-2016-0004
+166158	Underwater Communications for Video Surveillance Systems at 2.4 GHz	10.3390/s16101769
+166319	A Routing Protocol for Underwater Acoustic-Optical Hybrid Wireless Sensor Networks Based on Packet Hierarchy and Void Pr	10.1109/jsen.2023.3348757
+166966	Underwater Cultural Heritage as an Engine for Social, Economic and Cultural Development. State of Research at the Univer	10.3390/heritage4040151
+168158	Distributed MAC Protocols for Underwater Acoustic Data Networks	10.1109/vtcf.2006.428
+171298	Seismic and hydroacoustic observations from recent underwater events in the South Atlantic Ocean	10.1093/gji/ggaa291
+171574	DOA Estimation for Underwater Target by Active Detection on Virtual Time Reversal Using a Uniform Linear Array	10.3390/s18082458
+171597	Improving Passive Time Reversal Underwater Acoustic Communications Using Subarray Processing	10.3390/s17040937
+172847	Modeling Volcanic Eruption Parameters by Near-Source Internal Gravity Waves	10.1038/srep36727
+174196	Propagation of acoustic waves in the non-isothermal solar atmosphere	10.1002/asna.201412128
+174270	Energy Efficient Routing Algorithm for Void Avoidance in UWSN Using Residual Energy and Depth Variance	10.5121/ijcnc.2018.10405
+175306	Resource allocation for relay-aided underwater acoustic sensor networks with energy harvesting	10.1016/j.phycom.2019.01.006
+176533	Submarine volcanic activity, ocean-acoustic waves and internal ocean tides	10.1029/2005gl024001
+179875	Acoustic tomography in the Straits of Florida	10.1029/91jc00007
+180262	Multiuser communication using adaptive time reversal with moving transmitter	10.7567/jjap.57.07lc07
+180279	OFDM demodulation using virtual time reversal processing in underwater acoustic communication	10.1142/s0218396x15400111
+180280	Spatial and Time-Reversal Diversity Aided Least-Symbol-Error-Rate Turbo Receiver for Underwater Acoustic Communications	10.1109/access.2018.2805816
+180307	Bionic Covert Underwater Acoustic Communication Based on Time-Frequency Contour of Bottlenose Dolphin Whistle	10.3390/e24050720
+183297	LED-to-LED wireless communication between divers	10.21014/acta_imeko.v10i4.1177
+183308	A Comprehensive Review on Wireless Technologies and their Issues with Underwater Communications	10.1109/icccnt51525.2021.9579572
+183336	Data Gathering in UWA Sensor Networks: Practical Considerations and Lessons from Sea Trials	10.3390/jmse10091268
+183396	Block Cipher's Substitution Box Generation Based on Natural Randomness in Underwater Acoustics and Knight's Tour Chain	10.1155/2022/8338508
+184353	Cooperative Communication and Energy-Harvesting-Enabled Energy-Efficient Design of MI-Based Clustered Nonconventional WS	10.1109/jsyst.2019.2923859
+185228	ONR seafloor natural laboratories on slow- and fast-spreading mid-ocean ridges	10.1029/90eo00214
+188800	Wideband Ultrasonic Acoustic Underwater Channels: Measurements and Characterization	10.1109/tvt.2020.2973495
+189206	Analysis of Tidal Effect on Reciprocal Sound Propagation in Central Pacific Ocean	10.1143/jjap.47.4349
+189632	Passive time reversal communication with cyclic shift keying over underwater acoustic channels	10.1016/j.apacoust.2015.03.022
+192807	An Automated Underwater Wireless Communication System Using Li-Fi with IOT Support and GPS Positioning	10.1088/1742-6596/1770/1/012030
+192907	Particle System-Based Ordinary Nodes Localization With Delay Compensation in UWSNs	10.1109/jsen.2022.3149823
+193853	Underwater Channel Characterization to Design Wireless Sensor Network by Bellhop	10.12928/telkomnika.v14i1.2454
+195561	Compound compensation strategies for wireless data communications over the multimodal acoustic ocean waveguide	10.1109/48.486792
+198190	End-to-End Underwater Acoustic Communication Based on Autoencoder with Dense Convolution	10.3390/electronics12020253
+199846	Multiple-input multiple-output passive time reversal acoustic communication using filtered multitone modulation	10.1016/j.apacoust.2016.11.018
+199875	Node Authentication in Underwater Acoustic Sensor Networks Using Time-Reversal	10.1109/ieeeconf38699.2020.9389366
+199942	Environmental Model-Based Time-Reversal Underwater Communications	10.1109/access.2017.2724304
+199960	Exploiting dynamic sparsity for time reversal underwater acoustic communication under rapidly time varying channels	10.1016/j.apacoust.2020.107648
+199984	High-frequency S and S-coda waves at ocean-bottom seismometers	10.1186/s40623-023-01778-8
+203337	VLC for Underwater Operations: Li-Fi Solution for Underwater Short Range Communication	10.1109/iceeccot43722.2018.9001519
+203607	An Efficient Routing Protocol Based on Stretched Holding Time Difference for Underwater Wireless Sensor Networks	10.3390/s19245557
+203609	Evaluation of Wifi data transmission algorithms for short distance underwater communication	10.23919/oceans44145.2021.9705847
+204756	An Energy-Harvesting Aware Cluster Head Selection Policy in Underwater Acoustic Sensor Networks	10.1109/balkancom58402.2023.10168000
+206111	Real time underwater communications	10.1109/oceans.1994.364249
+211179	Joint virtual time reversal communications with an orthogonal chirp spread spectrum over underwater acoustic channel	10.1016/j.apacoust.2016.11.005
+211246	Experimental Demonstration of Long-Range Underwater Acoustic Communication Using a Vertical Sensor Array	10.3390/s17071516
+211274	Asymmetric underwater acoustic communication using a time-reversal mirror	10.1109/oceans.2000.882206
+212250	Enabling Underwater Acoustic Cooperative MIMO Systems by Metamaterial-Enhanced Magnetic Induction	10.1109/wcnc.2019.8885489
+213024	Performance Evaluation of a MIMO based Underwater Communication System under Fading Conditions	10.48084/etasr.3132
+215036	Self-Organized Fast Routing Protocol for Radial Underwater Networks	10.3390/s18124178
+215050	A novel algorithm to mitigate the effect of clipping in orthogonal frequency division multiplexing underwater communicat	10.1177/1550147717698472
+215128	Problems of Underwater Optical Links Modeling	10.1109/synchroinfo.2019.8813996
+215188	Adaptive Varying Contention Window MAC Protocol Based on Underwater Acoustic Propagation Delay	10.1109/jsen.2023.3270936
+215243	Autonomous Underwater Vehicle: 5G Network Design and Simulation Based on Mimetic Technique Control System	10.17762/ijcnis.v14i3.5566
+216562	IoT-based framework for optimizing energy efficiency and reliability in acoustic sensor networks using mobile sinks	10.1038/s41598-024-74664-2
+218515	A review of current routing protocols for ad hoc underwater acoustic networks	10.1109/icadiwt.2008.4664387
+218897	Remote hydroacoustic-infrasonic detection and characterization of Anak Krakatau eruptive activity leading to, during, an	10.1007/s00445-021-01468-x
+223148	Underwater acoustic classification using masked modeling-based swin transformer	10.1121/10.0016332
+223157	A Simulation Study for Long-Range Underwater Acoustic Networks in the High North	10.1109/joe.2019.2931853
+223161	Complex active sonar targets recognition using variable length deep convolutional neural network evolved by biogeography	10.1080/17455030.2022.2155319
+223728	Time Reversal Acoustic Communication Using Filtered Multitone Modulation	10.3390/s150923554
+223776	Joint Vector Sensor Beam Steering and Passive Time Reversal for Underwater Acoustic Communications	10.1109/access.2022.3183348
+225797	UW-SVC: Scalable Video Coding Transmission for In-Network Underwater Imagery Analysis	10.1109/mass.2019.00052
+228189	Doppler Shift and SFO Robust Synchronization for LoRa-Like Acoustic Underwater Communication	10.1109/access.2023.3334606
+228204	T-Phases Observed at the Ionian Seafloor: Seismic Source and Bathymetric Effects	10.1785/0220200096
+228208	Virtual Time-Reversal Mirror M-ary Spread-Spectrum Method for Underwater Acoustic Communications	10.1109/ieeeconf38699.2020.9389162
+228218	Connectivity on Underwater MI-Assisted Acoustic Cooperative MIMO Networks	10.3390/s20113317
+228240	Iterative Learning for Reliable Link Adaptation in the Internet of Underwater Things	10.1109/access.2021.3058981
+228302	Self-Organized Proactive Routing Protocol for Non-Uniformly Deployed Underwater Networks	10.3390/s19245487
+229792	Energy Harvesting for TDS-OFDM in NOMA-Based Underwater Communication Systems	10.3390/s22155751
+229907	Predicting the contribution of climate change on North Atlantic underwater sound propagation	10.7717/peerj.16208
+231067	A Delay-Tolerant MAC Protocol with Collision Avoidance for Underwater Acoustic Networks	10.1109/wicom.2009.5302623
+231156	A New Procedure for Simultaneous Navigation of Multiple AUV's	10.1109/oceans.2005.1640148
+231554	On efficient channel estimation for underwater acoustic OFDM systems	10.1145/1654130.1654133
+231640	Improving the Performance of Underwater Wireless Optical Communications by Pointing Adjustable Beam Arrays	10.1109/tvt.2022.3200885
+231718	Phase Modulation of Wave Radiated from Time Reversal Array	10.1143/jjap.44.4708
+232106	UAN - Underwater Acoustic Network	10.1109/oceans-spain.2011.6003652
+237196	The effect of internal waves on the sound propagation in the shelf zone of the sea of Japan in different seasons	10.1134/1.1983608
+237386	Hydroacoustic Measurements of the 2014 Eruption at Ahyi Volcano, 20.4°N Mariana Arc	10.1029/2018gl079983
+237842	Underwater Acoustic Communication Using Time-Reversal Self-Equalization
+237912	Time Reversal MIMO Architecture for Very Shallow Underwater Acoustic Communication	10.1109/oceanse.2007.4302221
+237931	Experimental Assessment of Different Receiver Structures for Underwater Acoustic Communications over Multipath Channels	10.3390/s120202118
+237954	Underwater Acoustic Communication by a Single-Vector Sensor: Performance Comparison Using Three Different Algorithms	10.1155/2018/2510378
+237960	Performance analysis of passive time reversal communication technique for multipath interference in shallow sea acoustic	10.7567/jjap.56.07jg04
+237984	Prefix-Free Frequency Domain Equalization for Underwater Acoustic Single Carrier Transmissions	10.1109/access.2017.2784388
+237990	Experimental Study on Performance Improvement of Underwater Acoustic Communication Using a Single Vector Sensor	10.1109/joe.2024.3374424
+242776	Teaching the Principles of Massive MIMO: Exploring reciprocity-based multiuser MIMO beamforming using acoustic waves	10.1109/msp.2016.2618914
+243010	Submerged Solar Energy Harvesters Performance for Underwater Applications	10.1109/itce.2019.8646459
+243045	Topology Optimization of Long-Thin Sensor Networks in Under-Ice Environments	10.1109/joe.2018.2861958
+243105	Noise-Based-Protection Message Dissemination Method for Insecure Opportunistic Underwater Sensor Networks	10.1109/tifs.2022.3167911
+244830	A Novel Harvesting-Aware RL-based Opportunistic Routing Protocol for Underwater Sensor Networks	10.1145/3479239.3485694
+244890	Throughput of a cooperative energy harvesting secondary user in cognitive radio networks	10.1002/ett.3060
+247902	Doppler Shift Compensation Using an LSTM-based Deep Neural Network in Underwater Acoustic Communication Systems	10.1109/oceanslimerick52467.2023.10244541
+254054	Bit Error Rate due to Moving Transmitter in Passive Time Reversal Underwater Acoustic Communication	10.1143/jjap.45.4862
+254060	A Time-reversal based CP-free OFDM system for underwater acoustic communication	10.1109/oceanse.2019.8867179
+254086	Time Reversal Ocean Acoustic Experiments At 3.5 kHz: Applications To Active Sonar And Undersea Communications	10.1063/1.1843048
+254088	Time Diversity Passive Time Reversal for Underwater Acoustic Communications	10.1109/access.2019.2898983
+260119	Acoustic Wave Analysis In Deep Sea And Shallow Water Using Bellhop Tool	10.1109/coa50123.2021.9519944
+260192	Underwater Data Transmission Using Frequency Shift Keying (FSK) Modulation with Bit Rate of 2400 bps	10.17933/bpostel.2020.180102
+260407	Underwater Acoustic Reconfigurable Intelligent Surfaces: from Principle to Practice	10.1109/mcomstd.2025.3572257
+260447	Design, Modelling and Analysis of Underwater Acoustic Backscatter Communications	10.1109/icc51166.2024.10623056
+263820	Non-linear modeling of underwater acoustic waves propagation for multi-receiver channels	10.1109/oceans.2003.178568
+264062	Seismic T-Wave Observations at Dense Seismic Networks	10.1785/0220200208
+264063	Real time low bit rate speech transmission through underwater acoustic channel	10.1109/oceanse.2005.1511733
+265176	HLSP/UWAC: A Hardware-in-Loop Simulation Platform for Underwater Acoustic Communication	10.1109/wicom.2010.5600922
+265783	Why is the H 3 + hot spot above Jupiter's Great Red Spot so hot?	10.1098/rsta.2018.0407
+265933	FDBUL: A Delay-Aware Full-Duplex MAC Protocol for Underwater Acoustic Sensor Networks	10.1109/jsen.2023.3290852
+271323	On-Demand Quantum Light Sources for Underwater Communications	10.1088/2633-4356/ad46d7
+272182	Signal Processing for Parametric Acoustic Sources Applied to Underwater Communication	10.3390/s20205878
+272199	Effects of tropical cyclones on underwater sound propagation	10.1121/1.4755283
+273023	Ray-based analysis of a time-reversal mirror for underwater acoustic communication	10.1109/icassp.2000.861160
+273036	Doppler estimation using time reversal mirror for underwater acoustic time-varying multipath channel	10.1109/icspcc.2017.8242406
+273041	Bidirectional equalization based on error propagation detection in long-range underwater acoustic communication	10.7567/1347-4065/ab1130
+273054	Experimental studies of time-reversal underwater acoustic communications	10.1109/oceanse.2009.5278140
+273069	Experiments for long-range high-rate underwater acoustic MIMO communication using adaptive passive time reversal	10.1109/ut49729.2023.10103409
+273078	Relating the performance of time-reversal-based underwater acoustic communications in different shallow water environmen	10.1121/1.3632078
+273091	An Underwater Time Reversal Communication Method Using Symbol-Based Doppler Compensation with a Single Sound Pressure Se	10.3390/s18103279
+273097	Time Reversal Aided Bidirectional OFDM Underwater Cooperative Communication Algorithm with the Same Frequency Transmissi	10.1155/2017/8242369
+273180	DNN-VTRM Channel Estimation for OFDM Underwater Acoustic Communication System	10.1109/access.2024.3518618
+276267	Low-Cost Underwater Wireless Communication System Development Using Piezo-Ceramic Transducer	10.1109/icasert.2019.8934646
+279839	Protocol to Exploit Waiting Resources for UASNs	10.3390/s16030343
+280097	Passive Underwater Event and Object Detection Based on Time Difference of Arrival	10.1109/globecom38437.2019.9014020
+280140	Hybrid Energy Efficient Routing Protocol for UWSNs	10.1109/iccis49240.2020.9257682
+280230	Underwater records of submarine volcanic activity: El Hierro (Canary Islands 2011-2012) eruption	10.1016/j.jvolgeores.2020.107097
+280508	Genesis and Propagation of Low-Frequency Abyssal T-Waves	10.1029/2024jc021518
+282485	The Spoofing Detection of Dynamic Underwater Positioning Systems (DUPS) Based on Vehicles Retrofitted with Acoustic Spea	10.3390/electronics10172089
+282707	Fear of the Dark: Exploring PV-Powered IoT Nodes for VLC and Energy Harvesting	10.1109/metrosea62823.2024.10765668
+284947	Adaptive Control for LED-Based Underwater Wireless Communications Using Visible Light	10.1587/transfun.e100.a.185
+285698	Feature Extraction of Underwater Acoustic Signal Target Using Machine Learning Technique	10.18280/ts.410319
+286339	A Framework for Multiple Object Tracking in Underwater Acoustic MIMO Communication Channels	10.3390/jsan6010002
+286655	Authenticated Key Exchange in Underwater Acoustic Sensor Networks based on Implicit Certificates: Performance Analysis	10.1109/it57431.2023.10078623
+292485	Node Deployment of Marine Monitoring Networks: A Multiobjective Optimization Scheme	10.3390/s20164480
+294521	Modelling Underwater Wireless Sensor Networks	10.5772/13144
+294538	A Modem Design for Underwater Acoustic Networking in the High North	10.1109/ucomms.2018.8493235
+294613	An Improved Time Delay Measurement Method for the Long-Distance Underwater Environment	10.3390/s23084027
+294634	The coordinated arctic acoustic thermometry experiment-CAATEX	10.1121/10.0015587
+294651	Examination of time-reversal acoustics in shallow water and applications to underwater communications
+294952	Spatiotemporal Analysis of Sonar Detection Range in Luzon Strait	10.3390/jmse12071191
+295567	Application of passive time reversal mirror in underwater acoustic communication
+295586	Algorithm and experimental verification of underwater acoustic communication based on passive time reversal mirror in mu	10.7776/ask.2016.35.3.167
+295627	Channel estimation and BER studies for an underwater acoustic OFDM system using time reversal mirror in shallow waters	10.1109/sympol.2011.6170526
+295634	Reversible Hardware for Acoustic Communications	10.1109/mcom.001.1900156
+295658	Channel Equalization Using Passive Time Reversal Mirror in Underwater Acoustic Communication	10.1109/icct.2006.341951
+295660	Mobile underwater acoustic communication based on passive time reversal	10.1109/icspcc.2017.8242620
+295683	Hybrid Carrier Underwater Acoustic Communication Based on Joint Time-Frequency Domain Equalization	10.1109/access.2019.2906085
+295685	The relationship of time-reversal and multi-channel decision feedback equalization in underwater acoustic communication	10.7567/1347-4065/ab0fff
+295692	Experimental demonstration of spatial division multiplexing multiple-input/multiple-output underwater acoustic communica	10.35848/1347-4065/acc6d9
+295698	Experimental demonstration on long-range time-reversal multiple-input/multiple-output underwater acoustic communication 	10.35848/1347-4065/ac4c06
+295703	Time reversal communication using vertical particle velocity and pressure signals in shallow water	10.1016/j.adhoc.2019.03.008
+295727	Study on Time Reversal Maximum Ratio Combining in Underwater Acoustic Communications	10.3390/app11041509
+295729	Joint Time Reversal Precoding and Spatial Diversity Technique for Acoustic Communication in Shallow Water Environment	10.22266/ijies2020.0229.22
+295737	Channel Estimation and Iterative Decoding for Underwater Acoustic OTFS Communication Systems	10.3390/jmse12091559
+295758	Time domain turbo equalization based on vector approximate message passing for multiple-input multiple-output underwater	10.1121/10.0024608
+295779	Modulation Recognition Method for Underwater Acoustic Communication Signals Based on Passive Time Reversal-Autoencoder w	10.3390/s23135997
+299434	Positioning Autonomous Underwater Vehicles at its Moving and Berthing	10.1109/rsemw58451.2023.10202151
+299502	A Comparative Study of Underwater Wireless Optical Communication for Three Different Communication Links
+299516	Performance Evaluation of Dual Polarization Coherent Detection Optical for Next Generation of UWOC Systems	10.1109/csase48920.2020.9142086
+299530	On the use of Doppler-shift estimation for simultaneous underwater acoustic localization and communication	10.1109/oceanse.2019.8867265
+303838	Hydro-Acoustic Wave Generation during the Tohoku-Oki 2011 Earthquake	10.1061/9780784480311.003
+304252	Performance Comparison of Vector Based Forwarding and Depth Based Routing in Underwater Wireless Sensor Networks	10.1109/bigdataservice58306.2023.00014
+304255	Utilization of Multi-Sink Architectures for Lifetime Maximization in Underwater Sensor Networks	10.1109/menacomm46666.2019.8988521
+304267	AquaStream: Multihop Multimedia Streaming Over Acoustic Channel in Severely Resource-Constrained IoT Networks	10.1109/jiot.2021.3133341
+304423	Survey of Radio Propagation Models for Acoustic Applications in Underwater Wireless Sensor Network	10.2174/2210327909666191127093403
+304628	Comparison of Doppler Effect Estimation Methods for MFSK Transmission in Multipath Hydroacoustic Channel	10.1109/access.2024.3385441
+304668	Rolling Shutter-Based Underwater Optical Camera Communication (UWOCC) with Side Glow Optical Fiber (SGOF)	10.3390/app14177840
+307101	Multilayered energy harvesting and aggregation in underwater sensor acoustic networks for performance enhancement	10.1109/icett.2016.7873769
+310281	Routing strategies for dual-hop TDA-MAC : Trade-off between network throughput and reliability
+310383	Analog field-scale acoustic study of volcanic eruption directivity using a tiltable liquid nitrogen-charged water cannon	10.1186/s40623-022-01732-0
+310834	Modeling a shallow water acoustic communication channel using environmental data for seafloor sensor networks	10.1002/wcm.851
+310961	Real-Time and Ultra-High Definition Video Transmission in Underwater Wireless Optical Networks	10.25781/kaust-f49q5
+312861	Topology Optimization Control with Balanced Energy and Load in Underwater Acoustic Sensor Networks	10.21307/ijssis-2017-431
+312930	Topology Optimization Based on Balanced Network Energy and Load in Underwater Acoustic Sensor Network	10.1109/wicom.2010.5600832
+316466	T-wave propagation from the Pacific to the Atlantic: The 2020 M7.4 Kermadec Trench earthquake case.	10.1121/10.0008939
+316487	Estimation of Sound Speed Profile from MODAS and Its Effect on Sound Propagation in the South China Sea	10.1109/oceanse.2019.8867546
+316588	PTA-Sync: Packet-Train-Aided Time Synchronization for Underwater Acoustic Applications	10.3390/app13020978
+316608	Investigation of Parameters Affecting Underwater Communication Channel	10.21272/jes.2020.7(1).f4
+316689	Effects of Water Column Variations on Sound Propagation and Underwater Acoustic Communications	10.3390/s19092105
+316891	AUV Trajectory Learning for Underwater Acoustic Energy Transfer and Age Minimization	10.1109/jiot.2025.3547733
+317699	Time-reversal multi-user underwater acoustics communication in shallow water
+317708	Time reversal pulse position modulation communication in shallow water acoustic channels	10.1016/j.apacoust.2021.108249
+317812	Experimental Measurement of Time Reversal-OFDM Technique for Underwater Acoustic Communication in the Presence of Gaussi	10.1109/icoiact46704.2019.8938540
+317817	Sustained underwater acoustic communications with environmental-based time-reversal.	10.1121/1.5058119
+317824	High-rate multiple-input/multiple-output communication with adaptive time reversal demonstrated in tank experiments	10.7567/1347-4065/ab19a7
+317845	Time Reversal precoder: An efficient tool for more reliable underwater acoustic communication	10.1109/oceans-yeosu.2012.6263634
+317851	Covert Underwater Acoustic Communication based on Ocean Ambient Noise	10.1109/coa50123.2021.9520074
+317861	A Geometry-Based Underwater Acoustic Channel Model for Time Reversal Acoustic Communication	10.1109/isitia.2018.8711067
+317872	Time reversal based channel tracking for underwater acoustic communications	10.1145/2398936.2398970
+317878	Performance improvement of underwater acoustic communication using ray-based blind deconvolution in passive time reversa	10.7776/ask.2016.35.5.375
+317883	Sparse decision feedback equalization for underwater acoustic channel based on minimum symbol error rate	10.1016/j.ijnaoe.2021.07.004
+317907	Image Transmission with Joint Time Reversal and OFDM in Underwater Acoustic Environment	10.1088/1742-6596/1179/1/012154
+317914	PASSIVE TIME REVERSAL PROBE-SIGNAL CAPTURE OPTIMIZATION FOR UNDERWATER COMMUNICATIONS
+317929	Time Reversal Acoustic approach for non-lethal swimmer deterrent	10.1109/wssc.2010.5730287
+317957	Passive time reversal acoustics for horizontal shallow water acoustic communication to mitigate the effect of intersymbo	10.1016/j.apacoust.2020.107783
+322489	Transmission of Multimedia Data in Underwater Terrain using Acoustic Waves	10.1109/iciccs51141.2021.9432077
+328181	Time-Efficient High-Rate Data Flooding in One-Dimensional Acoustic Underwater Sensor Networks	10.3390/s151127671
+328625	Remote Seismoacoustic Constraints on the January 2022 VEI 4 Eruption in Tonga	10.1785/0220220233
+328650	An Updated Junction Tree-Based Routing for Underwater Acoustic Networks	10.1109/ficloud58648.2023.00024
+328677	Performance Evaluation of MAC Protocols with Multi-Sink for Mobile UWSNs	10.5815/ijcnis.2019.07.01
+328680	A Heterogeneous Glider System with Underwater Acoustic Communication and Positioning	10.2478/pomr-2024-0045
+328734	Compensation of INS/LBL Navigation Errors in a Polynomial Sound-Speed-Profile	10.5614/j.eng.technol.sci.2022.54.2.11
+328736	A Survey on Non-Orthogonal Multiple Access with Energy Harvesting for Underwater Acoustic Sensor Networks	10.2139/ssrn.3833922
+328746	Modeling of a High-Frequency Hydroacoustic Communication Channel in Shallow Water of the Black Sea	10.1109/dspa48919.2020.9213278
+328774	E2RIC: Energy-Efficient Receiver-Initiated Cooperative MAC Protocol for IoUT Networks	10.1109/ictp53732.2021.9744149
+329161	Optimizing Underwater Acoustic Sensor Networks: Insights from Energy-Efficient, Reliable, and Void Issue-Based Routing P	10.1109/gcwot63882.2024.10805672
+329168	Low Probability of Detection Constrained Covert Underwater Acoustic Communication Receiver Using Autoencoders	10.1109/tcomm.2025.3634268
+329186	A Comprehensive Survey on Underwater Acoustic Target Positioning and Tracking: Progress, Challenges, and Perspectives
+332494	Joint optimization for throughput maximization in underwater acoustic networks with energy harvesting	10.1007/s12083-021-01171-w
+335829	Hydroacoustic Waves Measured during the 2012 Negros-Cebu Earthquake	10.1061/(asce)ww.1943-5460.0000454
+335857	Channel Q function and capacity	10.1109/oceans.2005.1639775
+335986	Anomalies of zenith tropospheric delay following the Mw 7.8 Haida Gwaii earthquake	10.5194/nhessd-2-3533-2014
+336563	Channel characterization for high-frequency acoustic communications	10.1121/1.4744679
+337043	An improved BEB algorithm for MAC protocol of underwater sensor networks	10.1109/icbnmt.2009.5347789
+337205	Arctic acoustics ultrasonic modeling studies
+338296	Low-Power Based Coherent Acoustic Modem for High-Speed Communication in Underwater Sensor Networks	10.1587/transcom.e92.b.3931
+338403	Development of a reconfigurable underwater acoustic networking testbed	10.1145/2398936.2398991
+339053	Underwater multi-hop target tracking algorithm based on bidirectional modified sound speed profile model	10.1016/j.oceaneng.2024.119725
+339097	Special topic on Physics and Modeling of Tsunamis	10.1063/5.0182606
+339192	Robust receiver design for RF communication and underwater acoustic communication	10.32469/10355/8879
+339492	Contrasting T-Phase and P-Wave Patterns from the 2015 and 2017 Eruptions of the Submarine Volcano Kick-‘em-Jenny: Influe	10.1785/0120220101
+339967	Design of Deep Learning Acoustic Sonar Receiver with Temporal/ Spatial Underwater Channel Feature Extraction Capability	10.46604/ijeti.2023.13057
+340084	Design of a Deep Learning-Based Underwater Acoustic Sensor Transceiver	10.1109/jsen.2024.3357512
+342906	Coupling between turbulence and solar-like oscillations: a combined Lagrangian PDF/SPH approach. I -- The stochastic wav	10.1051/0004-6361/202141483
+344425	Localization of underwater moving sound source based on time delay estimation using hydrophone array	10.1088/1742-6596/776/1/012075
+344463	Ray-Model-Based Routing for Underwater Acoustic Sensor Networks Accounting for Anisotropic Sound Propagation	10.1587/transcom.e96.b.2060
+344650	Joint Semantic-Physical Neural Network for Underwater Communication	10.1109/miot.2025.3592953
+345766	Underwater acoustic OFDM channel equalization based on virtual time reversal mirror
+345779	The application of a virtual time reversal mirror to upstream communication of underwater acoustic networks
+345809	Research on Time Reversal Spread Spectrum Underwater Acoustic Communication under Low SNR: Research on Time Reversal Spr	10.3724/sp.j.1146.2011.01410
+345849	Underwater acoustic MIMO communication based on active time reversal	10.1109/primeasia.2009.5397452
+345858	Single-carrier block transmission in time reversal shortened underwater acoustic channels	10.1145/2532378.2532422
+345859	Reversibility in space, time, and computation: the case of underwater acoustic communications	10.1007/978-3-319-99498-7_25
+345887	Estimation of time reversal target DOA over underwater acoustic multipath time-varying channels	10.1109/chinasip.2014.6889354
+345895	Bionic Covert Underwater Acoustic Communication Based on Dolphin Whistle with Time-delay	10.1109/iccc52777.2021.9580396
+345904	Selective time reversal receiver for shallow water acoustic MIMO communications	10.1109/oceans-taipei.2014.6964573
+345929	Long-Range Underwater Communication Based on Time Reversal Processing Using Various Diversity Methods	10.3390/s22093138
+345932	Underwater acoustic communication based on virtual time reversal and sweep-spread carrier	10.1109/oceansap.2016.7485563
+345948	Vector Hydrophone Passive Time Reversal for Underwater Acoustic Communications	10.1109/oceanschennai45887.2022.9775270
+345963	Covert Underwater Acoustic Communication without Repeating Patterns	10.1145/3491315.3491332
+345984	Time reversal methods for high frequency multiple-input/multiple-output underwater acoustic communication	10.1121/1.4830725
+346006	Frequency-hopping acoustic communication in shallow water: Synchronization with time-reversal and united frame structure	10.1109/oceans-taipei.2014.6964317
+346038	Algorithm and Experimental Verification of Underwater Acoustic Communication Based on Passive Time-Reversal Mirror	10.7776/ask.2014.33.6.392
+346077	Joint Time-Reversal Space-Time Block Coding and Adaptive Equalization for Filtered Multitone Underwater Acoustic Communi	10.3390/s20020379
+346079	Bidirectional joint iteration adaptive estimation of underwater acoustic channel	10.1016/j.apacoust.2024.110440
+352154	Research on Underwater Communication Based on Acoustic Wave	10.1109/icicta49267.2019.00079
+352222	Assessing the performance of different TCP congestion mechanisms in underwater wireless sensor networks	10.1504/ijvics.2020.10029233
+352272	MUD in an Underwater Network Using Bioinspired Binary Tunicate Swarm Optimizer	10.1109/icidea64800.2025.10963335
+360261	Latency-optimal virtual backbone construction with acoustic communication in underwater sensor networks	10.1177/1550147717740267
+360266	Capacity Estimation of the Very Short-Range Electromagnetic Underwater Channel Based on Measurements	10.1155/2014/318421
+360270	The Impact of TCP Packet Size and Number of TCP Connections in Underwater Wireless Sensor Networks	10.1109/icacce.2018.8458063
+360321	Wedge Inelasticity and Fully Coupled Models of Dynamic Rupture, Ocean Acoustic Waves, and Tsunami in the Japan Trench: T	10.1029/2025jb032410
+360324	An Approach to Mitigate Fading Issues for Underwater Communication using MIMO-OFDM-IDMA Scheme	10.17485/ijst/2016/v9i40/101535
+360434	CDMA for Underwater Acoustic Communication
+360482	A localization approach for autonomous underwater vehicles: A ROS-Gazebo framework
+360532	Impulse Response Shortening in TDOA Algorithm for Underwater Acoustic Localization	10.46300/9106.2021.15.175
+360647	Underwater Acoustic Communication based Coastal Surveillance System	10.1109/silcon55242.2022.10028969
+360654	A Systematic Overview of Underwater Wireless Sensor Networks: Applications, Challenge and Research Perspectives	10.30564/jcsr.v5i2.5478
+360664	Evaluation of Shallow Underwater Acoustical Communication Model for Attenuation and Propagation Loss for Aqueous Solutio	10.1109/icraecc43874.2019.8995039
+360671	Supervised Learning for Performance Prediction in Underwater Acoustic Communications	10.1109/ieeeconf38699.2020.9389191
+360715	Audio, Video, Image, Text Data Transmission in Undersea using Light Fidelity	10.1109/icwite59797.2024.10502600
+360784	Cooperative Localization of Asynchronous AUVs With Compensation for the Acoustic Wave Bends	10.1109/lsp.2024.3445709
+360862	Pressure Waves and Tephra Dispersal from Volcanic Explosions: Models, Observations, and Instrumentation	10.18122/td/1468/boisestate
+365807	Energy Harvesting in NOMA based UAV-Acoustic system	10.1109/indicon59947.2023.10440918
+365874	Comparative Analysis of Underwater Positioning and Navigation Systems	10.1109/uemcon53757.2021.9666718
+365994	EH-DBR: Energy Harvesting Depth Based Routing for Underwater Sensor Networks	10.4108/eai.10-4-2018.154451
+370956	Research on bandwidth efficient underwater acoustic communications	10.1109/tencon.2010.5686604
+371822	Volcanogenic tsunami on January 15, 2022: insights from deep-ocean measurements	10.5194/egusphere-egu22-13591
+373355	Measurement of angular power profile at an array receiver in a shallow underwater acoustic channel	10.1121/1.2935886
+373649	Estimation and Identification of Neighbours in Wireless Networks Considering the Capture Effect and Long-delay
+376519	Topology-based Secret Key Generation for Underwater Acoustic Networks	10.1109/ucomms50339.2021.9598062
+376708	Blind channel estimation of underwater acoustic waveguide impulse responses using marine mammal vocalizations
+376932	Under-ice shallow-water sound propagation and communication in the Baltic Sea	10.1121/1.4805909
+382316	Effects of water temperature inversion layer on underwater sound propagation in the East China Sea	10.7567/jjap.56.07jg05
+382344	Effect of tide on sound propagation in the shelf zone of the Sea of Japan	10.1134/1.1310377
+382410	Autonomous Identification and Tracking of Thermoclines with a Vertical Profiler using Extremum Seeking Control	10.23919/oceans40490.2019.8962699
+382444	Belief propagation-based cooperative localization for quasi-synchronous UWSNs with sound propagation speed uncertainty	10.1109/icspcc.2017.8242628
+382530	Using ice-ocean environment from GECCO reanalysis into Bellhop to better understand sound propagation in the Fram Strait	10.1121/2.0001513
+382575	Underwater sound speed profile parameters estimation in asynchronous network	10.1002/ett.4613
+382577	Comparative analysis of OFDM in AWGN & Local Acoustic Channel	10.1109/khi-htc60760.2024.10482158
+382592	Ambient Noise in the Canadian Arctic	10.1007/978-3-030-44975-9_6
+382773	Methods of Frequency Synchronization of OFDM Signals in an Underwater Acoustic Channel	10.18698/0236-3933-2019-4-62-70
+384402	The union of time reversal and turbo equalization on underwater acoustic communication
+384439	A study of underwater acoustic communication based on the joint processing of passive time reversal and adaptive equaliz
+384446	A variable parameter sparse adaptive equalizer with passive time-reversal preprocessing for single-carrier underwater ac	10.1016/j.apacoust.2025.110714
+384447	Underwater Acoustic Communication Base on Mary Hyperbolic Frequency Modulated-Binary Orthogonal Keying using a Passive T
+384479	Application of OFDM-CDMA in Multi-user Underwater Acoustic Communication Based on Time Reversal Mirror	10.1007/978-981-10-6388-6_27
+384536	Time reversal acoustic communication with concatenated reed-solomon code	10.1109/oceans-yeosu.2012.6263544
+384556	Passive time reversal based hybrid time-frequency domain equalizer for underwater acoustic communication	10.1109/icspcc.2016.7753713
+384565	Implementation of Acoustic Communication in Under Water Using BPSK	10.9790/2834-09157381
+384571	Performance Analysis of Time Reversal Underwater Acoustic Communication	10.1109/oceanslimerick52467.2023.10244455
+384574	Implementation and evaluation of the time reversal OFDM underwater acoustic speech communication system	10.1109/oceansap.2016.7485479
+384592	Node Authentication for Underwater Sensor Networks Based on Time Reversal and LinUCB	10.1109/oceanslimerick52467.2023.10244452
+384614	Comparison of Passive Time Reversal communication technique with Extended Kalman Filter for estimation of Shallow water 	10.1109/icccs49678.2020.9277452
+384689	Mean Doppler Compensation for SIMO Turbo Equalization in Underwater Acoustic Communications	10.1109/icspcc46631.2019.8960743
+384691	Low probability of detection underwater communications using a vector sensor	10.1109/ucomms56954.2022.9905685
+384700	Underwater acoustic communication in time-varying channel environment based on passive time reversal	10.1121/1.4950189
+384734	Time reversal based frequency-domain equalization for underwater acoustic single-carrier transmissions	10.1121/1.5036431
+384747	Temporal resolutions of time-reversal and passive-phase conjugation for underwater acoustic communications. II. The effe	10.1121/1.4779582
+384748	Research on Passive Positioning Technology of Time Reversal Mirror Based on Submerged Single Vector Sensor	10.1109/coa50123.2021.9519970
+384754	Resolving Shallow Moment Releases of Megathrust Earthquakes by Empirical Green’s Function-Based Inversions: A New Approa	10.1029/2021jb023765
+384793	A time-reversal suboptimal detector for underwater acoustic barriers	10.1109/oceans.2008.5151859
+384825	Virtual MIMO Transmissions for Underwater Acoustic Communications with Moving Platforms	10.1145/3366486.3366532
+394651	Robust Doppler compensation for low frequency underwater communications	10.1121/10.0023450
+394681	Doppler Shift Determination Methods Dedicated to MBFSK Modulation	10.61822/amcs-2025-0033
+394754	Evaluating the Effectiveness of the Aloha and Variations of the Aloha Medium Access Control Protocol for Underwater Comm	10.1109/gtsd62346.2024.10674913
+407376	Time synchronization in underwater acoustic sensor networks	10.5821/dissertation-2117-105563
+407497	Underwater Acoustic Communication using QPSK Modulation Method	10.5954/icarob.2022.os29-3
+407630	Scalable Underwater Wireless Sensor Networks using Autonomous Underwater Vehicles for Real - Time Applications	10.1109/ctems.2018.8769125
+407636	Underwater Wireless Communication Network By Magnetic Field Using Sparse Sensing	10.1109/icisaa62385.2024.10829175
+407639	Demo: Bi-static Scatter Underwater Acoustic Communications	10.1145/3567600.3569548
+407664	Achieving Time Diversity by Using Packet-Repetition Based Scheme in Translational Acoustic-RF Channels	10.1109/oceans51537.2024.10682198
+407829	A Scheduled and Slotted MAC Protocol for Underwater Acoustic Networks	10.1109/gtsd54989.2022.9989205
+407835	LAVR: link failure avoidance and void recovery routing protocol for underwater sensor networks	10.1504/ijsnet.2020.10034052
+407966	Safety of GNSS-Like Underwater Positioning Systems	10.20944/preprints201909.0052.v1
+408035	Dynamical Core Damping of Thermal Tides in the Martian Atmosphere	10.1175/jas-d-22-0026.1
+408045	Disruption Tolerant Networks for Underwater Communications
+408064	A Novel Initialization Method for Hybrid Underwater Optical Acoustic Networks	10.1109/mnet.2025.3545347
+408084	Integrated Optical Wireless Positioning and Communication Across Air-Water Interface	10.1145/3631726.3631755
+408085	Development of an Energy-Efficient and Enhanced Packet Forwarding Routing Scheme in Underwater Wireless Sensor Network	10.1109/ic-cgu58078.2024.10530824
+408089	Underwater acoustic localization using a modular differentiable model for acoustic wave propagation	10.1121/10.0011171
+408090	Avoiding Routing Voids With Selective Transmission Power in Underwater Wireless Sensor Networks	10.1109/jeeit53412.2021.9634123
+408175	Improving the efficiency of channel evaluation during high-speed data transmission in underwater acoustic communication 	10.18127/j00338486-202407-09
+408289	Hybrid long-period volcanic events observed in off Nicobar region, the Andaman Sea from a passive OBS experiment	10.5194/egusphere-egu2020-654
+408552	Underwater Data Transmission using LI-FI	10.55041/ijsrem46382
+408775	MMFFNet: Multi-Node Fusion Network for Passive Fusion Detection of Underwater Acoustic Communication Signals	10.1109/lcomm.2025.3566281
+408820	Underwater Acoustic Target Classification Using Convolutional Neural Network Combined with Continuous Wavelet Transform	10.21553/rev-jec.363
+408886	Comparative Analysis of Deep Learning Techniques for Passive Underwater Acoustic Target Recognition: Overview, Challenge	10.14569/ijacsa.2025.0160615
+408928	Evaluating the effectiveness of Doppler frequency shift determination using pilots in broadband transmission	10.24425/ijet.2024.149611
+409164	Using the Sound of Scrambled Images for Innovative IoT Underwater Data Transmission	10.53433/yyufbed.1623589
+409180	Numerical simulations of oscillations for axisymmetric solar backgrounds with differential rotation and gravity
+409187	An Adaptive Clustering Routing Algorithm With High Survivability Based on Dynamic Hierarchical Head Backup for Underwate	10.1109/jsen.2026.3670110
+415080	Decadal scale trends in temperature, salinity, and sound speed in the Beaufort Sea since 1976	10.1121/10.0018033
+415123	Error correction of the underwater inertial navigation system using movable surface acoustic reference stations	10.1109/ut.2011.5774170
+416376	Design and Performance Analysis of Hybrid Energy Harvesting and WSN Application for More Life Time and High Throughput	10.46300/9106.2022.16.85
+422841	A Node Grouping Method for Transmission Power Saving in Underwater Acoustic Sensor Network
+423186	A receiver structure for coherent reception of M-ary orthogonal spread spectrum acoustic communications at very low SNR 
+424664	Reliable underwater acoustic video transmission towards human-robot dynamic interaction
+425172	A Study on Detecting T-Phase for Tsunami Warning System	10.2208/kaigan.66.1321
+425557	Cooperative Protocol for Medium Access Control in Underwater Acoustic Sensor Networks	10.1201/9781315156477-10
+425619	Lake testbed for mobile acoustic communications and networking	10.1121/10.0019105
+427043	MULTICARRIER UNDERWATER ACOUSTIC COMMUNICATION - A SURVEY	10.15623/ijret.2014.0313009
+427457	Cooperative, Cognitive and Coordinated Communications for Underwater Acoustic Networks
+428321	THE ARCTIC CHANNEL: AN ACOUSTIC WAVEGUIDE	10.25144/23581
+428436	A Comparison of Two Data Delivery Schemes for Underwater Sensor Networks	10.1109/oceanse.2007.4302193
+428547	Underwater channel estimation and multiple object tracking using embedded computing	10.1109/mwscas.2017.8052892
+428915	Underwater acoustic sparse aperture system performance: Using transmitter channel state information for multipath & inte	10.1109/oceanse.2009.5278156
+431563	Underwater wireless communication using TCP/IP	10.1504/ijiitc.2022.129109
+431648	Authenticated Encryption for Janus-Based Acoustic Underwater Communication
+433050	Simulation and Modeling of Underwater Acoustic Communication Channels With Wide Band Attenuation and Ambient Noise	10.22215/etd/2015-11090
+433103	Source mechanism of impulsive seafloor events that track submarine lava flows	10.1126/sciadv.adk3942
+433260	The seismic and hydroacoustic stations on Socorro Island: Early results	10.22201/igeof.00167169p.2007.46.1.2149
+433514	A Robust Parameter Balanced Clustering and Source Node Selection for Enhancing Underwater Wireless Sensor Network Perfor	10.22266/ijies2025.0430.03
+433550	Volcano Tsunamis and their effects on moored vessels safety: The 2022 Tonga event	10.5194/egusphere-2024-663
+433585	The global reach of gravity waves at the stratospheric speed limit from the 2022 Hunga Tonga volcanic eruption	10.5194/egusphere-egu22-10645
+433595	T-Phase Observations from the May 1999 Ascension Island Experiment
+434483	An Energy-Saving MAC Protocol for Underwater Acoustic Sensor Networks Based on TDMA	10.1109/spic62469.2024.10691408
+434639	Reinforcement learning-based link adaptation in long delayed underwater acoustic channel	10.1051/matecconf/201928307001
+434917	PSO Based Topology Optimization for Underwater Acoustic Sensor Network	10.1145/3631726.3631762
+440713	A Novel Initialization Method for HybridUnderwater Optical Acoustic Networks	10.1109/mnet.2025.3545347
+444004	Time-Space Characteristics Simulation and Analysis of Acoustic Channel in Shallow Waters	10.1109/icspcc59353.2023.10400299
+444036	Multipath of sound propagation in shallow water and underwater spread spectrum communication	10.1121/1.4744800
+444060	Simulation of Climate Change Impact on Underwater Acoustic Transmission Loss	10.1109/oceans51537.2024.10682356
+444149	Comparison of Bi-Directional Sound Propagation in a Current Rip Region between Tsugaru Warm Eddy and Oyashio Cold Water 	10.3135/jmasj.43.53
+444372	Long-range hydroacoustic observations of the Monowai Volcanic Centre as a proxy for seasonal variations in sound propaga	10.5194/egusphere-egu2020-18440
+444384	Effect produced on sound propagation by an internal temperature front moving over the shelf	10.1134/s1063771006050162
+444428	A Passive Time Reversal Method with a Metamodel for Underwater Source Localization	10.3390/jmse13061082
+444566	Short-term fluctuations in the ambient noise field at an Arctic chokepoint horizontal line array	10.1121/1.5068019
+444585	Prototype of positioning system for automatic motion control of underwater robot	10.1109/oceans-taipei.2014.6964319
+444591	Characteristics of the Arctic environment in the southern Beaufort Sea from Ice Exercise data	10.1121/1.5067533
+447174	Study of the interference reducing capability of time reversal techniques in underwater acoustic MIMO systems
+447212	Theoretical Development and Experimental Investigation of Underwater Acoustic Communication for Multiple Receiving Locat
+447322	MIMO Communication Based on Adaptive Passive Time Reversal in Deep Water	10.1109/icufn.2019.8805915
+447333	Bidirectional Equalization for Long-Range Underwater Acoustic Communication in BLAC18	10.1109/icufn.2019.8806035
+447338	Experimental Demonstration of Underwater Acoustic Communication over Deep-sea Channel	10.1109/icsidp47821.2019.9173435
+447344	GMSK modulation for reverberation limited underwater acoustic time reversal mirror based communication	10.1109/sympol.2011.6170525
+447360	Research on Multiple-input multiple-output spread spectrum underwater acoustic communication∗	10.1145/3491315.3491346
+447399	Locating Ships Using Time Reversal and Matrix Pencil Method by Their Underwater Acoustic Signals	10.3390/s21155065
+447406	Influence of underwater acoustic multipath structure on time reversal passive detection	10.1109/icspcc.2012.6335649
+447418	Bio-inspired Covert Underwater Acoustic Communication Using Cetacean Whistle	10.1109/icspcc52875.2021.9564860
+447447	A differential cyclic shift keying spread spectrum in underwater acoustic communication	10.1145/3291940.3291977
+447448	Simplex underwater acoustic communications using passive time reversal	10.2991/iiicec-15.2015.336
+447465	Experimental demonstration of high spectral efficiency MIMO underwater acoustic communication using adaptive passive tim	10.1109/oceanslimerick52467.2023.10244385
+447471	Active acoustic time reversal for underwater acoustic barriers	10.1121/1.4782488
+447472	Time Reversal in Underwater Acoustic Communications	10.5120/8318-1951
+447479	Investigation of a channel tracking based time reversal processing for underwater acoustic communication	10.35848/1347-4065/ab7f1d
+447487	CS-Based Channel Estimation for Underwater Acoustic Time Reversal FBMC System	10.1109/iccc47050.2019.9064473
+447522	A DFnT-Based Orthogonal CSS Method for Underwater Acoustic Communication	10.1109/icccas62034.2024.10652791
+447544	Underwater non-lethal weapon based on principles of time reversal acoustics	10.1121/1.4789475
+447599	High-Rate Underwater Acoustic MIMO Communication Using Adaptive Passive Time Reversal: Demonstrations in Shallow Water C	10.61782/fa.2023.0083
+447602	Underwater vector sensor communication in KOREX-17	10.1121/1.5068395
+447607	Medium Access Control mechanism for Multi-hop Underwater Acoustic Networks utilizing time reversal	10.23919/oceans.2015.7404366
+447630	Orthogonal frequency-division multiplexing underwater acoustic communications with time reversal processing	10.1121/1.4708083
+447647	Multiuser and multiple-input-multiple-output underwater acoustic communication using time reversal	10.1121/1.4970208
+447654	Underwater Acoustic Communication Channel Modeling Regarding Magnitude Fluctuation Based on Ocean Surface Scattering The	10.7776/ask.2013.32.2.116
+447700	Multiple-Input-Multiple-Output Filtered Multitone Time Reversal Acoustic Communications Using Direct Adaptation-Based Tu	10.3390/s23136081
+447718	Virtual Space-Time DiversityTurbo Equalization Using Cluster Sparse Proportional Recursive Least Squares Algorithm for U	10.3390/app131911050
+447727	Real-time monitoring of coastal current and throughflow by ocean acoustical tomography with a time reversal responder	10.1121/1.4969812
+447738	Implementation Adaptive Decision Feedback Equalizer for Time-Reversal Communication in Shallow Water Environment	10.29138/scj.v6i1.2037
+447747	Time-Reversal CNN-Based S-NOFDM Scheme for Underwater Acoustic Communication	10.1109/jsyst.2022.3204312
+447794	An Experimental Study of Passive Time Reversal Process for Underwater Acoustic Communication in Shallow Waters of the Ba	10.2112/si89-010.1
+472574	Dynamics and Transformation of Internal Waves on a Shelf with Decreasing Depth	10.3390/jmse13061030
+476229	Feasibility Study of High Data Rate Underwater Optical Wireless Network	10.19026/rjaset.8.1043
+476520	A Study on Techniques of Underwater Optical Communication	10.1166/jctn.2019.7763
+476539	Simulation model for energy consumption and acoustic underwater communication of autonomous underwater vehicles	10.1007/s13437-021-00253-z
+476550	An Automatic Repeat Request Strategy for Contention-Free MAC protocol in Underwater Acoustic Communication Networks	10.52783/jisem.v10i31s.5120
+476591	A Void-Avoidable and Reliability-Based Opportunistic Energy Efficiency Routing for Mobile Sparse Underwater Acoustic Sen	10.1109/icisfall51598.2021.9627469
+515172	Performance of underwater source separation using narrowband and broadband signal at mini underwater test tank with vari	10.1088/1742-6596/1075/1/012008
+515607	Beamforming shallow water propagation of mid-frequency acoustics on the Chukchi Shelf	10.1121/1.5067431
+515653	The Linear Frequency Modulation Pulse Signal Adaptive Detection Method	10.2991/ameii-15.2015.53
+516081	Coseimic Ionospheric Disturbance Stastic Analysis of 2015 Nepal Earthquake	10.1109/isape54070.2021.9753293
+516361	Congestion Control Protocols for UWSNs	10.4018/978-1-7998-3640-7.ch006
+516429	Performance of underwater data transmission using incoherent modulation MFSK in very shallow waters	10.24425/ijet.2024.152071
+516692	Proposing an Energy optimized routing protocol for UWASN based on clustering	10.1109/icict4sd50815.2021.9396871
+516853	MAC Protocol based on Double Cluster and Packet-Train for Underwater Acoustic Sensor Networks	10.30534/ijatcse/2019/92842019
+516886	Розрахунок енергетичної дальності дії системи “носій - підводний апарат” по гідроакустичному каналу зв`язку в мілкому мо	10.34169/2414-0651.2019.4(24).56-64
+516919	Modulation Recognition of Underwater Acoustic Communication Signals Based on A Multi-Node Fusion Network	10.1109/nnice64954.2025.11063950
+516965	Seismoacoustic observations at deep ocean observatories: ACO, H2O, and OSN1	10.1121/1.5137638
+516996	Classification on Underwater Acoustic Propagation Model U sing Convolutional Neural Network	10.1109/icspcc52875.2021.9564765
+517073	Prospects for visible color for underwater wireless broadband communications	10.15593/2411-4375/2023.7.07
+517114	Multi-channel Software-based MAC Protocol for UWSNs	10.1145/3302506.3312610
+517179	Delay-Fluctuation-Resistant Underwater Acoustic Network Access Method Based on Deep Reinforcement Learning	10.3390/s25216673
+517206	A Model of Multichannel Design in Underwater Wireless Acoustic Communication: SNC	10.35940/ijitee.b7458.029420
+517266	Bi-directional equalization for long-range underwater acoustic communication in East Sea of Korea	10.1121/1.5067830
+517279	Operation of a multi-frequency parametric sidescan sonar in an ice waveguide	10.1051/epjconf/202125402011
+517412	Design and Performance Analysis of Underwater Acoustic Sensor Networks	10.22214/ijraset.2022.40599
+517418	Volcanic Jet Noise from the Kilauea Fissure 8 Lava Fountain	10.5194/egusphere-egu2020-11001
+517422	Design of Attenuation loss and Multipath Propagation Model for Underwater Acoustic Communication in Tank	10.35940/ijrte.e6584.018520
+517495	A Low Complexity Decimator for Communication between a Basestation and a Base Station Control System of an Underwater Ac	10.5958/0974-1283.2019.00104.x
+517618	AI & ML based Implementation of the Underwater Channel Model in the Tropical Littoral Waters of the Indian Ocean Region 	10.1109/oceanschennai45887.2022.9775296
+517631	A new conceptual design for subsea charging station	10.54941/ahfe1002516
+518669	Evaluation of Signal Waveform Patterns for SSMS Underwater Acoustic Communication	10.1109/ispacs62486.2024.10868215
+519296	A VLC based LoS Underwater Communication System: Design and Performance	10.1109/aespc67542.2025.11326700
+519665	Optimisation of underwater acoustic sensor networks	10.3397/in_2024_3228
+519792	Reliable downlink transmission for underwater optical wireless systems with energy harvesting and HARQ.	10.1364/ao.567274
+519854	Underwater acoustic scintillation in the changing Arctic	10.1121/10.0040267
+519856	Multiple Diversity Using Acoustic Vector Receiver for Shallow-Water Acoustic Communication	10.1109/icufn61752.2024.10625573
+519878	Adaptive Relay Free Space Networking for Autonomous Underwater Drone Swarms	10.3390/s25247412
+520206	Iterative Doppler Tracking based on Kalman Filter for Underwater Acoustic FH-FSK Communication in High Mobility	10.1109/msn63567.2024.00031
+520316	A Polar Code-Based Approach for Enhancing Underwater Visible Light Communication	10.1109/apwimob67231.2025.11269125
+520617	Development of a Low-Cost Reconfigurable Underwater Acoustic Modem for AUV Applications	10.23919/oceans59106.2025.11245092
+520718	Revealing Hidden T -Wave Sources in the South China Sea from an Island Seismometer Using Deep Metric Learning	10.1785/0220250303
+520778	MDCEN: Feedback-Free Multidistance Channel Estimation for Underwater Sensor Networks	10.1109/jiot.2025.3618299
+537563	The Impact of Special Marine Environments Such as the Kuroshio on Hydroacoustic Detection Equipment	10.3390/jmse12091594
+538182	Different types of subsurface acoustic ducts in the North Pacific.	10.1121/10.0039545
+538525	Reconfigurable intelligent surfaces using OMA and NOMA with acoustic energy harvesting	10.1007/s11235-025-01391-y
+538657	Study on Acoustic Variability Affected by Upper Ocean Dynamics in South Eastern Arabian Sea	10.1029/2023ea003497
+539420	Effective Multilayered Energy Harvesting and Aggregation in underwater Acoustic Networks for Performance Enhancement
+540038	Non orthogonal multiple access with acoustic energy harvesting	10.1007/s11760-025-04472-2
+540251	Reinforcement Learning for Secrecy Optimization in Underwater Energy Harvesting Relay Network	10.1109/ncc68160.2026.11479002
+540296	Ergodic Rate and Outage Probability Analysis of PS-SWIPT Enhanced with Distance-Dependent Bandwidth for Cooperative NOMA	10.1109/cict67193.2025.11399133
+540575	Contextual Multi-Armed Bandit-Based Dynamic Cooperative Link Configuration for AUV in UWASNs With Energy Harvesting	10.1109/tccn.2025.3533010
+540833	A Review on Underwater Wireless Optical Communication and Effect on Information Exchange	10.55041/ijsrem37077
+542370	Investigation of underwater sound wave propagation characteristics for channel modelling	10.14419/ijet.v7i4.17714
+565641	TOPSIS Based Topology Optimization Algorithm of Underwater Acoustic Sensor Networks	10.1109/icicsp59554.2023.10390886
+565682	A New Research Direction: Underwater Acoustic Signal Combined Processing Based on Multi-Field Coherence	10.19080/ofoaj.2018.08.555751
+565750	Optimal Anchor Deployment and Topology Design for Large-Scale AUV Navigation	10.1109/jsen.2026.3653654
+565971	Deep Learning-Based Enhanced Cluster Head Selection for Underwater Wireless Sensor Networks	10.54644/jte.2025.1837
+565996	Topology optimization of deep sea acoustic sensor networks for tsunami warnings	10.52953/seml5897
+566045	Feature extraction and classification of deep-sea mobile underwater acoustic channels	10.1121/10.0023625
+566111	RLMA-UNTO: Reinforcement Learning and Metaheuristic Algorithms-Based Intelligent Topology Optimization for UASNs	10.1109/jiot.2026.3670148
+566209	Influence of acoustic field interference structure on underwater acoustic target recognition based on a convolutional ne	10.1145/3491315.3491368
+566293	Analysis of Deep-Sea Acoustic Ranging Features for Enhancing Measurement Capabilities in the Study of the Marine Environ	10.3390/jmse12122365
+570535	Time-reversed maximal-length sequences for outdoor, underwater sound propagation, and room-acoustic artificial reverbera	10.1121/1.4782726
+587574	Ionospheric Signature Recorded on the Hawaii GPS Network of the Mw 6.9 Earthquake and Tsunami
+588052	Path-specific Underwater Acoustic Channel Tracking and its Application in Passive Time Reversal Mirror
+588306	First ionospheric images of the seismic fault slip on the example of the Tohoku-oki earthquake	10.1029/2011gl049623
+588563	Statistical information and signal processing for the underwater internet of things	10.70675/7b4df6bczde1fz487azad90zf7f8759adb05
+588837	Dynamics of seafloor spreading from hydroacoustic analyses of seismic swarms along the three Indian Ocean ridges	10.70675/c32b2fe6za9e5z4486z941bzf3b7e86b655b
+589299	Machine Learning Underwater Acoustic Channel Estimation Methodology Aware of Channel Characteristics	10.70675/d526a9aeza8b1z437czb6c0zbc5b159bbba0
+591021	The sound of communication in underwater acoustic sensor networks	10.1007/978-3-319-74439-1_2
+591290	Under-ice ambient noise in Eastern Beaufort Sea, Canadian Arctic, and its relation to environmental forcing	10.1121/1.4808330
+592233	Seismicity of the Mid-Atlantic Ridge in the MoMAR area at a regional scale, observed by autonomous hydrophone arrays
+601372	Sound propagation in the sea near the Sanriku coast on 18 and 19 in July, 2007, and on 29 and 30 in January, 2010	10.5928/kaiyou.21.1_17
+601373	Automatic Discrimination of Sound Propagation Path Using CNN for Underwater Acoustic Communication	10.1109/iscit52804.2021.9590624
+601421	Study of time reversal underwater communication: Simulation of underwater sound propagation	10.1109/oceans-taipei.2014.6964416
+601517	Effectiveness of Beam Steering for Non-Coherent OFDM-DBPSK for Summer and Winter Hydrology	10.1109/ecice47484.2019.8942719
+601569	The effect of large- and small-scale sound velocity field structure on shallow water sound propagation in the East China	10.1121/1.4878083
+601806	Effects of seabed corrugation and stratification on 3D acoustic propagation along the New England Shelf Break	10.1121/10.0027652
+601885	How will climate change affect the underwater sound environment? Modelling the potential effects of climate change on th	10.1121/10.0026744
+601997	Analysis of characteristics of sound propagation in Antarctic Ocean by parabolic equation method	10.1109/oceans.2008.5152123
+602216	Acoustic propagation and ambient noise in a thawing Arctic	10.1121/10.0018163
+602260	Episodic deep-water currents observed in NESMA and their implication on acoustics near the New England Seamounts	10.1121/10.0037683
+602360	Analysis of sound propagation data taken in the East China Sea	10.1121/1.4779575
+602443	Modelling of sound propagation across the Arctic Ocean using oceanographic fields and oceanographic data	10.1121/10.0015588
+602491	Analysis of sound propagation in the front region off the east of Tsugaru straits	10.1121/1.4970940
+602516	The Influence of Intratermocline Eddies on Sound Propagation in the Deep Part of the Sea of Japan	10.1088/1755-1315/459/5/052100
+602542	Validation of altimetry informed sound speed profile estimation using experimental measurements near the New England Sea	10.1121/10.0040486
+602594	Observations of Noise due to Nonlinear Internal Waves in the ASIAEX Experiment in the South China Sea	10.1121/10.0016044
+602694	Adaptive LDPC FEC for ZP-OFDM Underwater Acoustic Communication Systems	10.1109/icos60708.2023.10425421
+602793	Complex upper ocean sound-speed structure measured by gliders in the Canada Basin	10.1121/10.0043584
+602849	Observing Beaufort Sea conditions with sound	10.1121/10.0040473
+602866	Preliminary study on effects of typhoon Usagi on underwater sound propagation	10.1109/coa.2016.7535664
+602908	Acoustic receiving on glider-type autonomous underwater vehicles: Advantages and challenges	10.1121/10.0018932
+602924	Analysis of Influence of the Seamount in the South China Sea on Sound Propagation	10.1088/1742-6596/2486/1/012059
+602951	Midfrequency sound propagation and reverberation in a deep ice-covered ocean	10.1121/10.0015592
+603004	Observation and modeling of sound propagation through a dynamic ocean on the continental shelf of the northeastern South	10.1121/1.3249497
+603061	Acoustic characteristics of the seismic airgun sound propagation in the East Siberian Sea	10.1121/10.0022869
+603068	An Enhanced Variable Delay Supported Path Loss Model for Underwater Acoustic Sensor Network	10.1002/dac.70119
+603081	The Acoustic Laboratory for Marine Applications (ALMA) applied to fluctuating environment analysis	10.1121/10.0027503
+603087	Sound propagation from the Canadian Basin to the Chukchi shelf during Summer 2015	10.1121/1.4950549
+603218	Analysis of South China Sea Shelf and Basin Acoustic Transmission Data	10.21236/ada533050
+603255	Anomalous sound propagation influenced by Mediterranean water	10.1121/1.2028633
+603285	Inversion of Full-depth Temperature Profiles Based on Surface Temperature and AUV Measured Data	10.1088/1742-6596/2486/1/012011
+603323	The effects of Indian Ocean Dipole on the convergence zone in the Eastern Indian Ocean	10.7498/aps.71.20212355
+603337	Design of Remotely Operated Underwater Vehicle (ROUV) for Underwater Metal Detection	10.14710/kapal.v21i2.62767
+603350	Long-term variability of sound speed conditions in Hornsund fjord, Svalbard, between 2001 and 2019	10.5697/grsc5449
+603368	Underwater Acoustic Data Classification Using Continual Learning	10.1109/ibcast61650.2024.10877085
+603369	The effects of ice cover and oceanography on medium-frequency acoustic propagation on the Chukchi Shelf	10.1121/1.5067429
+603382	Sensing of Ice Coverage for Underwater Acoustic Propagation in the Marginal Ice Zone (MIZ)	10.1109/oceans55160.2024.10753872
+603433	Analysis of the Performance of IoT Networks in Acoustic Environment by using LZW Data Compression Technique	10.17762/ijritcc.v11i9s.7425
+603453	Azimuthal, spatial, and temporal variability of acoustic intensity in along-the-shelf direction of Chukchi shelf from Ju	10.1121/1.5136609
+603502	A year-long record of low-frequency, long-range, ducted sound propagation from the Canada Basin to the Chukchi Shelf	10.1121/1.5067427
+603538	Optimal Path Design of Underwater Acoustic Network Based on RAP	10.12783/dteees/epme2018/24608
+604930	Multi-AUV Trajectory Learning for Sustainable Underwater IoT With Acoustic Energy Transfer	10.1109/lwc.2026.3682595
+605073	AUV Trajectory Learning for Underwater Acoustic Energy Transfer and Age Minimization	10.36227/techrxiv.173933078.88675086/v1
+605169	GKCformer: Transformer-Based Signal Strength Forecasting Model for Underwater Backscatter Communication	10.1109/jiot.2025.3580581
+606023	Internal architecture of the two-fold nature Monte Amarelo volcanic flank-collapse deposit offshore Fogo Island in the s	10.5194/egusphere-egu2020-19095
+610879	Research on time-reversal underwater acoustic communication
+610906	Time Reversal Simulation for Underwater Acoustic Communication
+611073	Passive Time Reversal Underwater Acoustic Communication Based on Pre-equalization
+611083	Spatiotemporal Processing and Time-Reversal for Underwater Acoustic Communications
+611109	Architecture of Physical Layer for Underwater Acoustic Network Based on Time Reversal
+611142	A Relationship of Time Reversal and Multi-Channel DFE in Underwater Acoustic Communication
+611150	A Study on Application of Passive Time Reversal Mirror in Underwater Acoustic Communication
+611244	Passive time-reversal underwater acoustic communication method based on indirect channel function tracking
+611269	Analysis of Capacity for Bi-Directional Coding Applying Time Reversal Technique in Underwater Acoustic Channel
+611290	Robust Underwater Acoustic Communication Algorithm For a Moving Vehicle Based On Adaptive Time-Reversal Processing
+611308	Study on Underwater Acoustic Communication using Time-Reversal DFE -- Application for MIMO and Multiuser Communication
+611371	IMPROVEMENT OF MULTIPLE-INPUT / MULTIPLE-OUTPUT TIME REVERSAL COMMUNICATIONS IN UNDERWATER ACOUSTIC CHANNELS USING ADAPT
+611383	Research on time reversal underwater acoustic communication : Application for spatial division multiplexing in compariso
+611407	P2-48 Bit Error Characteristics of Passive Time Reversal Underwater Acoustic Communication due to a Moving Source(Short 
+611448	Research and Development of High-Rate Underwater Acoustic Communication -- Research on Time-Reversal MIMO Acoustic Commu
+611470	Performance Analysis of Passive Time Reversal in AWGN Channel and Underwater Acoustic Channel	10.26634/jcs.2.4.2475
+611753	A Covert Underwater Acoustic Communication Method Based on Pre-Time Reversal Processing	10.1109/iaecst68792.2025.11415259
+611764	Lessons learned from time reversal communications	10.1121/10.0023444
+611783	An experimental demonstration of detection of acoustic aberration caused by submerged intruder in littoral water based o	10.1109/icsidp47821.2019.9173222
+611802	Acoustic time reversal in shallow water	10.1121/1.417478
+611804	Ocean acoustic time reversal	10.1121/1.2933289
+611913	Underwater acoustic surveillance based on the time reversal method	10.1109/icspcc.2014.6986320
+611939	A Long-distance Spatial diversity Method for Underwater Acoustic Communications Based on Cylindrical Array	10.1109/icspcc52875.2021.9564585
+611945	Recursive Decoding Based Multi-channel M-ary Spread Spectrum Underwater Acoustic Communication	10.1088/1742-6596/2486/1/012092
+612003	Evaluation of Physical Layer Security in Underwater Acoustic OFDM System Using Time-Reversal	10.1109/icspcc59353.2023.10400269
+612041	Improvement of time reversal communications in underwater acoustic channels using adaptive equalizers	10.1121/1.4787318
+612090	Time reversal precoding in the presence of non-gaussian underwater acoustic noise	10.1109/sympol.2015.7581179
+612102	Improved Symbol Detection via Adaptive Time Reversal for Double-Differential DSSS Underwater Acoustic Communications	10.1109/icspcc66825.2025.11194409
+612118	The focused acoustic fields time reversal experiment series	10.1121/1.4787022
+612162	The Performance of Weak Underwater Acoustic Signal Detection Based on Passive Time Reversal and Stochastic Resonance	10.3233/978-1-61499-927-0-572
+612181	Output SNR of time-reversal based underwater acoustic communications	10.1109/oceans-spain.2011.6003412
+612188	Enhancing deep-sea communication via time-reversal equalization in reliable acoustic path channels.	10.1121/10.0042253
+612223	Equal Gain Combining and Time-Reversal Precoding for Underwater Acoustic Communication	10.1109/icast51016.2020.9557588
+612237	Real-Time Current Mapping Using Time-Reversal Coastal Acoustic Tomography: Theoretical Framework and Hardware Validation	10.1109/ut61067.2025.10947279
+612249	Underwater Acoustic Communication Using Vector Sensor in KOREX-17	10.1109/icufn.2018.8436828
+612281	Experimental study on underwater acoustic signal recovery technique based on chirp-modulation passive time reversal usin	10.1109/iaeac.2017.8054019
+612309	Application of time reversal to underwater acoustic communications	10.1121/1.4776907
+612316	On study and analysis of the impact of the time reversal mirror on characteristics of the underwater acoustic channel	10.1109/ncc55593.2022.9806759
+612342	Time-reversal-based underwater acoustic communication	10.1121/1.4830724
+612344	Performance Evaluation of Joint Passive Time Reversal and Adaptive Decision Feedback Equalizer in Shallow Water Environm	10.12720/jcm.14.11.1059-1066
+612374	High frequency multiple-input/multiple-output time reversal acoustic communication	10.1121/1.3654394
+612397	Investigating End-to-End Delay in Underwater High Speed Communications	10.1109/icpsitiags59213.2023.10527479
+612455	MIMO Underwater Acoustic Communication in Shallow Water with Ice Cover	10.1007/s13344-019-0023-7
+612492	Chirp-based analog communication for the underwater acoustic channel	10.1121/10.0040637
+612519	Performance analysis of underwater acoustic communication using time reversal mirror based on generalized sidelobe cance	10.7776/ask.2016.35.5.389
+612585	Time reversal acoustic communication of mobile platform using doppler correction without resampling	10.1145/2999504.3001116
+612588	Acoustic diver deterrent in a shallow harbor using time reversal acoustics	10.1121/1.3654663
+612643	Detectability of seismic waves from the submarine landslide that caused the 1998 Papua New Guinea tsunami	10.5194/nhess-2018-317
+612732	Time-reversal acoustic tomography for coastal current monitoring: Theory and initial field validation	10.1121/10.0040879
+612736	Low-complexity iterative receiver based on variational Bayesian inference for multiple-input multiple-output underwater 	10.1121/10.0042465
+612769	Examination of Time-Reversal Acoustic Applications to Shallow Water Active Sonar Systems
+612808	Bidirectional DFE Turbo Equalization for MIMO Underwater Acoustic Communications	10.1145/3732945.3732983
+612834	Application of Virtual Time-Reversal and Pulse Position Modulation for Underwater Acoustic Communication in Dynamic Shal	10.1109/ut61067.2025.10947456
+613014	Modeling guided waves to constrain the velocity structure of the oceanic crust in the subduction zone of eastern Alaska	10.5194/egusphere-egu2020-3268
+613086	Studies of seismic velocities in subduction zones from continuous OBS data	10.5194/egusphere-egu2020-12063
+613091	A Subcarrier Silence-Based Anti-Jamming Method for FBMC-IM Underwater Acoustic Communication	10.3390/electronics14224497

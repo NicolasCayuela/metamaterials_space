@@ -1,0 +1,778 @@
+1938	Modified Butterworth-Van Dyke circuit for FBAR resonators and automated measurement system	10.1109/ultsym.2000.922679
+6481	Materials, Design, and Characteristics of Bulk Acoustic Wave Resonator: A Review	10.3390/mi11070630
+6617	Super-high-frequency two-port AlN contour-mode resonators for RF applications	10.1109/tuffc.2010.1376
+8965	PCS 1900 MHz duplexer using thin film bulk acousticresonators (FBARs)	10.1049/el:19990559
+10604	Bulk acoustic wave RF technology	10.1109/mmm.2008.927633
+11939	Ultra-miniature high-Q filters and duplexers using FBAR technology	10.1109/isscc.2001.912569
+13649	1.05-GHz CMOS oscillator based on lateral- field-excited piezoelectric AlN contour- mode MEMS resonators	10.1109/tuffc.1382
+14926	BAW Filters for 5G Bands	10.1109/iedm.2018.8614564
+21968	Reconfigurable CMOS Oscillator Based on Multifrequency AlN Contour-Mode MEMS Resonators	10.1109/ted.2011.2104961
+26621	Monolithic Above-IC Resonator Technology for Integrated Architectures in Mobile and Wireless Communication	10.1109/jssc.2005.858627
+28338	Optimization of acoustic dispersion for high performance thin film BAW resonators	10.1109/ultsym.2005.1603060
+29651	Bulk-acoustic-wave filters: performance optimization and volume manufacturing	10.1109/mwsym.2003.1210552
+30660	Multifrequency Pierce Oscillators Based on Piezoelectric AlN Contour-Mode MEMS Technology	10.1109/jmems.2010.2045879
+31111	Temperature compensation of silicon micromechanical resonators via degenerate doping	10.1109/iedm.2009.5424221
+31630	A SAW-Less Tunable RF Front End for FDD and IBFD Combining an Electrical-Balance Duplexer and a Switched-LC N-Path LNA	10.1109/jssc.2018.2791477
+32306	Single-chip multiband WCDMA/HSDPA/HSUPA/EGPRS transceiver with diversity receiver and 3G DigRF interface without SAW fil	10.1109/isscc.2009.4977335
+32620	High performance and miniature thin film bulk acoustic wave filters for 5 GHz	10.1109/ultsym.2002.1193557
+33365	Single-Chip Tri-Band WCDMA/HSDPA Transceiver without External SAW Filters and with Integrated TX Power Control	10.1109/isscc.2008.4523127
+34999	Super-High-Frequency Band Filters Configured with Air-Gap-Type Thin-Film Bulk Acoustic Resonators	10.1143/jjap.49.07hd13
+35511	Film bulk acoustic wave resonator technology	10.1109/ultsym.1990.171421
+36276	ScAlN-Based LCAT Mode Resonators Above 2 GHz With High FOM and Reduced Fabrication Complexity	10.1109/led.2017.2747089
+36911	Coupled resonator filters	10.1109/ultsym.2002.1193543
+37605	High-efficiency piezoelectric-transducer-tuned feedback microstrip ring-resonator oscillators operating at high resonant	10.1109/tmtt.2003.809671
+38115	Thin film bulk acoustic wave filter	10.1109/58.996574
+38173	Film bulk acoustic wave resonator technology	10.1109/ultsym.1990.171421
+38981	A film bulk acoustic resonator (FBAR) duplexer for USPCS handset applications	10.1109/mwsym.2001.966908
+40371	A 600 $\mu$W BAW-Tuned Quadrature VCO Using Source Degenerated Coupling	10.1109/jssc.2007.914717
+40487	Low-Loss 4-6-GHz Tunable Filter With 3-Bit High-$Q$ Orthogonal Bias RF-MEMS Capacitance Network	10.1109/tmtt.2008.2003521
+41090	RF bulk acoustic wave filters for communications
+41130	Multicode ultra-wideband scheme using chirp waveforms	10.1109/jsac.2005.863879
+42850	High-Q FBAR filters in a wafer-level chip-scale package	10.1109/isscc.2002.992997
+44513	The Effect of Perimeter Geometry on FBAR Resonator Electrical Performance	10.1109/mwsym.2005.1516563
+46799	High-Linearity Bottom-Plate Mixing Technique With Switch Sharing for $N$ -path Filters/Mixers	10.1109/jssc.2018.2878812
+47150	A decade of FBAR success and what is needed for another successful decade	10.1109/spawda.2011.6167265
+48195	Integration of high-Q BAW resonators and filters above IC	10.1109/isscc.2005.1494034
+49829	Tuneable Film Bulk Acoustic Wave Resonators	10.1007/978-1-4471-4944-6
+51307	Tuned to Resonance: Transfer-Function-Adaptive Filters in Evanescent-Mode Cavity-Resonator Technology	10.1109/mmm.2014.2321103
+52260	MEMS in RF Filter Applications: Thin-film Bulk Acoustic Wave Technology	10.1002/seup.200390006
+52261	Thin film bulk acoustic wave devices for applications at 5.2 GHz	10.1109/ultsym.2003.1293382
+53428	A PLL-based 2.5-Gb/s GaAs clock and data regenerator IC	10.1109/4.90084
+54625	A Low Phase Noise 100MHz Silicon BAW Reference Oscillator	10.1109/cicc.2006.320843
+55654	A Sub-6-GHz 5G New Radio RF Transceiver Supporting EN-DC With 3.15-Gb/s DL and 1.27-Gb/s UL in 14-nm FinFET CMOS	10.1109/jssc.2019.2938132
+57194	Bulk acoustic wave coupled resonator filters	10.1109/freq.2002.1075848
+57382	A BAW antenna duplexer for the 1900 MHz PCS band	10.1109/ultsym.1999.849133
+58771	Novel VCO Architecture Using Series Above-IC FBAR and Parallel LC Resonance	10.1109/jssc.2006.881567
+58912	V-band and W-band broad-band, monolithic distributed frequency multipliers	10.1109/75.136523
+60386	Ultra Temperature-Stable Bulk-Acoustic-Wave Resonators with SiO 2 Compensation Layer	10.1109/tuffc.2007.505
+61767	Generalised Butterworth-Van Dyke equivalent circuit for thin-film bulk acoustic resonator	10.1049/el.2011.0343
+63535	The Classical Truncated Cosine Series Functions with Applications to SAW Filters	10.1109/t-uffc.1987.26913
+66235	Thin film bulk acoustic wave devices for applications at 5.2 GHz	10.1109/ultsym.2003.1293382
+66480	A low phase shift attenuator	10.1109/22.275244
+66532	A digitally compensated 1.5 GHz CMOS/FBAR frequency reference	10.1109/tuffc.2010.1447
+67245	Monolithic Multiband MEMS RF Front-End Module for 5G Mobile	10.1109/jmems.2020.3036379
+68097	Dual-Mode Resonator and Switchless Reconfigurable Oscillator Based on Piezoelectric AlN MEMS Technology	10.1109/ted.2011.2162413
+68196	FBAR filters at GHz frequencies	10.1109/freq.1990.177515
+69994	Closed-Form Expressions for the Design of Ladder-Type FBAR Filters	10.1109/lmwc.2006.885610
+71368	A 300µmW 1.9GHz CMOS oscillator utilizing micromachined resonators	10.1109/jssc.2003.813219
+71519	Bulk acoustic wave coupled resonator filters	10.1109/freq.2002.1075848
+71628	A new low-noise 100-MHz balanced relaxation oscillator	10.1109/4.102662
+73425	A direct-conversion receiver IC for WCDMA mobile systems	10.1109/jssc.2003.815914
+73544	High performance RF-filters suitable for above IC integration: film bulk-acoustic- resonators (FBAR) on silicon	10.1109/cicc.2003.1249378
+73686	Ultra-stable performance of the superconducting cavity maser	10.1109/tim.1990.1032909
+74866	Flexible Film Bulk Acoustic Wave Filters toward Radiofrequency Wireless Communication.	10.1002/smll.201703644
+75345	4D-3 A 2 GHz Reference Oscillator incorporating a Temperature Compensated BAW Resonator	10.1109/ultsym.2006.102
+75789	Temperature-compensated film bulk acoustic resonator above 2 GHz	10.1109/led.2005.848113
+76640	Highly Doped AlScN 3.5 GHz XBAW Resonators with 16% k2eff for 5G RF Filter Applications	10.1109/ius46767.2020.9251412
+77657	Wafer-scale packaging for FBAR-based oscillators	10.1109/fcs.2011.5977848
+79671	Digital-IF WCDMA handset transmitter IC in 0.25-/spl mu/m SiGe BiCMOS	10.1109/jssc.2004.836337
+79896	BAW resonator design considerations - An overview	10.1109/freq.2008.4623102
+79921	Electronic Temperature Compensation of Lateral Bulk Acoustic Resonator Reference Oscillators Using Enhanced Series Tunin	10.1109/jssc.2012.2192657
+82302	K-band ladder filters employing air-gap type thin film bulk acoustic resonators	10.1109/ultsym.2008.0143
+84808	160-310 GHz frequency doubler in 65-nm CMOS with 3-dBm peak output power for rotational spectroscopy	10.1109/rfic.2016.7508282
+84828	High-Q Resonators using FBAR/SAW Technology and their Applications	10.1109/mwsym.2005.1516561
+84939	Modified BVD-equivalent circuit of FBAR by taking electrodes into account	10.1109/ultsym.2002.1193558
+87123	Stacked crystal filters implemented with thin films	10.1109/freq.1989.68914
+87300	Tunable Filters? Reality Check Foreseeable Trends in System Architecture for Tunable RF Filters	10.1109/mmm.2015.2428439
+87349	200-280GHz CMOS RF front-end of transmitter for rotational spectroscopy	10.1109/vlsit.2016.7573400
+87356	A 5 mm ×5 mm ×1.37 mm hermetic FBAR duplexer for PCS handsets with wafer-scale packaging	10.1109/ultsym.2002.1193548
+87395	Single and Multiband Acoustic-Wave-Lumped- Element-Resonator (AWLR) Bandpass Filters With Reconfigurable Transfer Functi	10.1109/tmtt.2016.2617884
+87432	Multi-frequency pierce oscillators based on piezoelectric AlN contour-mode MEMS resonators	10.1109/freq.2008.4623028
+87556	Recent developments of film bulk acoustic resonators	10.1142/s1793604716300024
+89421	Integration of bulk acoustic wave filters: concepts and trends	10.1109/mwsym.2004.1335905
+89462	MEMS in RF-filter applications: thin film bulk-acoustic-wave technology	10.1109/sensor.2005.1496345
+89622	Electrical Frequency Tuning of Film Bulk Acoustic Resonator	10.1109/jmems.2006.885846
+89726	Reflection-type low-phase-shift attenuator	10.1109/22.701462
+89734	Single-to-balanced filters for mobile phones using coupled resonator BAW technology	10.1109/ultsym.2004.1417751
+89744	A Hybrid Film-Bulk-Acoustic-Resonator/Coupled-Line/Transmission-Line High Selectivity Wideband Bandpass FBAR Filter	10.1109/tmtt.2020.2989264
+90091	Ultra-high-frequency temperature-compensated oscillators based on ovenized AlN contour-mode MEMS resonators	10.1109/fcs.2012.6243643
+90118	7E-1 An Air-Gap Type FBAR Filter Fabricated Using a Thin Sacrificed Layer on a Flat Substrate	10.1109/ultsym.2007.156
+92238	Bulk acoustic wave resonators and filters for applications above 2 GHz	10.1109/mwsym.2002.1012137
+92598	Low-loss 360 degrees X-band analog phase shifter	10.1109/mwsym.1990.99625
+92982	A study of the thin film bulk acoustic resonator filters in several ten GHz band	10.1109/ultsym.2009.5441576
+95679	A 2GHz voltage tunable FBAR oscillator	10.1109/mwsym.2003.1212472
+95939	A 50ppm 600MHz frequency reference utilizing the series resonance of an FBAR	10.1109/rfic.2010.5477309
+98848	A high FoM lithium niobate resonant transformer for passive voltage amplification	10.1109/transducers.2017.7994169
+99055	AlN Microresonator-Based Filters With Multiple Bandwidths at Low Intermediate Frequencies	10.1109/jmems.2013.2251414
+101770	Thermal behavior of BAW filters at high RF power levels	10.1109/tuffc.2009.1359
+101946	Appropriate Methods to Suppress Spurious FBAR Modes in Volume Production	10.1109/mwsym.2006.249553
+104853	Design of FBAR filters at high frequency bands	10.1002/mmce.20206
+105486	AlN contour-mode resonators for narrow-band filters above 3 GHz	10.1109/freq.2009.5168144
+105798	Cross-Sectional Lamé Mode Ladder Filters for UHF Wideband Applications	10.1109/led.2016.2539243
+108829	Design of FBAR filters at high frequency bands	10.1002/mmce.20206
+109261	An optimally transformer coupled, 5 GHz quadrature VCO in a 0.18 μm digital CMOS process	10.1109/vlsic.2003.1221184
+109302	A Fully Integrated Oven Controlled Microelectromechanical Oscillator-Part I: Design and Fabrication	10.1109/jmems.2015.2441037
+109963	A WCDMA, GSM/GPRS/EDGE receiver front end without interstage SAW filter	10.1109/rfic.2006.1651078
+112342	Bulk acoustic wave resonators and filters for applications above 2 GHz	10.1109/mwsym.2002.1012137
+112645	Spectrum shaping SAW filters for high-bit-rate digital radio	10.1109/58.9323
+112937	Ultra-Low Phase Noise Ceramic based Dielectric Resonator Oscillators	10.1109/freq.2006.275503
+112945	Multiband Acoustic-Wave-Lumped-Element Resonator-Based Bandpass-to-Bandstop Filters	10.1109/lmwc.2019.2901199
+113044	A thin-film bulk-acoustic-wave resonator-controlled oscillator on silicon	10.1109/edl.1987.26718
+113271	RF-MEMS switchable inductors for tunable bandwidth BAW filters	10.1109/dtis.2010.5487536
+116410	CMOS Channel-Selection LNA With a Feedforward N-Path Filter and Calibrated Blocker Cancellation Path for FEM-Less Cellul	10.1109/tmtt.2022.3142140
+116862	A 2-GHz FBAR-Based Transformer Coupled Oscillator Design With Phase Noise Reduction	10.1109/tcsii.2018.2867563
+116891	Continuous Broadband GaAs and GaN MMIC Phase Shifters	10.1109/lmwc.2021.3115411
+117155	A 0.3-to-1.2GHz tunable 4th-order switched gm-C bandpass filter with >55dB ultimate rejection and out-of-band IIP3 of +2	10.1109/isscc.2012.6177050
+117410	Reconfigurable Piezoelectric MEMS Resonator Using Phase Change Material Programmable Vias	10.1109/jmems.2015.2478710
+119786	5G BAW Technology: Challenges and Solutions	10.1109/wamicon53991.2022.9786171
+120782	Micromachined FBAR RF filters for advanced handset applications	10.1109/sensor.2003.1215623
+120793	A Sub-100 Fs RMSjitter 20 GHz Fractional-N Analog PLL With a BAW Resonator Based On-Chip 2.5 GHz Reference	10.1109/jssc.2022.3149239
+121504	FBAR Rx filters for handset front-end modules with wafer-level packaging	10.1109/ultsym.2003.1293379
+125328	Film bulk acoustic wave resonator and filter technology	10.1109/mwsym.1992.187932
+125585	Film bulk acoustic wave resonator and filter technology	10.1109/mwsym.1992.187932
+125988	Single-to-Multi-Band Reconfigurable Acoustic-Wave-Lumped-Resonator Bandpass Filters	10.1109/tcsii.2021.3139008
+126099	Spurious mode suppression via apodization for 1 GHz AlN Contour-Mode Resonators	10.1109/fcs.2012.6243626
+126142	Miniaturization of BAW devices and the impact of wafer level packaging technology	10.1109/ultsym.2013.0059
+126535	High-gain submillimeter-wave mHEMT amplifier MMICs	10.1109/mwsym.2010.5518016
+126544	Single-resonator dual-frequency AIN-on-Si MEMS oscillators	10.1109/tuffc.2015.007051
+129133	Analytical and experimental study on the second harmonic mode response of a bulk acoustic wave resonator	10.1088/0960-1317/20/11/115015
+130272	Development of 800 MHz band SAW filters using weighting for the number of finger pairs	10.1109/ultsym.1990.171330
+131096	Ultra-thin Super High Frequency two-port ALN contour-mode resonators and filters	10.1109/sensor.2009.5285390
+131337	Low phase-noise autonomous parametric oscillator based on a 226.7 MHz AlN contour-mode resonator	10.1109/tuffc.2014.006753
+131342	High efficiency free running class F oscillator	10.1109/mwsym.1995.406213
+131348	A 5 GHz above-IC FBAR Low Phase Noise Balanced Oscillator	10.1109/rfic.2006.1651082
+131357	A high performance C-band FBAR filter	10.1109/apmc.2013.6694976
+131404	A novel self-oscillating HEMT-HBT cascode VCO-mixer using an active tunable inductor	10.1109/4.678648
+131524	DCS Tx filters using AlN resonators with iridium electrodes	10.1109/tuffc.2010.1442
+131604	Extraction of modified butterworth - Van Dyke model of FBAR based on FEM analysis	10.1109/et.2017.8124394
+135308	Narrow band bulk acoustic wave filters	10.1109/ultsym.2004.1417750
+135435	Wafer Level Thin Film Encapsulation for BAW RF MEMS	10.1109/ectc.2007.373858
+135582	A SAW filter bank using hyperbolically tapered transducers	10.1109/ultsym.1988.49346
+135652	Frequency synthesis for a low-power 2.4 GHz receiver using a BAW oscillator and a relaxation oscillator	10.1109/esscirc.2007.4430349
+135748	The method for integrating FBAR with circuitry on CMOS chip	10.1109/freq.2004.1418520
+135835	An accurate direct extraction technique for the MBVD resonator model
+135941	5GHz low-phase-noise oscillator based on FBAR with low TCF	10.1109/sensor.2005.1496648
+136011	A Low Power BAW Resonator Based 2.4-GHz Receiver With Bandwidth Tunable Channel Selection Filter at RF	10.1109/jssc.2013.2253411
+136105	Performance of TFR filters under elevated power conditions	10.1109/freq.1988.27590
+136200	Measurement of Effective kt 2 , Q, Rp, Rs vs. Temperature for Mo/AlN FBAR Resonators
+136272	25 GHz dielectric resonator oscillator using an AlGaAs/GaAs HBT	10.1049/el:19900972
+136351	Increased piezoelectric coupling factor in temperature-compensated film bulk acoustic resonators	10.1109/ultsym.2015.0113
+136435	A High Isolation and High Selectivity Ladder-Lattice BAW-SMR Filter	10.1109/eumc.2006.281067
+136446	Design and Fabrication of Band-Pass Filter on Glass IPD for 5G New Radio	10.1109/ectc32862.2020.00277
+136595	A Film Bulk Acoustic Resonator (FBAR) L Band Low Noise Oscillator for Digital Communications	10.1109/euma.2002.339463
+136596	P1I-4 Simulation of BAW Resonators Frequency Adjustment	10.1109/ultsym.2007.363
+136645	Broadband tunable filters using high Q passive tunable ICs	10.1109/mwsym.2008.4632991
+136783	VHF and UHF Lithium Niobate MEMS Resonators Exceeding 30 dB of Passive Gain	10.1109/led.2021.3118997
+139628	Bulk acoustic wave filters synthesis and optimization for multi-standard communication terminals	10.1109/tuffc.2010.1378
+141069	Numerical analysis of thin film BAW resonators	10.1109/ultsym.2003.1293359
+141187	A miniatuirized FBAR duplexer with reduced acoustic loss for the W-CDMA applicaion	10.1109/ultsym.2005.1602804
+141602	Monolithic fabrication of film bulk acoustic resonators above integrated circuit by adhesive-bonding-based film transfer	10.1109/ultsym.2012.0262
+141621	A Method for Accurate Modeling of BAW Filters at High Power Levels	10.1109/tuffc.2016.2615109
+141659	Constant In-Band Group-Delay Acoustic-Wave-Lumped-Element-Resonator-Based Bandpass Filters and Diplexers	10.1109/tmtt.2018.2801824
+141926	High rejection Rx filters for GSM handsets with wafer level packaging	10.1109/ultsym.2002.1193547
+142120	An FBAR/CMOS Frequency/Phase Discriminator and Phase Noise Reduction System	10.1109/tmtt.2015.2416239
+142257	RF-filters in mobile phone applications	10.1109/sensor.2003.1215618
+142284	Microresonant impedance transformers	10.1109/ultsym.2009.5441872
+142363	Air-backed Al/ZnO/Al film bulk acoustic resonator without any support layer	10.1109/freq.2002.1075850
+142602	Lithium niobate lateral overtone resonators for low power frequency-hopping applications	10.1109/memsys.2018.8346664
+146927	Balanced lattice-ladder bandpass filter in bulk acoustic wave technology	10.1109/mwsym.2004.1335904
+147107	Multi-Gb/s silicon bipolar clock recovery IC	10.1109/49.87633
+147430	Solidly mounted BAW filters for the 6 to 8 GHz range based on AlN thin films	10.1109/ultsym.2001.991851
+147757	Analysis of resonance characteristics of Bragg reflector type film bulk acoustic resonator	10.1016/j.surfcoat.2011.10.032
+147787	Thermal modeling of WLP-BAW filters: Power handling and miniaturization	10.1109/ultsym.2015.0056
+147917	Self heating under RF power in BAW SMR and its predictive 1D thermal model	10.1109/freq.2009.5168176
+147961	Surface micromachined BAW resonators based on AlN	10.1109/ultsym.2002.1193560
+147982	A miniature BAW duplexer using flip-chip on LTCC	10.1109/ultsym.2003.1293261
+148143	Design of high-Q Thin Film Bulk Acoustic resonator using dual-mode reflection	10.1109/ultsym.2014.0121
+148206	Effects of thermal annealing of W/SiO2 multilayer Bragg reflectors on resonance characteristics of film bulk acoustic re	10.1116/1.1690248
+148294	A SiGe MMIC variable gain cascode amplifier	10.1109/lmwc.2002.805533
+148342	Tunable, substrate integrated, high Q filter cascade for high isolation	10.1109/mwsym.2010.5517351
+148354	Power handling of high-Q evanescent-mode tunable filter with integrated piezoelectric actuators	10.1109/mwsym.2012.6259720
+148355	A Hybrid Filter With Extremely Wide Bandwidth and High Selectivity Using FBAR Network	10.1109/tcsii.2022.3156725
+148699	High power and low temperature coefficient of frequency oscillator based on a fully anchored and oxide compensated ALN c	10.1109/memsys.2012.6170282
+149540	SAW filter solutions to the needs of 3G cellular phones	10.1109/mwsym.2001.966904
+152118	Process and Design Challenge for SMR-type Bulk Acoustic Wave (BAW) Filters at Frequencies Above 5 GHz	10.1109/ultsym.2019.8925767
+153756	Highly miniaturized RF bandpass filter based on thin-film bulk acoustic-wave resonator for 5-GHz-band application	10.1109/tmtt.2005.864100
+153831	An Electronically Tunable Bandpass BAW-Filter for a Zero-IF WCDMA Receiver	10.1109/esscir.2006.307551
+154366	Advanced lateral structures of BAW resonator for spurious mode suppression	10.23919/eumc.2012.6459305
+154512	A wideband HEMT cascode low-noise amplifier with HBT bias regulation	10.1109/75.481860
+154746	1.5-GHz CMOS voltage-controlled oscillator based on thickness-field-excited piezoelectric AlN contour-mode MEMS resonato	10.1109/cicc.2010.5617432
+155072	Encapsulation of film bulk acoustic resonator filters using a wafer-level microcap array	10.1088/0960-1317/15/8/008
+155074	A 220dB FOM, 1.9GHz oscillator using a phase noise reduction technique for high-Q oscillators	10.1109/rfic.2013.6569514
+156046	Simulation modeling and correction method for balance performance of RF SAW filters	10.1109/ultsym.2002.1193407
+158803	2-D modeling of laterally acoustically coupled thin film bulk acoustic wave resonator filters	10.1109/tuffc.2010.1720
+160307	Ladder-lattice bulk acoustic wave filters: Concepts, design, and implementation	10.1002/mmce.20306
+161196	A novel cascode feedback GaAs MMIC LNA with transformer-coupled output using multiple fabrication processes	10.1109/75.122414
+161327	A Tunable Low-Power Oscillator Based on High- $Q$ Lithium Niobate MEMS Resonators and 65-nm CMOS	10.1109/tmtt.2018.2872959
+161503	Passive High Power RF Comb Filters Using Epitaxial GaN/NbN/SiC HBARs	10.1109/tuffc.2021.3090665
+161524	A low phase noise Ku band push-push oscillator using slot ring resonator	10.1109/mwsym.2004.1338814
+161537	A high performance 3.0 mm ×3.0 mm ×1.1 mm FBAR full band Tx filter for U.S. PCS handsets	10.1109/ultsym.2002.1193545
+161840	Low phase-noise UHF thin-film piezoelectric-on-substrate LBAR oscillators	10.1109/memsys.2008.4443830
+161899	Ultralow Phase Noise 10-MHz Crystal Oscillators	10.1109/tuffc.2018.2881456
+162066	A 1V 220MHz-Tuning-Range 2.2GHz VCO Using a BAW Resonator	10.1109/isscc.2008.4523265
+162139	Very-low phase noise RF-MEMS reference oscillator using AlN-on-Si resonators achieved by accurate co-simulation	10.1109/mwsym.2017.8058850
+162474	The impact of area on BAW resonator performance and an approach to device miniaturization	10.1016/j.ultras.2018.11.014
+163224	Multi-objective optimum design of balanced SAW filters using generalized differential evolution
+166193	Synthesis of Chebyshev/Elliptic Filters Using Minimum Acoustic Wave Resonators	10.1109/access.2019.2930904
+167680	Improved Resonance Characteristics by Thermal Annealing of W/SiO2 Multi-Layers in Film Bulk Acoustic Wave Resonator Devi	10.1143/jjap.43.1545
+167871	A sub-100µW 2GHz differential colpitts CMOS/FBAR VCO	10.1109/cicc.2011.6055309
+168533	Topology Assessment for Dual-Band Filters Based on Acoustic Wave Resonators	10.1109/tmtt.2022.3222327
+168902	A study on FBAR Filters reconfiguration	10.1109/icecs.2005.4633412
+168998	Effects of electrodes on performance figures of thin film bulk acoustic resonators	10.1121/1.2764473
+169034	Design and Fabrication of Temperature-Compensated Film Bulk Acoustic Resonator Filter Based on the Stress Compensation E	10.3390/coatings12081126
+169045	25.9 A ±3ppm 1.1mW FBAR frequency reference with 750MHz output and 750mV supply	10.1109/isscc.2015.7063122
+169115	Current-mirror phase-shifter oscillator	10.1049/el:19870015
+169124	SiGe HBT-Based Active Cold Load for Radiometer Calibration	10.1109/lmwc.2010.2042564
+169148	An integrated FBAR filter and PHEMT switched-amp for wireless applications	10.1109/mwsym.1999.780209
+169418	Influence of temperature distribution on behavior, modeling, and reliability of BAW resonators	10.1109/irps.2014.6860669
+169744	Optimization of frame-like film bulk acoustic resonators for suppression of spurious lateral modes using finite element 	10.1109/ultsym.2004.1417720
+170054	Oscillator Phase-Noise Reduction Using High-Q sc Active Giuseppe Peano Fractal Resonators	10.1109/lmwc.2019.2903733
+170912	Optimization of the SAW filter design by immune algorithm	10.1109/freq.2004.1418528
+174210	Acoustic Wave Resonator-Based Absorptive Bandstop Filters With Ultra-Narrow Bandwidth	10.1109/lmwc.2015.2451357
+174284	BAW Filter Trends for 5G and Beyond	10.1109/imfw59690.2024.10477135
+175993	Bulk acoustic wave coupled resonator filters synthesis methodology	10.1109/eumc.2005.1608915
+176062	Thin-film bulk acoustic wave resonators - FBAR: fabrication, heterogeneous integration with CMOS technologies and sensor
+176515	Above IC RF MEMS and BAW filters: fact or fiction?	10.1109/bipol.2006.311142
+176657	The use of linear programming for the design of SAW filters and filterbanks	10.1109/58.294115
+176722	4D-2 High Volume Production of a Fully Matched 5050 PCS-CDMA-BAW Duplexer	10.1109/ultsym.2006.95
+176778	A 3.4-3.6 GHz High-Selectivity Filter Chip Based on Film Bulk Acoustic Resonator Technology	10.3390/electronics12041056
+177058	Integrated split 3-BAR resonator structure for higher power handling capability	10.1109/ultsym.2016.7728866
+177104	Prediction of power handling in tunable, high-Q, substrate-integrated, evanescent-mode cavity bandpass filters	10.1049/el.2016.0567
+177136	Positioning FBAR technology in the frequency and timing domain	10.1109/fcs.2011.5977745
+177329	A low phase-noise 18-GHz HBT oscillator utilizing a (λ/4±δ) open stubs resonator	10.1109/apmc.1999.828049
+177888	Simulation of BAW resonators frequency adjustment
+177891	FBAR Resonators Fabricated on Insulating Substrates with Improved RF and Nonlinear Performance	10.1109/ultsym.2019.8925603
+177930	Low phase noise, FBAR-based voltage controlled oscillator without varactor	10.1109/sensor.2005.1496639
+177942	A comprehensive investigation of thermal treatment effects on resonance characteristics in FBAR devices	10.1002/mop.21199
+178032	Novel Multi-Coupled Line Resonators Replace Traditional Ceramic Resonators in Oscillators/VCOs	10.1109/freq.2006.275425
+178173	Ka- and W-band PM-HFET DROs	10.1109/75.219811
+178174	Significant resonance characteristic improvements by combined use of thermal annealing and Co electrode in ZnO-based FBA	10.1049/el:20031029
+178176	A 1.5GHz CMOS/FBAR frequency reference with ±10ppm temperature stability	10.1109/freq.2009.5168206
+178299	Frequency flicker of 2.3 GHz AlN-sapphire high-overtone bulk acoustic resonators	10.1063/1.4972102
+178447	Film bulk acoustic resonator at 4.4 grz with ultra low temperature coefficient of resonant frequency	10.1109/memsys.2005.1453859
+179526	Genetic algorithms for adaptive phase equalization of minimum phase SAW filters	10.1109/acssc.2000.911269
+183152	Double-Ladder Filter Topology for a Dual-Band Transmission Response Based on Bulk Acoustic Wave Resonators	10.1109/lmwc.2010.2040215
+183257	High Rejection, 160MHz Bandwidth, High Q-factor 6 GHz RF Filters for Wi-Fi 6E manufactured in a Novel BAW Process	10.1109/ius52206.2021.9593678
+184312	A Dual-Band CMOS CDMA Transmitter Without External SAW Filtering	10.1109/tmtt.2010.2042851
+185659	A 750μW 1.575GHz temperature-stable FBAR-based PLL	10.1109/rfic.2009.5135548
+186358	Stopband filters built in the BAW technology [Application Notes]	10.1109/mmm.2008.927635
+186410	Technology enhancements for high performance BAW duplexer	10.1109/ultsym.2013.0196
+186607	FBAR Resonators with Sufficient High Q for RF Filter Implementation	10.4028/www.scientific.net/amr.254.70
+186735	Analysis and Design of Low Phase-Noise Oscillators With Nonlinear Resonators	10.1109/tmtt.2012.2221136
+186861	Improvements of resonance characteristics due to thermal annealing of Bragg reflectors in ZnO-based FBAR devices	10.1049/el:20030638
+186910	GHZ higher order contour mode ALN annular resonators	10.1109/memsys.2007.4433093
+187016	Suppression of spurious modes in mirror-type thin film BAW resonators using an appropriate shape of the active area	10.1109/ultsym.2005.1603061
+187291	Design considerations for high power BAW duplexers for base station applications	10.1109/ultsym.2015.0091
+187441	A Frequency-Stabilized MIC Oscillator Using a Newly-Developed Dielectric Resonator	10.1109/mwsym.1981.1129909
+187868	Low phase noise microwave oscillators based on HTS shielded dielectric resonators	10.1109/77.621981
+188830	Fundamental aspects and design of an FM upconversion receiver front-end with on-chip saw filters
+191082	An N41-Band Bandpass BAW Filter Chip for Mobile Communications Based on FBARs	10.1109/apmc47863.2020.9331344
+192797	5G C-V2X Filter Using BAW Technology	10.1109/imfw49589.2021.9642350
+194859	Ladder-type filter based on bulk acoustic wave resonators with improved out-of-band rejection	10.1002/mop.23013
+194871	Modelling of bulk acoustic wave resonators for microwave filters
+195021	3.8x3.8 mm/sup 2/ PCS-CDMA duplexer incorporating thin film resonator technology	10.1109/ultsym.2004.1417753
+195594	A sealed cavity TFR process for RF bandpass filters	10.1109/iedm.1996.553130
+196104	A 1.7-GHz 1.5-mW digitally-controlled FBAR oscillator with 0.03-ppb resolution	10.1109/esscirc.2008.4681801
+196145	Application of film bulk acoustic resonators	10.1109/mwsym.1992.187935
+196467	Ultra-Low Phase Noise Crystal Oscillators	10.1109/freq.2007.4319276
+196470	Phase locked DRO/CRO for space use	10.1109/freq.1997.639225
+196472	A GaAs MMIC chip-set for mobile communications using on-chip ferroelectric capacitors	10.1109/4.509870
+196504	A 5 mm x 5 mm x 1.37 mm Hermetic FBAR Duplexer for PCS Handsets with Wafer-Scale Packaging	10.1109/ultsym.2002.1193548
+196741	Electro-mechanical coupling in shear-mode FBAR with piezoelectric modulated thin film	10.1109/tuffc.2011.1860
+196751	FBAR resonator figure of merit improvements	10.1109/ultsym.2010.5936004
+196896	An H2 emissions model for piezoelectric devices exhibiting strong lateral mode resonances	10.1109/ultsym.2017.8091536
+196918	An Investigation on Extraction of Material Parameters in Longitudinal Mode of FBAR	10.1109/tcsii.2019.2928854
+196926	An H2 emission model for piezoelectric devices exhibiting strong lateral mode resonances	10.1109/ultsym.2017.8092136
+197069	A Micromachined Evanescent Mode Resonator	10.1109/euma.1999.338385
+197075	Electrically tunable and switchable film bulk acousitc resonator	10.1109/freq.2004.1418424
+197195	Integration of AlN micromechanical contour-mode technology filters with three-finger dual beam AlN MEMS switches	10.1109/freq.2009.5168131
+197386	MEMS based thin film 2 GHz resonator for CMOS integration	10.1109/mwsym.2003.1210489
+197476	1.05 GHz MEMS oscillator based on lateral-field-excited piezoelectric AlN resonators	10.1109/freq.2009.5168205
+198977	Linkage learning genetic algorithm for the design of withdrawal weighted SAW filters	10.1109/ultsym.2002.1193419
+205644	Thin-Film Bulk Acoustic Wave Resonator Floating Above CMOS Substrate	10.1109/led.2007.910751
+205830	Behavior of BAW devices at high power levels	10.1109/mtt67880.2005.9387896
+206127	11E-0 Improve MBVD Model to Consider Frequency Dependent Loss for BAW Filter Design	10.1109/ultsym.2007.261
+206998	SIW varactor-tuned phase shifter and phase modulator	10.1109/mwsym.2012.6259459
+207059	Electrically tunable and temperature compensated FBAR	10.1109/mwsym.2005.1516911
+207133	Contour-Mode AlN Resonator with High Coupling Factor	10.1143/jjap.49.07hd09
+207236	Enhancing Carrier Aggregation: Design of BAW Quadplexer With Ultrahigh Cross-Band Isolation	10.1109/mmm.2019.2958723
+207402	Fundamental-Mode Pierce Oscillators Utilizing Bulk-Acoustic-Wave Resonators in the 250 - 300 MHz Range	10.1109/mwsym.1984.1131697
+207606	Contour-Mode Ring-Shaped AlN Microresonator on Si and Feasibility of Its Application in Series-Resonant Converter	10.1109/tpel.2014.2354397
+207796	SBAR filter monolithically integrated with HBT amplifier	10.1109/ultsym.1990.171419
+208142	A Double notch RF filter architecture for SAW-less GPS receivers	10.1109/iscas.2011.5937935
+208162	High Q film bulk acoustic resonator from 2.4 to 5.1 GHz	10.1109/mems.2004.1290707
+208182	TFBAR filters for 2 GHz wireless applications	10.1109/mwsym.2002.1011861
+208228	BAW PCS-Duplexer chipset and Duplexer applications	10.1109/ultsym.2008.0144
+208326	A highly miniaturized recursive Z-path SAW filter	10.1109/ultsym.1999.849416
+208567	Effect of shapes and electrode material on figure of merit (FOM) of BAW resonator	10.1063/1.4945165
+208603	C-band oscillator using high-Q inductors embedded in multi-layer organic packaging	10.1109/mwsym.2002.1011720
+208609	A wafer level encapsulated FBAR chip molded into a 2.0 mm × 1.6 mm plastic package for use as a PCS full band Tx filter	10.1109/ultsym.2003.1293262
+208688	Accurate explicit formulae of the fundamental mode resonant frequencies for FBAR with thick electrodes	10.1109/freq.2003.1275193
+208814	A very low phase-noise voltage-controlled-oscillator at X-band	10.1109/mwsym.2011.5973038
+208879	Multiphysics Modeling of BAW Filters	10.1109/ultsym.2015.0115
+208947	High power efficiency distributed oscillator based on composite-right-/left-handed unit cells	10.1063/1.4930580
+209218	BAW technologies : development and applications within Martina, Mimosa and Mobilis IST european projects	10.1109/ultsym.2006.101
+216239	Acoustic Wave Resonator-Based Bandpass Filters With Continuously Tunable Fractional Bandwidth	10.1109/tcsii.2022.3225735
+217576	Method for improving ladder bulk acoustic wave filters rejection	10.1007/s10470-008-9155-z
+218016	Thin film BAW filters for wide bandwidth and high performance applications	10.1109/mwsym.2004.1339125
+218439	Optimal design of three-IDT type SAW filter using local search	10.1109/iecon.2002.1185379
+218529	Two-track-reflector-filters for CDMA mobile telephones	10.1109/ultsym.1996.583790
+218764	PZT based bulk acoustic wave RF filters	10.1109/icsict.2001.981606
+219018	Temperature-compensated FBAR duplexer for band 13	10.1109/ultsym.2013.0061
+219053	A -173 dBc/Hz @ 1 MHz offset Colpitts oscillator using AlN contour-mode MEMS resonator	10.1109/cicc.2013.6658547
+219138	Reconfigurable mode of vibration in AlN MEMS resonators using phase change materials	10.1109/ultsym.2014.0196
+219159	The influence of design parameters on the performance of FBAR in 15-19 GHz	10.1063/1.5080901
+219260	Tunable acoustic-wave-lumped-element resonator (awlr)-based bandpass filters	10.1109/mwsym.2016.7540356
+219532	7E-2 A De-Coupled Stacked Bulk Acoustic Resonator (DSBAR) Filter With 2 dB Bandwidth > 4%	10.1109/ultsym.2007.157
+219539	A Temperature Compensation Concept for a Micromachined Film Bulk Acoustic Resonator Oscillator	10.1109/jsen.2015.2438323
+219623	A 300-500 MHz Tunable Oscillator Exploiting Ten Overtones in Single Lithium Niobate Resonator	10.1109/fcs.2019.8856145
+219638	Low PM noise regenerative dividers	10.1109/freq.1997.638646
+219733	Simple post-processing technique to tune resonant frequency of film bulk acoustic resonators and stacked crystal filters	10.1109/freq.1998.717996
+219907	Oven controlled FBAR oscillator	10.1109/ultsym.2015.0025
+219908	Use of double-raised-border structure for quality factor enhancement of type II piston mode FBAR	10.1109/fcs.2017.8088953
+219987	FBAR laterally Coupled Resonator Filter	10.1109/ultsym.2015.0188
+220044	A 1.9 GHz low phase noise complementary cross-coupled FBAR-VCO in 0.18 μm CMOS technology	10.1109/eumic.2014.6997840
+220273	Modeling and simulation of the thin film bulk acoustic resonator	10.1109/freq.2002.1075853
+220347	Ultra-stable nonlinear thin-film piezoelectric-on-substrate oscillators operating at bifurcation	10.1109/memsys.2014.6765884
+220365	RF-MEMS filters manufactured on silicon: key facts about bulk-acoustic-wave technology	10.1109/smic.2003.1196694
+220398	Parametric filtering surpasses resonator noise in ALN contour-mode oscillators	10.1109/memsys.2014.6765880
+220490	Design of a 5.305 GHz Dielectric Resonator Oscillator with Simulation and Optimization
+220532	High-performance V -band cascode HEMT mixer and downconverter module	10.1109/tmtt.2003.808612
+220727	A Tunable Bandpass BAW-Filter Architecture and Its Application to WCDMA Filter	10.1109/mwsym.2005.1516564
+220740	Thermally stable oscillator at 2.5 GHz using temperature compensated BAW resonator and its integrated temperature sensor	10.1109/ultsym.2008.0216
+220868	High-overtone, bulk acoustic resonator frequency stability improvements	10.1109/freq.1993.367472
+221549	Simulation of ZnO based film bulk acoustic resonator by modified Butterworth-Van Dyke model	10.1109/spawda.2010.5744362
+222644	Impact of IF-SAW filtering on the performance of a W-CDMA receiver	10.1109/ultsym.2000.922576
+222670	New high-performance and low-loss SAW filters used in ultra-wideband cellular radio systems	10.1109/ultsym.1991.234158
+223102	P2G-4 Suppression of Acoustic Energy Leakage in FBARs with Al Bottom Electrode: FEM Simulation and Experimental Results	10.1109/ultsym.2007.417
+225754	Design of unbalanced and balanced radio frequency bulk acoustic wave filters for TD-SCDMA	10.1109/icmmt.2010.5525169
+228034	Temperature Stable Bulk Acoustic Wave Filters Enabling Integration of a Mobile Television Function in UMTS System	10.1109/lmwc.2012.2193123
+228229	Design for Acoustic Wave Multiplexers With Single Inductor Matching Network Using Frequency Response Fitting Method	10.1109/ojuffc.2022.3182321
+230907	Evolutionary computation techniques for the optimum design of Balanced Surface Acoustic Wave filters	10.1109/cec.2008.4630814
+230945	A compact WiMAX diplexer module with LTCC and FBAR technologies	10.23919/eumc.2009.5296174
+231707	Above-IC FBAR technology for WCDMA and WLAN applications	10.1109/ultsym.2005.1602802
+231714	A New Method to Reconfigure BAW-SMR Filters Using CMOS Transistors	10.1109/mwsym.2007.379992
+232744	Modeling of RF filter component based on film bulk acoustic resonator	10.1109/tce.2009.5174392
+232842	Ultralow-phase-noise oscillators based on BAW resonators	10.1109/tuffc.2014.2986
+232862	3-GHz BAW composite resonators integrated with CMOS in a single-chip configuration	10.1109/fcs.2016.7563593
+233141	Development of High-Quality FBAR Devices for Wireless Applications Employing Two-Step Annealing Treatments	10.1109/lmwc.2011.2168200
+233627	Monolithic bulk acoustic filters to X-band in GaAs	10.1109/ultsym.1993.339550
+233702	1.02 GHz cross-sectional Lamé mode resonator with high KT2 exceeding 4.6%	10.1109/memsys.2016.7421712
+233709	Time Domain Analysis of 3-D Microwave Film Bulk Acoustic Resonator Based on Electro- Mechanical Coupling Algorithm	10.1109/lmwc.2021.3134411
+233745	A 175 MHz 72 μW Voltage Controlled Oscillator with 1.4% Tuning Range based on Lithium Niobate MEMS Resonator and 65 nm C	10.1109/mwsym.2018.8439385
+233774	Prediction of the H2 Response of an FBAR Resonator Using Finite Element Method	10.1109/ultsym.2018.8579794
+233830	The ‘how & why’ a deceptively simple acoustic resonator became the basis of a multi-billion dollar industry	10.1109/memsys.2017.7863403
+234100	A stable GaAs 6-20 GHz high gain and power TWA	10.1109/mwsym.1991.147029
+234154	Analytical and experimental study on second harmonic response of FBAR for oscillator applications above 2GHz	10.1109/ultsym.2005.1603304
+234163	FlexMEMS-enabled hetero-integration for monolithic FBAR-above-IC oscillators	10.1016/j.npe.2019.08.002
+234483	Analysis and Simulation of Balanced Low Noise Amplifier	10.1109/cas-ictd.2009.4960781
+234504	Structural and thermal investigation for FBAR reliability in wireless applications	10.1109/relphy.2005.1493109
+234550	A 0.5-to-400MHz Programmable BAW Oscillator with Fractional Output Divider Achieving 4ppm Frequency Stability over Tempe	10.1109/isscc42615.2023.10067511
+234617	Vectorial measurement of the 2nd harmonic response of an FBAR resonator	10.1109/ultsym.2013.0064
+234645	Fabrication of monolithic 1-Chip FBAR duplexer for W-CDMA handsets	10.1109/memsys.2007.4433133
+234682	Film bulk acoustic resonator finite element model in active filter design	10.1109/isse.2014.6887649
+235023	Film bulk acoustic resonator (FBAR) based power converters: A new trend featuring EMI reduction and high power density	10.1109/apec.2013.6520494
+235061	GNSS LNA-filter module using BAW CRF filters	10.1109/ultsym.2010.5935984
+235304	Design and Simulation of a Zinc Oxide Thin Film Bulk Acoustic Resonator Filter for 2.6 GHz Band Applications	10.1080/03772063.2015.1062734
+237416	An Investigation on Efficient Acoustic Energy Reflection of Flexible Film Bulk Acoustic Resonators	10.13494/j.npe.20180011
+243103	Enabling the 5G: Modelling and Design of High Q Film Bulk Acoustic Wave Resonator (FBAR) for High Frequency Applications	10.1109/iscas45731.2020.9180652
+246064	Bulk acoustic wave filter synthesis and optimization for UMTS applications	10.1109/freq.2009.5168315
+246079	A Mixed Ladder-Lattice Bulk Acoustic Wave Duplexer for W-CDMA Handsets	10.1109/icecs.2007.4511051
+246092	Thermal behaviour and reliability of solidly mounted Bulk Acoustic Wave Duplexers under high power RF loads	10.1109/irps.2009.5173310
+246131	Ultra small PCS duplexer in plastic package using bulk acoustic wave (BAW) filter technology
+246785	Design of a bulk acoustic wave coupled-resonator filter for application in the wlan band (5.15 - 5.35 GHz)	10.1109/imoc.2005.1580095
+247016	A low noise amplifier with on-chip matching network and integrated bulk Acoustic Wave resonators for high image rejectio	10.1109/rme.2009.5201313
+247096	Bulk acoustic wave filters for GPS with extreme stopband attenuation	10.1109/mwsym.2004.1335899
+248133	PROCEDURE FOR THE DESIGN OF LADDER BAW FILTERS TAKING ELECTRODES INTO ACCOUNT	10.2528/pierl09031605
+248227	Thickness control by ion beam milling in acoustic resonator devices	10.1109/freq.2010.5556249
+248272	Strategies for improved linearization in BAW multiplexer modules	10.1109/wamicon.2017.7930251
+248635	A TDD/FDD SAW-less superheterodyne receiver with blocker-resilient band-pass filter and multi-stage HR in 28nm CMOS	10.1109/vlsic.2015.7231302
+248663	Design of low phase noise VCO using complimentary split ring resonator	10.1109/apmc.2008.4958050
+248685	High Q Single-Mode High-Tone Bulk Acoustic Resonator Integrated With Surface-Micromachined FBAR Filter	10.1109/mwsym.2005.1516616
+248723	Multi-band RF filter integrating different modes of AlN resonator by CMOS-compatible process	10.1109/ultsym.2009.5442012
+248734	Low phase noise oscillator stabilised by high quality factor AFSIW resonators	10.1049/el.2018.5663
+248738	A K-band single-chip reconfigurable/multi-functional RF-MEMS switched dual-LNA MMIC	10.1109/mwsym.2012.6259517
+248836	An ultra-miniature, low cost single ended to differential filter for ISM band applications	10.1109/mwsym.2008.4632963
+248885	A complete UMTS transmitter using BAW filters and duplexer: A 90-nm CMOS digital RF signal generator and a 0.25-μm BiCMO	10.1002/mmce.20551
+248971	Continuously-tunable-bandwidth acoustic-wave resonator-based bandstop filters and their multi-mode modeling	10.1109/eumc.2016.7824488
+249022	L- and X-Band Dual-Frequency Synthesizer Utilizing Lithium Niobate RF-MEMS and Open-Loop Frequency Dividers	10.1109/tuffc.2020.3048929
+249305	Miniaturized Ultrawide Bandwidth WiFi 6E Diplexer Implementation Using XBAW RF Filter Technology	10.1109/ims37962.2022.9865319
+249357	Stability analysis of broadband cascode amplifiers in the presence of inductive parasitic components	10.1049/iet-cds.2013.0470
+249381	A K-Band RF-MEMS-Enabled Reconfigurable and Multifunctional Low-Noise Amplifier Hybrid Circuit	10.1155/2011/284767
+249500	Super-high sensitivity FBAR temperature sensor based on size effect of Ti insertion layer	10.1088/2053-1591/ac2099
+249769	An active tuning and impedance matching element	10.1109/iscas.1998.704570
+250231	High frequency oscillators using cointegrated BAW thin-film piezoelectrics with microwave BJTs	10.1109/freq.1991.145903
+250258	Close-in phase noise reduction in an oscillator based on 222 MHz non-linear contour mode AlN resonators	10.1109/eftf-ifc.2013.6702261
+250506	RF design of acoustic-wave-lumped-element-resonator-(AWLR)-based bandpass filters with constant in-band group delay	10.1109/mwsym.2017.8058899
+250866	Digital tuning of an analog tunable bandpass BAW-filter at GHz frequency	10.1109/esscirc.2007.4430284
+251637	Simulation modeling and optimization technique for balanced surface acousticwave filters
+256833	Design and analysis of film bulk acoustic wave resonator in Ku-band frequency for wireless communication	10.1117/12.915042
+259852	Multiple frequency Solidly Mounted BAW filters	10.1109/fcs.2011.5977800
+259957	Bulk acoustic wave-coupled resonator filters: Concept, design, and application	10.1002/mmce.20552
+260063	Near-Field-Coupled Bondless BAW Oscillators in WCSP Package with 46fs Jitter	10.1109/rfic51843.2021.9490430
+260131	Two-Dimensional Plate Theory for the Analysis of Coupling Vibrations in Shear Mode FBARs	10.1109/tuffc.2020.2992287
+263714	Design of a bulk acoustic wave coupled-resonator filter application in the WLAN band (5.15 - 5.35 GHz)	10.1109/imoc.2005.1580095
+263746	Development of 2.4-GHz film bulk acoustic wave filter for wireless communication	10.1117/1.3094749
+264127	Ultra wide band communication systems using orthogonal frequency coded SAW correlators	10.1109/ultsym.2006.276
+264195	Comparison of Mode-Conversion, Energy-Trapping and Lateral Acoustic Coupling in FBAR and SBAR	10.1109/mtt67880.2005.9387848
+264196	5.4 GHz high-Q bandpass filter for wireless sensor network system	10.1109/icsens.2009.5398458
+264260	SAW filters and competitive technologies: a comparative review	10.1109/ultsym.1991.234146
+264364	Orthogonal Cochannel Operation for High Spectrum Efficiency Based on the Example of 16 QAM-140 Mbit/s Systems Using Roll	10.1109/jsac.1987.1146564
+264861	Application of low loss SAW filters to RF and IF filtering in digital cellular radio systems	10.1109/ultsym.1990.171402
+266336	4F-2 AlN Tuning Fork Type Resonators used with MEMS Technologies	10.1109/ultsym.2006.148
+266488	Distributed coupled resonator (DCR) oscillators/VCOs limit phase noise and phase hits	10.1109/rws.2006.1615191
+266794	An L-band receiver-front-end-architecture using adaptive Q-enhancement techniques in 65nm CMOS as enabler for single-SAW	10.1109/rfic.2011.5940615
+267381	Voltage controlled crystal oscillator	10.1109/sarnof.2009.4850272
+267464	A 1.6-2.2GHz 23dBm low loss integrated CMOS duplexer	10.1109/cicc.2014.6946041
+267470	Temperature compensated BAW resonator and its integrated thermistor for a 2.5GHz electrical thermally compensated oscill	10.1109/rfic.2009.5135553
+267689	Temperature compensated band-pass and band-stop bulk-acoustic-wave filters solution reducing interference in wireless sy
+267775	On the Compression and Blocking Distortion of Semiconductor-Based Varactors	10.1109/tmtt.2012.2221139
+268024	Oscillators Based on Monolithically Integrated AlN TFBARs	10.1109/tmtt.2008.2007091
+268054	Design of coupled resonator filters using admittance and scattering matrices	10.1109/ultsym.2003.1293172
+268100	A High Power Circuit Model of an FBAR Resonator for Use in Filter Design	10.1109/ultsym.2019.8925762
+268146	Novel electrode configurations in dual-layer stacked and switchable ALN contour-mode resonators for low impedance filter	10.1109/memsys.2010.5442305
+268214	Design and performance of voltage-controlled oscillators using TFR stacked-crystal filters	10.1109/freq.1989.68836
+268264	A LOW PHASE-NOISE SIW REFLECTION OSCILLATOR WITH HEXAGONAL RESONATOR	10.2528/pierm18031206
+268365	Single-ended-to-differential and differential-to-differential channel-select filters based on piezoelectric AlN contour-	10.1109/freq.2010.5556383
+268888	High-Q bandpass filters using hybrid acoustic-wave-lumped-element resonators (AWLRs) for UHF applications	10.1109/mwsym.2015.7166855
+269079	Frequency tuning of film bulk acoustic resonators	10.1117/12.658472
+269311	Design of class-C FBAR-based oscillator for low power applications	10.1109/rfm.2015.7587701
+269349	A 47μW 204MHz AlN Contour-Mode MEMS based tunable oscillator in 65nm CMOS	10.1109/iscas.2013.6572205
+269470	Design Consideration of SAW/BAW Band Reject Filters Embedded in Impedance Converter	10.1109/tuffc.2017.2713395
+269546	A Micro-Hotplate-Based Oven-Controlled System Used to Improve the Frequency Stability of MEMS Resonators	10.3390/mi14061222
+269831	A 0-level packaged RF-MEMS switched wideband GaAs LNA MMIC
+270038	A Resonator-Adaptable Oscillator Using Varactor-Loaded Tuned Amplifiers	10.1109/lmwc.2017.2723981
+276202	Hybrid Bulk Acoustic Wave Structure for Temperature Stability in LTE Applications	10.1109/lmwc.2013.2272609
+276278	Novel balanced RF duplexer using bulk acoustic wave resonator with low TCF structure	10.23919/eumc.2011.6101800
+279726	Electromechanical response simulation of Film Bulk Acoustic wave resonator	10.1109/icm.2012.6471442
+279763	3.4 GHz composite thin film bulk acoustic wave resonator for miniaturized atomic clocks	10.1063/1.3603944
+279797	A wideband bulk acoustic wave filter with modified lattice configuration	10.1109/mwsym.2015.7166847
+279802	Monolithic BAW oscillator with conventional QFN packaging	10.1109/fcs.2019.8855999
+279805	Novel Bulk acoustic wave resonator structure for reducing electrical loss of electrodes	10.1109/mwsym.2013.6697524
+279982	A 2.5-GHz Low Phase Noise BAW-based Oscillator in 65nm CMOS Process	10.1109/imws-amp54652.2022.10106905
+280005	Comparison of phase quadrature squeezed states generated from degenerate optical parametric amplifiers using PPKTP and P	10.1364/oe.26.005531
+280093	Analysis and Enhancement of Q-Factor in Thin-Film Bulk Acoustic Wave Resonator (FBAR)	10.1088/1742-6596/2273/1/012010
+280136	An Ultra-Low Close-In Phase Noise Series-Resonance BAW Oscillator in a 130-nm BiCMOS process	10.1109/a-sscc53895.2021.9634779
+282526	LOW-LOSS SAW FILTERS - ONE OF MAJOR COMPETITIVE ADVANTAGES OF SAW TECHNOLOGY	10.33286/2075-8693-2019-42-86-98
+284447	3D simulation of thin-film bulk acoustic wave resonators (FBAR)	10.1109/icecs.2006.379969
+284527	Solidly Mounted Bulk Acoustic Wave Filters	10.1557/proc-783-b4.1
+284691	A 2 GHz oscillator based on a solidly mounted thin film bulk acoustic wave resonator	10.1109/mwsym.2006.249747
+284714	Feasibility Study of Small-sized FBAR-based Bandpass Filter Covering Digital Dividend Band for LTE Services	10.5573/jsts.2020.20.5.479
+285075	A 7 GHz FBAR overtone-based oscillator	10.23919/eumc.2009.5296327
+285146	Closed-Form Expressions for the Design of BAW CRF Acoustic Inverters	10.1163/156939309790416224
+285280	Influence of mobile charges in the substrate of BAW filters on high resistivity silicon	10.1109/ultsym.2009.5441993
+285384	A 300Mb/s clock recovery and data retiming system	10.1109/isscc.1987.1157134
+285487	Baw components for PCS-CDMA applications	10.1109/ultsym.2005.1602803
+286271	Low-loss BAW filters on high resistivity silicon for mobile radio	10.1109/mwsym.2009.5165702
+286301	Efficient Implementation of a Demultiplexer Based on a Multirate Filter Bank for the Skyplex Satellites DVB System	10.1080/1065514021000012048
+286964	A Novel Thin Film Bulk Acoustic Resonator (FBAR) Duplexer for Wireless Applications	10.6180/jase.2004.7.2.02
+287581	Improved Prediction of Electrodes’ Mass Loading Effect on MEMS FBAR Structure in Longitudinal Resonance	10.1115/smasis2008-482
+287612	Design and simulation of coupled-resonator filters using periodically slotted electrodes on FBARs [Correspondence]	10.1109/tuffc.2014.6805700
+287675	Analytical modeling method of thermal spreading resistance in BAW filters	10.1109/ultsym.2019.8925704
+287701	Class E oscillator with electrically elongated feedback network	10.1109/ukrmico.2016.7739617
+288104	Easily adjustable FBAR filter circuit	10.1049/el.2010.0308
+288197	Second-order Nonlinearity of Amorphous SiOF Films in FBARs	10.1109/ius52206.2021.9593709
+288259	Co-design considerations for frequency drift compensation in BAW-based time reference application	10.1109/rfic.2010.5477303
+288285	46-102 GHz GaN Balanced Cascode Amplifier-Isolator	10.1109/bcicts54660.2023.10311037
+288426	Analyzing the effect of the Front-end circuit for the FBAR sensor	10.1016/j.measurement.2019.107237
+288456	Active Boost in the Quality Factor of an AlN MEMS Resonator up to 165,000	10.1109/memsys.2019.8870900
+288469	Super-high-frequency-band injection-locked two-divider oscillator using thin-film bulk acoustic resonator	10.1049/ell2.12071
+288494	Hybrid-integrated RF MEMS-based reference oscillator using a silicon-ceramic composite substrate	10.1109/gemic.2016.7461629
+288562	Design and fabrication of integrated film bulk acoustic resonator and filter on silicon nitride membrane	10.1002/mop.21905
+288621	Observation of flexural modes in FBAR resonators at MHz frequencies	10.1109/ultsym.2003.1293362
+288885	Push-Push, Frequency-Doubling, MMIC Oscillators	10.1109/gaas.1987.10399624
+288906	Spurious Mode Suppression in Coupled Resonator Filters	10.1109/mwsym.2005.1516615
+289009	Noise design of active feedback resonator BEF	10.1109/22.260697
+289090	Ultra-miniature monolithic FBAR filters for wireless applications	10.1109/mwsym.2005.1516562
+289104	A dual-channel GNSS receiver for GPS and Beidou applications	10.1109/icam.2017.8242195
+289164	Design and Optimization of FBAR Filter Using Acoustic-Electromagnetic Coupling Model and MBVD Model	10.1109/nemo49486.2020.9343531
+289196	A low-noise FBAR-CMOS frequency/phase discriminator for phase noise measurement and cancellation	10.1109/rfic.2013.6569623
+289549	MMIC K A band oscillator	10.1049/el:19960280
+289655	5-60-GHz high-gain distributed amplifier utilizing InP cascode HEMTs	10.1109/4.156449
+289820	FBAR Filter Structural Parameters Optimizing With Deep-Learning Approach	10.1109/spawda51471.2021.9445561
+289830	Thermally Driven Thin Film Bulk Acoustic Resonator Voltage Controlled Oscillators Integrated with Microheater Elements	10.1143/jjap.43.l85
+290101	X-parameter based behavioral modeling of piezoelectric filters	10.1109/ultsym.2016.7728720
+290357	High performance TD-SCDMA band-pass filter based on film bulk acoustic resonator technology	10.1109/apmc.2012.6421659
+290376	Design and Industrialisation of Solidly-Mounted BAW filters	10.1109/mwsym.2006.249551
+290448	Bandwidth control in acoustically coupled AlN contour mode MEMS filters	10.1109/freq.2009.5168143
+290460	Effects of temperature on frequency properties of FBAR	10.1109/spawda.2014.6998603
+290512	A Monolithic FBAR Oscillator Based on Heterogeneous System-on-Chip Integration	10.1109/memsys.2019.8870726
+290828	Design of a wide-tuning-range lithium tantalate low-phase-noise voltage-controlled oscillator	10.1109/tcsii.2013.2240812
+290888	High Q Tunable Filters
+291066	BAW Flip-Chip Switched Filter Bank Delivers Dramatic Form Factor Reduction
+291211	Low impedance arrays of coupled Cross-Sectional Lamé mode resonators with high figure of merit in excess of 100	10.1109/transducers.2017.7994447
+291219	GPS and WiFi single ended to differential CRF filters using SiOCH as a de-coupling layer	10.1109/ultsym.2009.5441456
+291275	Method of Fabricating Multiple-Frequency Film Bulk Acoustic Resonators in a Single Chip	10.1109/freq.2006.275489
+291313	Piezoelectric aluminum nitride resonator for oscillator	10.1109/tuffc.2010.1441
+291928	Heterogeneously Integrated Aluminum NitrideMEMSResonators and Filters	10.1002/9783527823239.ch7
+293883	A flat-time-delay transversely coupled resonator SAW filter comprising parallel connected filter tracks	10.1109/ultsym.2000.922521
+303818	Co-design for tunability of a Bulk Acoustic Wave filters with 65nm CMOS switch	10.1109/newcas.2011.5981335
+303837	Reconfiguration of Bulk Acoustic Wave filters using RF-MEMS switches and CMOS transistors	10.1109/newcas.2010.5603750
+303839	A compact dual-passband filter based on bulk acoustic wave technology	10.1109/mwsym.2015.7166848
+303841	Simultaneous analog tuning of the series- and anti-resonances of acoustic wave resonators	10.1109/wamicon.2018.8363914
+303876	Design and Simulation of Film Bulk Acoustic Wave Resonator in Ku-Band	10.4028/www.scientific.net/amr.662.556
+303896	A Novel Single-Ended to Balanced Bulk Acoustic Wave Filter for Wireless Communications	10.1109/lmwc.2011.2145415
+304202	Simulation and Research of Piezoelectric Film Bulk Acoustic Resonator Based on Mason Model	10.1109/icicm54364.2021.9660240
+304258	A low phase and amplitude noise microwave source for vapor cell atomic clocks.	10.1063/5.0096589
+304274	Synthesis Methodology for Mixed-topology Acoustic Wave Filters	10.1109/ultsym.2019.8925584
+304688	Coupling Matrix Decomposition of Acoustic Wave Ladder Filters in the Bandpass Domain	10.1109/tmtt.2025.3620961
+309429	Design of Three-Pole Bulk Acoustic Wave Coupled Resonator Filters	10.1109/eumc.2008.4751462
+309597	The analysis of film acoustic wave resonators with the consideration of film piezoelectric properties	10.1117/12.844908
+309774	Coupled Resonator Filters for W-CDMA Duplexer Application	10.1109/smic.2008.60
+310156	Low-noise high-resolution BAW-based high-frequency oscillator	10.1049/el.2009.1779
+310608	60μW SMR BAW oscillator designed in 65nm CMOS technology	10.1109/iscas.2008.4541703
+310662	Design of SAW correlation devices with evolutionary strategy methods (EVCOR)	10.1109/ultsym.1997.663003
+310839	Robust optimum design of SAW filters by the penalty function method	10.1002/eej.20469
+311122	A quad-band front-end module for Wi-Fi and WiMAX applications using FBAR and LTCC technologies	10.1109/apmc.2008.4957886
+311226	A method reducing the time of RF test for Coupled Resonator Filters	10.1109/icecs.2009.5410795
+311682	A 1.5GHz 0.2psRMS jitter 1.5mW divider-less FBAR ADPLL in 65nm CMOS	10.1109/cicc.2012.6330565
+313173	Wideband programmable SAW filters	10.1109/ultsym.2001.991585
+315393	통신용 SAW Filters
+315394	SAW Filters for 3G Systems
+315497	Trends and requirements of SAW filters for cellular system applications	10.1109/ultsym.1997.663027
+315543	Investigation of new low-loss and high-power SAW filters for reverse-frequency-allocated cellular radios	10.1109/58.216835
+322390	Advances in BAW Technology Enabling 5G NR and WiFi6E	10.1109/uffc-js60046.2024.10793499
+322483	Transient response of BAW resonators	10.1109/ultsym.2019.8925810
+322561	Ultra-high power handling capability bulk acoustic wave filters using square array topology	10.1088/1361-6439/adf651
+328096	Tunable FBARs: Frequency tuning mechanisms	10.23919/eumc.2010.5616687
+328111	Estimation of Material Damping Coefficients of AlN for Film Bulk Acoustic Wave Resonator	10.4028/www.scientific.net/msf.819.209
+328238	Tunability of bulk acoustic wave solidly mounted resonators using passive elements: Concept, design and implementation	10.1002/mmce.20554
+328245	Analysis and design of coupled resonator filters with a single coupling layer	10.23919/eumc.2010.5616676
+328447	Class-C BAW Oscillator Achieving a Close-in FOM of 206.5dB at 1kHz with Optimal Tuning for Narrowband Wireless Systems	10.1109/rfic54546.2022.9863092
+332193	A computer Simulation for The Response of an Apodized SAW Filter
+335343	Frequency analysis of thickness-shear vibratiions of thin film bulk acoustic wave resonators	10.1109/spawda.2008.4775752
+335627	Complete BAW filtered CMOS 90nm digital RF signal generator	10.1109/newcas.2009.5290423
+335673	Prototype Design of a Thin-Film Bulk Acoustic-Wave Resonator by the Finite Element Method	10.1109/tmag.2009.2012646
+335818	Miniature SAW antenna duplexer module for 1.9 GHz PCN systems using SAW-resonator-coupled filters	10.1109/mwsym.1998.705041
+335824	A jitter suppression technique for a 2.48832 Gb/s clock and data recovery circuit	10.1109/iscas.2000.857414
+336047	Design Flow and Methodology on the Design of BAW components	10.1109/mtt67880.2005.9387908
+336423	Robust optimum design of SAW filters by using penalty function method	10.1109/icit.2004.1490169
+336893	Bulk Acoustic Wave Filter Using Piezoelectrically Coupled Resonators	10.1143/jjap.33.3001
+337075	Full-Duplex Receiver And PA Integration With BAW Devices	10.1109/smic.2008.9
+337557	A low-power 6.3 GHz FBAR overtone-based oscillator in 90 nm CMOS technology	10.1109/rme.2007.4401811
+337624	Simulation of transverse effects in FBAR devices	10.1109/mwsym.2005.1516568
+338098	A 2GHz 65nm CMOS digitally-tuned BAW oscillator	10.1109/icecs.2008.4674955
+338212	Linear Transmitter Architecture Using BAW Filter	10.1109/rws.2007.351809
+338234	A BAW-enabled low-power 5X frequency multiplier	10.1109/ultsym.2009.5441968
+338397	The calculation of electrical parameters of film bulk acoustic wave resonators from vibrations of layered piezoelectric 	10.1109/ultsym.2009.5441439
+338399	FPLD implementation of a PN-matched filter correlator	10.1109/secon.2003.1268429
+338876	Finite impulse response utilizing the principle of superposition	10.1109/58.585123
+341127	V-band low phase-noise oscillator based on a cavity resonator integrated in the silicon substrate of the MCM-D platform	10.1002/mop.26946
+341582	Performance Optimization of FBAR Filters with Wafer-Level Chip-Scale Package Using Embedded Matching Inductors on Multil	10.1109/imws-amp54652.2022.10106859
+342935	Improvement of jitter transfer characteristics of a 9.95328Gb/s data recovery DLL using saw filter	10.1016/j.compeleceng.2006.06.002
+343104	L-band bandwidth-variable SAW filter matrix for SS/FDMA system	10.1109/icc.1989.49883
+343203	High selectivity IF SAW filters for CDMA mobile phones	10.1109/ultsym.2000.922582
+352042	A dual-band resonator in Bulk Acoustic Wave technology	10.1109/ultsym.2012.0138
+352162	Design of GSM/DCS dual-band bulk acoustic wave coupled resonator filter with unified input	10.1109/spawda.2011.6167227
+352225	Study on AIN-based hybrid bulk acoustic wave resonator with low temperature coefficient of frequency	10.1109/ifws.2016.7803773
+352229	Dual-Band Dual-Output codesigned Power Amplifier in Acoustic Wave Technology	10.1109/ius52206.2021.9593914
+352241	Analysis and verification on second-order nonlinearity in radio frequency bulk acoustic wave devices employing temperatu	10.35848/1347-4065/ad1d81
+352369	Reflective and quasi-reflectionless multiband bandpass filters using multi-resonant acoustic-wave lumped-element resonat	10.1017/s1759078724001211
+359818	RF DOMAIN CHANNEL EMULATION TECHNIQUES WITH SAW FILTERS
+359970	Design and Analysis of Wideband Ladder-Type Film Bulk Acoustic Wave Resonator Filters in Ku-Band	10.1155/2013/403516
+360019	Film bulk acoustic wave resonator in 10-20 GHz frequency range	10.1109/iced.2016.7804692
+360062	Multimode filter composed of single-mode surface acoustic wave/bulk acoustic wave resonators	10.7567/jjap.56.07jd10
+360142	Temperature compensated bulk acoustic wave resonator (BAWR) for near zero temperature coefficient of frequency (TCF)	10.23919/eumc.2012.6459302
+360224	Design of a bulk acoustic wave filter for wi-fi band	10.1117/12.2283305
+360483	A 6-18 GHz Multifunction Heterodyne RF Transceiver Module on LTCC with SAW and BAW Bandpass Filters	10.1109/iws52775.2021.9499559
+360578	Design and Performance of Power Amplifier Integration with BAW Filter on a Silicon-Ceramic Composite and Standard Epoxy/	10.1109/imws-amp.2018.8457140
+360638	Exhaustive Synthesis Method for Arbitrary Coupled Resonator Filters with NRNs	10.1109/nemo62710.2025.11215368
+360666	Mechanic-electric-circuit coupling analysis of BAW filter based on FDTD method	10.1002/mop.33893
+360752	Synthesis of wideband bulk acoustic wave coupled resonator filter combined with lumped components	10.1002/cta.3267
+361249	New Hybrid Filter for Wideband and Better Attenuation Using BAW and IPD Technology	10.1109/imfw59690.2024.10477103
+361318	High-Power BAW-Based FDD Front-End Using Indirect-Duplexing Load Modulated Balanced Amplifier for Massive MIMO Array	10.1109/ims40175.2024.10600370
+361415	Substrate Loss Mechanism and Performance Enhancement via HR-Si of BAW Devices	10.1109/ted.2025.3565489
+369858	Reconfiguration of Bulk Acoustic Wave Filters: Application to WLAN 802.11b/g (2.40-2.48 GHz)	10.1109/icecs.2006.379808
+370731	Multi-objective Optimum Design of SAW Filters Using Differential Evolution	10.1541/ieejeiss.130.1238
+371537	Efficient implementation of a filter bank architecture for demultiplexing in satellites applications	10.1109/acssc.1999.832394
+371643	L-band bandwidth-variable SAW filter matrix for SS/FDMA system	10.1109/icc.1989.49883
+372103	Band Reject Filter in BAW Technology	10.1109/eumc.2008.4751460
+372338	A PLLBased 2.5Gb/s GaAs Clock and Data Regenerator IC	10.1109/9780470545331.ch61
+373183	A 13.2 mW 1.9 GHz interpolative BAW-based VCO for miniaturized RF frequency synthesis	10.1109/iscas.2009.5118037
+373420	Characterization of various shaped 5 GHz TFBARs based on 3D full-wave modeling	10.1109/eumc.2005.1610271
+374806	Design of SAW FIR filters for quadrature binary modulation systems	10.1109/58.238102
+376744	ADVANCED DESIGN TECHNIQUES FOR HIGH PERFORMANCE IF AND RF SAW FILTERS
+377497	High Q low inpedance WLCSP resonator for sub-100 MHZ programmable oscillator application	10.1109/memsys.2017.7863557
+378044	Synthesis of Bulk-Acoustic-Wave Bandpass Filters Taking into Account the Material Parameters of the Resonators Mulilayer	10.1134/s1063771022050116
+378105	Varactor-tunable dual-band filtering low-noise amplifier	10.1002/mop.31117
+378594	Influence of initial stresses on resonance properties of FBAR	10.1109/spawda.2012.6464056
+379009	One-dimensional analytical model for nonlinear forced vibrations in thickness-extensional film bulk acoustic resonators	10.1007/s00707-025-04455-x
+380526	Resonator type saw filter
+380548	SAW Filter Analysis in the Quasi-Static Approximation: Theory and Algorithms
+380579	2000 IEEWEIA International Frequency Control Symposium and Exhibition FOLDED TYPE SAW FILTERS WITH MINIMISED GROUP DELAY
+380903	A design method of fir filters suitable for SAW filters	10.1002/ecja.4410710207
+394233	Radio Frequency Bulk Acoustic Wave Filters: Current Status and Future Prospective	10.1541/ieejeiss.133.502
+394430	Full Wave Simulation and Design of Film Bulk Acoustic Wave Filters	10.1051/matecconf/201816001005
+394460	One watt gallium arsenide class-E power amplifier with a thin-film bulk acoustic resonator filter embedded in the output	10.1049/joe.2015.0058
+394494	Design of an N3-band FBAR Filter Chip for Mobile Communications	10.1109/piers62282.2024.10618278
+394500	3D Simulation-Based Acoustic Wave Resonator Analysis and Validation Using Novel Finite Element Method Software	10.3390/s21082715
+406589	A Review of Recent Approaches for Optimizing the Size of SAW filter
+406768	Bandstop bulk acoustic wave filter based on double-ladder filter topology	10.1049/el.2011.0334
+406977	A study on tunable bulk acoustic wave macro resonators	10.1109/tencon.2016.7848324
+407080	Improved bulk acoustic wave resonator using edge method for high performance	10.1109/apmc.2012.6421650
+407089	Experimental validation of a novel bulk acoustic wave sensor read-out circuit	10.1109/icsict.2016.7998671
+407090	Frequency Response Optimization of Saw Filter using Canonical Genetic Algorithm	10.5120/3104-4263
+407115	An Alternative Method to Determine the Out of Band 3rd Order Nonlinear Constant of an FBAR Resonator	10.1109/ultsym.2018.8579739
+407214	Q-Factor Improving of Film Bulk Acoustic Wave Resonator for Chip-Scale Atomic Clocks	10.4028/www.scientific.net/kem.645-646.509
+407251	A HBAR-oscillator-based 4.596~GHz frequency source: Application to a coherent population trapping Cs vapor cell atomic c
+407574	A Carrier Aggregation Pentaplexer with Optimized Phase Shifter Network in BAW Technologies	10.1109/imws-amp54652.2022.10106839
+407575	Analysis of L-section Characteristics for Microwave Filters on BAW Resonators	10.25206/2310-9793-7-2-190-196
+407580	A 1.575GHz, 1.63mW CMOS Injection-Locked Ring Oscillator Powered by FBAR-Based PLL Reference	10.1109/iscas45731.2020.9180412
+407763	Research on the Current Situation and Development Trend of Wireless Base Station Filters	10.1109/icmmt52847.2021.9618517
+407821	A RF Predistortion Approach to in-Device Coexistence between 2.4 GHz Wi-Fi and 4G LTE Signals	10.1109/pimrc48278.2020.9217373
+407963	A novel wideband multi-mode coupled resonator filter based on bulk acoustic wave technology	10.1002/mmce.22983
+408187	A Two-Channel Frequency Selective 2.4 GHz Backscatter Modulator for Wi-Fi and Bluetooth Backscatter Using Bulk Acoustic 	10.1109/rfid64926.2025.11015531
+408215	Thermal effect characterizations in piezoelectric film BAW resonators: A thermo-electro-mechanical model	10.1080/01495739.2025.2529341
+408673	Design and Simulation of A 2.4G Wi-Fi Band BAW Filter Chip Based on Frame Structure FBARs	10.1109/iccem60619.2024.10559105
+408681	Module-Based Single-Frequency FBAW Filter Design for the mmWave Band (24.25-27.5 GHz)	10.1109/cstic68613.2026.11537745
+408770	Innovative Glass-Encapsulation for Double-Side-Processed BAW Filters	10.1109/uffc-js60046.2024.10793550
+408817	Bulk Acoustic Wave Diplexer for Medium Wave Application Based on Lead Zirconate Titanate Piezoelectric Material	10.1109/tcsii.2023.3339532
+408984	Design and Synthesis of BAW Bandpass Filter Based on Inline NRN and Dangling Resonator Topology	10.13164/re.2024.0477
+409083	Phase-Flip Lattice Bulk Acoustic Wave Filter With Unbalanced Terminals Using Hybrid Heterogeneous Integration Technology	10.1109/jmems.2025.3592272
+415598	BALANCED LOW-LOSS NARROWBAND DOUBLE MODE SAW FILTERS WITH IMPROVED SELECTIVITY	10.33286/2075-8693-2019-43-79-85
+415867	Multi-objective Optimum Design of SAW Filters Using Differential Evolution (Japanese Title: Differen	10.1541/ieejeiss.130.1238
+422585	Optimization of film bulk acoustic wave resonator (FBAR) for RF filter applications	10.1109/rawcon.2003.1227974
+422952	Structures and vibration analysis of film bulk acoustic wave resonators	10.1109/spawda.2008.4775753
+425323	Design and Microfabrication of Innovated FBAW Filters Based on an OOK Receiver Using 0.18um CMOS Technology	10.1109/nems.2007.352043
+425432	An adaptive phase equalizer for minimum phase SAW filters	10.1109/mwscas.2000.952893
+425456	A universal test bed for innovative SAW filter quadrature binary modulation systems	10.1109/ultsym.1991.234128
+425653	High performance mobile communication front-ends in the GHz range using low loss SAW-filters	10.1109/ultsym.1991.234127
+425892	Fast tunable filter enables packet switching on all-optical network	10.1117/12.343757
+428134	Hardware Considerations for Spectral Encoded UWB Transmitters	10.1109/icu.2006.281620
+428273	Efficient BAW Filtering Solution for EDGE Transmitter	10.1109/eumc.2006.281065
+428306	Instantaneous de-embedding of the on-wafer equivalent-circuit parameters of acoustic resonator (FBAR) for integrated cir	10.1145/1284480.1284539
+428501	WSE: Advanced BAW-enabled wireless transceivers: From devices to system architecture	10.1109/rfic.2009.5135465
+428744	NESTED-MEMS TEMPERATURE COMPENSATED SINGLE-CRYSTALLINE SILICON OSCILLATOR	10.31438/trf.hh2024.9
+429773	Use of active networks to widen the spectrum of application of piezoelectric filters	10.1109/freq.1994.398304
+429831	Synthesis Method for BAW Filters Computation	10.1109/icecs.2006.379807
+431226	Analysis Technique for Asymmetrically Coupled Resonator Structures	10.1109/tuffc.2009.1234
+438345	A Gold Bump Flip-chip Interconnection Structure for Face-up MMIC Assembly in RF Front-end Modules	10.1109/imws-amp57814.2023.10381227
+441017	Principles of Linear Phase SAW Filter Design	10.1016/b978-0-12-157345-4.50007-2
+441020	Leading-edge SAW filters for short range devices
+441049	A Triplexer Module with a GPS SAW Filter and a Cellular SAW Duplexer
+441105	CDMA 휴대전화기용 IF 표면탄성파 필터의 설계 및 제작 ( Design and Fabrication of IF SAW Filter for CDMA Cellular Phone System )
+441381	An adaptive phase equalizer for minimum phase SAW filters	10.1109/mwscas.2000.952893
+441390	A universal test bed for innovative SAW filter quadrature binary modulation systems	10.1109/ultsym.1991.234128
+441404	Enhanced spectral efficiency using bandwidth switchable SAW filtering for mobile satellite communications systems
+441464	Optimum Design of Balanced SAW Filters Using Differential Evolution	10.1541/ieejeiss.128.462
+445244	Fabrication of Air Cavity Structures Using DRIE for Acoustic Signal Confinement in FBAR Devices	10.3390/mi16060647
+447289	A Low-Drift Oscillator Stabilized by a Highly Sensitive Discriminator	10.1109/euma.1983.333247
+474050	SAW Filter Performance Improvement
+475883	A new BAWR (bulk acoustic wave resonator) structure for near zero TCF (temperature coefficient of frequency)	10.1109/mwsym.2012.6259452
+476019	Aspects of BAW filter harmonics wafer level testing	10.1109/imfw59690.2024.10477127
+476069	Simulation of high-Q thin film bulk acoustic wave resonator for chip-scale atomic clock	10.1109/inec.2016.7589256
+476331	Advanced extracted pole synthesis technique for typical ladder-type bulk acoustic wave filters	10.1088/2631-8695/ae178f
+476750	Special issue on bulk acoustic wave technologies for microwave-resonator filter applications	10.1002/mmce.20549
+512973	Optimizing the Size of SAW filter using GA
+513135	Study on SAW Filter with Low Amplitude and Phase Time-Varying
+513219	saw filter and a manufacturing method having a planar barrier layer
+514323	Film Bulk Acoustic Wave Resonator Filter for Ku-Band Applications	10.4028/www.scientific.net/amm.321-324.1614
+514329	Grey Box Non-Linearities Modeling and Characterization of a BandPass BAW Filter	10.13164/re.2016.0338
+514365	Controlling the bandwidth of Bulk Acoustic Wave filter using a decoder designed on 65nm process	10.1109/icecs.2011.6122360
+514502	Simulation and fabrication of thin film bulk acoustic wave resonator	10.1088/1674-4926/37/7/074009
+514598	Design of Bulk Acoustic Wave Filters for Beidou Receiver	10.1142/s0218126615500188
+514758	Design of Solid Mounted Components Using Bulk Acoustic Wave Technology for Communication	10.4028/www.scientific.net/amr.433-440.7579
+514801	A new model for film bulk acoustic wave resonators	10.1088/1674-1056/23/11/114601
+514819	Investigation of Thermal and Non-Linear Effects on the Performance of the Power Amplifier - BAW Filter - Chain in a LTE 	10.1109/ultsym.2018.8580055
+516019	Electrical Circuit Modelling of FBAR in Cadence Virtuoso	10.1109/electronica58875.2023.11173854
+516137	Analysis of the influence of inductance and capacitance on film bulk acoustic wave filter	10.1088/1757-899x/1043/5/052061
+516198	A low phase noise FBAR voltage controlled oscillator design	10.23919/aces-china60289.2023.10249730
+516262	Fabrication of n77/n79 Antenna-Plexer: Integration of BAW Filters with Broadband Glass-IPD Diplexer for 5G Applications	10.1109/eptc67330.2025.11392249
+516266	Design of a Filter Using Acoustic Resonator for Wi-Fi Applications	10.1109/icicat57735.2023.10263598
+516321	Study of transient characteristics of BAW filters under high power levels	10.35848/1347-4065/ac792c
+516417	Single-Wafer Combinatorial Optimization of Border Rings for Bulk Acoustic Wave Filters	10.1109/jmems.2024.3409155
+516493	A High-Linearity CMOS Receiver based on N-path Technology in Wideband Operation	10.1145/3592307.3592337
+516574	Coupling Matrix Approaches for the Synthesis of Acoustic Wave	10.23919/eumc54642.2022.9924462
+517061	Evaluation method for power handling capacity of bulk acoustic wave filter	10.1117/12.2560882
+517094	Synthesis and design of filters and multiplexers with acoustic transversal topology	10.1017/s1759078721000829
+517223	Determining the Linear Response of BAW Resonators within a Filter	10.1109/uffc-js60046.2024.10794006
+518578	A 2.5GHz Series Resonance BAW Oscillator in a 130-nm BiCMOS process with 1kHz-offset Phase Noise 208dB	10.23919/eumic61603.2024.10732659
+519195	On Exploration of Acoustic Wave Herringbone Multiplexers through Synthesis Methodology	10.1109/ius62464.2025.11201370
+519202	Single-Frequency FBAW-SMR Filter Design For The 6G FR3 Band (7.125-8.4 GHz)	10.1109/cstic68613.2026.11537684
+519473	Suppression of Spurious Response Caused by Third Harmonics of BAW Filter	10.1109/imfw64610.2026.11419049
+519550	A C-Band Performance-Enhanced FBAR Filter with Integrated Adjustable Inductors	10.1109/rfit60557.2024.10812413
+519736	3D Simulation-Based Comparison of Bulk Acoustic Wave FBAR and SMR Technology	10.14445/23488379/ijeee-v11i10p115
+538862	Broadband SAW filter
+538870	SAW filter with improved stop band
+538878	SAW filters with fan-shaped transducers
+538882	Study on Life Distribution of SAW Filter
+538883	Balanced / Unbalanced working SAW filter
+538891	SAW Filter Testing System Based on LabVIEW
+538895	PT-2 SAW FILTERS WITH VERY HIGH SHAPE FACTOR
+538927	Design of RSPUDT SAW Filter with Reflective Gratings
+538941	Design of SAW Filters using Linear Programming Technique
+538942	Appl . No . : 09 / 873 , 499 “ Resonator Type SAW Filter
+538969	APPLICATION OF SAW FILTERS IN MULTI-CHANNEL PORTABLE RECEIVERS	10.33286/2075-8693-2018-37-38-46
+539044	A study on a compact quintplexer using SAW filters and an LTCC substrate
+539054	Optimization Design Techniques for Two Track RSPUDT Structure SAW Filters
+539081	TECHNOLOGICAL FEATURES OF FREQUENCY TRIMMING FOR ULTRANARROWBAND SAW FILTERS	10.33286/2075-8693-2019-41-93-100
+539082	Spectrum Microwave White Paper January 2010 Specifying the Proper SAW Filter
+539340	Research on Miniaturization Process Control of Satellitic High-Frequency and Surface Mounted SAW Filter	10.12677/iae.2023.113027
+559420	Non-linear modeling and performance of oscillators using thin-film bulk-acoustic wave devices	10.1109/freq.1988.27613
+576125	PMBVD Model Parameter Extraction and Optimization for Film Bulk Acoustic Resonator	10.1109/icicm56102.2022.10011390
+576182	RFMEMS resonators and filters built in thick oxide insulator (TOI) A1N platform	10.1109/edssc.2015.7285237
+578329	Performance Evaluation and Design of Stacked Crystal Filters	10.1109/eumc.2008.4751627
+578474	Equivalent Circuit Modeling of Coupled
+578501	Flexible Frequency Plan Acoustic Star-Junction Multiplexer Based on Minimum Susceptance Networks	10.1109/ius46767.2020.9251761
+578522	Tuning the bandwidth and center frequency of micromechanical acoustic resonators	10.1109/usnc-ursi-nrsm.2013.6525081
+578692	Resonant properties of thin film bulk acoustic resonator (FBARs) with considering the two dimensional size effects	10.1109/spawda.2013.6841116
+579562	Metodología de diseño de filtros CRF/SCF basada en modelos de resonadores BAW acoplados acústicamente
+579620	19 GHz Single-Ended-to-Balanced Modified Ladder-Lattice Filters Realized Using Periodically Polarized AlScN BAW Resonato	10.48550/arxiv.2606.00064
+581559	A piezoelectric transducer-tuned microstrip-ring resonator oscillator operating at the second resonant mode of the ring 	10.1002/mmce.20073
+586639	Ladder-Lattice BAW Filters: Concepts, Design and Implementation
+589254	Feasibility of a Direct Sampling Dual-Frequency SDR Galileo Receiver for Civil Aviation	10.70675/4484c237z1e4ez4253z8446z69be94130f7c
+589355	High Frequency SAW Notch Filter
+589364	Low Frequency SAW Filter with Wide Bandwith
+592945	SAW filter multiplexer
+592946	Transversal SAW filter
+592948	Multi-stage SAW filters
+592952	SAW filters, communicator
+592962	ADS Simulation of SAW Filter
+592965	SAW Filter and its Properties	10.5104/jiep1985.3.4_11
+592981	SAW filter for satellite television
+592987	SAW filters with fan-type transducers
+592988	SAW Filters in Digital Communications	10.1016/b978-0-12-157345-4.50021-7
+592989	SAW filter having a reactance element
+592995	Design and Matching of CLMR SAW Filter
+592996	Study on Sealing Process of SAW Filter
+592997	Wide band pass filter using saw filter
+593003	Discussion on SAW Filter Interconnection
+593017	SAW filters, duplexer, communication device
+593021	Trade-Offs in Linear Phase SAW Filter Design	10.1016/b978-0-12-157345-4.50009-6
+593022	Longitudinal coupling double mode saw filter
+593025	Multimode Transceiver Eliminates SAW Filters
+593028	Ground electrode arrangement for a SAW filter
+593029	Saw filter featuring impedance transformation
+593037	Reliability analysis of SAW filter and its test
+593045	The Applications of SAW Filters in TV and Pagers
+593047	Simulation and Design of Slanted Type SAW Filter
+593058	A 174.08 MHz SAW Filter For Clock Recovery Systems	10.1109/sbmo.1993.589359
+593060	Development Slanted SAW Filter with High Rejection
+593070	Saw resonator, composite saw filters and saw filter
+593071	Computer Simulation of Stepped-Finger RF-SAW Filter
+593084	Chebyshev approximation for the design of SAW filters
+593085	Single Phase Unidirectional DART Structure SAW Filter
+593094	Data transmitter and data transceiver using saw filter
+593095	Complex Coefficient SAW Filters for Balanced Amplifier
+593103	Data transmitter and data transceiver with a SAW filter
+593113	Apparatus for transmitting digital data using SAW filter
+593151	Designing SAW Filters for Arbitrary Amplitude/Phase Response	10.1016/b978-0-12-157345-4.50011-4
+593253	DEVELOPMENT OF AN L-BAND SAW FILTER FOR CDMA SATELLITE COMMUNICATIONS
+593268	Finite Impulse Response Design Techniques for Linear Phase SAW Filters	10.1016/b978-0-12-157345-4.50012-6
+593269	Finite impulse response design of saw filters using linear programming
+593283	SAW filter of ladder-type coupled with longitudinally coupled resonator
+593284	SAW resonator and the SAW filter and an antenna duplexer using the same
+593318	SAW filters having symmetrical arrangements of electrodes and transducers
+593319	USE OF SECOND ORDER INFORMATION IN THE DESIGN OF LINEAR PHASE SAW FILTERS
+593348	PC9 5GHz-Range Different Thickness Type Low-Loss Unidirectional SAW Filters
+593364	The extraction of the COM parameters for the irregular structure SAW filters
+593365	Research on the design of SAW filters for a duplexer based on network theory
+593440	Calculation of a SAW filter with a transfer function satisfying nyquist's criteria
+593452	The Research of CMOS Multi-channel SAW Filter Programmable High Frequency Switch IC
+593470	Using SAW Filter for Timing Recovery in High-speed Fiber Optical Transmission Systems
+593479	Optimum design of balanced SAW filters using evolutionary multi-objective optimization
+593566	A Low-- SAW Filter Using Two-Finger Per Wavelength Electmdes on the NSF"F Orientation OSQuartz
+593575	Reversible SAW filter, filter device with the SAW filter and method of operating the SAW filter
+593638	A SAW filter fabrication of the series connected SPUDT type filter with bidirectional transducer filter
+593644	SAW filter with improved bandpass characteristics and improved adjustment of input and output impedances
+593696	A SPECTRAL THEORY APPROACH TO THE DISPERSIVE SAW FILTER SYTHESIS IN THE APPLICATION OF A RADAR SIGNAL PROCESSING
+593762	Technical Papers : Fabrication and Design of High Data Rate Satellite IF Module using SAW Filter and Group Belay Equaliz
+593782	Filtry z AFP o dwóch apodyzowanych przetwornikach międzypalczastych = SAW filters incorporating two apodized interdigita
+593795	Method for optimizing the saw filters and blocking regions suppression reactance filter type having an improved blocking
+594266	Minimax technique in SAW filter optimization	10.1109/freq.2001.956356
+594301	Ultrafast clock and carrier recovery with amplified loop and saw filter at 1.25 GHz	10.1002/mop.24766
+594336	Optimum Design of Ladder Type SAW Filter Using a Simulated Annealing	10.5687/iscie.20.367
+594561	Miniaturized IF CDMA SAW filters based on three-channel structures	10.1109/ultsym.2001.991632
+594957	The implementation of the complex Chebyshev approximation for the synthesis of SAW filters	10.1109/ultsym.1993.339703
+594980	High-Performance and Low-Loss SAW Filters Used in Ultra-Wideband Mobile Telephone Systems	10.1541/ieejeiss1987.111.9_404
+614929	Parasitic Effects Analysis and Equivalent Circuit Modeling of Tapered Serpentine Interconnects of On-chip FBAR up to 67G	10.1109/piers62282.2024.10618097

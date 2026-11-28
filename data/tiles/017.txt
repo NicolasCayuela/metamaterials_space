@@ -1,0 +1,1208 @@
+1675	Design of lightweight, broad-band microwave absorbers using genetic algorithms	10.1109/22.238519
+2115	A Novel Composite Right-/Left-Handed Coupled-Line Directional Coupler With Arbitrary Coupling Level and Broad Bandwidth	10.1109/tmtt.2004.823579
+2389	Arbitrary Dual-Band Components Using Composite Right/Left-Handed Transmission Lines	10.1109/tmtt.2004.825747
+2533	Microperforated-Panel Wideband Absorbers	10.3397/1.2827694
+8288	Frequency-selective reflection and transmission by a periodic dielectric layer	10.1109/8.192167
+8953	Composite Right/Left-Handed Metamaterial Transmission Lines Based on Complementary Split-Rings Resonators and Their Appl	10.1109/tmtt.2007.897755
+10348	Matching design and mismatching analysis towards radar absorbing coatings based on conducting plate	10.1016/s0261-3069(02)00119-x
+11068	Genetic algorithm design of Pareto optimal broadband microwave absorbers	10.1109/15.536085
+12013	Common-Mode Suppression in Microstrip Differential Lines by Means of Complementary Split Ring Resonators: Theory and App	10.1109/tmtt.2012.2209675
+12143	Thin absorbing structure for all incidence angles based on the use of a high-impedance surface	10.1002/mop.11006
+15075	Open Complementary Split Ring Resonators (OCSRRs) and Their Application to Wideband CPW Band Pass Filters	10.1109/lmwc.2009.2015490
+18515	Frequency selective surfaces on biased ferrite substrates	10.1049/el:19940823
+19635	Review of Radar Absorbing Materials
+19641	A branch-line coupler with two arbitrary operating frequencies using left-handed transmission lines	10.1109/mwsym.2003.1210944
+20965	Dielectric and mechanical properties of hypersonic radome materials and metamaterial design: A review	10.1016/j.jeurceramsoc.2021.10.006
+21318	Miniaturized microstrip and CPW filters using coupled metamaterial resonators	10.1109/tmtt.2006.872934
+22275	Super-compact multilayered left-handed transmission line and diplexer application	10.1109/tmtt.2005.845189
+23486	Trends in radar absorbing materials technology	10.1007/bf02744411
+24302	Bandwidth Enhancement of Metamaterial Antennas Based on Composite Right/Left-Handed Transmission Line	10.1109/lawp.2010.2041628
+24864	Optically Transparent Antennas: A Survey of Transparent Microwave Conductor Performance and Applications	10.1109/map.2020.2988526
+25151	Computation design and performance prediction towards a multi-layer microwave absorber	10.1016/s0261-3069(02)00023-7
+25527	Experimental verification of broadband cloaking using a volumetric cloak composed of periodically stacked cylindrical tr	10.1063/1.3068749
+26671	Leaky-Wave Radiation Behavior From a Double Periodic Composite Right/Left-Handed Substrate Integrated Waveguide	10.1109/tap.2012.2186248
+27045	Optimised design of Jaumann radar absorbingmaterialsusing a genetic algorithm	10.1049/ip-rsn:19960316
+28314	Novel 3D printed synthetic dielectric substrates	10.1002/mop.29324
+28812	Measurements of reflection characteristics and refractive indices of interior construction materials in millimeter-wave 	10.1109/vetec.1995.504907
+29100	Dual-Band Bandpass and Bandstop Filters Using Composite Right/Left-Handed Metamaterial Transmission Lines	10.1109/mwsym.2006.249869
+30502	Broad bandwidth of thin composite radar absorbing structures embedded with frequency selective surfaces	10.1016/j.compositesa.2015.10.019
+32163	Effective electromagnetic shielding	10.1109/mmw.2006.1663989
+32170	Multi-Objective Design of Multi-Layer Radar Absorber Using Surrogate-Based Optimization	10.1109/tmtt.2019.2922600
+33042	Microwave Hyperthermia Technology Based on Near-Field Focused Metasurfaces: Design and Implementation	10.1002/adfm.202411842
+33782	Fabrication and Microwave Characterization of 3-D Printed Transmission Lines	10.1109/lmwc.2015.2495184
+34000	Metamaterial Structure Integrated With a Dielectric Absorber for Wideband Reduction of Antennas Radar Cross Section	10.1109/temc.2016.2639060
+34396	Arbitrarily dual-band components using simplified structures of conventional CRLH TLs	10.1109/tmtt.2006.877434
+34468	Application of complementary split-ring resonators to the design of compact narrow band-pass structures in microstrip te	10.1002/mop.21031
+37589	A Multifunctional Reconfigurable Frequency-Selective Surface Using Liquid-Metal Alloy	10.1109/tap.2018.2851455
+38750	Metamaterial Resonator Based Wave Propagation Notch for Ultrawideband Filter Applications	10.1109/lawp.2008.920964
+38983	THE EFFECT OF PLY ORIENTATION ON THE PERFORMANCE OF ANTENNAS IN OR ON CARBON FIBER COMPOSITES	10.2528/pier11031512
+39644	Design of broad-band radar-absorbing materials for large angles of incidence	10.1109/15.229418
+39673	ANALYSIS OF PLANAR DIELECTRIC MULTILAYERS AS FSS BY TRANSMISSION LINE TRANSFER MATRIX METHOD (TLTMM)	10.2528/pier07042401
+40744	Analysis of Electromagnetic Absorption in Mobile Phones Using Metamaterials	10.1080/02726343.2011.558457
+40983	Design of a thin and broadband microwave absorber using double layer frequency selective surface	10.1016/j.jallcom.2017.01.019
+43660	Modeling of symmetric composite right/left-handed coplanar waveguides with applications to compact bandpass filters	10.1109/tmtt.2005.857114
+44233	Design of wide-bandwidth electromagnetic wave absorbers using the inductance and capacitance of a square loop-frequency 	10.1016/j.optcom.2015.10.011
+47258	Equivalent-Circuit Analysis and Lowpass Filter Design of Split-ring Resonator DGS	10.1163/156939306779322765
+49904	Hybrid composite low-observable radome composed of E-glass/aramid/epoxy composite sandwich construction and frequency se	10.1016/j.compstruct.2014.06.031
+50206	Carbon fiber assisted glass fabric composite materials for broadband radar cross section reduction	10.1016/j.compscitech.2018.02.001
+50269	All 3-D Printed Free-Space Setup for Microwave Dielectric Characterization of Materials	10.1109/tim.2018.2805962
+51331	Determination of Optimal Layer Sequence and Thickness for Broadband Multilayer Absorber Design Using Double-Stage Artifi	10.1109/tmtt.2019.2919574
+52447	A simple electroless plating solution for 3D printed microwave components	10.1109/apmc.2016.7931434
+53595	Optimization of multilayer antireflection coatings using an optimal control method	10.1109/22.156606
+53618	DESIGN OF A 3-STATE RECONFIGURABLE CRLH TRANSMISSION LINE BASED ON MEMS SWITCHES	10.2528/pier09071109
+53690	Radar-stealth and load-bearing corrugated sandwich structures with superior environmental adaptability	10.1016/j.compscitech.2022.109594
+54146	Compact metamaterial zeroth-order resonator bandpass filter for a UHF band and its stopband improvement by transmission 	10.1049/iet-map.2010.0300
+55309	Square enclosed circle split ring resonator enabled epsilon negative (ENG) near zero index (NZI) metamaterial for gain e	10.1016/j.rinp.2020.103556
+56055	A Dual-Band Bandpass Filter Based on Generalized Negative-Refractive-Index Transmission-Lines	10.1109/lmwc.2008.2008538
+56992	Absorption enhancement of fractal frequency selective surface absorbers by using microwave absorbing material based subs	10.1016/j.photonics.2011.05.006
+57504	Circuit-analog (CA) type of radar absorbing composite leading-edge for wing-shaped structure in X-band: Practical approa	10.1016/j.compscitech.2014.10.004
+57510	Design of resonant small antenna using composite right/left-handed transmission line	10.1109/aps.2005.1551979
+57523	Broadband Composite Right/Left-Handed Coplanar Waveguide Power Splitters With Arbitrary Phase Responses and Balun and An	10.1109/tap.2005.861574
+57567	3D radar stealth composite hierarchical grid structure with extremely broadband absorption performance and effective loa	10.1016/j.compositesb.2022.110316
+58847	CRLH-CRLH C-Section Dispersive Delay Structures With Enhanced Group-Delay Swing for Higher Analog Signal Processing Reso	10.1109/tmtt.2012.2224362
+59420	Specific absorption rate reduction of multi split square ring metamaterial for L- and S-band application	10.1016/j.rinp.2019.102668
+59831	Filter Parameter Extraction for Triple-Band Composite Split-Ring Resonators and Filters	10.1109/tmtt.2011.2123109
+61665	Shielding Effectiveness of Periodic Screens Against Finite High-Impedance Near-Field Sources	10.1109/temc.2010.2081367
+63721	Broadband frequency-reconfigurable metamaterial absorber using switchable ground plane	10.1038/s41598-018-27609-5
+64934	Synthesis and applications of new left handed microstrip lines with complementary split-ring resonators etched on the si	10.1049/iet-map:20070225
+65376	A digitally embroidered metamaterial biosensor for kinetic environments	10.1038/s41928-024-01263-4
+66494	Combined Left- and Right-Handed Tunable Transmission Lines With Tunable Passband and 0$^{\circ}$ Phase Shift	10.1109/tmtt.2006.885884
+67148	Labyrinth double split open loop resonator based bandpass filter design for S, C and X-band application	10.1088/1361-6463/aac569
+68201	Broadband radar absorbing performance of corrugated structure	10.1016/j.compstruct.2020.112809
+68293	E-band characterization of 3D-printed dielectrics for fully-printed millimeter-wave wireless system packaging	10.1109/mwsym.2017.8058985
+69937	Comparison of electromagnetic band gap and split-ring resonator microstrip lines as stop band structures	10.1002/mop.20640
+70513	Miniaturization of substrate integrated waveguide filters using novel compact metamaterial unit-cells based on SIR techn	10.1016/j.aeue.2017.11.008
+70552	Design of Miniaturized Double-Negative Material for Specific Absorption Rate Reduction in Human Head	10.1371/journal.pone.0109947
+73085	Coplanar Waveguides Loaded with S-Shaped Split-Ring Resonators: Modeling and Application to Compact Microwave Filters	10.1109/lawp.2014.2337913
+75599	Microwave shielding effectiveness of EC-coated dielectric slabs	10.1109/22.45352
+77271	Coplanar waveguide metamaterials: The role of bandwidth modifying slots	10.1063/1.2784965
+77636	EM characteristics of the RAS composed of E-glass/epoxy composite and single dipole FSS element	10.1016/j.compstruct.2006.04.085
+77765	A Simple CRLH LWA Circuit Condition for Constant Radiation Rate	10.1109/lawp.2011.2109170
+77983	Characterization of 3D-printed dielectric substrates with different infill for microwave applications	10.1109/imws-amp.2016.7588330
+78452	Engineering of the metamaterial-based cut-band filter	10.1007/s00339-014-8694-7
+79274	Ultrawideband Mitigation of Simultaneous Switching Noise and EMI Reduction in High-Speed PCBs Using Complementary Split-	10.1109/temc.2011.2163940
+79833	Experimental demonstration of transparency in the ENG-MNG pair in a CRLH transmission-line implementation	10.1002/mop.21022
+79983	A Triple-Objective Optimization Scheme Using Butterfly-Integrated ABC Algorithm for Design of Multilayer RAM	10.1109/tap.2020.2981728
+81653	Study and realisation of dual-composite right/left-handed coplanar waveguide metamaterial in MMIC technology	10.1049/iet-map:20070180
+82104	FREQUENCY DEPENDENT MODEL OF SHEET RESISTANCE AND EFFECT ANALYSIS ON SHIELDING EFFECTIVENESS OF TRANSPARENT CONDUCTIVE M	10.2528/pier13050312
+82462	Split-ring resonator loaded waveguides with multiple stopbands	10.1049/el:20081108
+84267	Metasurface-Based Filters for High Data Rate THz Wireless Communication: Experimental Validation of a 14 Gbps OOK and 10	10.1109/twc.2022.3168399
+84472	Compact microstrip band stop filter using SRR and CSSR: Design, simulation and results
+84521	Monostatic Reflectivity Measurement of Radar Absorbing Materials at 310 GHz	10.1109/tmtt.2006.881023
+84645	A novel radar-absorbing-material based on EBG structure	10.1002/mop.21132
+84741	FACTORS AFFECTING THE PERFORMANCE OF THE RADAR ABSORBANT TEXTILE MATERIALS OF DIFFERENT TYPES AND STRUCTUS	10.2528/pierb07121702
+84933	Analysis of frequency selective surfaces on biased ferrite substrate	10.1109/aps.1995.530893
+86870	Resonance and Cross-Polarization Effects in Conventional and Complementary Split Ring Resonator Periodic Screens	10.1080/02726340600570328
+87237	Embroidered Active Microwave Composite Preimpregnated Electronics-Pregtronics	10.1109/tmtt.2016.2600369
+87373	A 2% Bandwidth C-Band Filter Using Cascaded Split Ring Resonators	10.1109/lawp.2010.2046711
+87384	Pareto optimal design of absorbers using a parallel elitist nondominated sorting genetic algorithm and the finite elemen	10.1109/tap.2005.848477
+87428	Optimization of a PML absorber's conductivity profile using FDTD	10.1002/mop.10924
+87545	A calculating method for the electromagnetic shielding effectiveness of metal fiber blended fabric	10.1177/0040517517693980
+87563	Study on Transmission Characteristic of Split-ring Resonator Defected Ground Structure	10.2529/piers060903034927
+87968	Conformal Propagation and Near-Omnidirectional Radiation With Surface Plasmonic Clothing	10.1109/tap.2020.2998216
+89113	Balanced Right/Left-Handed Coplanar Waveguide With Stub-Loaded Split-Ring Resonators	10.1109/lawp.2014.2301017
+89869	On the Applications of the Coupled-Line Composite Right/Left-Handed Unit Cell	10.1109/tmtt.2010.2049162
+89970	K- and W-Band Free-Space Characterizations of Highly Conductive Radar Absorbing Materials	10.1109/tim.2020.3041821
+90834	E-Textile Embroidered Metamaterial Transmission Line for Signal Propagation Control	10.3390/ma11060955
+92490	Substrate integrated waveguide negative-order resonances and their applications	10.1049/iet-map.2009.0592
+92898	Low-Profile and Low-Dispersion Artificial Impedance Surface in the UHF Band Based on Non-Foster Circuit Loading	10.1109/tap.2016.2562658
+93044	Microstrip Coupled Line Composite Right/Left-Handed Unit Cell	10.1109/lmwc.2009.2022122
+93809	Novel CRLH TL Metamaterial and Compact Microstrip Branch-Line Coupler Application	10.2528/pierc10121805
+93859	Dual-Band N-Way Series Power Divider Using CRLH-TL Metamaterials With Application in Feeding Dual-Band Linear Broadside 	10.1109/tcsi.2013.2255631
+95606	Planar diplexer using composite right-/left-handed transmission line under balanced condition	10.1049/el.2011.2763
+95705	A COMPACT ZEROTH ORDER RESONATING ANTENNA USING COMPLEMENTARY SPLIT RING RESONATOR WITH MUSHROOM TYPE OF STRUCTURE	10.2528/pierl11110709
+95839	Effects of a damaged composite face to the electromagnetic wave transmission characteristics of low-observable radomes	10.1016/j.compstruct.2011.05.030
+96058	Resonant enhancement of emission and absorption using frequency selective surfaces in the infrared	10.1016/s1350-4495(01)00134-7
+96896	Stop-band and band-pass filters in coplanar waveguide technology implemented by means of electrically small metamaterial	10.1049/iet-map.2009.0291
+96934	A New Type of Transmission Line-Based Metamaterial Resonator and Its Implementation in Original Applications	10.1109/tmag.2012.2230248
+97902	3D Printed Wideband Microwave Absorbers using Composite Graphite/PLA Filament	10.23919/eumc.2018.8541699
+98301	Nanocomposite stealth radomes with frequency selective surfaces	10.1016/j.compstruct.2008.03.045
+98662	Impedance Matched Ferrite Layers as Ground Plane Treatments to Improve Antenna Wide-Band Performance	10.1109/tap.2008.2009777
+99896	Compact metamaterial-inspired band-pass filter	10.1002/mop.28724
+99978	WIDEBAND NEGATIVE PERMITTIVITY METAMATERIAL FOR SIZE REDUCTION OF STOPBAND FILTER IN ANTENNA APPLICATIONS	10.2528/pierc11082509
+101240	Miniaturized microstrip bandpass filter using coupled SCRLH zeroth-order resonators	10.1002/mop.24808
+101858	Analysis of frequency-selective surfaces on a biased ferrite substrate	10.1080/00207219508926241
+102098	Pioneer Pareto artificial bee colony algorithm for three-dimensional objective space optimization of composite-based lay	10.1016/j.asoc.2020.106696
+103229	A Novel Dual-Band Metamaterial Absorber and its Application for Microstrip Antenna	10.2528/pierl13090704
+104426	Electromagnetic Absorbers Based on Frequency Selective Surfaces
+104639	Metamaterial Transmission Line Based Bandstop and Bandpass Filter Designs Using Broadband Phase Cancellation	10.1109/mwsym.2006.249870
+105413	Double Periodic Composite Right/Left Handed Transmission Line and Its Applications to Compact Leaky-Wave Antennas	10.1109/tap.2011.2163752
+105652	Wide-band balun using composite right/left-handed transmission line	10.1049/el:20071759
+105852	Size reduction in microstrip antennas using left-handed materials realized by complementary split-ring resonators in gro	10.1109/aps.2007.4395883
+106684	A Compact via-Less Metamaterial Wideband Bandpass Filter Using Split Circular Rings and Rectangular Stub	10.2528/pierl17092503
+106892	Specific absorption rate reduction for sub-6 frequency range using polarization dependent metamaterial with high effecti	10.1038/s41598-022-05851-2
+108870	Studies of some non conventional split ring and complementary split ring resonators for waveguide band stop & band pass 	10.1109/icmap.2013.6733474
+109102	Investigation and performance evaluation of carbon black- and carbon fibers-based wideband dielectric absorbers for X-ba	10.1080/09205071.2014.933680
+109255	ANALYTICAL MODELING OF THE PRINTED DIPOLE ANTENNA LOADED WITH CRLH STRUCTURES	10.2528/pierb10022602
+109388	EMI Shielding and Reflection From Textile Mesh Grids Compared With Analytic Models	10.1109/temc.2018.2830968
+111847	Electromagnetic transmission characteristics of composite frequency selective surfaces coated with conductive polymer-si	10.1016/j.compscitech.2013.09.025
+112759	Development of hybrid composite radar wave absorbing structure for stealth applications	10.1007/s12034-015-1133-3
+112849	Novel Design Method for Grading Honeycomb Radar Absorbing Structure Based on Dispersive Effective Permittivity Formula	10.1109/lawp.2016.2632819
+112929	ANALYSIS OF BALANCED COMPOSITE RIGHT/LEFT HANDED STRUCTURE BASED ON DIFFERENT DIMENSIONS OF COMPLEMENTARY SPLIT RING RES	10.2528/pier07051802
+113096	Near-Field Shielding Effectiveness of 1-D Periodic Planar Screens With 2-D Near-Field Sources	10.1109/temc.2009.2022273
+113251	Small-size CPW silicon resonating antenna based on transmission-line meta-material approach	10.1049/el:20071639
+113444	High-pass Filters Implemented by Composite Right/Left Handed (CRLH) Transmission Lines Based on Complementary Split Ring	10.2529/piers060802072849
+115835	A dual-band oscillator with reconfigurable cavity-backed complementary split-ring resonator	10.1109/mwsym.2012.6259451
+115860	Novel Substrate-Integrated Waveguide Phase Shifter and its Application to Six-Port Junction	10.1109/tmtt.2019.2934435
+116754	Microperforated Panel Wideband Absorber
+117109	Using Complementary Split Ring Resonators (CSRR) to Design Bandpass Waveguide Filters	10.1109/apmc.2007.4554819
+117339	Distributed amplifiers with composite left/right-handed transmission lines	10.1002/mop.21422
+117556	Improved equivalent circuits for complementary split-ring resonator-based high-pass filter with C-shaped couplings	10.1049/iet-map:20070306
+118551	An analysis of RCS for dual-band slotted patch antenna with a thin dielectric using shorted stubs metamaterial absorber	10.1016/j.aeue.2018.03.039
+118625	An efficiency-improved inverse class-F2,3 power amplifier design using a novel metamaterial-based harmonic control circu	10.1016/j.aeue.2023.155029
+118635	Left-handed metamaterial bandpass filter for GPS, Earth Exploration-Satellite and WiMAX frequency sensing applications	10.1371/journal.pone.0224478
+118816	Single Metal Layer CPW Metamaterial Bandpass Filter	10.2528/pierl10081103
+121358	Low-Cost Approach Based on an Eigenfrequency Method to Obtain the Dispersion Diagram in CRLH Structures	10.1109/lmwc.2006.887241
+121534	Dual-Band Recursive Active Filters With Composite Right/Left-Handed Transmission Lines	10.1109/tmtt.2009.2017348
+121640	Design of microstrip resonators using balanced and unbalanced composite right/left-handed transmission lines	10.1109/tmtt.2006.877048
+123112	Compact Mechanically Tunable Microstrip Bandstop Filter With Constant Absolute Bandwidth Using an Embedded Metamaterial-	10.1109/tmtt.2020.3016310
+123270	Dual-Band Bandpass Filter Based on Electromagnetic Coupling of Twin Square Metamaterial Resonators (SRRs) and Complement	10.1007/s11664-021-09024-1
+123344	Varying the Operation Bandwidth of Metamaterial-Inspired Filtering Modules for Horn Antennas	10.2528/pierc15051402
+124763	Dual-Band Band-Pass Filter with Fixed Low Band and Fluidically-Tunable High Band	10.3390/s17081884
+125021	Metamaterial filters with attenuation poles in the pass band for ultra wide band applications	10.1002/mop.22901
+126134	Copper deposition on textiles via an automated dispensing process for flexible microstrip antennas	10.1177/0040517514534753
+126272	Microwave Characterization of Conductive PLA and Its Application to a 12 to 18 GHz 3-D Printed Rotary Vane Attenuator	10.1109/access.2021.3087012
+126410	DESIGN AND OPTIMIZATION OF MULTILAYERED ELECTROMAGNETIC SHIELD USING A REAL-CODED GENETIC ALGORITHM	10.2528/pierb12011902
+126411	Composite right/left-handed transmission line based on complementary single-split ring resonator pair and compact power 	10.1049/iet-map.2011.0427
+126464	Optimization of the design of radar-absorbing composite structures using response surface model with verification using 	10.1016/j.compstruct.2017.11.075
+127758	Fully planar slow-wave substrate integrated waveguide based on broadside-coupled complementary split ring resonators for	10.1049/iet-map.2019.1014
+127861	A Controllable Bandwidth Filter Using Varactor-Loaded Metamaterial-Inspired Transmission Lines	10.1109/lawp.2012.2183111
+129556	Synthesis of radar absorption material for stealth application	10.1016/j.matpr.2021.06.196
+129572	Dual Composite Right-/Left-Handed Coplanar Waveguide Transmission Line Using Inductively Connected Split-Ring Resonators	10.1109/tmtt.2012.2210438
+129577	Frequency-Switchable Microfluidic CSRR-Loaded QMSIW Band-Pass Filter Using a Liquid Metal Alloy	10.3390/s17040699
+130799	Composite Right/Left-Handed Transmission Line With Wire Bonded Interdigital Capacitor	10.1109/lmwc.2006.884775
+130802	A novel composite right/left-handed unit cell and potential antenna applications	10.1109/aps.2008.4619857
+130910	Millimeter wave microstrip array design with CRLH-TL as feeding line	10.1109/aps.2004.1332113
+130914	ANALYSIS AND APPLICATION OF NOVEL STRUCTURES BASED ON SPLIT RING RESONATORS AND COUPLED LINES	10.2528/pier07060101
+130943	Power and gain considerations in distributed amplifiers based on composite right/left-handed transmission lines	10.1049/iet-map.2009.0588
+130970	Coupled Composite Right/Left-Handed Leaky-Wave Transmission Lines Based on Common/Differential-Mode Analysis	10.1109/tmtt.2010.2086371
+131606	3D printing of microwave passive components by different additive manufacturing technologies	10.1109/imws-amp.2016.7588328
+133074	Gain-Enhanced Metamaterial Absorber-Loaded Monopole Antenna for Reduced Radar Cross-Section and Back Radiation	10.3390/ma13051247
+133080	A novel metamaterial rectangular CSRR with pass band characteristics at 2.95 and 5.23 GHz	10.1109/rteict.2017.8256597
+134685	Compact microstrip triplexer based on twist-modified asymmetric split-ring resonators	10.1049/el.2014.2805
+136162	Broadband Permittivity and Permeability Extraction of 3-D-Printed Magneto-Dielectric Substrates	10.1109/lmwc.2021.3100394
+136467	3D Printed Coaxial Transmission Line Using Low Loss Dielectric and Liquid Metal Conductor	10.1109/mwsym.2018.8439444
+136792	A Compact Coplanar Waveguide (CPW)-Fed Zeroth-Order Resonant Filter for Bandpass Applications	10.1515/freq-2016-0147
+138122	Compact Metamaterial Microstrip Low-Pass Filter	10.4236/jemaa.2011.310063
+138284	Dual-Band Composite Right/Left-Handed Metamaterial Concept	10.1109/lmwc.2012.2191274
+139824	Ultra-Wideband Strong Field Protection Device Based on Metasurface	10.1109/temc.2020.3020840
+140485	Compact (<0.5mm2) K-band metamaterial bandpass filter in MCM-D technology	10.1049/el:20073891
+141733	Equivalent Circuit Model of an Ultrawideband Hybrid EBG/Ferrite Structure	10.1109/lawp.2008.2000572
+141794	Zeroth-Order Resonators With Variable Reactance Loads at Both Ends	10.1109/tmtt.2010.2103087
+142008	Group delay equalised monolithic microwave integrated circuit amplifier for ultra-wideband based on right/left-handed tr	10.1049/iet-map.2008.0174
+142072	COMPLEMENTARY SPLIT RING RESONATORS OF LARGE STOP BANDWIDTH	10.2528/pierl10033105
+142166	Optimally Synthesizing Multilayer Radar Absorbing Material (RAM) Using Artificial Bee Colony Algorithm	10.1109/diped.2018.8543261
+142253	Dual-mode composite-right/left-handed transmission line ring resonator	10.1049/el:20063718
+142491	Dual-Polarized Frequency-Tunable Composite Left-Handed Slab	10.1163/156939305775570521
+142579	Applications of Split-Ring Resonances on Multi-Band Frequency Selective Surfaces	10.1163/156939307782000271
+143883	Metamaterial-Inspired Quad-Band Notch Filter for LTE Band Receivers and WPT Applications	10.23919/ursigass49373.2020.9232331
+144154	Design of a Metamaterial Bandpass Filter Using ZOR of the Modified Circular Mushroom Structure	10.5515/kjkiees.2010.21.8.893
+145866	Development of Resistive-Ink based Planar and Conformal Metasurfaces for RCS Reduction	10.1109/access.2022.3181426
+146208	Printing and electromagnetic characteristics of 3D printing frequency selective surface using graphene	10.1016/j.jmst.2021.09.041
+146209	Flexible and broadband absorbing woven fabric using carbon-based resistive frequency selective surface	10.1016/j.compstruct.2022.115262
+146244	Balanced Dual Composite Right/Left-Handed Microstrip Line With Modified Complementary Split-Ring Resonators	10.1109/lawp.2013.2271983
+146555	High selectivity lowpass filter using negative-e metamaterial resonators	10.1049/el:20070444
+148377	Design of Microwave Absorbers using Improvised Particle Swarm Optimization Algorithm	10.1590/2179-10742018v17i2836
+148742	Studies on specular and non-specular reflectivities of radar absorbing materials (RAM) at submillimetre wavelengths
+150254	Compact Dual-Band Differential Power Splitter With Common-Mode Suppression and Filtering Capability Based on Differentia	10.1109/lawp.2014.2311654
+150289	Ultra compact CPW dual band filter based on π-generalized metamaterial NRI transmission line	10.1080/09205071.2015.1044123
+150293	Low Profile Metamaterial Band-Pass Filter Loaded with 4-Turn Complementary Spiral Resonator for WPT Applications	10.1109/icecs49266.2020.9294811
+150456	A review of metamaterial absorbers and their application in sensors and radar cross-section reduction	10.1002/mop.33496
+150478	Dual-band epsilon-negative (ENG) transmission line metamaterials based on microstrip lines loaded with pairs of coupled 	10.1109/metamaterials.2015.7342428
+150479	Metamaterial based dual-band bandpass filter design for WLAN/WiMAX applications	10.1002/mop.28564
+150588	Interconnected square splits ring resonator based single negative metamaterial for 5G (N258, N257, N260 and N259) band s	10.1016/j.aej.2023.09.044
+150652	Compact, low return-loss, and sharp-rejection UWB filter using Sierpinski carpet slot in a metamaterial transmission lin	10.3233/jae-2011-1398
+150700	Analysis of Metamaterial based band pass filter	10.1109/spin.2016.7566694
+152304	Fabrication of a Multilayer X-Band Band-Pass Metasurface Using Liquid Metal	10.1109/led.2022.3195323
+152656	Frequency Selective Surfaces Based Planar Microwave Absorber
+152672	Very Compact Bandstop Waveguide Filters Using Split-Ring Resonators and Perturbed Quarter-Wave Transformers	10.1080/02726343.2010.483942
+154260	Notice of Retraction: Experimental Validation of a 3D FSS Designed by Periodic Conductive Fibers Part-1: Band-Pass Filte	10.1109/temc.2017.2698829
+154297	Thin absorbers using space-filling curve artificial magnetic conductors	10.1002/mop.24186
+154573	Electromagnetic Shielding Analysis of Spherical Polyhedral Structures Generated by Conducting Wires and Metallic Surface	10.1109/temc.2017.2670499
+155090	A broadband microstrip-to-CPS transition using composite right/left-handed transmission lines with an antenna applicatio	10.1109/mwsym.2005.1517122
+155141	Dielectric Characterization of Anisotropic 3D-Printed Biodegradable Substrates Based on Polylactic Acid [Application Not	10.1109/mmm.2021.3086336
+155517	A novel type of microstrip coupler utilizing a slot split-ring resonators defected ground plane	10.1002/mop.21287
+156806	Reduction of Electromagnetic Interference Susceptibility in Small-Signal Analog Circuits Using Complementary Split-Ring 	10.1109/tcpmt.2011.2172442
+156897	Metamaterial CRLH Structure-based Balun for Common-Mode Current Indicator	10.5370/jeet.2014.9.1.301
+157008	Ultra-Compact Dual-Band Half-Mode substrate integrated waveguide filter and filtering power divider based on metamateria	10.1016/j.aeue.2021.153924
+159499	Additive Manufacturing of PLA-Based Microwave Circuit-Analog Absorbers	10.1109/temc.2020.3044014
+159920	Electronically controlled metamaterial-based leaky-wave transmission-line for conformal surface applications	10.1109/mwsym.2009.5165634
+160483	On the relation between a negative refractive index transmission line and chebyshev filters	10.1109/eumc.2007.4405289
+161192	DOUBLE-SIDE RADIATING LEAKY-WAVE ANTENNA BASED ON COMPOSITE RIGHT/LEFT-HANDED COPLANAR-WAVEGUIDE	10.2528/pierl10012101
+161212	Switchable Composite Right/Left-Handed (S-CRLH) Transmission Line Using MEMS Switches	10.1109/lmwc.2009.2033513
+161216	Integrated Tunable Bandstop Filter Using Self-Biased FeGaB/Al2O3Multilayer Thin Film	10.1109/tmag.2018.2851579
+161249	LOADED COUPLED TRANSMISSION LINE APPROACH OF LEFT-HANDED (LH) STRUCTURES AND REALIZATION OF A HIGHLY COMPACT DUAL-BAND B	10.2528/pierc09041508
+161410	Broadband Millimeter Wave Characterization of 3-D Printed Materials	10.1109/mwsym.2018.8439634
+161431	Compact Triband Patch Antenna With Large Scale of Frequency Ratio Using CRLH-TL Structures	10.1109/lawp.2010.2060711
+161632	Multi-resonant perturbation method for capacitive sensing with composite right/left-handed transmission lines	10.1109/mwsym.2010.5515276
+162095	Analysis of Composite Right/Left-Handed Unit Cells Based on Even-Odd-Mode Excitation	10.1109/tmtt.2012.2188722
+162138	Design of n -bit phase shifters with high power-handling capability inspired by composite right/left-handed transmission	10.1049/iet-map.2009.0581
+163994	Compact metamaterial unit-cell based on stepped-impedance resonator technique and its application to miniaturize substra	10.1002/mmce.21537
+164176	Metamaterial Tri-Band Bandpass Filter Using Meander-Line with Rectangular-Stub	10.2528/pierl16123103
+164180	A Compact Triple Band Metamaterial Inspired Bandpass Filter Using Inverted S-shape Resonator	10.13164/re.2018.0373
+164263	Design of metamaterial based structure for the radar cross section reduction of a microstrip antenna	10.1109/imarc.2014.7038981
+166796	Reconfigurable Multi-State Composite Split-Ring Resonators	10.1109/lmwc.2016.2537790
+167210	Tunable bandpass filter based on capacitor-loaded metamaterial lines	10.1049/el.2009.2699
+167222	Enhanced microstrip stopband filter using a metamaterial substrate	10.1002/mop.21703
+167224	Ultra-wideband metamaterial filter based on electroinductive-wave coupling between microstrips	10.2528/pierl09102106
+167253	Limitations and Solutions of Resonant-Type Metamaterial Transmission Lines for Filter Applications: the Hybrid Approach	10.1109/mwsym.2006.249871
+168157	Compact (2 ) K-band metamaterial bandpass filter in MCM-D technology	10.1049/el:20073891
+168691	Composite right-/left-handed coplanar waveguides loaded with split ring resonators and their application to high-pass fi	10.1049/iet-map.2009.0297
+168742	Microstructure Design Method for Multineedle Whisker Radar Absorbing Material	10.1109/lawp.2015.2497358
+168914	ARTIFICIAL TRANSMISSION LINE WITH LEFT/RIGHT-HANDED BEHAVIOR BASED ON WIRE BONDED INTERDIGITAL CAPACITORS	10.2528/pierb08120804
+168991	Reflection and transmission control of electromagnetic wave for concrete walls	10.1002/1520-6432(200011)83:11<12::aid-ecjb2>3.0.co;2-e
+169116	Reduced-size broadband CRLH-ATL Rat-Race coupler	10.1109/eumc.2006.281216
+169165	Effect of carbon-fiber composites as ground plane material on antenna performance	10.1109/apwc.2014.6905580
+169188	Anisotropic Layered Absorbers on Cylindrical Structures	10.1080/02726348708908173
+169298	MODELING OF ANECHOIC CHAMBER USING A BEAM-TRACING TECHNIQUE	10.2528/pier04020601
+169383	A design process for Jaumann absorbers	10.1109/aps.1989.135020
+169663	Ultra-wideband Power Splitting/combining Technique using Zero-degree Left-handed Transmission Lines	10.1163/156939307781749777
+169692	A Novel Compact MIM CRLH Transmission Line and Its Application to Leaky-Wave Antenna	10.1163/156939311798072117
+169869	Pareto-optimal design of broadband microwave absorbers using genetic algorithms	10.1109/aps.1993.385141
+171663	Multimode resonator based on composite right-/left-handed transmission line for UWB bandpass filter application	10.1002/mmce.20920
+171837	Compact Dual Band Ring Coupler Using Miniaturized Metamaterial Left-Handed Impedance Inverters	10.1109/access.2021.3089600
+171905	Effect of smart textile metamaterials on electromagnetic performance for wireless body area network systems	10.1177/0040517518803786
+174868	DUAL-BAND FILTER USING NON-BIANISOTROPIC SPLIT-RING RESONATORS	10.2528/pierl09120205
+174988	Polarization-insensitive ultrathin fractal shaped frequency selective surface for ultra wide band shielding	10.1016/j.aeue.2022.154141
+175017	Simultaneous switching noise mitigation in high-speed circuits using complementary split-ring resonators	10.1049/el.2010.0583
+175505	Miniaturized bandpass filter based on metamaterial resonators: a conceptual study	10.1088/0022-3727/41/20/205002
+175506	Miniaturization and optimization of planar microwave filters based on metamaterials	10.1109/eumc.2007.4405237
+177107	Measurement of the reflection and transmission properties of conducting fabrics at milli-metric wave frequencies	10.1049/iet-smt:20060053
+177339	Dual-Band Mixer Using Composite Right/Left-Handed Transmission Lines	10.1109/lmwc.2007.901788
+177413	A novel balun structure with a composite right-left-handed transmission line	10.1002/mop.20842
+177471	Bridged Composite Right/Left Handed Unit Cell With All-Pass and Triple Band Response	10.1109/lmwc.2012.2225605
+177498	Dual-mode leaky-wave excitation in symmetric composite right/left-handed structure with center vias	10.1109/mwsym.2010.5518230
+177641	Omni-directional selective shielding material based on amorphous glass coated microwires	10.1063/1.3681192
+177646	LEAKY WAVE ANTENNA REALIZATION BY COMPOSITE RIGHT/LEFT-HANDED TRANSMISSION LINE	10.2528/pierl09080901
+177679	Advances in the design of Jaumann absorbers	10.1109/aps.1990.115330
+177699	Bandpass Filter Based on Skeleton-like Monobloc Dielectric Pucks Made by Additive Manufacturing	10.23919/eumc.2018.8541710
+177708	New Synthesis Method for Broadband Multilayer Absorber Using Multi-Objective Genetic Algorithm	10.1109/lpt.2022.3211001
+178065	In-line measurement of the dielectric permittivity of materials during additive manufacturing and 3D data reconstruction	10.1016/j.addma.2019.101010
+178221	A super-compact 0dB/3dB forward coupler composed of multi-layered CRLH transmission lines with double left-handed shunt-	10.23919/eumc.2010.5616633
+178257	EMI control performance of the absorbing material for application on flexible cables	10.1109/isemc.2016.7571593
+178479	A Novel Design of Frequency Tripler Using Composite Right/Left Handed Transmission Line	10.1109/mwsym.2007.380359
+178693	A Systematic Design Method for CRLH Periodic Structures in the Microwave to Millimeter-Wave Range	10.1109/tap.2014.2324562
+178706	High order bandpass filter using the first negative resonant mode of composite right/left-handed transmission line	10.1002/mop.24273
+180461	Compact half-wavelength metamaterial Stepped Impedance Resonator (SIR)	10.1109/aps.2011.5997147
+180463	Compact two pole bandpass filter implemented using via-free composite right/left handed transmission line with radial st	10.23919/eumc.2011.6101734
+180503	Synthesis of compact and highly selective filters via metamaterial-inspired coplanar waveguide line technologies	10.1049/iet-map.2009.0583
+180598	Dual Q/V-Band SiGe BiCMOS Low Noise Amplifiers Using Q-Enhanced Metamaterial Transmission Lines	10.1109/tcsii.2020.3020575
+180856	Triple-Band Composite Right/Left Handed Bandpass Filter Using a New Circular Inter-Digital Capacitor for Wireless Applic	10.2528/pierc16122903
+180863	Hilbert-shaped complementary ring resonator and application to enhanced-performance low pass filter with high selectivit	10.1002/mmce.20529
+180954	Self-Oscillating Active Integrated Antenna With Harmonic Suppression Using Metamaterial Resonators and Ground Radiation	10.1109/lawp.2018.2863498
+181144	Electromagnetic absorption of SRR based double-inverse E-Shaped metamaterial for DCS, EESC, 5G, and WiMAX applications	10.1016/j.cjph.2020.03.036
+184572	Composite Right-Left Handed Metamaterial ultra-wideband antenna	10.1109/iwat.2009.4906939
+185393	Dual Q/V-Band SiGe BiCMOS Low Noise Amplifiers Using Q-Enhanced Metamaterial Transmission Lines	10.1109/tcsii.2020.3020575
+185400	A Full Wave Analysis Method for Frequency Selective Surfaces On Ferrite Substrates	10.1163/156939397x00855
+185497	Analysis of frequency selective surfaces on biased ferrite substrate	10.1109/aps.1995.530893
+185705	Finite element analysis of electromagnetic wave diffraction from buildings incorporating frequency selective walls	10.1049/ip-map:19990554
+186118	A New Conductive Ink for Microstrip Antenna and Bioinspired FSS Designs on Glass and Fiberglass Substrates	10.1590/2179-10742019v18i21554
+186259	Design of high performance multilayer microwave absorbers using fast Pareto genetic algorithm	10.1007/s11431-009-0145-x
+186401	Integrated mixer based on composite right/left-handed leaky-wave antenna	10.1109/mwsym.2008.4633305
+186606	Microstrip bandpass filters based on zeroth-order resonators with complementary split ring resonators	10.1049/iet-map:20070280
+186918	CFRP-based broad-band Radar Absorbing Materials	10.1109/radar.2008.4720745
+186955	Novel wide-stopband bandpass filter with good frequency selectivity based on composite right/left handed transmission li	10.1002/mop.27104
+187152	Ultra wideband filter design based on composite right-/left-handed transmission line	10.1002/mop.22733
+187296	Compact interdigital microstrip band pass filter	10.1002/mop.25403
+187343	Broadband RF Characterization and Extraction of Material Properties in 3-D Printed Composite Substrates for Magnetically	10.1109/tmtt.2020.2971979
+187360	Fundamentals of EM Design of Radar Absorbing Structures (RAS)	10.1007/978-981-10-5080-0
+187448	A tunable dual-broad-band branch-line coupler utilizing composite right/left-handed transmission lines	10.1631/jzus.2005.a0483
+187514	A tapered design of a CRLH-TL Leaky wave antenna
+187530	Radar Absorbing Material Design
+187962	Compact triple-band resonators using multiple split-ring resonators	10.23919/eumc.2009.5296442
+189984	Genetic Algorithm Optimized X-Band Absorber Using Metamaterials	10.2528/pierl17051902
+190004	Frequency-reconfigurable metamaterial absorber/reflector with eight operating modes.	10.1364/oe.27.016550
+190363	Electromagnetic interference reduction in printed circuit boards by using metamaterials: a conduction and radiation impa	10.1080/09205071.2013.872055
+190376	Design and analysis of low pass microwave filter using metamaterial ground structure	10.1109/spin.2014.6776984
+190494	High Q Dual Band Super High Frequency Notch Filter Based on Complementary Metamaterial	10.23919/piers.2018.8597696
+190598	Design of airborne radome using Swastika-shaped metamaterial-element based FSS	10.1109/indicon.2016.7839049
+193659	A synthesis technique of single square loop frequency selective surface at terahertz frequency	10.1016/j.ijleo.2014.08.009
+193673	Compact wideband filter element-based on complementary split-ring resonators	10.1117/12.902754
+193678	Coplanar Stripline Coupled to Planar Double Split-Ring Resonators for Bandstop Filters	10.1109/lmwc.2018.2875336
+193684	Far-end crosstalk suppression using complementary split-ring resonators in printed circuit boards	10.1109/aemc.2013.7045057
+194252	Silicon Supported Microwave Zeroth-order Resonance Antenna on Metamaterial Approach	10.1109/apmc.2007.4554570
+194292	Low-pass and high-pass microwave filters with transmission zero based on metamaterial concepts	10.1109/iwat.2009.4906914
+195289	Resonance and Cross-Polarization Effects in Conventional and Complementary Split Ring Resonators Periodic Screens	10.1109/aps.2005.1552376
+196111	A 280GHz CMOS on-chip composite right/left handed transmission line based leaky wave antenna with broadside radiation	10.1109/mwsym.2014.6848366
+196201	Electrical Material Properties of Carbon Reinforced Concrete	10.3390/electronics9050857
+196249	Via-Free CPW-Based Composite Right/Left-Handed Transmission Line and a Calibration Approach to Determine Its Propagation	10.1163/156939308786390058
+196264	Compact composite right/left-handed transmission line unit cell for the design of true-time-delay lines	10.1049/iet-map.2011.0579
+196393	Resistive high-impedance surfaces (RHIS) as absorbers for oblique incidence electromagnetic waves	10.1007/s00339-014-8724-5
+196449	Electromagnetic shielding analysis of printed flexible meshed screens	10.1109/apemc.2010.5475801
+196515	Shielding effectiveness of artificial magnetic screens in the VHF band	10.1109/isemc.2009.5284662
+196517	Left-handed band pass filter realized by coupled negative order resonators	10.1109/mwsym.2008.4633250
+196533	Simulation of multiple composite coatings based on conducting plate and investigation of microwave reflectivity	10.1002/mop.10489
+196760	An analysis and design procedure for composite right/left-handed unit cells	10.1109/eucap.2012.6205901
+196781	Composite Right/Left-Handed Transmission Lines Based on Conductor-Backed Coplanar Strips	10.1093/ietele/e89-c.9.1306
+196798	Novel SRR Loaded Waveguide Bandstop Filters	10.1109/aps.2006.1711642
+196806	Size reduction and wide bandwidth rat-race coupler with shunt capacitors and composite Right/Left-Handed Transmission Li	10.1109/apmc.2009.5384491
+197100	RFI/EMI/microwave shielding behaviour of metallized fabric-a theoretical approach	10.1109/icemic.1997.669847
+197107	High-Temperature Superconducting Composite Right/Left-Handed Resonator	10.1109/tasc.2016.2517139
+197668	Design of ring resonator mode spacing and bandwidth using the phase response of composite right/left handed transmission	10.1109/mwsym.2005.1516707
+197845	Optimization of Multilayer Absorbers Using the Bald Eagle Optimization Algorithm	10.3390/app131810301
+197869	Effects of lattice configuration on multifunctionality of C-sandwich radome	10.1016/j.ijmecsci.2024.108972
+199759	A LOW INSERTION LOSS AND HIGH SELECTIVITY UWB BANDPASS FILTER USING COMPOSITE RIGHT/LEFT-HANDED MATERIAL	10.2528/pierc10100501
+200332	Very Compact Bandstop Filters Based on Miniaturized Complementary Metamaterial Resonators	10.4236/wet.2013.42015
+200477	A compact 6-bit phase shifter with high-power capacity based on composite right/left-handed transmission line	10.1002/mop.25346
+200543	Recursive active filter with metamaterial unequal Wilkinson power dividers	10.23919/eumc.2010.5616054
+200554	Reconfigurable Ultra Wide Band Notch Filter based on Complementary Metamaterial	10.1109/apcap.2018.8538244
+200748	Dual-band Band-pass Filters Based on Metallic Via Holes	10.1016/j.procs.2015.08.096
+200910	Novel single-layer dual-band half-mode substrate integrated waveguide filter and filtering power dividers with very comp	10.1002/mmce.22951
+200915	A compact reconfigurable bandpass/lowpass filter with independent transmission zeros based on generalized NRI metamateri	10.1002/mmce.22074
+203889	Optical transparent metasurface for dual-band Wi-Fi shielding.	10.1364/oe.453357
+204337	Design of Compact Coupled Resonators for Triple-Band Wireless Power Transfer	10.1109/lmwc.2021.3068228
+204384	Glide Symmetry Applied to the Design of Common-Mode Rejection Filters Based on Complementary Split-Ring Resonators	10.1109/tcsii.2023.3235340
+205000	Elliptic-type bandpass filter and bandstop notch filter inspired by metamaterial NRI-TL topology	10.1049/el:20082846
+205854	Multi-Band Metamaterial Antenna for Terahertz Applications	10.32604/cmc.2023.030618
+206285	Non-reciprocal ferrite antenna radome : The faradome	10.1109/aps.2009.5171697
+206538	Super Compact (<1cm2) Band Pass Filters with Wide Bandwidth and High Selectivity at C-band	10.1109/eumc.2006.281463
+206680	Design of metamaterial absorber and its applications for waveguide slot antenna	10.7498/aps.61.184101
+206918	Resistive Fractal FSS Based Broadband Radar Absorber	10.1007/978-81-322-1157-0_3
+206934	Design of scale model of plate-shaped absorber in a wide frequency range	10.1088/1674-1056/27/4/044101
+206975	Design and Simulation of a Broadband Bandpass Filter Based on Complementary Split Ring Resonator Circular “CSRRs”	10.1007/s11277-019-06918-6
+207012	Compact Left-handed Dual Mode Notch Bandstop Filter	10.1109/mwsym.2006.249459
+207041	Wideband Differential Phase Shifter using Modified Composite Right/Left Handed Transmission Line	10.1163/156939308786348857
+207369	Notice of Retraction: Experimental Validation of a 3D FSS Designed by Periodic Conductive Fibers Part-2: Band-Stop Filte	10.1109/temc.2017.2698835
+207389	Solution of the direct problem of electromagnetic waves propagation in foams	10.1109/diped.2016.7772208
+207393	Dielectric properties of foam specimens calculated on the base of VSWR and attenuation characteristics	10.1109/diped.2014.6958318
+207431	Novel zeroth-order resonator antenna based on composite right/left handed (CRLH) transmission line	10.1109/csqrwc.2011.6036963
+207534	Compact Stub Resonators with Enhanced Q-Factor Using Negative Order Resonance Modes of Non-Uniform CRLH Transmission Lin	10.1587/transele.e98.c.252
+207599	Dual mode zeroth order ring resonator with tuning capability and selective mode excitation	10.1109/eumc.2005.1608815
+207603	Fully optimized multilayer radar absorber design using multi-objective abc algorithm	10.26833/ijeg.743661
+207781	COUPLED LINES FROM FILTER TO COMPOSITE RIGHT/LEFT HANDED-CELLS	10.2528/pierb10092809
+207816	Compact diplexer using short stub-loaded composite right/left-handed resonators	10.1002/mop.30565
+207882	Novel series divider for antenna arrays with arbitrary element spacing based on a composite right/left-handed transmissi	10.1109/eumc.2005.1608814
+207890	NOVEL DUAL-COMPOSITE RIGHT/LEFT-HANDED TRANSMISSION LINE AND ITS APPLICATION TO BANDSTOP FILTER	10.2528/pierl12121101
+207945	IMPROVEMENT OF SURFACE ELECTROMAGNETIC WAVES ATTENUATION WITH RESISTIVE LOADING	10.2528/pierl11072202
+207946	An effective methodology to design scale model for magnetic absorbing coatings based on ORL	10.1016/j.rinp.2017.05.007
+208122	A novel filter based on zeroth-order resonance by means of CRLH transmission line	10.1002/mop.22332
+208160	IMPROVED COMPOSITE RIGHT/LEFT-HANDED CELL FOR LEAKY-WAVE ANTENNA	10.2528/pierl10101807
+208236	Systematical analysis for the mixed couplings of two adjacent modified split ring resonators and the application to comp	10.1063/1.4898328
+208239	Modeling of shielding effectiveness of reinforced concrete walls for electromagnetic pulse	10.23919/eumc.2012.6459266
+208267	Broadband digital phase shifter based on composite right/left-handed transmission line	10.1002/mop.23665
+208303	Cross-Talk Suppression in High-Density Printed Circuit Boards Using Magnetic Composite Filled in Spacing Between Signal 	10.1109/tmag.2009.2021406
+208383	A Design for Band Enhanced Dielectric Absorber Based on Fractal-Like Structure	10.1007/s11468-017-0690-2
+208464	A novel notch filter utilizing a composite right/left-handed transmission line	10.1002/mop.21427
+208501	Comparison of Evolutionary Algorithms for Optimal Design of Broadband Multilayer Microwave Absorber for Normal and Obliq
+208502	Super-compact multi-layered CRLH couplers designed in left-handed phase-advanced region	10.23919/eumc.2009.5296149
+208542	A magnetically switchable ferrite radome for printed antennas	10.1109/75.205667
+208557	Designing a 3-D Printing-Based Channel Emulator With Printable Electromagnetic Materials	10.1109/temc.2015.2418255
+209097	Characterisation of dielectric 3D-printingmaterials at microwave frequencies	10.21014/acta_imeko.v9i3.778
+209115	Suppression of Unwanted Harmonics Using Integrated Complementary Split-Ring Resonators in Nonlinear Transmission Line Fr	10.1109/tmtt.2008.919372
+209145	A novel compact microstrip bandstop filter based on complementary split-ring resonators	10.1109/apmc.2006.4429676
+211525	The effects of metamaterial on electromagnetic fields absorption characteristics of human eye tissues.	10.1016/j.pbiomolbio.2013.10.004
+211744	Metamaterial-based frequency selective surface with a band gap electronic adjustment	10.1109/gemic.2016.7461608
+211812	IMPEDANCE MEASUREMENT OF MILLIMETER WAVE METAMATERIAL ANTENNAS BY TRANSMISSION LINE STUBS	10.2528/pierl11072004
+211921	E-Textile Metamaterials: Stop Band Pass Filter	10.3390/app112210930
+211996	A semi-analytical numerical method for fast metamaterial absorber design	10.1063/1.4930531
+211998	Compact Microstrip Diplexer Based on CRLH Metamaterial Concept	10.1080/03772063.2018.1486742
+212006	Design of metamaterial stepped-impedance microwave LPFs	10.1109/wccais.2014.6916560
+212018	Composite Right/Left-Handed Transmission Line Metamaterial-Inspired Small Antenna Design: Topologies, reconfigurability,	10.1109/map.2022.3201194
+212072	Compact Tri-Band Microstrip Stub Filter Using Embedded MTM-EBGs	10.1109/apusncursinrsm.2018.8608873
+212074	DESIGN AND DEVELOPMENT OF COMPACT RECONFIGURABLE TRI-STOPBAND BANDSTOP FILTER USING HEXAGONAL METAMATERIAL CELLS FOR WIR	10.2528/pierm18102305
+216207	Passband broadening of sub-wavelength resonator-based glide-symmetric SIW filters	10.1016/j.aeue.2020.153362
+216223	Analysis and Design Guidelines for Wideband CRLH SRR-loaded Coplanar Waveguide	10.1109/tmtt.2020.2988460
+216244	Reconfigurable Terahertz Moiré Frequency Selective Surface Based on Additive Manufacturing Technology	10.3390/app13053302
+216882	Design of the Miniaturaized UHF Bandpass Filter with the Wide Stopband Using the Inductive-Coupling Inverters and Metama	10.5515/kjkiees.2008.19.2.095
+217651	Acoustic Illusion Using Materials with Isotropic and Positive Parameters	10.1103/physrevapplied.10.064036
+218687	Design of ultra-thin broadband metamaterial absorber and its application for RCS reduction of circular polarization tilt	10.7498/aps.62.124101
+219492	High impedance wire composite right/left-handed transmission lines	10.1002/mop.25215
+219556	Modeling and synthesis of the interdigital/stub composite right/left-handed artificial transmission line	10.1002/mmce.20377
+219581	A Novel Broad Bandwidth and Compact Backward Coupler with High Couplinglevel	10.1163/156939311794362885
+219923	Broadband Characterization of 3D Printed Samples with Graded Permittivity	10.1109/iceaa.2018.8520349
+219967	A study on EMI generation from a capacitive touch screen panel	10.1109/apemc.2017.7975501
+220055	High-frequency microwave anti-/de-icing system for carbon-reinforced airfoil structures	10.1117/12.436922
+220067	Equivalent circuit modeling of symmetric composite right/left-handed coplanar waveguides	10.1109/mwsym.2005.1517123
+220137	UTILIZATION OF SCREEN PRINTED LOW CURING TEMPERATURE COBALT NANOPARTICLE INK FOR MINIATURIZATION OF PATCH ANTENNAS	10.2528/pier12031408
+220356	Composite Right / Left Handed (CRLH) Based Devices for Microwave Applications	10.5772/8742
+220358	Design and realization of transparent absorbing shields for RF EM fields	10.1109/aps.2006.1710613
+220364	Achieving Perfect Absorption by the Combination of Dallenbach Layer and Salisbury Screen	10.23919/apmc.2018.8617477
+220417	Electromagnetic scattering from dielectric surfaces at millimeter wave and terahertz frequencies	10.1117/12.2179707
+220462	Fabry-Perot resonance-suppressed double-layer metal mesh window for electromagnetic interference shielding	10.1364/ol.474330
+220869	FRACTAL-SHAPED COMPLEMENTARY ELECTRIC-LC RESONATOR FOR BANDSTOP FILTER	10.2528/pierc11052006
+220898	Electromagnetic Shielding Effectiveness Calculation for Cascaded Wire-Mesh Screens with Glass Substrate
+221046	Composite right/left-handed coplanar waveguide band-pass filter using capacitively-coupled zeroth-order resonators	10.1007/s00339-006-3840-5
+221145	Monostatic Reflectivity and Transmittance of Radar Absorbing Materials at 650 GHz	10.1109/tmtt.2008.916881
+221210	Planar Printed Structures Based on Matryoshka Geometries: A Review	10.3390/mi15040469
+221273	Numerical Simulations of Backward-to-Forward Leaky-Wave Antenna with Composite Right/Left-Handed Coplanar Waveguide	10.1088/0256-307x/27/3/034106
+221313	Manipulation of the electromagnetic near-fields by 3D printed coils: from design to fabrication	10.1049/iet-map.2017.0961
+221501	Resonant Characteristics of Frequency Selective Surfaces on Ferrite Substrates	10.2528/pier09072702
+221652	A Novel Compact Coplanar Waveguide Bandstop Filter Based on Split-Ring Resonators
+223090	A Compact Diplexer Using Coupled π-CRLH Zeroth Resonators	10.1080/03772063.2021.1909505
+224063	Novel compact CPW filter for MICs using metamaterial structures	10.1109/mms.2011.6068582
+224130	Bilateral Coupled Epsilon Negative Metamaterial for Dual Band Wireless Communications	10.32604/cmc.2022.021388
+224343	A balanced composite backward and forward compact waveguide based on resonant metamaterials	10.1063/1.3554268
+224349	A Microfabricated 1-D Metamaterial Unit Cell Matched From DC to Millimeter-Waves	10.1109/lmwc.2011.2162617
+224387	New design of dual-band bandpass microwave filter based on electromagnetic effect of metamaterial resonators	10.2478/jee-2018-0044
+224564	Design and analysis of a super compact wide-band bandpass filter based on metamaterial resonators	10.1016/j.aeue.2018.10.010
+224577	Influence of number of split rings on the leaky radiation of a metamaterial transmission line based on complementary spl	10.1002/mop.26739
+224603	Compact metamaterial inspired structure with bandpass characteristics for penta-band applications using virtual ground c	10.1002/mop.31942
+224613	A selective frequency reconfigurable bandstop metamaterial filter for WLAN applications	10.3906/elk-1802-95
+224638	H-SHAPED FRACTAL SLOTS BASED HIGHLY MINIATURIZED SUBSTRATE INTEGRATED WAVEGUIDE METAMATERIAL BANDPASS FILTERS FOR C-BAND	10.2528/pierb19123006
+224723	Rectangular patch antenna on split-ring resonators substrate for THz brain imaging: Modeling and testing	10.1109/bibe.2013.6701595
+224829	Designing of tri-band bandpass microwave filter based on (E-Z) inter-coupled tapered metamaterial resonators for C- and 	10.1007/s00339-022-06242-0
+224968	Ultra-high-frequency microwave response from flexible transparent Au electromagnetic metamaterial nanopatterned antenna	10.1088/1361-6528/aaa25b
+224979	Characterizations of Effective Parameters and Circuit Modeling of U-Coupled Hybrid Ring Resonator Band Pass Filter	10.1109/access.2024.3523440
+229260	Terahertz frequency selective surface for future wireless communication systems	10.1016/j.ijleo.2015.09.038
+229261	Investigating the Use of Frequency Selective Surfaces in High Power Microwave Applications
+229348	Flexible Liquid Metal Frequency Selective Surface With Tunable Second-Order Bandpass Response	10.1109/ieeeconf35879.2020.9330077
+229485	COPLANAR WAVEGUIDE BAND REJECT FILTER USING ELECTROMAGNETIC BAND GAP STRUCTURE	10.2528/pierl17070204
+230021	A 3D multilayered Si MMIC left-handed metamaterial bandpass filter	10.1109/rfit.2009.5383717
+230082	Radar Absorbing Applications of Metamaterials	10.1109/tpsd.2007.4380361
+232365	Double periodic composite right/left handed substrate integrated waveguide
+232752	Directional dual band distributed power amplifier with composite left/right-handed transmission lines	10.1109/mwsym.2008.4633257
+232789	Quality Synthesis Based Robust Optimization for Electromagnetic Wave Absorbers Using Taguchi's Tolerance Design Method	10.1109/tap.2014.2301180
+233156	A Study on the Novel Rectangular Split Ring Notch Resonators	10.6109/jicce.2010.8.4.365
+233220	Ultra-wideband and compact novel combline filters	10.1109/isemc.2009.5284644
+233225	Design of thin wideband planar absorber using dynamic differential evolution and real electromagnetic composite material	10.1109/aps.2011.5997137
+233255	MODELING AND MEASUREMENT OF A ZEROTH-ORDER RESONATOR AND A COMPOSITE RIGHT-LEFT-HANDED TRANSMISSION LINE IN COPLANAR TEC	10.2528/pierc10042805
+233530	Thin wave absorber composed of mushroom structures	10.1109/aps.2012.6348043
+233653	Matrix Power Amplifier With Open-Circuit Composite Right-/Left-Handed Transmission Line	10.1109/lmwc.2019.2893326
+233764	New composite right/left handed transmission lines based on electrically small open resonators	10.1109/mwsym.2009.5165628
+233798	Periodic Planar Multilayered Substrates Analysis Using Wave Concept Iterative Process	10.4236/jemaa.2012.43016
+234048	Silicon resonating antenna based on CPW composite right/left-handed transmission line	10.1109/eumc.2007.4405231
+234104	A PLANAR D-CRLH AND ITS APPLICATION TO BANDSTOP FILTER AND LEAKY-WAVE ANTENNA	10.2528/pierl10101701
+234195	Characterization of radar cross section of carbon fiber composite materials	10.1117/12.2176750
+234574	CAD of Left-handed Transmission Line Bandpass Filters	10.2529/piers060905164931
+234587	Applications of multiscale waves concept iterative procedure	10.1109/imoc.2007.4404368
+234689	Semitransparent screen for cutoff of the far fields in the shadow domain	10.1109/piers.2017.8261851
+234820	Design and Fabrication of a Multi-band Circuit Analog Absorber Based on Double-Layered Fractal Resonators	10.1007/s11664-025-11787-w
+234849	Estimation of reflection loss of lossy dielectric powders using coaxial line based guided wave technique for conventiona	10.1016/j.measurement.2024.114739
+234944	Electromagnetic shielding for electro-optical windows and domes	10.1117/12.187359
+234970	Application of the hybrid algorithm combining ant colony optimization algorithm with microgenetic algorithm to the optim	10.1109/icmmt.2008.4540464
+235028	DESIGN OF LEAKY WAVE ANTENNA WITH COMPOSITE RIGHT-/LEFT-HANDED TRANSMISSION LINE STRUCTURE FOR CIRCULAR POLARIZATION RAD	10.2528/pierc12082106
+235153	RF Characterization of 3-D-Printed Material for Antenna Applications	10.1109/tap.2023.3291083
+235268	Characterisation and Comparison of Material Parameters of 3D-Printable Absorbing Materials	10.3390/ma15041503
+236224	Frustrated Total Internal Reflection: Resonant and Negative Goos-H\"anchen Shifts in Microwave Regime	10.1016/j.optcom.2011.01.038
+238034	Application of electromagnetic bandgaps based on capacitively-loaded lines to the reduction of size and suppression of h	10.1109/nemo.2017.7964239
+238282	A Dual-Band Narrow Band-Pass Filter with Half-Wavelength Open Stubs Using the CRLH Metamaterial	10.1002/mop.27728
+238333	Compact IPD Bandpass Filters Based on Coupling-Enhanced Transformer and Metamaterial Lowpass Structure	10.1109/tcpmt.2024.3424783
+238348	Complementary metamaterial transmission line for monoband and dual-band bandpass filters application	10.1002/mmce.20574
+238492	Compact Bandpass Filter Based on Split Ring Resonators	10.1109/itce.2019.8646511
+238520	A Broadband, Highly Efficient PA Using a New Multi-Harmonic Tuning Network	10.1109/gast60528.2024.10520805
+238566	Performance Analysis of Metamaterial Patch Antenna Characteristics for Advanced High-Speed Wireless System	10.1007/s11664-023-10420-y
+238572	Development of Compact Bandpass Filter Using Symmetrical Metamaterial Structures for GPS, ISM, Wi-MAX, and WLAN Applicat	10.3390/sym15112058
+238749	Complementary Split-Ring Resonators in Microwave Filters: A Review and Focus on Structural Progress	10.1109/mmm.2022.3180511
+238783	A creative hybridization of metamaterial CSRR and multiple-mode resonators for designing a compact wideband bandpass fil	10.1088/1402-4896/ad8fe2
+238885	Design of Ultra-wide Band-pass Filter Based on Metamaterials Applicable to Microwave Photonics	10.3807/josk.2012.16.3.288
+238914	A Novel Metamaterial Transmission Line With Adjustable Left-Handed Elements and Its Application to $H$ -Plane Filter	10.1109/lmwc.2018.2852145
+239090	Design and Analysis of Triangular Split-Ring Resonator-Based Patch Antenna for High-Speed Terahertz Devices	10.1007/s13538-024-01597-6
+239145	Advancements in Ku Band Resonator Composite Right/Left-Handed (CRLH) Metamaterials: Design, Analysis, and Applications	10.31272/jeasd.2646
+239428	Modeling tunable band-pass filters based on RF-MEMS metamaterials	10.1002/jnm.808
+239553	Effective Size Reduction of the Metallic Waveguide Bandpass Filter with Metamaterial Resonators and Its 3D-Printed Versi	10.3390/s23031173
+243312	Metasurfaces Antennas for Biological Imaging	10.1109/mapcon56011.2022.10047115
+244271	3D-printed frequency selective surfaces for microwave absorbers
+244273	Complementary frequency selective surfaces in a waveguide simulator
+245152	Characterization of EMI filters based on metamaterials	10.1109/emceurope.2009.5189682
+245169	Design of dualband metamaterial bandpass filter using zeroth order resonance	10.1109/apmc.2009.5384193
+245217	Microwave directional filters using metamaterial closed-loop resonators	10.1002/mop.24275
+245224	A microstrip diplexer from metamaterial transmission lines	10.1109/mwsym.2009.5165633
+245267	Broadband microstrip-to-CPS and microstrip-to-CPW transitions using composite right/left-handed metamaterial transmissio	10.1049/ip-map:20050178
+247884	Modeling Protective Properties of Textile Shielding Grids Against Electromagnetic Radiation
+248337	Extended dual composite right/left-handed transmission line	10.1002/mop.25615
+248588	Evaluation of electromagnetic characteristics of 3D-printed radar absorbing structures based on three-dimensional period	10.1016/j.measurement.2024.114213
+248710	Realization of composite right/left-handed transmission line using broadside coupled coplanar waveguides	10.1109/aps.2009.5172118
+249276	Novel composite right/left-handed transmission line for quad-band applications	10.1109/iccs.2008.4737258
+250014	Properties of multisection transdirectional coupled-line couplers	10.1049/iet-map.2017.0531
+250015	On the Application of a Novel Laser-Based Rapid Prototyping Process for Planar Antenna Elements	10.1109/eumc.2006.281060
+250288	A NOTE ON RADIATION LOSS OF ZEROTH ORDER RESONATORS	10.2528/pierc08021605
+250296	A novel miniaturized hybrid ring using complementary split ring resonators	10.1002/mop.23170
+250312	Wideband Transmission Line Characterization of Polydimethylsiloxane (PDMS) as a Wearable Antenna Substrate	10.1109/conecct50063.2020.9198526
+250458	Compact two pole bandpass filter using symmetrical composite right/left handed transmission line with vias	10.1109/apace.2010.5720095
+250496	Design of high power capacity phase shifter with composite right/left-handed transmission line	10.1002/mop.26505
+250789	Distributed Mixers with Composite Right/Left-Handed Transmission Lines	10.1109/inmmic.2006.283519
+250834	A 2D Tunable Frequency Selective Absorber Based on Liquid Metal	10.1109/piers-fall48861.2019.9021460
+250835	Novel filter using composite right/left-handed transmission line	10.1002/mop.21860
+250838	Dual-Band Notch Filter Based on Twist Split Ring Resonators	10.1155/2014/541264
+250962	Simplified description of asymmetric right-handed composite right/left-handed coupler in microstrip chip technology	10.1002/mop.22643
+251125	A New Type of Microstrip Coupler with Complementary Split-Ring Resonator (CSRR)	10.2529/piers060906085815
+251318	The prospect of using hollow pyramidal microwave absorbers for 5G anechoic chamber applications: A review	10.1063/5.0244666
+253569	Textile-Integrated Phased Surfaces for Wireless Networking of Bioelectronic Devices	10.1109/tap.2023.3322752
+254510	Design of the miniaturized ultra-wide band (UWB) filter using the metamaterial characteristic	10.1109/apmc.2013.6694987
+254529	Band pass filter bank design (250-500 MHz) for radio astronomy application based on metamaterial ZOR techniques	10.1109/maes.2015.140072
+254758	A High-Ratio Bandwidth Square-Wave-Like Bandpass Filter by Two-Handed Metamaterials and its Application in 60 GHz Wirele	10.2528/pierl10111706
+254794	Dual extended composite right/left-handed transmission line metamaterial	10.1002/mmce.21247
+255142	Investigation of dual-band bandpass filter inspired by a pair of square coupled interlinked asymmetric tapered metamater	10.1007/s12034-022-02693-6
+255185	A Wide Band Balun Design using Metamaterial Technique for Low Frequency Antenna Application	10.1109/iccsp.2019.8697948
+255226	A Novel Compact Metamaterial Zeroth Order Resonant Bandpass Filter for a VHF Band and Its Stopband Improvement by Transm	10.5515/jkiees.2013.13.4.263
+255229	CRLH Transmission Lines for Telecommunications: Fast and Effective Modeling	10.1155/2017/1592783
+255312	Serpentine-Shaped Metamaterial Energy Harvester for Wearable and Implantable Medical Systems	10.1109/iscas51556.2021.9401288
+255633	Application of metamaterial concepts to sensors and chipless RFID	10.1088/1742-6596/963/1/012012
+255671	A novel reconfigurable metamaterial unit cell based Composite Right/Left Handed microstrip design	10.1109/aps.2011.5997148
+255709	Compact triple band-stop filter using novel epsilon-shaped metamaterial with lumped capacitor	10.1088/1748-0221/13/04/p04007
+255721	Modelling and design of resonant one-dimensional metamaterial-based transmission lines for antenna applications	10.1049/iet-map.2010.0452
+255857	A compact and new CPW dual BPF based on generalized metamaterial CRLH transmission line	10.1109/aps.2013.6710974
+258433	Chipless frequency-coded RFID tags integrating high-Q resonators and dielectric rod antennas	10.23919/eucap51087.2021.9410915
+261571	Design of Ultra-thin Absorbers Embedded with Fractal Frequency Selective Surface in Low Frequency: Design of Ultra-thin 	10.3724/sp.j.1077.2012.12274
+261689	Performance Improvement of Optically Controlled Microwave Switch by Introducing Complementary Split-Ring Resonator	10.1109/lawp.2013.2274071
+261821	Barium Strontium Titanate and Exfoliated Graphite Nanocomposite Integrated with Frequency Selective Surface for Enhanced	10.1016/j.mtcomm.2025.111494
+262609	Metamaterial-based dual-band six-port front-end for direct digital QPSK transceiver	10.1109/melcon.2006.1653114
+262623	Realized Metamaterial CRLH Bandpass Filter for UHF-Band WLAN with Harmonics Suppressed	10.1109/imws.2008.4782271
+262644	Radiation characteristics of zeroth-order resonators composed of 2-D dielectric-based composite right/left handed metama	10.23919/eumc.2009.5296166
+262649	Application of metamaterial unit cell in bandpass filter	10.1002/mop.22659
+264156	Design of Ultra-thin Absorbers Embedded with Fractal Frequency Selective Surface in Low Frequency	10.3724/sp.j.1077.2012.12274
+265620	Structural design of a coding absorber filled with graphene/carbonyl iron powder composite microspheres	10.1016/j.jmmm.2023.171119
+265681	Design and Manufacturing of Resistive-Sheet Type Wave Absorber at 60GHz Frequency Band
+265736	Monostatic and bistatic reflectivity measurements of radar absorbers at low-THz frequency
+266161	Thin composite radar absorber operational for all incidence angles	10.1109/euma.2003.341101
+266210	Introducing new design guidelines for dualband CRLH structures formed by transmission lines and lumped components	10.1109/imws2.2009.5307868
+266226	Effects of a Lumped Element on Defected Ground Structures	10.1109/euma.2000.338773
+266395	A Compact Via-free Composite Right/Left Handed Low-pass Filter with Improved Selectivity	10.1515/freq-2016-0243
+266574	Prefabricated and Assembled Electromagnetic Shields Inside Electronic Packages to Reduce Near-Field Capacitive and Induc	10.1109/tcpmt.2024.3401617
+266832	Design of a dual-band active filter using CRLH structures	10.1109/icecom.2007.4544444
+266835	Compact Rat-race Hybrid Based on Complementary Split Rings Resonators	10.2529/piers060802073619
+267322	Design of a Tunable Polarization-Insensitive Absorber for L and S Bands Using Active Frequency-Selective Surface	10.1007/s11664-019-07807-1
+267453	Design of an optimal multilayer electromagnetic absorber through Spiral Algorithm	10.11144/javeriana.iyu20-1.dome
+267559	Active Surface Cloaking with Patch Antennas	10.1109/apusncursinrsm.2018.8609306
+267575	Applications of electrically tunable composite right/left handed transmission lines based on barium-strontium-titanate t	10.1049/iet-map.2012.0184
+267577	Fractal electrodynamics. Scaling of the fractal antennas based on ring structures and multiscale frequency-selective 3D 	10.1134/s1064226910100013
+267617	Study the Effect of SRRs on Broadband Microwave Parallel-Coupled Band-Pass Filters	10.7763/ijcee.2014.v6.809
+267961	Design and Manufacture of Radar Antennae with Composite Materials. Effects of Curing Temperature and Characterization of	10.1007/978-94-009-1125-3_52
+268049	Low RF reflectivity spacecraft thermal blanket by using high-impedance surface absorbers
+268051	Straight wedge absorber geometry optimization for normal and oblique incidence	10.1109/lapc.2014.6996472
+268120	A novel dual-band balun based on the dual structure of composite right/left handed transmission line	10.1109/metamat.2006.334966
+268248	High frequency characterization of conductive inks embedded within a structural composite	10.1088/0964-1726/24/6/065010
+268777	Characterisation of composite right/left-handed transmission line	10.1049/el.2010.3707
+268801	Frequency-selective screens and radiating and guiding structures based on anisotropically conducting surfaces	10.1134/s1064226907040018
+268897	Transparent Antenna with High Radiation Efficiency and High Optical Transmittance Using Dielectric-metal-dielectric Comp	10.5104/jiepeng.15.e22-001-1
+268945	An Analytical Approach to Design Camouflage Net for Microwave Absorption	10.14429/dsj.69.14953
+269381	Modeling and optimization of advanced multilayered absorbers	10.1109/eumc.2007.4405164
+269560	Characterisation of conducting polymer-loaded composite materials at oblique incidence and their application in radar ab	10.1049/cp:19950346
+269857	Measurement and Characterization of Flexible Absorbing Materials for Applications in Wireless Communication	10.21767/2472-1948.100007
+269861	Effect of capacitive coupling between split-ring resonators	10.1109/aps.2008.4619964
+270039	Artificially Engineered Capacitors for Discrete High-Frequency Electronic Circuitry	10.1109/tmtt.2019.2950224
+270730	Machine Learning-Based Design and Fabrication of Multilayered Microwave Absorber	10.1002/pat.70222
+273546	Compact UWB LPF based on uni-planar metamaterial complementary split ring resonator	10.1109/metamaterials.2016.7746456
+273577	Compact filter using coupled metamaterial mushroom resonators with corner vias	10.1109/aemc.2011.6256784
+273617	Fine control of filter performance based on composite right/left-handed metamaterial technology	10.1002/mmce.20710
+274036	Metamaterial stepped impedance resonator bandpass filter based on composite right/left-handed transmission lines	10.23919/eumc.2011.6101923
+274114	Design and realization of frequency and mode electronically reconfigurable metamaterial stopband filter for wireless com	10.1080/02726343.2022.2110028
+274120	Metamaterial-based miniaturized CPW band stop filter design on silicon substrate for microwave applications	10.1109/iccicct.2014.6992950
+274124	ENG and NZRI Characteristics of Decagonal-Shaped Metamaterial for Wearable Applications	10.1109/ucet51115.2020.9205409
+274136	Designing and Validation of Miniaturized CPW Based Microwave Notch Filter Using Loaded Modified Multiple Split Ring Reso	10.1080/03772063.2021.1962417
+274151	Multiband hairpin-line bandpass filters by using metamaterial complimentary split ring resonator	10.11591/ijeei.v7i2.1172
+274306	Band-pass filter with broad-side coupled triple split-ring resonator using left-handed metamaterial	10.1002/mop.26219
+274307	A new metamaterial unit cell for compact microstrip circuit designs	10.1109/ectc.2011.5898509
+274312	Multistep Cylindrical Structure Analysis at Normal Incidence Based on Water-Substrate Broadband Metamaterial Absorbers	10.1515/zna-2017-0395
+274367	Triangular Sierpinski Microwave Band-Stop Resonators for K-Band Filtering	10.3390/s23198125
+274536	Implementation of K-band Mushroom meta-material filter for satellite applications	10.23919/eumc48046.2021.9338056
+274553	Investigations on edge coupled metamaterial filters	10.1109/wispnet.2017.8299835
+274565	Hybrid termination of metamaterial CRLH antennas	10.1109/aps.2015.7304982
+274653	A Novel Genetic Algorithm Based Method for Measuring Complex Permittivity of Thin Samples in the Compact Radar Frequency	10.23919/usnc-ursinrsm57470.2023.10043146
+274765	Double-split labyrinth resonator with defective ground system for wide-band band-stop filter application	10.1063/1.5029968
+274852	A compact SIW metamaterial coupled gap zeroth order bandpass filter with two transmission zeros	10.1109/metamaterials.2016.7746434
+275030	Zero-Index Metamaterial Superstrates UWB Antenna for Microwave Imaging燚etection	10.32604/cmc.2023.032840
+275232	A miniaturized highly selective MTM-inspired filter for lowpass and triple-band bandpass performance with configurable t	10.1002/cta.3602
+281259	Double Layer Pixelate Checkerboard Optimization for Ultrawideband Radar Absorber With Light Weight and Optical Transpare	10.1109/temc.2024.3478772
+281991	Dual split resonator lowpass filter with ultra-wide stopband and sharp roll-off rate	10.1049/iet-map.2019.0428
+282098	High-efficiency compact SRR-CSRR-SIW antenna based on CRLH-TL	10.1080/09205071.2021.1957025
+283173	180° Power Dividers Using Metamaterial Transmission Lines	10.1109/comite.2008.4569917
+283193	Novel microwave diplexer system based on planar waveguide and metamaterial technologies	10.1109/apmc.2008.4958656
+283274	Miniaturization of narrow-band power dividers by using CPW metamaterial transmission lines	10.1002/mop.24195
+285558	RECONFIGURABLE SINGLE TO MULTI-BAND BANDSTOP PCSRRS-BASED FILTER: ANALYSIS AND CIRCUITS MODELING	10.1615/telecomradeng.2022040621
+285772	Metamaterial-Based Dual-Band Six-Port Front-End for Direct Digital QPSK Transceiver (Invited Paper)	10.1109/melcon.2006.1653114
+286622	Ultra-thin ultra-wideband tunable radar absorber based on hybrid incorporation of active devices	10.7498/aps.71.20211254
+286825	The Transparent Wave Absorber Using Resistive Film for V-Band Frequency
+286945	High-Q CRLH transmission line stub resonator utilizing negative order resonance modes
+287017	The design and fabrication of a high selectivity bandpass filter based on composite right/left-handed (CRLH) material
+287291	Dielectric absorber design for wide band-wide oblique incidence angle using genetic algorithm	10.1016/j.aeue.2006.08.003
+287371	Space-Filling Curve High-Impedance Ground Planes	10.1002/0471784192.ch14
+287410	Ultra-wideband 45° phase shifter based on simplified composite right/left-handed transmission line	10.1049/el.2012.3287
+287412	Design and Fabrication of MMIC Coupled Lines Coupler Consisting of Composite Right/Left-Handed Transmission Lines	10.1109/eurcon.2007.4400375
+287465	Small-size ring coupler design method based on fully distributed composite right/left-handed approach	10.1049/el.2012.2620
+287529	Dual structure of composite right/left-handed transmission line	10.1631/jzus.2006.a1777
+287542	A MINIATURIZED 90° SCHIFFMAN PHASE SHIFTER WITH OPEN-CIRCUITED TRANS-DIRECTIONAL COUPLED LINES	10.2528/pierc16030401
+287664	Measurement of complex permittivity of radome material at 60 GHz frequency band	10.1002/(sici)1520-6424(199912)82:12<70::aid-ecja8>3.0.co;2-q
+287747	Study of electromagnetic scattering by rain drops	10.1109/mmet.2004.1397132
+287841	SiGe BiCMOS balanced transmission line based on coplanar waveguide and split ring resonator	10.1002/2016rs006033
+288119	Backward couplers using coupled composite right/left-handed transmission lines	10.1109/iccomm.2010.5509033
+288203	Sheet absorbing material modeling and application for enclosures	10.1109/isemc.2013.6670491
+288209	Differential Bi-directional CRLH Leaky-wave Antenna in CPS Technology	10.1109/apmc.2007.4554579
+288258	A Novel Design of Frequency Multipliers Using Composite Right/Left Handed Transmission Line and Defected Ground Structur	10.1109/apmc.2007.4554528
+288344	Wireless Composite Right/Left-Handed Transmission Line Sensor for Permittivity Measurements	10.23919/eumc.2019.8910839
+288522	Creep Effects and Deployment Characterization of Rollable Composite Shell Reflectors	10.2514/6.2012-1955
+288921	Dual-Band Power Amplifier Using Composite Right/Left-Handed Transmission Line	10.1109/wicom.2010.5600799
+288965	Frequency-Selective Properties of a Multi-Element Screen with Rectangular Waveguide Channels	10.1615/telecomradeng.v63.i2.30
+289010	Comparison of the Microwave Performance of Transparent Monopole Antennas Made of Different Transparent Conducting Films	10.1109/cama.2018.8530552
+289061	Parameter extraction of composite right / left handed (CRLH) transmission line unit cell using off resonance method	10.1109/ibcast.2017.7868142
+289097	Phase verification of compact multilayered low temperature co-fired ceramic composite right-/left-handed transmission li	10.1002/mop.21809
+289432	Study on the millimeter-wave scale absorber based on the Salisbury screen	10.1088/2053-1591/aab741
+289585	Equivalent Circuit Parameter Extraction Techniques for a PCS Ceramic Filter, Using Commercial Electromagnetic Software	10.1109/eumc.2006.281163
+289691	Design of a broadband balun based on composite right/left handed structure	10.1002/mop.25189
+289700	A broadband and excellent flatness power amplifier with novel-designed band-pass filter based on composite right/left-ha	10.1002/mop.32298
+289704	A novel power divider utilizing composite right/left-handed transmission line	10.1002/mop.21785
+289717	Design and optimization of CPW-based composite right/left-handed transmission line	10.1002/mmce.20532
+289819	Left-handed L-band notch bandstop filter with significantly reduced size	10.1049/iet-map:20060135
+289831	A modified Wilkinson divider using zero-degree phase shifting composite right/left-handed transmission line	10.1109/mwsym.2010.5515556
+289939	A 0dB crossover based on novel composite right/left handed transmission line	10.1109/mape.2011.6156175
+289946	Low Pass Filter Design with CSRR as Defected Ground Structure	10.1109/iccsp.2018.8524163
+289987	Suppression of Cavity Resonant Coupling by L-Shaped Metal Plate on Microwave Module Lid	10.1109/tcpmt.2020.3000307
+290000	MEMS-tunable composite right/left-handed (CRLH) transmission line and its application to a phase shifter	10.1088/0960-1317/21/12/125022
+290169	A Compact Tri-Band EM-Shield for 5G/X/Ku-Band Indoor Wireless Applications	10.1007/s11277-023-10415-2
+290208	Stretchable tunable frequency selective fabrics and their electromagnetic response mechanism	10.1016/j.compositesa.2022.107065
+290371	Field theoretical broadband modeling of coplanar lumped elements and their application in (M)MIC bandpass filters	10.1109/euma.1996.337743
+290402	RADAR ABSORPTION PROPERTY AND MECHANISM OF CARBON FIBER AND CARBON FIBER COMPOSITES
+290493	On the Performance of a Composite Right Left Hand Electromagnetic Bandgap Structure	10.23919/eecsi56542.2022.9946487
+290589	Miniaturized rectangular waveguide filters	10.1002/mmce.20238
+290657	B6. Multiband sharp-skirt compact gap resonator based D-CRLH	10.1109/nrsc.2015.7117813
+290719	Reduction of SAR in a human-head model wrapped in clothing materials	10.1002/mop.10902
+290934	A novel approach to the design of multi section ultra-wideband Jaumann absorber	10.1016/j.ijleo.2023.171152
+290996	Design method of structural microwave absorber by frequency characteristic analysis of reflectivity function	10.1016/j.optcom.2021.127885
+291159	Novel impedance matching approach employing the band gap region of composite right/left-handed artificial lines	10.1109/eumc.2007.4405290
+291361	Electromagnetic Function Textiles	10.5772/intechopen.85586
+291371	A Wideband Termination Based on Laser-Scribed Lossy Microstrip Line Structures	10.3390/app11156960
+291442	On the Relation between Composite Right-/Left-Handed Transmission Lines and Chebyshev Filters	10.1155/2009/184895
+291453	Exploring Infill Patterns on Varying Infill Densities on Dielectric Properties of 3D Printed Slabs	10.23919/amta58553.2023.10293640
+291658	Design, analysis and validation of pinnacles impedance FSS absorber based on La-doped mullite ceramic	10.1016/j.ceramint.2024.04.260
+291744	A Tunable Notch Resonator Based on Varactor-Loaded Complementary Split-Ring Resonators	10.1109/iwat.2008.4511370
+296208	EM Analysis of Metamaterial Based Radar AbsorbingStructure (RAS) for MillimeterWave Applications	10.3970/cmc.2013.034.131
+296236	Design of a dual-band Wilkinson power divider using metamaterial transmission lines	10.1109/imoc.2015.7369139
+296281	Metamaterial based Ultra Wide Band Low Pass Filter Using New Configuration of Complementary Split Ring Resonator Cell	10.1109/icicet.2018.8533717
+296297	Compact metamaterial inspired dual-band bandpass filter using parallel coupled line and circular shaped stub	10.1109/icmap.2018.8354498
+296302	Multiband Balanced CRLH-TL Microstrip Patch Antenna For Ultrawide Band Applications	10.1109/itc-egypt55520.2022.9855674
+296317	Novel application of a new metamaterial complementary electric LC resonator for the design of miniaturized sharp band-pa	10.1002/mmce.20736
+296319	A Uniplanar Substrate Integrated Waveguide based on Edge-coupled Complementary Split-ring Resonators for Millimeter-wave	10.23919/eucap51087.2021.9411140
+296417	A Novel Miniaturized Dual-Band Substrate Integrated Waveguide Filter Using Metamaterial Unit-Cells with High Selectivity	10.1007/s11277-022-09691-1
+296574	Study of a metamaterial with Single Passband between two neighboring absorptive bands	10.1109/eucap.2016.7481634
+296595	Development of Reconfigurable Band Stop Filter Using Metamaterial for WLAN Application	10.1109/piers55526.2022.9793054
+296847	Design and implementation of a novel tri-band bandstop filter based on hexagonal metamaterials split ring resonators	10.1109/icee-b.2017.8192101
+296979	Band-stop filter design based on split ring resonators loaded on the microstrip transmission line for GSM-900 and 2.4 GH	10.35860/iarej.641459
+297258	Design of Bandpass Filter Based on Metamaterial Concepts	10.1007/978-3-319-17269-9_17
+297412	Ultrasmall Dual-Band Metamaterial Antennas Based on Asymmetrical Hybrid Resonators	10.1155/2016/7019268
+297485	Metamaterial Inspired CPW Fed Compact Low-Pass Filter	10.2528/pierc15032002
+297498	A Proposed Design of Unit Cell of Metamaterial for 5G Mobile Communication	10.12928/telkomnika.v15i3.6079
+297513	Investigation of a frequency-selective surface based on a planar mushroom-shaped metamaterial with an electronically tun	10.1134/s1064226916090060
+297582	Compact Triple-Band Metamaterial Inspired Bandpass Filter with Controllable Transmission Zero Position	10.2528/pierm18070905
+297627	Design and Improvement a Novel Microstrip Antenna Using Array of Composite Right/Left Handed Transmission Line (CRLH-TL)	10.1109/past43306.2019.9021028
+297766	Metamaterial millimeter wave directional coupler on silicon substrate	10.1109/smicnd.2010.5650770
+297768	Stepped Impedance Resonator and Spiral Resonator Based Metamaterial Unit - Cell	10.25103/jestr.093.20
+297808	Microstrip band-stop filter based on double negative metamaterial	10.11591/ijece.v12i2.pp1579-1584
+297827	Approach of Metamaterial-Based Quarter-Wave Resonator and Its Application to Very Compact LTCC Bandpass Filter	10.1587/transele.e93.c.1078
+297873	A Compact Planar Low-Pass Filter Based on SRR-Metamateria	10.11591/ijece.v8i6.pp4972-4980
+298079	Multiband EMI filter based on metamaterials	10.1587/elex.7.563
+298217	An Improved Zeroth Order Resonator using Left Handed Metamaterial	10.1590/s2179-10742013000100011
+298239	Broadband bandpass filter using open complementary split ring resonator based on metamaterial unit-cell concept	10.1002/mop.27185
+298264	Compact metamaterial-based single/double-negative/near-zero index resonator for 5G sub-6 GHz wireless applications	10.1038/s41598-024-63610-x
+304745	A Rasorber Metasurface Design: S-band Transmission and X-band Absorption	10.1109/piers-fall48861.2019.9021421
+305133	Deep Feature Learning for Microwave Mammography with Convolutional Autoencoders	10.1109/usnc-ursi52151.2023.10238149
+306340	Numerical Study of Bandstop Filters Based on Slotted-Complementary Split-Ring Resonators (S-CSRRs)
+306370	Supershaped complementary split-ring resonators	10.1109/usnc-ursi.2017.8074888
+306371	A miniaturized coplanar waveguide band pass filter using novel single split-ring resonators	10.1109/ieee-iws.2016.7585476
+306375	Waveguide model for thick complementary split ring resonators	10.1109/aps.2014.6905370
+306387	Design of compact wideband 90° Schiffman phase shifter incorporating CSRR	10.1080/02726343.2020.1726072
+306580	A NOVEL MINIATURIZED L-BAND FILTER WITH GREAT STOPBAND CHARACTERISTICS USING INTERDIGITATED COUPLED LINES CRLH-TL STRUCT	10.2528/pierc21051105
+306654	Frequency Selective Surface (FSS) Realization in Terahertz (THz) Range for 6G Initiative Studies	10.1109/apace47377.2019.9020831
+306674	Control of Additive Manufacturing for Radio Frequency Devices With Spatially Varying Dielectric Properties	10.1109/tcst.2023.3345176
+307788	Miniaturized Metamaterial Filters Using Ring Resonators	10.1109/imws.2009.4814906
+307815	Fixed Frequency and Tunable Metamaterial-Based Ring Resonators with Narrowly Spaced Resonances	10.1109/mwsym.2007.379997
+307878	Composite Right/Left Handed Metamaterial structures for RF narrow bandpass filter design	10.1109/meta.2008.4723599
+307908	Compact interdigitated microstrip bandpass filter with meandered EBGs	10.23919/eumc.2009.5296392
+307949	Composite right/left handed artificial transmission line structures in CMOS for controlled insertion phase at 30 GHz	10.1002/mmce.20336
+310704	Isolation Circuits Based on Metamaterial Transmission Lines for Multiplexers(Invited Paper)	10.5515/jkiees.2013.13.3.141
+313236	Optimized Design of Multi-Ingredient Radar Absorbing Materials Using Genetic Algorithms	10.4028/www.scientific.net/kem.249.367
+313259	Increasing the absorption band of thin electromagnetic absorbers by using plasma resonance of wire medium	10.1109/aps.2009.5172195
+313291	Planar sleeve antenna with left-handed choke structure	10.1109/apusncursinrsm.2017.8072412
+313320	Novel diplexer using composite right/left-handed transmission lines	10.1002/mop.23851
+313393	Design of composite right/left-handed transmission line for phase shifter of multi-band base station antenna	10.1051/epjam/2018009
+313439	Dual Composite Right/Left-Handed (D-CRLH) Transmission Line in GaAs MMIC Technology	10.1109/iwat.2007.370090
+313687	Electromagnetic properties of heterogeneous material structures produced in 3D-printers	10.1109/iceaa.2014.6903930
+313690	DUPLEXERS AND MULTIPLEXERS BASED ON MICROSTRIP LINE LOADED WITH COMPLEMENTARY SPLIT RING RESONATORS	10.2528/pierl11080107
+314109	Design of composite materials using a genetic algorithm	10.1109/isemc.2009.5284608
+316894	Robust and High-Efficiency Wireless Body Area Networks with Spoof Surface Plasmons on Clothing	10.1109/mwsym.2019.8700804
+317455	Dual-band bandpass filter design using composite Right/Left-Handed materials	10.1109/icept-hdp.2012.6474591
+318570	Design and simulation of microwave diplexer based on D-CRLH metamaterials	10.1109/icengtechnol.2014.7016782
+318587	A novel miniature coplanar band-pass filter for ISM applications	10.11591/eei.v9i1.1340
+318936	Dual-band bandpass filter using composite metamaterial resonator	10.1142/s0217984916500792
+318942	DESIGN OF COMPACT BEND TRIANGULAR RESONATOR FOR WIDE BAND APPLICATION	10.2528/pierl18112807
+318944	Compact tri-band rat-race coupler based on novel metamaterial transmission line	10.1109/apmc.2015.7411702
+318956	Tunable Bandpass Filter with Varactors Based on the CRLH-TL Metamaterial Structure	10.5515/jkiees.2013.13.4.245
+318966	Metamaterial CRLH Antennas on Silicon Substrate for Millimeter-Wave Integrated Circuits	10.1155/2012/593498
+319002	New uniplanar and broadside-coupled CSRR substrate integrated waveguides for mmWave components	10.23919/eucap53622.2022.9769319
+319006	A compact transmission line with dual-band filter characteristics using a CRLH metamaterial	10.1002/mop.28546
+319015	Compact Dual-Band Three-Way Metamaterial Power-Divider with a Hybrid CRLH Phase-Shift Line	10.5515/jkiees.2014.14.1.15
+319101	CRLH-TL Zeroth-Order Resonator Patch Antenna For LTE and Wireless Communication Applications	10.1109/itc-egypt52936.2021.9513975
+319103	Thoracic fluid detection and monitoring system using metamaterial loaded Yagi-antenna array	10.1109/iceaa.2016.7731478
+319120	Miniaturized open-ended dual-band band-pass filter with series stepped capacitance and shunt meandered line inductance f	10.1017/s1759078718001629
+319314	MEMS-Switched Triangular and U-Shaped Band-Stop Resonators for K-Band Operation	10.3390/s23198339
+319355	Compact bandstop filter using triangular metamaterial mushroom resonators	10.1109/apmc.2012.6421551
+319607	38 GHz metamaterial antenna on silicon substrate	10.1109/apcap.2012.6333163
+319635	Experimental validation of the metamaterial absorber for RCS reduction	10.1109/apcap.2014.6992811
+319728	Development of Broadband Octagonal Complement Split-Ring Resonator (CSRR) for 5G Communication	10.1109/iatmsi64286.2025.10985109
+319754	Designing and Parametric Extraction of Low Pass Filter using Metamaterials	10.1109/sces50439.2020.9236727
+319916	Compact two pole metamaterial bandpass filter using inverted IDC, meander line and rectangular stub for WiMAX applicatio	10.1109/piers-fall.2017.8293124
+320030	A fully-3D-printed complementary right/left-handed transmission line	10.1109/apusncursinrsm.2018.8609040
+320081	Compact low noise amplifier with high stable gain using distributed CRLH metamaterial	10.1002/mop.29887
+320093	Peak SAR Reduction using Metamaterial Structure	10.14257/ijsip.2017.10.2.05
+320094	A Miniaturized Multiple Spectrums Metamaterial for Wireless Applications	10.1109/menacomm57252.2022.9998206
+320097	Design and Analysis of Microstrip Low Pass Filter Using Metamaterial Structures and Host Transmission Line	10.1109/cicn.2016.41
+320099	Novel Compact Reconfigurable Metamaterial Diplexer-Based on RF Switches for Wireless Applications	10.37934/araset.48.2.6377
+320143	A miniaturized two pole metamaterial bandpass filter using Ω-shaped IDC for cellular application	10.1109/imarc.2017.8636648
+320162	Design of Multiband Metamaterial Microwave BPFs for Microwave Wireless Applications	10.1007/978-3-319-11218-3_18
+320171	Metamaterial-Based Broadband Branch-Line Coupler and its Application in a Balanced Amplifier	10.1109/iceem52022.2021.9480615
+320246	EMI shielding disclosed through virtual and physical experiments	10.1016/b978-0-12-817590-3.00003-8
+320287	Coplanar Waveguide (CPW) Loaded with Symmetric Circular and Polygonal Split-Ring Resonator (SRR) Shapes	10.3390/sym16050534
+320335	Dual-Mode Characteristic Based on Miniaturized Metamaterial for Multiband Operation Utilizing Double-Layer Interdigital 	10.1109/access.2023.3331224
+320404	A broadband bandpass rectangular waveguide filter based on metamaterials	10.1109/meta.2012.6464958
+320453	Perancangan Wideband Band Pass Filter (BPF) dengan Metamaterial Mikrostrip Frekuensi 1,78 GHz - 3,38 GHz	10.36055/setrum.v4i1.461
+320557	Effects of Metamaterial Loading on Miniaturization of Loop and Open Loop Microstrip Filters	10.1109/ucet51115.2020.9205325
+320852	Miniaturization of a Waveguide Bandpass Filter Based on Split Ring Resonators (SRR)	10.1109/elconrus54750.2022.9755802
+320949	A quasi-elliptic Band Pass Filter designed using quadruplet metamaterial resonators for operation in the 3 GHz (5G) Band	10.1109/apsym50265.2020.9350687
+329016	Wideband metasurface filter based on complementary split-ring resonators	10.1142/s0217984917502220
+331261	A Tunable Microwave Absorber Based on Active Frequency Selective Surface
+331285	Incident-insensitive frequency selective surface using degradable material for bio-medical applications
+331358	Dual-frequency phase shifter deploying complementary split-ring resonator	10.1017/s1759078715001051
+331447	A Multi-Gbps, Energy Efficient, Contactless Data-Communication Link for Machine-to-Machine (M2M) Interaction with Rotati	10.1109/ims19712.2021.9574802
+331464	A New Low-Pass Filter in Asymmetrical Finline Topology Using Split-Ring Resonators	10.1109/tla.2012.6187585
+331490	Implementation of SIW Cavity in Commercial CMOS Technology for Sub-Terahertz Band Applications	10.1109/ims37964.2023.10188161
+331520	New architectures for planar filters using split-ring resonators	10.1109/icce.2010.5670645
+331593	Miniaturization of DGS Filter Based on Matryoshka Geometry Using Calcium Cobaltite Ceramic	10.1109/imoc57131.2023.10379697
+331661	Fast Method for the Assessment of SRR or ELC-Based Planar Filters: Numerical Analysis and Experiments	10.1109/access.2023.3296804
+331729	Extending the Frequency Limit of Microstrip-Coupled CSRR Using Asymmetry	10.1109/tmtt.2021.3086828
+331877	A Compact Contactless Waveguide Band-pass Filter for High Sensitivity Passive Intermodulation Measurement	10.1109/iws58240.2023.10223117
+332115	Monopole antenna integrated cavity resonator for microwave imaging	10.1117/1.oe.60.1.013106
+333067	A new wide-band Five-port receiver based on metamaterial (MTM) structures	10.1109/amta.2008.4763064
+333111	Negative Permittivity Metamaterial for Microwave Circuit Applications	10.1049/ic:20060399
+333146	Miniaturization and Rejection-Enhancement of the Bandpass Filter for the T-DMB Application Using a Metamaterial Structur	10.5515/kjkiees.2008.19.12.1462
+334625	Compact UWB microstrip lowpass filter with novel CMRC	10.1002/mmce.20236
+337003	Scattering from a Frequency Selective Surface Supported by a Bianisotropic Substrate	10.2528/pier01022302
+338151	Optimization of radar absorbing material with the CAD software TOUCHSTONE	10.1109/aps.1992.221944
+338773	A flexible dual-band metamaterial based on hairpin split-ring resonators	10.7498/aps.64.038101
+339117	Broadband absorbent materials based on topology optimization design	10.7498/aps.67.20181170
+340462	Sleeve Antenna with Left-handed Choke Structure	10.1109/apusncursinrsm.2017.8072412
+340473	Leaky wave antenna using broadband composite right/left-handed transmission line	10.1109/aps.2011.5997057
+340573	Broadband corner cloak using a uniaxial transformation medium of stacked artificial dielectric sheets	10.1051/epjam/2020005
+340612	Design of Voltage control Oscillator using Nonlinear Composite Right/Left-Handed Transmission Line	10.7716/aem.v5i1.342
+340645	Slow-Wave Effect of Electronically-Controlled Composite Right/Left-Handed (CRLH) Transmission Line	10.1093/ietcom/e91-b.5.1665
+340905	NRD to Microstrip Transition Using PLA Dielectric Material	10.23919/ursircrs49211.2020.9113561
+340985	Switchable Microstrip Bandpass-Stopband Filter Based on Periodically Loaded Transmission Lines	10.1109/wicom.2009.5301135
+345785	Dispersion characteristics-based asymmetric frequency selective rasorber using spoof surface plasmon polariton mode	10.1016/j.optlastec.2024.111718
+346363	A 1 × 2 microstrip array with reduced mutual coupling achieved with a cylindrically shaped cloaking-based surface	10.1002/mop.29560
+346674	EM performance analysis of novel double-layer MNG-ENG metamaterial FSS for radome applications	10.1109/aps.2012.6349403
+346717	W-band InP transmission line metamaterial	10.1109/rws.2017.7885950
+346746	A miniaturized metamaterial wideband bandpass filter with a notch-band	10.1109/iciinfs.2016.8262901
+346786	Microstrip Band Pass Filter Using Symmetrical Split Ring Resonator for X band Applications.	10.1109/incap47789.2019.9134507
+347018	A Metamaterial Inspired Multiband Conformal Bandpass Filter with Improved Quality Factor for Sub-6 GHz Wireless Communic	10.1142/s0218126624500981
+347111	Design and experimental verification of band-pass frequency selective surface based on metamaterial effective medium the	10.3724/sp.j.1010.2011.00469
+347142	Stepped impedance resonator technique for metamaterial miniaturization	10.1109/antem.2014.6887715
+347148	Miniatured Planar Bandpass Filter Using Coupled Metamaterial Resonators	10.6109/jicce.2011.9.3.256
+347165	A wide stopband s-band bandpass filter with metamaterial units embedded	10.1109/icspcc.2014.6986309
+347293	Design of UWB notch filter using CRLH metamaterials	10.1109/mecap.2012.6618209
+347313	MINIATURIZED MULTI-BAND STOPBAND FILTER USING CIRCULAR SPLIT RING RESONATOR AND NULL GAP SEPARATIONS BETWEEN ALL PARALLE	10.2528/pierc20072504
+347345	Design & Simulation of S Band Planar Microwave Filter for Wireless Application	10.1088/1757-899x/1187/1/012016
+347380	Enhancing terahertz patch antenna performance with metamaterials for biomedical applications	10.12928/telkomnika.v23i2.26226
+347520	Miniatured Substrate Integrated Waveguide Hybrid Coupler Loaded with Resonance Type Metamaterial	10.1166/jno.2024.3687
+347675	Analysis of the Types of Radar Absorbing Materials	10.15688/nbit.jvolsu.2019.2.6
+347800	Improved composite right/left handed transmission line metamaterials and its application in bandpass filters	10.1109/mmwcst.2012.6238185
+347933	High selectivity band pass filters on iso/anisotropic dielectric, ferrimagnetic, and metamaterial substrates	10.1002/mop.28066
+347943	Design and Experiment of Wideband Filters Based on Double-Layered Square-Loop Arrays in the F-Band	10.3390/app8091669
+347945	Compact UHF bandpass filter with the subwavelength metamaterial ZORs and transmission zeros for enhanced channel selecti	10.23919/eumc.2011.6101937
+347957	Compact line source generator for feeding continuous transverse stub arrays	10.1017/s1759078721001653
+348240	Low band UWB BPF using CRLH-TL metamaterial structure	10.1109/icuwb.2011.6058894
+348310	Dual Band Metamaterial Power Divider with Improved Relative Bandwidth for LTE Applications	10.23919/gemic.2019.8698192
+348329	A novel configuration of a microstrip metamaterial reconfigurable bandstop filter	10.11591/ijece.v14i4.pp4128-4137
+348374	Low noise and high gain dual-band active band-pass filter with GaAs MESFET using CRLH metamaterial	10.1002/mop.28509
+348390	Compact ‘V’ shaped metamaterial based resonator for wide band rejection	10.1109/icnets2.2017.8067904
+348503	A super compact high-selectivity bandpass filter based on a metamaterial and silicon substrate for emerging RF and commu	10.1088/2631-8695/ade493
+348592	Nested Hexagonal Split Ring Resonator-Based Metamaterial for Performance Enhancement in Multiband Antenna	10.11648/j.jeee.20251301.13
+348718	Analysis of Metamaterial CRLH TL Antennas Parameters	10.1109/wits.2019.8723817
+348737	Analysis of EM absorption reduction using paper based negative indexed metamaterial shielding	10.1109/icaees.2016.7888109
+348748	Analysis and Design of Band-Pass Filter Based on Metamaterial	10.1109/mms48040.2019.9157260
+348762	Literature Review on Radar Absorbers using Metamaterials	10.23919/ursi-emts.2019.8931453
+348940	Design of compact ultra wide bandpass filter (UWBPF) with metamaterial - Comparison between different CSRRs	10.1109/icscn.2015.7219886
+348962	Compact Band-Pass Filter Using Modified Ω-shaped Resonator and Source Load Coupling for Transmission Zero Improvement	10.13164/re.2021.0111
+348990	Metamaterial-Inspired Compact Single and Multiband Filters	10.25046/aj070412
+349011	Designing a Conformal Metamaterial Transmission Line Phase Shifter with Embedded Micron-Sized Magnetic Particles	10.1109/sennano57767.2023.10352539
+349044	Design of C band Bandpass Filter using Fractal based Symmetrical Ring Resonator	10.7716/aem.v11i3.1851
+349048	Efek Kopling pada Filter Metamaterial Coplanar Waveguide Menggunakan SRRs Persegi Panjang Horizontal	10.14203/jet.v15.18-22
+349327	Return loss reduction of the metamaterial CRLH antenna using short-ended reactive stubs	10.1109/smicnd.2012.6400652
+349475	Design and Implementation of a Compact Four-Band Bandpass Filter on Metamaterial	10.1109/synchroinfo55067.2022.9840937
+349481	A via-less compact bandpass filter with improved selectivity using metamaterial structure	10.1109/apmc.2017.8251706
+349876	Study on the Metamaterial Design Methodology to Reduce the Size of the Bandpass Filter for the Smart Grid IED	10.5370/kiee.2011.60.12.2299
+350007	Design Considerations Pertaining to the Application of Complementary Split Ring Resonators in Microstrip Antennas	10.4018/978-1-5225-7539-9.ch002
+350067	A 2-to-67 GHz Balun Based on the SISL Platform	10.1109/tmtt.2024.3498066
+361259	Circular metasurface based on SSPP and application on beam width enhancement of slot antenna	10.1109/icmmt.2016.7762526
+362387	Compact conformal metasurface antenna for hyperthermia applications	10.1080/09205071.2023.2216394
+362631	A High-Temperature-Resistant Stealth Bandpass/Bandstop-Switchable Frequency Selective Metasurface	10.3390/mi15080948
+363250	Passive Beamforming Metasurfaces for Microwave-Induced Thermoacoustic Imaging	10.1109/tbme.2025.3541252
+364387	Wideband Power Divider Using Novel Split-Ring Resonator
+364412	Analysis and Design of Frequency Selective Surface Bandpass Filter in THz Wave Domain
+364418	Oblique incidence optimisation of a pyramidal absorber using a frequency selective surface
+364440	Investigation of Impedance Modeling for Dual Band Frequency Selective Surface (FSS) by Using Hybrid Materials	10.1166/asl.2014.5609
+364445	FDTD Analysis of Three-Layered Terahertz Frequency Selective Surfaces Composed of Square Patch and Crossed Dipole Elemen
+364495	Multiple split-ring resonators for tri-band filter with asymmetric response	10.1109/imoc.2011.6169307
+364528	An efficiency-improved power amplifier using split-ring resonator defected ground structure	10.1109/apemc.2010.5475719
+364590	Designing with Simulation Results for Magnetically-/Electrically-tunable Dual-band and Triple-band Microwave Filters	10.1109/iemecon56962.2023.10092298
+364596	Complementary split-ring resonators for simultaneous switching noise mitigation in high-speed circuits	10.1109/aps.2010.5561797
+364743	High-Efficiency Power Amplifier Featuring a Csrr-Like Multi-Harmonic Tuning Network	10.1109/iccsc66714.2025.11134961
+364862	Dual-Band High Q-Factor Complementary Split-Ring Resonators Using Substrate Integrated Waveguide Method and Their Applic	10.1155/2019/6287970
+364892	An ultrafast laser micromachined broadband terahertz frequency selective surface	10.1007/s12034-019-1879-0
+365255	Design of an optically transparent and broadband absorber based on a multi-objective optimization algorithm.	10.1364/ol.524371
+365303	Novel Compact Waveguide Flange Adapter for Passive Intermodulation Measurement Systems	10.23919/eucap48036.2020.9135340
+366761	Novel channelization multiplexer using Metamaterial filters	10.1109/wamicon.2009.5207278
+366773	Design Optimization of Electromagnetic Absorbing Screens Including Metamaterials for Electromagnetic Interference Suppre	10.23919/emceurope.2007.10876683
+366830	Microwave push-pull oower amplifier using metamaterial-based baluns	10.1109/apmc.2008.4958290
+369960	Multimode equivalent circuit modelling of frequency selective surfaces
+370360	Analysis of frequency selective surfaces printed on dielectric sheet	10.1109/aps.1977.1147781
+371447	Frequency selective characteristics of gratings with arbitrary profiles composed of left-handed materials	10.1049/iet-map.2008.0154
+371703	Crlh And Srr Based Microwave Filter Design Useful For Communication Applications	10.5281/zenodo.1112127
+372762	LIGA-MICROMACHINED TIGHT MICROWAVE COUPLERS
+373740	Active Metamaterial Frequency Selective Surface (FSS) Based Tunable Radar Absorbing Structure (RAS)	10.1007/978-981-15-8597-5_5-1
+374218	A 3D Printed Filtering Waveguide with Simple Metamaterial Construction
+374563	Design and Analysis of Frequency Selective Surface for Gain Enhancement in Terahertz Applications	10.1007/978-3-031-56144-3_20
+375935	Magnetically Tuned 3D-Printed Antenna Arrays	10.17918/00000155
+376086	Hairpin-shaped stripline split-ring resonators and their applications	10.1002/ecjb.4420760506
+376665	Theory and design of phase-inverted balanced coupled-line DC-blocker	10.1049/iet-map.2018.5580
+377055	Absorption-transmission-integrated radome composites: design, modeling, and fabrication	10.1016/j.compscitech.2025.111332
+377213	Broadband choke structure using composite right/left-handed coaxial line	10.1587/comex.2019xbl0033
+377223	Realization of Arbitrary Dual-Band Components Using an Improved CRLH Transmission-Line Model	10.1109/apmc.2005.1606276
+377266	Optimal design of wideband radar absorbing structure consisting of resistive meta-surface layers	10.1109/icmmt.2012.6230475
+377290	One dimensional multiple periodic composite right/left handed (CRLH) structures	10.1109/aps.2013.6710978
+377308	SYMMETRIC COUPLED COMPOSITE RIGHT-/LEFT-HANDED TRANSMISSION LINE IN COMMON-/DIFFERENTIAL-MODE OPERATION	10.2528/pierl13040305
+377312	Tunable composite right/left-handed transmission line with positive/negative phase tunability using integrated MEMS swit	10.1109/memsys.2010.5442296
+377400	Size reduced dual-band isolation circuits using hybrid right-handed transmission Lines for triplexers	10.1109/apmc.2012.6421503
+377528	Vialess composite right/left-handed stripline and its applications for broadband 3-dB and tunable couplers	10.1109/eumc.2014.6986433
+377892	On the limitations of equivalent circuits for the modeling of periodic structures	10.1109/imws-amp.2017.8247339
+377907	Novel 5-bit Phase Shifter using CRLH Transmission Line with Interdigital Capacitor and Shorted Stubs	10.1109/imarc49196.2021.9714560
+378232	Measurements in an Anechoic Chamber for DRA Antennas, EMI and EMC	10.1109/iccs45141.2019.9065371
+380024	Theory and design of a phase-inverted balanced coupled-line DC-blocker	10.1049/iet-map.2018.5580
+381748	Broadband Antenna Simulation and Practical Challenges - Factors Influencing Poor Mismatch between Simulated and Measured	10.1109/iwat.2019.8730618
+384052	Fractal Minkowski Antenna Loaded with Hilbert Curve as Complementary Split Ring Resonator	10.18052/www.scipress.com/ilcpa.51.78
+386010	Wide Band Folded Coupled Line Power Divider Using Metamaterial for Mobile Application	10.1007/s11277-022-09572-7
+386052	Dual-stopband filter using metamaterial hexagonal mushroom resonator	10.1002/mop.28063
+386182	CRLH-Transmission Line for Design and Analysis of Compact Microstrip Patch Antenna	10.14419/ijet.v7i4.39.27730
+386214	Adaptive multi-modes absorption with enhanced electromagnetic environment compatibility	10.1063/5.0169336
+386247	Evaluation of the Efficiency of the Metamaterial in the Development of Microstrip patch Antennas using LTCC Technology	10.1109/mwent47943.2020.9067349
+386297	A wide differential passband filter with common-mode suppression property based on left handed metamaterial transmission	10.1109/emceurope.2016.7739274
+386615	Laser ablated millimeter wave metamaterial antenna	10.1109/smicnd.2011.6095753
+386626	Radar Absorbing Materials Based on Metamaterials	10.4028/www.scientific.net/ast.75.215
+386664	Performance improvement of metamaterial coplanar waveguide filter using horizontal rectangular SRRs	10.1109/comnetsat.2015.7434302
+386681	A Novel Compact Dual Notch Band Filter Based on Metamaterial Concept	10.22068/ijeee.13.3.8
+386764	A new compact narrow bandwidth slow-wave band-pass filter with high-Q resonators using μ-near zero metamaterial	10.1002/mop.28492
+386800	Broadband RCS Reduction Metamaterial Absorber Based on Hybrid Mechanism	10.1109/icmmt65948.2025.11188560
+386840	Using Genetic Programming to Achieve High Broadband Absorptivity Metamaterial in Compact Radar Band (1-11 GHz) without L	10.1109/ap-s/usnc-ursi47032.2022.9886220
+387029	Development and Characterisation of Compact Wide-band Rejection Metamaterial Filters Using Triangular and Elliptic Split	10.1109/picict53635.2021.00034
+387338	Micromachined Metamaterial Inspired Switches	10.1007/978-981-16-9443-1_10
+387440	Millimeter-Wave Metamaterial-Based Sensor for Inhomogeneity Detection and Parameter Control of Technological Substances	10.1109/synchroinfo.2019.8813936
+387493	Wide-Band Metamaterial Absorber Surface for RCS Reduction	10.1109/incap52216.2021.9726297
+387508	Metamaterial microwave transmission-line on Si-wafer utilizing a semiconductor integration technology for WPT modules	10.1109/imws.2011.5877125
+387531	Compact Band-Selective Power Divider Using One-Dimensional Metamaterial Structure	10.1155/2019/3869812
+387598	Elliptic function compact-size of the band-pass filter using complimentary MNZ metamaterial resonator	10.1002/mop.31406
+387776	Composite Right-/Left-Handed Bandpass Filters With Enhanced Out-of-Band Rejection Using Slow Wave Metamaterial Structure	10.1109/tcpmt.2025.3552681
+387783	Design, fabrication and testing of microwave bandpass filter using metamaterial integrated rectangular waveguide	10.1515/freq-2024-0206
+387909	Zero-Biasing Split Ring Resonator using Metamaterial Element for High Gain Superstrates Ultra-Wideband Antenna	10.37934/araset.30.1.321330
+388165	Design of Bandpass Filters Based on Metamaterials	10.1109/icaee47123.2019.9014678
+388387	Novel and compact open-ended CRLH-TL notch filter	10.1002/mmce.20960
+388401	A multilayer low parasitic parameter extraction method for synthesis of composite right-left handed TL	10.1002/mop.32276
+388411	Populated power plane for wideband switching noise mitigation using CSRRs	10.1080/21681724.2020.1789758
+388455	Design and Simulation of Metamaterial Microwave devices for High efficiency Wireless Applications	10.1109/csnt64827.2025.10968942
+388474	A compact metamaterial SIW diplexer with transmission zeros	10.1080/09205071.2022.2098063
+388530	Characterization of a Metamaterial-Enabled Waveguide Diplexer for Ka-Band Satellite Communication Systems	10.23919/eucap60739.2024.10501571
+388562	Dual-Band Unequal Power-Divider Miniaturized by Metamaterial CRLH Phase-Shift Lines	10.5515/kjkiees.2012.23.9.1048
+388638	Design of diplexer for LTE-28/26 band using D-CRLH transmission line metamaterials	10.1109/rteict.2017.8256728
+388642	A Compact Square Split-Ring Resonators Band-pass Filter for X Band Applications	10.21272/jnep.15(3).03017
+388708	A compact UWB bandpass filter based on metamaterials for Sub-6 GHz 5G and cmWave band 6G wireless communications	10.1016/j.fraope.2025.100452
+388821	Ultrawideband Bandpass Filter Using Composite Right- and Left-Handedness Line Metamaterial Unit-Cell	10.5772/8765
+388966	Design and experimental verification of band-pass frequency selective surface based on metamaterial effective medium the	10.3724/sp.j.1010.2011.00469
+389011	Analysis and design of direct coupled metamaterial filters for wireless communication	10.1109/iccicct.2016.7988034
+389126	Bagley Polygon Power Divider using Simplified Composite Right/Left Handed Transmission Line	10.1109/ap-s/usnc-ursi47032.2022.9886595
+389202	A novel tunable high impedance surface electromagnetic band gap metamaterials for RF and microwave applications	10.1109/imws-amp.2015.7324931
+389230	A new elliptic function band-pass filter with adjustable size using μ-near zero metamaterial resonators	10.1002/mop.28563
+389283	A Metamaterial Bandpass Filter with End-Fire Coaxial Coupling	10.3390/electronics13163158
+389881	Design of Small-Size Bandstop Filters with Lumped-Element Immittance Inverters on Artificial Transmission Lines	10.23919/apmc.2018.8617457
+389982	Application of Metamaterial Absorber in Antenna Stealth	10.4028/www.scientific.net/kem.707.125
+390035	Low-power, small-size transmitter module with metamaterial antenna	10.1007/s10470-015-0499-x
+390044	A study of the ground plane effect in passband filters using OSRR cells	10.15446/dyna.v82n193.42550
+390131	A Compact SRR Metamaterial-Inspired Bandpass Filter for RF/Microwave Applications	10.1109/iccsc66714.2025.11135064
+390810	Active Dual-polarized Leaky-wave Antenna Based on Plasmonic metamaterial	10.1109/icmmt52847.2021.9617866
+390982	Zero delay clocking system in GHz frequency regime using CRLH metamaterial structure	10.1109/icdcsyst.2012.6188706
+391237	Broadband Complex Permittivity Determination of Thin Material Using Open-Ended Coaxial Probe and an Integrated GA-HFSS C	10.1109/tim.2025.3575972
+391301	Design and optimization of square SRR metamaterial-based microstrip antenna for wideband biomedical sensing	10.59190/stc.v6i1.331
+391333	Channel Selectivity of Satellite Transponders with the Antenna Combined with a Size-Reduced Metallic Waveguide Bandpass 	10.3390/s23041948
+395503	Impedance bandwidth enhancement of low noise amplifier using photonic bandgap structures	10.1109/ibcast.2013.6512188
+404785	A Novel Leaky-wave Antenna Based on Spin Photonic Topological Metasurface	10.1109/jmmct.2026.3659773
+409430	Flexible Liquid-Metal-Tuned Absorber	10.1109/ap-s/usnc-ursi47032.2022.9887150
+409663	Design of Absorptive/Transmissive Integrated Metasurface with Lumped Resistors	10.1109/apmc47863.2020.9331516
+410407	Axisymmetric Metasurface Absorber to Reduce Specific Absorption Rate (SAR) of a Mobile Antenna used for 5G Communication	10.1109/icccnt56998.2023.10306621
+410888	Spider web-inspired continuous fibre floating 3D printing for large lightweight mesh structures	10.1080/17452759.2025.2546676
+411255	Design and Analysis of a Novel Millimeter Wave Tunable Frequency Selective Metasurface with Integrated MEMS Switch	10.1109/apcap59480.2023.10469700
+411380	Miniaturized Metasurface-Inspired Tunable Power Divider and Phase Shifter	10.1109/tcpmt.2025.3588044
+413759	Skewed Frequency Selective Surface Absorber
+413795	Compact Varactor-Tuned Bandpass Filter Using Open Split-Ring Resonators	10.2528/pierl14062707
+413828	Dual-band composite broadband absorbing material based on frequency selective surface
+413899	Bandpass THz Frequency Selective Surface with Flat Passband	10.15199/48.2022.08.14
+413950	A Low-Pass Filter Design Based on Split-Ring Resonator with Defected Ground Structure	10.1109/icccas.2018.8768937
+413955	High-Performance Frequency Selective Surface Filters for Terahertz Applications	10.1109/irmmw-thz.2019.8874586
+414049	Compact bandpass wageguide filters based on modified split-ring resonators	10.1109/icatt.2013.6650818
+414105	Dual-band split-ring resonator using composite right-/left-handed coplanar waveguide transmission line-based elements	10.1109/ccece.2014.6901113
+414258	On the Effect of Varying the Number of Complementary Split-Ring Resonators (CSRRs) in the Ground Plane of a Microstrip T	10.1109/aces53325.2021.00191
+414289	A frequency selective surface with nano square ring resonators for enhancing banknote security	10.1109/apusncursinrsm.2017.8072381
+414408	Triband phase shifter design using split-ring resonator and complementary split-ring resonator-loaded ground plane for w	10.1080/17455030.2015.1076584
+414608	E-PLANE WAVEGUIDE BANDSTOP FILTER WITH DOUBLE SIDED PRINTED-CIRCUIT INSERT	10.2298/fuee1702223s
+414647	A Very Compact Eleven-State Bandpass Filter with Split-Ring Resonators	10.3390/electronics14173348
+414691	DESIGN OF MICROWAVE WAVEGUIDE FILTERS WITH EFFECTS OF FABRICATION IMPERFECTIONS	10.2298/fuee1704431m
+414725	Symmetric CRLH-TL filter based dual band microstrip antenna design approach	10.1038/s41598-024-77006-4
+414789	Design of ultra-broadband circuit analog absorbers based on resistor-loaded frequency selective surfaces	10.1080/09205071.2026.2628061
+414798	A NOVEL ULTRA-MINIATURIZED 2.5-D FREQUENCY SELECTIVE SURFACE TEMPERATURE SENSOR WITH LINEAR FREQUENCY-TEMPERATURE BEHAVI	10.1016/j.sna.2024.115763
+414808	Electromagnetic Absorption Properties of Flexible Silicone Rubber Containing CuS Decorated SG Composite Powders with Fre	10.1016/j.jallcom.2025.183564
+417289	Very compact bandpass filter based on spiral metamaterial resonators	10.1109/icimw.2009.5325781
+417419	CPW Antenna Fabricated on Silicon Substrate, Based on Transmission Line Metamaterial Approach	10.1109/iceaa.2007.4387343
+417436	Wideband thin resistive metamaterial radar absorbing screen	10.1109/aps.2009.5172196
+417527	Design of compact and broadband Wilkinson baluns using metamaterial phase shifting transmission lines	10.1587/elex.6.1332
+417557	Metamaterial artificial transmission line structures in CMOS for tunable insertion phase at 30 GHz	10.1109/mnrc.2008.4683363
+426184	on a silver platter	10.1049/el.2018.8099
+426655	Magnificent Seven: Review of Seven Advanced Methods to Reduce Impacts of 5G Harmful Radiations to Human Health and Envir	10.5958/2320-3161.2021.00011.0
+426828	Microstrip antennas in subsurface sensing	10.1117/12.390644
+426875	Theoretical Study on Creation Mechanism of Self-resonance Occurred in Unit Cells of Multilayer CRLH Transmission Lines	10.1541/ieejeiss.132.1310
+428448	A stable low noise and high gain dual-band active band-pass filter withGaAs-MESFETusingCRLHmetamaterial	10.1002/mop.28509
+429849	A Low-pass Filter with Sharp Transition and Wide Stop-band Designed based on New Metamaterial Transmission Line
+429867	A new compact narrow bandwidth slow-wave band-pass filter with high-Qresonators using μ-near zero metamaterial	10.1002/mop.28492
+429947	Scattering From a Frequency Selective Surface Supported By a Bianisotropic Substrate - Abstract	10.1163/156939301x00175
+430694	Additive manufacturing of electromagnetic multifunctional composites	10.58088/3sfh-r850
+430793	Metamaterial for RFID and Sensor Applications	10.1007/978-981-16-6441-0_26
+433304	Transparent and printed RF electronics: a comprehensive review of materials, and applications	10.1016/j.matdes.2025.114583
+433762	Reconfigurable antennas for electromagnetic torso imaging	10.14264/e9c2566
+433804	FREQUENCY SELECTIVE SURFACES ON ISOTROPIC CHIRAL SLABS
+435769	A novel branch-line coupler based on the composite right/left handed TL structure	10.1109/meta.2008.4723624
+435800	A right/left-handed transmission line with variable phase constant composed of cutoff waveguide with dielectric stubs	10.1109/apmc.2008.4958672
+435884	Electromagnetic Radiation Suppression of Package Lid based on CSRR and Interdigital Structure	10.1109/emccompo.2019.8919858
+435916	Effects of spacer parameters on resistive Hilbert curve array absorbers	10.1109/apmc.2009.5384151
+435951	Common-Mode Suppression Balanced Filter based on Composite Right/Left-Handed Transmission Line	10.12673/jant.2011.15.4.571
+435968	Radiation characteristics of waveguide-type zeroth-order resonator
+435972	Lumped-element absorptive bandstop filter based on dual composite right/left handed transmission line	10.1109/apcap.2017.8420832
+435994	High-efficiency rectifier using composite right-/left-handed transmission line	10.1049/el.2013.2973
+436232	Composite right/left-handed leaky-wave transmission-line with switchable polarization capability	10.23919/eumc.2011.6101710
+436708	A physical bound on high impedance surfaces	10.1109/lapc.2010.5666293
+436953	Experimental 2D characterization of the electromagnetic field distribution scattered by an EBG cylinder	10.1109/aps.2012.6348944
+436974	Wideband loop antenna based on composite right/left-handed transmission line	10.1109/isape.2016.7833904
+436989	Equivalent circuit model analysis of reconfigurable self-resonant structures	10.1109/iwem.2017.7968804
+437026	Application of the general matching law on the study of multi-coated radar absorbing materials	10.1051/e3sconf/202016505027
+437100	Differential- and common-mode radiofrequency interference filters based on complementary split ring resonators: a conduc	10.1080/09205071.2014.997372
+437128	Scattering for doubly curved functional surfaces and corresponding planar designs	10.1109/eucap.2016.7481648
+437430	Design of wideband high and low impedance metatransmission lines	10.1002/mop.22628
+440148	Design method of CRLH TL inspired phase shifters	10.1109/eucap.2016.7481111
+447905	A Unit Cell Construction Based on Equivalent-Circuit Elements for Microstrip Leaky-Wave Antennas	10.1109/iceaa.2019.8878979
+449701	EM absorption reduction in wireless mobile antenna using printed paper-based metamaterial	10.1007/s00339-016-0631-5
+449728	MTM-EBG-based Microstrip Bandstop Filter for the 900 MHz ISM Band	10.1109/aps/ursi47566.2021.9704742
+449767	RAM Materials and Structures Manufactured Using Additive Techniques for Military Applications	10.21741/9781644904015-18
+449882	A compact triple-band bandpass filter based on metamaterials	10.1007/s11801-016-6069-3
+450155	Enhanced Dual-Band Split-Ring Resonator (SRR) with DNG Characteristics for Advanced 5G Communication	10.1109/icetems66917.2026.11469193
+450181	Broadband coplane metamaterial filter based on two nested split-ring-resonators	10.1007/s12200-016-0501-y
+450288	High gain dual-band distributed amplifier using new composite right/left-handed transmission line	10.1017/s1759078718001265
+450309	Design of a Metamaterial-Based Compact Dual-Band 3-way Power Divider for Lighter L-band Military Satellite Transceivers	10.5370/kiee.2013.62.12.1712
+450798	FEXT Analysis and its Mitigation Using Double-slit Complementary Split-Ring Resonators	10.1109/icon-eei.2018.8784137
+450918	A compact ultra-wideband bandstop filter using mu-negative and ENZ metamaterial resonators for multiple advanced wireles	10.1371/journal.pone.0335521
+451045	Hybrid Metamaterial RF MEMS Shunt Switches with Origami and Spiral Beams for K-Band	10.1109/cmss66566.2025.11182510
+451127	Shielding effectiveness of high-polymer short-staple-based fabric implanted with the metamaterial structure of “split ri	10.1108/ijcst-06-2024-0133
+451150	Rangkaian Penyesuai Impedansi Struktur Interdigital Capacitor (IDC) dan Meandered Inductor (MI) untuk Spiral Resonator (	10.33558/jrec.v11i1.7395
+452165	Research of Metamaterial Based on T-square Fractal for RFID Applications	10.1109/synchroinfo61835.2024.10617464
+452218	Low-cost and compact metamaterial filter with split-ring-resonator elements for phased arrays	10.1109/aps.2016.7696067
+452228	Design of a Broadband Embedded CPW-Mode Diplexer Using Multiconductor Transmission-Line Metamaterial Techniques	10.1109/ieeeconf35879.2020.9329366
+452243	Analysis of the Hexagonal Split Ring Resonator using Machine Learning by Considering Split Gap as a Prime Factor	10.31219/osf.io/as6rk
+452347	Miniaturized Metamaterial Narrow Bandpass Filters Using CRLH Transmission Line CL-Loaded Approach	10.21608/mjeer.2011.66884
+452384	A Compact Microstrip Tunable Filter Based on Metamaterial *	10.1109/gemccon50979.2020.9456709
+452441	A Crosstalk Study on Metamaterial-Inspired Substrate Integrated Waveguides	10.1109/mocast54814.2022.9837614
+452455	Miniaturized reconfigurable metamaterial based bandstop filter for wireless applications	10.11591/ijeecs.v40.i3.pp1337-1344
+452470	Tunable Multiband Devices Based on ON/OFF Switches in Metamaterials SOR for WIFI Application	10.1109/apusncursinrsm.2019.8888359
+452519	Design and Development of PIN Diode-Based Switchable Metamaterial Absorber in S Band	10.1109/lemcpa.2026.3684917
+452549	Double-negative metamaterial for mobile phone application	10.1007/s00339-016-0621-7
+452605	Novel Offset Complementary Split Ring Resonators on Narrow-wall of Waveguides for HPM Applications	10.1109/aps/ursi47566.2021.9703959
+452887	Novel common-mode current detector using metamaterial CRLH transmission-line structure	10.1109/isemc.2012.6351688
+452924	ABSORCION DE MICROONDAS EN UN TELEFONO MOVIL BLINDADO POR METAMATERIALES PARA LA PROTECCION PERSONAL	10.6036/nt8407
+453061	An Adaptive Five-Element Array Antenna Based on Miniaturised Polarisation-Insensitive Absorptive Metamaterial for Anti-J	10.1049/mia2.70056
+453163	Rekonfigurasi Antena Folded Dipole Mikrostrip Berbasis Laser Merah dan Microwave Multifunctional Analyzer (MMA)	10.30599/jipfri.v9i2.4745
+453273	A Novel Triple-Band Band-Pass Metamaterial Filter based on Modified Square Split Ring Resonators for Microwave Applicati	10.55549/epstem.1289
+453569	MICROWAVE DIELECTRICS FOR APPLICATIONS IN THE 5G FR3 RANGE	10.33609/2708-129x.90.4.2024.60-72
+453577	Analysis and Design of a New Capacitive-Loaded LCRLH Transmission Line for Stop-Band Control	10.1109/nrsc65659.2025.11018554
+454548	New Design Approach for the Dual-Band Bandpass Microwave Filter (DBBPF) Inspired by Square Symmetrical Metamaterial Reso	10.21272/jnep.14(6).06018
+454660	New Iterative Method for Analyzing Metamaterial CRLH TL Antennas Parameters	10.1109/icaee47123.2019.9014770
+454712	Reconfigurable composite right/left-handed metamaterial	10.1109/rws.2018.8304984
+454717	A New Design of Attached Triangular Metamaterial for Wireless Applications: Comparative Study	10.1109/iintec48298.2019.9112093
+454727	Asymmetric Single Split Resonator for RFID Applications	10.23919/ursigass49373.2020.9232258
+454760	Microstrip Stop-Band Filter using Split-Ring Resonator	10.1145/3167486.3167562
+454786	A Proposed Model for Designing a Metamaterial Unit Cell 9 - 14GHz Frequency Band Communications	10.5935/jetia.v12i58.2683
+454935	A novel CRLH transmission Line using Spiral Resonator	10.1109/iciot48696.2020.9089436
+454995	A Dual/Single Wideband Switchable Metamaterial Absorber at Low Frequency	10.21203/rs.3.rs-1212897/v1
+455241	Enhancing Signal Integrity at Bend Discontinuities in High-speed Differential Lines Based on Dispersion Characteristics 	10.1109/apmc57107.2023.10439940
+455270	A thin tunable absorbing metamaterial for intelligent stealth in L band	10.1049/icp.2024.1134
+455364	Metamaterial-Based Wideband Dual Stop-Band Filters for V-Band Radars	10.1109/cas66707.2025.11222220
+455458	Broadband Millimeter Wave Notch Filter Based on Metamaterial Structure	10.1109/edm55285.2022.9855113
+455508	Mathematical analysis of a metamaterial structure for Electromagnetic (EM) absorption reduction	10.3329/iiucs.v19i1.68997
+455586	NESTED CIRCULAR ELLIPTICAL SHAPED MIXED LOOP RESONATOR BASED BANDPASS FILTER FOR MICROWAVE APPLICATIONS / PENAPIS JALUR 	10.11113/jt.v82.13540
+455945	39 GHz Double Negative DR-SRR 5G mm-Wave Applications Enhancement	10.1109/icaee61760.2024.10783274
+457166	F-class amplifier on basis of metamaterials in 16QAM system	10.1109/crmico.2010.5632547
+457259	Microstrip Balun Design Based on Metamaterial	10.4028/www.scientific.net/amr.1049-1050.2153
+457405	Metamaterial Absorber for Multipath Reduction in Navigation Applications	10.23919/eucap57121.2023.10132937
+457427	Design of Compact Wilkinson Power Divider Based on Suspended Mushroom Metamaterial	10.1109/lmwt.2026.3685649
+457476	A Preliminary Study of Dual-Band Metamaterial Applied to Magnetic Resonance Human Body Communication	10.1109/csrswtc67757.2025.11383996
+457506	Enhancement of Stopband Attenuation Bandpass Filter Using Complementary Split Ring Metamaterial Resonators	10.21608/asat.2013.22126
+457589	Design strategies for metamaterial quadrature power dividers in CP antennas: Are two CRLH-loaded lines necessary?	10.23919/ursigass.2017.8105300
+457611	Compact and wideband correlator with metamaterial hybrid rat-race coupler	10.1002/mop.25305
+457672	X-Band Metamaterial Bandpass Filter Design	10.17577/ijertv10is050460
+457719	Contribution to the study and analysis of microwave bandpass filter based on circular Split Rings Resonators	10.9790/2834-0864549
+457773	Design and development of metamaterial bandpass filter for WLAN applications using circular split ring resonator	10.1515/freq-2021-0014
+457792	Progress Review of Wide-Band Common-Mode Filter in High Speed Interconnect System	10.1109/icccs57501.2023.10151373
+457892	Design and Optimization of Band-Stop Filter Using Metamaterial Structures for K-Band Applications	10.1007/978-81-322-2638-3_39
+458053	Study and Design of Bandstop Filtres Based on a Multiple Co-Directional Complementary Split Ring Resonator (CSRR)	10.1051/e3sconf/202346900014
+458132	3D-Printed Waveguide Bandpass Filter with Locally Resonant Cross-Shaped Metamaterial for Improved Out-of-Band Rejection	10.26866/jees.2026.1.r.343
+458282	A novel modular CSRR-based SLA 3D printed waveguide filter for c-band radar applications: suitable for various substrate	10.1017/s1759078726102839
+458308	Research progress on surface wave attenuation of radar absorbing materials	10.54254/2977-3903/2025.25260
+458444	Design of SIW Filtering Power Dividers Based on Fractal Metamaterial Slotted Resonators	10.1109/piers62282.2024.10618864
+458596	Improved RF Metamaterial Band-Pass Filter Design Using CSRR Structures on LCP Substrate	10.4071/2015dpc-tp61
+458910	Microstrip Low Pass Filter Based on Complementary Split-Ring Resonators
+459647	Extraction of Equivalent Circuit Parameters of Metamaterial-Based Bandstop Filter	10.1007/978-981-13-1822-1_16
+459688	Ultra-wideband CRLH magneto-electric phased array	10.1109/aps/ursi47566.2021.9703921
+459837	A Method to Suppress the Spurious Radiation due to the Current Pulse on the Cable using the Frequency Selective Metamate	10.5370/kiee.2013.62.4.517
+459865	A compact transmission-line metamaterial bandpass filter with ultra-wide-bandwidth for 60 GHz application	10.1117/12.863882
+459922	Assessment of EM absorption in muscle cube with metamaterial attachment	10.1109/icelce.2010.5700799
+460005	Metamaterial Design and Performance of Microwave Filters	10.1109/aespc44649.2018.9033169
+460304	DESIGN AND ANALYSIS OF A COMPACT AND EXCELLENT OUT OF BAND REJECTION E-CRLH INSPIRED BANDPASS FILTER	10.2528/pierm19122501
+460369	A compact dual-band bandpass SIW filter using uniplanar combination of the CRLH and resonant type metamaterials	10.1080/1448837x.2018.1528731
+460534	Dual-Layer Bandstop Metamaterial For Frequency Filtering Applications in X, K and Ka-Band	10.1109/spicscon69221.2025.11503980
+460538	Band Pass Filter Based on Double Split Ring Resonator for 5G Applications	10.14445/23488549/ijece-v11i7p113
+460846	Analysis and Experimental Characterization of a Uniplanar Metamaterial-Inspired Substrate Integrated Waveguide for Easy-	10.1109/ojap.2025.3556282
+460889	DESAIN DAN SIMULASI METAMATERIAL ABSORBER UNTUK APLIKASI RADAR CROSS SECTION REDUCTION	10.30587/e-link.v6i1.658
+461495	Tunable Frequency-Selective Surface Based on Superconducting Split-Ring Resonators
+462129	Design of a Dual-Band SRR for Effective Use in Wireless Energy Harvesting Systems	10.1109/ap-s/inc-usnc-ursi52054.2024.10686673
+462203	Broadband Phase-Controlled Power Splitter Using Metamaterial Transmission Line	10.1109/apmc60911.2024.10867422
+462209	Characterization of a Novel All Dielectric Metasurface	10.1109/incap52216.2021.9726334
+462317	Bandstop Filter Using Rising Sun Structure Embedded in a Substrate	10.2174/2210327909666190405162421
+462322	Design of Metamaterial Quad-band Bandpass Filter	10.1109/wispnet45539.2019.9032851
+462344	Improved Design of Metamaterial Resonating Filters Driven by RF MEMS Switches	10.1109/dtip62575.2024.10613294
+462375	Checkerboard-Shaped Electromagnetic Bandgap Structure Combining Metamaterial-Based Absorber for Simultaneous Switching N	10.1109/apemc53576.2022.9888408
+462738	Desain Antena Zeroth Order Resonator dengan frekuensi kerja 2.4 GHz untuk RF Harvesting Menggunakan Composite Right Left	10.15575/telka.v3n2.144-151
+463237	Precision Sensing at Selected Spectrum: A Double-Negative Low-Cost Metamaterial Sensor With Enhanced Directionality for 	10.1109/jsen.2026.3668988
+463464	Ultra Wide Band (UWB) 3.4 - 4.8 Ghz Bandpass Filter Menggunakan Saluran Transmisi CRLH Satu Sel	10.15575/telka.v2n1.18-26
+463624	Special issue on modelling of wearable and implantable communication and sensing components/systems	10.1002/jnm.2701
+464925	Design of Microstrip Band Pass Filter on Right Hand/ Left Hand Substrate	10.1109/icee49691.2020.9249788
+464988	Naval Radar Co-Site EMI Mitigation with a Novel Absorber Metamaterial	10.1109/imoc65414.2025.11365696
+464993	Stamp Modeling, Analysis and Design of Defected Microstrip Structure for Lowpass Filters Based on Properties of Metamate	10.4028/www.scientific.net/amr.763.223
+465009	Dual-band suspended stripline filter based on electric metamaterials	10.1002/mop.30727
+465099	Design of Compact CRLH Unit-Cell with Extended LH Region	10.1109/icee50131.2020.9260819
+465238	Dual-band distributed amplifier with new D-CRLH transmission line	10.1002/mmce.21418
+465240	Analysis on Novel Metamaterial Resonator: A Critical Study to Enhance the Performance by Tuning Parameters	10.1109/ecace.2019.8679475
+465663	Metamaterials-inspired technologies applied to ultra high-frequency filtering structures	10.1002/mop.25300
+495658	Capactive EMG Measurement with Passive Capacitive Electrode	10.1109/bibe55377.2022.00082
+507076	Improved Shielding Effectiveness Model for Honeycomb Waveguide in Laser Controller Enclosures	10.3390/photonics13040375
+510652	Miniature Scanning Chern Topological Antenna with Eliminated Trivial Photonic-Crystal-Insulator	10.1109/ojap.2026.3684558
+519063	Low Profile Metamaterial Band-Pass Filter Loaded with 4-Turn Complementary Spiral Resonator for WPT Applications
+519595	Metamaterial-Inspired Quad-Band Notch Filter for LTE Band Receivers and WPT Applications
+521589	Hybrid Genetic Programming Designed Laser-Induced Graphene Based Absorber	10.1109/ap-s/usnc-ursi47032.2022.9887152
+522037	A Metasurface Design for Enhancing In-Body Signal Transmission in Biomedical Microwave Imaging	10.1109/aps/ursi47566.2021.9704687
+523693	Angularly Stable, Single-Layer Absorptive Metasurface for X-Band Applications	10.1109/icmac64768.2025.11003233
+524740	An Electromagnetic Metasurface for Impedance Matching in Microwave Biomedical Applications	10.23919/eucap60739.2024.10501601
+526870	Microwave Localization of Cardiogenic Pulmonary Edema with a Programmable Metasurface	10.1109/csnt69054.2026.11502109
+526912	Screen-printed Via Integrated with 4D-printed Multimaterial for Microwave Circuit Applications	10.1109/apmc65046.2025.11378640
+526920	Comparative Analysis of Terahertz Microstrip Patch Antenna with Single SRR and a Metasurface at the Ground Plane for the	10.1109/iconat57137.2023.10080151
+527495	Characterization of Materials to Realize Metasurface Design Through 3D Printing	10.1109/mapcon61407.2024.10923339
+527542	Design of a Switchable Metasurface Absorber/Reflector with Polarization Independent Control Characteristic	10.1109/icct67417.2025.11374027
+527573	Joint Radio-Frequency Transmission and DC Resistance Measurements of a T-slot Interlocking Metasurface	10.1109/emcsipi50001.2023.10241693
+527956	Broadband amplitude-tunable absorber based on plug-in structure	10.1117/12.3037646
+529371	Metasurface-Inspired Evanescent-Wave Enhanced Microwave Imaging for Breast Tumor Detection	10.1109/jerm.2026.3656342
+530522	Multiband Reflective Metasurface at X-Band Frequency Using Multi-Square Ring Resonators (SRRs)	10.46620/ursiaprasc25/zdpk3712
+530619	Millimeter-Wave Permittivity Characterization of 3D Printing Materials	10.1109/irmmw-thz61557.2025.11319583
+530679	A Metasurface-Based Quad BandStop Filter in L, S and C Bands using Modified Split Ring Resonators	10.1109/wams64402.2025.11158084
+532858	A Mixed Resonating Modes Filter with Enhanced Stopband Performance	10.2991/ncce-18.2018.61
+534439	A Novel Broadband Microstrip Power Divider Using Split-Ring Resonator
+534491	bandpass filter using two-stage twist-modified asymmetric split-ring resonators
+534493	Study on the electromagnetic properties of frequency selective surface absorber
+534528	Design of X-band Microwave Absorber Using Square Shaped Frequency Selective Surface
+534538	A compact dual-band bandpass filter based on double square split-ring resonator pairs
+534557	Absorption Mechanism of Electromagnetic Wave Absorbers using Frequency Selective Surface
+534567	Narrow band polarization insensitive frequency selective surface based microwave absorber
+534574	THz time-domain quasi-optical systems for characterization of frequency selective surfaces
+534580	Suppress Spurious Emissions from Spiral Inductors by Inserting Frequency Selective Surfaces
+534590	Transmission properties of thick-screen frequency selective surface with filling dielectrics
+534603	Fabrication and Evaluation of Electromagnetic Wave Absorber using Frequency Selective Surface	10.1109/piers.2016.7734603
+534618	Electromagnetic characterisation of materials using complementary frequency selective surfaces
+534639	Application of resonant properties of frequency selective surface in microwave absorbing material
+534640	Coupled Electromagnetic and Thermal Characterization of Bio-Inspired Frequency Selective Surfaces
+534642	Loughborough University Institutional Repository Printed frequency selective surfaces on textiles
+534658	Study on Design Method of Two-layer Electromagnetic Wave Absorber Using Frequency Selective Surface
+534666	Simulation and Design of Bandpass Filter Based on Frequency Selective Surface in Terahertz Wave Band
+534679	Performance Enhancement of Salisbury Screen Microwave Radar Absorber with Frequency Selective Surfaces
+534686	Design of Bandpass Filter with High Selectivity Based on Split-Ring Resonator Defected Ground Structure
+534704	Double-frequency-band submillimeter wave FSS (frequency selective surface) with loading fractal structure
+534744	Multilayer electromagnetic wave absorber using Frequency Selective Surface Research on preparation and evaluation
+534745	Thermal Residual Stresses and Spring back Effects on the Frequency Selective Surface Embedded Composite Laminates	10.7734/coseik.2013.26.6.475
+534749	Performance enhancement of salisbury screen microwave absorber using dual-layer frequency selective surfaces (FSS)
+534773	Application of the resonance characteristics of frequency selective surface in fiber reinforced plastic absorbing materi
+534785	Transmission characteristics of multi-layer terahertz frequency selective surfaces composed of a square patch and a cros
+534787	Design and Equivalent Circuit Model Extraction of a Frequency Selective Surface-Based Broadband Filter for Terahertz App
+534801	Study on Fabrication, Evaluation and design method of Multilayered Composite Electromagnetic Wave Absorber Using Frequen
+534805	Loughborough University Institutional Repository Electromagnetic characterisation of materials using complementary frequ
+534808	Response to “Comment on ‘Graphene-based active frequency selective surface in microwave frequency’” [J. Appl. Phys. 127,	10.1063/1.5139455
+534908	Mesh-Type Split-Ring Resonator as Parasitic Radiator for SAR Reduction in Mobile Handset	10.1007/978-81-322-2012-1_54
+534962	Substrate integrated coaxial line loaded with CSRRs for Ultrafast Electronics	10.1109/apcap62011.2024.10881024
+535174	Design of a dual-bandpass filter based on hybrid split-ring resonators for passive circuits	10.1109/apcap59480.2023.10470178
+535276	On the Effect of Scaling an Array of Complementary Split Ring Resonators (CSRRs) in the Ground Plane of a Single Microst	10.1109/ap-s/usnc-ursi47032.2022.9887068
+535576	Explainable ANN for Complementary Split Ring Resonator Design	10.1109/lacap67012.2026.11471224
+535667	High-efficiency broadband power amplifier with split-ring resonator second harmonic output matching network	10.1017/s1759078723000624
+535878	Microstrip Band-Pass Filter using 3 Serial Arranged Elements Artificial Dielectric Materials based on Open Split-Ring Re	10.1109/icramet47453.2019.8980399
+536072	225-255-GHz InP DHBT Frequency Tripler MMIC Using Complementary Split-Ring Resonator	10.1007/s10762-016-0325-2
+536089	FREQUENCY MODULATION APPROACH BASED ON SPLIT-RING RESONATOR LOADED BY VARACTOR DIODE	10.35784/iapgos.2003
+536123	Dielectric Characterization of Ultrathin Softwear Flexible Substrates Intended for Wearable Biomedical Applications	10.1109/emcturkiye59424.2023.10287468
+536155	Periodic Arrays of Magnetoelectrically Excited Double and Single Split-Ring Resonators as Artificial Magnetic Conductors	10.1134/s1064226918080090
+536204	Broadband and compact folded substrate integrated waveguide phase shifter and its application to 180° directional couple	10.1017/s1759078722000915
+536286	A novel miniaturized microstrip filtering power divider with high selectivity based on composite right/left-handed (CRLH	10.1515/freq-2024-0105
+536304	Equivalent Circuit Parameter Extraction of a Modified Jerusalem Cross Element for K-Band Transmitarrays	10.1109/smap67528.2026.11439436
+536932	Efficient heat dissipation of Jerusalem Cross frequency selective surface based on electromagnetic-thermal coupling	10.1016/j.mtcomm.2025.114070
+537014	Investigation of frequency selective surface pattern transfer methods to composite structures: Effects on mechanical and	10.1016/j.compositesa.2026.109815
+537118	Feature-Dependent Accuracy in Classification Models for Ultrafast THz Spectroscopy using Frequency Selective Surfaces	10.1364/networks.2024.now3h.6
+537314	Liquid metal strain sensors based on flexible frequency-selective surfaces.	10.1364/oe.567671
+537547	Comments on “Polarization-Insensitive High-Angular Stable Frequency Selective Surfaces Based on Anisotropic Artificial E	10.1109/tmtt.2026.3657903
+537648	Liquid Metal-Enabled Multilayered Multifunctional Switchable Frequency Selective Surface	10.1109/apcap62011.2024.10881336
+537672	A Miniaturized S-band Low Passive Intermodulation Waveguide Flange	10.1109/iws61525.2024.10713616
+537948	EMBG Magnetostatic Wave Band Stop Resonators	10.1109/dtip.2019.8752897
+538649	Ultra-wideband double-layer THz frequency selective surfaces.	10.1364/ao.542915
+543116	Metamaterials for RFID
+543240	RFID Antenna with Left-handed Metamaterial Cover
+543589	Zero-Order Resonator 결합의 Metamaterial 구조를 응용한 T-DMB 대역 통과 여파기의 소형화와 차단 대역 특성의 개선
+544356	Left-Handed Metamaterials for RF and Microwave Filter Miniaturization	10.1109/imws.2008.4782297
+544693	Miniature filters based on Metamaterials with transmission zeros and wide upper-stopband performance	10.1109/mape.2009.5355752
+544736	Realization of dual bandpass filters with metamaterials in three coupled finlines	10.1109/apmc.2008.4958024
+544759	Dual-Band Stop Filter Using Metamaterial TLs	10.5515/kjkiees.2009.20.2.124
+563007	A novel split-ring resonator defected ground structure lowpass filter
+563117	Frequency selective surfaces in the GHz and THz region : Analysis and experimental results
+563149	Application Progress of Frequency Selective Surfaces in Electromagnetic Wave Absorbing Materials
+563177	Experimental study on ferrite radar Absorbed material containing capacitive frequency selective surface
+563414	Design of CRLH millimeter-wave passive filters in standard CMOS process	10.1109/edssc.2009.5394201
+564978	Coplanar Waveguide 20 GHz Lowpass Filters	10.1109/rpic67987.2025.11260737
+565352	Design of an Integrated K-Band SWL for Enhanced Bandwidth in Microstrip Circuits	10.1109/ap-s/inc-usnc-ursi52054.2024.10686899
+566879	Frequency Selective Surfaces for Submillimetre and THz Applications
+567495	Effect of Frequency Selective Surface on Performance of Microwave Absorbing Nanocomposite
+568797	Metamaterial-Based Bandstop and Bandpass Filters	10.1007/978-981-13-0241-1_30-1
+569670	Thickness Effects in the Resonance of Metasurfaces made of SRRs ans C-SRRs	10.48550/arxiv.1310.2936
+570319	Radar Cross Section measurements on the stealth metamaterial objects
+571147	High-Impedance Surface Absorbers: Theory and Applications
+571391	Design and Evaluation of EM Absorber Panels Using Wire Array Sheet Having Two Resonant Frequencies
+571443	A Practical Evaluation Method for Anisotropic Electromagnetic Wave Absorber Panels at Microwave Frequencies
+571646	Non-uniform Mesh for Embroidered Microstrip Antennas - Simulation files	10.17028/rd.lboro.4665448
+572279	Broadband Monocone Antenna with Choke Structure of Composite Right/Left-Handed Coaxial Line
+572349	Recent progress in applications of CRLH structure for active microwave circuits	10.1109/ursigass.2011.6050642
+572522	Local Vortex Mode in Asymmetric Coupler Composed of Conventional Microstrip and Composite Right/Left-Handed Transmission	10.1109/iwat.2007.370117
+572591	Application of the Polymer Matrix Wave-Transparent Composites	10.1002/9783527839629.ch7
+572764	Frequency Multiplier Using Diplexer based on CRLH Transmission Line
+572765	Science Letters:Dual structure of composite right/left-handed transmission line
+572771	Dual-Band Balanced Mixer using Nonlinear Phase Characteristic of CRLH Transmission Line	10.12673/jant.2011.15.1.097
+573040	Attenuator using lossy left-handed transmission line and its applications	10.1109/apmc.2009.5384226
+573112	Proximity Coupled Interconnect Using Broadside Coupled Composite Right/Left-Handed Transmission Line	10.1587/transele.e92.c.1150
+573166	High Performance 5G Antenna Radome Based on Absorptive Meta-surface	10.1109/ieee-iws.2019.8803930
+573191	Symmetric coupled composite right-/left-handed transmission line with dual-mode balanced filter characteristics	10.1109/rws.2014.6830076
+573306	Cloaked half-wave dipole antennas using the mantle- cloaking approach
+573323	Multi-Functional Modulated Surface Based on M-Type Ferrite for mmWave Application	10.1109/ims40360.2025.11103829
+573400	Development of a Dual Composite Right / Left Handed (D-CRLH) Differential Transmission Line Common Mode Filter	10.1541/ieejfms.131.517
+574198	Microwave Absorption Response of FSS Impinged Bi-layered Composite Absorber for Antiradar Applications
+574319	Design, fabrication and electromagnetic testing of multi-layered multi-permittivity radar absorbing structural composite	10.3850/978-981-09-7519-7nbl16-rps-74
+575153	Balanced Composite Right/Left CPW Transmission Line with Improved Bandwidth
+575386	Copper Mesh Ground Planes for 3D-Printed Substrates	10.1109/ams63679.2025.10937846
+575707	Non-effective medium composite right/left handed transmission lines-design and applications	10.1109/eucap.2006.4584944
+576409	The role of low and high frequency asymptotes when deriving physical bounds for electromagnetically functional surfaces	10.1109/iceaa.2019.8879111
+576535	Radiofrequency interference filters design based on complementary split rings resonators
+583230	DESIGN AND COMPARISION OF SRR BAND PASS MICROSTRIP FILTER
+584657	Study of the electromagnetic interactions between radar equipment under integrated and compact mature : design and valid	10.70675/31b3af34z3f39z4c50z859fz0c48864bf04c
+592506	Conception, Réalisation et Caractérisation de papiers fonctionnels pour des applications de filtrage électromagnétique	10.70675/a8f2b0f8z261bz4149zb43cz7695469f1d57
+609510	Performance improvement of waveguide to coaxial adapter by using split ring resonator and wire medium structure	10.1109/isanp.2017.8228859
+609546	A Design of Ultra-wideband Filter with Band-notched Characteristic Based on Left - Handed Materials	10.1051/matecconf/20165506012
+609656	An left handed material on Si CMOS chip with wafer level package process	10.1109/apmc.2006.4429649
+609690	Effect of complementary rose curve resonator (CRCRs) on the effective negative permeability	10.1109/aps.2012.6349282
+609833	A compact very wideband amplifying filter based on RTD loaded composite right/left-handed transmission lines	10.1186/s40064-015-1529-y

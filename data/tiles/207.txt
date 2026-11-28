@@ -1,0 +1,1558 @@
+703	Thin Film Piezoelectrics for MEMS	10.1023/b:jecr.0000033998.72845.51
+1992	On amplitude and frequency demodulation using energy operators	10.1109/78.212729
+5304	After 60 years: A new formula for computing quality factor is warranted	10.1109/ultsym.2008.0105
+5688	Aluminum scandium nitride thin-film bulk acoustic resonators for wide band applications	10.1016/j.vacuum.2011.03.026
+7610	Power line filter design for switched-mode power supplies
+9264	Spin transfer nano-oscillators	10.1039/c2nr33407k
+13186	Characterization of undoped and Cu-doped ZnO films for surface acoustic wave applications	10.1016/s0040-6090(01)01332-3
+13893	Surface acoustic wave ultraviolet photodetectors using epitaxial ZnO multilayers grown on r-plane sapphire	10.1063/1.1811383
+14919	One and two port piezoelectric higher order contour-mode MEMS resonators for mechanical signal processing	10.1016/j.sse.2007.09.037
+16372	Nanosized AlPO4-5 Molecular Sieves and Ultrathin Films Prepared by Microwave Synthesis	10.1021/cm980459g
+17988	Microwave Acoustic Wave Devices: Recent Advances on Architectures, Modeling, Materials, and Packaging	10.1109/tmtt.2018.2854160
+18509	LOSS DETERMINATION METHODOLOGY FOR A PIEZOELECTRIC CERAMIC: NEW PHENOMENOLOGICAL THEORY AND EXPERIMENTAL PROPOSALS	10.1142/s2010135x11000033
+19359	Surface Acoustic Wave Filters	10.1002/0471654507.eme435
+19865	Detection of RF Electronics by Multitone Harmonic Radar	10.1109/taes.2013.120798
+20593	Uncertainty analysis of the transmission-type measurement of Q-factor	10.1109/22.750244
+20853	Resonant pressure sensor based on piezoelectric properties of ferroelectric thick films	10.1016/0924-4247(92)80096-l
+21073	Materials for bulk acoustic wave (BAW) resonators and filters	10.1016/s0955-2219(01)00329-6
+25882	Advanced channelization for RF, microwave, and millimeterwave applications	10.1109/5.75091
+26276	A Wireless Embedded Resonant Pressure Sensor Fabricated in the Standard LTCC Technology	10.1109/jsen.2009.2030974
+27038	The characteristic behavior of TMAH water solution for anisotropic etching on both Silicon substrate and SiO2 layer	10.1016/s0924-4247(01)00639-2
+27055	Analysis of anchor and interface losses in piezoelectric MEMS resonators	10.1016/j.sna.2012.10.022
+27446	Very high frequency channel-select MEMS filters based on self-coupled piezoelectric AlN contour-mode resonators	10.1016/j.sna.2010.04.011
+28788	SAW devices and their wireless communications applications	10.1109/mmw.2002.1004053
+28790	ZnO-based film bulk acoustic resonator for high sensitivity biosensor applications	10.1063/1.2719149
+29042	Extremely low-loss acoustic phonons in a quartz bulk acoustic wave resonator at millikelvin temperature	10.1063/1.4729292
+30573	Bulk acoustic wave resonator operating at 8 GHz for gravimetric sensing of organic films	10.1016/j.snb.2005.04.047
+30643	Advances in high-Q piezoelectric resonator materials and devices	10.1109/58.330264
+31429	ZnO nanoparticle surface acoustic wave UV sensor	10.1063/1.3447932
+31614	Current mode class AB second order filter	10.1049/el:19940184
+31675	Development of a High Power Piezoelectric Characterization System and Its Application for Resonance/Antiresonance Mode C	10.1143/jjap.48.056509
+32157	Electrodiffusion (sweeping) of ions in quartz-a review	10.1109/58.20449
+33233	Piezoelectric Ceramic Resonators	10.1007/978-3-319-42481-1
+33748	Electrical characterisation of high-frequency thickness-shear-mode resonators by impedance analysis	10.1016/s0925-4005(01)00567-6
+34147	An Electro-Magnetic Energy Harvesting System With 190 nW Idle Mode Power Consumption for a BAW Based Wireless Sensor Nod	10.1109/jssc.2011.2144390
+34415	A new concept for wireless reconfigurable receivers	10.1109/mcom.2003.1215649
+35018	Smooth surface glass etching by deep reactive ion etching with SF6 and Xe gases	10.1116/1.1624272
+35036	Electro-acoustic hysteresis behaviour of PZT thin film bulk acoustic resonators	10.1016/s0955-2219(03)00406-0
+36780	Lateral field excitation of thickness shear mode waves in a thin film ZnO solidly mounted resonator	10.1063/1.2562040
+37195	Wireless Calibration of a Surface Acoustic Wave Resonator as a Strain Sensor	10.1109/jsen.2010.2070492
+37274	Flexible surface acoustic wave strain sensor based on single crystalline LiNbO3 thin film	10.1063/1.5021663
+38165	RF Bulk Acoustic Wave Resonators and Filters	10.1007/0-387-23319-9_6
+38246	AlN as an actuation material for MEMS applications	10.1016/j.sna.2007.10.041
+39704	Multimode delta-E effect magnetic field sensors with adapted electrodes	10.1063/1.4952735
+39721	Microelectromechanical magnetic field sensor based on ΔE effect	10.1063/1.4891540
+39921	Electrical Wave Filters Employing Quartz Crystals as Elements	10.1002/j.1538-7305.1934.tb00673.x
+40510	Theory of Switched RF Resonators	10.1109/tcsi.2006.885987
+41092	Capacitive Bulk Acoustic Wave Silicon Disk Gyroscopes	10.1109/iedm.2006.346827
+42078	A wireless slot-antenna integrated temperature-pressure-humidity sensor loaded with CSRR for harsh-environment applicati	10.1016/j.snb.2020.127907
+42343	Ultra-coherent nanomechanical resonators based on inverse design	10.1038/s41467-021-26102-4
+42669	ZnO based surface acoustic wave ultraviolet photo sensor	10.1007/s10832-007-9409-7
+43573	On the accuracy of Mindlin plate predictions for the frequency-temperature behavior of resonant modes in AT- and SC-cut 	10.1109/58.741418
+43589	Wireless Passive Temperature Sensors Using Integrated Cylindrical Resonator/Antenna for Harsh-Environment Applications	10.1109/jsen.2014.2363426
+43646	Synchronous communications	10.1109/jproc.2002.800876
+43664	Effects of electrodes with continuously varying thickness on energy trapping in thickness-shear mode quartz resonators	10.1016/j.ultras.2007.11.003
+44162	High-Temperature SAW Wireless Strain Sensor with Langasite	10.3390/s151128531
+44165	A Bulk Acoustic Wave (BAW) Based Transceiver for an In-Tire-Pressure Monitoring Sensor Node	10.1109/jssc.2009.2034436
+44553	Piezoelectric actuation of microbridges using AlN	10.1016/j.sna.2005.03.066
+45312	Thin-film ZnO as micromechanical actuator at low frequencies	10.1016/0924-4247(90)85044-5
+45377	Shadow filters - new family of second-order filters	10.1049/el.2010.3249
+48208	A Harsh Environment-Oriented Wireless Passive Temperature Sensor Realized by LTCC Technology	10.3390/s140304154
+48228	Mass sensitivity of multilayer thin film resonant BAW sensors	10.1016/j.sna.2008.07.023
+49147	Acoustic quality factor of aluminum alloys from 50 mK to 300 K	10.1063/1.346971
+49244	High-Resolution Balanced Microwave Material Sensor With Extended Dielectric Range	10.1109/tie.2016.2612621
+49247	High Precision Mass Balancing Method for the Fourth Harmonic of Mass Defect of Fused Quartz Hemispherical Resonator Base	10.1109/tie.2022.3212381
+50162	Integrated tuning elements for SIS mixers	10.1007/bf01010970
+51231	Viscosity sensor using ZnO and AlN thin film bulk acoustic resonators with tilted polar c-axis orientations	10.1063/1.3657781
+51437	Micromechanical Bolometers for Subterahertz Detection at Room Temperature	10.1021/acsphotonics.1c01273
+52492	Signal model and linearization for nonlinear chirps in FMCW Radar SAW-ID tag request	10.1109/tmtt.2006.871361
+52809	Chapter I: Quartz Crystal Applications	10.1002/j.1538-7305.1943.tb00860.x
+53440	Integrated approach to electrode and AIN depositions for bulk acoustic wave (BAW) devices	10.1016/s0167-9317(03)00386-1
+53454	Modeling and Fabrication of CMOS Surface Acoustic Wave Resonators	10.1109/tmtt.2007.895408
+53653	An Experimental Technique for Estimating the ESR and Reactance Intrinsic Values of Aluminum Electrolytic Capacitors	10.1109/imtc.2006.328273
+53713	High Frequency LiNbO3 Bulk Wave Resonator	10.1109/fcs.2019.8856017
+54365	Surface acoustic wave-based ultraviolet photodetectors: a review.	10.1016/j.scib.2019.12.001
+54765	Apodization technique for spurious mode suppression in AlN contour-mode resonators	10.1016/j.sna.2013.11.023
+54803	A micrometer scale and low temperature PZT thick film MEMS process utilizing an aerosol deposition method	10.1016/j.sna.2007.11.027
+56231	Noise of a JFET Charge Amplifier for Piezoelectric Sensors	10.1109/jsen.2017.2759000
+57192	Deposition of zinc oxide thin films for application in bulk acoustic wave resonator	10.1016/j.sna.2005.04.009
+57281	Integrated approach to electrode and AlN depositions for bulk acoustic wave (BAW) devices	10.1016/s0167-9317(03)00386-1
+57424	GaN Membrane Supported SAW Pressure Sensors With Embedded Temperature Sensing Capability	10.1109/jsen.2017.2757770
+57496	Micro- and nano-electromechanical resonators based on SiC and group III-nitrides for sensor applications	10.1002/pssa.201026343
+58067	The effect of post-annealing on surface acoustic wave devices based on ZnO thin films prepared by magnetron sputtering	10.1016/j.apsusc.2010.12.053
+58281	Bendable ZnO thin film surface acoustic wave devices on polyethylene terephthalate substrate	10.1063/1.4879850
+58285	High performance dual-wave mode flexible surface acoustic wave resonators for UV light sensing	10.1088/0960-1317/24/5/055014
+58826	Operation limits of langasite high temperature nanobalances	10.1016/s0955-2219(01)00044-9
+60285	Accurate equivalent circuits for unloaded piezoelectric resonators	10.1109/ultsym.1997.661733
+60287	Dissipation Analysis Methods and Q-Enhancement Strategies in Piezoelectric MEMS Laterally Vibrating Resonators: A Review	10.3390/s20174978
+60327	A finite element analysis of frequency-temperature relations of AT-cut quartz crystal resonators with higher-order Mindl	10.1007/s00707-007-0538-5
+61479	Interaction of surface acoustic waves and ultraviolet light in ZnO films	10.1557/jmr.2003.0069
+62234	Nanomechanical Dissipation and Strain Engineering	10.1002/adfm.202105247
+63133	MEMS high Q microwave inductors using solder surface tension self-assembly	10.1109/mwsym.2001.966899
+63202	Shadow filters for orthogonal modification of characteristic frequency and bandwidth	10.1049/el.2010.0717
+63277	Thin Film Resonator Technology	10.1109/freq.1987.201049
+63278	Multilayer Integrated Film Bulk Acoustic Resonators	10.1007/978-3-642-31776-7
+64705	Multifunctional ZnO-Based Thin-Film Bulk Acoustic Resonator for Biosensors	10.1007/s11664-009-0813-4
+64783	High-Temperature SAW Resonator Sensors: Electrode Design Specifics	10.1109/tuffc.2018.2797093
+65746	Crystalline structure effect on the performance of flexible ZnO/polyimide surface acoustic wave devices	10.1063/1.4816002
+66455	An Embedded Passive Resonant Sensor Using Frequency Diversity Technology for High-Temperature Wireless Measurement	10.1109/jsen.2014.2360392
+66519	Micromachined quartz resonator based infrared detector array	10.1016/j.sna.2008.11.013
+66560	Wireless Passive Temperature Sensor Realized on Multilayer HTCC Tapes for Harsh Environment	10.1155/2015/124058
+67497	Filtering performance improvement in V-doped ZnO/diamond surface acoustic wave filters	10.1016/j.apsusc.2009.11.077
+67500	Dual-mode thin film bulk acoustic wave resonators for parallel sensing of temperature and mass loading.	10.1016/j.bios.2012.06.023
+67516	Bimorph material/structure designs for high sensitivity flexible surface acoustic wave temperature sensors	10.1038/s41598-018-27324-1
+67524	Development and Application of SAW Filter	10.3390/mi13050656
+67888	Three operation modes of lateral-field-excited piezoelectric devices	10.1063/1.3050538
+68143	Thick-film resonant piezo-layers as new gravimetric sensors	10.1088/0957-0233/8/1/007
+68173	Two-step sputtered ZnO piezoelectric films for film bulk acoustic resonators	10.1007/s00339-007-4157-8
+68257	MEMS	10.1201/b14970
+68285	Analysis of nonlinear effects in a piezoelectric resonator	10.1121/1.417221
+68295	A Novel Trapezoidal ScAlN/AlN-Based MEMS Piezoelectric Accelerometer	10.1109/jsen.2021.3101219
+69817	Langasite SAW pressure sensor for harsh environments	10.1109/ultsym.2012.0305
+69985	Piezoelectric aluminum nitride MEMS annular dual contour mode filter	10.1016/j.sna.2006.04.032
+70728	Enhancing the sensitivity of flexible acoustic wave ultraviolet photodetector with graphene-quantum-dots decorated ZnO n	10.1016/j.sna.2021.112590
+71670	Amplitude modulated Lorentz force MEMS magnetometer with picotesla sensitivity	10.1088/0960-1317/26/10/105021
+71729	High temperature nanobalance sensor based on langasite	10.1016/s0925-4005(01)00593-7
+71766	High-Resolution, Far-Field, and Passive Temperature Sensing up to 700 °C Using an Isolated ZST Microwave Dielectric Reso	10.1109/jsen.2015.2487606
+71870	Motional capacitance of layered piezoelectric thickness-mode resonators	10.1109/58.79604
+73302	Thin film bulk acoustic wave resonators : a technology overview
+73594	A high sensitivity, wide dynamic range magnetometer designed on a xylophone resonator	10.1063/1.117665
+73738	Analysis of the Nonlinear Response of Piezo-Micromirrors with the Harmonic Balance Method	10.3390/act10020021
+74563	Recent advances in harsh environment acoustic wave sensors for contemporary applications	10.1109/icsens.2011.6126948
+75521	Analysis of the quality factor of AlN-actuated micro-resonators in air and liquid	10.1007/s00542-009-1003-2
+75594	Why does linear phase shift cause mode locking?	10.1109/3.119525
+75667	Piezotronic strain sensor based on single bridged ZnO wires	10.1002/pssr.200903231
+75886	Piezoelectrically forced vibrations of rectangular SC-cut quartz plates	10.1063/1.367957
+77641	Stroboscopic X-ray topography of quartz resonators	10.1107/s0021889888008398
+77644	A computer-controlled system for the measurement of complete admittance spectra of piezoelectric resonators	10.1088/0957-0233/1/9/021
+77789	High frequency bandpass filter using polycrystalline diamond	10.1016/0925-9635(93)90169-3
+79547	Localized-mass detection based on thin-film bulk acoustic wave resonators (FBAR): Area and mass location aspects	10.1016/j.sna.2007.05.004
+79825	Thickness vibrations of flat piezoelectric plates with massy electrodes of unequal thickness	10.1109/ultsym.2003.1293358
+79869	Air-gap type film bulk acoustic resonator using flexible thin substrate	10.1016/j.sna.2004.05.035
+79909	A Novel Tri-Axial Piezoelectric MEMS Accelerometer with Folded Beams	10.3390/s21020453
+79965	Thickness vibrations of piezoelectric plates with dissipation	10.1109/ultsym.1999.849129
+80022	Pendellö/sung fringes in stroboscopic X-ray section topography of weakly excited quartz resonators	10.1107/s0108767388012309
+80992	Flexible dual-mode surface acoustic wave strain sensor based on crystalline LiNbO3 thin film	10.1088/1361-6439/aaf5b7
+81309	Transparent Surface Acoustic Wave Devices on ZnO/Glass Using Al-Doped ZnO as the Electrode	10.1109/led.2013.2276618
+81315	AlN-based surface acoustic wave resonators on platinum bottom electrodes for high-temperature sensing applications	10.1007/s12598-016-0703-x
+81815	Shear mode coupling and properties dispersion in 8 GHz range AlN thin film bulk acoustic wave (BAW) resonator	10.1016/j.tsf.2006.03.005
+82213	ZnO based film bulk acoustic resonator as infrared sensor	10.1016/j.tsf.2011.03.134
+82230	Modular log-domain filters based upon linear Gm-C filter synthesis	10.1109/81.809544
+82312	Host-Guest Stabilization of a Zeolite Strained Framework: In Situ Transformation of Zeolite MTW into the Less Dense and 	10.1021/cm303709e
+82329	On the correction of the higher-order Mindlin plate theory	10.3233/jae-2005-693
+83257	Acoustoelectric Effect on the Responses of SAW Sensors Coated with Electrospun ZnO Nanostructured Thin Film	10.3390/s120912006
+83665	Ultraviolet sensing based on nanostructured ZnO/Si surface acoustic wave devices	10.1088/0964-1726/24/12/125015
+83705	A novel SAW temperature-humidity-pressure (THP) sensor based on LiNbO3 for environment monitoring	10.1088/1361-6463/ab9138
+84288	Thickness-shear vibrations of rotated Y-cut quartz plates with imperfectly bonded surface mass layers	10.1109/tuffc.2006.1588410
+84558	Thickness-shear and thickness-twist vibrations of circular AT-cut quartz resonators	10.1016/s0894-9166(13)60023-3
+84809	Enhanced sensitivity of magnetoelectric sensors by tuning the resonant frequency	10.1063/1.3617428
+86289	Thermal annealing effect on ZnO surface acoustic wave-based ultraviolet light sensors on glass substrates	10.1063/1.4880898
+86915	Observation of the fundamental Nyquist noise limit in an ultra-high Q-factor cryogenic bulk acoustic wave cavity	10.1063/1.4898813
+87138	Flexural plate wave resonator excited with Lorentz forces	10.1063/1.367242
+87265	Studies of Quartz Resonators by Stroboscopic Topography	10.1109/freq.1987.201028
+87339	The effects of temperature, relative humidity and reducing gases on the ultraviolet response of ZnO based film bulk acou	10.1016/j.snb.2010.07.052
+87412	A novel surface micromachining process to fabricate AlN unimorph suspensions and its application for RF resonators	10.1016/j.sna.2005.09.029
+87474	Doppler visibility of coherent ultrawideband random noise radar systems	10.1109/taes.2006.248211
+87499	Resonances and energy trapping in AT-cut quartz resonators operating with fast shear modes driven by lateral electric fi	10.1016/j.ultras.2015.01.004
+87538	Overtone Oscillator for SAW Gas Detectors	10.1109/jsen.2006.884548
+87555	Experimental measurement and numerical analysis on resonant characteristics of piezoelectric disks with partial electrod	10.1109/tuffc.2004.1324397
+89569	Shear mode coupling and properties dispersion in 8GHz range AlN thin film bulk acoustic wave (BAW) resonator	10.1016/j.tsf.2006.03.005
+89842	Lateral field excitation and coupled modes in AT quartz: synchrotron radiation X-ray topography	10.1109/freq.1992.269969
+89974	Optimization of Elastic Nonlinear Behavior Measurements of Ceramic Piezoelectric Resonators with Burst Excitation	10.1109/tuffc.2007.514
+91644	Development of flexible ZnO thin film surface acoustic wave strain sensors on ultrathin glass substrates	10.1088/0960-1317/25/11/115005
+92230	Fabrication and performance analysis of film bulk acoustic wave resonators	10.1016/j.matlet.2004.11.047
+92232	Characteristics of an AlN-based bulk acoustic wave resonator in the super high frequency range	10.1016/j.vacuum.2008.04.044
+92239	Low-intensity ultraviolet light detector using a surface acoustic wave oscillator based on ZnO/LiNbO3 bilayer structure	10.1088/0268-1242/20/8/l01
+92414	Fabrication and performance analysis of film bulk acoustic wave resonators	10.1016/j.matlet.2004.11.047
+92461	Localized-mass detection based on thin-film bulk acoustic wave resonators (FBAR): Area and mass location aspects	10.1016/j.sna.2007.05.004
+92556	MODEL PLL DYNAMICS AND PHASE-NOISE PERFORMANCE
+92638	Dielectrically-Loaded Cylindrical Resonator-Based Wireless Passive High-Temperature Sensor	10.3390/s16122037
+92651	SAW temperature sensor on Quartz	10.1109/tuffc.2014.006840
+92777	P-matrix modeling of transverse-mode coupled resonator filters	10.1109/ultsym.1993.339705
+92845	Intermodulation in capacitively coupled microelectromechanical filters	10.1109/led.2005.846589
+92978	On the normal acceleration sensitivity of ST-cut quartz surface wave resonators supported along rectangular edges	10.1063/1.341309
+93052	Frequency spectra of AT-cut quartz plates with electrodes of unequal thickness	10.1109/tuffc.2010.1526
+93080	Thickness-shear mode shapes and mass-frequency influence surface of a circular and electroded AT-cut quartz resonator	10.1109/58.156179
+93086	Mass-frequency influence surface, mode shapes, and frequency spectrum of a rectangular AT-cut quartz plate	10.1109/58.67837
+93089	High-aspect-ratio Si etching for microsensor fabrication	10.1116/1.579837
+94645	FEM Modeling of the Temperature Influence on the Performance of SAW Sensors Operating at GigaHertz Frequency Range and a	10.3390/s20154166
+95212	1/f noise in etched groove surface acoustic wave (SAW) resonators	10.1109/58.330266
+95579	Latest Results of the UWA Cryogenic Sapphire Oscillator	10.1109/freq.1995.483931
+95610	MEMS resonant magnetic field sensor based on an AlN/FeGaB bilayer nano-plate resonator	10.1109/memsys.2013.6474344
+95848	The effect of I/Q imbalance and complex filter component mismatch in low-IF receivers	10.1109/tcsi.2005.857545
+96026	Vibration of a thickness-twist mode piezoelectric resonator with asymmetric, nonuniform electrodes	10.1109/tuffc.2008.718
+96046	Extensional, thickness-stretch and symmetric thickness-shear vibrations of piezoceramic disks	10.1109/tuffc.2002.1049732
+98712	Design, Modeling, and Experiment of a Piezoelectric Pressure Sensor Based on a Thickness-Shear-Mode Crystal Resonator	10.1109/tie.2017.2733498
+98713	Zero-group-velocity acoustic waveguides for high-frequency resonators	10.1088/1361-6463/aa900f
+98817	A pure shear mode ZnO film resonator for the detection of organophosphorous pesticides	10.1016/j.snb.2012.06.037
+98820	GaAs MMIC fabrication for the RF MEMS power sensor with both detection and non-detection states	10.1016/j.sna.2012.01.020
+98847	Third-Order Intermodulation in Microelectromechanical Filters Coupled With Capacitive Transducers	10.1109/jmems.2005.863705
+99026	Near-zero power accelerometer wakeup system	10.1109/icsens.2017.8234277
+99088	Effects of piezoelectric coupling on energy mapping of thickness-shear modes	10.1109/tuffc.2004.1334836
+99111	Magnetic Sensitivity of Bending-Mode Delta-E-Effect Sensors	10.1103/physrevapplied.12.064036
+101536	Laser-Induced Forward Transfer Of Metal Oxides To Trim The Frequency Of Surface Acoustic Wave Resonator Devices	10.1117/12.960218
+101824	Study of a 10 MHz MEMS oscillator with a TPoS resonator	10.1016/j.sna.2017.02.012
+102001	An Experimental and Theoretical Investigation of Creep in Ultrafine Crystalline Nickel RF-MEMS Devices	10.1109/tmtt.2011.2163727
+102163	Whispering gallery like modes in quartz energy trapping resonators	10.1109/freq.1998.718004
+102328	Mode excitation efficiency for contour vibrations of piezoelectric resonators	10.1109/tuffc.2011.2072
+103616	Bulk Acoustic Wave Resonators and their Application to Microwave Devices
+104148	Lithium-niobate-based surface acoustic wave oscillator directly integrated with CMOS sustaining amplifier	10.1109/tuffc.2012.2384
+105371	A General Solution Synthesis Route to ZnO-Based Nanorod Arrays on Ceramic/Silicon/Quartz Glass/Metal Substrates	10.1166/sam.2010.1101
+105489	High-temperature battery-free wireless microwave acoustic resonator sensor system	10.1049/el.2010.0462
+105692	Energy trapping of thickness-shear vibration modes of elastic plates with functionally graded materials	10.1109/tuffc.2007.293
+105751	High-temperature langasite SAW oxygen sensor	10.1109/tuffc.2011.1979
+106532	Loss Mechanisms in Dielectric-Loaded Resonators	10.1109/tmtt.1985.1133238
+107740	SAWR dynamic strain sensor detection mechanism for high-temperature harsh-environment wireless applications	10.1016/j.measurement.2018.05.073
+108470	Improvement of crystallinity of ZnO thin film and electrical characteristics of film bulk acoustic wave resonator by usi	10.1016/j.vacuum.2004.01.061
+108471	Deposition of ZnO thin films on SiO2/Si substrate with Al2O3 buffer layer by radio frequency magnetron sputtering for hi	10.1016/j.tsf.2008.12.008
+109020	Solidly mounted thin film electro-acoustic resonator utilizing a conductive Bragg reflector	10.1016/j.sna.2007.09.002
+109092	Analysis of the impedance resonance of piezoelectric stacks	10.1109/ultsym.2000.921502
+109140	Thermopile antennas for detection of millimeter waves	10.1063/1.3374445
+109189	Quality Factor Improvement in the Disk Resonator Gyroscope by Optimizing the Spoke Length Distribution	10.1109/jmems.2018.2820101
+109222	A noble suspended type thin film resonator (STFR) using the SOI technology	10.1016/s0924-4247(00)00551-3
+109244	Analysis of Interconnection Networks and Mismatch in the Nose-to-Nose Calibration	10.1109/arftg.2000.327410
+109323	Direct comparison of the gravimetric responsivities of ZnO-based FBARs and SMRs	10.1016/j.snb.2013.03.085
+109400	Modeling and design of a capacitive microwave power sensor for X-band applications based on GaAs technology	10.1088/0960-1317/22/5/055013
+109402	New contrasts in the topographs of quartz obtained with the third generation synchrotron	10.1109/freq.1998.717994
+109466	Multi-sensor wireless interrogation of SAW resonators at high temperatures	10.1109/ultsym.2010.5935789
+109476	A compact 0.135-mW/channel LNA array for piezoelectric ultrasound transducers	10.1109/esscirc.2015.7313913
+109507	A Simple Acoustic Method for Modal Parameter Measurement of the Resonator for Vibratory Shell Gyroscope	10.1109/jsen.2014.2332879
+109509	A microwave SIW sensor loaded with CSRR for wireless pressure detection in high-temperature environments	10.1088/1361-6463/ab58f2
+112287	Thin film piezoelectric property considerations for surface acoustic wave and thin film bulk acoustic resonators	10.1016/s0955-2219(03)00147-x
+112799	Surface load induced electrical impedance shift in relaxor-PbTiO3 crystal piezoelectric resonators	10.1063/1.4729766
+112884	Fabrication and analysis of ZnO thin film bulk acoustic resonators	10.1016/j.apsusc.2007.11.059
+112976	Fabrication of high sensitivity ZnO thin film ultrasonic devices by electrochemical etch techniques	10.1109/58.658315
+113143	Frame structure for thin-film piezoelectric-on-silicon resonator to greatly enhance quality factor and suppress spurious	10.1016/j.sna.2018.03.012
+113195	Evolution of the SAW transducer for communication systems	10.1109/ultsym.2004.1417726
+116813	Monocrystalline Quartz ICP Etching: Road to High-Temperature Dry Etching	10.1007/s11090-019-10025-6
+116825	High temperature characteristics of AlN film SAW sensor integrated with TC4 alloy substrate	10.1016/j.sna.2016.08.018
+116840	An equivalent electric circuit of a piezoelectric bar resonator with a large piezoelectric phase angle	10.1080/00150199008008909
+116950	Enhancing quality factor by etch holes in piezoelectric-on-silicon lateral mode resonators	10.1016/j.sna.2017.04.011
+116961	Deposition and structural properties of RF magnetron-sputtered ZnO thin films on Pt/Ti/SiNx/Si substrate for FBAR device	10.1016/j.tsf.2007.07.105
+116973	Broadband Piston Mode Operation for First-order Antisymmetric Mode Resonators	10.1109/ius46767.2020.9251719
+117037	Consideration of stiffness and mass effects of relatively thicker electrodes with Mindlin plate theory	10.1109/tuffc.2006.1642521
+117040	Perfect Matching of Reactive Loads Through Complex Frequencies: From Circuital Analysis to Experiments	10.1109/tap.2022.3177571
+117164	AlN/Pt/LN structure for SAW sensors capable of operating at high temperature	10.1063/1.4985582
+117237	Isotropic etching of 111 SCS for wafer-scale manufacturing of perfectly hemispherical silicon molds	10.1109/transducers.2011.5969536
+117245	Electrical crosstalk in two-port piezoelectric resonators and compensation solutions	10.1088/0960-1317/23/4/045007
+117361	Experimental measurements and analysis of the loading and unloading response of longitudinal and lateral manganin gauges	10.1063/1.339436
+117468	A new method of determining the equivalent circuit parameters of piezoelectric resonators and analysis of the piezoelect	10.1109/58.251294
+117485	Aging behavior and lifetime prediction of PMMA under tensile stress and liquid scintillator conditions	10.1016/j.aiepr.2019.04.002
+119790	Highly sensitive ultraviolet sensor based on ZnO nanorod film deposited on ST-cut quartz surface acoustic wave devices	10.1016/j.surfcoat.2019.02.041
+119794	Flexible Strain Sensor Based on Ultra-Thin Quartz Plate	10.1109/jsen.2021.3088473
+121455	Design and fabrication of thick-film PZT-metallic triple beam resonators	10.1016/j.sna.2004.04.048
+121507	Nonlinear Constants and Their Significance	10.1109/freq.1987.201033
+121581	A novel checker-patterned AlN MEMS resonator as gravimetric sensor	10.1016/j.sna.2012.09.027
+121586	High Q tunable sapphire loaded cavity resonator for cryogenic operation	10.1016/0011-2275(89)90258-0
+121600	Fabrication and frequency response of solidly mounted resonators with 1/4λ mode configuration	10.1016/j.tsf.2007.07.050
+121616	Optimal electrode shape and size of doubly rotated quartz plate thickness mode piezoelectric resonators	10.1063/1.2896998
+121731	Analysis and suppression of spurious modes of the ring shape anchored RF MEMS contour mode disk resonator	10.1007/s00542-011-1352-5
+121886	Wireless ferroelectric resonating sensor	10.1109/tuffc.2010.1482
+121959	A perturbation method for finite element modeling of piezoelectric vibrations in quartz plate resonators	10.1109/58.238109
+123607	Graphene-Based Fully Transparent Thin Film Surface Acoustic Wave Devices for Sensing and Lab-on-Chip Applications	10.1149/2.0981906jes
+124382	A LN/Si-Based SAW Pressure Sensor	10.3390/s18103482
+125329	Self-Assembled Monolayer Compatible with Metal Surface Acoustic Wave Devices on Lithium Niobate	10.1021/la702024x
+125384	Temperature Stability of Surface Acoustic Wave Resonators on In-Plane Rotated 33° Y-Cut Quartz	10.1143/jjap.42.3136
+125946	A high aspect ratio 2D gimbaled microscanner with large static rotation	10.1109/omems.2002.1031486
+126118	Ultralow Superharmonic Resonance for Functional Nanowires	10.1021/nl903302q
+126128	A general nonlinear Mason model and its application to piezoelectric resonators	10.1002/mmce.20553
+126156	Vibration modes of mass-loaded planoconvex quartz crystal resonators	10.1121/1.401940
+126182	Simultaneous interrogation of high-Q modes in a piezoelectric-on-silicon micromechanical resonator	10.1016/j.sna.2015.12.013
+126190	Quality Factor of Piezoceramics	10.1080/00150190211327
+126209	Thin-film piezoelectric-on-silicon particle mass sensors	10.1109/freq.2010.5556336
+126413	Gravitational Wave Generation and Detection Using Acoustic Resonators and Coupled Resonance Chambers	10.1063/1.1867258
+126441	GaPO4 high temperature crystal microbalance with zero temperature coefficient	10.1016/s0042-207x(02)00241-5
+126466	Design and fabrication of thin film lamb wave resonators utilizing longitudinal wave and interdigital transducers	10.1109/ultsym.2005.1603162
+126500	Transient thickness-shear vibration of a piezoelectric plate of monoclinic crystals	10.3233/jae-2011-1406
+126539	An Ultra-Broadband Direct Demodulator for Microwave FM Receivers	10.1109/tmtt.2011.2144993
+126542	Three dimensional finite element calculations of an experimental quartz rotation sensor	10.1109/ultsym.1989.67020
+126585	On the effectiveness of lateral excitation of shear modes in AlN layered resonators	10.1016/j.ultras.2014.04.014
+126616	An arctangent type wideband PM/FM demodulator with improved performance	10.1109/30.125075
+126732	Wireless passive separated LC temperature sensor based on high-temperature co-fired ceramic operating up to 1500 °C	10.1088/1361-6439/aafde1
+128360	Fabrications of L-Band LiNbO3-Based SAW Resonators for Aerospace Applications	10.3390/mi10060349
+129209	A new strategy to minimize humidity influences on acoustic wave ultraviolet sensors using ZnO nanowires wrapped with hyd	10.1038/s41378-022-00455-2
+129213	Measurement-Based Extraction and Analysis of a Temperature-Dependent Equivalent-Circuit Model for a SAW Resonator: From 	10.1109/jsen.2021.3066345
+130728	Temperature effects on a high Q FBAR in liquid	10.1016/j.sna.2009.10.003
+130814	Differential charge-domain bilinear-Z switched-capacitor pseudo-N-path filters	10.1109/31.1755
+130946	New wireless thermometer for RF and microwave thermal therapy using an MMIC in an Si BJT VCO type	10.1109/22.809017
+131071	Design, fabrication, and application of GHz SAW devices	10.1109/mwsym.1997.596915
+131083	Damping Mechanisms of Piezoelectric Quartz Tuning Forks Employed in Photoacoustic Spectroscopy for Trace Gas Sensing	10.1002/pssa.201800552
+131118	Non-destructive means for determining mode shape in thickness-shear resonators	10.1109/freq.1990.177528
+131192	Single Active Element-Based Tunable Square/Triangular Wave Generator with Grounded Passive Components	10.1007/s00034-017-0513-x
+131375	Dielectric Anisotropy Sensor Using Coupled Resonators	10.1109/tmtt.2019.2958265
+131382	Study on surface roughness improvement of Fused Quartz after thermal and chemical post-processing	10.1109/isiss.2016.7435555
+131410	Full-wave analysis of RF SAW filter packaging	10.1109/ultsym.2001.991583
+131452	Force-frequency effect of thickness mode langasite resonators	10.1016/j.ultras.2009.10.008
+131568	Effects of a liquid layer on thickness-shear vibrations of rectangular AT-cut quartz plates	10.1109/tuffc.2002.1002459
+134290	Langasite-based surface acoustic wave resonator for acetone vapor sensing	10.1088/1361-665x/ab4739
+134297	Design and Fabrication of ZnO-Based SAW Sensor Using Low Power Homo-Buffer Layer for Enhanced Humidity Sensing	10.1109/jsen.2021.3049350
+135294	High-frequency sensor technologies for inertial force detection based on thin-film bulk acoustic wave resonators (FBAR)	10.1016/j.mee.2008.11.006
+135327	Control of temperature coefficient of frequency in zinc oxide thin film bulk acoustic wave resonators at various frequen	10.1016/s0042-207x(02)00117-3
+135608	Molybdenum etching using an SF6, BCl3 and Ar based recipe for high aspect ratio MEMS device fabrication	10.1088/0960-1317/23/7/075025
+135923	Explicit design of general high-order FLF OTA-Cfilters	10.1049/el:19990900
+135944	Internal resonance in quartz crystal resonator and mass detection in nonlinear regime	10.1063/1.4833617
+135960	Modeling of spiral inductors using artificial neural network	10.1109/ijcnn.2005.1556269
+135998	The study of piezoelectric lateral-electric-field-excited resonator	10.1109/tuffc.2014.6689784
+136021	Radiation Effects in Vacuum-Swept Quartz	10.1109/freq.1987.201025
+136023	Sweeping quartz crystals	10.1109/ultsym.1989.67014
+136062	HTS dual-mode filters with power property improved by a tunable dielectric plate	10.1016/j.physc.2008.05.224
+136182	Thermomechanical properties and performance of ceramic resonators for wireless pressure reading at high temperatures	10.1088/0960-1317/25/9/095016
+136409	Material and device properties of ZnO-based film bulk acoustic resonator for mass sensing applications	10.1016/j.apsusc.2007.05.081
+136481	Experimental Study of Gyro Sensor Using Double-Ended Tuning Fork Quartz Resonator	10.1143/jjap.43.3000
+136553	The pure-shear mode solidly mounted resonator based on c-axis oriented ZnO film	10.1016/j.apsusc.2010.06.020
+136609	SAW pressure sensor based on single-crystal quartz layer transferred on Silicon	10.1109/eftf-ifc.2013.6702082
+136834	Odd- and even-order electronically controlled wave active filter employing differential difference trans-conductance amp	10.1080/00207217.2020.1870737
+136839	A Switchable High-Performance RF-MEMS Resonator with Flexible Frequency Generations	10.1038/s41598-020-61744-2
+136876	The effect of charge redistribution on limiting the kt2.Q product of piezoelectrically transduced resonators	10.1109/transducers.2015.7181089
+138694	Surface acoustic waves in graphene structures: Response to ambient humidity	10.1109/icsens.2010.5690770
+139612	Sensitivity Features of Thin Film Plate Acoustic Wave Resonators	10.1109/jsen.2011.2158094
+139623	Design, Fabrication and Characterization of SAW Pressure Sensors for Extreme Operation Conditions☆	10.1016/j.proeng.2014.11.544
+139632	Langasite surface acoustic wave sensors: Fabrication and testing	10.1109/tuffc.2012.2190
+139707	Stability studies of ZnO and AlN thin film acoustic wave devices in acid and alkali harsh environments	10.1039/d0ra02448a
+140946	High-frequency sensor technologies for inertial force detection based on thin-film bulk acoustic wave resonators (FBAR)	10.1016/j.mee.2008.11.006
+141550	Improvement of the Conversion Performance of a Resonating Multimode Microelectromechanical Mixer-Filter Through Parametr	10.1109/led.2007.907283
+141598	Temperature-frequency characteristics simulation of piezoelectric resonators and their equivalent circuits based on thre	10.1002/jnm.514
+141685	A surface micromachined electrostatically tunable film bulk acoustic resonator	10.1016/j.sna.2005.10.055
+141793	A High-Performance LC Wireless Passive Pressure Sensor Fabricated Using Low-Temperature Co-Fired Ceramic (LTCC) Technolo	10.3390/s141223337
+141803	Temperature compensated SAW with high quality factor	10.1109/ultsym.2017.8091723
+141862	The c-axis oriented AlN solidly mounted resonator operated in thickness shear mode using lateral electric field excitati	10.1007/s00339-010-5591-6
+141955	A novel microwave power sensor using MEMS fixed-fixed beam	10.1109/icsens.2011.6127109
+142237	Design, Analysis and Finite Element Modeling of Solidly Mounted Film Bulk Acoustic Resonator for Gas Sensing Application	10.1007/s11664-019-07843-x
+142268	Damping in 1 GHz laterally-vibrating composite piezoelectric resonators	10.1109/memsys.2015.7051130
+142281	A new compact SAW low loss filter for mobile radio	10.1109/ultsym.1993.339695
+142288	Sensing properties of the anisimkin Jr. acoustic modes in uncoated ST-quartz plates	10.1109/tuffc.2013.2811
+142328	Characterisation setup of SAW devices at high temperatures and ultra high frequencies	10.1109/freq.2009.5168136
+142350	Modeling Electromagnetic Radiation Induced From a Piezoelectric Shear-Mode Resonator	10.1109/jmmct.2016.2630721
+142379	High-Frequency TiO2 Nanotube-Adapted Microwave Coplanar Waveguide Resonator for High-Sensitivity Ultraviolet Detection	10.1021/acsami.1c21741
+142535	All-Ceramic Passive Wireless Temperature Sensor Realized by Tin-Doped Indium Oxide (ITO) Electrodes for Harsh Environmen	10.3390/s22062165
+142536	Mechanical effects of electrodes on the vibrations of quartz crystal plates	10.1109/tuffc.2002.1002460
+143398	Fabrication and Characterization of ZnO Films for Biological Sensor Application of FPW Device	10.1109/isaf.2006.4387897
+145630	Study on the performance of ZnO nanomaterial-based surface acoustic wave ultraviolet detectors	10.1088/0960-1317/23/12/125008
+147114	The fundamental nature of acceleration sensitivity	10.1109/freq.1996.559893
+147199	Improvement of the crystallinity of ZnO thin films and frequency characteristics of a film bulk acoustic wave resonator 	10.1016/j.spmi.2005.08.066
+147593	ELECTRICALLY FORCED VIBRATION OF A THICKNESS-TWIST MODE PIEZOELECTRIC RESONATOR WITH NON-UNIFORM ELECTRODES	10.1007/s10338-007-0731-z
+147726	Stepped-frequency nonlinear radar simulation	10.1117/12.2053168
+147858	Investigation of the Near-Carrier Noise for Strain-Driven ME Laminates by Using Cross-Correlation Techniques	10.1109/tmag.2012.2220340
+147883	Nonlinearities in a high-QSOI Lamé-mode bulk resonator	10.1088/0960-1317/19/7/075002
+148242	Some design methods of OTA-C and CCII-RC filters
+148361	A high-performance single-chip timing and inertial measurement unit with robust mode-matched gyroscopes	10.1109/memsys.2018.8346494
+148363	Test and Analysis of SAW High Temperature Strain Sensor Based on Langasite	10.1109/jsen.2022.3176689
+148383	Comparative study of SAW temperature sensor based on different piezoelectric materials and crystal cuts for passive wire	10.1109/icsens.2010.5690462
+148437	The Quest to Understand and Reduce 1/f Noise in Amplifiers and BAW Quartz Oscillators
+148599	Design and Testing of Miniaturized Dual-Band Microstrip Antenna Sensor for Wireless Monitoring of High Temperatures	10.1109/jsen.2023.3315695
+148609	Recent developments in high precision quartz and Langasite pressure sensors for high temperature and high pressure appli	10.1109/fcs.2016.7563544
+148645	Relationships between material properties of piezo-electric thin films and device characteristics of film bulk acoustic 	10.1016/j.tsf.2007.07.145
+148790	Theory and experimental verifications of the resonator Q and equivalent electrical parameters due to viscoelastic and mo	10.1109/tuffc.2010.1622
+148845	Vibration optimization of an infinite circular AT-cut quartz resonator with ring electrodes	10.1016/j.apm.2019.03.014
+149639	High performance thin film bulk acoustic resonator covered with carbon nanotubes	10.1063/1.2358838
+150010	Use of Piezoelectric Crystals and Mechanical Resonators in Filters and Oscillators	10.1016/b978-1-4832-2857-0.50011-3
+151031	Deposition of aluminum doped ZnO as electrode for transparent ZnO/Glass surface acoustic wave devices	10.1016/j.surfcoat.2017.02.013
+152071	Lateral-field-excited bulk acoustic wave sensors on langasite working on different operational modes	10.1109/tuffc.2013.2637
+153930	Thickness-twist modes in a rectangular piezoelectric resonator of hexagonal crystals	10.1063/1.2194821
+154121	Surface properties and electromagnetic excitation of a piezoelectric gallium phosphate biosensor	10.1039/b413012j
+154123	The multi-mode acoustic gravitational wave experiment: MAGE	10.1038/s41598-023-35670-y
+154327	Optimized response of AlN stack for chipscale GHz ultrasonics	10.1109/ultsym.2015.0357
+154483	Theoretical analysis of a piezoelectric thin film resonator with acoustic quarter-wave multilayers	10.1109/freq.1998.718003
+154540	Consistent generalization of COM equations to three-dimensional structures and the theory of the SAW transversely couple	10.1109/58.393104
+154609	High-Q energy trapping of temperature-stable shear waves with Lamé cross-sectional polarization in a single crystal sili	10.1063/1.4944408
+154693	Electrically forced vibration of a rectangular piezoelectric plate of monoclinic crystals	10.3233/jae-2009-1058
+154765	Experimental studies in magnetically induced transverse force-frequency effect in thin quartz microresonators	10.1063/1.4926802
+154877	An analysis of the in-plane acceleration sensitivity of quartz surface-wave resonators rigidly supported along the edges	10.1063/1.343407
+154893	A noncontact wireless passive radio frequency (RF) resonant pressure sensor with optimized design for applications in hi	10.1088/0957-0233/25/7/075101
+154924	Resonant Magnetometer for Ultralow Magnetic Field Detection by Integrating Magnetoelastic Membrane on Film Bulk Acoustic	10.1109/tuffc.2022.3144392
+155081	A novel design method for SAW temperature sensor with monotonic and linear frequency-temperature behavior in wide temper	10.1016/j.sna.2020.111982
+155116	Artificial neural network modeling of RF MEMS resonators	10.1002/mmce.20017
+155167	Fabrication of suspended thin film resonator for application of RF bandpass filter	10.1016/j.microrel.2003.09.007
+155231	Two-dimensional equations for electroelastic plates with relatively large shear deformations	10.1109/tuffc.2003.1214496
+155243	Scattering matrix approach to STW resonators	10.1109/58.990946
+155269	A Wireless Passive Vibration Sensor Based on High-Temperature Ceramic for Harsh Environment	10.1155/2021/8875907
+155402	High Sensitivity SIW-CSRR Temperature Sensor Based on Microwave Scattering	10.1109/jsen.2023.3276426
+157458	Q-Factor Enhancement of Thin-Film Piezoelectric-on-Silicon MEMS Resonator by Phononic Crystal-Reflector Composite Struct	10.3390/mi11121130
+157508	Thin film bulk acoustic wave devices : performance optimization and modeling
+158782	Annealing Effect on Structural, Functional, and Device Properties of Flexible ZnO Acoustic Wave Sensors Based on Commerc	10.1109/ted.2016.2610466
+158815	The Influence of Pressure on the TCF of AlN-Based SAW Pressure Sensor	10.1109/jsen.2022.3140412
+158866	Ultraviolet sensor with fast response characteristics based on an AgNW/ZnO bi-layer	10.1016/j.sna.2020.112044
+160295	The fundamental nature of acceleration sensitivity	10.1109/freq.1996.559893
+160301	1/f noise in surface acoustic wave (SAW) resonators	10.1109/freq.1994.398287
+160320	HIGH-FREQUENCY SURFACE ACOUSTIC WAVE DEVICES AT VERY LOW TEMPERATURE : APPLICATION TO LOSS MECHANISMS EVALUATION	10.1121/1.415953
+160833	Trapped thickness-twist modes in an inhomogeneous piezoelectric plate	10.1080/09500830600967109
+161034	A Realization of Active Current-Mode Resonator with Complex Coefficients Using CCIIs
+161051	BAW composite resonator spectroscopy	10.1109/ultsym.1994.401731
+161138	A three-channel thermoelectric RF MEMS power sensor for GaAs MMIC applications	10.1016/j.sna.2012.05.027
+161173	Forced vibrations of thickness-flexure, face-shear and face-flexure in rectangular AT-cut quartz plates	10.1109/freq.1992.269971
+161247	Patterned Permalloy and Barium Strontium Titanate Thin Film Enabled Tunable Slow Wave Elements for Compact Multi-Band RF	10.1109/tmag.2013.2243405
+161300	Finite Element Method Simulation of Double-Ended Tuning-Fork Quartz Resonator for Application to Vibratory Gyro-Sensor	10.1143/jjap.42.3115
+161390	Wideband tunable Love wave filter using electrostatically actuated MEMS variable capacitors integrated on lithium niobat	10.1016/j.sna.2012.01.017
+161441	Miniaturized SAW devices for radio communication transceivers	10.1109/25.31128
+161510	Finite element modelling of nanostructured piezoelectric resonators (NAPIERs)	10.1109/tuffc.2004.1304263
+161567	High-Density, Low-loss MOS Decoupling Capacitors integrated in a GSM Power Amplifier	10.1557/proc-783-b6.3
+161573	Sensor for ambient pressure and material strains using a thin film bulk acoustic resonator	10.1109/ultsym.2005.1603080
+161959	Dipole-Field Sums, Lorentz Factors, and Dielectric Properties of Organic Molecular Films Modeled as Crystalline Arrays o	10.1002/adfm.201402405
+162053	Langasite SAW device with gas-sensitive layer	10.1109/ultsym.2010.5935779
+162069	Properties of shear horizontal acoustic plate modes in BT-Cut quartz	10.1109/tuffc.2011.2073
+162076	Thickness-shear vibration characteristics of an AT-cut quartz resonator with rectangular ring electrodes	10.3233/jae-150091
+162094	Energy trapping characteristics of the second harmonic thickness extensional vibration in a two-layered monolithic piezo	10.1080/00150199008012790
+162098	Wireless resonant frequency detection of SiCN ceramic resonator for sensor applications	10.1109/aps.2011.5996859
+162119	Evaluation of Piezoelectric Resonator Parameters Using an Artificial Intelligence Technique	10.1080/10584580490459251
+162160	The piezoelectrically forced vibrations of AT-cut quartz strip resonators	10.1063/1.364042
+162289	A 300-MHz digitally compensated SAW oscillator	10.1109/58.20458
+162312	SAW resonator design and fabrication for 2.0, 2.6 and 3.3 GHz	10.1109/58.20457
+162402	Advances in RF SAW devices: What are demanded?	10.1109/eftf.2016.7477761
+162422	Pulse-mode temperature sensing with langasite SAW devices	10.1109/freq.2010.5556323
+164925	Study of microwave acoustic attenuation in a multifrequency bulk acoustic wave resonator based on a synthetic diamond si	10.1134/s1063771015050164
+166091	Long thickness-extensional waves in thin film bulk acoustic wave filters affected by interdigital electrodes	10.1016/j.ultras.2016.12.004
+166151	Shadow mask assisted direct growth of ZnO nanowires as a sensing medium for surface acoustic wave devices using a therma	10.1088/0960-1317/26/2/025017
+166189	Impact of FBAR design on its sensitivity as in-liquid gravimetric sensor	10.1016/j.sna.2019.02.012
+166219	Surface Acoustic Wave Strain Sensor With Ultra-Thin Langasite	10.1109/jsen.2022.3171821
+167643	Outstanding quality factors of bulk acoustic wave resonators at cryogenic temperature
+167668	Characterization of Response of ZnO/LiNbO3-Based Surface Acoustic Wave Delay Line Photodetector	10.1143/jjap.47.6507
+167692	Design, Modeling, and Characterization of a Novel Circular Surface Acoustic Wave Device	10.1109/jsen.2008.2005218
+168010	Acoustic Wave Devices Using Artificial Twin Quartz Plates	10.1143/jjap.35.2975
+168494	A spectroscopic method for determining thickness of quartz wave plate
+168726	Diamond and Cubic Boron Nitride: Properties, Growth and Applications	10.1063/1.3518293
+168886	A 110 GHz ozone radiometer with a cryogenic planar Schottky mixer	10.1109/22.260711
+168887	Problem of Acoustic Absorption Measurement by Composite Oscillator Method: Low-Temperature Internal Friction Peaks in Qu	10.1143/jjap.33.2862
+168898	Theoretical and experimental evidence for superior intrinsic Q of STW devices on rotated Y-cut quartz	10.1109/freq.1999.841442
+168959	Pseudo-LFE sensors with different electrode configurations on X-cut LiNbO3	10.1109/ultsym.2009.5441673
+168975	A design procedure for an acoustic mirror providing dual reflection of longitudinal and shear waves in Solidly Mounted B	10.1109/ultsym.2009.5442065
+168990	Substrates and dimension dependence of MEMS inductors	10.1088/0960-1317/19/8/085014
+169013	Design and microfabrication of a lateral excited gallium arsenide biosensor	10.1051/epjap/2011110111
+169220	A Wireless LC Sensor Coated with Ba0.9Bi0.066TiO3 for Measuring Temperature	10.3390/s150511454
+169286	Micro-Doppler Detection and Vibration Sensing Using Silicon-Based THz Radiators	10.1109/jsen.2022.3183002
+169318	Shear Mode Transducers for High Q Bulk Microwave Resonators	10.1109/freq.1987.201051
+169329	Excellent frequency stability and high-Q and small SH-type quartz SAW resonators	10.1109/ultsym.2005.1603241
+169346	Fabrication of piezoelectric thin film of zinc oxide in composite membrane of ultrasonic microsensors	10.1023/a:1004641827978
+169482	Air-gap determination of the cut-off frequency of unelectroded plates and effects of local thickness modifications in pl	10.1109/freq.1989.68928
+169485	Research on Thermocouple Distribution for Microwave Power Sensors Based on GaAs MMIC Process	10.1109/jsen.2015.2424973
+169528	Design and Development of a Low-Power Wireless MEMS Lead-Free Piezoelectric Accelerometer System	10.1109/tim.2023.3242016
+169547	Highly sensitive strained AlN on Si(111) resonators	10.1016/j.sna.2008.12.005
+169615	Identification of eigenmodes of volume piezoelectric resonators in resonant ultrasound spectroscopy	10.1134/s106378501007014x
+169681	Characterization of high-temperature ceramic materials at microwave frequencies for MEMS applications	10.1109/wamicon.2009.5207277
+169798	Parameter characterization of high-overtone bulk acoustic resonators by resonant spectrum method	10.1016/j.ultras.2005.03.003
+169908	Three-dimensional finite-element simulation of a piezoelectric vibrator under gyration	10.1109/58.895931
+170001	Compact and wideband nanoacoustic pass-band filters for future 5G and 6G cellular radios	10.21203/rs.3.rs-2569732/v1
+170137	Modeling and Optimization of a Novel ScAlN-Based MEMS Scanning Mirror with Large Static and Dynamic Two-Axis Tilting Ang	10.3390/s21165513
+174226	Extraction of lateral eigenmode properties in thin film bulk acoustic wave resonator from interferometric measurements	10.1063/1.3299012
+174240	Resonance Frequency Readout Circuit for a 900 MHz SAW Device	10.3390/s17092131
+174259	Evaluation of Surface Cleaning Procedures for CTGS Substrates for SAW Technology with XPS	10.3390/ma10121373
+174305	Revisiting two piezoelectric salts within an eco-design paradigm for sensors and actuators applications	10.1016/j.sna.2020.112483
+174378	23.6 A 2pA/√Hz Transimpedance Amplifier for Miniature Ultrasound Probes with 36dB Continuous-Time Gain Compensation	10.1109/isscc19947.2020.9063052
+176008	Theory of high overtone bulk acoustic wave resonator as a gas sensor	10.1109/mikon.2000.913971
+176029	Calculation of radiated electromagnetic power from bulk acoustic wave resonators	10.1109/freq.1993.367434
+176233	Development of a GaAs monolithic surface acoustic wave integrated circuit	10.1109/4.782084
+176348	Internal dielectric transduction: optimal position and frequency scaling	10.1109/tuffc.2007.598
+176427	Polysilicon sealed vacuum cavities for microelectromechanical systems	10.1116/1.581762
+176854	General Theory of a Circular Dual-Mode Resonator and Filter
+177044	Characterization analysis of quality factor, electro-mechanical coupling and spurious modes for AlN Lamb-wave resonators	10.1016/j.mejo.2022.105466
+177088	Piezoelectric voltage coupled reentrant cavity resonator	10.1063/1.4897482
+177210	Biaxial film bulk acoustic resonator magnetic sensor based on the Fe80Ga20 anisotropic ΔE effect	10.1088/1361-6463/ac4452
+177263	Two-dimensional SC filter design using a gyrator-capacitor prototype	10.1002/cta.4490160109
+177403	Five-mode frequency spectra of x3-dependent modes in AT-cut quartz resonators	10.1109/tuffc.2012.2259
+177405	Simulation modeling and correction method for balance performance of RF SAW filters	10.1109/ultsym.2002.1193407
+177408	Effects of magnetic field and pressure in magnetoelastic stress reconfigurable thin film resonators	10.1063/1.4927309
+177443	The three-dimensional equivalent circuit and the natural frequencies of rectangular piezoelectric ceramic resonators	10.1121/1.410241
+177605	Propagation of thickness-twist waves in a quartz plate with asymmetric mass layers	10.1109/tuffc.2006.1678182
+177616	Selectivity and sensitivity performances of superregenerative receivers	10.1109/iscas.1998.698830
+177787	PDC-SiAlCN ceramic based wireless passive temperature sensors using integrated resonator/antenna up to 1100°C	10.1108/sr-12-2018-0337
+177824	Air gap type thin film bulk acoustic resonator fabrication using simplified process	10.1016/j.tsf.2005.08.383
+177827	ZnO-based film bulk acoustic resonator devices on a specially designed Bragg reflector	10.1007/s00339-009-5142-1
+177890	An efficient analytic signal generator [DSP Tips & Tricks]	10.1109/msp.2009.932794
+177899	Analysis of a ceramic bimorph piezoelectric gyroscope	10.3233/jae-1999-161
+177922	Atomic motion of resonantly vibrating quartz crystal visualized by time-resolved X-ray diffraction	10.1063/1.4935591
+177994	Efficient design tool for SAW-resonator filters	10.1109/ultsym.1989.66973
+178088	Integrated RF MEMS for Single Chip Radio	10.1007/978-3-642-59497-7_354
+178168	Thickness-shear vibration of rotatedY-cut quartz plates with unattached electrodes and asymmetric air gaps	10.1080/09500830902841903
+178181	Design of high-transmission multiband multilayer filters for Raman spectroscopy	10.1117/1.jnp.6.061704
+178242	SAW strain sensitivity of selected rayleigh wave crystal cuts	10.1109/ultsym.2009.5442070
+178334	Electromechanical coupling efficiency of transverse vibration in piezoelectric plates according to electrode configurati	10.1080/02533839.2012.743232
+178367	ZnO thin film with nanorod arrays applied to fluid sensor	10.1016/j.ultras.2012.02.001
+178394	Integration of thin film bulk acoustic resonators onto flexible liquid crystal polymer substrates	10.1016/j.mee.2011.01.038
+178410	Novel mode-coupling vibrations of AlN thin film bulk acoustic resonator operating with thickness-extensional mode	10.1007/s10483-023-3056-6
+178452	Trapped-energy piezoelectric resonators with elliptical ring electrodes	10.1109/freq.1990.177522
+178529	Characteristics of a Lagrangian, high-frequency plate element for the static temperature behavior of low-frequency quart	10.1109/58.9336
+178590	A micromachined vibration isolation system for reducing the vibration sensitivity of surface transverse wave resonators	10.1109/58.660162
+178599	Langasite 2.45 GHz ISM band SAW resonator for harsh environment wireless applications	10.1109/ultsym.2016.7728525
+178615	A history of crystal filters	10.1109/freq.1998.717956
+180285	New Low-Coefficient Synthetic Piezoelectric Crystals for Use in Filters and Oscillators	10.1109/jrproc.1947.231587
+181715	AlN/ZnO/LiNbO3 Packageless Structure as a Low-Profile Sensor for Potential On-Body Applications	10.1109/tuffc.2018.2839262
+183145	Comparative analysis of zinc oxide and aluminium doped ZnO for GHz CMOS MEMS surface acoustic wave resonator
+183274	Flexible ZnO thin film acoustic wave device for gas flow rate measurement	10.1088/1361-6439/ab9d2a
+185063	A Novel Technique for Trimming the Frequency of a Sealed Surface Acoustic Wave Resonator	10.1109/freq.1987.201046
+185078	Sputtering Processes for Bulk Acoustic Wave Filters
+185538	High frequency STW resonator filters	10.1109/ultsym.1992.276065
+185692	Acoustic loss phenomena in alpha quartz-crystal resonators over the 1.4-77 K temperature range	10.1063/1.340337
+185866	Application of slanted finger interdigital transducer surface acoustic wave devices to ultraviolet array photodetectors	10.1063/1.2964111
+186252	Solidly mounted BAW resonators with layer-transferred AlN using sacrificial Si surfaces	10.1016/j.sse.2010.04.031
+186340	Acceleration insensitivity of thickness frequencies of doubly rotated quartz crystal disks	10.1109/freq.1988.27575
+186343	Aqueous Transduction of Poly-Sige Disk Resonators	10.1109/sensor.2007.4300131
+186392	AlN-solidly mounted resonators sustaining up to 1000°C with TCF compensation	10.1109/fcs.2017.8088947
+186406	Impedance-type equivalent circuits of the piezoelectric vibrator for applications to ultrasonic motors and actuators.	10.1250/ast.14.235
+186508	Design and analysis of a boosted pierce oscillator using MEMS SAW resonators	10.1007/s00542-017-3627-y
+186533	Frequency shift prediction of a shear mode multi-layered FBAR sensor in viscous media using transfer matrix method	10.1016/j.apm.2021.07.009
+186700	Analytical Modeling and Experimental Studies on Tapered Post Re-Entrant Cavity Resonator	10.1109/tmtt.2020.3027420
+186821	Influence of the seed layer on structural and electro-acoustic properties of sputter-deposited AlN resonators	10.1016/j.tsf.2009.04.060
+186828	Microwave enhanced wet anisotropic etching of silicon utilizing a memory effect of KOH activation-a remote E2MSi process	10.1016/j.sna.2004.04.006
+186872	Microelectromechanical Components for Miniaturized Low-Power Communications
+186903	A high-Q hybrid acoustic mode in thin film ZnO solidly mounted resonators	10.1063/1.3238265
+186954	Evaluation of the Accuracy in Determining the Mechanical Quality Factor for Piezoceramic Resonators	10.1080/00150190701369776
+187008	X-ray topographic study of quartz cavities with a triple electrode	10.1134/s1063771016050080
+187010	Dissipation in ceramic resonators and transducers	10.1109/freq.1996.559883
+187021	Characterization of a Thermal Isolation Section of a Waveguide Microcalorimeter	10.1109/tim.2021.3084306
+187110	Two-Dimensional Coupling Vibration Analysis of Laterally Acoustically Coupled Two-Port Thin-Film Bulk Acoustic Resonator	10.1007/s10338-019-00136-0
+187116	AlN Thin Film Electroacoustic Devices
+187194	Numerical Investigation of Quasi-Lamb Modes in C-Tilted ZnO/SiC Composite Membrane for High Performance Pressure Micro-S	10.1134/s1063771019030059
+187367	Realization of high-performance bandpass filter by impedance-mirroring	10.1016/j.jsv.2015.06.006
+187480	Energy trapping of thickness-shear vibrations excited by parallel electric field and its application to piezoelectric vi	10.1109/ultsym.1998.762190
+187550	Instantaneous, stepped-frequency, nonlinear radar	10.1117/12.2186620
+187551	A layerwise plate theory for the vibrations of electroded crystal plates	10.1109/freq.1999.841423
+187554	Low-noise active-RC low-, high- and band-pass allpole filters using impedance tapering	10.1109/melcon.2000.880002
+187701	Multi-layer spiral inductors in a high-precision, fully-planar MCM-D process	10.1109/mwsym.2000.863538
+187713	Cylindrical coils near self-resonance	10.1002/mrm.1910300412
+187756	High- $Q$ AlN-on-Silicon Resonators With Annexed Platforms for Portable Integrated VOC Sensing	10.1109/jmems.2014.2333743
+187788	An analysis of the in-plane acceleration sensitivity of ST cut quartz surface wave resonators with interior rectangular 	10.1109/freq.1989.68895
+187803	Power deduction from surface fields in multilayer waveguides	10.1109/tuffc.2010.1420
+187813	Phase noise in surface-acoustic-wave filters and resonators	10.1109/58.20463
+187919	High overtone Bulk Acoustic Resonators: application to resonators, filters and sensors
+187997	Precise design technique of SAW transversely coupled resonator filters on quartz	10.1109/ultsym.1994.401553
+188038	Highly Sensitive Reentrant Cavity-Microstrip Patch Antenna Integrated Wireless Passive Pressure Sensor for High Temperat	10.1155/2017/3417562
+191122	Variational analysis of thickness-shear vibrations of a quartz piezoelectric plate with two pairs of electrodes as an ac	10.3233/jae-140090
+194843	2000 IEEWEIA International Frequency Control Symposium and Exhibition EDGE SUPPORTED ZnO THIN FILM BULK ACOUSTIC WAVE RE
+195274	Frequency stability enhancement from carrier-envelope resonance in a surface acoustic wave delay line oscillator	10.1063/1.363117
+195524	A Novel Circular SAW (Surface Acoustic Wave) Device in CMOS	10.1109/icsens.2007.4388439
+195638	Calculation of radiated electromagnetic power from bulk acoustic wave resonators	10.1109/freq.1993.367434
+196041	Solidly mounted resonators consisting of a molybdenum and titanium Bragg reflector	10.1007/s00339-007-4312-2
+196310	Thin Film Piezoelectric-on-Silicon Elliptical Resonators With Low Liquid Phase Motional Resistances	10.1109/jsen.2018.2875054
+196311	Characteristics of Doped n+ GaAs Thermopile-Based RF MEMS Power Sensors for MMIC Applications	10.1109/led.2017.2747142
+196360	MEMS Microresonators for High Temperature Sensor Applications	10.1557/proc-1222-dd01-02
+196377	A wide tuning range GmC filter for multi-mode direct-conversion wireless receivers
+196422	Analytical and finite element method design of quartz tuning fork resonators and experimental test of samples manufactur	10.1016/j.vacuum.2004.12.018
+196438	Single-passband, single-stopband narrowband filters	10.1109/mwsym.2000.862296
+196562	A passively temperature-compensated dual-frequency aln-on-silicon resonator for accurate pressure sensing	10.1109/memsys.2017.7863574
+196676	A MICROWAVE FREQUENCY STANDARD BASED ON LASER-COOLED 171Yb+ IONS	10.1142/9789812777713_0033
+196763	Precise Determination of the Optimum Supporting Position of a Stress Compensated (SC) Cut Quartz Crystal Resonator Using	10.1143/jjap.34.2617
+196842	Experimental studies of SAW and STW acceleration sensitivity	10.1109/freq.1995.484044
+196875	Influence of Viscosity Loss on Coupled Vibrations of Ultrahigh Frequency AT-Cut Quartz Plates	10.1143/jjap.45.4638
+196941	Four-Channel Phase and Quadrature Self-Injection-Locked (PQSIL) Radar for Displacement Monitoring Using a Modified Princ	10.1109/tmtt.2023.3318851
+197057	Frequency Shift of Thickness-Shear Vibrations of AT-Cut Quartz Resonators Due to a Liquid Layer with the Electrode Stiff	10.1109/tuffc.2007.389
+197068	A 47.3-MHz SAW resonator based CMOS second-order bandpass sigma-delta modulator with 54-dB peak SNDR	10.1109/cicc.2005.1568643
+197102	An analysis of the in-plane acceleration sensitivity of ST-cut quartz surface wave resonators with the substrate extendi	10.1109/freq.1988.27608
+197152	Nonlinear excitation of a rotational mode in a piezoelectrically excited square-extensional mode resonator	10.1063/1.3703119
+197156	An Ant colony optimization approach for parameter identification of piezoelectric resonator chaotic system	10.1109/sta.2015.7505182
+197164	SAW devices in wireless communication systems	10.1109/ultsym.1993.339693
+197258	Software-Controlled Measurement System for Large Vibrational Amplitude Piezoelectric Resonator Using Continuous Driving 	10.1143/jjap.50.07hc11
+197269	Simulations and Experiments on the Vibrational Characteristics of Cylindrical Shell Resonator Actuated by Piezoelectric 	10.1155/2017/2314858
+197374	Coupling to extension in a thickness-shear resonator due to relatively large thickness-shear deformation	10.1109/tuffc.2008.697
+197381	SAW quartz cuts with low stress and temperature sensitivity	10.1049/el:19870372
+197497	Semi-analytical computation of error vector magnitude for UMTS SAW filters	10.1109/ultsym.2002.1193364
+197577	The finite element analysis of thickness-shear vibrations of quartz crystal plates with ANSYS	10.1109/spawda.2010.5744369
+197591	A ferroelectric-gate fin microwave acoustic spectral processor	10.1038/s41928-023-01109-5
+197641	The influence of the conducting film on the characteristics of the lateral electric field excited piezoelectric resonato	10.1016/j.ultras.2017.10.016
+197722	Design of SAW bandpass filters using new window functions	10.1109/58.4147
+197758	A set of hierarchical finite elements for quartz plate resonators	10.1109/ultsym.1996.584155
+197766	Performance improvement of miniaturized ZnO nanowire accelerometer fabricated by refresh hydrothermal synthesis	10.1098/rsos.170557
+197849	Vibration Sensitivity of Microwave Components	10.1109/freq.2007.4319131
+197851	Effects of electromagnetic radiation on the Q of quartz resonators	10.1109/tuffc.2009.1044
+197916	Q-factor of microwave resonators: calibrated vs. uncalibrated measurements	10.1088/1742-6596/1065/5/052027
+197920	Low-loss gold-laced PZT-on-silicon resonator with reduced parasitics	10.1109/memsys.2016.7421716
+197989	Deformation sensitive cuts of quartz for torque sensor	10.1109/ultsym.2010.5935489
+198064	Numerical Model of Piezoelectric Lateral Electric Field Excited Resonator
+201590	Effects of rapid thermal annealing on surface acoustic wave ultraviolet sensors using ZnO nanorods grown on AlN/Si struc	10.1007/s10832-013-9782-3
+201613	High-Performance SAW Low Temperature Sensors with Double Electrode Transducers Based on 128° YX LiNbO3	10.3390/mi13111912
+203311	Improved tunable performance of high Q-factor BaxSr1-xTiO3 film bulk acoustic wave resonators
+203340	Synthesis of ZnO nanorods for acoustic wave sensor	10.1109/elnano.2013.6552008
+203354	Surface Acoustic Wave Humidity Sensors Based on (112¯0) ZnO Piezoelectric Films Sputtered on R-Sapphire Substrates	10.1088/0256-307x/32/8/086802
+203365	Multiplex transmission system for gate drive signals of inverter circuit using surface acoustic wave filters	10.7567/jjap.55.07kd01
+203388	Predicted and measured temperature compensated surface acoustic wave devices for high-temperature applications	10.1049/el.2017.0950
+203395	Development of Surface Acoustic Wave-Based Microgyroscope Utilizing Progressive Wave	10.1143/jjap.49.06gn16
+203448	Acoustic wave devices based on piezoelectric/ferroelectric thin films for high-frequency communication systems and sensi	10.1016/j.ceramint.2024.03.212
+203536	Dynamic humidity response of surface acoustic wave sensors based on zinc oxide nanoparticles sensitive film	10.1007/s00339-021-04587-6
+203601	On the Performance Evaluation of Commercial SAW Resonators by Means of a Direct and Reliable Equivalent-Circuit Extracti	10.3390/mi12030303
+204588	Scalar Differential Equations for Transversely Varying Thickness Modes in Doubly Rotated Quartz Crystal Sensors	10.1109/lsens.2018.2864272
+205621	Ultraviolet-sensitive AlGaN-based surface acoustic wave devices	10.1109/icsens.2004.1426432
+205622	Surface transverse waves exceed the material Q limit for surface acoustic waves on quartz	10.1109/58.542057
+205678	Very wide tuning range, low-noise voltage controlled oscillators using ladder type leaky surface acoustic wave filters	10.1109/freq.1998.717943
+205696	Micromachined capacitive silicon bulk acoustic wave gyroscopes
+205917	Temperature-sensitive cuts for surface acoustic waves in quartz	10.1109/58.896147
+206335	Wide-band low-noise tunnel current measurements in laser assisted experiments	10.1063/1.1149882
+206449	Experimental measurements of STW properties on quartzplates of finite thickness	10.1049/el:19960238
+206762	264 MHz HTS Lumped Element Bandpass Filter
+206865	FREQUENCY-TEMPERATURE CHARACTERISTIC ANALYSIS OF PIEZOELECTRIC RESONATORS USING FINITE ELEMENT MODELING
+207011	Vector measurement of nonlinear signals generated in RF SAW/BAW devices	10.1109/ultsym.2017.8092226
+207086	Observations of modal interaction in lateral bulk acoustic resonators	10.1063/1.4887015
+207198	Approaches to wafer level packaging for SAW components	10.1109/mwsym.2013.6697652
+207382	Zero-crossing zero-IF demodulator	10.1049/el:19950879
+207435	Equivalent Circuit of Vibratory Gyroscopic Sensors Driven Piezoelectrically	10.7567/jjaps.27s1.7
+207444	Bidirectional front-end for piezoelectric resonator	10.1109/icnsc.2016.7479028
+207481	Flexural plate wave excitation using bulk modes	10.1109/ultsym.2001.991843
+207483	Wireless temperature sensing using a passive RFID tag with film bulk acoustic resonator	10.1109/ultsym.2008.0547
+207506	Assessment of the Absolute Mass Attachment to an AlN-Based Solidly Mounted Resonator Using a Single Shear Mode	10.1109/led.2020.2976490
+207521	Impact of SAW RF and IF filter characteristics on UMTS transceiver system performance	10.1109/ultsym.1999.849420
+207522	Effects of mode coupling on the admittance of an AT-cut quartz thickness-shear resonator	10.1088/1674-1056/22/4/047702
+207596	Choice of quartz cut for sensitive wireless SAW temperature sensor	10.1109/ultsym.2014.0372
+207630	SAW/BAW acoustoelectronic technology for filters and communication systems	10.1109/wamicon.2010.5461848
+207637	FGMOS based tunable grounded resistor	10.1007/s10470-010-9500-x
+207734	Efficient demodulator for bandpass sampled AM signals	10.1049/el:19960081
+207760	An active pulsed reflector circuit for FMCW radar application based on the switched injection-locked oscillator principl	10.1109/scd.2011.6068697
+207762	A high-sensitivity, dual-plate, thickness-shear mode pressure sensor	10.1109/tuffc.2006.261471
+207771	Development of monolithic CMOS-SAW oscillator	10.1109/ultsym.2005.1603318
+207775	Effects of Piezoelectric Coupling on Bechmann's number for thickness-twish waves in a plate of hexagonal crystals	10.1109/tuffc.2006.129
+207812	Choosing the best geometries for the linear characterization of lossy piezoceramics: Study of the thickness-poled shear 	10.1063/1.2911731
+207820	Nonlinear Junction Detection vs. Electronics: System Design and Improved Linearity	10.1109/radar42522.2020.9114636
+207908	Optimization of ferroelectric resonators for enhanced EPR sensitivity	10.1002/cmr.b.20039
+207953	The Theory of Special Noise Invariants	10.1109/tcsi.2018.2881748
+207994	High temperature static strain microwave acoustic sensor	10.1109/ultsym.2016.7728540
+208009	Lithium Niobate for M/NEMS Resonators	10.1007/978-3-319-28688-4_4
+208015	One port contour-mode ZnO piezoelectric MEMS resonator	10.1016/j.mee.2011.04.062
+208059	Analytical study on effect of ring geometry on frequency shift of piezoelectric ring-shaped resonator	10.1007/s00542-012-1521-1
+208078	Influence of dielectric losses on the shift of the fundamental frequencies of thickness mode piezoelectric ceramic reson	10.1016/s0955-2219(98)00393-8
+208092	Scattering matrix approach to STW multimode resonators	10.1049/el:20057316
+208110	Array of vertically aligned Al-doped ZnO nanorods: Fabrication process and field emission performance	10.1016/j.tsf.2018.04.008
+208170	A Semi-Analytical Solution for the Thickness-Vibration of Centrally Partially-Electroded Circular AT-Cut Quartz Resonato	10.3390/s17081820
+208206	Advanced decoupling using ceramic MLC capacitors	10.1109/ectc.1990.122312
+208222	Effect of electrodes on the acceleration sensitivity of crystal resonators	10.1109/freq.1989.68898
+208235	Low loss SAW matched filters with low sidelobe sequences for spread spectrum communications	10.1109/ultsym.1995.495551
+208247	Acceleration sensitivity of crystal resonators affected by the mass and location of electrodes	10.1109/freq.1990.177533
+208299	Method of designing doubly terminated lossy ladder filters with increased element tolerances	10.1049/ip-g-1.1987.0045
+208453	Piezoelectric plate resonances due to first Lamb symmetrical mode	10.1063/1.341695
+208466	Piezoelectric Resonance Sensors of DC Magnetic Field	10.1109/jsen.2014.2301711
+208488	Temperature compensated radio-frequency harmonic bulk acoustic resonators pressure sensors	10.1109/ultsym.2010.5935869
+208598	A monolithic, wide-temperature, charge amplification channel for extreme environments	10.1109/aero.2010.5446718
+208617	Integration of surface-micromachined zinc oxide sensors in n-well CMOS technology	10.1109/iedm.1989.74329
+208669	Ceramic Pressure Sensor for High Temperatures - Investigation of the Effect of Metallization on Read Range	10.1109/jsen.2017.2671418
+208821	Bottom-up nanofabrication through catalyzed vapor phase HF etching of SiO2	10.1088/0957-4484/26/1/015301
+208866	Design of miniaturized RF SAW duplexer package	10.1109/tuffc.2004.1320744
+208992	High-Frequency Impedance Modeling of Nanocrystalline Common-Mode Chokes Using Mixed-Mode Theory and Improved Multistage 	10.1109/tie.2024.3429642
+209007	Correction Factors for Mindlin Higher-order Plate Theory with the Consideration of Electrodes	10.1109/freq.2007.4319064
+209075	Effects of Semiconduction on Thickness-Extensional Modes of Piezoelectric Resonators	10.1109/tuffc.2021.3130542
+212862	Sensitivity enhanced temperature sensor: one-port 2D surface phononic crystal resonator based on AlN/sapphire	10.1088/1361-6641/ab0a82
+214922	Development of Film Bulk Acoustic Wave Resonator: A Review	10.1166/sl.2016.3629
+214982	Wireless Temperature Measurements above 500°C using Surface Acoustic Wave Sensors	10.1016/j.proeng.2012.09.374
+214983	Advances in Nanostructured Acoustic Wave Technologies for Ultraviolet Sensing	10.1166/nnl.2015.1968
+215019	A lateral field excited ZnO film bulk acoustic wave sensor working in viscous environments	10.1088/0960-1317/23/9/095032
+215048	Analysis and optimization of acoustic wave micro-resonators integrating piezoelectric zinc oxide layers	10.1063/1.4976063
+215148	SAW Filters for Mobile Communications: Achievements and Prospects	10.1109/weconf.2019.8840661
+215230	Static Strain Modelling, Calibration, and Measurements for High-Temperature Wireless SAW Resonator Operation	10.1109/ius46767.2020.9251613
+218019	Piezoelectric resonators loaded with viscoelastic and nonuniform media	10.1109/freq.2002.1075877
+218214	Piezoelectric resonator materials	10.1109/freq.1994.398359
+218330	A piezoelectric gyroscope based on thickness-shear modes of an AlN bimorph with inclinedc-axes	10.1080/09500839.2014.923945
+218770	Frequency Control Devices.
+218819	Energy trapping of thickness-shear modes in inverted-mesa AT-cut quartz piezoelectric resonators	10.1080/00150193.2016.1136461
+218936	Design of RF MEMS Piezoelectric Disk Resonator for 5G Communication	10.1016/j.matpr.2022.08.503
+218984	The effect on the annealing temperature of Li doped ZnO thin film for a film bulk acoustic resonator	10.1016/j.spmi.2007.04.012
+219046	Single-passband single-stopband narrow-band filters	10.1109/22.899000
+219056	Optimal electrode shape and size of lateral-field-excited piezoelectric crystal resonators	10.1109/tuffc.2011.1796
+219059	A wideband SAW resonator and its application to a VCO for mobile radio transceivers	10.1109/25.330148
+219061	Visualization of Mode Shapes in Piezoelectric Resonators Using an Electrostatic Microphone	10.1143/jjap.38.938
+219075	Design of a New High-Temperature Dielectrometer System	10.1080/08327823.1993.11688210
+219094	Implementation of thermoelectric microwave power sensors in CMOS technology	10.1109/iscas.1997.612895
+219136	Overtone frequency spectra for ξ3-dependent modes in AT-cut quartz resonators [Correspondence]	10.1109/tuffc.2013.2636
+219137	An Improved Method for Determination of Surface Charge Distribution of Weak Spurious Modes in Quartz Plates	10.1143/jjap.34.200
+219191	Design and Fabrication of 3D Fused Quartz Shell Resonators for Broad Range of Frequencies and Increased Decay Time	10.1109/icsens.2018.8589504
+219224	Qualitative and quantitative analysis of surface-acoustic-wave-based ultraviolet photodetectors	10.1063/1.4817868
+219239	The quality factor of deeply etched quartz resonators : theory and experiments	10.1051/rphysap:01989002409087700
+219343	Piezo-electrically actuated and sensed silicon carbide ring resonators	10.1016/j.mee.2012.03.008
+219464	RC polyphase filter as complex analog Hilbert filter	10.1109/icsict.2016.7999091
+219485	Chipless Wireless High Temperature Sensing Based on a Multilayer Dielectric Resonator	10.1109/sensors43011.2019.8956863
+219545	Linear model of the contoured resonators	10.1109/freq.1988.27576
+219548	K-band FMCW radar module with interferometic capability for industrial applications	10.1109/irs.2014.6869237
+219566	Study of power durability measurement of RF SAW devices for IEC standardization	10.1109/ultsym.2015.0090
+219600	Cryogenic resonant acoustic spectroscopy of bulk materials (CRA spectroscopy)	10.1063/1.2747096
+219602	Numerical analysis of thickness shear thin film piezoelectric resonators using a laminated plate theory	10.1109/58.393116
+219698	Tunable Three-Dimensional Vibrational Structures for Concurrent Determination of Thin Film Modulus and Density	10.1115/1.4053147
+219717	A Thermoelectric MEMS Microwave Power Sensor with Inline Self-Detection Function	10.3390/mi13020239
+219781	Patterning of Ru electrode in O2/Cl2 gas using reactive ion etcher	10.1016/s0042-207x(03)00047-2
+219983	Quartz orientations for optimal power efficiency in wireless SAW temperature sensors	10.1109/eftf.2016.7477825
+220071	Correction factors of the mindlin plate equations with the consideration of electrodes [Correspondence]	10.1109/tuffc.2012.2461
+220187	Ceramic chip capacitors as low temperature thermometers	10.1016/0011-2275(92)90343-9
+220276	Modified SAW diode convolver	10.1049/el:19920107
+220291	Wafer-Scale Encapsulated Saw Temperature and Pressure Sensors for Harsh Environments	10.1109/mems51782.2021.9375369
+220301	The effect of water molecules on elastic and piezoelectric properties of diphenylalanine microtubes	10.1109/tdei.2020.008921
+220315	Use of multiple acoustic reflections to enhance SAW UV photo-detector sensitivity	10.1088/1361-665x/26/3/035029
+220353	P6G-4 High Q-factor STW-Resonators on AT-Cut of Quartz	10.1109/ultsym.2007.650
+220361	Frequency shifts in a quartz plate piezoelectric resonator in contact with a viscous fluid under a separated electrode	10.3233/jae-2011-1330
+220401	Broadband Sub-THz Chirp Linearization Using Particle Swarm Optimization for Precision Metrology Applications	10.1109/ims19712.2021.9574927
+220424	Evaluation of resonators fabricated from high quality quartz	10.1109/freq.1988.27597
+220539	Magnetic and electric bulge-test instrument for the determination of coupling mechanical properties of functional free-s	10.1063/1.4885037
+220567	Mathematical Model of Multi-Frequency Piezoresonance Oscillation System	10.11648/j.com.20130101.11
+220624	Micro-hotplate based temperature stabilization system for CMOS SAW resonators	10.1007/s00542-009-0786-5
+220687	Selective SC-filters with low passive sensitivity	10.1049/el:19970473
+220754	A fast analysis of vibrations of crystal plates for resonator design applications	10.1109/freq.2004.1418527
+220793	A high sensitive receiver for baseband pulse microwave radar sensor using hybrid technology	10.1109/nrc.2002.999706
+220794	Capacitance and bandwidth tradeoffs in a cross-coupled CMOS negative capacitor	10.1109/secon.2013.6567520
+220953	DC-25 GHz and Low-Loss MEMS Thermoelectric Power Sensors with Floating Thermal Slug and Reliable Back Cavity Based on Ga	10.3390/mi9040154
+221017	Thin-film electro-acoustic sensors based on AlN and its alloys: possibilities and limitations	10.1007/s00542-012-1527-8
+221106	Investigation of the scaling rules determining the performance of film bulk acoustic resonators operating as mass sensor	10.1109/tuffc.2007.254
+221160	Mode selection in a multimode SAW oscillator using FM chirp mixing signal injection	10.1109/58.20460
+221316	The sensor for measuring the micro-displacements based on the piezoelectric resonator with lateral electric field	10.1016/j.ultras.2019.105973
+221579	New measurement method to characterize piezoelectric saw substrates at very high temperature	10.1109/ultsym.2008.0462
+225832	UV Sensor Based on Surface Acoustic Waves in ZnO/Fused Silica	10.3390/s23094197
+227996	Scalar Differential Equation for Slowly-Varying Thickness-Shear Modes in AT-Cut Quartz Resonators With Surface Impedance	10.1109/jsen.2013.2267540
+228016	Flexible surface acoustic wave based temperature and humidity sensors	10.1557/opl.2014.111
+228095	Surface Acoustic Wave Devices for Harsh Environment	10.5772/21665
+228121	A surface acoustic wave impedance-loaded high sensitivity sensor with wide dynamic range for ultraviolet light detection	10.1016/j.sna.2019.07.010
+228130	Investigating Long-Term Stability of Wide Bandwidth Surface Acoustic Waves Gyroscopes Using a Monolithically Integrated 	10.1109/mems46641.2020.9056180
+230835	Applications of laser-trimming for all-quartz package, surface acoustic wave devices	10.1109/ultsym.1989.66979
+230860	Fabrication of a film bulk acoustic wave resonator from nano-crystalline diamond	10.1016/j.diamond.2008.09.006
+230944	Acceleration sensitivity of SAW and STW devices	10.1109/ultsym.1995.495566
+231467	Design and performance of a SAW ladder-type filter at 3.15 GHz using SAW mass-production technology [wireless LANs]	10.1109/22.808976
+232130	Review of bulk acoustic wave resonant optical detectors	10.1016/j.sna.2023.114333
+232137	Fabrication of a film bulk acoustic wave resonator from nano-crystalline diamond	10.1016/j.diamond.2008.09.006
+232332	Basic Characteristics of a Quarter-Wavelength CPW Resonator with Tap-Feed Structure and Its Application to a Bandpass Fi
+232529	Behavioral circuit models of power BAW resonators and filters	10.1007/s10470-011-9758-7
+232593	Energy trapping of thickness-shear and thickness-twist modes in a partially electroded AT-cut quartz resonator	10.1016/s0894-9166(12)60053-6
+232594	Thermo-mechanical reliability optimization of MEMS-based quartz resonator using validated finite element model	10.1016/j.microrel.2012.06.084
+232608	An analytical study of the effect of a support geometry on frequency shift and support loss of piezoelectric ring-shaped	10.1007/s00542-012-1632-8
+232617	New SAW Oscillators for Land Mobile Telephone Radio Unit	10.1109/mwsym.1983.1130897
+232651	Aggregate stability of the sol prepared from crystalline quartz in aqueous solutions of potassium chloride	10.1134/s1087659606060101
+232711	Design of narrow-band transversely coupled and balanced bridge resonator filters using equivalent circuit and P-matrix m	10.1109/ultsym.2000.922511
+232729	Trapping of acoustic energy in composite resonators based on cubic crystals	10.1134/s1064226906080092
+232763	Mechanical and acoustic effects in low phase noise piezoelectric oscillators	10.1109/freq.1989.68902
+232821	Magnetically-excited flexural plate wave resonator	10.1109/freq.1997.638516
+232882	A Passive Pressure Sensor Fabricated by Post-Fire Metallization on Zirconia Ceramic for High-Temperature Applications	10.3390/mi5040814
+232887	Acceleration sensitivity of surface wave resonators	10.1109/58.656637
+232910	Comparison of the Stress Distribution and Fatigue Behavior of 10- and 25- $\mu\hbox{m}$-Thick Deep-Reactive-Ion-Etched S	10.1109/jmems.2012.2226933
+232976	Properties of AT cut gallium phosphate resonators	10.1016/s0151-9107(01)90029-7
+232990	Equivalent resonance radius of contoured AT-cut quartz resonators	10.1007/bf00617962
+233017	Design of nano-gap piezoelectric resonators for mechanical RF magnetic field modulation	10.1016/j.sna.2006.05.029
+233037	Vibration-Mode Analysis of an RF Film-Bulk-Acoustic-Wave Resonator by Using the Finite Element Method	10.3938/jkps.43.648
+233079	An integrated switched capacitor filter design system	10.1109/cicc.1989.56687
+233124	Measurements of low loss dielectric materials in the 60 GHz band using a high-Q Gaussian beam open resonator	10.1109/imtc.1994.351825
+233183	Analysis and experimental study of surface transverse wave resonators on quartz	10.1063/1.362625
+233195	Pressure and temperature determination with micromachined GAN/SI SAW based resonators operating in the GHZ frequency ran	10.1109/transducers.2017.7994238
+233206	Analysis of a few piezoelectric gyroscopes	10.1109/freq.2000.887333
+233216	Characterization and simulation of high-quality AlN-actuated resonant suspended beams	10.1117/12.821636
+233257	Improved Magnetic Frequency Conversion Approach for Magnetoelectric Sensors	10.1109/lsens.2017.2699559
+233271	High frequency performance of multilayer ceramic capacitors	10.1109/ectc.1995.514390
+233532	SWaP Reduction for High Dynamic Navigation Grade Accelerometer Based on Quartz VBA Technology	10.1109/inertial51137.2021.9430477
+233560	FM demodulation in the presence of multiplicative and additive noise	10.1088/0266-5611/15/4/310
+233596	A 16 Tap Hybrid Programmable Transversal Filter Using Monolithic GaAs Dual-Gate FET Array	10.1109/mwsym.1985.1131954
+233654	An Inline RF Power Sensor Based on Fixed Capacitive Coupling for GaAs MMIC Applications	10.1109/jsen.2014.2363902
+233663	Eliminating the Impacts of Flicker Noise and DC Offset in Zero-IF Architecture Pulse Compression Radars	10.1109/tmtt.2014.2307832
+233719	Influence of Internal Mechanical Losses on the Fundamental Frequencies of Thickness Extensional Piezoelectric Resonators	10.1080/00150190390238450
+233872	Laterally Vibrating Piezoelectric MEMS Resonators	10.1007/978-3-319-28688-4_7
+233999	Ceramic patch antenna for high temperature applications	10.1109/isse.2005.1491022
+234023	Accurate design of low-noise microwave SAW oscillators	10.1109/ultsym.2000.922500
+234033	A Theoretical Analysis of Thermoelastic Damping Model in Laminated Trilayered Circular Plate Resonators	10.4236/wjm.2014.44012
+234060	Finite element analysis of BAW devices: Principles and perspectives	10.1109/ultsym.2015.0187
+234193	A review of the design of helical resonator filters	10.1049/jiere.1987.0072
+234216	A dual LC resonant circuit integrated wireless passive force and temperature sensor for harsh-environment applications	10.1063/5.0089306
+234241	Low resistance quartz resonators for automotive applications without spurious modes	10.1109/ultsym.2004.1418037
+234249	A fully packaged single crystalline resonant force sensor	10.1088/0960-1317/11/5/311
+234271	A MEMS Ultra-Wideband (UWB) Power Sensor with a Fe-Co-B Core Planar Inductor and a Vibrating Diaphragm Capacitor	10.3390/s21113858
+234383	A study on controllable aluminium doped zinc oxide patterning by chemical etching for MEMS application	10.1007/s00542-015-2783-1
+234429	Langasite SAW temperature and oxygen multi-sensor	10.1109/fcs.2011.5977811
+234452	The Impact of Finite Element Analysis on the Design of Quartz Resonators	10.1109/freq.2006.275345
+234630	Design and properties of STW asynchronous resonators on quartz	10.1109/tuffc.2007.255
+234756	Q-Factor Spectrum of a Piezoceramic Resonator and Method for Piezoelectric Loss Factor Determination	10.1109/tuffc.2017.2748901
+234805	A ScAlN-based piezoelectric breathing mode dual-ring resonator with high temperature stability	10.1016/j.mee.2024.112144
+234809	Applying laser Doppler vibrometry to probe anchor losses in MEMS AlN-on-Si contour mode resonators	10.1016/j.sna.2017.06.003
+234836	Recent advances in high-performance millimeter-Wave acoustic resonators and filters using thin-film lithium niobate	10.1016/j.pquantelec.2025.100565
+234866	Stray-free first-order circuit for correction of sample-and-hold amplitude distortion in switched-capacitor filters	10.1049/el:19870125
+234901	Quasi-thickness-shear waves in thin-film piezoelectric resonators of ZnO and AlN with tilted C-Axis	10.1109/tuffc.2012.2485
+235124	The investigation of trapped thickness shear modes in a contoured AT-cut quartz plate using the power series expansion t	10.1088/1361-6463/aa9919
+235281	Frequency trimming of SAW devices	10.1109/ultsym.1994.401576
+235487	Bridging piezoelectric and electrostatic effects: a novel piezo-MEMS pitch/roll gyroscope with sub 10°/h bias instabilit	10.1038/s41378-024-00773-7
+240161	Minimally diffracting quartz for ultra-low temperature surface acoustic wave resonators	10.1063/5.0125122
+240198	A Reconfigurable SAW Resonator Using Monolithically Integrated Switches	10.1109/ims37962.2022.9865283
+242698	A 230MHz CMOS-MEMS bulk acoustic wave resonator	10.1016/j.mee.2012.07.102
+242742	Comparison of acoustic wave pressure sensors for TPMS applications	10.1109/fcs.2015.7138824
+242795	RF oscillator implementation using integrated CMOS surface acoustic wave resonators	10.1007/s10470-011-9610-0
+242807	Surface Acoustic Wave (SAW) Sensors for Cryogenic Temperature and Strain Sensing	10.1109/wisee.2018.8637326
+242827	Application of TiO2 thin film with nanorods to surface acoustic wave type ultraviolet photo detection	10.1007/s10832-016-0019-0
+242907	Nonlinear Effects of SiO2 Layers in Bulk Acoustic Wave Resonators
+242908	Kinematic Model of Bulk Acoustic Wave Antenna Considering Magnetic Damping	10.1016/j.jmmm.2022.170039
+242914	Fabrication and characterization of hybrid bulk and surface acoustic wave resonators with ag/patterned-AlN/Mo/diamond/Si	10.1016/j.diamond.2023.109769
+242971	Adsorption mechanism of water molecules on the surface of ZnO-SAW sensors	10.1016/j.chemphys.2020.110915
+243030	The Investigation of High-Temperature SAW Oxygen Sensor Based on ZnO Films	10.3390/ma12081235
+243090	A novel progressive wave gyroscope based on acousto-optic effects	10.1038/s41378-022-00429-4
+243248	A Novel 3-DoF Mode Localized BAW Resonant Mass Sensor With High Quality Factor and Resolution	10.1109/ted.2024.3405905
+246039	Techniques to facilitate the fabrication of ZnO-based thin film bulk acoustic wave devices
+246073	Temperature stability of surface acoustic wave resonators on the in-plane rotated 33/spl deg/Y-cut quartz	10.1109/ultsym.2002.1193362
+246247	Mass sensitivity of thickness-twist modes in a rectangular piezoelectric plate of hexagonal crystals	10.1109/tuffc.2007.323
+246258	Low Power SAW-Based Oscillator for an Implantable Multisensor Microsystem	10.1109/apccas.2006.342516
+246551	P1D-2 High Temperature Langasite BAW Gas Sensor Based on ZnO Nanowire Arrays	10.1109/ultsym.2007.342
+246746	Implications of in-plane stretch and thickness compression coupled to flexure on the lower bound of BAW acceleration sen	10.1109/freq.2000.887379
+247036	Fabrication of epitaxial GaAs/AlGaAs diaphragms by selective dry etching	10.1116/1.584176
+248001	Ultrahigh and microwave frequency nanomechanical systems	10.7907/0fdc-0r66.
+248030	Magnetically tunable bandpass filter using cobalt ferrite thin film	10.1016/j.ssc.2016.01.014
+248246	Trapped torsional vibrations in elastic plates	10.1063/1.2131184
+248278	A wireless pressure sensor design using a microwave cavity resonator	10.1109/aps.2012.6349060
+248281	Two-dimensional analysis of thickness-shear and flexural vibrations in rectangular AT-cut quartz plates using a one-dime	10.1109/freq.1990.177519
+248283	An analysis of the normal acceleration sensitivity of rotated Y-cut quartz surface transverse wave resonators simply sup	10.1109/freq.1995.484043
+248303	Surface Morphology and Liquid Sensor Sensitivity of Barium-Doped ZnO Thin Film
+248308	Steady-state and transient thermal modeling for a SAW duplexer	10.1109/ultsym.2016.7728450
+248342	Design and Characterization of an ALN Piezoelectric Mems Magnetometer	10.1109/transducers50396.2021.9495675
+248430	CSRR-SICW High Sensitivity High Temperature Sensor Based on Si3N4 Ceramics	10.3390/mi12040459
+248520	A new type of infrared-sensitive resonator used as a thermal sensor	10.1016/s0924-4247(97)01697-x
+248533	Effect of design parameters on thin film bulk acoustic resonator performance	10.1007/s10832-014-9896-2
+248560	An Application of a Flip-Chip-Bonding Technique to GHz-Band SAW Filters for Mobile Communication
+248565	Polar Ceramics in RF-MEMS and Microwave Reconfigurable Electronics: A Brief Review on Recent Issues	10.1007/s10832-004-5101-3
+248613	A novel FM demodulation scheme	10.1109/30.477229
+248626	Hardware and Software Complex for MM-Wave Spectroscopic Research	10.1109/crmico.2006.256215
+248658	Open parallel-plate dielectric resonator for passive torque sensing	10.1109/ssd.2014.6808759
+248767	Reactive ion etching of zinc oxide (ZnO) in SiCl 4 based plasmas	10.1049/el:20072977
+248845	The effects of ionizing radiation on SAW resonators	10.1109/ultsym.1990.171410
+248864	Synthesis of oriented zeolite MFI films by solid-state transformation	10.1039/b108899h
+248881	High dynamic range microwave power sensor with thermopile and curled cantilever beam	10.1049/el.2015.1665
+248926	Techniques to determine the complex material constants of spherical and cylindrical ring resonators	10.1109/ultsym.1999.849155
+248927	Selective mode excitation of piezoelectric disk-type resonator by electrode pattern definition	10.1109/ultsym.2010.5935435
+249023	Solid State Sensors for Selective Gas Detection at High Temperatures-Principles and Challenges	10.1080/10584587.2010.488543
+249108	Flexible Engineering Tool for Radiofrequency Parameter Identification of RF-MEMS BAW Filters	10.4218/etrij.16.0115.1075
+249118	MEMS-based fabrication of high-performance inductors with back hollow structure and ferromagnetic film	10.1016/j.mee.2016.10.005
+249159	Analysis of quartz and langasite STW device acceleration sensitivity	10.1109/ultsym.2000.922545
+249164	Wideband Microwave Power Sensor Based on MEMS Technology	10.1109/cpem.2004.305487
+249185	The effects of lower Q values on the filters having equal ripples in passband	10.1109/81.129461
+249198	Influence of loss on the critical frequencies of ceramic resonators	10.1049/cp:19960030
+249208	Motional impedance analysis: Bridging the ‘Gap’ in dielectric transduction	10.1109/fcs.2011.5977791
+249232	A reduced capacitor spread algorithm for elliptic bandpass SC filters	10.1109/jssc.1987.1052784
+249423	Forced thickness-extensional trapped energy vibrations of polarized ceramic plates	10.1063/1.347087
+249433	Wakeup Receiver Using Passive Amplification by Means of a Switched SAW Resonator	10.1109/secon55815.2022.9918620
+249594	Dry Etching Fabrication for Ring Vibration Resonator Based on Quartz	10.1007/s12633-022-02234-0
+249610	High-frequency investigation on nonradiative single-mode dielectric resonators	10.1007/bf03166815
+249662	Design and Performance Analysis of a High-temperature Sensor with a Low-temperature Coefficient of Frequency	10.1007/s11664-024-10969-2
+249731	Influence of non-uniform strain on characteristics of one-port SAW resonators	10.1109/ultsym.2003.1293168
+249766	Error analysis of the unloaded Q-factors of a transmission-type resonator measured by the insertion loss method and the 	10.1109/mwsym.2002.1012177
+249881	Reducing the normal acceleration sensitivity of surface transverse wave resonators using micromachined isolation systems	10.1109/freq.1996.559896
+250136	Nanometer scale gaps for capacitive transduction improvement on RF-MEMS resonators	10.1016/j.mee.2007.01.062
+250158	Thermally-tunable cavity resonator-integrated guided-mode resonance filters	10.1364/osac.2.003204
+250168	The influence of electrodes on the frequency-temperature characteristics of rotated Y-cut quartz resonators	10.1016/s0041-624x(96)00099-6
+250372	An analysis of the influence of design parameters on the resonant frequency and Q-factor of surface transverse wave (STW	10.1109/freq.1991.145906
+250410	DQPSK modulation and demodulation using SAW device	10.1049/iet-com.2017.0821
+250560	Band-pass magnetostatic wave resonators on micromachined silicon substrate	10.1063/1.1688437
+250655	Coupled vibrations of thickness-extensional FBARs under stress-strain biasing state	10.1016/j.ijmecsci.2024.109748
+250874	Design and test of 3 GHz, fundamental mode surface transverse wave resonators on quartz	10.1109/58.585124
+250877	Modal analysis of practical quartz resonators using finite element method	10.1109/tuffc.2010.1409
+250887	In Situ Measurement for Evaluating Temperature Change Related to Silicon Film Formation in a SiHCl3-H2System	10.1149/2.0101602jss
+250903	Pure-mode loci in piezoelectric plate resonators: application to materials evaluation in class 4 mm	10.1109/58.216839
+250921	Measurement of static forces up to 50 N using piezo ceramics PZK 850	10.1016/j.measurement.2021.109033
+250984	On the tracking of resonance and antiresonance of a piezoelectric resonator	10.1109/58.79607
+251006	Imprinted laminate wafer-level packaging for SAW ID-tags and SAW delay line sensors	10.1109/tuffc.2011.1818
+251337	LiTaO/sub 3/ crystal fork vibratory gyroscope	10.1109/ultsym.1994.401654
+254045	Novel programmable high-speed analog transversal filter	10.1109/edl.1982.25572
+256745	Cryogenic Characterization of SAW Resonators	10.1109/telsiks46999.2019.9002339
+256765	AlGaN/GaN Based SAW-HEMT Devices for Chemical Gas Sensors Operating in GHz Range	10.1016/j.proeng.2011.12.271
+259836	Noise factor optimization of surface acoustic wave filters	10.1109/nemo.2017.7964192
+259865	Scattering Parameters prediction for 433MHz SAWR with Minimum Insertion loss	10.11591/ijeecs.v1.i1.pp78-87
+259868	Development of an RF-CMOS Surface Acoustic wave (SAW) resonator	10.1109/mwscas.2011.6026617
+259882	Frequency hopping due to acousto-electric interaction in ZnO based surface acoustic wave oscillator	10.1063/1.3622327
+259895	Design and Simulation for UHF oscillator using SAWR with different schematics	10.11591/ijeecs.v1.i2.pp294-299
+259930	Design of surface acoustic wave filters for the multiplex transmission system of multilevel inverter circuits	10.7567/jjap.56.07jd03
+260005	Enhancing the sensitivity of three-axis detectable surface acoustic wave gyroscope by using a floating thin piezoelectri	10.7567/jjap.56.06gn14
+260054	Cryogenic Electrical Characterization and Equivalent-Circuit Modeling of SAW Resonators	10.1109/i2mtc43012.2020.9128658
+260080	Novel Acoustic Gratings with High Reflection Constant for Surface Acoustic Wave Gyroscopes	10.1109/ultsym.2018.8579999
+260140	A Multilayered Structure for Packageless Acoustic- Wave Devices With Ultra-Small Sizes	10.1109/jmems.2021.3074385
+260208	Temperature and Dynamic Strain Measurements Using a Single SAWR Sensor	10.1109/ius54386.2022.9957233
+260221	Design and Investigation of a High-Performance Quartz-Based SAW Temperature Sensor	10.3390/mi15111349
+260339	Highly improved quality factor of the film bulk acoustic wave resonator by introducing a high quality ZnO buffer layer	10.1016/j.apsusc.2024.160025
+260442	Surface Acoustic Wave Sensors for Wireless Temperature Measurements above 1200 Degree Celsius	10.3390/s24154945
+262167	Active elements on a basis of ZnO nanorods for energy harvesting devices	10.3103/s0735272716020023
+263652	Characteristics of MgxZn1-xO thin film bulk acoustic wave devices.
+263690	Optimal electrode shape and size for shear mode thin film acoustic wave resonators	10.1063/1.3271981
+263706	Performance Modeling of a Cluster of Workstations.	10.1109/tuffc.2006.1588410
+263726	UV detection based on a ZnO∕LiNbO3 layered surface acoustic wave oscillator circuit	10.1116/1.3222916
+263735	Surface acoustic wave substrates for high temperature applications	10.1109/freq.1996.559848
+263776	Efficient Implementation of a Demultiplexer Based on a Multirate Filter Bank for the Skyplex Satellites DVB System	10.1080/1065514021000012048
+263804	Modeling of bulk acoustic wave devices built on piezoelectric stack structures: Impedance matrix analysis and network re	10.1109/tuffc.2008.695
+263863	Bulk acoustic wave microwave composite resonators and filters with acoustic isolation of resonating layers	10.1109/ultsym.1998.762302
+264479	Bulk acoustic wave (BAW) devices for stochastic cooling notch filters	10.1109/pac.1991.164646
+264915	A SAW resonator with two-dimensional reflectors	10.1109/freq.2009.5168174
+265215	Finite element and experimental results of transverse vibration for GT-cut and SC-cut quartz plates with fixed and free 	10.1088/0964-1726/18/8/085017
+265657	Ring oscillator using an RTD-HBT heterostructure
+265658	Control circuit for class E resonant dc/dc converter
+265661	Integrated Active Resonators for Wireless Applications
+265662	Mechanisms of the HF/H 2 O vapor phase etching of SiO 2
+265668	Surface Transverse Wave (STW) quartz resonators in the GHz range
+265680	Negative Impedance Circuit and Its Application to Inductorless Resonant Oscillators
+266120	Quartz Oscillator Films Prepared under Atmospheric Pressure	10.1149/1.1613072
+266271	Comments on “Theoretical and Experimental Study of a New Class of Reflectionless Filter”	10.1109/tmtt.2011.2180921
+266304	An analysis of frequency of a quartz crystal tuning fork by Sezawa's approximation and Winkler's foundation of the suppo	10.1109/freq.2000.887393
+266328	Multimodal Tuning of an Axisymmetric Resonator	10.1115/1.4043331
+266360	Stored energy distributions in different filter realisations with the same power transfer function	10.1049/ic:20000653
+266415	Development of SAW pressure sensor using ZnO/Si structure	10.1109/freq.2004.1418521
+266445	A rapid channel detection system for EW receivers	10.1109/mwsym.1990.99738
+266506	Strip-Type Resonators Using Second-Harmonic Thickness-Extensional Vibration	10.1143/jjap.40.3680
+266565	Optimized STW devices with buried electrodes based on a mixed FEM/BEM numerical model	10.1109/ultsym.2011.0136
+266621	Helical etch channels in quartz	10.1557/jmr.1998.0427
+266639	Magnetoresistive thin film sensor for active RF power	10.1016/s0924-4247(98)00043-0
+266716	Comprehensive Analysis of a High-Q, Low Motional Resistance, Very High Frequency MEMS Resonator	10.3923/jas.2009.1285.1292
+266762	An intermode-coupled thin-film micro-acoustic resonator	10.1088/0960-1317/22/8/085004
+266795	Comparative Study of Vector Measurement of Nonlinearity in SAW Devices Using Cross Domain Analyzer and Nonlinear Vector 	10.1109/ius54386.2022.9957219
+266822	Multilayer ceramic capacitor with ultra-low ESL for high-frequency decoupling applications	10.1049/el:20091072
+266825	A high resonant frequency multilayer ceramic capacitor for use in SMPS applications	10.1109/apec.1988.10580
+266831	Strain Transfer and Creep in All-Quartz Packaged SAW Strain Sensors	10.1109/fcs.2018.8597495
+266845	Spurious Response Suppression in Broadband and Introduction of Attenuation Poles as Guard Bands in Printed-Circuit Filte	10.1109/euma.2000.338868
+266860	Characterization of functionally graded elastic materials using a thickness-shear mode quartz resonator	10.1080/09500839.2013.784400
+266870	Contribution to the determination of high-order elastic stiffnesses from the measurement of BT-cut quartz resonators	10.1109/freq.1999.841412
+266875	Piezo thermoelastic model for design optimization of resonant beams	10.1109/ultsym.2008.0374
+266946	A simple design procedure for triple transit suppression in an apodized - Withdrawal weighted transducer filter structur	10.1109/ultsym.2013.0353
+266977	Equivalent Circuit Model Extraction for a SAW Resonator: Below and above Room Temperature	10.3390/s22072546
+266988	Electromagnetic radiation from an AT-cut quartz plate under lateral-field excitation	10.1109/ultsym.1988.49408
+267002	Piezoelectric Materials in RF Applications	10.5772/63125
+267068	A Directional Inline-Type Millimeter-Wave MEMS Power Sensor for GaAs MMIC Applications	10.1109/jmems.2015.2391111
+267147	Temperature sensitivity of plate modes in ST quartz	10.1109/ultsym.2001.991654
+267269	AlN thin film resonators operating at 8 GHz used as sensors for organic films	10.1109/ultsym.2005.1603079
+267371	Above-IC 300 Mhz AIN SAW oscillator	10.1109/transducers.2017.7994445
+267613	Design, fabrication and performance of 2 GHz surface transverse wave resonators	10.1109/freq.1993.367456
+267615	Vibrational modes and frequency spectra in piezoelectric ceramic rectangular resonators	10.1121/1.408231
+267709	An analytical study of electrodiffusion (sweeping) of synthetic quartz crystals	10.1109/freq.1991.145882
+267758	Flexural-Mode Piezoelectric Resonators: Structure, Performance, and Emerging Applications in Physical Sensing Technology	10.3390/s24113625
+267836	BAW Piezoelectric Resonators	10.1007/978-3-319-28688-4_8
+267840	Shear Piezoelectric MEMS Resonators	10.1007/978-3-319-28688-4_9
+268042	Improving performances of low-voltage power amplifiers by second-harmonic manipulation	10.6092/unibo/amsacta/1627
+268075	High frequency, low loss, fundamental mode STW resonators used for stable oscillator design	10.1109/ultsym.1991.234167
+268094	A Piezoelectric Quartz Microactuator for a Large Pseudo-Static Displacement	10.1143/jjap.33.l1806
+268132	Enhanced piezoresistive sensing via synchronized oscillations in a mechanically coupled disk array	10.1109/transducers.2013.6627036
+268145	Modeling of Delta-E Effect Magnetic Field Sensors	10.1109/jsen.2022.3227592
+268175	Modeling of MOEMS electromagnetic scanning grating mirror for NIR micro-spectrometer	10.1063/1.4942973
+268277	Temperature derivatives of the dynamic permittivity and permeability of the simple thickness modes of quartz plates	10.1109/freq.1988.27580
+268298	Influence of Viscosity Loss on Three-Dimensional Vibrations of Rectangular AT-Cut Quartz Plates	10.1143/jjap.46.4656
+268310	Modeling and Electrode Design Optimizations of Plano-Plano Langasite Crystal Resonator	10.1109/tuffc.2019.2921719
+268346	Fabrication of a piezoelectric biosensor based on a PZN-PT/PMN-PT single crystal thin film	10.1117/12.571553
+268355	Characterization and Detection of RF Electronics Using Localized Conjugate Component	10.1109/taes.2023.3269733
+268400	Thermomechanical stability and integrability of an embedded ceramic antenna with an integrated sensor element for wirele	10.1088/1742-6596/476/1/012055
+268430	Modeling, simulation and coupling experiment for integrated passive wireless multi-parameters ceramic sensor	10.1108/sr-03-2015-0045
+268512	Switching mode limit-cycle resonant oscillator as a relaxation oscillator	10.1016/0016-0032(96)00065-8
+268563	Design and modeling of film bulk acoustic resonator considering temperature compensation for 5G communication	10.1007/s10470-023-02210-7
+268569	A Lagrangean, High Frequency Plate Element for the Static Temperature Behavior of Low Frequency Quartz Resonators	10.1109/freq.1987.201038
+268635	Vibrations of an isotropic elastic wedge	10.1109/tuffc.2005.1397359
+268653	The research of the piezoelectric crystal resonators with the lateral field excitation	10.1109/ultsym.2010.5935900
+268663	High-temperature cell for automated low-frequency impedance measurements of solids	10.1088/0022-3735/22/5/005
+268712	Gas detecting langasite membranes by wet chemical etching	10.1109/icsens.2005.1597679
+268751	Microwave SAW bandpass filters for spacecraft applications	10.1109/22.141342
+268819	Effects of UV Exposure on E' Centers Formed in Crushed Quartz Grains	10.1143/jjap.35.4463
+268911	Effect of stress on guided EM waves in anisotropic dielectric plates	10.1109/freq.1993.367433
+268946	Coherent Combining and Long Coherent Integration for BOC Signal Acquisition under Strong Interference	10.33012/navi.508
+268949	Sensitivity enhancement analysis of frequency tuned-SAW resonator with temperature for sensor applications	10.1016/j.sbsr.2022.100509
+268951	Plate mode propagation losses in solidly mounted resonators	10.1109/tuffc.2010.1759
+268997	The distribution of the amplitude and continuous phase of a sinusoid in noise	10.1109/18.21277
+269017	The effect of electrode on the thickness-shear resonance frequency of piezoelectric crystal plates and resonator design	10.1109/freq.2003.1275179
+269064	Wide bandwidth low cost SAW notch filters	10.1109/ultsym.1998.762098
+269143	Two-axis multiple masses resonator with frequency and Q-factor matching	10.1016/j.sna.2023.114938
+269292	High-reliability SAW bandpass filters for space applications	10.1109/58.9320
+269506	Design analysis of miniature quartz resonator using two-dimensional finite element model	10.1109/tuffc.2011.1924
+269512	SAW-based hybrid transceivers in slam packaging with frequency range from 200 to 1000 MHz	10.1109/ultsym.1998.762172
+269605	Influences of Thermal Effect on the Performance of FMCW Signal Generated by Current-Modulated DFB-LDs	10.1109/jqe.2024.3484250
+269733	An analysis of nonlinear thickness vibration frequencies of multi-layered film bulk acoustic resonators	10.1016/j.ultras.2023.107038
+270006	State-of-the-art SAW channelizer for EW receiver application	10.1109/ultsym.1994.401551
+270041	High temperature dielectric properties measurement system at 915 MHz based on deep learning	10.1002/mmce.21948
+279676	Design of MEMS based Film Bulk Acoustic Wave Resonator	10.1016/j.matpr.2017.06.384
+279687	A miniaturized UMTS band II duplexer employing piezoelectric boundary acoustic wave
+279966	Bulk acoustic wave resonance characteristic modified by reducing the defects in ZnO-based solidly mounted resonators	10.1016/j.mssp.2021.106216
+279980	Fast RF-Synthesizer based on Direct Digital Synthesis for an Instantaneous Frequency Measurement System	10.1109/wisnet51848.2021.9413782
+280050	An ε -Ga₂O₃-Based Surface Acoustic Wave Resonator for Deep Ultraviolet Detection	10.1109/led.2024.3480908
+280102	Improved Stability and Performance of Surface Acoustic Wave Nanosensors Using a Digital Temperature Compensation	10.3389/fsens.2021.617484
+280128	Coexisting Surface and Bulk Gyroscopic Effects	10.1109/ultsym.2018.8579861
+280131	4.74-GHz Harmonically Operated SAW Temperature and Strain Sensors	10.1109/jrfid.2023.3276309
+284394	FABRICATION OF 5 GHZ BAND FILM BULK ACOUSTIC WAVE RESONATOR USING ZNO THIN FILM	10.1109/ultsym.2003.1293380
+284401	Thin film bulk acoustic wave devices and their applications in telecommunication systems
+284417	High frequency bulk acoustic wave resonator using thinned monocrystalline lithium niobate
+284428	Love mode layered surface acoustic wave filters	10.1049/el:20010447
+284432	Wide Band Linearization of a Millimetre-Wave, Linear Frequency Modulated Radar Employing a Surface Acoustic Wave, Delay 	10.1007/978-3-540-79590-2_11
+284507	Low cost thin film based surface acoustic wave vibration sensors for vibrational gyroscope	10.1109/freq.2002.1075880
+284514	Design of a novel MEMS IDT dual axes surface acoustic wave gyroscope	10.1109/nems.2009.5068717
+286924	Miniature SAW device for RF-wireless applications using MEMS technology	10.1109/mwscas.2006.382220
+287203	Future Trends in Acoustic RF MEMS Devices	10.1007/978-1-4419-8798-3_4
+287239	Design of high frequency GaPO4 BAW resonators by chemical etching	10.1016/j.snb.2007.11.020
+287305	BVD and Mason’s modelling of piezoelectric bulk acoustic resonators for high frequency applications	10.1016/j.matpr.2022.04.769
+287356	A sealed cavity thin-film acoustic resonator process for RF bandpass filters
+287372	Shifts in a crystal resonator due to submersion in a fluid	10.1109/tuffc.2006.1610577
+287404	1994 IEEE INTERNATIONAL FREQUENCY CONTROL SYMPOSIUM	10.1109/freq.1993.367363
+287487	A procedure for measuring the Q factor of and attenuation in microwave composite acoustic resonators	10.1134/s1064226907080153
+287490	An Analog CMOS Pulse Energy Detector for IR-UWB Non-Coherent HDR Receiver	10.1109/icu.2006.281609
+287525	High Q-factor STW-Resonators on AT-cut of Quartz	10.1109/ultsym.2007.650
+287639	Effect of geometrical design of support on frequency shift and energy loss of piezoelectric ring resonator applicable to	10.1109/nems.2012.6196845
+287736	Experimental verification of stress compensation in the SBTC-cut	10.1109/ultsym.1988.49397
+287773	High-temperature acoustic loss of AT-cut quartz crystals	10.1109/freq.1994.398347
+288199	Performance Analysis of FMCW-UWB Radar for Oil Tank Level Gauge	10.1109/cnsi.2011.114
+288311	A critical evaluation of the determination of high-order elastic stiffnesses of quartz	10.1109/freq.2001.956210
+288538	Temperature Stable Piezoelectric Ceramics for Cylindrical Vibrators of Vibratory Gyroscopes	10.1143/jjap.36.3041
+288575	Nonlinear Analysis of Oscillator Mutual Injection Locking Through Inductor Coupling	10.1109/tmtt.2020.3039465
+288596	An analysis of thickness-shear vibrations of an annular plate with the Mindlin plate equations	10.1109/fcs.2015.7138867
+288610	Electroelastic interactions, biasing states, and precision crystal resonators	10.1121/1.2027155
+288615	Thickness stretch vibrations of piezoelectric ceramic plates for resonator applications	10.1109/freq.2003.1275178
+288647	Resistivity, Axial	10.1007/978-1-4614-7320-6_35-2
+288680	Diffraction Computations in High Overtone Bulk Acoustic Resonators	10.1109/ultsym.1987.198983
+288693	Electronic frequency compensation of AlN-on-Si MEMS reference oscillators	10.1016/j.mejo.2016.04.010
+288763	Magnesium composition effect on UV-sensing performance of MgxZn1-xO-based solidly mounted bulk acoustic resonator	10.1007/s10854-020-03116-0
+288768	Low-phase-noise self-sustaining amplifier IC with parallel capacitance cancellation for low-Q piezoelectric resonator	10.1007/s00542-018-3830-5
+288778	Quartz resonator techniques for simultaneous measurement of areal mass density, lateral stress, and temperature in thin 	10.1016/0042-207x(93)90189-h
+288808	Unity gain third order lowpass filters	10.1049/el:19950601
+288904	Flip-chip STW filters and frequency trimming method	10.1109/freq.2002.1075910
+288981	Amplitude evolution equation and transient effects in piezoelectric crystal resonators	10.1063/1.4825050
+289019	Optimization of unreleased CMOS-MEMS RBTs	10.1109/fcs.2016.7563592
+289116	Investigation of electronic packaging on the performance of SAW devices	10.1109/isemc.2001.950614
+289174	Equivalent circuit modeling of two-port Al-doped Zinc Oxide CMOS SAW resonator using MATLAB™	10.1109/circuitsandsystems.2013.6671581
+289176	Optimization of an MEMS Magnetic Thin Film Vibrating Magnetometer	10.1109/tmag.2016.2622480
+289307	An LC Wireless Passive Pressure Sensor Based on Single-Crystal MgO MEMS Processing Technique for High Temperature Applic	10.3390/s21196602
+289377	An analysis of quartz crystal resonators with mindlin plate theory based parallel finite element method on a Linux clust	10.1109/freq.2008.4623068
+289394	Advances in high-Q tunable filter technologies	10.1007/s12572-015-0151-0
+289571	Effect of compressive stress on a composite resonator based on PVF/sub 2/	10.1109/ultsym.1992.275834
+289594	Thickness-shear vibration of an AT-cut quartz plate with elliptical electrodes and implications in optimal blank geometr	10.1109/tuffc.2009.1112
+289597	Practical design of element simulation type SC filters	10.1109/81.852949
+289640	Thickness-shear Modes and Energy Trapping in a Rectangular Piezoelectric Quartz Resonator with Partial Electrodes	10.1080/07315171.2015.1007801
+289689	Performance improvement methods for DECT and other non-coherent GMSK systems	10.1109/vetec.1992.245387
+289707	Tunable high-Q surface-acoustic-wave resonator	10.1134/s1063784207080166
+289762	Active distributed RC anti-aliasing/smoothing filters	10.1109/iscas.1991.176623
+289921	X-ray diffraction topography analysis of TS-TT vibrations in contoured AT-cut quartz resonators	10.1109/freq.1998.717997
+290128	Artificial dielectric films on crystalline quartz	10.1016/0040-6090(87)90002-2
+290173	Low-Noise Voltage Controlled SAW Oscillator for Phased Lock Loop Application	10.1109/ultsym.1987.198926
+290202	Effects of nonlinearity on transient processes in AT-cut quartz thickness-shear resonators	10.1016/s0894-9166(15)30020-3
+290212	High overtone acoustic resonator HBAR based on IDT's/c-tilted ZnO/Si for timing applications	10.1109/ssd54932.2022.9955797
+290264	Piezoelectric MEMS resonator characterization and filter design
+290266	A novel approach to the design of I/Q demodulation filters	10.1109/pacrim.1993.407217
+290277	Magnetoelectrics in microwave range	10.1080/00150199408213352
+290311	Explicit formula for harmonic distortion in SC filters with weakly nonlinear capacitors	10.1049/ip-cds:19941447
+290449	High-power handling capacity and output response of a capacitive microwave power sensor	10.1109/icsens.2016.7808642
+290527	A micromachined vibration isolation system for a 1 GHz STW resonator	10.1109/freq.1997.639191
+290536	Improved unity-STF sturdy MASH ΣΔ modulator for low-power wideband applications	10.1049/el.2015.1976
+290544	Outgassing of quartz	10.1109/freq.1994.398348
+290551	Pulsed phase-locked loop technology improvements for greater accuracy and expanded capabilities	10.1109/19.481322
+290564	Chest compression depth measurement using IRUWB for CPR (cardiopulmonary resuscitation)	10.1109/apccas.2010.5774952
+290638	Flexible Passive Temperature Sensor Label with Contactless Interrogation	10.1109/fleps.2019.8792323
+290651	Design and test of 3 GHz, fundamental mode STW resonators on quartz	10.1109/freq.1995.483936
+290680	Three-dimensional analysis of spurious vibrations in rectangular AT-cut quartz plates	10.1109/freq.1996.559904
+290694	PdP133. Accuracy of the formulas used for the characterization of piezoelectric thickness mode resonators with impedance	10.1080/00150199208015573
+290745	High-stability SAW oscillators with cubic frequency temperature curve and excellent aging characteristics	10.1109/ultsym.2010.5935511
+290851	Wireless langasite resonator as a force sensor	10.1109/fcs.2012.6243605
+290901	A novel high-Q Lamé mode bulk acoustic resonator	10.1016/j.mee.2024.112279
+290928	Electrode effects on general modes in high-overtone bulk acoustic resonators	10.1016/j.ultras.2006.05.085
+290959	A thin-film bulk acoustic resonator and filter with optimal edge shapes for mass production	10.1016/j.ultras.2012.04.003
+290991	Electromechanical sensitivity of ZnO thin films at high-pressure regime for SAW strain sensor applications	10.1016/j.mtcomm.2023.107719
+291026	Influence of electrodes on the effective electromechanical coupling coefficient distributions of high-overtone bulk acou	10.1016/j.ultras.2014.10.014
+291193	An arctangent type wideband PM/FM demodulator with improved performances	10.1109/mwscas.1990.140755
+291202	P2M-4 Optimization of STW Resonator by Using FEM/BEM	10.1109/ultsym.2006.378
+291203	Towards a CMOS compatible ultrasonic delay line memory	10.1109/ultsym.2015.0026
+291242	An electrostrictive drive for fine pitch control in double-crystal monochromators	10.1107/s0909049597014714
+291267	Two resonances of different nature in stw resonators with aperture-weighted metallization	10.1109/tuffc.2014.006095
+291272	Mode-selective acoustic spectroscopy of trigonal piezoelectric crystals	10.1109/tuffc.2008.765
+291322	Comparative Study of Three SAW Configurations for Temperature Sensing	10.30684/etj.2023.137423.1346
+291445	Study of the bending modes in circular quartz resonators	10.1109/tuffc.2006.126
+291490	A perturbation method for predicting the temperature and stress sensitivities of quartz vibrating structures simulated b	10.1109/tuffc.2006.148
+291789	High-Q piezoelectric resonators with a lateral electric field and their potential applications	10.3103/s106287381610021x
+291821	Comparison of models for radial and thickness modes in piezoceramic disks	10.1109/ultsym.1994.401707
+291947	Flip-chip STW filters in the range of 0.4 to 5 GHz	10.1109/ultsym.2002.1193343
+292015	Effective Electromechanical Coupling for the Partially Electroded Ceramic Resonators of Different Geometries
+292070	The Design of Temperature and Pressure Composite Sensor and the Nonlinear Decoupling Research of Two Parameters	10.1109/jsen.2023.3337847
+292969	Fabrication of highly homogeneous metal films for hemispherical resonators by a 3D mask based on a sputter-coating proce	10.1016/j.tsf.2025.140684
+295549	Spurious Resonances in Bulk Acoustic Wave Resonators	10.1109/ultsym.1982.197874
+298883	Triple-order Optimization for Performance Enhancement of Piezoelectric MEMS Resonator	10.1109/fcs.2019.8856149
+298971	Porous Silicon Multilayers For Gigahertz Bulk Acoustic Wave Devices
+299274	Optimal Orientations of Quartz Crystals for Bulk Acoustic Wave Resonators with the Consideration of Thermal Properties	10.1121/2.0000724
+299346	An 18GHz Alscn Film Bulk Acoustic Wave Resonator with Epitaxial Metal Electrodes
+299416	AIN/Si Based SAW Resonators for Very High Sensitivity Temperature Sensors	10.1109/ultsym.2018.8580167
+299484	Ultraviolet Sensing System Using ZnO Based Surface Acoustic Wave Oscillator	10.12792/iciae2015.076
+299498	Fabrication of ZnO/Si lamb wave acoustic devices	10.1080/00150193.2018.1474644
+299604	Toward Ultrafast Response and Recovery Characteristics Through ZnO Multilayer Thin Films in Surface Acoustic Wave UV Sen	10.1109/jsen.2024.3502429
+303756	Cryogenic Bulk Acoustic Wave Resonators and Oscillators
+303782	Ferroelectric-on-Silicon Switchable Bulk Acoustic Wave Resonators and Filters for RF Applications.
+303820	Lateral field excited bulk acoustic wave sensors on Langasite working on different operational modes	10.1109/ultsym.2011.0295
+303867	Shear-horizontal vibration modes of an oblate elliptical cylinder and energy trapping in contoured acoustic wave resonat	10.1109/tuffc.2012.2381
+304332	Fabry-Perot interferometric calibration of van der Waals material-based nanomechanical resonators	10.1039/d1na00794g
+304450	Study on the suppression of parasitic resonance of film bulk acoustic wave resonators	10.1016/j.mejo.2024.106450
+304608	Temperature-Compensated Tuning Fork Sensor for Internal Pressure Monitoring of Spent Fuel Canisters	10.1109/tim.2025.3550244
+304644	Putting piezoelectric sensors into Fano resonances	10.1038/s41378-024-00847-6
+306807	Analysis of a Switched Passive Input Network Based on a Surface Acoustic Wave Resonator for 433 MHz Wakeup Receivers	10.1109/imoc57131.2023.10379776
+306822	Development and Validation of an ANN-Based Approach for Temperature-Dependent Equivalent Circuit Modeling of SAW Resonat	10.3390/mi14050967
+309235	Experimental temperature and stress sensitivities of surface acoustic wave quartz cuts	10.1109/freq.1988.27607
+309325	Bulk acoustic wave filters
+309329	Capacitive bulk acoustic wave disk gyroscope
+309423	Mobile communication systems and surface acoustic wave devices	10.1002/ecjc.4430761005
+309449	(yxl)21.82° LiNbO3 pseudo-LFE acoustic wave sensors	10.1109/ultsym.2009.5441874
+309454	Interaction of Surface Acoustic Waves with Ultraviolet Light	10.1080/00150190500315491
+309523	Ultraviolet detector based on a surface acoustic wave oscillator system with ZnO-nanostructure sensing material	10.1121/1.2934007
+309525	Analysis of UV light photodetectors using slanted finger interdigital surface acoustic wave devices	10.1063/1.3068201
+309566	Surface acoustic wave substrates for gas sensing applications	10.1109/ultsym.1995.495620
+309591	Digitally-Tunable Surface Acoustic Wave Resonator
+309870	Preliminary results on a silicon gyrometer based on acoustic mode coupling in small cavities	10.1109/84.650132
+311701	Three-dimensional analysis of forced vibrations of rectangular at-cut quartz plates	10.1109/freq.1998.718013
+311726	Acoustic-wave chemical microsensors in GaAs	10.1117/12.323923
+314165	Reduced Order Modelling in a Mems Arch Resonator Exhibiting 1:2 Internal Resonance	10.1109/mems51670.2022.9699440
+314185	Experimental pressure sensing and technology of piezoelectric microwave/RF MEMS filters	10.1017/s1759078711000572
+314201	An analysis of free vibrations of isotropic, circular plates with the Mindlin plate theory	10.1109/spawda.2014.6998608
+314235	A Mindlin plate theory based parallel 2D finite element analysis of quartz crystal resonators	10.1109/ultsym.2011.0572
+314238	Analytical solutions of nonlinear vibrations of thickness-shear and flexural modes of quartz plates	10.1109/fcs.2011.5977765
+314314	A new theory for electroded piezoelectric plates and its finite element application for the forced vibrations analysis o	10.1109/ultsym.1998.762292
+314321	Thermoelastic FEM-BEM model for Solidly Mounted Resonator	10.1109/ultsym.2008.0381
+314385	The nonlinear thickness-shear vibrations of an infinite and isotropic elastic plate	10.1109/spawda.2009.5428887
+314435	The finite element analysis of quartz crystal resonators with nonlinear plate equations	10.1109/ultsym.2009.5441448
+314470	P3H-4 The Finite Element Analysis of Quartz Crystal Resonators with Mindlin Plate Theory and Parallel Computing Techniqu	10.1109/ultsym.2007.472
+315859	A 2 kHz-100 MHz dynamic amplifier for tracking targets of variable amplitude	10.1063/1.1374598
+318386	Polarization Independent Band Gaps in CMOS Back-End-of-Line for Monolithic High-Q MEMS Resonator Confinement	10.1109/ted.2020.3025521
+322216	Bottom-Up SAW Resonator Design for Single-Stage Glass Frit Bonding at Chip-Level	10.1109/jsen.2024.3361528
+322416	A robust, selective, and flexible RF front-end for wideband sampling receivers	10.1016/j.icte.2017.01.002
+322427	Design and fabrication of Surface Acoustic Wave resonators on Lithium Niobate	10.1109/scored.2010.5704036
+322595	ZnO nanostructures as sensing element of acoustic wave sensor	10.15587/1729-4061.2012.6021
+322640	Self-Oscillators Based on Surface Acoustic Waves (A Review)	10.32603/1993-8985-2022-25-3-6-21
+328005	Design and simulation of Bulk acoustic wave MEMS resonator
+328012	Electrode optimization for bulk acoustic wave resonators based on ZnO	10.1016/j.mseb.2010.03.027
+328013	Temperature Compensation of Solidly Mounted Bulk Acoustic Wave Resonators
+328046	Direct bandpass methodology for synthesis and design of stand-alone filters and duplexers based on acoustic wave technol
+328125	Design and experimental studies of Gallium Arsenide bulk acoustic wave transducer under lateral field excitation	10.1109/eftf.2014.7331454
+328154	Design of RF power combiner/divider based on surface acoustic wave longitudinally coupled resonators	10.1109/ultsym.2017.8092903
+328230	Thin film bulk acoustic wave filters with ring-dot electrodes	10.1631/jzus.a1700396
+328425	Recent Studies on Nonlinearity in SAW Devices	10.1109/ic-mam55200.2022.9855207
+328460	High-Sensitive Sensors Based on QCR for Smart Devices	10.1109/memstech49584.2020.9109435
+328479	High Temperature Surface Acoustic Wave Sensor with Strain Isolation Structure	10.1109/transducers50396.2021.9495398
+328494	Power transmission characteristics of EWC-SPUDT SAW filters fabricated for multiplex transmission system of inverter gat	10.35848/1347-4065/ab85ab
+328521	Feasibility Study of Cooling a Bulk Acoustic Wave Resonator by Nanoparticle Enhanced Phase Change Material	10.3390/magnetochemistry7110144
+328584	Design of Piezoelectric MEMS Bulk Acoustic Wave Mode-Matched Gyroscopes Based on Support Transducer	10.1109/mems51782.2021.9375222
+328615	Application of Ni-doped ZnO nanorods in surface acoustic wave ultraviolet photodetectors	10.1142/s0217984921410207
+328657	Reliability Study of Miniaturized Surface Acoustic Wave RF-Filters with Copper Pillar Bump Interconnections	10.1109/access.2021.3119637
+328683	Bulk Acoustic Wave Characteristics of Pseudo Lateral-Field-Excitation on LGT Single Crystal for Liquid Phase Sensing	10.3390/s19051076
+328687	Switchable SAW Resonators and Ladder Filters Composed of Interdigitated Combs	10.1109/tuffc.2024.3441531
+328694	Observation of Silicon Nitride Nanomechanical Resonator Actuation Using Capacitive Substrate Excitation
+328748	Investigation of Au-AuSn Bonding Below Eutectic Temperature for Gigahertz Bulk Acoustic Wave Transmission	10.1109/eptc56328.2022.10013215
+328751	Improving Co-Channel Interference Robustness In Direct Detection Receivers Using A Surface Acoustic Wave (SAW) Correlato	10.1109/apmc46564.2019.9038186
+328925	Isotropic performance of surface acoustic wave resonators based on ε-Ga2O3(001) thin films	10.1016/j.apsusc.2025.163959
+329167	Noise Analysis of a 434-MHz Wakeup Receiver Analog Frontend Core With -93-dBm Input Sensitivity and 65-pJ/Bit Efficiency	10.1109/tmtt.2024.3482456
+331786	High sensitive vector measurement of nonlinear harmonic responses in surface acoustic wave/bulk acoustic wave radio freq	10.35848/1347-4065/acb1ba
+335156	Effects of H2O partial pressure on the crystallinity of ZnO thin film and electrical characteristics of film bulk acoust	10.1016/j.vacuum.2005.11.027
+335223	Surface acoustic wave filters: Possibilities of miniaturization and functional integration	10.1134/s1064226909120134
+335496	Architectures d'émetteurs pour des systèmes de communication multi-radio	10.70675/217a6ca5z7be4z451dz931az22c3ebaa320c
+335842	Integral design of a microacoustic wave-based sensor device	10.1117/12.320177
+336071	Flexural plate wave devices for biosensor platform	10.1117/12.721525
+336757	Microstructure Control of Tungsten Film for Bragg Reflectors of Thin Film Bulk Acoustic Wave Resonators	10.4191/kcers.2003.40.3.268
+337340	Thin film bulk acoustic wave resonator	10.1121/1.2040234
+337543	Surface acoustic wave interdigital transducer response to Deep UV illumination in AlGaN/sapphire	10.1109/ultsym.2009.5441821
+339383	Effects of Remote Boundary Conditions on Clamping Loss in Micromechanical Resonators	10.1109/jmems.2021.3136885
+340400	Design and simulation of active spiral inductors for RF integrated circuits	10.1109/aps.1999.788313
+340455	Modeling and Simulation of the Ferroelectric Based Micro Gyroscope: FEM Analysis	10.1080/00150193.2013.821002
+341214	Development of a SAW duplexer with one-chip isolation circuits	10.1016/j.ultras.2004.01.036
+341411	Narrowband surface-acoustic-wave filters in RF identification systems	10.1134/s1064226908070164
+341519	Electrically Forced Vibrations of Partially Electroded Rectangular Quartz Plate Piezoelectric Resonators	10.20855/ijav.2017.22.2461
+341609	Mindlin plate equations forthe thickness-shear vibrations of circular elastic plates	10.1109/spawda.2012.6464108
+341662	Optimization of the lateral field excited platform for liquid sensing applications	10.1016/j.snb.2011.02.031
+341747	A thickness-shear MEMS resonator employing electromechanical transduction through a coplanar waveguide	10.1109/fcs.2012.6243722
+341886	Behavior of piezoelectric actuators under high electric field	10.1109/isaf.1996.598100
+343493	Using encapsulated MEMS resonators to measure evolution in thin film stress	10.1109/sensor.2009.5285931
+345799	Note on Safe Resonator Current of Piezoelectric Elements	10.1109/jrproc.1952.273849
+352070	Investigation of low-temperature cofired ceramics packages for high-temperature SAW sensors	10.5194/jsss-5-85-2016
+352097	Towards Cryogenic Quartz Oscillators: Coupling of a Bulk Acoustic Wave quartz resonator to a SQUID	10.1109/fcs.2016.7563583
+352194	Design of Diplexer Using Surface Acoustic Wave and Multilayer Ceramic Filters with Controllable Transmission Zero	10.1587/transele.2020ecp5033
+359812	BULK ACOUSTIC WAVE TECHNOLOGY ADVANCES
+359813	Film Bulk Acoustic Wave (FBAR) Resonator
+359869	Analysis and Design of Bulk Acoustic Wave Filters Based on Acoustically Coupled Resonators
+359953	Phase noise measurements of surface acoustic wave resonators at 2.4 GHz	10.1109/fcs.2017.8088967
+359976	Thickness-shear and thickness-twist modes in an oblate elliptical ceramic cylinder and energy trapping in contoured acou	10.1109/spawda.2012.6464110
+359983	Surface acoustic wave mass sensor based on 128° YX-cut Lithium Niobate for thermogravimetric analysis	10.1109/ultsym.2014.0635
+360024	Characterization of ZnO films of surface acoustic-wave oscillators for ultraviolet sensing applications	10.1117/1.3459938
+360056	Resonance Effects of Bilayered Piezoelectric Films Used for Bulk Acoustic Wave Sensors	10.1088/0256-307x/28/11/114301
+360093	Stress Sensitivity of Micromachined AT-Cut Quartz Resonators Characterized Using Magnetostrictive Metglas Films	10.1109/icsens.2018.8589780
+360098	Transparent ZNO/glass surface acoustic wave devices with aluminum doped ZNO electrode	10.1109/memsys.2017.7863502
+360118	Study on cross-sensitivity of temperature and strain of surface acoustic wave strain sensor	10.1109/spawda.2017.8340377
+360187	Performance optimization of temperature compensated surface acoustic wave biosensors	10.1109/icsenst.2013.6727617
+360199	Group delay and phase delay in GNSS systems	10.1080/10095020.2013.834111
+360208	Surface acoustic wave ultraviolet sensors based on ZnO nanorods	10.1109/icsenst.2015.7438431
+360210	High Harmonic Surface Acoustic Wave Devices for Harsh Environment Sensor Applications	10.1557/opl.2012.1763
+360235	Viscosity sensor based on c-axis tilted AlN thin film bulk acoustic wave resonator	10.1109/fcs.2011.5977830
+360394	Simulation of the Parameters and Temperature Characteristics of the BAW QCR based Sensors	10.1109/cadsm52681.2021.9385231
+360520	A High Sensitivity Temperature Sensor Using High-Q NS-SAW Resonator	10.1109/eftf/ifcs54560.2022.9850684
+360540	Reliability Study of Copper Pillar Bump Interconnects for Acoustic Wave - Wafer Level Package	10.1109/eptc50525.2020.9315058
+360579	Surface Acoustic Wave Humidity Sensors Based on ZnO/ZnO/Quartz Structures	10.1149/2162-8777/ac154a
+360896	Influence of Langasite Crystal Orientation on Hydrogen Gas Detection up to 400°C	10.1109/ultsym.2019.8925871
+361055	ZnO-Based High-Q Laterally Excited Bulk Acoustic Wave Resonator (XBAR) Device for Ultrasensitive Temperature Sensing App	10.1016/j.sna.2025.116699
+361335	A 434MHz Wakeup Receiver Analog Frontend based on a Switched Injection-Triggered Oscillator with -91 dBm Input Sensitivi	10.23919/eumic61603.2024.10732288
+361401	TimeTravel: Real-time Timing Drift Attack on System Time Using Acoustic Waves	10.48550/arxiv.2407.06853
+361433	Investigation of Dielectric and Sensing Behavior of Anodic Aluminum Oxide Filled by Carbyne-Enriched Nanomaterial	10.3390/cryst15040314
+361446	A brief investigation of one-port SAW resonator for the application in communication systems	10.1088/2631-8695/ad4234
+365536	Decoupling Acoustoelectric and Thermal Effects of Ultraviolet Responses for Acoustic Wave Sensing Mechanisms	10.1109/jsen.2023.3265696
+369278	42nd Annual Frequency Control Symposium - 1988 IMPROVED VIBRATION SENSITIVITY OF TEE ALL QUARTZ PACKAGE SURFACE ACOUSTIC
+369757	Fabrication of Bulk Acoustic Wave Resonators using Sol-Gel Derived Lead Zirconate Titanate Thin Films
+369811	Advanced Synthesis Techniques for Parallel-Connected and Cross-Coupled Filters Based on Acoustic Wave Technologies
+369840	Development of a GaAs-based monolithic surface acoustic wave integrated chemical microsensor	10.1109/gaas.1998.722681
+369850	Graphene-like nano-sheets based LiTaO3 surface acoustic wave NO2 gas sensor
+370055	Novel electrode configurations of lateral field excited acoustic wave devices on (yxl)-58° LiNbO3	10.1109/ultsym.2008.0068
+370150	An aging model for surface acoustic wave devices	10.1109/58.248205
+370161	On-chip hotplate for temperature control of CMOS SAW resonators	10.1109/dtip.2008.4752955
+370267	Surface acoustic wave based ozone sensor with an InOx/Si3N4/36° YX LiTaO3 structure	10.1117/12.582076
+370283	Loss reduction in coupled resonance surface acoustic wave filters operating at GHz frequencies
+371105	Modélisation et analyse numérique de résonateurs à quartz à ondes de volume	10.70675/daf7fa03z9cdbz40a0z9ed5z520a0bb000fa
+371991	Fabrication and characterization of stacked ZnO and ZnOGa2O3 layers for the realization of bulk acoustic wave resonated 	10.1016/j.mejo.2007.03.010
+372302	An exact solution to the problem of trapping of oscillation energy in microwave-band acoustic resonators based on cubic 	10.1134/s1064226907110149
+372683	Finite element simulations of stacked crystal filters	10.1117/12.522915
+373112	Frequency stability control of carrier-envelope resonance in a surface acoustic wave delay line oscillator	10.1049/cp:19960085
+373629	Etude de la fiabilité des composants à ondes acoustiques de volume (BAW) pour des applications Radio Fréquence
+373991	Radar stability self-test using bulk acoustic wave delay lines	10.1109/freq.1990.177494
+374178	Technology Considerations For Integrated Multifunctional Silicon Sensors	10.1117/12.940559
+377958	Vibration Analysis of Thickness-Shear-Mode Trapped-Energy Resonators Excited by Parallel Electric Field	10.1143/jjap.40.3643
+378470	Surface-acoustic-wave filters with a high input power for a nominal frequency of 2170 MHz for communication systems and 	10.1134/s1064226916040100
+378487	Effects of electrode inertia on vibration of piezoelectric plate with dissipation	10.1109/freq.2009.5168216
+378615	Novel Quartz Crystal Cuts for SAW Substrates with Cubic Frequency-Temperature Relations	10.1109/ultsym.2018.8579853
+378628	Simulation and measurement of low permittivity media with LiNbO3 and LiTaO3 LFE resonators	10.1109/freq.2010.5556309
+378632	Voltage controlled oscillators with planar MSW resonators	10.1109/ultsym.1989.67002
+378641	Piezoelectric Resonators Excited by Lateral Electric Fields Based on a LiTaO3 Single Crystal	10.3390/cryst10060525
+378682	The calculation of electrical circuit parameters of quartz crystal resonators with the consideration of equivalent visco	10.1109/spawda.2013.6841150
+378777	Using kinetic and strain energies of mindlin plates for vibration mode identification	10.1109/spawda.2017.8340270
+378899	The finite element analysis of high-frequency vibrations of quartz crystal resonator strcuctures	10.1109/spawda.2011.6167286
+379056	Thickness-shear frequencies of an infinite quartz plate with material property variation along the thickness	10.1109/fcs.2014.6859865
+379538	Compact realization of MISO shadow filters based on DDCC	10.1016/j.aeue.2025.155933
+382237	Calculation of acoustic energy trapping in resonators based on isotropic and nanoceramic materials	10.1134/s1063771009010163
+384381	Influence of Lattice Parameters on the Properties of Crystal Resonators	10.1109/freq.1960.199431
+384460	Extensional Vibrations of Thin Quartz Disks	10.1121/1.1909150
+384568	The SAW/FET: A New Programmable SAW Transversal Filter	10.1109/ultsym.1982.197864
+384890	Enhanced Sensitivity of a Film Bulk Acoustic Resonator (FBAR) Humidity Sensor by a Nonlinear Parity-Time (PT) Symmetric 	10.1016/j.snb.2025.139072
+385424	Influence of Different Synthesis Methods on the Defect Structure, Morphology, and UV-Assisted Ozone Sensing Properties o	10.3390/chemosensors13040152
+392763	Injection Locking of Gigahertz-Frequency Surface Acoustic Wave Phononic Crystal Oscillator	10.1002/pssa.202500605
+394191	Passive Beamforming Using Surface Acoustic Wave Filters	10.1109/lawp.2014.2354838
+394437	Experimental Study of Electrical Breakdown in MEMS/NEMS Devices With Deep Submicron Gaps	10.1109/jmems.2023.3299559
+394455	A 434MHz Low-Power Receiver System Based on a Switched Passive Input Network With Surface Acoustic Wave Resonator	10.23919/gemic64734.2025.10979051
+394567	Accuracy quantification of MEMS surface acoustic wave resonator characterization at high temperatures	10.1088/1361-6501/ae2e27
+394608	High-Q Surface Acoustic Wave Humidity Sensors Based on Tunable Fano Resonance	10.1109/sensors60989.2024.10784467
+394750	Research on a Highly Sensitive SAW Strain Sensor Based on a Beam-Plate Structure	10.1109/tim.2025.3569934
+406562	Hybrid bulk acoustic wave resonator
+406609	Bulk acoustic wave resonators and oscillators at liquid helium temperatures
+406652	Synthesis of microwave and acoustic wave resonator filters for wireless communication systems
+406812	ZnO nanorods on the 128LN substrate for surface acoustic wave sensors	10.1109/eftf.2014.7331453
+406991	Optimization of Zinc Oxide Thin Films for Silicon Surface Acoustic Wave Resonator Applications	10.4028/www.scientific.net/amr.518-523.3772
+407003	Flexible surface acoustic wave broadband strain sensors based on ultra-thin flexible glass substrate	10.1557/adv.2016.110
+407042	Bulk Acoustic Wave Gyroscopes	10.1201/b14970-5
+407054	Functionalized Back-End Devices for (Bi)CMOS Circuits	10.1149/1.3487612
+407081	Preparation and application of sub-micron lead zirconium titanate surface acoustic wave biosensors	10.1109/inec.2010.5424928
+407191	Sensitivity simulation of surface acoustic wave ultraviolet detector by multi-physics method	10.1109/icmmt.2012.6230472
+407403	Synthesis Considerations for Acoustic Wave Filters and Duplexers Starting with Shunt Resonator
+407439	Nonlinearity in RF Acoustic Wave Devices, Review	10.1109/imws-amp54652.2022.10107279
+407502	Characterization of 3-port SAW diplexers using 2-port VNA measurements	10.1109/cas56377.2022.9934482
+407504	Optimal Design for Acoustic Wave SAW Extractor with Simple Matching Circuits	10.23919/apmc55665.2022.10000034
+407558	CO2 sensing characteristics of SAW sensor operated at high temperature	10.1117/12.2517006
+407576	A Cryogenic Low Phase Noise MEMS Oscillator Based on 433 MHz SAW Resonator	10.1109/imws-amp57814.2023.10380998
+407598	Design and Analysis of Multi-Port SAW MEMS Resonators	10.1109/mocast49295.2020.9200258
+407611	Original Cuts of Quartz Tuning Fork for Temperature Sensor Designed by Image Automatic Generator	10.1109/icsmd60522.2023.10490981
+407660	Assessment of Bulk Acoustic Wave Based Solidly Mounted Resonator (BAW-SMR) as Ozone Sensor Using ITO Sensitive Layer	10.1109/ic2e357697.2023.10262789
+407702	ZnO Nanorods Morphology Control in Hydrothermal Method and their Humidity Sensing Enhancement on AlN SAW Device	10.1109/nano58406.2023.10231276
+408160	Increasing temperature sensing resolution using multiple non-continuous cascade connected SAWRs	10.1117/12.3011035
+408210	MEMS RF Magnetoelectric FeGaB/Quartz Receivers.	10.1109/fcs.2019.8856081
+408226	Research on Low Temperature Characteristics and Application of Temperature Sensor in Alpine Region	10.1109/cieec54735.2022.9846491
+408270	High-precision SAW bandpass filtering at 1747.5 MHz for LTE applications using wavelet transform techniques	10.1038/s41598-025-27145-z
+408417	A filtering power divider with high selectivity based on surface acoustic wave resonator	10.1016/j.aeue.2025.156025
+408779	Generalized Synthesis of Double-Mode SAW Filters: A Systematic and Automated Approach	10.1109/ius62464.2025.11201609
+408783	Management of Stored Energy in Acoustic Wave Ladder Filters to Improve Yield	10.1109/imfw59690.2024.10477161
+408793	Boost the Acoustic Wave Resonator to Handle ultra-High Power Density Beyond 10 W/mm2	10.1109/ius62464.2025.11201657
+408933	Modeling the Frequency-Amplitude Characteristics of a Tunable SAW Oscillator	10.3390/chemosensors13070240
+408938	A Machine-Learning-Based Method to Accelerate the Design of SAW Filters at Different Frequency Bands	10.1109/jsen.2024.3421939
+408976	An array of bulk-acoustic-wave sensors as a high-frequency antenna for gravitational waves	10.3390/galaxies13040094
+409039	Langasite Cryogenic Pressure Sensor for Space Shuttle Fuel Tank Monitoring	10.1115/ssdm2025-152552
+409097	Challenges of Thermal Expansion Mismatch Between Microwave Acoustic Strain Sensors and Metallic Parts up to 400°C	10.1109/ius62464.2025.11201856
+409137	1 and 2-DoF AlN-on-SOI BAW Disk MEMS Resonant Sensors Operated at Contour Mode	10.1109/jsen.2024.3402101
+414994	Energy Spectrum Analysis for Optimal Design of Ultra-High Frequency (UHF) Piezoelectric Resonators Leveraging 3D FEA Dom	10.1109/ius46767.2020.9251423
+415043	Mechanical Band Gap Formation in Anisotropic CMOS Back-End-of-Line Stacks for Monolithic High-Q MEMS Resonator Confineme	10.1109/essderc53440.2021.9631769
+421689	Evaluation of acceleration-induced phase noise in surface acoustic wave devices
+421745	Radar stability self-test using bulk acoustic wave delay lines	10.1109/freq.1990.177494
+421819	A surface acoustic wave oscillator-based modulator/mixer for frequency-modulated electron nuclear double resonance spect	10.1063/1.1141583
+422037	With bulk acoustic wave resonator working
+422050	Ladder type thin film bulk acoustic wave filters
+422157	Modeling of thin film bulk acoustic wave resonators and ladder-type filter design	10.1142/9789812770165_0037
+422163	Materials, Devices Design and Applications of Thin Film Bulk Acoustic Wave Filters
+422172	Switchable and tunable bulk acoustic wave resonators based on BaxSr1-xTiO3 thin films
+422233	Bulk acoustic wave resonator, filter circuit, and method of manufacturing bulk acoustic wave resonator
+422286	Tunable/Switchable Thin Film Bulk Acoustic Wave (BAW) resonator using thin electrostrictive film under oe bias for GHz a
+422389	Low-intensity ultraviolet light detector using a surface acoustic wave oscillator based on ZnO/LiNbO3 bilayer structure	10.1088/0268-1242/22/4/c01
+422464	CMOS surface acoustic wave oscillators	10.1109/mwscas.2005.1594174
+422526	Surface Acoustic Wave Multiple Phase Shift Keying Modulator-Demodulator Circuits	10.1143/jjap.33.3021
+422678	Three operation modes of acoustic wave devices with a lateral field exictation structure	10.1109/ultsym.2008.0108
+422782	Surface acoustic wave resonator parameter extraction and oscillator design
+422835	Energy trapping in bulk acoustic wave composite resonator	10.1049/cp:19960004
+422956	The development of novel surface acoustic wave MEMS-IDT gyroscope based on standing wave mode	10.1109/sensor.2009.5285909
+422958	Design and simulation of one-port SAW resonator for wireless and high temperature application	10.1109/smelec.2008.4770268
+423036	Differential surface acoustic wave IDT gyroscope	10.1121/1.4778171
+424200	Monofrequency control of low-frequency quartz resonators by holographic interferometry	10.1109/freq.1995.484102
+425758	A perturbation model to predict thermal sensitivity of transverse waves on thin quartz plates	10.1063/1.371740
+426052	Microelectromechanical resonator-based components for wireless communications : filters and transmission lines
+426891	Design and implementation of a 1GHz CMOS resonator utilizing surface acoustic wave	10.1109/iscas.2006.1693384
+426963	Improved constraints on minimum length models with a macroscopic low loss phonon cavity	10.48550/arxiv.2304.00688
+427186	Microwave systems design for high-performance moving target indicators in radars	10.1109/22.79106
+427870	Quartz-to-Silicon Fusion Bonding for Micro Acoustic Wave Applications	10.1007/978-94-011-5010-1_34
+428465	The study of diffusion of media in the organic coating films by BAW admittance analysis	10.1002/(sici)1097-4628(19981212)70:11<2283::aid-app22>3.0.co;2-a
+428622	Synthesis of Loaded Silver 4A Zeolite Molecular Sieve with Magnetic Cores of SiO2/(γ-Fe2O3- SiO2) for Demercuration	10.4028/www.scientific.net/amr.881-883.1144
+429255	Growth and characterization of zinc oxide and PZT films for micromachined acoustic wave devices
+430006	Dedicated finite elements for electrode thin films on quartz resonators	10.1109/ultsym.2004.1417719
+430293	A study of loss in piezoelectric ceramic resonators	10.1121/1.427452
+431281	Gravitational wave detectors with broadband high frequency sensitivity - data	10.6084/m9.figshare.13352669
+432666	Bulk acoustic wave filter synthesis and optimisation for UMTS application	10.23919/eumc15266.2009.5296272
+432843	Molecular Engineering of Thin Polymer Films Prepared from Functionally-Terminated Oligomers.	10.21236/ada291681
+433521	Evidencing Dissipation Dilution in Large-Scale Arrays of Single-Layer WSe2 Mechanical Resonators	10.1021/acsaelm.4c01261
+436083	A wide-range frequency tunable SMR-CMOS oscillator for gas sensing	10.1109/icsens.2014.6984936
+436218	Frequency interferences of two-unit quartz resonator arrays excited by lateral electric fields	10.1121/1.5079653
+436917	Temperature sensor tag based on supercavity mode of dielectric resonator	10.1088/1742-6596/2015/1/012168
+437119	CSRR-SIW wireless passive high quality factor temperature sensor	10.1587/elex.21.20240241
+437380	PiezoNet and Data-Driven Models for Time-Domain Characterization of Piezoelectric Resonators	10.1109/apec48143.2025.10977530
+437634	UHF-VHF resonators using Lamb waves cointegrated with FBAR resonators
+437755	Lamb waves in BAW resonators : analysis of spurious resonances and design of resonators in the UHF-VHF range
+438002	Thickness shear vibration of ZnO thin film with dissipation	10.1109/fcs.2016.7546735
+438022	Observations of vibration shape of AT-cut quartz resonator including electric twins	10.1109/58.896146
+438063	Research on Quartz Crystal Resonator with Consideration of Support Effect
+438154	Simultaneous determination of thin-film inertia and shear stiffness using thickness-twist and face-shear modes of an AT-	10.1080/09500839.2012.718446
+438160	Quartz resonators operating with slow shear modes driven by lateral electric fields produced by surface electrodes	10.1109/spawda.2016.7829975
+438222	A finite element analysis of electrical parameters of a quartz crystal tuning fork resonator with ansys	10.1109/spawda.2013.6841149
+438424	Effects of air resistance on AT-cut quartz thickness-shear resonators	10.1109/tuffc.2013.2576
+438692	Modified Lee Plate Equations for the Vibration Analysis of Piezoelectric Plates with Consideration of Stiffness and Mass	10.1109/freq.2006.275479
+439055	Piezolectric Resonators and their Applications	10.1016/0250-6874(88)80052-0
+441075	Recent Advances in Bulk Acoustic Wave Filter Device Performance and Miniaturization
+445107	Influence of the acoustic energy distribution on the in-liquid sensitivity of thin film electroacoustic resonators	10.1109/eftf.2018.8409014
+447106	Properties and Applications of Composite Bulk Acoustic Resonators	10.1109/ultsym.1976.196749
+447312	Realization of Miniature SAW Resonators Having High Quality Factor	10.7567/jjaps.20s3.85
+455424	СВЧ-ФИЛЬТРЫ ДЛЯ АППАРАТУРЫ СПУТНИКОВОЙ СВЯЗИ	10.34832/niir.2025.18.3.003
+470417	A Novel 2D Phononic Crystal-based Laterally-excited Bulk Wave Resonator	10.1109/ius51837.2023.10306910
+471464	Acoustic wave resonator, a ladder filter and the duplexer
+471549	Modeling and Experimental Study of Bulk Acoustic Wave Resonator Sensor
+472773	The anti-plane vibration of a quartz plate with an additional partial non-uniform mass layer for acoustic wave sensing	10.1007/s00707-013-0812-7
+474048	Bulk acoustic wave (BAW) resonator
+474498	Design of high Q thin film bulk acoustic wave resonator for filter applications
+474566	Key Technology Progress of the Cavity Structure Thin Film Bulk Acoustic Wave Filter	10.15541/jim20240355
+474661	Fully Impedance-Matched High-Overtone Bulk Acoustic Wave Resonators Using 2DEG Electrodes
+474749	Low-temperature properties of low-loss macroscopic lithium niobate bulk acoustic wave resonators	10.1103/rkl6-m1cx
+474975	Bulk acoustic wave resonator and manufacturing mathod thereof, radio frequency device using bulk acoustic wave resonator
+475655	Cryogenic MEMS SAW Frequency Reference for Quantum Computing	10.1109/iws61525.2024.10713675
+475709	CMOS surface acoustic wave oscillator with low noise synchronous type readout circuits	10.1109/biocas.2012.6418508
+475935	A 433MHz OOK Wake-up Transmitter with Integrated Inverse Class E in 22 nm FD-SOI	10.23919/eumic58042.2023.10289092
+475954	Study of angular gain in lobe-like modes for annular ring bulk acoustic wave (BAW) gyroscopes	10.1109/ultsym.2019.8926002
+476025	Automated Electro-Thermal Model of Surface Acoustic Wave Filters	10.1109/ic-mam60575.2024.10539043
+476071	The Fabrication of A MEMS-based Translational Vibratory Z-Axis Gyroscope Using DRIE on the Surface and Anisotropic Etchi	10.15676/ijeei.2013.5.4.1
+476149	Energy-Trapping Characteristics of Lateral Field Excited GdCOB Crystal Bulk Acoustic Wave Devices Based on Stepped Elect	10.3390/mi14122162
+476200	In-Situ Saw/Baw Sensors Based on P(VDF-TRFE) for Strain and Temperature Measurement	10.1109/mems61431.2025.10918126
+476227	High Temperature Wireless Sensing on Aeroengine Turbine Blade Surface	10.2514/6.2019-4085
+476295	Investigation of Pure-Lateral-Field-Excitation Bulk Acoustic Wave Sensor with Different Electrodes on (yxl)89° LiNbO3 Si	10.4028/www.scientific.net/amr.791-793.545
+512971	Bulk acoustic wave resonator tuner circuit
+513000	Piezoelectric film bulk acoustic wave resonator
+513029	Bulk acoustic wave device and integration structure
+513056	Erratum to: Tuneable Film Bulk Acoustic Wave Resonators	10.1007/978-1-4471-4944-6_10
+513101	Bulk acoustic wave resonator and filter including the same
+513102	Design Optimization Method for Bulk Acoustic Wave Duplexer
+513108	Microwave/RF Filters based on Bulk Acoustic Wave Resonators
+513229	Method for preparing piezoelectric film bulk acoustic wave resonator
+513254	Film bulk acoustic wave resonator of preset cavity type SOI substrate
+513269	Surface acoustic wave stabilized oscillators: Additional aging results
+513287	Research on Nano-crystalline PZT Film Stacked Bulk Acoustic Wave Filter
+513304	Bulk acoustic wave resonator based on microfabricated vertical structure
+513325	Thin film piezoelectric acoustic wave resonator and high frequency filter
+513341	Using the same filter and the acoustic wave filter of the antenna duplexer
+513343	Investigation of spurious waves in thin-film bulk acoustic wave resonators	10.1109/ultsym.2004.1418151
+513353	Piezoelectric ZnO Thin Film based Film Bulk Acoustic wave Resonator (FBAR)
+513360	Layout design and simulation of a radio frequency bulk acoustic wave filter
+513362	Simulation and Design of Film Bulk Acoustic Wave Coupling Resonator Filters
+513373	Experimental Validation of Novel Bulk Acoustic Wave Sensor Read-Out Circuit	10.1109/icsict.2016.7998671
+513379	Bulk Acoustic Wave resonator having a bridge formed in a piezoelectric layer
+513399	Radio-frequency bulk acoustic wave duplexer with a differential receiver port
+513418	Switchable and Tunable Ferroelectric Bulk Acoustic Wave Resonators and Filters
+513466	Switchable and Tunable Bulk Acoustic Wave Devices Based on Ferroelectric Material
+513472	Laterally coupled bulk acoustic wave filter with improved passband characteristics
+513492	A temperature-compensation capability can be adjusted piezo acoustic wave resonator
+513541	With bulk acoustic waves working BAW filter, manufacturing method thereof and duplexer
+513566	Tunable BiFeO3-BaTiO3 thin film bulk acoustic wave resonators for microwave applications
+513568	Lateral mode intrinsically switchable barium titanate film bulk acoustic wave resonators
+513626	Gallium Nitride Bulk Acoustic Wave Resonators with Embedded Metal-Silicon Dioxide Structures
+513638	Finite Element Modeling and Simulations of Film Bulk Acoustic Wave Coupling Resonator Filters
+513661	6-4-2009 CAREER : Acoustic Wave Filters for High Frequency Wireless Communication Applications
+513731	Lateral bulk acoustic wave resonator, preparation method and application of the resonator oscillator
+513747	Development of tunable film bulk acoustic wave resonator (FBAR) utilizing BiFeO3-BaTiO3 multiferroics
+513758	Having a body restructuring of mass acoustic wave resonators and applied to bulk acoustic wave filter
+513769	Fabrication technology for monolithic integration of film bulk acoustic wave resonator on CMOS circuit
+513793	Bulk Acoustic Wave Resonator aufweisend eine innerhalb einer piezoelektrischen Schicht gebildeten Brücke
+513872	Fabrication of ferroelectrics based MEMS structures for electronically switchable bulk acoustic wave resonators
+513876	The radio frequency device BAW resonator and a manufacturing method thereof using a bulk acoustic wave resonator
+513892	A Bulk Acoustic Wave resonator having a piezoelectric layer doped with improved piezoelectric characteristics has
+513899	Design considerations for tunable bulk acoustic wave resonators based on paraelectric phase BaxSr1-xTiO3 thin films
+513968	High Q-factor Ba0.25Sr0.75TiO3 thin film bulk acoustic wave resonators: growth conditions and correlations with microstr
+513998	Characterization of the First Order Nonlinear Stiffened Elasticity of the Piezoelectric Layer in Bulk Acoustic Wave Reso
+514006	New Calibration Method for Experimental Study of the Nonlinear Behavior of a Bulk Acoustic Wave Resonator Subject to a H
+514012	Enhanced tunable performance of high Q-factor Ba x Sr 1 2 x TiO 3 film bulk acoustic wave resonators andrei vorobiev and
+514178	Functional Radio Frequency Acoustic Wave Devices: Current Status and Future Prospects	10.1587/essfr.4.192
+514382	Temperature compensated super-high-frequency (2-8 GHz) surface acoustic wave devices	10.1109/vlsi-tsa.2017.7942461
+514465	Towards Improved Manufacturing Yield of Acoustic-Wave Ladder- Type Filters	10.1109/mwsym.2018.8439470
+514477	Construction analysis for inherent reliability evaluation of surface acoustic wave filters	10.1109/icept.2013.6756654
+514587	Comparison of different operational modes on LiTaO3 LFE bulk acoustic wave sensors	10.1109/spawda.2011.6167194
+514636	Transparent graphene-AZO/ZNO/glass surface acoustic wave device for electronics and lab-on-a-chip applications	10.1109/memsys.2018.8346487
+514766	GHz surface acoustic wave ultraviolet sensor based on photo-conductive lamellar Molybdenum Disulfide	10.1109/transducers.2017.7994306
+514841	Temperature control circuit for surface acoustic wave (SAW) resonators	10.31436/iiumej.v12i2.47
+514849	Design of RF power divider/combiner based on surface acoustic wave technology	10.1109/ultsym.2017.8092690
+514866	Transparent ZnO/glass surface acoustic wave based high performance ultraviolet light sensors	10.1088/1674-1056/24/5/057701
+514903	A brief view of the current state of the development and aging performance of fixed frequency surface acoustic wave (SAW	10.1109/spawda.2012.6464026
+514945	Hydrothermal growth of titania nanowires for SAW device sensing area	10.1051/epjconf/201716201056
+515037	Measurements and modeling of temperature compensated surface acoustic wave resonators	10.1109/apace.2010.5720105
+515187	High temperature piezoelectric bulk acoustic wave mass sensor for thermogravimetric analysis of nano-layer polymer	10.1109/nano.2017.8117353
+515282	Multi-hard-objective optimum design of surface acoustic wave duplexers using adaptive differential evolution	10.1109/cinti.2014.7028709
+515317	A Micro-Electro-Mechanical System-based bulk acoustic wave piezoelectric disk resonator for detecting z-axis rotation ra	10.1007/s12204-015-1623-x
+515576	Process development on synthesizing zinc oxide nanorods and fabrication of IDT finger electrodes for surface acoustic wa	10.1109/rsm.2011.6088347
+515689	Hybrid systems with bulk acoustic wave resonators
+515720	Invited Talk : Bulk acoustic wave filter material for 5G smartphone
+515724	Intrinsically Switchable Ferroelectric BST Bulk Acoustic Wave Devices
+515736	Design, fabrication and characterization of Bulk Acoustic Wave Resonators
+515753	Epitaxial ZnO films on LiNbO3 substrates for surface acoustic wave applications
+515756	Design of MEMS Based Thin Film Bulk Acoustic Wave Resonator for PCS Application
+515865	Proposal of a Hybrid Structure Acoustic Wave Filter for Improving Quality of the Output Signal in the GSM 900 Band
+515888	The application of bulk acoustic wave (BAW) resonators for the in-situ investigation of polymer electrolytes and high te
+515933	Ultraviolet photodetector on the ZnS-ZnO structure with a surface acoustic wave	10.17586/1023-5086-2019-86-03-68-71
+516063	Ultraviolet photodetector based on a ZnS-ZnO structure with a surface acoustic wave: publisher’s note	10.1364/jot.86.000603
+516211	Surface Acoustic Wave H2 and O2 Sensors Based on Conducting Metal Oxides/Langasite for Elevated Temperature Applications	10.1109/ius46767.2020.9251420
+516265	Piezoelectric-Thermal Co-Simulation of Bulk Acoustic Wave Devices	10.1109/apcap56600.2022.10069561
+516486	System Analysis of a Wake-Up Receiver Based on Surface Acoustic Wave Correlator	10.23919/ursi-at-rasc.2018.8471531
+516487	Design of zinc oxide-based surface acoustic wave sensors using a graphene electrode	10.7567/1347-4065/aaec17
+516524	Modal Shift Characterization of LiNbO3 Thick-Film Surface Acoustic Wave Temperature Sensor	10.1109/powermems63147.2024.10814352
+516757	Surface Acoustic Wave Filters	10.1201/9781003069201-27
+516765	Low-Power Low-Data-rate Wireless PPM Receiver Based on 13-Bits Barker Coded SAW Correlator with Scalable Data-rate and S	10.1109/iscas48785.2022.9937253
+516856	Higher-Order Overtone Thickness-Shear Vibrations of Multilayered Thin-Film Acoustic Wave Resonators and Angular Rate Sen	10.20855/ijav.2019.24.11147
+516860	Asynchronous STW resonators with the high quality factor and reduced sizes	10.18127/j00338486-202307-14
+517091	Performance Analysis of a Differential Pair Oscillator with SAW Sensor in Feedback Loop	10.1109/inscit59673.2023.10258491
+517184	A Dual-Mode AZO-Based Surface Acoustic Wave Temperature Sensor in Single-Phase Unidirectional Transducer Configuration	10.1109/sensors59705.2025.11330779
+517232	Windowing Functions for Improving the Frequency Response of Linear Matched Surface Acoustic Wave (SAW) Filters	10.1109/ic3sis54991.2022.9885365
+517270	Mitigating Humidity Interference of Surface Acoustic Wave Ultraviolet Sensor With Hexamethyldisiloxane-Silica Nanopartic	10.1109/jsen.2024.3480108
+517356	The Notch Filter on Surface Acoustic Wave on Base of Single Phase Unidirectional Transducers	10.17587/nmst.22.493-500
+517601	Гребінчастий фільтр на ПАХ - резонаторі біжучої хвилі	10.20535/2617-0965.2020.3.3.198605
+517905	Parametric Optimization of Thin Film Bulk Acoustic Wave Resonator Operating above 5 GHz	10.1080/03772063.2025.2600564
+517926	ZnO-based bulk acoustic wave transducers optimization for gigahertz-frequency applications	10.1016/j.sna.2025.117340
+518424	A Narrow Band Surface Acoustic Wave Filter Based on 112°XY-LiTaO3	10.1109/edssc64492.2025.11182820
+518675	Feedback Oscillation Circuits for High-Frequency Surface Acoustic Wave Device	10.1109/eei63073.2024.10696586
+518783	Automation of Surface Acoustic Wave Bandpass Filter Design	10.1109/cts67336.2025.11196438
+518802	Revolutionize Bulk Acoustic Wave Gyroscopes through the Exploitation of Topological Interface States	10.1109/ius62464.2025.11201319
+518853	A High-Sensitivity Temperature/Strain Sensor Based on a Single-Port SAW Resonator Featuring On-Chip Compensation Capabil	10.1109/transducers61432.2025.11111015
+518966	High Quality Factor Surface Acoustic Wave Temperature Sensor with Impedance Adjustment	10.1109/sensors60989.2024.10784999
+518974	High Temperature-Frequency Coefficient Achived in a Fully Flexible Surface Acoustic Wave Temperature Sensor	10.1109/transducers61432.2025.11109580
+518998	SAW pressure sensor based on 128° Y-X-cut lithium niobate ferroelectric thin film with XGBoost temperature compensation	10.1209/0295-5075/adc153
+519001	A high-quality dual-port surface acoustic wave intermediate frequency filter	10.1088/1361-6439/ae258c
+519226	The Design of SAW Filters With CNN Modeling and Cuckoo Search (CS) Optimization	10.1109/ic-mam60575.2024.10539045
+519315	ECM Approach for Filter Design-Based Wavelet Transform Using SAW	10.21608/ijisd.2024.283528.1046
+519349	Recent Advances in Modeling AE-Effect Magnetic Field Sensors	10.1109/intermagshortpapers61879.2024.10576936
+519378	A Systematic Co-synthesis Methodology for Mixed SAW Ladder-DMS Filters	10.1109/imfw64610.2026.11419011
+519416	Bimodal Surface Acoustic Wave Sensor Based on Vanadium-Doped Zinc Oxide Film for High-Precise Pressure Measurement Enabl	10.1109/sensors60989.2024.10784604
+519585	Vibration Study of Eccentric Electrode Quartz Crystal Resonator	10.1109/iccste65902.2025.11138349
+519720	On the design of passive dispersive filters for analog signal processing applications	10.2298/fuee2404639m
+519836	The high-Q STW resonators. Calculation methods and application in self-oscillators	10.7868/s3034500625030056
+519967	AlN and LGS Surface Acoustic Wave Resonators for Passive Wireless High-Temperature Sensing	10.1109/jsen.2026.3694540
+520061	The Fabrication and Characterization of Surface-Acoustic-Wave and Resistive Types of Ozone Sensors Based on Zinc Oxide: 	10.3390/s25092723
+520074	Investigating the Effects of Irradiation on the Performance of Carbyne-Based Surface Acoustic Wave Sensors	10.1109/miel66332.2025.11261102
+520135	A surface acoustic wave tag utilizing a multilayer structure of SiO2/Pt/128°YX-LiNbO3 for operation at 600 °C	10.1038/s41378-025-01084-1
+520427	Temperature compensation of surface acoustic wave strain sensors on 122° X-cut lithium tantalate substrate at high tempe	10.1088/1361-6439/ae4e38
+520483	Novel Surface Acoustic Wave Strain Sensor with Enhanced High-Temperature Performance and Resistance to Aging	10.1088/1742-6596/2822/1/012117
+520633	Metal oxide-decorated AlN surface acoustic wave sensors for rapid room-temperature detection of NH₃ and NO₂	10.1117/12.3090365
+520646	Structural Determinants of Acoustic Robustness: A Comparison of Piezoelectric Beam and Electrostatic Tuning-Fork Gyrosco	10.1109/tim.2026.3674240
+520821	Microwave acoustoelectronic sensor on a diamond substrate for the study of molybdenum oxidation.	10.1016/j.ultras.2025.107842
+520858	Stress Reduced Embedded Die Substrate Structure Fabricated for Heterogeneous Integration Using Selective Laser Ablation	10.4071/001c.116541
+537343	VHF RADIO PATH WITH INTERMEDIATE FREQUENCY FILTER AND FREQUENCY DETECTOR ON SURFACE ACOUSTIC WAVES	10.18524/1815-7459.2023.2.282729
+558991	A family of surface acoustic wave filter for direct broadcasting satellite receiver	10.1109/icce.1988.10781
+559194	A new window function to synthesize a surface acoustic wave bandpass filter	10.1121/1.2025633
+559277	Techniques for the Search of Optimum Planar Bulk Acoustic Wave Devices	10.1080/03772063.1989.11436831
+559475	A novel surface acoustic wave resonator for compact, low-cost oscillators	10.1109/ultsym.1990.171332
+560034	Design of film bulk acoustic wave resonator
+560044	Film Bulk Acoustic Wave Filters using PbTiO_3
+560059	AlN thin film for bulk acoustic wave resonator
+560076	A1N thin film for bulk acoustic wave resonator.
+560097	Wideband Flim Bulk Acoustic Wave Resonator Module
+560107	Filter device using a bulk acoustic wave resonator
+560120	Tunable mems film bulk acoustic wave microresonator
+560123	Theory and Simulation of Bulk Acoustic Wave Filters
+560135	Surface Micromachining of Bulk Acoustic Wave Filters
+560163	Design and Simulation of a Bulk Acoustic Wave Filters
+560179	Filter assembly with two bulk acoustic wave resonators
+560202	Reducing second harmonics in bulk acoustic wave filters
+560252	High Frequency Surface Acoustic Wave Resonators on Silicon	10.1142/9789812810779_0046
+560269	Research on 1.6 GHz Thin Film Bulk Acoustic Wave Resonator
+560277	Electrical Tuning Of Composite Bulk Acoustic Wave Resonator	10.1109/isswas.1994.662480
+560331	Study on Bulk Acoustic Wave Ladder Filter Using AlN Thin Film
+560349	Film-bulk acoustic wave resonator with motion plate and method	10.1121/1.3099525
+560360	Film bulk acoustic wave resonator using surface micromachining.
+560361	With bulk acoustic waves working device with coupled resonators
+560369	Nonlinear effects in ZnO thin film bulk acoustic wave resonator
+560381	Film bulk acoustic wave resonator and manufacturing method of it
+560386	Film bulk acoustic wave resonator and preparation method thereof
+560439	Bulk acoustic wave filter with reduced nonlinear signal distortion
+560476	Resonator bulk acoustic waves with improved lateral mode suppression
+560497	Fabrication of acceleration insensitive bulk acoustic wave resonators
+560498	Film Bulk Acoustic Wave Resonators composed of PbTiO_3SiO_2 structure
+560501	With bulk acoustic waves working circuit and component to the circuit
+560527	The design of temperature-compensated surface acoustic wave oscillator
+560533	Study on Bulk Acoustic Wave Microwave Delay Line with High Reliability
+560556	Analysis on Parameter Optimization of Film Bulk Acoustic Wave Resonator
+560574	With bulk acoustic wave resonator and working circuit with the resonator
+560590	GHz Band Film Bulk Acoustic Wave Filters Using Reduced Piezoelectric Area
+560628	Bilaterally symmetrical operable filter with bulk acoustic wave resonators
+560671	Numerical analysis of bragg reflector type film bulk acoustic wave resonator
+560672	Film Bulk Acoustic Wave Resonators composed of Pt/PbTiO_3/Ir/SiO_2 structure
+560680	Bulk acoustic wave resonator and filter apparatus and a communication device
+560701	Bulk acoustic wave resonator and the production method and the filter circuit
+560741	evelopment of 2 . 4-GHz film bulk acoustic wave lter for wireless communication
+560768	Thermoelastic influence on the performance of film bulk acoustic wave resonators
+560792	Circuit comprising a resonator and the resonator operating with bulk acoustic wave
+560823	ACCOMPLISHMENT OF 2.4GHZ FILM BULK ACOUSTIC WAVE FILTERS FOR WIRELESS COMMUNICATION
+560843	CAREER: Acoustic Wave Filters for High Frequency Wireless Communication Applications
+560974	Tuning method and system therefor in bulk acoustic wave resonators and filters wafer level
+561020	Effect of OP-amp Phase Margin on SC SigmaDelta Modulator with Bulk Acoustic Wave Resonators.
+561068	Thin film bulk acoustic wave resonator (FBAR) with an air gap and manufacturing method therefor
+561127	Bulk acoustic wave filter with a roughened substrate bottom surface and method of fabricating same	10.1121/1.2185036
+561166	Film bulk acoustic wave resonator wafer and method of fabricating a film bulk acoustic wave resonator
+561169	Bulk surface acoustic wave resonator with two piezoelectric layers as a balun in filter and duplexers
+561175	Structural and electrical characteristics of ZnO film for application in bulk acoustic wave resonator
+561190	Kajian Teknologi dan Mekanisme Kerja Film Bulk Acoustic Resonator (FBAR) Pada Bulk Acoustic Wave (BAW)
+561215	Multi resonator bulk acoustic wave filters with acoustic mirrors that are patterned mounted solid basis
+561264	Finite-Difference Time-Domain Method for the Numerical Analysis of Thin-Film Bulk Acoustic Wave Resonators
+561320	Bulk acoustic wave device having semiconductor layer, and corresponding series and parallel tunable BAW device
+561333	Bulk acoustic wave resonator having a means for suppressing the passband ripple in the bulk acoustic wave filter
+561400	Thin film piezoelectric vibrator and the film bulk acoustic wave resonators and the high frequency filter using the same
+561401	Numerical modeling of thin-film bulk acoustic wave resonators using crank-nicolson finite-difference time- domain method	10.1109/aps.2007.4396528
+561419	Development of High Frequency Surface Acoustic Wave Devices Using MOCVD ZnO Piezoelectric Thin Films on Sapphire Substra
+561464	The film bulk acoustic wave resonator (fbar) apparatus, a method for producing a suspension-type device and a suspension
+561500	Integrated filter and a manufacturing method thereof a thin film bulk acoustic resonator and a surface acoustic wave res
+561513	Fabrication and Characterization of Air Gap Type Thin Film Bulk Acoustic Wave Resonator Using Deep Silicon Etching Proce	10.1149/ma2007-02/34/1547
+561552	Bulk acoustic wave resonator, a filter using a bulk acoustic wave resonator, a high frequency module, and oscillator usi
+561574	ECCTD ’ 01-European Conference on Circuit Theory and Design , August 28-31 , 2001 , Espoo , Finland Transmission Line Ba
+561609	Preparation of macroporous BaCO3 films for NOx detection by bulk acoustic wave resonator	10.14853/pcersj.2004f.0.288.0
+561688	Using quad-phase surface acoustic wave filters as power divider=combiner for RF power amplifiers	10.1049/el:20072911
+561703	Predictions and measurement of mass loading effects on quartz bulk acoustic wave resonators	10.1109/freq.2006.275381
+561743	Periodic pulse generator employing a driven unlocked surface acoustic wave oscillator	10.1049/el:19940693
+561916	Research on piezoelectricity materials films of MEMS surface acoustic wave gas sensor	10.1117/12.840328
+562152	Acceleration Sensitivity and Mode Shape Relationship Tests of Voltage Controlled Surface Acoustic Wave Oscillator.	10.21236/ada299044
+562160	315 Robust Optimum Design of Surface Acoustic Wave Filter	10.1299/jsmedmc.2003._315-1_
+562173	1 /spl mu/m CMOS programmable surface acoustic wave filter integrated circuit	10.1109/icsict.2001.982095
+562206	Study of Electrostatic Discharge Durability for Surface Acoustic Wave Module	10.1143/jjap.44.4523
+562208	Modeling of the bulk acoustic wave effects of electrode thin films in piezoelectric resonators	10.1121/1.4780292
+562219	Suppression of reflection coefficients of surface acoustic wave filters by using quadrature hybrids	10.1109/tuffc.2006.124
+562389	A CMOS IC for RF programmable surface acoustic wave filter	10.1109/aps.2001.958866
+562416	Optimum Design of Balanced Surface Acoustic Wave Filters Using Evolutionary Computation	10.5772/9615
+563998	Characteristics of ZnO thin film for surface acoustic filters
+566428	Bulk Acoustic Wave MEMS Resonators	10.1007/978-90-481-9751-4_100094
+566527	Bulk Acoustic Wave (BAW) resonators and filters
+566650	On Universal Modeling of the Bulk Acoustic Wave Devices	10.5772/53191
+567541	Origin and control of spurious Lamb wave resonances in Bulk Acoustic Wave (BAW) resonators
+570819	Self-assembled inorganic tubular nanomembrane piezoelectrics for acoustic wave resonators
+571155	Tuning property of varacter inserted MNM and its application
+572838	Low Noise Analog Receiver Design for NMR Logging Tool
+573151	Resonant Coupled Line Driven Highly Selective Microwave Sensor Design	10.1109/lmwt.2025.3601401
+573868	A 2-6 THz Heterodyne Receiver Array for SOFIA
+573933	Effective Permeability of 2D-Lattice of Dielectric Resonators	10.1142/9789812701718_0052
+574275	Chapter 8. Theoretical Investigation of Force-frequency and Electroelastic Effects of Thickness Mode Langasite Resonator	10.1515/9783110297997.255
+574284	A cryogenic temperature sensor using the fluorescent decay time of CaF/sub 2/:Yb/sup 2+/ and SrF/sub 2:Yb/sup 2+/ crysta	10.1109/cleoe.1994.636655
+575370	The spectrum of whispering-gallery modes with large azimuthal indexes in thin disk dielectric resonators	10.1134/s1064226908030054
+575897	Zero-Power ScAIN PiezoMEMS Receiver Arrays for Voice and Broadband Acoustic Wakeup Sensing	10.1109/ius62464.2025.11201340
+577329	Investigation of spurious resonances in thin film bulk acoustic resonators	10.1109/ultsym.2004.1418151
+577538	High-Frequency Vibrations of Piezoelectric Film Bulk Acoustic Resonators Under Complex Initial Stress-Strain Biasing Sta	10.2139/ssrn.4799331
+577662	Supplementary document for Microwave-to-optical conversion using lithium niobate thin-film acoustic resonators - 4146202	10.6084/m9.figshare.9794846.v1
+577989	Novel High Frequency, Temperature Stable, Quartz Gyroscopes	10.1007/978-90-481-9893-1_25
+578397	Analyzing thickness shear vibration of ZnO thin film with a viscoelastic layer	10.1109/spawda.2015.7364526
+578453	Design of the optimal structure of withdrawal weighted SAW transverse filters	10.1109/ultsym.1999.849357
+578497	A new trapped mode caused by local defect or thermal inhomogeneity	10.1109/spawda.2013.6841113
+578514	Electrically forced thickness-shear and flexural vibrations of rectangular piezoelectric plates of rotated Y-cut quartz 	10.1109/spawda.2009.5428975
+578555	The antiplane vibration of mass sensor with an inhomogeneous weak interface	10.1109/spawda.2011.6167264
+578559	Effects of electrode inertia and stiffness on vibration of piezoelectric plate with dissipation	10.1109/freq.2010.5556304
+579113	A calculation and validation of electrical resistance of quartz crystal resonators with structural viscosity	10.1109/ultsym.2014.0492
+579396	A Comsol analysis of packaging structures and parameters of quartz crystal resonators	10.1063/1.5002520
+580275	Résonateurs à ondes acoustiques guidées sur miroir de Bragg pour communications radio-fréquences
+580408	The Calculation of Electrical Properties of Quartz Crystal Resonators with Parallel Finite Element Analysis Based on the	10.3970/icces.2011.017.089
+580418	The propagation of Rayleigh waves in layered piezoelectric structures with viscosity	10.1109/freq.2010.5556306
+580667	High Quality Factor MBE-grown Aluminum on Silicon Planar Resonators
+585204	A two-dimensional polynomial modeling for bulk acoustic wave resonators
+585820	Temperature Coefficients of Quartz at Cryogenic Temperature	10.1109/fcs.2017.8088959
+586536	Resonant piezoelectric force sensor using two bending differential modes	10.1109/isie.2011.5984347
+586668	Improved Constraints on the Minimum Length with a Macroscopic Low Loss Phonon Cavity	10.1103/physrevd.108.102006
+588720	Etude de la fiabilité de composants BAW pour des applications RF
+588800	Résonateurs à haute fréquence à ondes de volume en réalisatin MEMS sur tranche silicium
+588995	Résonateurs à Ondes Acoustiques Guidées sur Miroir de Bragg	10.70675/6e888b20z0161z4c43z94c5z335fe50be194
+589316	Frequency Design of Passive Electronic Filters: a Modern System Approach
+589634	Développement d'architectures de filtres à base de résonateurs à ondes acoustiques de volume et contribution à l'intégra
+591418	Co-intégration d'un filtre à ondes de surface avec un amplificateur d'entrée de faible bruit sur Si pour téléphone mobil
+591809	Low dimensional carboneceous mechanical resonators
+592461	Structures piézoélectrique à fort coefficient de couplage pour des applications MEMS
+592759	Résonateurs à ondes acoustiques de volume piégées à très basses température : Applications à l'optomécanique	10.70675/4e77d6fez8079z44c6z8591z6f09d3550ab7
+603791	Opto-acoustical filter based on phoxonic crystal ring resonator (Research Article)
+604354	Comparative study of fully-dielectric acoustic reflectors in solidly mounted resonators	10.1109/ius52206.2021.9593421
+611506	SHF filters in spacecraft antenna-feeder systems
+611746	Some Vibration Patterns of Thick Barium Titanate Disks	10.1121/1.1917535
+611959	Correspondence: Piezoelectric crystals
+612697	Dislocation Relaxations and Anelasticity of Crystal Quartz at Low Temperatures	10.1121/1.1918018

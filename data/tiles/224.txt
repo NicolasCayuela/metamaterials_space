@@ -1,0 +1,760 @@
+357	Parallel convolutional processing using an integrated photonic tensor core	10.1038/s41586-020-03070-1
+896	Inference in artificial intelligence with deep optics and photonics	10.1038/s41586-020-2973-6
+2584	Photonic matrix multiplication lights up photonic accelerator and beyond	10.1038/s41377-022-00717-8
+4742	Lithography-free reconfigurable photonic processor	10.1038/s41566-023-01253-6
+8669	“Zhores” - Petaflops supercomputer for data-driven modeling, machine learning and artificial intelligence installed in S	10.1515/eng-2019-0059
+9683	Period-one oscillation for photonic microwave transmission using an optically injected semiconductor laser.	10.1364/oe.15.014921
+10478	Novel frontier of photonics for data processing-Photonic accelerator	10.1063/1.5108912
+10568	Predicting ultrafast nonlinear dynamics in fibre optics with a recurrent neural network	10.1038/s42256-021-00297-z
+11783	An integrated large-scale photonic accelerator with ultralow latency	10.1038/s41586-025-08786-6
+14736	Photonic In-Memory Computing Primitive for Spiking Neural Networks Using Phase-Change Materials	10.1103/physrevapplied.11.014063
+14849	In-memory photonic dot-product engine with electrically programmable weight banks	10.1038/s41467-023-38473-x
+15987	A Survey on Deep Learning Hardware Accelerators for Heterogeneous HPC Platforms	10.1145/3729215
+20869	Autonomous agents from self-control to autonomy	10.5860/choice.33-3245
+21239	1000x Faster Camera and Machine Vision with Ordinary Devices	10.1016/j.eng.2022.01.012
+25695	A Survey on Silicon Photonics for Deep Learning	10.1145/3459009
+28565	AI and ML Accelerator Survey and Trends	10.1109/hpec55821.2022.9926331
+29593	Scaling up silicon photonic-based accelerators: Challenges and opportunities	10.1063/5.0070992
+31576	1000× Faster Camera and Machine Vision with Ordinary Devices	10.1016/j.eng.2022.01.012
+31957	Scaling Up Silicon Photonic-based Accelerators: Challenges and Opportunities, and Roadmapping with Silicon Photonics 2.0	10.1063/5.0070992
+34661	Tantalum Pentoxide (Ta2o5 and Ta2o5-X)-Based Memristor for Photonic In-Memory Computing Application	10.2139/ssrn.4238544
+37707	A Photonic In-Memory Computing primitive for Spiking Neural Networks using Phase-Change Materials	10.1103/physrevapplied.11.014063
+38627	Scalable and compact photonic neural chip with low learning-capability-loss	10.1515/nanoph-2021-0521
+39514	Photonic generation of microwave signal using a dual-wavelength single-longitudinal-mode fiber ring laser	10.1109/tmtt.2005.863064
+40155	High-speed and energy-efficient non-volatile silicon photonic memory based on heterogeneously integrated memresonator	10.1038/s41467-024-44773-7
+41651	Parallel Programming of an Arbitrary Feedforward Photonic Network	10.1109/jstqe.2020.2997849
+43291	Photonic-Electronic Integrated Circuits for High-Performance Computing and AI Accelerators	10.1109/jlt.2024.3427716
+43446	The performance of analog photonic links employing highly compressed erbium-doped fiber amplifiers	10.1109/tmtt.2006.877065
+48721	Silicon Photonics for Artificial Intelligence Acceleration : HotChips 32	10.1109/hcs49909.2020.9220525
+56860	Silicon-based optoelectronics for general-purpose matrix computation: a review	10.1117/1.ap.4.4.044001
+58675	Quantifying Power in Silicon Photonic Neural Networks	10.1103/physrevapplied.17.054029
+61066	Multi-Addressed Fiber Bragg Structures for Microwave-Photonic Sensor Systems	10.3390/s20092693
+62616	Chalcogenide phase-change devices for neuromorphic photonic computing	10.1063/5.0042549
+63841	Stimulated Brillouin scattering gain bandwidth reduction and applications in microwave photonics and optical signal proc	10.1117/1.oe.55.3.031110
+63865	Atomic Scale Photodetection Enabled by a Memristive Junction.	10.1021/acsnano.8b01811
+64114	Integrated lithium niobate photonic computing circuit based on efficient and high-speed electro-optic conversion	10.1038/s41467-025-62635-8
+64358	Non-coherent photonic frequency-multiplexed access networks	10.1109/65.21905
+65600	High sensitivity axial strain and temperature sensor based on dual-frequency optoelectronic oscillator using PMFBG Fabry	10.1364/oe.25.014106
+65727	Analog Photonics Computing for Information Processing, Inference, and Optimization	10.1002/qute.202300055
+67806	High-quality photonic sampling streams from a semiconductor diode ring laser	10.1109/3.992552
+69085	Chip-Scale Optical Matrix Computation for PageRank Algorithm	10.1109/jstqe.2019.2943347
+72787	Fiber Optic Sensor Based on Vernier Microwave Frequency Comb	10.1109/jlt.2019.2917397
+72897	Physics and artificial intelligence: illuminating the future of optics and photonics	10.1117/1.ap.6.5.050500
+76896	On-Chip Programmable Nonlinear Optical Signal Processor and Its Applications	10.1109/jstqe.2020.2998073
+78918	On-Chip Hardware Accelerator for Automated Diagnosis Through Human-Machine Interactions in Healthcare Delivery	10.1109/tase.2018.2832454
+79070	Intelligent Photonics: A Disruptive Technology to Shape the Present and Redefine the Future	10.1016/j.eng.2024.08.016
+81258	SPACX: Silicon Photonics-based Scalable Chiplet Accelerator for DNN Inference	10.1109/hpca53966.2022.00066
+84148	High-Frequency Fiber Bragg Grating Sensing Interrogation System Using Sagnac-Loop-Based Microwave Photonic Filtering	10.1109/lpt.2009.2014077
+86088	Modelling and record technologies of address fiber Bragg structures based on gratings with two symmetrical pi-phase shif	10.1088/1742-6596/1368/2/022048
+87077	Realization of an integrated coherent photonic platform for scalable matrix operations	10.1364/optica.507525
+88811	Reconfigurable application-specific photonic integrated circuit for solving partial differential equations	10.1515/nanoph-2023-0732
+91528	Photonic Integrated Reconfigurable Linear Processors as Neural Network Accelerators	10.3390/app11136232
+94422	Modeling Silicon-Photonic Neural Networks under Uncertainties	10.23919/date51398.2021.9474000
+94538	Matrix eigenvalue solver based on reconfigurable photonic neural network	10.1515/nanoph-2022-0109
+97034	Comprehensive Non-volatile Photo-programming Transistor Memory via a Dual-Functional Perovskite-Based Floating Gate.	10.1021/acsami.1c03402
+97445	Sensitivity-enhanced microwave-photonic optical fiber interferometry based on the Vernier effect.	10.1364/oe.426966
+97454	Multilevel Photonic Transistor Memory Devices Based on 1D Electrospun Semiconducting Polymer /Perovskite Composite Nanof	10.1002/admt.202100080
+97548	Photonic Neural Network Fabricated on Thin Film Lithium Niobate for High-Fidelity and Power-Efficient Matrix Computation	10.1002/lpor.202400565
+98239	Waveguide-Type Optical Circuit for Recognition of Optical QPSK Coded Labels in Photonic Router	10.1109/jlt.2008.929412
+100557	Photon-Memristive System for Logic Calculation and Nonvolatile Photonic Storage	10.1002/adfm.202002945
+100709	Complex-valued matrix-vector multiplication using a scalable coherent photonic processor	10.1126/sciadv.ads7475
+103936	SONIC: A Sparse Neural Network Inference Accelerator with Silicon Photonics for Energy-Efficient Deep Learning	10.1109/asp-dac52403.2022.9712530
+105238	Digital optical processing of optical communications: towards an Optical Turing Machine	10.1515/nanoph-2016-0145
+107516	Optical Neural Networks: The 3D connection	10.1051/photon/202010434
+111311	Scaling Deep-Learning Inference with Chiplet-based Architecture and Photonic Interconnects	10.1109/dac18074.2021.9586311
+114806	Autonomous Computing Materials.	10.1021/acsnano.0c09556
+115221	High-precision strain-insensitive temperature sensor based on an optoelectronic oscillator.	10.1364/oe.27.037532
+115353	SPRINT: A High-Performance, Energy-Efficient, and Scalable Chiplet-based Accelerator with Photonic Interconnects for CNN	10.1109/tpds.2021.3139015
+119376	Microwave-Photonic Sensory Tire Control System Based on FBG	10.1109/sosg.2019.8706790
+121922	A novel approach to Fabry-Pérot-resonance-based lens and demonstrating deep-subwavelength imaging	10.1038/s41598-020-67409-4
+124078	All-Photonic Artificial Neural Network Processor Via Nonlinear Optics	10.48550/arxiv.2205.08608
+124125	Experimental evaluation of digitally-verifiable photonic computing for blockchain and cryptocurrency	10.48550/arxiv.2205.08512
+124284	PZT optical memristors	10.1038/s41467-025-61536-0
+128631	Addressed FBG-structures for tire strain measurement	10.1117/12.2523849
+128969	Photonic Tensor Core with Photonic Compute-in-Memory	10.1364/ofc.2022.m2e.4
+129047	Large-Scale Integrated Photonic Device Platform for Energy-Efficient AI/ML Accelerators	10.1109/jstqe.2025.3527904
+129053	Ferroelectric Optical Memristors Enabled by Non-Volatile Electro-Optic Effect	10.1002/adma.202417658
+133233	Ascend: A Scalable and Energy-Efficient Deep Neural Network Accelerator With Photonic Interconnects	10.1109/tcsi.2022.3169953
+133578	All-Optical Implementation of the Ant Colony Optimization Algorithm	10.1038/srep26283
+133805	Introducing pinMOS Memory: A Novel, Nonvolatile Organic Memory Device	10.1002/adfm.201907119
+133940	Two-layer integrated photonic architectures with multiport photodetectors for high-fidelity and energy-efficient matrix 	10.1364/oe.457258
+134009	On the effect of the thermal cross-talk in a photonic feed-forward neural network based on silicon microresonators	10.3389/fphy.2022.1093191
+139274	Photonic Switched Optically Connected Memory: An Approach to Address Memory Challenges in Deep Learning	10.1109/jlt.2020.2975976
+139489	Metropolitan Area Network Model Design Using Regional Railways Information for Beyond 5G Research	10.1587/transcom.2022ebn0001
+139518	Energy efficient photonic memory based on electrically programmable embedded III-V/Si memristors: switches and filters	10.1038/s44172-024-00197-1
+139574	A Single-Pixel Event Photoactive Device for Real-Time, In-Sensor Spatiotemporal Optical Information Processing	10.1002/adma.202406607
+141185	Self-learning photonic signal processor with an optical neural network chip	10.48550/arxiv.1902.07318
+145233	A 5G Core Network Challenge: Combining Flexibility and Security	10.23919/aeit53387.2021.9627014
+145404	Hybrid photonic integrated circuits for neuromorphic computing	10.1364/ome.502179
+145503	Peta-Scale Embedded Photonics Architecture for Distributed Deep Learning Applications	10.1109/jlt.2023.3276588
+146723	Multi-Impairment Monitoring for Photonic Networks	10.1049/ic:20070143
+147572	Parallel photonic chip for nanosecond end-to-end image processing, transmission, and reconstruction	10.1364/optica.516241
+151783	Virtualizing a Post-Moore’s Law Analog Mesh Processor: The Case of a Photonic PDE Accelerator	10.1145/3544971
+151954	Machine Learning Accelerators in 2.5D Chiplet Platforms with Silicon Photonics	10.23919/date56975.2023.10137317
+157311	Optically Mediated Nonvolatile Resistive Memory Device Based on Metal-Organic Frameworks	10.1002/adma.202313608
+157358	Quantum Computing and Machine Learning on an Integrated Photonics Platform	10.3390/info15020095
+157868	Photonic generation of tunable microwave signal using a passively Q-switched dual-wavelength fiber laser	10.1002/mop.28804
+157961	A Photonic Transducer-Based Optical Current Sensor Using Back-Propagation Neural Network	10.1109/lpt.2016.2557339
+158212	Behavioral modeling of integrated phase-change photonic devices for neuromorphic computing applications	10.1063/1.5111840
+158218	Weighing in on photonic-based machine learning for automotive mobility	10.1038/s41566-020-00736-0
+158378	Artificial Biphasic Synapses Based on Nonvolatile Phase-Change Photonic Memory Cells	10.1002/pssr.202100487
+158381	Neuromorphic photonic circuit modeling in Verilog-A	10.1063/5.0079984
+158430	Competitive photonic neural networks	10.1038/s41566-021-00803-0
+158498	Processing-in-Memory Using Optically-Addressed Phase Change Memory	10.1109/islped58423.2023.10244409
+158532	An Iterative Photonic Processor for Fast Complex-valued Matrix Inversion	10.1364/prj.468097
+158588	GHOST: A Graph Neural Network Accelerator using Silicon Photonics	10.1145/3609097
+164525	Microwave Photonic Temperature Sensing Based on Fourier Domain Mode-Locked OEO and Temperature-to-Time Mapping	10.1109/jlt.2022.3174697
+164596	Heterogeneous III-V/Si Non-Volatile Optical Memory: A Mach-Zehnder Memristor	10.1364/cleo_si.2022.stu5g.6
+165837	Analysis of Optical Loss and Crosstalk Noise in MZI-based Coherent Photonic Neural Networks	10.1109/jlt.2024.3373250
+167801	Iterative photonic processor for fast complex-valued matrix inversion	10.1364/prj.468097
+172949	Photonic generation of microwave signal using a dual-wavelength fiber ring laser with fiber bragg grating-based fabry-pe	10.1002/mop.27029
+173265	GSST-Based Photonic Memory Multilevel Perceptron	10.1364/cleo_at.2020.jf3a.2
+173715	Molecular Property Prediction with Photonic Chip-Based Machine Learning	10.1002/lpor.202200698
+174015	Learning arbitrary complex matrices by interlacing amplitude and phase masks with fixed unitary operations	10.1103/physreva.110.033501
+174085	Ultrawide-bandwidth boron nitride photonic memristors	10.1038/s41565-025-01991-4
+174117	InfiniteHBD: Building Datacenter-Scale High-Bandwidth Domain for LLM with Optical Circuit Switching Transceivers	10.1145/3718958.3750468
+175591	Photonics for Computers, Neural Networks, and Memories
+181120	Analog Programmable-Photonic Computation	10.1002/lpor.202200360
+182234	Tire dynamic monitoring setup based on microwave photonic sensors	10.1117/12.2523847
+182241	Load Sensing Bearings for Automotive Applications Based on Addressed Fiber Bragg Structures	10.1109/synchroinfo.2019.8814178
+182564	Self-controlling photonic-on-chip networks with deep reinforcement learning	10.1038/s41598-021-02583-7
+182596	Silicon photonic subspace neural chip for hardware-efficient deep learning
+182947	A parallel photonic chip for nano-second end-to-end image processing, transmission, and reconstruction	10.1364/optica.516241
+183084	All-integrated multidimensional optical sensing with a photonic neuromorphic processor	10.1126/sciadv.adu7277
+183105	Microwave Photonic Systems for Demodulation of Optical Fiber Interference Signals	10.1007/s13320-024-0702-8
+186021	Nonlinear optical components for all-optical probabilistic graphical model	10.1038/s41467-018-04578-x
+190607	Tire Strain Measurement System Based on Addressed FBG-Structures	10.1109/sosg.2019.8706815
+190771	Residue number system arithmetic based on integrated nanophotonics.	10.1364/ol.43.002026
+191525	Silicon Photonic Neural Networks
+191718	Machine learning assisted abstraction of photonic integrated circuits in fully disaggregated transparent optical network	10.1109/icton51198.2020.9248693
+191910	Optimizing Coherent Integrated Photonic Neural Networks under Random Uncertainties	10.1364/ofc.2021.th1a.22
+194309	Photonic Implementations of Neural Networks	10.1364/optcomp.1995.otub1
+202119	Simultaneous measurement of chromatic and modal dispersion in FMFs using microwave photonic techniques	10.1364/ofc.2017.th2a.48
+202138	Application of Addressed Fiber Bragg Structures for Measuring Tire Deformation	10.1109/synchroinfo.2019.8813908
+202414	Memristor Photonics	10.1364/psc.2021.tu5b.3
+202677	Sigmoid Type Neuromorphic Activation Function Based on Saturable Absorption Behavior of Graphene/PMMA Composite for Inte	10.1007/s11468-021-01553-z
+203009	Topologically Protected All-Optical Memory	10.1002/aelm.202200579
+203064	ELight: Toward Efficient and Aging-Resilient Photonic In-Memory Neurocomputing	10.1109/tcad.2022.3180969
+203083	Photonic optical accelerators: The future engine for the era of modern AI?	10.1063/5.0174044
+212400	On-Fiber Photonic Computing	10.1145/3626111.3628177
+212435	Microcomb-driven photonic chip for solving partial differential equations	10.1117/1.ap.7.1.016007
+212562	Analog Photonic Computing Engine as Approximate Partial Differential Equation Solver
+214412	I/O-efficient iterative matrix inversion with photonic integrated circuits	10.1038/s41467-024-50302-3
+214472	Silicon photonic secure communication using artificial neural network	10.1016/j.chaos.2022.112524
+214643	Optical computing with supercontinuum generation in photonic crystal fibers	10.48550/arxiv.2403.07667
+214660	TRINE: A Tree-Based Silicon Photonic Interposer Network for Energy-Efficient 2.5D Machine Learning Acceleration	10.1145/3610396.3618091
+218605	Optical Technology and Measurement for Industrial Applications Conference	10.1117/12.2535570
+218857	Coherent General-Purpose Photonic Matrix Processor	10.1021/acsphotonics.3c01694
+226776	Resonant tunneling diode photon number resolving single-photon detectors	10.1117/12.2529929
+227080	Upcoming	10.1353/dao.2021.0017
+227261	A Method for Reverse Engineering Neural Network Parameters from Compute-in-Memory Accelerators	10.1109/isvlsi54635.2022.00066
+227321	Machine-learning-aided abstraction of photonic integrated circuits in software-defined optical transport	10.1117/12.2578770
+227328	Microwave-photonic Vernier effect enabled high-sensitivity fiber Bragg grating sensors for point-wise and quasi-distribu	10.1364/oe.508158
+227358	Neural network learning with photonics and for photonic circuit design	10.1515/nanoph-2023-0123
+227708	Thin-film lithium niobate photonic circuit for ray tracing acceleration	10.1038/s41467-025-61234-x
+227710	A High-Performance and Energy-Efficient Photonic Architecture for Multi-DNN Acceleration	10.1109/tpds.2023.3327535
+227721	SwInt: A Non-Blocking Switch-Based Silicon Photonic Interposer Network for 2.5D Machine Learning Accelerators	10.1109/jetcas.2024.3429354
+227755	Realization of an integrated photonic platform for coherent photo-electric processing	10.1364/optica.507525
+228023	Chromatic Distortion Precompensation in OFDM-Based Optical Systems Through an Integrated Silicon Photonic Neural Network	10.1109/jlt.2024.3511993
+230990	Optical Thresholding Device with a Sigmoidal Transfer Function	10.1109/ps.2018.8751393
+231426	Artificial Intelligence Nanophotonics: Optical Neural Networks and Nanophotonics	10.3788/aos202141.0823005
+231802	Towards “smart transceivers” in FPGA-controlled lithium-niobate-on-insulator integrated circuits for edge computing appl	10.1364/ome.503340
+239575	SiP Architecture For Accelerating Collective Communication in Distributed Deep Learning	10.23919/ofc49934.2023.10116976
+239583	Thermal Crosstalk Effects in a Silicon Photonics Neuromorphic Network	10.1109/nusod59562.2023.10273549
+239718	Advanced Design for High-Performance and AI Chips	10.1007/s40820-025-01850-w
+240127	Non-uniform wavelength allocation in all-photonic digitized-radio over fibre access network
+240326	Attosecond photonics for optical communications	10.1364/ofc.2012.om2c.1
+240383	Suppression of Stimulated Brillouin scattering in high power, low phase noise RF-photonic links	10.1109/fcs.2012.6243613
+241155	Towards an intelligent photonic system	10.1007/s11432-020-2863-y
+241311	ROC	10.1145/3380944
+241332	Application-Specific Photonic Integrated Circuit	10.1364/fio.2021.jth5a.120
+241728	ELight: Enabling Efficient Photonic In-Memory Neurocomputing with Life Enhancement	10.1109/asp-dac52403.2022.9712497
+241760	Parallel optical coherent dot-product architecture for large-scale matrix multiplication with compatibility for diverse 	10.1364/oe.471519
+241816	Scalable and Compact 3D Tensorized Photonic Neural Networks	10.1364/ofc.2021.tu5h.6
+242040	Flexible silicon photonic architecture for accelerating distributed deep learning	10.1364/jocn.497372
+242078	Hybrid memristor optoelectronic integrated circuits for optical computing	10.1117/12.2614073
+242262	Fast and scalable all-optical network architecture for distributed deep learning	10.1364/jocn.511696
+242345	Photonics Breakthroughs 2024: Nonlinear Photonic Computing at Scale	10.1109/jphot.2025.3547948
+242530	Temperature-Compensated Fiber Bragg Grating Strain Sensor Based on a Two-Tap Microwave Photonic Filter	10.1109/jlt.2023.3339508
+242544	Neuro-Photonix: Enabling Near-Sensor Neuro-Symbolic AI Computing on Silicon Photonics Substrate	10.1109/tcasai.2025.3537968
+242710	Delay-induced remote synchronization of photonic neurons based on VCSEL-SAs	10.1016/j.optlastec.2024.112248
+246592	Single-Monitor Calibration for Multiple Microring Synapses	10.1021/acsphotonics.4c00157
+247011	Multiwavelength optical buffer based on fiber delay lines for gigabit packet switching	10.1364/ofc.1993.wj1
+247874	Time-space multiplexed photonic-electronic digital multiplier	10.1364/prj.511389
+255897	An SBS-Based Optoelectronic Oscillator for High-Speed and High-Sensitivity Temperature Sensing	10.1109/lpt.2020.3008749
+256084	A Reliability Concern on Photonic Neural Networks	10.23919/date54114.2022.9774661
+256172	Calibration-free and precise programming of large-scale ring resonator circuits	10.1364/optica.557415
+256376	Virtualizing Analog Mesh Computers: The Case of a Photonic PDE Solving Accelerator	10.1109/icrc2020.2020.00008
+257722	Evolution towards Smart Optical Networking: Where Artificial Intelligence (AI) meets the World of Photonics	10.1364/networks.2017.nem2b.4
+258931	Improving the Sensitivity of Temperature Measurement Based on a Dual-Passband Microwave Photonic Filter	10.1109/jsen.2022.3208416
+259027	Transparent conductive oxides and low loss nitride-rich silicon waveguides as building blocks for neuromorphic photonics	10.48550/arxiv.2308.00178
+259270	CPDM-PCNN: A compact and power efficient photonic Convolutional Neural Network accelerator based on Dual-function Micror	10.1016/j.optlastec.2025.112889
+259376	Power monitoring in a feedforward photonic network using two output detectors	10.1515/nanoph-2022-0527
+259388	Architecture-Level Modeling of Photonic Deep Neural Network Accelerators	10.1109/ispass61541.2024.00040
+259701	Direct on-Chip Optical Communication between Nano Optoelectronic Devices	10.1021/acsphotonics.4c01375
+273087	Optomechanically Mode-Locked Laser Sensor for High-Accuracy Temperature Measurement	10.1109/jsen.2023.3332847
+275105	Low-depth, compact and error-tolerant photonic matrix-vector multiplication beyond the unitary group	10.1364/oe.539666
+277609	Integrated Photonics Architectures for Residue Number System Computations	10.1109/icrc.2019.8914700
+278323	Photonic co-processors in HPC: Using LightOn OPUs for Randomized Numerical Linear Algebra	10.1109/hcs52781.2021.9566948
+278329	Development and Application of an Integrated Laser-Enabled Silicon Photonic Tensor Core	10.1364/fio.2023.jw4a.56
+278411	Highly precise timing alignment of multi-wavelength interleaved cavity-less pulse sources with FROG.	10.1364/oe.505879
+278596	PAPR Reduction and Nonlinearity Mitigation of Optical Digital Subcarrier Multiplexing Systems With a Silicon Photonics T	10.1109/jlt.2023.3296648
+278624	DDOS attack identification via a silicon photonic Deep Neural Network with 50 GHz input and weight update	10.23919/ofc49934.2023.10117359
+278804	Resonant Tunnelling Diode Photonics Devices and Applications (Second Edition)	10.1088/978-0-7503-5714-2
+278980	Optimization of 3x3 neuromorphic photonic network for programmable Boolean operations	10.1117/12.3002953
+279020	Photonics for sustainable AI	10.1038/s42005-025-02300-0
+279242	HPPI: A High-Performance Photonic Interconnect Design for Chiplet-Based DNN Accelerators	10.1109/tcad.2023.3328828
+279248	User-dedicated optical path switching with optical-wireless cooperative control for low-latency and seamless handover	10.1364/jocn.522722
+279423	A review of emerging trends in photonic deep learning accelerators	10.3389/fphy.2024.1369099
+279476	Parallel optical chaos generation and ultrafast photonic decision-making based on a single quantum dot spin-VCSEL	10.1016/j.chaos.2024.115874
+279487	Resource-efficient photonic networks for next-generation AI computing	10.1038/s41377-024-01717-6
+279569	Efficient Physics-Informed Neural Network for Ultrashort Pulse Dynamics in Optical Fibers	10.1109/jlt.2024.3477409
+279649	Braided interferometer mesh for robust photonic matrix-vector multiplications with non-ideal components.	10.1364/oe.547206
+285748	QPSK label processing using complex-valued neural network learned with back propagation of teacher signals	10.1109/oecc.2012.6276700
+286242	TRINE	10.1145/3610396.3618091
+286458	Improved error tolerance of programmable photonic integrated circuits for MNIST handwritten digit classification	10.1016/j.optlastec.2023.110089
+298365	Giant Enhancement in Signal Contrast using Integrated All-Optical Nonlinear Thresholder	10.1364/ofc.2019.m3e.2
+301995	Demonstration of WDM-Enabled Ultralow-Energy Photonic Edge Computing	10.1364/ofc.2022.th3a.3
+302006	Integrated Photonics for Computing and Artificial Intelligence	10.1109/sum57928.2023.10224461
+302087	High-performance optoelectronics for integrated photonic neural networks	10.1117/12.2650319
+302098	Parallel photonic acceleration processor for matrix-matrix multiplication.	10.1364/ol.488464
+302364	Multilevel weight optimization of photonic synapses based on slot-ridge waveguides with multi-block GST	10.1016/j.optcom.2023.130017
+302423	The 6th Generation Fixed Network (F6G): Vision and Directions	10.1109/icton59386.2023.10207404
+302606	Adaptive dispersion compensation using a photonic integrated circuit finite impulse response filter.	10.1364/oe.496387
+303070	Augmentation of Sensitivity of FBG Sensor Using Microwave Photonics and Nonlinear Effect	10.1109/jsen.2023.3274965
+303193	A TeraFLOP Photonic Matrix Multiplier using Time-Space-Wavelength Multiplexed AWGR-based Architectures	10.1364/ofc.2024.th3g.1
+303208	Silicon Photonic 2.5D Interposer Networks for Overcoming Communication Bottlenecks in Scale-out Machine Learning Hardwar	10.1109/vts60656.2024.10538500
+306310	Human gait recognition using joint spatiotemporal modulation in deep convolutional neural networks	10.1016/j.jvcir.2024.104322
+310106	The Dawn of Energy Efficient Computing: Optically Accelerating the Fast Fourier Transform Core	10.1364/psc.2021.m3b.1
+311828	Performance, efficiency, and cost analysis of wafer-scale AI accelerators vs. single-chip GPUs	10.1016/j.device.2025.100834
+312336	Photonic Neural Network Fabricated on Thin Film Lithium Niobate for High-Fidelity and Power-Efficient Matrix Computation	10.1002/lpor.202470060
+312462	Photonic logic tensor computing beyond Tbit/s per core	10.1364/optica.557867
+321297	Photonic Time-Stretch Technology with Prismatic Pulse Dispersion towards Fast Real-Time Measurements	10.3390/photonics6030099
+321332	Photonics ASICs: a promising approach toward high throughput, short latency, and parallelized computing hardware	10.1117/12.2650978
+321370	Highly precise FBG wavelength demodulation method with strong multiplexing ability and positioning function based on tim	10.1364/oe.510396
+321500	A Silicon Photonic Multi-DNN Accelerator	10.1109/pact58117.2023.00028
+323527	Signal De-convolution with analog logarithmic computing primitives in silicon photonics	10.1109/phosst.2016.7548725
+323531	Silicon photonic weight bank control of integrated analog network dynamics	10.1109/oic.2016.7483010
+324002	Optical modular arithmetic	10.1117/12.2051108
+324044	Integrated Nanophotonics Architecture for Residue Number System Arithmetic
+324078	Photonic Ising Machines Go Big	10.1103/physics.12.61
+324125	Why Data Science and Machine Learning Need Silicon Photonics	10.1364/ofc.2020.m4f.6
+324450	Photonic devices compute in memory	10.1038/s41928-019-0226-1
+324491	Toward Quantum Photonic Computers; Thinking May Not Be Realized by Digital Computers	10.1007/978-3-030-33495-6_38
+324839	Self-driving Reconfigurable Silicon Photonic Interconnects (Flex-LIONS) with Deep Reinforcement Learning
+324906	Statistical Computing with Integrated Photonics System	10.23919/ps.2019.8817791
+325292	Large-Scale Photonic Integrated Cross-Connects for Optical Communication and Computation	10.1364/ofc.2020.th3b.1
+325319	Photonic unsupervised learning processor for secure and high-throughput optical fiber communication
+325352	All-Optical Reconfigurable Electronic Memory in a Graphene/SrTiO3 Heterostructure	10.1021/acsomega.2c00938
+325507	Towards Functionally Robust AI Accelerators	10.1109/mdts52103.2021.9476140
+325565	Key Technologies of Photonic Artificial Intelligence Chip Structure and Algorithm	10.3390/app11125719
+325924	Automation of Photonic Networks Using Machine Learning: Case Studies and Future Works	10.1109/lpt.2021.3117482
+326000	Photonic Convolution Engine Based on Phase-Change Materials and Stochastic Computing	10.1109/isvlsi59464.2023.10238608
+326364	Advancing optical neural networks: Photonic crystal perceptrons for ultra-fast AI computing	10.1364/optcon.563869
+326647	Accelerating Large Language Model Training with In-Package Optical Links for Scale-Out Systems	10.1109/isvlsi61997.2024.00032
+326817	Rapid configuring method for a programmable photonic integrated circuit based on a tandem neural network.	10.1364/ol.551119
+326833	Monolithic Silicon-Photonics Linear-Algebra Accelerators Enabling Next-Gen Massive MIMO	10.48550/arxiv.2402.08192
+327027	Narrow Linewidth All-Optical Microwave Oscillator Based on Torsional Radial Acoustic Modes of Single-Mode Fiber	10.3390/mi16010097
+327099	16×16 MZI-based photonic accelerator toward space and wavelength division multiplexing	10.1117/12.3034711
+327204	Analysis of Optical Loss and Crosstalk Noise in MZI-Based Coherent Photonic Neural Networks	10.1109/jlt.2024.3373250
+327341	Predictive Performance of Photonic SRAM-Based in-Memory Computing for Tensor Decomposition	10.1109/hpec62836.2024.10938433
+327600	The Optic Brain: foundations, frontiers, and the future of photonic Artificial Intelligence	10.1016/j.mtphys.2025.101856
+327617	Photonic chips provide a processing boost for AI	10.1038/d41586-025-00907-5
+333278	Photonic components for neural net implementations using incoherent-coherent holographic interconnections	10.1364/oam.1990.mvv4
+337641	Radiophotonic sensor system based on multi-addressed fiber Bragg structures	10.1117/12.2628845
+337900	On-chip optical memristors based on ferroelectric-doped graphene	10.1364/optica.543416
+338029	Neuromorphic Photonic Processor Applications	10.1109/phosst.2019.8795013
+339799	Programmable Nanophotonics for Computation	10.1109/group4.2018.8478744
+340101	Optical Versus Electronic Implementation of Probabilistic Graphical Inference and Experimental Device Demonstration Usin	10.1109/jphot.2018.2871822
+350084	Learning Nonlinear Waves in Plasmon-induced Transparency
+350193	Versatile silicon integrated photonic processor: a reconfigurable solution for netx-generation AI clusters	10.48550/arxiv.2504.01463
+350326	The Von Neumann Bottleneck in Photonic Tensor Core Systems	10.1109/sum60964.2024.10614519
+350521	Complex photonic nonlinear delay dynamics for high performance signal and information processing
+350737	Quantization-aware Photonic Homodyne computing for Accelerated Artificial Intelligence and Scientific Simulation	10.48550/arxiv.2602.08269
+350975	A Resource Provisioning Framework Overview for a Joint Optical/Wireless Transport Network (JOWTN)	10.1109/icecet58911.2023.10389411
+353269	Novel method for fiber chromatic dispersion measurement based on microwave photonic technique	10.3788/col201210.070602
+354125	Output power enhancement in photonic-based 60-GHz generation by optical pulse compression with a dispersion shifted fibe	10.1109/mwp.2017.8168752
+354973	Silicon Photonic Enabled Residue Number System Adder and Multiplier	10.1109/rapid.2019.8864353
+355444	Neuromorphic Photonics for Optical Communication Systems	10.1364/ofc.2021.m5b.1
+355562	Numerical Modeling of Microwave-Photonic Sensor System for Load Sensing Bearings	10.1109/weconf48837.2020.9131447
+355794	Waveguide-type optical circuits for the recognition of optical 8PSK-coded labels	10.7567/1347-4065/ab1b65
+355810	All-Optical Synapse With Directional Coupler Structure Based on Phase Change Material	10.1109/jphot.2021.3102132
+356034	Fabrication and characterization of femtosecond laser induced microwave frequency photonic fiber grating	10.1109/jlt.2020.2991697
+356197	Broadband radio-frequency signal processing with neuromorphic photonics	10.1117/12.2614131
+356420	Photonic-aware Neural Networks for Packet Classification in Beyond 5G Networks	10.1109/nof55974.2022.9942486
+356461	Wavelength Multiplexed Ultralow-Power Photonic Edge Computing
+356531	A Lithium Niobate on Insulator Based Photonic Neural Network	10.23919/oecc/psc53152.2022.9849898
+356573	Demonstration of Autonomous Fault Diagnosis by Real-time Monitoring of Digital Coherent Optical Signals	10.23919/ondm57372.2023.10144882
+356630	Multiplexing methods for scaling up photonic logic	10.1117/12.2650902
+357142	Direct Iterative Photonic Integrated Matrix Inverter	10.1364/cleo_si.2023.sm1p.2
+357164	Flexible Photonic Memory Pooling Architecture For Efficient Compute Resource Allocation	10.1364/ofc.2025.m4h.2
+357186	Photonic integrated circuit for matrix inversions and multiplications	10.1049/icp.2023.2359
+357213	Leveraging Machine Learning for Sustainable Microprocessor Utilization	10.1109/ictmod63116.2024.10878151
+357269	Silicon Ring Resonator with Phase-Change Material as a Plastic Dynamical Node for Scalable All-Optical Neural Networks w	10.1109/icton59386.2023.10207385
+357387	Energy-efficient integrated photonics for next-generation computing	10.1117/12.3008172
+357831	A Multifunctional Optical MEMS Logic Device for Integration into Reprogrammable Photonic Circuits for Artificial Intelli	10.1016/j.ijleo.2025.172299
+357850	Investigating and Scale-up of Programmable On-chip Photonic Convolution Neural Networks Based on Joint Transform Correla	10.1364/cleo_si.2023.sm2p.5
+357928	Integrated laser technologies for artificial intelligence applications [Invited].	10.1364/oe.571227
+357980	Time-space multiplexed photonic-electronic digitalmultiplier	10.1364/prj.511389
+357998	Self-Calibrated Microring Weight Function for Neuromorphic Optical Computing	10.1109/jlt.2024.3462534
+358085	Heterogeneously Integrated Memristive Laser on Silicon with Non-Volatile Wavelength Tuning
+358224	ΦPU - A Photonic Processing Unit for Heterogeneous Optical Networks	10.1109/jlt.2024.3421537
+358375	Spike-Timing-Dependent Plasticity Realized in the Silicon Photonic Synapse Based on Phase Change Materials	10.1002/lpor.202500840
+358397	Nonlinear optical vector processing using linear silicon photonic circuits for 50 Gb/s memory and string similarity func	10.1038/s41467-025-66286-7
+358439	Experimental Investigation of Nonlinear Vector Autoregressor-Based Channel Equalization for IM/DD Transmission With Sili	10.1109/jlt.2024.3478743
+358595	Large-scale distributed diffractive-interference hybrid photonic chiplets	10.1117/1.ap.6.4.040502
+358601	On-chip Quantum Dot Lasers for Photonic Processing Unit on Silicon-Based Heterogeneous Platform	10.1109/ipc60965.2024.10799734
+358883	Intelligent photonic computing: From free-space to on-chip integration	10.1049/ote2.12112
+358913	Photonic NP-Complete Problem Solver Enabled by Local Spatial Frequency Encoding	10.1021/acsphotonics.4c01795
+359062	EPiCarbon: A Carbon Modeling Tool for Electro-Photonic Accelerators	10.1109/iccad66269.2025.11240809
+359153	Microring Modulation-and-Weight Banks	10.1364/cleo_si.2024.sm3g.3
+359318	Reducing the power consumption of optical interconnects by employing oDAC-based transmitters	10.1117/12.3043271
+359364	Photonic logic tensor computing beyond TOPS per core	10.1364/optica.557867
+359448	Integrated photonic modular arithmetic processor	10.1364/prj.527762
+359627	Accelerating Frontier MoE Training with 3D Integrated Optics	10.1109/hoti66940.2025.0002
+360215	Phase retrieval via gain-based photonic XY-Hamiltonian optimization	10.1038/s42005-026-02525-7
+367473	Dense wavelength division multiplexing photonic transport for wireless access systems	10.1109/ofc.2002.1036706
+371038	Advanced Digital Optical Communications, Second Edition	10.1201/b18128
+372038	The Noise Tolerance at The Time of Recognition of Three-Bit BPSK Optical Label Inputs Using Complex-Valued Neural-Networ	10.1364/cleopr.2018.w1d.2
+375283	Dynamics of resonant tunneling diode optoelectronic oscillators
+390688	Recurrent Optical Spectrum Slicing Receiver for Power Fading Mitigation in Highly Dispersive Links using Programmable Ph	10.1109/ipc60965.2024.10799740
+391416	SOA-based All-optical Photonic Integrated Deep Neural Network with Stable Output Noise
+391492	Fiber Based Generic Photonic Computing Unit	10.1364/cleo_si.2022.stu5p.3
+391580	Reconfigurable analog photonic networks	10.1109/ipcon.2017.8116099
+391599	Silicon photonics coprocessors for energy efficient computing	10.1109/optronix.2015.7345515
+391925	Phase-shift determination for a 4  ×  4 intelligent photonic neural network with compatible learning.	10.1364/ao.417935
+392009	Emergent multiscale dynamics in photonic neurons with dual feedback	10.1038/s41598-025-30689-9
+392044	Energy-efficient memory materials	10.1063/5.0300514
+392196	Photonic Neural Network
+392462	Computational, photonic crossbar arrays for scalable and efficient matrix operations	10.1117/12.2646996
+392590	Optically Connected Multi-Stack HBM Modules for Large Language Model Training and Inference	10.1109/lca.2025.3540058
+392661	System-Level Performance Modeling of Photonic In-Memory Computing	10.1109/hpec67600.2025.11196308
+392850	Integrated Photonic Processor Implementing Digital Image Convolution	10.3390/electronics14040709
+394245	Tunable Photonic Microwave Generation Based on a Novel Dual-Polarization Fiber Laser Cavity	10.1109/lpt.2011.2170561
+395149	Interrogating fiber Bragg grating sensors based on single bandpass microwave photonic filtering	10.1109/mwp.2010.5664125
+398019	Compensación de los efectos dispersivos de la fibra óptica en un sistema IM-DD usando ecualización LMS y MLSE	10.33975/riuq.vol27n2.53
+398060	Photonic non-von Neumann processors
+398238	Integrated-Optic Circuit for Optical 8QAM Coded Label Recognition in Photonic Router	10.1364/iprsn.2017.jtu4a.26
+398582	Interrogator for Vibration and Shape Mode Sensing Using an Address Fiber Bragg Grating Array	10.1109/ieeeconf48371.2020.9078576
+398801	InP photonic circuit for deep neural networks
+399246	Differential Accelerometer on Fiber Bragg Structures	10.1109/weconf48837.2020.9131436
+399446	In-Memory Computing using Electrical and Photonic Memory Devices	10.1109/cleoe-eqec.2019.8871822
+399640	MEMS Photonic Networks For Parallelized Matrix Multiplication Using Wavelength-Division Multiplexing	10.1364/cleo_at.2021.jtu3a.145
+399717	Artificial intelligence: From electronics to optics	10.1051/photon/202010449
+400057	Photonics for AI and AI for Photonics: Material and Characteristics Integration	10.5772/intechopen.97781
+400319	Photonic integrated neural network accelerators	10.1364/psc.2021.w3b.1
+400400	Predicting Molecular Properties Using Photonic Chip-Based Machine Learning Approach	10.1364/cleo_at.2022.jw3b.21
+400686	Sensor interrogation technique with multi-wavelength laser based microwave photonic filter	10.1002/mop.32983
+400895	Numerical Demonstration of the Transmission of Low Frequency Fluctuation Dynamics Generated by a Semiconductor Laser wit	10.3390/photonics9070483
+401015	Intelligent systems based on photonics	10.18287/2223-9537-2021-11-4-422-436
+401223	Design and testing of a Silicon Photonic Tensor Core with integrated lasers	10.1109/siphotonics55903.2023.10141963
+401255	Heterogeneously Integrated III-V on Silicon Photonics for Neuromorphic Computing	10.1109/sum57928.2023.10224393
+401276	Optical Label Recognition for Two-Symbol QPSK-Coded Labels Using Complex-Valued Neural Network	10.23919/moc58607.2023.10302878
+401424	Decentralized power grid control scheme utilizing photonic sensing and computing	10.1117/12.2650992
+401473	Photonic neuromorphic computing	10.1117/12.2593112
+401636	Time-Stretched Imaging Flow Cytometry and Photonic Neuromorphic Processing for Particle Classification	10.1109/cleo/europe-eqec57999.2023.10232590
+401922	PERSPECTIVE ARCHITECTURE OF DIGITAL PHOTONIC COMPUTER	10.18522/2311-3103-2022-6-61-71
+402059	Optical Neural Networks with Arbitrary and Wideband Photonic Functionality	10.1364/fio.2022.jw4b.40
+402082	Hybrid Electro-Optic Crossbar Array for Matrix-Vector Multiplications	10.1364/cleo_si.2023.sf3e.8
+402096	Integrated Coherent Photonic Crossbar Arrays for Efficient Optical Computing	10.1364/cleo_si.2024.sm4m.6
+402473	Sensitivity-Enhanced Fully Distributed LCFBG Sensor Based on Microwave-Photonic Interferometry	10.1109/lpt.2023.3296633
+402489	Integrated Photonic AI Accelerators Under Hardware Security Attacks: Impacts and Countermeasures	10.1109/mwscas57524.2023.10406049
+402629	Photonic integrated circuits based optimization and enhancing data transmission for radio access networks using machine 	10.1007/s11082-023-05796-4
+402755	Photonic-aware Neural Networks for Packet Classification in URLLC scenarios	10.1109/hpsr54439.2022.9831251
+403103	High-Speed Energy Efficient Optics for AI/ML Applications	10.1109/sum60964.2024.10614550
+403189	Machine learning for ultrafast nonlinear fibre photonics	10.1109/icton62926.2024.10647546
+403214	Morphlux: Transforming Torus Fabrics for Efficient Multi-tenant ML
+403333	Leveraging Photonic Interconnects for Scalable and Efficient Fully Homomorphic Encryption	10.48550/arxiv.2506.12962
+403350	Signed Convolution in Photonics with Phase-Change Materials using Mixed-Polarity Bitstreams	10.1109/asp-dac58780.2024.10473952
+403376	Speeding up fermionic lattice calculations with photonic accelerated inverters	10.1016/j.cpc.2025.109825
+403459	Photonic Artificial Intelligence Issues	10.1109/icngn59831.2023.10396792
+403475	Suppressing EDFA Transient Effects Using Polarization Multiplexing	10.1109/lpt.2025.3605680
+403798	Can Photonic Interconnects be used for High-Throughput Memory Access in FHE Accelerators?	10.1109/islped65674.2025.11261747
+403800	Mutual advancement: How integrated circuits interact with artificial intelligence	10.54254/2755-2721/96/20240968
+403948	High-Resolution and Extended-Range Fiber Bragg Grating Sensing System Based on a Microwave Photonic Filter with Period-b	10.1109/jlt.2024.3387555
+404084	Photonic Fabric Platform for AI Accelerators	10.48550/arxiv.2507.14000
+404100	Harnessing Photonic Computing for Next-Generation CPUs and GPUs in High-Performance Computing	10.63282/3050-9246.ijetcsit-v5i4p104
+404260	Programmable In-Memory Photonic Computing with VCSEL-Controlled PCMs	10.1364/ofc.2025.tu3f.1
+404286	Photonics and AI: a conversation with Professor Demetri Psaltis	10.1117/1.ap.6.5.050501
+404328	Large-Scale Integrated Photonics for Energy-Efficient AI Hardware	10.1109/sum60964.2024.10614557
+404355	Demonstration of synchronization signal transmission over All-Photonic Network	10.1109/oecc54135.2024.10975616
+404390	Confluence of Photonics and Artificial Intelligence	10.1109/jstqe.2025.3552430
+404687	Demodulation of CFBG With a Microwave Photonic Filter for Temperature-Insensitive Strain Measurement	10.1109/lpt.2023.3339197
+404704	Native QR Factorization on Programmable Photonic Meshes
+404805	PhotonNTT: Energy-Efficient Parallel Photonic Number Theoretic Transform Accelerator	10.23919/date58400.2024.10546638
+404908	Photonic floating point multiplication using cascaded SSB-SC modulation.	10.1364/oe.531813
+405208	Optics-informed deep learning training for classifying gas absorption spectra on the edge	10.1109/cietes63869.2025.10995054
+405360	Photonic Interconnect for Accelerated Computing Celestial AI Photonic Fabric Module - The world’s first SoC with in-die 	10.1109/hcs66204.2025.11154399
+405389	Photonic Fabric for Memory and Compute Disaggregation	10.1364/ofc.2025.w3d.1
+405390	Toward Self-Healing Optical Networks: A Vision for AI-Native, Autonomous Resilience	10.1109/ipc65510.2025.11282269
+405396	A Non-Volatile Heterogeneous Quantum Dot III-V/Si DFB Laser with Optical Memristive Behavior	10.1364/ofc.2026.m1g.3
+405399	32-Input Optical Neural Network Chip Based on Multi-Plane Light Conversion	10.1364/cleo_si.2025.ss169_7
+405400	Constellations to Combat Non-Gaussian PAM4 Noise for SiP Modulators	10.1364/cleo_at.2024.jtu2a.93
+405419	An Electro-Photonic Unary Multiply-Accumulate (MAC) Circuit	10.1364/cleo_at.2024.jth2a.108
+405424	PZT Optical Memristors for Integrated Photonics	10.1364/ofc.2025.m3g.3
+405441	Foundry Manufactured 6-Bit Resolution, 150μm Long Slow-Light Electro-Optic Modulator for On-Chip Photonic Tensor Computi	10.1364/cleo_at.2024.am4j.1
+405528	Fully Parallel Multi-Agent Photonic Optimizer
+405659	A dual-loop-optoelectronic-oscillator-based stimulated Brillouin scattering for temperature sensing	10.1117/12.3060126
+405848	Event-Driven Spatiotemporal Processing-In-Sensor with Phase Change Memory-based Optical Acceleration	10.1145/3716368.3735243
+406107	Programmable recirculating bricks mesh architecture for photonic neural networks
+406401	Opto-Aligner: Optical Near-Sensor Architecture for Accelerating DNA Pre-Alignment Filtering	10.1109/jetcas.2025.3619017
+406509	Toward Lifelong-Sustainable Electronic-Photonic AI Systems via Extreme Efficiency, Reconfigurability, and Robustness	10.1109/iccd65941.2025.00124
+406771	Wavelength-Multiplexed Diagonal-Based Photonic Edge-Computing Architecture	10.1364/cleo_at.2025.jss129_3
+407008	Bidirectional synapse based on anti-resonance modulation of a photonic microring.	10.1364/ol.550394
+407263	Analog Programmable-Photonic Information
+417651	Photonic neural-network architecture based on incoherent-coherent holographic interconnections	10.1364/oam.1990.mvv2
+418246	Demonstration of 100 GSa/s analog photonic packet service using analog optical TDM (AOTDM)	10.1109/leos.1998.737822
+418536	Analysis of Weighted Fan-out/Fan-in Volume Holographic Interconnections	10.1364/do.1992.wc2
+419289	Adaptive Algorithm Properties for a Reconfigurable Photonic Switch	10.1109/acssc.2005.1599764
+420754	Proposal of waveguide-type optical circuit for recognition of optical QPSK coded labels in photonic router	10.1109/oeccacoft.2008.4610475
+422076	Photonics for Processors, Neural Networks, and Memories II
+422376	Multiplanar Dielectric Waveguides for Neural Communication	10.1109/group4.2018.8478745
+424164	Analog Photonics Computing for Information Processing, Inference and Optimisation	10.48550/arxiv.2301.11760
+424414	Recent Advances in Testing Techniques for AI Hardware Accelerators	10.1561/9781638282419
+425114	Reduction of Cross-Gain Modulation in a Fiber Optical Parametric Amplifier by Using All-Optical Gain Clamping	10.1364/laop.2010.pdptuk3
+425868	Improved implementation of TCP-vegas method in interchanges of satellite links	10.1109/iccsnt.2016.8070215
+428760	Heavy tails and pruning in programmable photonic circuits	10.48550/arxiv.2208.02251
+429165	Neural Computing with Photonic Media	10.1007/978-3-031-11506-6_8
+430272	Global-power-split-tree architecture for large-scale coherent optical matrix multiplication	10.1103/physrevapplied.22.044079
+430753	Photonic Information Processing
+431839	Mode Division Multiplexing (MDM) Weight Bank Design for Use in Photonic\n Neural Networks	10.48550/arxiv.1810.07583
+433047	'Zhores' -- Petaflops supercomputer for data-driven modeling, machine\n learning and artificial intelligence installed i	10.48550/arxiv.1902.07490
+433386	Floating-point photonic iterative solver demonstrated for Newton-Raphson method	10.1063/5.0216999
+435151	Nanophotonic Edge Computing System For Ultra-Low Latency Human-Machine Interface	10.1109/mems61431.2025.10917903
+435351	Residue number system arithmetic based on integrated nanophotonics (Conference Presentation)	10.1117/12.2322079
+445395	Online Cyber-Physical Neural Network Model for Real-Time Hybrid Simulation	10.1002/eqe.70036
+446780	Mode Division Multiplexing (MDM) Weight Bank Design for Use in Photonic Neural Networks
+447303	Demonstration of a Laterally Inhibitive Optical Preprocessor Using Quantum Well Fabry-Perot Modulators	10.1364/optcomp.1995.otue13
+452448	Unipolar photonic memristive-like nonlinear switching in split-ring resonator based metamaterials	10.1016/j.cap.2018.01.011
+452820	DESIGN AND FABRICATION OF A PHOTONIC MEMRISTOR USING A METAMATERIAL	10.13016/g8bx-aqlu
+457634	Wavelength tunable resonant phase-change synaptic weights for photonic neuromorphic computing	10.1117/12.2633150
+462084	Nanophotonics Technology for Signal Processing and Neuromorphic Accelerators	10.1364/cleo_at.2020.jf3a.3
+463746	Journey From Optical Neural Networks To Photonic Chips
+464281	Photonic nonlinear delay dynamics for advanced information processing : from secure chaos communications to brain-inspir
+464451	Fully Integrated Silicon Photonic Tensor Core for Next-Generation Applications	10.23919/ofc49934.2023.10116797
+464482	Silicon Photonic Neural Network Accelerators: Opportunities and Challenges	10.1364/cleo_at.2023.am2q.2
+464534	Visible Photonic Integrated Circuits: From Neuroscience to Quantum Applications	10.1364/fio.2023.fm5b.1
+464681	Large Scale AI Systems With Photonic Connectivity	10.1364/ofc.2025.m4h.1
+465858	Reconfigurable parallel photonic matrix-vector multiplication processor based on multi-dimensional multiplexing.	10.1364/oe.558224
+465873	Birkhoff Decompositions and Photonic Interconnects Wait! Don't Forget the Compute!
+466209	Brain-Like Photonic Microchips
+466285	Introductory Talk: Frontier of Photonic Intelligence
+466348	Silicon photonics technology and devices for machine learning	10.1117/12.3009355
+466617	Error analysis of a 3-Layer SOA-based photonic deep neural network for image classification
+466932	Prospects of photonic computing for artificial intelligence	10.1093/nsr/nwag089
+466948	Integrated Photonic Residue Number System Arithmetic	10.1364/iprsn.2018.iw2b.3
+467093	Forward-Looking Technologies for AI/ML Datacenter Clusters	10.1364/ofc.2025.tu2c.1
+467137	Provisioning in Metro Networks Based on Photonic Integrated WaveBand ROADMs	10.1109/ecoc.2018.8535186
+467258	Demonstration of A Clements-Type $\mathbf{16}\times \mathbf{16}$ Photonic Analog Matrix Processor Based on Silicon Photo	10.1109/cleo-pr62338.2022.10432292
+467330	A Quantum Photonic Chip for Binary Classification	10.1364/cleo_at.2023.jw2a.64
+467838	A sensing system for simultaneous measurement of temperature and transversal loading based on a fiber-ring microwave pho	10.1109/icocn.2017.8121537
+468201	Impact of Crosstalk and Loss on the Training Process of Integrated Photonic Neural Networks	10.1109/eei63073.2024.10696777
+468231	Nanoscale isolation layer design for non-volatile integrated photonics targeting high-energy efficiency programming and 	10.1364/ol.555585
+468331	Specialized cloud hardware for AI workloads: Current state and future directions	10.30574/wjarr.2025.26.1.1501
+468574	LightPro: A Linear Photonic Processor with Full Programmability	10.21203/rs.3.rs-7862546/v1
+468879	LightIN: a versatile silicon-integrated photonic field programmable gate array with an intelligent configuration framewo	10.1038/s41377-026-02209-5
+469504	Programmable Photonic Neural Networks Combining WDM with Coherent Linear Optics: Supplementary Document
+469942	Highly Scalable Photonic-Assisted Complex-Valued Matrix Computation Engine for Efficient Parallel Image Processing	10.1109/mwp62612.2024.10736325
+470139	Iterative eigensolver using fixed-point photonic primitive.	10.1364/ol.506704
+470768	Femtojoule-per-operation photonic computer for the subset sum problem
+471043	Programmable and nonvolatile computing with composition tuning in thin film lithium niobate
+471086	Temperature-Independent Strain Measurement With High Sensitivity Using Chirped Fiber Bragg Gratings and Tunable Optoelec	10.1109/jsen.2025.3561877
+478706	Optical fiber induced noise in RF-photonic links	10.1109/avfop.2011.6082124
+479524	Redundant Photonics in Function Networks	10.3788/lop49.071702
+482270	Photonic Probing with Memresistive Devices
+482897	A Framework for the Emulation and Prototyping of Nano-Photonic Optical Accelerators
+483433	Ultrafast photonic neuromorphic processing and nonlinearity mitigation in long-haul transmissions by nonlinear optical s
+484312	All-Optical Silicon-Photonic Constellation Conversion of Amplitude-Phase Modulation Formats	10.1109/jphot.2015.2409234
+484459	A rapid prototyping framework for nano-photonic accelerators	10.1109/fpl.2015.7294004
+484979	Introductory for Aspects on Photonic Intelligence
+485169	Low-Power Edge Computing over Virtual Programmable Photonic Edge
+485947	(Invited) Integrating photonics and resistance switching: light-triggered non-volatile memory, and neuromorphic systems
+486411	Microwave photonics filtering technique for interrogating Fiber Bragg grating transverse load sensors	10.1364/apos.2016.th4a.10
+486435	Dynamic Bandwidth Allocation in Multi-Carrier Access All-Optical Virtual Private Network using Microwave Photonic Filter	10.1364/acpc.2017.s3c.3
+487713	Machine Learning with On-Chip Photonic Convolution Filters
+487746	Impact of 3rd-order dispersion on photonic time-stretch system	10.1016/j.optcom.2017.05.079
+487962	Photonics for technology : circuits, chip-scale LIDAR, and optical neural networks
+488353	5G integrated Fiber-Wireless networks exploiting existing photonic technologies for high-density SDN programmable networ
+488650	Intelligent Computing with Photonic Memories	10.1364/ofc.2020.w3a.4
+488797	5G optical transport networking: from photonic devices to processors	10.1117/12.2513181
+489724	Output Power Enhancement in Photonic-Based RF Generation by Optical Pulse Compression with a Constant Dispersion Fiber	10.1364/acpc.2017.m1e.1
+489953	Modelling and analysis of a photonic neural network
+490060	Low Cost Calibration and Control for Silicon Photonic Neural Networks
+490394	Supplementary document for Three dimensional waveguide-interconnects for scalable integration of photonic neural network	10.6084/m9.figshare.12174306
+490557	Constant Runtime Integrated Microring-based Silicon Photonic Sorting Accelerator	10.1109/pn.2019.8819528
+490903	Digital post-processing against inline spectrum narrowing caused by optical node traversals	10.1587/comex.2018xbl0162
+491332	The vehicle classification based on neural networks in intelligent transport systems	10.1109/iceta48886.2019.9040153
+491400	Recent advances in (nano)photonic information processors: from devices to networks (Conference Presentation)	10.1117/12.2518743
+491554	Optical Computing of Mathematical Derivatives using Dispersion and Coherent Detection	10.1109/cleoe-eqec.2019.8871517
+491600	Can Photonic Computing be the Answer to Green and Sustainable Computing?	10.1109/igsc48788.2019.8957162
+491685	Information processing via photonic routing: residue number system arithmetic and reconfigurable graph processors (Confe	10.1117/12.2509887
+492045	Viewpoint: Photonic Ising Machines Go Big
+492249	Autonomous Control Model for $\mathbf{C}+\mathbf{L}$ Multi-band Photonic Switch System using Machine Learning
+492285	A single photonic perceptron based on a soliton crystal microcomb source for scalable, high-speed, optical neural networ	10.36227/techrxiv.11925225.v3
+492382	Photonic TPU & Memory for Machine Intelligence	10.1364/cleo_at.2021.aw2e.3
+492436	Photonic Tensor Core and Nonvolatile Memory for Machine Intelligence	10.1364/iprsn.2021.if3a.4
+492444	Photonic Accelerator: Challenges and Promise	10.1364/cleo_at.2020.jf2a.1
+492537	Optical Modulation in a Si Microring Resonator Inspired by Biological Classical Conditioning	10.1364/psc.2021.w3a.1
+492675	A Data-Driven Approach to Autonomous Management of Photonic Switching System	10.1109/sum48717.2021.9505780
+492997	Photonic tensor core and nonvolatile memory for machine learning	10.1117/12.2585716
+493067	Nonlinear spurs caused by nonsaturated erbium-doped fiber amplifier in analog photonic links	10.1117/1.oe.59.3.036109
+493098	Leveraging million-scale Non von Neumann computations for accelerated Machine Learning and High Performance Computing	10.1109/pn52152.2021.9597985
+493310	Photonic nonvolatile memory for optical matrix multiplications	10.1117/12.2568254
+493709	OSCAR: An Optical Stochastic Computing AcceleRator for Polynomial Functions	10.23919/date48585.2020.9116346
+493844	Introduction to photo-electroactive nonvolatile memory	10.1016/b978-0-12-819717-2.00001-1
+493910	Photonics-Based Cholesky Decomposition	10.1109/cleo/europe-eqec52157.2021.9541550
+493934	DAS quazi-distributed system combined with temperature measuring on addressed fiber Bragg gratings	10.1117/12.2566484
+494140	Silicon Photonics for Machine Learning: Training and Inference
+494209	A JTC-based photonic neural network accelerator architecture (Conference Presentation)	10.1117/12.2634039
+494256	Neuromorphic Photonic Computing Based on Wavelength-Division Multiplexing Methods with Optical Kerr Microcombs	10.2139/ssrn.4269070
+494409	Towards Large-Scale Silicon Photonic Programmable Optical Processors for Machine Learning and Optical Quantum Computing	10.1109/pn56061.2022.9908415
+494426	Machine Learning Assisted Management of Photonic Switching Systems	10.1364/cleo_at.2021.jtu3a.32
+494474	A Novel On-chip Photonic Synapse Based on Slot-ridge Waveguides with PCMs	10.1109/ipc47351.2020.9252447
+494664	Ultra-low Crosstalk Multiplexer for Neuromorphic Photonic Data Processing	10.1364/cleo_at.2022.jth3a.51
+494943	Integrated photonic components for computing and beyond	10.1117/12.2633563
+495096	Quasi-distributed strain measurement for fiber Bragg grating array based on microwave photonic filter technique	10.1117/12.2661017
+495146	Designing a state of art photonic AI accelerator	10.1117/12.2601612
+495163	3D photonic integration for scalable neural network computing	10.1117/12.2613357
+495405	Nanophotonics for Quantum Information Processing and Artificial Intelligence	10.23919/oecc/psc53152.2022.9849929
+495486	Research on Fiber Bragg Grating Sensing Technology Based on Microwave Photon Demodulation	10.1109/icitbs53129.2021.00086
+495786	EDAML 2022 Invited Speaker 10: Hardware/Software Codesign for Optical Deep Learning Accelerators	10.1109/ipdpsw55747.2022.00203
+496174	Accelerating Optical Communications with AI	10.1145/3595957
+496216	Experimental Demonstration of a Novel Self-adaptive Photonic Tensor Core on the SOI Platform with Noise Suppression towa	10.7567/ssdm.2022.a-10-06
+496236	Silicon Photonics Technology for Optical Computing	10.2184/lsj.51.10_629
+496330	Photonic Interconnect Based Neural Network Simulator	10.1109/siphotonics55903.2023.10141962
+496361	Photonic Machine Intelligence Hardware: From Photonic Memory and Photonic TPU to Optical CNN	10.1364/psc.2021.tu3c.1
+496426	Energy-Efficient Integrated Photonics for Future Optical Interconnects and Neuromorphic Computing	10.1109/icsj59341.2023.10339591
+496445	Finite-size scaling in mean-field equal-coupling photonic networks	10.1364/bgppm.2022.jtu2a.22
+496448	Integrated Reconfigurable Photonic Matrix Processor from Lithium-Niobate-on-Insulator	10.1364/cleo_at.2023.jw2a.63
+496511	Fidelity-Restorable Universal Linear Optics and Neuromorphic Photonics	10.1364/cleo_si.2022.sth5g.3
+496514	Programmable Photonic Neural Networks for advanced Machine Learning tasks	10.23919/ofc49934.2023.10116785
+496559	Adaptive Joint Pre-/Post-Equalization of Spectrum Narrowing Caused by Cascaded Photonic Nodes	10.1364/networks.2023.netu3b.3
+496657	Towards a Photonic Integrated Linear Algebra Processor for Complex Matrix Multiplication and Inversion	10.1364/psc.2021.m3b.3
+496677	Towards Whispering-Gallery-Resonance Photonic Learning Machine: CH - Optical Sensing and Microscopy	10.1109/cleo/europe-eqec57999.2023.10232153
+496700	A Multi-Layer Topologically Reconfigurable Broadcast-and-Weight Photonic Neural Network	10.1109/ipc57732.2023.10360794
+496873	Photonic Tensor Core and Nonvolatile Photonic Memory	10.1117/12.2591683
+497041	Photonic in-memory computing using continuous-time data	10.1117/12.2679472
+497292	Temperature-insensitive strain measurement using a microwave photonic filter based on chirped fiber Bragg gratings	10.1117/12.2692226
+497594	Photonic Hardware for Machine Learning and Computing	10.23919/oecc/psc53152.2022.9850130
+497740	Integrated photonics modular arithmetic processor	10.48550/arxiv.2306.11278
+497871	Research on type sensing of optical fiber connector using microwave photonic interference	10.1117/12.2585430
+497916	Transversal load sensor on addressed fiber Bragg structure with two phase shifts	10.1117/12.2679819
+498024	Evaluating floating-point multipliers with opto-electrical hybrid circuits	10.1145/3587135.3592187
+498156	Photonic Meta-Neurons (Laser Photonics Rev. 18(3)/2024)	10.1002/lpor.202470016
+498200	Large-scale programmable silicon photonics for quantum and classical machine learning
+498216	Reconfigurable PCM-based photonic accelerator for energy-efficient DNN inference and training	10.1117/12.3027800
+498351	High-speed Photonic Tensor Core Utilizing Lithium Niobate Modulator Array	10.1364/fio.2024.fd1.3
+498380	High-Speed Image Edge Detector Based on Thin-Film Lithium Niobate	10.1109/oecc56963.2023.10209984
+498437	High-Fidelity Positive Real Matrix Transformation with Coherent Integrated Photonics Chip	10.1109/acp/poem59049.2023.10368660
+498448	Silicon Photonics for AI Computing and Communication	10.1364/fio.2023.fw5a.1
+498467	A Reconfigurable Photonic Computing Chip with Easily Scalable Topology	10.1364/iprsn.2023.im3a.2
+498476	Integrated Photonic-Electronic Memristors	10.1364/cleo_at.2022.jth3b.57
+498516	Emerging Machine Learning Technologies for Photonic Networks	10.1109/sum60964.2024.10614543
+498603	All-function Integrated Silicon Photonic Tensor Core (PTC) AI Accelerator	10.1364/cleo_si.2023.sm2p.3
+498604	Compact Multi-Dimensional Photonic Processor for Linear Computation	10.1364/cleo_si.2025.ss172_3
+498635	Photonic architectures for in-memory computing using nonreciprocal optical materials	10.1117/12.3027373
+498677	Sparse coherent photonic processor for solving eigenmode problems	10.1109/ipc57732.2023.10360669
+498688	Fully Integrated Photonic Dot-product Engine in 45-nm SOI CMOS for Photonic Computing	10.1109/siphotonics55903.2023.10141931
+498752	Real-Time Detection of Optical Cross-Talk for Autonomous Network Diagnosis	10.1109/icnc59896.2024.10556257
+498879	Second-order Nonlinear Disordered Photonics: from versatile wavelength conversion to deep computing	10.1109/icton62926.2024.10648109
+499100	BP neural network enables 2bits precision improvement for microring weight bank	10.1117/12.2672581
+499499	A Clements-type silicon photonics 16x16 analog matrix processor with complex-valued inputs toward nanophotonics accelera	10.1117/12.2648549
+499606	Best-of-both-worlds computing in 3D-electronic-photonic-integrated-circuits (3D EPICs)	10.1117/12.3027325
+499645	Mode Visualization and Control of Complex Lasers Using Neural Networks	10.1021/acsphotonics.5c01710
+499654	A DC to 5.8 GHz CMOS Variable-Gain Transimpedance Amplifier for Photonic Neuromorphic Hardware	10.1109/mocast61810.2024.10615373
+499675	Elements of a Digital Photonic Computer	10.14529/jsfi230205
+499698	Dynamics of a Photochromic-Actuated Slot Microring Photonic Memristor	10.1109/jstqe.2022.3205340
+500063	Photonics Multiply-Accumulation Computations System Based on Residue Arithmetic	10.1021/acsphotonics.3c01704
+500121	Ge2Sb2Se4Te1-based optical switching with directional coupler structure used for all-optical synapse	10.1117/12.2651761
+500153	Photonic Stochastic Emergent Storage: Exploiting Scattering-intrinsic Patterns for Programmable Deep Classification
+500387	Finite-size scaling behaviour in fully-connected equal-coupling multimode photonic networks	10.1051/epjconf/202226702030
+500434	THE ARCHITECTURE OF FUNCTIONAL DEVICES OF THE DIGITAL PHOTONIC COMPUTER	10.18522/2311-3103-2023-6-150-162
+500459	Editorial: Editor’s challenge in optics and photonics: Advancing electronics with photonics	10.3389/fphy.2023.1199022
+500515	Smart sensing with photonic deep learning	10.1117/12.3051986
+500533	Integrated photonic transceiver for delocalized deep learning	10.1117/12.3109823
+500548	Accelerating Artificial Intelligence with Programmable Silicon Photonics
+500556	Photonics x compute: enabling the next leap in AI, data, and infrastructure	10.1117/12.3081858
+500579	Photonic chip enables faster and more energy-efficient artificial intelligence programs
+500597	Implementing novel neural network models on silicon photonics for streaming AI infrastructures	10.1117/12.3079171
+500606	Photonic stochastic emergent learning: optical memories and computing with uncontrolled scattering	10.1117/12.3028595
+500641	End-to-end optimization for hybrid photonic-electronic edge computing: metasurfaces and the locally periodic approximati	10.1117/12.3063866
+500743	Programmable integrated photonic circuit for matrix inversion	10.1364/ofc.2024.th1a.2
+500786	Scalable Photonic Complex-valued Dot Product Engine	10.1364/ofc.2025.tu3f.2
+500841	Lithography-free Integrated Photonics	10.1364/fio.2023.fw6e.5
+500936	Towards reliable photonic neural networks through hardware-software co-optimization	10.1117/12.3018139
+501003	Lithography-Free Reconfigurable Integrated Photonics	10.1364/cleo_si.2024.sm3g.2
+501050	Modeling Arbitrary Continuous Probability Distributions in Lasers Through Probabilistic Biasing	10.1364/cleo_fs.2025.ff142_5
+501070	Photonic Convolution Processing with Large-Scale Spectral Shaper and Frequency Comb	10.1364/cleo_si.2025.ss164_2
+501130	Phase-Change Photonic Memory for Optical Neural Networks with Nanoseconds in-Situ Training Capability	10.23919/oecc/psc62146.2025.11111583
+501151	Linear Matrix Computation via a Silicon Photonic Feedforward Balanced Network Chip	10.1109/ecoc66593.2025.11263350
+501156	Highly scalable photonic-assisted complex-valued dot product computation method	10.1109/sum65312.2025.11121803
+501188	Highly Scalable High-Speed Photonic Image Processor	10.1109/ipc65510.2025.11281981
+501624	Photonic Neural Processors for Intelligent Telecommunications Infrastructure	10.1109/optima67660.2025.11380230
+501857	Deep Classification from Scattered Light	10.1051/epjconf/202430915001
+501868	Design of an Analog Integrated Circuit Solving the Two-Armed Bandit Problem in 180-nm CMOS	10.1109/aicas64808.2025.11173138
+501895	Accelerating AI through Novel Compute Architecture and Digital Photonic Gates	10.1145/3757347.3759150
+501897	Sensitivity optimization of fiber sensor based on two FBGs using microwave photonic interrogation technology	10.1109/icocn59242.2023.10235982
+501927	Demonstration of End-to-End Automation and Heterogeneous All-Photonics Network Integration	10.23919/piers-fall62445.2025.11393996
+501986	Photonics for Energy in the Age of AI	10.1117/1.jpe.14.010101
+502160	Photonic-electronic ICs for machine intelligence: devices, architectures, chip packaging	10.1117/12.3028777
+502386	Automatic calibration of high-density photonic processor with reconfigurable micro-ring resonators for neuromorphic comp	10.1117/12.3000860
+502496	Microwave photonics demodulation based on a fiber loop and a virtual Fabry-Perot interferometer for sapphire fiber tempe	10.1364/oe.527206
+502502	Engineering photonics for efficient and scalable machine learning systems	10.1117/12.3041031
+502619	Digital and plasmonic artificial neural networks-Improved nonlinear signal processing at high speed and low complexity	10.1126/sciadv.adx1657
+502646	Photonic Digital High-Performance Processors for Real-Time Avionics	10.1109/dasc66011.2025.11257363
+502762	Intelligent imaging microsystems realized by 3D electronic-photonic integrated circuits with embedded neuromorphic compu	10.1117/12.3013294
+502830	Binary Addressable Optical Multiplexing Waveguides via Electrochromic Switching	10.1002/pssa.202300177
+502911	Compute Can't Handle the Truth: Why Communication Tax Prioritizes Memory and Interconnects in Modern AI Infrastructure	10.48550/arxiv.2507.07223
+503135	Scalable photonic tensor cores with out-of-plane phase change memory cell switching	10.1117/12.3022195
+503348	Towards Topology-Aware Very Large-Scale Photonic AI Accelerators
+503492	Illuminati: A Simulation Framework for Modeling and Evaluating Photonic Neural Networks	10.1109/isqed65160.2025.11014410
+503524	Parallel Matrix-Vector Multiplication Using a Scalable Multiport Interferometer	10.1002/lpor.202501876
+503692	Design and performance optimization of lightweight homomorphic encryption scheme for optical MPC	10.1117/12.3089169
+503814	AI-Driven Evolution in Integrated Circuit Design: A Qualitative Exploration of Transformative Potential and Human Collab	10.61643/c29186
+503828	Scalable and Versatile Linear Computation with Minimalistic Photonic Matrix Processor
+503899	HYBRID INTELLIGENT ADAPTIVE FIBER SYSTEM FOR REDUCING NONLINEAR EFFECTS IN WDM SYSTEMS WITH METROLOGICAL ASPECTS	10.15276/opu.1.71.2025.22
+503993	A photonically linked memristive neural network	10.1038/s41928-025-01536-6
+504059	Photonic hyperdimensional computing and sensing enabled by random scattering	10.1117/12.3078676
+504081	Architecture, Modeling, and Optimization of Photonic Neural Network Accelerators
+504085	Author Correction: Programmable 200 GOPS Hopfield-inspired photonic Ising machine.	10.1038/s41586-026-10305-0
+504110	A scalable and energy-efficient photonic accelerator for optical compute in AI workloads	10.1117/12.3079824
+504126	APMR-accelerated photonic CNN: Compact nonlinear optical computing with dual-ring resonators	10.1016/j.photonics.2026.101524
+504199	Fingerprint image processing based on a photonic convolutional spiking neural network with a commercial VCSEL	10.1016/j.optlastec.2025.114476
+504213	Reconfigurable photonic complex-valued matrix-vector multiplication processor based on time-division multiplexing	10.1016/j.optlastec.2026.114687
+504323	Discussing the future of high-capacity photonic chips	10.1063/10.0034541
+504530	A Crossbar-based coherent silicon photonic MIMO processor for wireless communications	10.1364/ofc.2025.w4f.3
+504555	In-Network Analog AllReduce for ML with Programmable Integrated Photonics	10.1364/ofc.2026.th3h.3
+504574	Silicon Multi-Functional Photonic Processing Chip for Multiply-Accumulate Computation	10.1364/cleo_si.2024.sm4m.1
+504638	High Speed and Low Power Consumption Optical DAC Transmitter Using Fully Integrated CMOS and Silicon Segmented Modulator	10.1364/ofc.2026.w3f.4
+504671	Subcarrier-Based Microring Resonator Weighting	10.1109/sum60964.2024.10614537
+504693	High-speed optical alternate switching between the networks for expert/tensor and data parallelism	10.1364/ofc.2026.m4f.4
+504738	Parallel Photonic Matrix Processor Based on Space and Wavelength Division Multiplexing	10.1109/sum60964.2024.10614538
+504740	Highly Scalable Photonic-assisted Accumulator for Hundreds of Complex Numbers	10.1109/ipc60965.2024.10799693
+504741	Investigation of Real-Time Multiplication Using an Optical Multilevel Coherent Modulator	10.23919/oecc/psc62146.2025.11110443
+504813	High-density 3D photonic integration for scalable laser neural networks	10.1117/12.3085945
+504858	A Co-Simulation Framework for Integrated Photonic-Electronic Neuromorphic Computing	10.1109/siphotonics68911.2026.11520757
+504861	An Adaptive Weighting System Based on Coupling-Variable Micro-Ring Resonator for High-Density Neural Network Application	10.1109/siphotonics64386.2025.10984791
+504882	Photonic lanterns: a novel fiber component for neuromorphic computing	10.1117/12.3099967
+504995	Lithography-free integrated photonics for reconfigurable computing acceleration	10.1117/12.2692545
+505287	Photonics for next-generation compute: opportunities in higher dimensional processing (Conference Presentation)	10.1117/12.3100488
+505315	Computing the SVD efficiently with photonic chips	10.48550/arxiv.2602.18950
+505321	Microwave photonic FBG interrogation using the fixed array of addressed comb and artificial neural networks	10.1088/1555-6611/adc7e3
+505331	Enhancing AI hardware with MEMS-integrated photonic circuits	10.1117/12.3082685
+505342	Photonic-accelerated mixed-precision computing	10.1117/12.3109242
+505592	Photonic analog computing for AI-accelerated sentiment analysis of tourism social media data	10.1117/12.3091161
+505596	Optical-wireless cooperative control with optical path switching for traffic steering in Open RAN	10.1364/jocn.561224
+505736	On the Treatment of Optical Amplifier Noise in Amplified Analog Photonic Links	10.1109/jlt.2026.3697978
+505738	Sensitivity improved fiber Bragg grating strain sensor based on the microwave-photonic enhanced Vernier effect.	10.1364/oe.565476
+506193	Multidimensional photonic computing
+506471	LightSim: A Flexible, Fast Modeling Framework for Holistic Photonic Computing Systems	10.1145/3818624
+506671	Next-Generation Hybrid Photonic-Electronic Architectures for Ultra-Fast and Energy-Efficient Intelligent Embedded System	10.55524/ijirem.2026.13.2.17
+506747	Photonic emergent Learning	10.1051/epjconf/202430915004
+506906	Probabilistic photonic computing	10.1117/12.3098684
+506979	First Demonstration of Monolithic 3D Integrated Si PICs and BEOL Oxide Semiconductor EICs for Electronic-Photonic Comput	10.1109/iedm50572.2025.11353726
+507035	Harnessing Photonics for Machine Intelligence
+507039	Noise in analog programmable-photonic computation
+507043	Hyperspectral compute-in-memory architecture and key optical components	10.1117/12.3040565
+507181	Toward Plasmonic Neuronal Architectures at the Nanometer Scale	10.1002/nap2.70066
+507185	Modular physics aware digital twins for photonic computation engines in JAX	10.1117/12.3099364
+507560	Reconfigurable Silicon Photonics Extreme Learning Machine with Random Non-linearities as Neural Processor and Physical U
+507601	Mixed Precision Photonic Computing with 3D Electronic-Photonic Integrated Circuits
+507616	Analog programmable-photonic information	10.1117/1.ap.8.3.036002
+507667	Spatial-Wavelength Multiplexing Error-Controlled Photonic Analog Computing System	10.1002/advs.202515689
+507841	A Photonic Interconnect Enabling Cross-Layer Scheduling for Chiplet-Based DNN Accelerators	10.1109/tcad.2025.3593438
+507846	OptoLink: Breaking Memory Bandwidth Bottlenecks in FHE Accelerators with Photonic Interconnects	10.1145/3806395
+507875	Energy-efficient ML-based resource allocation in 6G x-haul networks utilizing a photonic interleaver-based subcarrier sw	10.1364/jocn.588402
+507948	Carbon Emission-Based Sustainability Model For Photonic Neural Network Accelerators	10.1109/isqed69900.2026.11534720
+508025	Distributed Coherent Optical Computing via Injection-Locked Photonic Networks
+508035	Quantum Photonic Cognitive VLSI Platform for Agentic AI Autonomous Analytics and Deep Learning Acceleration in Next Gene	10.1109/icasst68917.2026.11484247
+508066	MIRAGE: Micro-Ring-Assisted General Engine with Phase-Error Compensation for Scalable Full-Range Matrix-Vector Multiplic	10.1109/vlsid68508.2026.00056
+508120	SUSTAINPHOT: Sustainable Large-Scale AI Training Using Analog Silicon Photonic Accelerators	10.1109/iccd65941.2025.00125
+508296	Integrated photonic computing: towards high-dimensional information processing
+508326	Integrating optical behavior perception and photonic computing into AI-based wisdom teaching models	10.1117/12.3101655
+508410	Neuromorphic photonic neural networks for on-chip gas spectra classification	10.1016/j.asoc.2025.114467
+508417	Competitive Intelligence Review: Evolution and Trends of AI-Based Microprocessors	10.47852/bonviewaaes52025603
+508439	Neuromorphic Photonic Memories based on Nanostructured Optoelectronic Devices for Ultrafast	10.62311/nesx/rp4-30052026
+508493	Fractal elements and topologies as a solution to the scalability of photonic neuromorphic processors	10.18469/1810-3189.2026.29.1.91-124
+508607	Forward Feed Neural Network Using the Kerr Activated 2-D Si Photonic Crystal	10.1016/j.optcom.2026.132965
+508643	Photonic Convolution Accelerator Employing Barium Titanate Electro-Optic Phase Shifters	10.1109/cleo/europe-eqec65582.2025.11110964
+508722	Integration and scaling of high-speed silicon photonics joint transform correlator for convolution neural networks	10.1117/12.3043567
+508749	Integration of periodically poled thin-film lithium niobate and electro-optic modulators for on-chip photonic neural net	10.1117/12.3099523
+508770	Author Correction: Photonic neuromorphic accelerator for convolutional neural networks based on an integrated reconfigur	10.1038/s44172-025-00463-w
+508869	Photonic Probabilistic Computing with Arbitrary Distributions	10.1364/cleo_at.2025.aa128_4
+508913	Achieving Non-Unitary Linear Computations on Photonic Networks via Hermitian Augmentation	10.1109/acp66871.2025.11350646
+508917	Floating-Point Photonic Solver Using Newton's Method	10.1364/cleo_at.2024.jth2a.109
+508957	Photonic Extreme Learning Machine based on Coupled-core Multicore Fibers	10.1364/ofc.2026.w2a.16
+508969	Silicon Photonics Accelerator and Processor for AI Using Integrated Coherent Technologies	10.1109/acp66871.2025.11349750
+508987	Scalable and Calibration-Free Microring Circuits Programming With Over 9-Bit Precision	10.1364/ofc.2025.w3d.2
+509037	I/O-Efficient Computing With Integrated Photonic Iterative Processors	10.23919/oecc/psc62146.2025.11110541
+509180	Integrated Photonic Iterative Processor for I/O-Efficient Computing: Selecting the Optimal Core Processing Architecture	10.1364/cleo_si.2025.ss184_5
+509207	Evolution of Optical Networking in Support of 6G	10.1109/ecoc66593.2025.11263053
+509290	Adaptive Silicon Photonic Switch and Machine Learning Based Quality of Transmission Estimation	10.1364/ofc.2025.m3z.3
+509334	Photonics for AI, AI for Photonics: A Bidirectional Path to Scalable and Fabrication-Robust Design	10.1364/ofc.2026.m1g.6
+509379	Microring Resonator based Photonic Circuits as Limited Precision Differential Equation Solvers	10.1109/ipc60965.2024.10799686
+509433	Forum 5: Analog for AI and AI for Analog: What the Analog/RF People Can Do and Leverage in the AI Era	10.1109/isscc49663.2026.11409356
+509501	Energy efficient optical interconnects for AI compute	10.1117/12.3040780
+509507	High-density hybrid 3D optical integration to enable scalable photonic neural networks	10.1117/12.3026202
+509564	Non-volatile photonic hybrid optical switch with integrated phase change material assisted with nanographene-microheater	10.1117/12.3041175
+509584	Computing with fiber-optics solitons	10.1051/photon/202513465
+509597	AI-Augmented Photonic Integrated Circuits for High-Capacity Optical Interconnects	10.1109/optima67660.2025.11380244
+509607	Photonic Fabric™ for Optical Interconnect Networks in AI	10.1109/cleo/europe-eqec65582.2025.11109692
+509673	Reconfigurable Torus Fabrics for Multi-tenant ML	10.1145/3779212.3790238
+509676	Analysis of Photonic Crystal-Based Switching for Optical Neural Networks	10.1109/edssc64492.2025.11182702
+509710	Neural Network-Driven Transmission Characteristics Modeling and Manufacturing Error Detection for Photonic Lanterns	10.3390/photonics13050496
+509794	Advancing Edge Analog Processing with Photonic In-Memory Computing	10.1109/isvlsi65124.2025.11130275
+510049	PICNIC: Silicon Photonic Interconnected Chiplets with Computational Network and In-memory Computing for LLM Inference Ac	10.48550/arxiv.2511.04036
+510300	Analytical Determination of Phase Weights in a Time-Delayed Photonic Neural Network for Dispersion Compensation	10.1109/imoc65414.2025.11365889
+510343	SiPAM: Silicon Photonic Accelerated Memory Pooling Architecture	10.1109/mm.2026.3670009
+510531	A fully programmable two-dimensional photonic chip for machine learning	10.1117/12.3029903
+510671	Photonic computation mediated by sound waves	10.1117/12.3046686
+510787	Flexible testbed for prototyping photonic processors.	10.1364/oe.566311
+511005	Sub-mV tunable photonic p-bits for probabilistic computing	10.1126/sciadv.aeb9277
+511057	32-bit photonic processor beyond noise limitation based on parallelized bit-slicing.	10.1364/oe.572515
+511110	Reconfigurable Cascaded Chirped-Grating Delay Lines for Silicon Photonic Convolutional Computing	10.3390/photonics12100974
+511179	AI-Augmented Nano-Photonic Processor for Hybrid Quantum-Classical Supercomputing	10.55248/gengpi.06.1225.4127
+511189	From Silicon to System: Recent Advances in Wireline Transceiver ICs and Integration Applications for Next-Generation AI 	10.1109/icta68203.2025.11330022
+511201	Memristive Behavior in Carrier Accumulation-Based Optical Modulators	10.1021/acs.nanolett.5c03443
+511276	Quantum dot fluorescence-based dynamic-static matrix multiplication photonic acceleration architecture	10.26599/nr.2025.94907957
+511393	PCCL: Photonic circuit-switched collective communication for distributed ML	10.48550/arxiv.2509.15450
+511509	Algorithms for Developing Voice Assistants in Corporate Digital Libraries and Telecommunication Information Systems	10.1109/optima67660.2025.11380348
+511532	Perturbative photonic matrix-vector multiplication with reduced phase-shift range
+511539	Microwave Photonics-Based Multiplexing for Fiber-Optic Interferometric Sensing	10.1109/tmtt.2025.3620329
+511693	Photonics-Integrated Edge and Cloud Frameworks for IoT Scalability	10.1109/optima67660.2025.11380236
+511856	Time- and wavelength-multiplexed photonic matrix-matrix multiplication processor with on-chip wavelength (de)multiplexer	10.1364/oe.593081
+511862	PhotonGraph: High-performance Photonic Graph Processing Accelerator	10.1145/3658617.3697707
+511894	PRISM: Photonic Reconfigurable In-Situ Memory for Next-Gen AI Workloads	10.1109/vlsid68508.2026.00029
+512072	X-pSRAM: A Photonic SRAM with Embedded XOR Logic for Ultra-Fast in-Memory Computing	10.1109/asap65064.2025.00017
+512184	A fully-programmable integrated photonic processor for both domain-specific and general-purpose computing	10.48550/arxiv.2508.13551
+512232	5-Bit Electrically Programmable ITO Modulator Based on Photonic Crystal Nanobeam for Photonic Neural Networks	10.1109/jlt.2025.3605929
+512327	Optically enhanced distributed swarm-optimized data stream framework for real-time computing	10.1117/12.3106551
+512547	SIPHON: Silicon Photonic Computing-Based Chiplet Accelerator for Deep Learning	10.1109/jetcas.2025.3619942
+512657	Scalable and Rapid Programmable Photonic Integrated Circuits Empowered by Ising-model Intelligent Computation	10.1364/prj.554170
+512689	Photonic spiking reinforcement learning for intelligent routing	10.29026/oes.2026.260005
+512857	FLOATING-POINT ADDER IN DIGITAL PHOTONIC COMPUTING SYSTEMS	10.18522/2311-3103-2025-5-168-178
+514361	Photonic-assisted multiply-accumulate operations for high-throughput complex-valued dot products	10.1109/mwp65272.2025.11372041
+514845	A scheme on optical delay module based on chirped gratings for photonic computing	10.1117/12.3076598
+515115	Edge AI Data Center with RDMA over All-Photonic Network	10.23919/apnoms67058.2025.11181375
+515455	Discrete Harmonic Attractors in Multi-Scale Coherent Systems: From Photonic Magnetic Torque to Cryptographic Memory Arch	10.55277/researchhub.jesczv3a.1
+519406	Predictive Performance of Photonic SRAM-based In-Memory Computing for Tensor Decomposition	10.1109/hpec62836.2024.10938433
+520379	Versatile silicon integrated photonic processor: a reconfigurable solution for next-generation AI clusters
+546554	Photonic Technology for Implementation of Generalizable Neural Networks: A Synthetic Approach
+551075	Futuristic photonic information systems	10.1117/12.524633
+553122	Recognition of hierarchical label with acoustooptic processor for photonic router	10.1109/ps.2008.4804232
+564866	Statistical Computing in Photonic Integrated Circuits	10.1109/ps.2018.8751282
+566804	Towards scalable Photonic Neural Networks
+567161	MicroPhotonic components for optical packet-switched networks , paper 2-CNN-1
+567456	3D integrated photonic interconnects for scalable Neural Networks
+569033	Demonstration of A Clements-type 16 × 16 Photonic Analog Matrix Processor Based on Silicon Photonics	10.1364/cleopr.2022.ctha13b_01
+569123	Integrated Nanophotonics Enabled Residue Number System (RNS) Arithmetic	10.1109/phosst.2019.8794943
+569625	Photonic-computing error correction through optical en-/decoder calibrations: Matlab code	10.5281/zenodo.18608080
+570232	Experimental parameter study of thermally tunable Mach-Zehnder switches for photonic neuromorphic computing	10.1364/opticaopen.27169107
+570874	Large-scale photonic interferometric complex-valued matrix processors capable of wavelength division multiplexing	10.21203/rs.3.rs-9300091/v1
+582476	Photonic neural networks scalable in size and learning effort
+583416	Computing using pulse collisions in lattices of excitable microlasers	10.1016/j.chaos.2022.112537
+583928	3D additive fabrication for CMOS-compatible integration of scalable neural networks	10.1117/12.2650043
+584122	Towards scalable and autonomous Photonic Neural Networks
+584608	A complex network of 1600 holographically coupled opto-electronic oscillators: network dynamics and utilisation for rese	10.1109/cleoe-eqec.2017.8086462
+584893	Model-free modelling of nonlinear pulse shaping in optical ﬁbres
+588364	Complexity in electro-optic delay dynamics: modelling, design and applications	10.1098/rsta.2012.0464
+604243	Opportunities and challenges for deep physical neural networks based on nonlinear optical pulse propagation	10.1364/cleo_si.2022.sf4f.1
+610751	Meta-optics for edge computing	10.1117/12.3037323

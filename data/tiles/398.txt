@@ -1,0 +1,342 @@
+311	Guided Lamb waves for identification of damage in composite structures: A review	10.1016/j.jsv.2006.01.020
+6267	One-Channel Time Reversal of Elastic Waves in a Chaotic 2D-Silicon Cavity	10.1103/physrevlett.79.407
+9637	INSTITUTE OF PHYSICS PUBLISHING INVERSE PROBLEMS Inverse Problems 18 (2002) 1795-1808 PII: S0266-5611(02)36477-3 Ultraso
+16195	Interaction dynamics of elastic waves with a complex nonlinear scatterer through the use of a time reversal mirror.	10.1103/physrevlett.98.104301
+18567	Detection of delamination in composite laminates using Lamb wave based nonlinear method	10.1016/j.compstruct.2016.09.073
+19223	Application of Artificial Neural Networks and Probability Ellipse methods for damage detection using Lamb waves	10.1016/j.compstruct.2015.07.089
+20143	Lamb wave method for quick inspection of impact-induced delamination in composite laminates	10.1016/j.compscitech.2003.10.011
+20675	A modified time reversal method for Lamb wave based diagnostics of composite structures	10.1016/j.ymssp.2012.03.007
+20939	Impact induced damage assessment by means of Lamb wave image processing	10.1016/j.ymssp.2017.09.020
+22357	An NDT technique for composite structures using visualized Lamb-wave propagation	10.1016/j.compscitech.2007.04.006
+24602	Damage localization and identification in WGF/epoxy composite laminates by using Lamb waves: Experiment and simulation	10.1016/j.compstruct.2017.01.015
+25275	Analytical and finite element prediction of Lamb wave scattering at delaminations in quasi-isotropic composite laminates	10.1016/j.jsv.2012.06.002
+27572	Quantitative damage detection in cross-ply laminates using Lamb wave method	10.1016/s0266-3538(03)00163-5
+28905	Lamb wave tomography of advanced composite laminates containing damage	10.1016/0041-624x(94)90015-9
+30602	Imaging nonlinear scatterers applying the time reversal mirror	10.1121/1.2168413
+30650	Physical-virtual time reversing of nonlinear Lamb waves for fatigue crack detection and quantification	10.1016/j.ymssp.2021.107921
+32135	Single-channel time reversal in elastic solids	10.1121/1.1802676
+32723	Acoustic emission source location using Lamb wave propagation simulation and artificial neural network for I-shaped stee	10.1016/j.conbuildmat.2020.121706
+33945	A numerically-enhanced machine learning approach to damage diagnosis using a Lamb wave sensing network	10.1016/j.jsv.2014.04.059
+35037	Detection of cuts and impact damage at the aircraft wing slat by using Lamb wave method	10.1016/j.measurement.2015.02.007
+35187	Real-time damage mechanisms assessment in CFRP samples via acoustic emission Lamb wave modal analysis	10.1016/j.compositesb.2014.09.002
+35667	Damage detection in composite panels based on mode-converted Lamb waves sensed using 3D laser scanning vibrometer	10.1016/j.optlaseng.2016.12.017
+37551	Characterization of fatigue damages in composite laminates using Lamb wave velocity and prediction of residual life	10.1016/j.compstruct.2017.01.034
+37751	Damage assessment in layered composites using spectral analysis and Lamb wave	10.1016/j.compositesb.2006.12.010
+38112	Damage localization using transient non-linear elastic wave spectroscopy on composite structures	10.1016/j.ijnonlinmec.2007.12.012
+40323	A two-dimensional pseudospectral model for time reversal and nonlinear elastic wave spectroscopy.	10.1121/1.2799900
+41080	Time reversal of elastic waves in soft solids.	10.1103/physrevlett.100.064301
+44350	Nonlinear Elastic Wave NDE II. Nonlinear Wave Modulation Spectroscopy and Nonlinear Time Reversed Acoustics	10.1063/1.1916702
+45251	Acoustic Emission Signal Processing	10.1177/002029400103400804
+47230	Damage assessment in composite laminates via broadband Lamb wave	10.1016/j.ultras.2018.01.005
+55213	Lamb waves for non-contact fatigue state evaluation of composites under various mechanical loading conditions	10.1016/j.compositesa.2012.03.021
+56006	Iterative image reconstruction in transcranial photoacoustic tomography based on the elastic wave equation	10.1088/1361-6560/ab6b46
+56436	Uncertainty quantification for acoustic nonlinearity parameter in Lamb wave-based prediction of barely visible impact da	10.1016/j.ymssp.2016.05.035
+59979	Damage detection in an aircraft foam sandwich panel using nonlinear elastic wave spectroscopy	10.1016/j.compstruc.2007.02.018
+60952	A forward-adjoint operator pair based on the elastic wave equation for use in transcranial photoacoustic computed tomogr	10.1137/16m1107619
+62053	A forward-adjoint operator pair based on the elastic wave equation for use in transcranial photoacoustic tomography	10.1137/16m1107619
+62924	On the sensitivity of elastic waves due to structural damages : Time-frequency based indexing method	10.1016/j.jsv.2008.09.008
+62978	Damage detection in an aircraft foam sandwich panel using nonlinear elastic wave spectroscopy	10.1016/j.compstruc.2007.02.018
+63617	Super-resolution ultrasonic Lamb wave imaging based on sign coherence factor and total focusing method	10.1016/j.ymssp.2023.110121
+66255	On the sensitivity of elastic waves due to structural damages: Time-frequency based indexing method	10.1016/j.jsv.2008.09.008
+66903	A model assessment method for predicting structural fatigue life using Lamb waves	10.1016/j.ultras.2017.11.017
+67992	Multi-beam laser Doppler vibrometer for landmine detection	10.1117/1.2358975
+70407	Rapid damage reconstruction imaging of composite plates using non-contact air-coupled Lamb waves	10.1016/j.ndteint.2024.103047
+77639	Optimizing location of damage within an enclosed area defined by an algorithm based on the Lamb wave response data	10.1016/j.apacoust.2017.01.014
+80565	Lamb wave mode decomposition for structural health monitoring	10.1016/j.wavemoti.2013.09.004
+81941	Time reversal through a solid liquid interface and super-resolution	10.1088/0266-5611/18/6/314
+82844	Integrity assessment of composite repair patch using propagating Lamb waves	10.1016/s0263-8223(02)00197-6
+84306	Application of an intelligent signal processing system to acoustic emission analysis	10.1121/1.397453
+87984	Damage detection in aluminum and composite elements using neural networks for Lamb waves signal processing	10.1016/j.engfailanal.2016.07.001
+87988	A Modal Decomposition Imaging Algorithm for Ultrasonic Detection of Delamination Defects in Carbon Fiber Composite Plate	10.2139/ssrn.4010403
+90662	Model averaging and probability of detection estimation under hierarchical uncertainties for Lamb wave detection	10.1016/j.ymssp.2021.108302
+93611	Deep learning super-resolution for the reconstruction of full wavefield of Lamb waves	10.1016/j.ymssp.2022.109878
+93643	Physics-informed deep learning for scattered full wavefield reconstruction from a sparse set of sensor data for impact d	10.1177/14759217231202547
+96638	Uncertainty quantification for impact location and force estimation in composite structures	10.1177/14759217211020255
+99662	Inverse characterization of composites using guided waves and convolutional neural networks with dual-branch feature fus	10.1080/15376494.2021.1982090
+103591	Time reversal focusing of elastic waves in plates for an educational demonstration.	10.1121/1.4976070
+105123	Three component time reversal: Focusing vector components using a scalar source	10.1063/1.3259371
+105558	Minimum variance Lamb wave imaging based on weighted sparse decomposition coefficients in quasi-isotropic composite lami	10.1016/j.compstruct.2021.114432
+106442	Determining impact induced damage by lamb wave mode extracted by EMD method	10.1016/j.measurement.2014.11.033
+106447	Damage Detection for Composite Plates Using Lamb Waves and Projection Genetic Algorithm	10.2514/2.1865
+110194	Statistical updating of finite element model with Lamb wave sensing data for damage detection problems	10.1016/j.ymssp.2013.06.015
+111450	Embedded Damage Localization Subsystem Based on Elastic Wave Propagation	10.1111/mice.12129
+112358	Investigation of the robustness of time reversal acoustics in solid media through the reconstruction of temporally symme	10.1088/0022-3727/41/8/085415
+114112	A hybrid method based upon nonlinear Lamb wave response for locating a delamination in composite laminates.	10.1016/j.ultras.2016.04.012
+116559	Time reversal of continuous-wave, steady-state signals in elastic media	10.1063/1.3097811
+118232	High resolution tomography of pipeline using multi-helical Lamb wave based on compressed sensing	10.1016/j.conbuildmat.2021.125628
+120618	LISA simulations of time-reversed acoustic and elastic wave experiments	10.1088/0022-3727/35/23/316
+120828	On the use of a chaotic cavity transducer in nonlinear elastic imaging	10.1063/1.3245306
+121974	Lamb wave tomography for defect localization using wideband dispersion reversal method	10.1016/j.measurement.2023.112965
+125263	Understanding the effect of boundary conditions on damage identification process when using non-linear elastic wave spec	10.1016/j.ijnonlinmec.2007.12.013
+130896	Spatial resolution improvement for Lamb wave-based damage detection using frequency dependency compensation	10.1016/j.jsv.2017.01.031
+133318	Time Reversal for Elastic Wave Refocusing and Scatterer Location Recovery	10.1142/s0218396x14500131
+135712	Robustness of computational time reversal imaging in media with elastic constant uncertainties	10.1063/1.3269718
+137731	Air coupled Lamb waves evaluation of the long-term thermo-oxidative ageing of carbon-epoxy plates	10.1016/j.ndteint.2006.07.010
+141381	Experimental Analysis for Nonlinear Time Reversal Imaging of Damaged Materials
+142415	A CNN-based lamb wave processing model for field monitoring of fatigue cracks in orthotropic steel bridge decks	10.1016/j.istruc.2023.105146
+143552	CUDA technology for Lamb wave simulations	10.1117/12.886188
+144524	Depth detection of void defect in sandwich-structured immersed tunnel using elastic wave and decision tree	10.1016/j.conbuildmat.2021.124756
+149858	Nonlinear lamb wave imaging method for testing Barely Visible Impact Damage of CFRP laminates	10.1016/j.apacoust.2022.108699
+153394	Time reversal of ultrasound through a phononic crystal.	10.1103/physrevlett.96.104301
+156406	Dispersion compensation of Lamb waves based on a convolutional auto-encoder	10.1016/j.ymssp.2023.110432
+156408	Damage assessment in composite laminates with the Lamb wave factorization method	10.1016/j.compstruct.2022.116642
+160860	The spatial focusing of a leaky time reversal chaotic cavity	10.1080/17455030600964986
+163578	Delamination detection in foam core composite structures using transient flexural wavefields	10.1016/j.jsv.2015.11.042
+168145	Selective source reduction to identify masked sources using time reversal acoustics	10.1088/0022-3727/41/15/155504
+168614	Detection of a single transverse crack in a CFRP cross-ply laminate by visualizing mode conversion of Lamb waves	10.1016/j.compstruct.2021.115118
+176271	Acoustic Emission Source Location Based on Signal Features	10.4028/www.scientific.net/amr.13-14.77
+180016	Multi-crack damage identification and quantification using Lamb wave-based structural health monitoring	10.1016/j.tws.2024.112782
+181541	Probing the interior of a solid volume with time reversal and nonlinear elastic wave spectroscopy.	10.1121/1.3638926
+181639	Bidirectional Gated Recurrent Deep Learning Neural Networks for Smart Acoustic Emission Sensing of Natural Fiber-Reinfor	10.1520/ssms20190042
+185886	Experimentally identifying masked sources applying time reversal with the selective source reduction method	10.1063/1.3079517
+192755	A Novel Hybrid Method to Detect Arrival Times of Elastic Waves With Low SNR Based on Jensen-Shannon Divergence and Cumul	10.1109/tim.2022.3212529
+199560	Damage assessment using the Lamb wave factorization method	10.1016/j.ymssp.2023.110128
+199569	The numerical and experimental investigations for the curing monitoring of woven composites with Lamb waves	10.1016/j.measurement.2022.111604
+199673	Machine learning for the automated detection of diagnosis-revealing features on leaky flexural wave imager data	10.1063/1.5099774
+200788	Learning the dynamics of metamaterials from diffracted waves with convolutional neural networks	10.1038/s43246-022-00276-w
+201434	Accurate Prediction of Microstructure of Composites using Machine Learning	10.1002/adts.202200674
+201466	Classification of Located Acoustic Emission Events Using Neural Network	10.1007/s10921-022-00913-x
+206172	Two-dimensional virtual array for ultrasonic nondestructive evaluation using a time-reversal chaotic cavity	10.1121/1.3643828
+206580	Nonlinear Time Reversal Tomography of Structural Defects	10.1121/1.3231998
+208053	Numerical simulation of Lamb wave sensing of low-velocity impact damage in composite laminate	10.1016/j.compstruct.2021.114844
+225572	Time reversal of ultrasound in granular media	10.1140/epjst/e2016-60259-1
+237517	An Extensive Overview of Lamb Wave Technique for Detecting Fatigue Damage in Composite Structures
+237649	DISTRIBUTED OPTICAL FIBRE ACOUSTIC SENSORS - FUTURE APPLICATIONS IN AUDIO AND ACOUSTICS ENGINEERING	10.25144/15702
+240087	A Hybrid Approach of Long Short-Term Memory and Machine Learning With Acoustic Emission Sensors for Structural Damage Lo	10.1109/jsen.2024.3481411
+253637	Lamb wave-based quantitative identification of delamination in composite laminates	10.1533/9781845694821.2.169
+253648	Damage location of plate structures based on the exchanging-element time-reversal method by using Lamb waves	10.1016/j.jsv.2023.117907
+253653	Numerical analysis of Lamb waves propagating through impact damage in a skin-stringer structure composed of interlaminar	10.1016/j.compstruct.2021.114639
+253783	Effect of microannuli on ultrasonic pulse-echo resonance and flexural Lamb-wave cement-evaluation measurements	10.1121/2.0000604
+256550	Selective remote excitation of complex structures using time reversal in audible frequency range.	10.1121/1.5129130
+272491	Lamb Wave Based Damage Detection in Composite Panel
+272506	Damage detection in a large composite panel of five stiffeners using Lamb wave signals
+272516	Imaging research on damage localization of concrete structure based on Lamb wave and Bayesian fusion algorithm	10.1016/j.mtcomm.2024.110705
+272520	An interpretable evolutionary broad learning system for damage identification in aircraft structures using Lamb waves	10.1016/j.asoc.2025.113577
+272586	A dilated convolution-based method with time series fine tuning for data-driven crack length estimation	10.1111/ffe.14305
+272633	Numerical study of the effect of cement defects on flexural-wave logging	10.1190/geo2018-0464.1
+272966	Large area corrosion detection in complex aircraft components using lamb wave tomography
+274477	Metamaterial characterization from far-field acoustic wave measurements using convolutional neural network	10.3389/fphy.2022.1021887
+275907	Application of Quaternion Neural Network to Time Reversal Based Nonlinear Elastic Wave Spectroscopy	10.1007/s41403-023-00388-w
+275952	Localization and classification of scattered nonlinear ultrasonic signatures in bio-mechanical media using time reversal	10.1121/10.0020658
+285035	Simulations of Nonlinear Time Reversal Imaging of Damaged Materials
+286037	Level-Set and Learn: Convolutional Neural Network for Classification of Elements to Identify an Arbitrary Number of Void	10.1061/jenmdt.emeng-6840
+286671	Classification of Elastic Wave for Non-Destructive Inspections Based on Self-Organizing Map	10.3390/su15064846
+290978	Quasi-phase-matched nonlinear Lamb waves in composite laminates for material degradation monitoring	10.1016/j.ndteint.2024.103064
+292286	Identification of impact damage in sandwich composites by acoustic camera detection of leaky Lamb wave mode conversions
+294426	Initial Arrival Time Identification Utilizing Wavelet Transform and Akaike Information Criterion for Locating Acoustic E	10.2320/matertrans.mt-i2022003
+295024	EMD Denoising Method and Its Application in Lamb Wave Detection
+295025	A Lamb Wave Based SHM of Repaired Composite Laminated Structures
+295032	Structural Health Monitoring and Propagation of Lamb Waves to Identification of Crack	10.1016/j.matpr.2015.07.122
+295043	Identification of Multi-defects by Combining Time-reversal Lamb Waves with Weight Distribution Imaging Algorithm	10.3901/jme.2011.16.001
+298899	Angle-dependent phononic dynamics for data-driven source localization.	10.1121/10.0022325
+298996	A continuous leakage real-time localization method based on space phase image of elastic wave field with improved CNN	10.1016/j.measurement.2023.113894
+309133	Localized ultrasonic parametric interaction near cracked area in thin samples with nonlinear elastic wave spectroscopy-b	10.3728/icultrasonics.2007.vienna.1528_goursolle
+311592	7D-2 3D PSTD Simulations of NEWS-TR and TR-NEWS Methods: Application to Nonclassical Nonlinearity Ultrasonic Imaging	10.1109/ultsym.2007.152
+316325	A PARAMETRIZED REDUCED ORDER MODEL FOR RAPID EVALUATION OF FLAWS IN GUIDED WAVE TESTING	10.12783/shm2021/36315
+317077	Damage Detection of Composite Materials with LAMB Wave Method
+317080	Damage Detection in Stiffened Composite Panels Using Lamb Wave
+317087	Data-Driven Lamb-Wave-Based Approach to Detect Multiple Structural Damages	10.2514/1.j060102
+317154	Artificial neural network based multi-parameter inversion for the characterization of transversely isotropic composite l	10.1177/0021998311414217
+317320	Imaging of annulus-formation interface using reverse time migration based on ultrasonic pitch-catch measurements: Case s	10.1016/j.ultras.2024.107323
+322150	Optimal Passive Source Localization for Acoustic Emissions	10.3390/e23121585
+322245	Comparison of compressional and elastic wave simulations for patient-specific planning prior to transcranial photoacoust	10.1117/1.jbo.26.7.076006
+328385	LSWNet: A physics-informed neural network for ultrasonic wavefield prediction and elastic constant inversion in unidirec	10.1016/j.ultras.2026.107977
+344015	Sparse Identification of Impact Force Acting on Mechanical Structures	10.3901/jme.2019.03.081
+344997	Simulation of Detecting Damage in Composite Stiffened Panel Using Lamb Waves
+345004	Singular spectrum analysis and its application in Lamb wave-based damage detection
+345006	Application of Probability Damage Imaging in Lamb Wave Structural Health Monitoring
+345034	On acoustic fields of Lamb wave scattering in plates based on Convolutional Neural Network-Transformer	10.1016/j.ndteint.2025.103628
+345041	The definition and measurement of the probability density function in lamb wave damage detection based on data fusion
+345048	A comparative study on novelty detection and frequency analysis of Lamb waves for the monitoring of metallic repaired st	10.1201/b11837-39
+345052	Identification of Damage Using Lamb Waves, Zhongqing Su, Lin Ye. Springer-Verlag, Berlin (2009). £105,346 pp., ISBN: 978	10.1016/j.jsv.2012.10.002
+345318	Weak reflection enhancement and picking from ultrasonic pitch-catch measurements in cased-hole	10.1190/geo2023-0337.1
+351543	Prediction of elastic wave propagation in composites using 3D CNN	10.1063/5.0177289
+351620	Validation of elastic wave arrival detection method based on use of sparse matrix computation	10.1088/1757-899x/1242/1/012025
+351732	Coupled Elastic-Acoustic Modelling for Quantitative Photoacoustic Tomography
+369183	15 - Modelling structural damage using elastic wave-based techniques	10.1533/9781845690847.430
+369225	Elastic wave-based quantitative damage identification technique for active sensor network
+369257	NONLINEAR ELASTIC WAVE SPECTROSCOPY IN SYMBIOSIS WITH TIME REVERSAL FOR LOCALIZATION OF DEFECTS : TR-NEWS
+369591	INFORMATION-THEORETIC WAVELET NOISE REMOVAL FOR INVERSE ELASTIC WAVE SCATTERING THEORY	10.1103/physreve.59.3682
+372458	3D-4 Nonlinear Time Reversal Acoustics for Defect Localization: Numerical Study of Retrofocusing Properties	10.1109/ultsym.2006.92
+372572	Selective source reduction to identify masked sources using time-reversed acoustics	10.1121/1.2942968
+383336	Harnessing sparsity in lamb wave-based damage detection for beams
+383354	Damage evaluation in composite laminate by the use of ultrasonic lamb wave
+383359	Active Lamb Wave Scanning Synthetic Damage Imaging Method for Aluminum Plate
+383360	Time Reversal of Lamb Waves for Damage Detection in Thermoplastic Composites
+383378	A Fundamental Study of Detecting Delaminations in Composite Tanks by Using Lamb Waves	10.4028/www.scientific.net/kem.270-273.1898
+383395	Active-Sensing Lamb Wave Propagations for Damage Identification in Honeycomb Aluminum Panels
+383400	Estimation of Elastic Properties and Damage Monitoring in 2D Woven Composites using Lamb Waves
+383410	Technical Research on Active Detection and Monitoring of Damage in Metallic Plate Based on Lamb Wave
+383412	Lamb wave based structural health monitoring technique and its system validation for high speed train
+383417	Lamb-wave-based monitoring of the aircraft during full-scale fatigue experiment-results and conclusions
+383432	Characterisation of laminar damage in a composite panel by diffraction tomography based imaging method using Lamb waves
+383437	INCREASE IN EFFICIENCY OF AIR-COUPLED L-SCAN ( LAMB WAVE SCAN ) AND ITS APPLICATION IN INSPECTION OF COMPOSITE STRUCTURE
+383448	Delamination detection in composite laminates using Lamb wave tomographic method based on sparse and probabilistic recon	10.1016/j.ndteint.2026.103650
+383474	Stochastic Wavenumber Estimation: Damage Detection Through Simulated Guided Lamb Waves	10.1007/978-3-319-30084-9_10
+383564	Lamb Wave Tomography Combining Simulated Annealing and Simultaneous Iterative Reconstruction Technique	10.1109/cjmw.2008.4772534
+383642	Time-reversal imaging for sub-surface defect detection over the lamb-wave field	10.1109/sice.2008.4654709
+393036	Digital filters for extracting nonlinear modulation of elastic waves caused by damage
+393053	Material elastic waves test exploitation in benefit of composite structure health monitoring
+393093	Numerical simulations of medium and high frequency elastic waves for damage detection in composite wind turbine blades
+393234	Focusing aspects of delayed Time Reversal based Nonlinear Elastic Wave Spectroscopy methods	10.1109/ultsym.2016.7728831
+393528	A Proposed Algorithm Based on Variance to Effectively Estimate Crack Source Localization in Solids	10.3390/s24186092
+393582	Arrival-time detection with histogram distance for acoustic emission signals	10.1784/insi.2023.65.6.327
+393598	Compressed sensing in concrete pipes with elastic waves.	10.1016/j.ultras.2025.107667
+393739	Deep-Learning-Based Onset Time Precision in Acoustic Emission Non-Destructive Testing	10.1109/metrolivenv60384.2024.10615695
+393768	Investigating the effects of compressional and elastic photoacoustic waves to predict transcranial photoacoustic image q	10.1117/12.2579076
+393872	A computationally efficient FEM platform for comprehensive simulations of photoacoustic imaging	10.1016/j.cmpb.2025.108620
+394756	Application of Classified Elastic Waves for AE Source Localization Based on Self-Organizing Map	10.3390/app13095745
+407320	Void Detection in a 3D Semi-Infinite Solid Using Elastic Waves and a Proximity Function to Address Class Imbalance in CN	10.1061/jenmdt.emeng-8742
+421471	An Overview of Failure Modes and Linear Elastic Wave Propagation Damage Detection Methods in Aircraft Structures	10.1007/978-0-387-35851-2_31
+421478	ELASTIC WAVE EMISSION DURING DELAMINATION GROWTH OF CARBON / EPOXY MONITORED WITH FIBER-OPTIC DEFEW STRAIN RATE SENSOR
+421969	3D numerical study for defect detection with nonlinear elastic wave spectroscopy and time reversal techniques	10.1121/1.2935616
+423280	Modelling structural damage using elastic wave-based techniques	10.1533/9781845690847.430
+426638	SELECTIVE SOURCE REDUCTION TO IDENTIFY MASKED SMALLER SOURCES USING TIME REVERSED ACOUSTICS (TRA)	10.1063/1.2902616
+428423	Imaging and Characterizing Damage Using Time Reversed Acoustics	10.1063/1.2718032
+428726	Localized nonlinearity time reversal imaging with chaotic cavities	10.1121/1.2935609
+430379	QUANTITATIVE EVALUATION OF DEFECTS BY NEURAL NETWORK	10.1080/10589759208952722
+431247	Time reversal use in detection of buried cracks	10.1121/1.2935613
+431440	Nonlinear Wave Modulation and Time Reversal Tomography of Structural Defects
+431794	Ductile-Brittle Mode Classification for Micro-End Milling of Nano-FTO Thin Film Using AE Monitoring and CNN	10.3390/coatings15080933
+431813	Advanced Excitation Symmetry Analysis Method (ESAM) for improved automated ultrasonic testing within NDT4.0	10.1109/bec49624.2020.9277342
+433497	Physics-informed neural network for ultrasound nondestructive\n quantification of surface breaking cracks	10.48550/arxiv.2005.03596
+437700	Delamination detection and quantification in composites using co-Kriging with Lamb wave data	10.1016/j.ymssp.2025.113303
+443256	Delamination Localization in the Composite Thin Plates Using Ensemble Learning: Bagging and Boosting Techniques	10.24200/sci.2023.59136.6072
+445468	Damage Detection in Composite Laminates Based on Lamb Wave
+445494	Damage Reconstruction in Complex Composite Structures using Lamb Waves
+445503	Damage location of concrete based on reference-free Lamb wave tomography	10.1016/j.measurement.2025.118317
+445522	A damage localization procedure based on sparse reconstruction for Lamb waves
+445526	Wave Rebuilding Method for the Active Lamb Wave Based Structural Damage Imaging
+445527	Detection of Abnormalities in Composites Using Anti-symmetric Mode of Lamb Wave
+445540	Lamb wave signals for damage detection using a probability-based imaging algorithm
+445558	Delamination Detection in Fiber Metal Laminates Using the Mode Conversion of Lamb Waves
+445561	Experimental Research on Multi-Damage Detection of Metal Plate Structure Using Lamb Wave
+445562	A Non-Dispersive Signal Construction Method for High Resolution Lamb Wave Damage Imaging
+445568	Lamb Wave Propagation in Sandwich Composite Structures for the Detection of Impact Damage
+445569	Lamb Wave Method for Quantitative Inspection of Impact-Induced Delamination in CFRP Plates
+445577	Lamb Wave High-resolution Damage Imaging Method Based on Non-dispersive Signal Construction
+445587	Quick inspection of impact-induced delamination in cross-ply laminate by the use of Lamb waves	10.1023/a:1022938403706
+445590	Guided Lamb wave based multi-level disbond detection in a honeycomb composite sandwich structure
+445591	Damage Detection in Blade-Stiffened Anisotropic Composite Panels Using Lamb Wave Mode Conversions
+445595	Understanding the Effects of the Dispersion and Reflection of Lamb Waves on a Time Reversal Process
+445613	DETECTION OF DELAMINATION DEFECTS AT THE CONCRETE/FRP COMPOSITE INTERFACE OF LONGITUDINAL AND LAMB WAVES
+445622	Experimental Investigation of Fatigue Damage in Composite Structures Considering Second Harmonic Lamb Waves
+445640	Diagnostics of damage presence using tomographicaily constructed probability distribution based on Lamb wave signals
+445663	Enhancing thermographic characterisation of delaminated zones in CFRP composites through data fusion with ultrasonic Lam	10.1016/j.infrared.2025.105721
+445664	Lamb wave-based improved virtual time-reversal method for damage detection of barely visible indentation damage in CF/EP	10.1016/j.compstruct.2025.119908
+445666	Characterizing the Performance of Lamb Wave Based SHM Systems - A Two-Step Approach Based on Simulation-Supported POD an
+445675	An absolute stress evaluation method based on the lamb waves time-frequency spectrum and residual network for alleviatin	10.1016/j.measurement.2025.119160
+446019	SONAR target classification with complex-valued neural networks	10.1121/10.0026751
+446330	Innovative Approach to Enhance Evaluation of Well Integrity in Unconventional Completions With FBE Coating	10.30632/pjv66n4-2025a5
+446331	Microannulus Identification and Quantitative Evaluation in Cased Wells	10.30632/spwla-2025-0141
+446337	Acoustic and Nuclear Wireline Logging Validation of Shape Memory Polymer Screen Expansion	10.2118/196047-ms
+447850	Radial variational mode decomposition for visualizing delamination-induced Lamb wavefield anomalies	10.1016/j.compstruct.2025.118885
+459167	ASSESSMENT OF CARBON-FIBER-REINFORCED THERMOPLASTICS AFTER IMPACT DAMAGE USING METAMATERIALS SENSOR
+472365	Biquaternion Signal Processing for Nonlinear Ultrasonics
+472748	Separation of multiple scatterers in NEWS experiments using Independent Component Analysis (ICA)	10.1016/j.phpro.2010.01.007
+472835	Convolutional Neural Network for Detection of Fluid-Filled Inclusions in Solids from Measured Elastodynamic Responses	10.1109/icmi60790.2024.10585719
+473274	A memosducer based biquaternionic signal processing for nonlinear ultrasonics imaging applied to nondestructive testing	10.1109/uffc-js60046.2024.10793741
+473501	A REVIEW ON THE IDENTIFICATION OF CRACKING BEHAVIOR OF RC STRUCTURES USING ELASTIC WAVE AND DEEP LEARNING-BASED APPROACH	10.21506/j.ponte.2022.2.2
+473780	Chirp-coded ultrasound for localization of linear and nonlinear scatterers in isotropic media	10.58286/29909
+473961	APPLICATION OF SYNTHETIC WAVEFORMS FOR CREATING A DEEP LEARNING MODEL FOR IDENTIFYING FIRST ARRIVALS IN SEISMIC RECORDS	10.26006/29490995_2023_15_3_38
+476152	Real-Time Localization Method of Large Pressure Vessel Leaks Based on Improved CNN and STCA of Elastic Wavefield	10.1109/access.2023.3321545
+476435	Effect of Signal Features and Model Variables on Energy-Traced Arrival Time Picking of Acoustic Signals Used for Structu	10.16984/saufenbilder.1226036
+514068	Numerical simulation and improved correlation techniques for low energy impact detection and damage characterization wit
+514858	Creating Crack Images of Precast Segmental Piers using Vibration Measurement and Convolutional Neural Networks	10.2749/tokyo.2025.2528
+515070	Research and application of a new type of aqueduct concrete non-destructive inspection robot based on the principle of c	10.1088/1755-1315/820/1/012006
+520818	Electromagnetic Shear and Flexural Attenuation Combination to Overcome Cement Evaluation Challenges in Modern Wells	10.2118/228958-ms
+534031	Fatigue behavior and vibration-based integrity management of advanced composite structures: A comprehensive review	10.1177/14613484261447237
+557679	Elastic Wave-based Damage Detection Using Active Sensor Network
+558817	Workshop on Imaging of Complex Media with Acoustic and Elastic Waves	10.21236/ada425356
+559618	Characterization of time-reversed elastic waves in ergodic billiards	10.1121/1.425769
+559653	Time Reversed Elastic Waves within Soft Solids	10.1121/1.2934202
+559799	Application of time-reversal focusing in elastic wave propagation to buried object detection	10.1121/1.4777385
+566389	Acoustic Emission-Based Diagnosis Using AlexNet: How Wave Propagation Effects Classification Performance	10.21741/9781644901311-22
+580719	PLASTICITY-DRIVEN DAMAGE DETECTION USING LAMB WAVES FOR STIFFENED PLATE	10.1142/9789814324052_0046
+586414	Time reversed acoustics for localization and depth profiling of nonlinear defects: a simulation study
+587420	Nonlinear based Time Reversal acoustic applied to crack detection: Simulations and experiments	10.1016/j.ijnonlinmec.2007.12.008
+587475	Time reversed acoustics techniques for elastic imaging in reverberant and nonreverberant media : an experimental study o	10.1063/1.3590163
+587844	Probing materials damage at various depths by use of Time Reversal Elastic Nonlinearity Diagnostic: Application to concr	10.1121/1.4764477
+588470	Development of numerical simulation method for nonlinear elastodynamic : application to acoustic imaging of defect with 	10.70675/c91c9415za5d6z4937z96ebzc7363d27e4d9
+588494	Optimization of chaotic cavity transducers to nonlinear elastic imaging
+588666	The physical interpretation of the signal processing cross-correlation using TR-NEWS : an acoustic point of view	10.48465/fa.2020.1143
+592666	Développement d'une méthode de SHM de structures en matériaux composites fondée sur la propagation d'ondes et l'élaborat	10.70675/90e0f0a6z0eafz479cz90dez0c7679d23962
+599410	The relationship between the diameter of circular cavity defect and defect depth and resonance frequency in concrete, co	10.1109/ius62464.2025.11201257
+599854	Optical Fiber Coiled Sensors for Acoustic Oblique Wave Detection using Distributed Acoustic Sensing	10.1109/sensors56945.2023.10325083
+600566	DAMAGE IDENTIFICATION FOR PLATE STRUCTURES USING TRANSFER LEARNING PHYSICS-INFORMED NEURAL NETWORKS	10.12783/shm2023/36994
+606190	A super resolution signal reconstruction method of Lamb waves
+606206	Damage Identification for Beam-Like Structures Using Lamb Waves
+606208	Lamb wave-based autonomous damage identification imaging method
+606228	APPLICATION OF CSM IN LAMB WAVE BASED STRUCTURAL DAMAGE DETECTION
+606244	Lamb wave virtual time reversal method with high spatial resolution
+606246	TIME REVERSAL DECOMPOSITION BASED LAMB WAVE DAMAGE DETECTION METHOD
+606254	Early damage detection of structural defects using guided lamb waves
+606285	Delamination Sizing in a Composite Plate Using 2D Simulated Lamb Waves
+606316	SIMULATION OF ALUMINUM PANEL DAMAGE DETECTION USING ULTRASONIC LAMB WAVES	10.17223/9785946218412/318
+606339	Strain measurement of CFRP laminates using nonlinear behavior of lamb waves
+606363	Study on active Lamb wave damage imaging monitoring based on circle PZT array
+606370	Research on Lamb wave based composite structural damages classification method
+606372	Study on Damage Detection Resolution Based on Lamb Wave and TR-MUSIC Algorithm
+606381	Evaluation of Delamination in Laminated Composites with Properties of Lamb Wave	10.1299/jsmezairiki.2002.0_361
+606386	LAMB WAVE NON-DESTRUCTIVE INSPECTION OF REPAIRED COMPOSITE LAMINATED STRUCTURES
+606412	Lamb wave detection of multiple damages based on prestack reverse time migration
+606418	Probability of Damage in Structures by the Use of Lamb Waves and RAPID Algorithm	10.26678/abcm.cobem2017.cob17-1498
+606432	Active Lamb wave propagation-based damage identification in plate-like structures
+606442	A Modified Time Reversal Method for Lamb Wave-based Diagnostics of Damage Severity
+606452	Damage location in a stiffened composite panel using Lamb waves and neural networks
+606453	355 An Approach for Tomographic Reconstruction of Damage Images Based on Lamb Waves	10.1299/jsmeyamanashi.2012.94
+606454	IDENTIFICATION SURFACE/SUBSURFACE STRUCTURAL DAMAGES BASED ON LAMB WAVE PROPAGATION
+606458	Lamb wave-based real-time damage location system with integrated internet of things	10.1016/j.matpr.2022.01.247
+606469	Identification of delamination defects in CFRP materials through Lamb wave responses
+606471	Locating Delamination in a Composite Laminate Using Nonlinear Response of Lamb Waves
+606480	A Fundamental Study of Detectiong Delamination in Composite Tanks by Using Lamb Waves	10.4028/www.scientific.net/kem.270-273.1898
+606488	INTERLIEVED REINFORCED CARBON FIBER EPOXY LAMINATE INSPECTION BY THE LAMB WAVE METHOD
+606498	Adaptive threshold Lamb wave denoising algorithm based on orthogonal wavelet transform
+606521	DEBONDING DETECTION IN CFRP BONDED STRUCTURES USING PROPAGATION PROPERTIES OF LAMB WAVES
+606526	317 Damage detection in fiber metal laminates using the mode conversion of the lamb wave	10.1299/jsmemp.2013.21._317-1_
+606542	Application of Spatial Spectrum Estimation in Lamb Wave-based Structural Damage Detection
+606569	Nonlinear Signal Extraction Process for Active Lamb Wave Based Structural Damage Monitoring
+606587	320 Efficiency Improvement on Tomographic Reconstruction of Damage Images Based on Lamb waves	10.1299/jsmemp.2013.21._320-1_
+606612	Damage detection in composite laminates using Lamb wave: fundamental studies and damage imaging
+606615	Damage detection in composites using embedded piezoceramic transduceers and lamb wave techniques
+606624	DISCONTINUITY LOCALIZATION WITH ULTRASONIC LAMB WAVES USING BEAMFORMING AND CHAOTIC SEARCH PATHS
+606635	Study on Two-Dimensional Damage Location Technique in Composite Material Plate Based on Lamb Wave
+606666	Lamb wave damage imaging method based on multimodal dispersion compensation and compressive sensing	10.1080/10589759.2026.2652535
+606675	A Constrained Principle Components Analysis Method for Damage Quantification with Lamb wave Sensors.
+606691	DAMAGE CHARACTERIZATION IN PLATES WITH MACHINE LEARNING-BASED INVERSE SURROGATES UTILIZING LAMB WAVES	10.26678/abcm.diname2025.din2025-0098
+606702	Detecting delaminations in concrete structures using velocity dispersion of laser generated Lamb waves
+606706	Load-enhanced lamb wave methods for the in situ detection, localization and characterization of damage
+606730	A reflection based lamb wave method for damage detection with signal enhancement using wavelet transforms
+606739	Temperature Effect on Delamination Detection Method in CFRP Laminates Using Mode Conversions of Lamb Waves
+606740	Improved Lamb wave engineering structure crack damage monitoring and estimating tomographic imaging method
+606749	Monitoring crack propagation in carbon-fibre-reinforced-polymer- strengthened steel plates using lamb waves
+606752	A Dual-Stage Fourier Neural Operator for Lamb Wave Scattering with Physics Embedded and Residual Refinement	10.1016/j.ndteint.2026.103759
+606771	DAMAGE DETECTION IN A COMPOSITE SKIN-STRINGER PANEL USING LAMB WAVE PROPAGATION TECHNIQUE : A NUMERICAL STUDY
+606779	Composite Plate Automatic Damage Isolation Based on Support Vector Machine Classification of Lamb Wave Signals
+606802	Numerical simulations of a vibrating composite panel to predict its behaviorfor damage detection using Lamb Waves
+606819	Application of Multifrequency Spectral Method of Lamb Waves for Structural Health Monitoring of Composite Laminates
+606820	Numerical Simulation of Lamb Wave Propagation for Detection of Impact Damage in a Skin-stringer Composite Structure
+606865	Effective Damage Detection of Block Mass Type Damage in an Isotropic Plate using a Refined Time-Reversed Lamb Wave Techn
+606866	Retracted: Nonlinear Lamb Wave for Structural Incipient Defect Detection with Sequential Probabilistic Ratio Test	10.1155/2023/9869342
+606893	Research on lamb wave wavenumber response and PZT 2D cross-shaped array based damage imaging method of aircraft composit
+606894	Research on imaging and localisation of concrete crack damage based on Lamb wave and multi-channel signal alignment fusi	10.1080/10589759.2026.2672583
+606904	Numerical simulation and experimental verification of lamb wave scattering and mode conversion at delaminations in compo
+606911	Advancement of damage reconstruction techniques for corrosion damage detection based on higher-order Lamb wave inspectio	10.1016/j.measurement.2026.121971
+606921	Title Uncertainty quantification for acoustic nonlinearity parameter in Lamb wave-based prediction of barely visible imp	10.1016/j.ymssp.2016.05.035
+606928	Real-time Algorithm to Classify AE Events of Lamb W time Algorithm to Classify AE Events of Lamb Waves in CFRP time Algo
+606938	Image reconstruction of subsurface damage in unidirectional fiber composite laminate by dynamic shear strain analysis of
+606956	Title: Attenuation of Lamb Waves in Composites: Models and possible Applications Proceedings of the 6 th International W
+606958	Research of Simultaneous Defects Visualizing Algorithm for Both Macro and Micro Defects Based on Nonlinear Lamb Wave wit	10.2139/ssrn.4362451
+606967	Quantitative damage imaging using Lamb wave diffraction tomography	10.1088/1674-1056/25/12/124304
+607100	DEVELOPMENT OF A HYBRID SYSTEM FOR IDENTIFICATION OF ELASTIC MATERIAL IN COMPOSITE LAMINA: APPLICATION OF LAMB WAVES AND	10.7712/120115.3693.2883
+607459	Remaining Useful Life Estimation with Lamb-Wave Sensors Based on Wiener Process and Principal Components Regression	10.1007/s10921-015-0328-2
+607555	A Hybrid Lamb Wave Tomography Method Combining Traveltime and Waveform Data	10.1109/cjmw.2008.4772532
+607905	Evaluating the generalization of complex-weight neural networks over simulated Lamb wave responses from hollow spheres.	10.1121/10.0036384
+607940	Effect of microannulus on ultrasonic pulse-echo resonance, flexural, and extensional Lamb-wave cement-evaluation measure	10.1121/1.4988511
+607980	Supercomputer Methods of Ultrasound Tomographic Imaging in NDT Based on Lamb Waves	10.14529/jsfi250403
+608306	Acoustic Emission Detection in Noisy Environments using Linear Prediction	10.58286/29837
+608336	Separation of Flexural and Extensional Modes for Single-Channel Ultrasonic Pitch-Catch Measurements in Cased Holes Using	10.1190/geo-2024-0699
+608345	Assessment of Time-of-Arrival Estimation Methods for Impact Detection in Isotropic Plates using Piezoceramic Sensors
+608401	Data-Driven Integration to Delineate Zonal Isolation and Casing Deterioration Using Advanced Ultrasonic Technology - A B	10.2118/204411-ms
+608426	Identification of Casing Eccentricity with Third Interface Echo of Waveforms Measured by Electromagnetic Acoustic Transd	10.2118/212900-ms
+611315	Physics-Informed Neural Network for Structural Health Monitoring with Lamb Waves Through Boundary Reflection Elimination	10.2139/ssrn.4869785

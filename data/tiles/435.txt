@@ -1,0 +1,1105 @@
+148	Thin plate regression splines	10.1111/1467-9868.00374
+903	Interpolating Mean Rainfall Using Thin Plate Smoothing Splines	10.1080/02693799508902045
+2677	Thin plate smoothing spline interpolation of daily rainfall for New Zealand using a climatological rainfall surface	10.1002/joc.1350
+3957	Effects of Terrain Morphology, Sampling Density, and Interpolation Methods on Grid DEM Accuracy	10.14358/pers.71.7.805
+4051	Interpolation of Rainfall Data with Thin Plate Smoothing Splines - Part I: Two Dimensional Smoothing of Data with Short 
+4568	Structure-borne sound	10.1016/0003-682x(89)90048-0
+6113	Approximate Thin Plate Spline Mappings	10.1007/3-540-47977-5_2
+6426	Interpolation of Rainfall Data with Thin Plate Smoothing Splines - Part II: Analysis of Topographic Dependence
+8077	A Comparison of Spatial Analysis Methods for the Construction of Topographic Maps of Retinal Cell Density	10.1371/journal.pone.0093485
+9949	A physical modeling-based study on the control mechanisms of Negative Poisson's ratio anchor cable on the stratified top	10.1016/j.ijrmms.2021.104632
+10296	A deformable model for fingerprint matching	10.1016/j.patcog.2003.12.021
+11009	Estimating chlorophyll with thermal and broadband multispectral high resolution imagery from an unmanned aerial system u	10.1016/j.jag.2015.03.017
+11010	A spline model of climate for the Western United States	10.2737/rmrs-gtr-165
+12066	Kriging and thin plate splines for mapping climate variables	10.1016/s0303-2434(01)85006-6
+12376	Combined Optical Imaging and Mammography of the Healthy Breast: Optical Contrast Derived From Breast Structure and Compr	10.1109/tmi.2008.925082
+13104	In situ measurement of the blocked force of structure-borne sound sources	10.1016/j.jsv.2009.04.035
+13385	An Improved Flexible Spatiotemporal DAta Fusion (IFSDAF) method for producing high spatiotemporal resolution normalized 	10.1016/j.rse.2019.03.012
+14385	The uniform convergence of thin plate spline interpolation in two dimensions	10.1007/s002110050051
+15424	Spatial interpolation of large climate data sets using bivariate thin plate smoothing splines	10.1016/j.envsoft.2005.08.005
+16977	Characterization of structure-borne sound sources: the source descriptor and the coupling function	10.1016/s0022-460x(87)80020-2
+17722	Faster than Real-Time Facial Alignment: A 3D Spatial Transformer Network Approach in Unconstrained Poses	10.1109/iccv.2017.429
+19916	Deformation Analysis for 3D Face Matching	10.1109/acvmot.2005.40
+20673	Numerical simulations of the failure process of anaclinal slope physical model and control mechanism of negative Poisson	10.1007/s10064-021-02148-y
+21478	Physical model test study on shear strength characteristics of slope sliding surface in Nanfen open-pit mine	10.1016/j.ijmst.2020.05.006
+21764	Structure-Borne Sound: Structural Vibrations and Sound Radiation at Audio Frequencies (3rd Edition)	10.1121/1.2060712
+22957	Structure-borne Sound	10.1007/978-3-540-92723-5_4
+23261	Semiparametric Analysis of Variance with Tensor Product Thin Plate Splines	10.1111/j.2517-6161.1993.tb01906.x
+24262	Characterizing spring phenology of temperate broadleaf forests using Landsat and Sentinel-2 time series	10.1016/j.jag.2020.102172
+26772	A direct method for modeling non-rigid motion with thin plate spline	10.1109/cvpr.2005.24
+27175	Large deformation mechanism of thin-layered carbonaceous slate and energy coupling support technology of NPR anchor cabl	10.1016/j.tust.2021.104151
+27565	STRUCTURE-BORNE SOUND ON A SMOOTH TYRE	10.1016/0003-682x(89)90051-0
+28405	Spatial+: a novel approach to spatial confounding	10.1111/biom.13656
+32316	Combining kernel-driven and fusion-based methods to generate daily high-spatial-resolution land surface temperatures	10.1016/j.rse.2019.02.006
+32321	HRLT: a high-resolution (1 d, 1 km) and long-term (1961-2019) gridded dataset for surface temperature and precipitation 	10.5194/essd-14-4793-2022
+33379	Towards a structure-borne sound source characterization	10.1016/s0003-682x(00)00037-2
+33609	Poisson's Ratio and Auxetic Properties of Natural Rocks	10.1002/2017jb014606
+33935	Statistical Energy Analysis Of Structure-borne Sound Transmission By Finite Element Methods	10.1006/jsvi.1994.1503
+33941	On the characteristic power of structure-borne sound sources	10.1006/jsvi.2001.3797
+35766	Thin plate spline interpolation	10.1007/s00190-019-01240-2
+36391	Predicting the Impact of Temperature Change on the Future Distribution of Maize Stem Borers and Their Natural Enemies al	10.1371/journal.pone.0130427
+38406	A Combination of TsHARP and Thin Plate Spline Interpolation for Spatial Sharpening of Thermal Imagery	10.3390/rs6042845
+42197	Physically Realizable Natural-Looking Clothing Textures Evade Person Detectors via 3D Modeling	10.1109/cvpr52729.2023.01628
+43828	The thin plate spline robust point matching (TPS-RPM) algorithm: A revisit	10.1016/j.patrec.2011.01.015
+43853	A pseudo-forces methodology to be used in characterization of structure-borne sound sources	10.1016/s0003-682x(00)00035-9
+46141	Unpacking a century-old mystery: Winter buds and the latitudinal gradient in leaf form	10.3732/ajb.1600129
+46465	Warping digital images using thin plate splines	10.1016/0031-3203(93)90045-x
+47399	An Augmentation Strategy for Medical Image Processing Based on Statistical Shape Model and 3D Thin Plate Spline for Deep	10.1109/access.2019.2941154
+48412	Proof of convergence of an iterative technique for thin plate spline interpolation in two dimensions	10.1023/a:1018923925800
+53936	Complex Region Spatial Smoother (CReSS)	10.1080/10618600.2012.762920
+53937	Automatic Lung Lobe Segmentation Using Particles, Thin Plate Splines, and Maximum a Posteriori Estimation	10.1007/978-3-642-15711-0_21
+53944	Validation of deformable image registration algorithms on CT images of ex vivo porcine bladders with fiducial markers.	10.1118/1.4883839
+55171	Optimal recovery using thin plate splines in finite volume methods for the numerical solution of hyperbolic conservation	10.1093/imanum/16.4.549
+55206	Mechanics characteristics and applications of prevention and control rock bursts of the negative poisson's ratio effect 
+56394	Deep Diffeomorphic Transformer Networks	10.1109/cvpr.2018.00463
+56401	Approximation Methods for Thin Plate Spline Mappings and Principal Warps
+56402	Finite element thin plate splines for surface fitting
+57793	Structure Borne Sound Structural Vibrations And Sound Radiation At Audio Frequencies 3rd Edition	10.1121/1.2060712
+57795	STRUCTURE-BORNE SOUND POWER AND SOURCE CHARACTERISATION IN MULTI-POINT-CONNECTED SYSTEMS, PART 1: CASE STUDIES FOR ASSUM	10.1006/jsvi.1997.0965
+60563	On thin plate spline interpolation	10.1007/978-3-319-65870-4
+60639	Statistical Shape Analysis of Differences in the Shape of the Corpus Callosum Between Genders	10.1002/ar.20558
+62106	Interspecies Knowledge Transfer for Facial Keypoint Detection	10.1109/cvpr.2017.174
+62129	TPSNet: Reverse Thinking of Thin Plate Splines for Arbitrary Shape Scene Text Representation	10.1145/3503161.3547882
+62142	Statistical energy analysis of structure-borne sound transmission at low frequencies	10.1016/0022-460x(91)90735-3
+68614	Structure-Borne Sound Transmission at Elastically Connected Plates	10.1006/jsvi.1993.1283
+70329	A robust method of thin plate spline and its application to DEM construction	10.1016/j.cageo.2012.05.018
+70337	Approximation of a Thin Plate Spline Smoother Using Continuous Piecewise Polynomial Functions	10.1137/s0036142901383296
+70386	Experimental example of the pseudo-forces method used in characterisation of a structure-borne sound source	10.1016/s0003-682x(01)00023-8
+71781	Prediction of structure-borne sound transmission in large welded ship structures using statistical energy analysis	10.1006/jsvi.1995.0101
+72167	Carbon carry capacity and carbon sequestration potential in China based on an integrated analysis of mature forest bioma	10.1007/s11427-014-4776-1
+72189	Size Does Matter: Size-aware Virtual Try-on via Clothing-oriented Transformation Try-on Network	10.1109/iccv51070.2023.00691
+74095	Data Dependent Thin Plate Energy and its use in Interactive Surface Modeling	10.1111/1467-8659.1530175
+74100	Subdivision Schemes for Thin Plate Splines	10.1111/1467-8659.00277
+76158	Augmented Thin Plate Spline Approximation in DRM
+76172	Landmark Based Thin Plate Spline Relative Warp Analysis of Gastropod Shells	10.1080/106351598260905
+76180	Tabulation of Thin Plate Splines on a Very Fine Two-Dimensional Grid	10.1007/978-3-0348-8619-2_13
+76228	STRUCTURE-BORNE SOUND POWER AND SOURCE CHARACTERIZATION IN MULTI-POINT-CONNECTED SYSTEMS, PART 2: ABOUT MOBILITY FUNCTIO	10.1006/jsvi.1998.1938
+80542	Characterisation of structure borne sound sources from measurement in-situ	10.1121/1.2933261
+80552	Generalized Isotonic Regression	10.1080/10618600.2012.741550
+85292	Augmenting Grid-Based Contours to Improve Thin-Plate DEM Generation	10.14358/pers.71.1.69
+85316	Facial Attribute Transformers for Precise and Robust Makeup Transfer	10.1109/wacv51458.2022.00317
+85353	STRUCTURE-BORNE SOUND TRANSMISSION FROM MACHINES IN BUILDINGS, PART 2: INDIRECT MEASUREMENT OF FORCE AND MOMENT AT THE M	10.1006/jsvi.1998.2047
+88044	Liquid intrusion in and extrusion from non-wettable nanopores for technological applications	10.1140/epjb/s10051-021-00170-3
+90564	Calibration of mass spectrometric peptide mass fingerprint data without specific external or internal calibrants	10.1186/1471-2105-6-203
+90583	Unsupervised Inference of Signed Distance Functions from Single Sparse Point Clouds without Learning Priors	10.1109/cvpr52729.2023.01699
+93487	Comparison of thin plate spline, polynomial, CI-function and Shepard's interpolation techniques with GPS-derived DEM	10.1016/s0303-2434(01)85007-8
+93543	A Fast Global Interpolation Method for Digital Terrain Model Generation from Large LiDAR-Derived Data	10.3390/rs11111324
+93544	A Transformer-Based Framework for Scene Text Recognition	10.1109/access.2022.3207469
+93573	Effect of an Interior-Panel on the Structure-Borne Sound Radiation	10.1016/s0003-682x(01)00075-5
+93593	Application of Constant Resistance and Large Deformation Anchor Cable in Soft Rock Highway Tunnel	10.1155/2019/4347302
+93640	Transfer path analysis of rumbling noise in a passenger car based on in-situ blocked force measurement	10.1016/j.apacoust.2019.01.015
+96489	Image Registration using Multiquadric Functions, the Finite Element Method, Bivariate Mapping Polynomials and Thin Plate
+96494	Knot Selection for Least Squares Thin Plate Splines	10.1137/0913026
+96516	Ion-exchange breakthrough curves for single and multi-metal systems using marine macroalgae Pelvetia canaliculata as a n	10.1016/j.cej.2015.01.127
+96569	Reception plate method for characterisation of structure-borne sound sources in buildings	10.1016/j.apacoust.2008.03.001
+96570	Towards a practical characterization for structure-borne sound sources based on mobility techniques	10.1006/jsvi.1995.0415
+96591	Model test of negative Poisson's ratio cable for supporting super-large-span tunnel using excavation compensation method	10.1016/j.jrmge.2022.10.018
+96593	Control Effect of Negative Poisson’s Ratio (NPR) Cable on Impact-Induced Rockburst with Different Strain Rates: An Exper	10.1007/s00603-023-03324-0
+99559	Sound transmission loss of ETICS cladding systems considering the structure-borne transmission via the mechanical fixing	10.1016/j.apacoust.2017.02.008
+99566	An Adaptive Surface Interpolation Filter Using Cloth Simulation and Relief Amplitude for Airborne Laser Scanning Data	10.3390/rs13152938
+99569	Idealized landmark-based geometric reconstructionsof poorly preserved fossil material: A case study of an early tetrapod	10.26879/274
+102934	Spatial analysis of seasonal precipitation using various interpolation methods in the Euphrates basin, Turkey	10.1007/s11600-022-00756-0
+102941	Association of Gestational Age at Birth With Subsequent Neurodevelopment in Early Childhood: A National Retrospective Co	10.3389/fped.2022.860192
+106301	Finite element thin plate splines for data mining applications
+106321	A Dense Point-to-Point Alignment Method for Realistic 3D Face Morphing and Animation	10.1155/2009/609350
+106427	Using Mechanical-Acoustic Reciprocity for Diagnosis of Structure Borne Sound in Vehicles	10.4271/931340
+110045	An assessment of statistical interpolation methods suited for gridded rainfall datasets	10.1002/joc.7389
+110138	STRUCTURE-BORNE SOUND POWER AND SOURCE CHARACTERIZATION IN MULTI-POINT-CONNECTED SYSTEMS. PART 3: FORCE RATIO ESTIMATES	10.1006/jsvi.1998.2256
+110152	Vibration activity and mobility of structure-borne sound sources by a reception plate method.	10.1121/1.2904469
+110162	In-Cylinder Pressure Estimation from Structure-Borne Sound	10.4271/2000-01-0930
+113842	Geometric morphometrics reveals sexual and genotypic dymorphisms in the brown trout	10.1051/alr:2006004
+113959	Finite element thin plate splines in density estimation	10.21914/anziamj.v42i0.2232
+113963	Interpolation of Daily Global Solar Radiation with Thin Plate Smoothing Splines	10.1007/s007040070036
+114058	A study of the effect of floor mobility on structure-borne sound power transmission	10.1016/s0360-1323(02)00185-3
+114061	Numerical and experimental investigation on structure-borne sound transmission in multilayered concrete structures	10.1016/j.jsv.2017.09.028
+117894	Spatial models for point and areal data using Markov random fields on a fine grid	10.1214/13-ejs791
+118170	The effect of workmanship on sound transmission through buildings: Part 2-Structure-borne sound	10.1016/0003-682x(89)90006-6
+122398	Combining spatial information sources while accounting for systematic errors in proxies	10.1111/j.1467-9876.2011.01035.x
+122554	Axisymmetric augmented thin plate splines	10.1016/s0955-7997(98)00004-6
+122588	Flexible Bayesian survival modeling with semiparametric time-dependent and shape-restricted covariate effects	10.1214/15-ba954
+122600	Comparative Evaluation of Spatial Interpolation Methods for Estimation of Missing Meteorological Variables over Ethiopia	10.4236/jwarp.2017.98063
+122695	Fast in-cylinder pressure reconstruction from structure-borne sound using the EM algorithm	10.1109/icassp.2003.1201752
+122722	Support characteristics of flexible negative poisson's ratio anchor cable response to blasting impacts	10.1016/j.undsp.2022.04.010
+122729	Numerical simulation study on shear resistance of anchorage joints considering tensile-shear fracture criterion of 2G-NP	10.1007/s40789-023-00617-1
+127285	Multi-level fast multipole method for thin plate spline evaluation	10.1109/icip.2004.1421395
+127297	Historical Winter Storm Atlas for Germany (GeWiSA)	10.3390/atmos10070387
+127303	The thin plate as a regularizer in Bayesian SPECT reconstruction	10.1109/nssmic.1996.587933
+127308	Construction of new cubic Bézier-like triangular patches with application in scattered data interpolation	10.1186/s13662-020-02598-w
+127422	Structure-Borne Sound Transmission from Machines in Buildings, Part 1: Indirect Measurement of Force at the Machine-Rece	10.1006/jsvi.1998.2048
+127465	Characterisation of structure borne sound sources in-situ
+132089	Behavior Discovery and Alignment of Articulated Object Classes from Unstructured Video	10.1007/s11263-016-0939-9
+132266	DIGITAL ELEVATION MODEL PRODUCTION FROM SCANNED TOPOGRAPHIC CONTOUR MAPS VIA THIN PLATE SPLINE INTERPOLATION
+132278	Segmentation of Connected Components in Arabic Handwritten Documents	10.1016/j.protcy.2013.12.417
+132307	Augmenting Atlas-Based Liver Segmentation for Radiotherapy Treatment Planning by Incorporating Image Features Proximal t	10.1088/1361-6560/62/1/272
+137300	A semiparametric regression model for paired longitudinal outcomes with application in childhood blood pressure developm	10.1214/12-aoas567
+137501	Interactive deformation registration of endorectal prostate MRI using ITK thin plate splines.	10.1016/j.acra.2008.09.011
+137507	Stochastic Convergence of a Nonconforming Finite Element Method for the Thin Plate Spline Smoother for Observational Dat	10.1137/16m109630x
+137527	Warping aerial photographs to orthomaps using thin plate splines	10.1023/a:1018928026708
+137537	Development and preliminary application of a gridded surface air temperature homogenized dataset for China	10.1007/s00704-019-02972-z
+137540	Development of High Resolution and Homogenized Gridded Land Surface Air Temperature Data: A Case Study Over Pan-East Asi	10.3389/fenvs.2020.588570
+137582	Describing the mandible in patients with craniofacial microsomia based on principal component analysis and thin plate sp	10.1016/j.ijom.2018.08.015
+137598	Gorilla calcaneal morphological variation and ecological divergence.	10.1002/ajpa.24135
+137663	Applying time-frequency methods to pressure and structure-borne sound for combustion diagnosis	10.1109/isspa.2001.949826
+143275	Procedure for 3-D Sight Distance Evaluation Using Thin Plate Splines
+143284	Thin plate splines	10.1201/b15710-11
+143334	Automated Mapping of Water Table for Cranberry Subirrigation Management: Comparison of Three Spatial Interpolation Metho	10.3390/w12123322
+143369	Local support vector machine prediction of spatiotemporal chaotic time series	10.7498/aps.56.67
+143375	Detection and Rectification of Arbitrary Shaped Scene Texts by using Text Keypoints and Links	10.1016/j.patcog.2021.108494
+143394	SALISA: Saliency-based Input Sampling for Efficient Video Object Detection	10.48550/arxiv.2204.02397
+143406	Demographic senescence and effects on population dynamics of a perennial plant.	10.1002/ecy.2742
+143469	Indirect determination of the mobility of structure-borne sound sources	10.1016/j.jsv.2015.01.011
+143482	Depth-variant deconvolution of 3D widefield fluorescence microscopy using the penalized maximum likelihood estimation me	10.1364/oe.21.027668
+143512	Negative Poisson’s ratio cable compensation support for 32 m super-large-span highway tunnel: A case study	10.1016/j.undsp.2023.07.001
+149602	TPSLVM: A Dimensionality Reduction Algorithm Based On Thin Plate Splines	10.1109/tcyb.2013.2295329
+149616	Truncated Laurent expansions for the fast evaluation of thin plate splines	10.1007/bf02212042
+149624	Evaluation of MARS for the spatial distribution modeling of carbon monoxide in an urban area	10.5094/apr.2015.065
+149627	Sparse modeling of spatial environmental variables associated with asthma	10.1016/j.jbi.2014.12.005
+149663	Statistical shape analysis of corpus callosum in restless leg syndrome	10.1080/01616412.2020.1773631
+149782	Peak Pressure Position Estimation from Structure-Borne Sound	10.4271/2005-01-0040
+156129	Error Estimates for Thin Plate Spline Approximation in the Disk	10.1007/s00365-007-0679-8
+156130	Local interpolation schemes for landmark-based image registration: A comparison	10.1016/j.matcom.2014.06.002
+156154	Geometric morphometric analysis of cyclical body shape changes in color pattern variants of Cichla temensis Humboldt, 18	10.1590/1982-0224-20140030
+156158	An Improved Skewness Balancing Filtering Algorithm Based on Thin Plate Spline Interpolation	10.3390/app9010203
+156163	A morphometric approach to the geographic variation of the terrestrial isopod species Armadillo tuberculatus (Isopoda: O	10.1111/j.1439-0469.2008.00510.x
+156174	Performance of variable and function selection methods for estimating the nonlinear health effects of correlated chemica	10.1002/sim.8701
+156214	Robustly computing restricted Voronoi diagrams (RVD) on thin-plate models	10.1016/j.cagd.2020.101848
+156236	Myopia and high myopia trends in Chinese children and adolescents over 25 years: a nationwide study with projections to 	10.1016/j.lanwpc.2025.101577
+156330	Effect of acoustical damping with a porous absorptive layer in the cavity to reduce the structure-borne sound radiation 	10.1016/s0003-682x(02)00120-2
+156337	Improved knock detection by time variant filtered structure-borne sound	10.1109/icassp.1999.758386
+156344	Accelerometer Based Methodology for Combustion Parameters Estimation	10.1016/j.egypro.2015.12.152
+161179	Prediction and uncertainty quantification of structure-borne sound radiation into a diffuse field	10.1016/j.jsv.2019.114984
+163120	A Unifying Framework for Flexible Excess Hazard Modeling with Applications in Cancer Epidemiology	10.1111/rssc.12566
+163274	Smoothing large data sets using discrete thin plate splines	10.1007/s00791-006-0033-x
+163323	Current Options for Visualization of Local Deformation in Modern Shape Analysis Applied to Paleobiological Case Studies	10.3389/feart.2020.00066
+163362	A unifying framework for flexible excess hazard modelling with applications in cancer epidemiology	10.1111/rssc.12566
+163390	The assessment of different vegetation indices for spatial disaggregating of thermal imagery over the humid agricultural	10.1080/01431161.2019.1677969
+163395	Influence of spatiotemporal change of temperature and rainfall on major grain yields in southern Jiangsu Province, China	10.1016/j.gecco.2019.e00818
+163470	Circulation pumps as structure-borne sound sources: emission to finite pipe systems	10.1016/s0022-460x(02)01172-0
+163505	Single equivalent approximation for multiple contact structure-borne sound sources in buildings	10.3813/aaa.918525
+163531	Structure-Borne Sound Characterization of Coupled Structures-Part I: Simple Demonstrator Model	10.1115/1.4000980
+171030	Removal of non-uniform complex and compound shadows from textured surfaces using adaptive directional smoothing and the 	10.1049/iet-ipr.2009.0198
+171046	Deformable registration of chest CT images using a 3D convolutional neural network based on unsupervised learning	10.1002/acm2.13392
+171211	Reception plate method for characterisation of structure-borne sound sources in buildings: Installed power and sound pre	10.1016/j.apacoust.2009.04.011
+171252	Reconstruction of pressure signals on structure-borne sound for knock investigation	10.4271/2004-01-0521
+174826	Refined shear correction factor for very thick simply supported and uniformly loaded isosceles right triangular auxetic 	10.1088/0964-1726/25/5/054001
+179633	Some algorithms for thin plate spline interpolation to functions of two variables 1
+179683	Honey Bees Species Differentiation using Geometric Morphometric on Wing Venations	10.1088/1755-1315/197/1/012015
+179699	A Comparison of Bangladesh Climate Surfaces from the Geostatistical Point of View	10.5402/2012/353408
+179704	Development and Comparison of Species Distribution Models for Forest Inventories	10.3390/ijgi6060176
+179709	Ontogenetic trajectories and hind tibia geometric morphometrics of Holymenia clavigera (Herbst) and Anisoscelis foliacea	10.1590/s1519-566x2005000500008
+179712	Smooth Surface Modeling of DEMs Based on a Regularized Least Squares Method of Thin Plate Spline	10.1007/s11004-013-9519-5
+179718	Evaluation of the Performance of Smoothing Functions in Generalized Additive Models for Spatial Variation in Disease	10.4137/cin.s17300
+179719	Methods for Spatial Prediction of Crop Yield Potential	10.2134/agronj2017.11.0664
+179757	A combined deformable model and medical transformer algorithm for medical image segmentation	10.1007/s11517-022-02702-0
+179765	Merging radar and gauge information within a dynamical model combination framework for precipitation estimation in cold 	10.1016/j.envsoft.2019.05.013
+179767	Automatic craniofacial registration based on radial curves	10.1016/j.cag.2019.05.026
+179787	Variable-Domain Functional Principal Component Analysis	10.1080/10618600.2019.1604373
+179915	Measurement of structure-borne sound emission from resiliently mounted machinesin situ	10.1006/jsvi.1995.0071
+179980	Using transient and steady-state SEA to assess potential errors in the measurement of structure-borne sound power input 	10.1016/j.apacoust.2013.12.013
+179986	Compensation mechanics application of NPR anchor cable to large deformation tunnel in soft rock	10.1007/s40789-024-00725-6
+187412	The influence of cross-order terms in interface mobilities for structure-borne sound source characterization: Plate-like	10.1016/j.jsv.2007.09.016
+188167	Application of Vibrational Power Flow to a Passenger Car for Reduction of Interior Noise	10.1155/2000/619326
+188946	Fingerprint Mosaicing Using Thin Plate Splines
+188973	Building a 3D Morphable Face Model by Using Thin Plate Splines for Face Reconstruction	10.1007/978-3-540-30548-4_30
+188983	Locally Adaptive Nonparametric Binary Regression	10.1198/106186008x318576
+188991	Discrete thin plate spline smoothing in 3D	10.21914/anziamj.v45i0.914
+189017	Asymptotics of bivariate penalised splines	10.1080/10485252.2018.1563295
+189043	Retinal topography maps in R: new tools for the analysis and visualization of spatial retinal data.	10.1167/15.9.19
+189051	Weather conditions influencing phosphorus concentration in the growing period in the large shallow Lake Peipsi (Estonia/	10.4081/jlimnol.2014.768
+189118	NeuralTPS: Learning Signed Distance Functions Without Priors From Single Sparse Point Clouds	10.1109/tpami.2024.3476349
+189146	Preliminary Results Comparing Thin Plate Splines with Finite Element Methods for Modeling Brain Deformation during Neuro	10.1117/12.2512799
+189167	Improving the estimation of the Boyce index using statistical smoothing methods for evaluating species distribution mode	10.1111/ecog.07218
+189273	Statistical energy analysis of structure-borne sound transmission
+189274	VERTICAL RAIL VIBRATIONS: NOISE AND STRUCTURE-BORNE SOUND GENERATION
+189275	Case Studies of Machine Bases as Structure-borne Sound Sources in Buildings	10.20855/ijav.1999.4.338
+189280	The influence of cross-order terms in interface mobilities for structure-borne sound source characterization	10.1016/j.jsv.2010.02.020
+189310	Uncertainties in predicting structure-borne sound power input into buildings.	10.1121/1.4795773
+189335	Negative Poisson’s ratio and peripheral strain of an NPR anchor cable	10.1007/s11629-022-7426-2
+189360	Measurement of transmission functions in lightweight buildings for the prediction of structure-borne sound transmission 	10.3813/aaa.919075
+189365	The influence and significance of cross-order terms in interface mobilities for structure-borne sound source characteriz	10.14279/depositonce-2424
+199110	Side-scan sonar image processing using thin plate splines and control point matching	10.1007/bf02212041
+199113	Robust Data Modelling Using Thin Plate Splines	10.1109/dicta.2013.6691522
+199122	WarpClothingOut: A Stepwise Framework for Clothes Translation From the Human Body to Tiled Images	10.1109/mmul.2020.3014037
+199147	Confidence regions for the location of response surface optima: the R package OptimaRegion	10.1080/03610918.2020.1823412
+199160	Successive minutia-free mosaicking for small-sized fingerprint recognition	10.1049/iet-ipr.2018.5972
+199165	Subgraphs Matching-Based Side Information Generation for Distributed Multiview Video Coding	10.1155/2009/386795
+199285	A Multimethod Analysis for Average Annual Precipitation Mapping in the Khorasan Razavi Province (Northeastern Iran)	10.3390/atmos12050592
+199295	Phenotypic variation of Chitala chitala (Hamilton, 1822) from Indian rivers using truss network and geometric morphometr	10.7717/peerj.13290
+199420	Structure-borne sound sources and their power transfer
+199422	Characterisation of valves as sound sources : Structure-borne sound	10.1016/j.apacoust.2008.08.002
+199425	Predicting transmission of structure-borne sound power from machines by including terminal cross-coupling	10.1016/j.jsv.2011.05.014
+199432	Structure-borne sound: (second edition) 1987, by L. Cremer and M. Heckl, revised and translated by E. E. Ungar. New York	10.1016/0022-460x(89)90710-4
+199449	Pressure reconstruction and misfire detection from multichannel structure-borne sound	10.1109/icassp.2004.1326214
+199481	Using mechanical-acoustical reciprocity for diagnosis of structure borne sound in vehicles	10.1051/jp4:1994513
+199511	Structure-borne sound and vibration from building-mounted wind turbines	10.1088/1748-9326/6/3/035102
+199515	Experimental determination of transient structure-borne sound power from heavy impact sources on heavyweight floors with	10.1016/j.apacoust.2018.05.020
+199690	Robust NVH Engineering Using Experimental Methods - Source Characterization Techniques for Component Transfer Path Analy	10.4271/2019-01-1542
+206031	Fusion of multisensor images based on the curvelet transform	10.1117/12.760454
+209404	Material Classification through Knocking and Grasping by Learning of Structure-Borne Sound under Changing Acoustic Condi	10.1109/coase.2018.8560527
+209853	Transfinite thin plate spline interpolation	10.1007/s00365-010-9118-3
+210383	Motion Tracking for Beating Heart Based on Sparse Statistic Pose Modeling	10.1109/embc.2018.8512404
+210398	Estimating flood quantiles at ungauged sites using nonparametric regression methods with spatial components	10.1080/02626667.2019.1620952
+210403	HIGH RESOLUTION SEAMLESS DOM GENERATION OVER CHANG'E-5 LANDING AREA USING LROC NAC IMAGES	10.5194/isprs-archives-xlii-3-271-2018
+210420	Temporal Patterns of the Two-Dimensional Spatial Trends in Summer Temperature and Monsoon Precipitation of Bangladesh	10.1155/2013/148538
+210431	Quantifying normal head form and craniofacial asymmetry of elementary school students in Taiwan.	10.1016/j.bjps.2019.09.005
+210438	Bayesian geoadditive modelling of climate extremes with nonparametric spatially varying temporal effects	10.1002/joc.4607
+210559	An automatic image matching algorithm based on thin plate splines	10.1007/s12145-020-00476-3
+210585	Evaluation of the Applicability of Three Methods for Climatic Spatial Interpolation in Complex Terrain	10.1175/jhm-d-22-0039.1
+210593	Comparison and combination of interpolation methods for daily precipitation in Poland: evaluation using the correlation 	10.26491/mhwm/171699
+210594	Can environmental determinants explain Nontuberculous Mycobacteria geographic incidence?	10.1016/j.pulmoe.2019.12.003
+210600	Quantitative Analysis of Fish Morphology Through Landmark and Outline-based Geometric Morphometrics with Free Software	10.21769/bioprotoc.5087
+210713	Structure-borne sound properties of vibration isolators
+210714	INTERIOR STRUCTURE-BORNE SOUND CAUSED BY THE SLEEPER-PASSING FREQUENCY	10.1006/jsvi.1999.2566
+210776	Structure-Borne Sound Characterization of Coupled Structures-Part II: Feasibility Study	10.1115/1.4000981
+210789	A Structural Design Process for Reducing Structure-Borne Sound on Machinery Using SEA	10.1299/kikaic.73.446
+222442	Thinplate Splines on the Sphere	10.3842/sigma.2018.083
+222776	Faster fast evaluation of thin plate splines in two dimensions	10.1016/j.cam.2013.11.005
+222789	Modeling Spatial Distribution of Climate in China Using Thin Plate Smoothing Spline Interpolation
+222982	Statistical Shape Analysis of Cerebellum in Patients With Chiari Malformation I.	10.1097/scs.0000000000005505
+223004	Downscaling of MODIS thermal imagery	10.1016/j.ejrs.2018.01.001
+223025	A Rigorously-Incremental Spatiotemporal Data Fusion Method for Fusing Remote Sensing Images	10.1109/jstars.2023.3296468
+223028	Assessing the accuracy of multi-model approaches for downscaling land surface temperature across diverse agroclimatic zo	10.1038/s41598-025-92135-0
+223044	The joint associations of ambient air pollutants and weather factors with mortality: Evidence from a national time-strat	10.1016/j.scitotenv.2023.168129
+223192	Impacted lightweight stairs as structure-borne sound sources	10.1016/j.apacoust.2014.09.012
+223193	Characterising structure-borne sound from domestic appliances	10.1016/0003-682x(89)90013-3
+223194	Transmission of structure-borne sound in buildings above railways	10.1016/0003-682x(91)90084-r
+223202	Simplified calculation of structure-borne sound from an active machine component on a supporting substructure	10.1016/j.jsv.2006.11.022
+223205	Approximate method for obtaining source quantities for calculation of structure-borne sound transmission into lightweigh	10.1016/j.apacoust.2016.03.024
+223218	Transmission of Structure-Borne Sound in Buildings above Railway Tunnels	10.1260/1351010011501858
+223228	Misfire Detection in Automotive Engines Using Structure-Borne Sound	10.4271/2004-01-0520
+223271	Modeling Analysis on Propagation of Structure-Borne Vibration Caused by an Indoor Distribution Transformer in a Building	10.3390/app7040405
+223281	Region-based Statistical Analysis of 2D PAGE Images	10.1016/j.csda.2011.05.013
+233812	Structure-borne sound in buildings: Advances in measurement and prediction methods	10.3397/1/37681
+236810	Thin plate spline surface approximation using Coons' patches	10.1016/0167-8396(94)90003-5
+236837	WEIGHTED THIN PLATE SPLINES	10.1142/s0219530505000601
+236913	Threatened Neotropical mollusks: analysis of shape differences in three endemic snails from High Paraná River by geometr	10.7550/rmb.26165
+236916	Mortality Projections using Generalized Additive Models with applications to annuity values for the Irish population	10.1017/s1748499510000011
+236919	Adaptive sampling in higher dimensions for point-wise experimental measurement techniques	10.1088/1361-6501/aac9da
+236935	Distributional patterns of anemophilous tree pollen indicating the pathways of Indian monsoon through Qinghai-Tibetan Pl	10.1016/j.jop.2017.08.005
+237034	DF-VTON: Dense Flow Guided Virtual Try-On Network	10.1109/icassp48485.2024.10447508
+237064	Assessing the reliability of virtual reconstruction of mandibles.	10.1002/ajpa.24095
+237076	Spatio-temporal Land Use Regression Modelling of Ozone Levels in Athens, Greece.	10.30955/gnj.003233
+237096	Development of a climate-niche model to evaluate spatiotemporal trends in Placopecten magellanicus distribution in the G	10.2960/j.v50.m721
+237102	Terrain sensitive climate mapping for the Arequipa Department in Peru	10.1002/joc.7730
+237132	1 km monthly precipitation and temperatures dataset for China from 1952 to 2019 based on new baseline climatology surfac	10.1016/j.scitotenv.2023.167613
+237318	Structure-borne sound transmission between coupled plates
+237409	Structure-borne Sound Sources in Buildings	10.1177/1351010x9400100406
+237442	Intrinsic characterization of structure-borne sound sources and isolators from in-situ measurements	10.1121/1.4806164
+250130	Analysis of the structure-borne sound in an existing building by the SEA method	10.1016/0003-682x(90)90009-j
+252499	Smooth Extrapolation of Unknown Anatomy via Statistical Shape Models	10.1117/12.2081310
+252672	Shape-Guided Clothing Warping for Virtual Try-On	10.1145/3664647.3680756
+252948	Improvements to the itk::KernelTransform and Subclasses	10.54294/h6cvpf
+252991	Flexible Bayesian excess hazard models using low-rank thin plate splines	10.1177/0962280219874094
+253005	An Automatic Multi-sample 3D Face Registration Method Based on Thin Plate Spline and Deformable Model	10.1109/icmew.2012.85
+253010	Morfología de las especies de Hyphessobrycon (Characiformes: Characidae), grupo heterorhabdus, en Colombia	10.15517/rbt.v0i0.3134
+253014	Online depth calibration for RGB-D cameras using visual SLAM	10.1109/iros.2017.8206043
+253039	Thin plate spline feature point matching for organ surfaces in minimally invasive surgery imaging	10.1117/12.2007687
+253055	Geospatial association of endemicity of ataxic polyneuropathy and highly cyanogenic cassava cultivars	10.1186/1476-072x-12-41
+253056	Changes in climate regimes over China based on a high-resolution dataset.	10.1016/j.scib.2019.03.001
+253141	XXX	10.1016/b978-0-323-75626-6.00026-3
+253142	Morphometric asymmetry of Barbodes binotatus (cyprinidae) collected from three different rivers in Java	10.1088/1755-1315/441/1/012055
+253179	A hierarchical mixed effect hurdle model for spatiotemporal count data and its application to identifying factors impact	10.1111/rssc.12434
+253205	Reconstruction of Smooth Skin Surface Based on Arbitrary Distributed Sparse Point Clouds	10.1109/tii.2023.3240747
+253208	MSISR-STF: Spatiotemporal Fusion via Multilevel Single-Image Super-Resolution	10.3390/rs15245675
+253210	Deformable registration of PET/CT and ultrasound for disease-targeted focal prostate brachytherapy	10.1117/1.jmi.6.3.035003
+253240	The regression detectability index RDI for mammography images of breast phantoms with calcification-like objects and ana	10.1088/1361-6560/ac33ea
+253246	Can we reposition finite element human body model like dummies?	10.3389/fbioe.2023.1176818
+253462	Early fault detection at textile machines with the help of structure-borne sound analysis
+253466	Structure-borne sound power emission from resiliently mounted fans: case studies and diagnosis	10.1006/jsvi.1995.0488
+253467	Independent characterization of structure-borne sound sources using the in-situ blocked force method
+253474	Uncertainties in Acoustical Transfer Functions: Modeling, Measurement and Derivation of Parameters for Airborne and Stru
+253590	Braided Fabrication of a Fiber Bragg Grating Sensor	10.3390/s20185246
+253607	Experimental study on the control characteristics of the negative Poisson’s ratio structural anchor cable on the large d	10.1007/s10064-024-03641-w
+271236	Reduced-rank spatio-temporal modeling of air pollution concentrations in the Multi-Ethnic Study of Atherosclerosis and A	10.1214/14-aoas786
+271676	Magnetic Resonance Image Segmentation with Thin Plate Spline Thresholding
+271683	Error estimates in Sobolev spaces for interpolating thin plate splines under tension	10.1016/j.cam.2005.12.014
+271686	Multivariate Model Building With Additive Interaction and Tensor Product Thin Plate Splines	10.1016/b978-0-12-438660-0.50079-0
+271691	Modeling spatial distribution of pan evaporation based on quinat-variate thin plate spline function
+271712	High-Precision Lens Distortion Correction Using Smoothed Thin Plate Splines	10.1007/978-3-642-40246-3_54
+271727	Nonlinear RGB-to-XYZ Mapping for Device Calibration	10.2352/cic.2005.13.1.art00037
+271733	Enhanced real-time face models from stereo imaging for gaming applications	10.1109/icegic.2009.5293587
+271791	Morphometric analysis of craniofacial features in mono- and dizygotic twins discordant for unilateral cleft lip and pala	10.2319/121710-725.1
+271799	Learning Speed Invariant Gait Template via Thin Plate Spline Kernel Manifold Fitting	10.5244/c.27.87
+271822	Using flexible regression models for calculating hospital’s production functions	10.1186/s12913-020-05465-2
+271922	Thin plate spline model under skew-normal random errors: estimation and diagnostic analysis for spatial data	10.1080/00949655.2022.2090564
+271970	Proposing and investigating PCAMARS as a novel model for NO2 interpolation	10.1007/s10661-019-7253-2
+271971	TPSAD: Learning to Detect and Localize Anomalies With Thin Plate Spline Transformation	10.1109/icpr56361.2022.9956462
+271993	High fidelity virtual try-on network via semantic adaptation and distributed componentization	10.1007/s41095-021-0264-2
+272009	Statistical shape analysis of corpus callosum in functional neurological disorder	10.5114/nan.2022.117950
+272037	Landsat-8 and Sentinel-2 Image Fusion Based on Multiscale Smoothing-Sharpening Filter	10.1109/jstars.2024.3469974
+272057	Deep Interpolation of Remote Sensing Land Surface Temperature Data with Partial Convolutions	10.3390/s24051604
+272093	A biomechanical finite element model to generate a library of cervix CTVs.	10.1002/mp.14349
+272102	Impediment to Structure-Borne Sound Propagation from Vibration Isolation Mass
+272313	INFLUENCE OF GEARBOX DYNAMICS PROPERTIES ON STRUCTURE BORNE SOUND
+272317	Predicting In Situ Sound Levels Generated by Structure-Borne Sound Sources in Buildings	10.3813/aaa.919115
+272326	The influence of cross-order terms in interface mobilities for structure-borne sound source characterization: Force-orde	10.1016/j.jsv.2008.11.030
+272387	Constant strain-rate compression test of a fluid-saturated poroelastic sample with positive or negative Poisson's ratio	10.1007/s00707-005-0261-z
+272401	Numerical Experiment Research on Failure Characteristics of Anchored Rock With Negative Poisson’s Ratio Bolt	10.3389/feart.2022.899755
+285006	Population dynamics of sika deer Cervus nippon monitored by spotlight-census in Kirigamine, central Japan
+287769	Structure-borne sound transmission from machines into ribbed structures	10.1121/1.2933258
+288790	A Wave Based Model to predict the Airborne and Structure-Borne Sound Insulation of Finite-Sized Multilayered Structures
+290489	The development of a numerical analysis method for structure borne sound of building floor slabs, and its application to	10.1250/ast.16.85
+291728	Applicability of the structure-borne sound source characterisation Two-Stage method as well as the parameters derived in	10.1016/j.apacoust.2023.109242
+291881	EXPERIMENTAL RESEARCH ON PREDICTION STRUCTURE-BORNE SOUND DUE TO THE ENVIRONMENTAL GROUND VIBRATION	10.3130/aija.66.23_4
+292456	Analysis of the Impact of Different Types of Vibration Isolation on the Dynamic Loading of Machines and the Surrounding 	10.1115/ncad2018-6135
+293486	Flexible models for nonstationary dependence: Methodology and examples
+293950	Thin plate splines applied to interpolation of spatial data
+294029	Thin Plate Splines with Discontinuities and Fast Algorithms for Their Computation	10.1137/0915080
+294126	Automatic selection of landmarks in T1-weighted head MRI with regression forests for image registration initialization	10.1117/1.jmi.4.4.044005
+294131	Statistical Shape Analyses of Patients with Scaphocephaly After Surgical Remodeling.	10.5137/1019-5149.jtn.26387-19.2
+294143	Assessment of georeferencing methods on MODIS Terra/Aqua and VIIRS NPP satellite images in Vietnam	10.1109/kse.2018.8573402
+294151	Thin Plate Spline Regression Model Used at Early Stages of Soybean Breeding to Control Field Spatial Variation	10.1080/15427528.2015.1026623
+294264	Removing Hidden Information by Geometrical Perturbation in Frequency Domain	10.1109/tcsvt.2024.3411874
+294345	Landmark-Based Geometric Morphometric of Apis dorsata and A. d. binghami Wing Venation in Indonesian Archipelagos	10.4308/hjb.29.5.658-668
+294400	TERRAIN-ADAPTIVE GROUND FILTERING OF AIRBORNE LIDAR DATA BASED ON SALIENCY-AWARE THIN PLATE SPLINE	10.5194/isprs-archives-xliii-b2-2020-279-2020
+294405	Spatial Distribution of Multi-Fractal Scaling Behaviours of Atmospheric XCO2 Concentration Time Series during 2010-2018 	10.3390/e24060817
+294427	Discussion on “Spatial+: a novel approach to spatial confounding” by Emiko Dupont, Simon N. Wood, and Nicole H. Augustin	10.1111/biom.13654
+294748	Generation and Measurement of Structure-Borne Sound	10.1007/3-540-26514-7_8
+294749	FE based measures for structure borne sound radiation
+294750	MODEL OF A PERSONWALKING AS A STRUCTURE BORNE SOUND SOURCE
+294752	Measurement of structure-borne sound power of mechanical installations
+294753	Using pseudo-forces for characterization of structure-borne sound sources
+294754	An equivalent forces method for quantification of structure-borne sound paths
+294758	New Laboratory for Measurement of Structure-Borne Sound Power of Sanitary Installations
+294760	Prediction of airborne and structure borne sound transmission through hearing protectors using FEM
+294790	Sound bridge localization in buildings by structure-borne sound intensity measurements	10.18419/opus-6707
+294823	Free-field measurements of the radiated and structure borne sound of RV "Planet"	10.1121/1.4773107
+294939	Experimental round-robin evaluation of structure-borne sound source force-power test methods	10.3397/1/376369
+294989	Experimental and Field Investigations on the Impact-Resistance Mechanical Properties of Negative Poisson’s Ratio Bolt/Ca	10.2113/2022/7057344
+294996	An engineering method to measure the impact sound reduction due to soft coverings on heavyweight floors	10.1016/j.apacoust.2018.08.006
+314062	Predicting the Interaction Between Structure-Borne Sound Sources and Receiver Structures from Independently Measured Qua	10.3813/aaa.918688
+314824	Iterative bias reduction multivariate smoothing in R: The ibr package	10.18637/jss.v077.i09
+315687	AREA POTENTIALS FOR THIN PLATES
+315695	Interpolation with radially symmetric thin plate splines	10.1016/0377-0427(96)00046-5
+315699	Tooth alignment of the dental cast using 3D thin plate spline
+315709	Optimum Weight in Thin Plate Spline for Digital Surface Model Generation
+315834	From 2D to 3D geodesic-based garment matching	10.1007/s11042-019-7739-5
+315865	Spatially continuous dataset at local scale of Taita Hills in Kenya and Mount Kilimanjaro in Tanzania	10.1016/j.dib.2016.07.041
+315947	Centerline-Radius Polygonal-Mesh Modeling of Bifurcated Blood Vessels in 3D Images using Conformal Mapping	10.23919/spa.2018.8563388
+315970	Accurate point correspondences using a modified coherent point drift algorithm	10.1016/j.bspc.2017.02.009
+315998	1 km Monthly Precipitation and Temperatures Dataset for China from 1952 to 2019 based on a Brand-New and High-Quality Ba	10.5194/essd-2020-361
+316244	Statistical shape analyses of the brainstem in Chiari patients.	10.5137/1019-5149.jtn.32785-20.3
+316263	Significance of Anatomical Constraints in Virtual Try-On	10.1109/tetci.2024.3353080
+316314	Spatial datasets of 30-year (1991-2020) average monthly total precipitation and minimum/maximum temperature for Canada a	10.1016/j.dib.2024.110561
+316324	Regular Islamic prayers have different corpus callosum: a shape analysis study	10.1186/s41983-023-00683-x
+316357	Development of high spatial resolution weather data using daily meteorological observations over Indian region	10.54302/mausam.v71i4.43
+316362	3-D and 2-D reconstruction of bladders for the assessment of inter-session detection of tissue changes: a proof of conce	10.1007/s11548-023-02900-7
+316367	Thermal Infrared UAV Applications for Spatially Explicit Wildlife Occupancy Modeling	10.3390/land14071461
+316388	On Quasi-Interpolation and Their Associated Shift-Invariant Space Using a New Class of Generalized Thin Plate Splines an	10.1007/s00041-025-10169-4
+316734	Attenuation of Structure-Borne Sound	10.1007/3-540-26514-7_6
+316737	Efficient FEA simulation of structure borne sound radiation
+316745	Sonic Scenography - Equalized Structure-borne Sound for Aurally Active Set Design
+316747	Indirect methods of obtaining activity and mobility of structure-borne sound sources
+316748	Structure-borne sound transmission across junctions of finite single and double walls
+316749	Wave based modeling of structure-borne sound transmission in finite sized double walls
+316750	Estimation of air-borne and structure-borne sound transmission from machinery in buildings	10.1016/0003-682x(93)90080-p
+316752	On predicting structure borne sound transmission from wood studs to direct-attached gypsum board
+316753	Building components and materials for low frequency airborne and structure-borne sound insulation
+316754	Vibration and Structure-Borne Sound Isolation by means of Cellular Polyurethane ( PUR ) Elastomers
+316756	A2.4 - Precise Characterization of Structure-Borne Sound Transmis-Sion Applied on Crash Sensing Technologies	10.5162/sensor09/v1/a2.4
+316759	Identification of Structure-Borne Sound Paths of Service Equipment in Buildings Using Structural-Acoustic Reciprocity
+316766	「Structure-Borne Sound-Structural Vibration and Sound Radiation at Audio Frequencies-」, L. Cremer, M. Heckl, E.E. Ungar著
+316769	Characterising compact machine sources of vibration by including terminal cross-coupling for predicting transmission of 
+316835	Experimental Comparison of Test Methods for Structure-borne Sound Power Measurement	10.4271/2007-01-2169
+316864	Airborne noise, structure-borne sound (vibration) and vacuum stability of milking systems	10.17221/4304-cjas
+316878	Uncertainties in the Two-Stage Reception Plate Method for Source Characterisation and Prediction of Structure-Borne Soun	10.3813/aaa.918963
+316922	Laboratory tests on engineering properties of a new negative-Poisson′s-ratio geobelt	10.1016/j.conbuildmat.2021.123819
+316949	Controlling air-borne and structure-borne sound in buildings	10.3397/1.3703101
+316976	Power-based approach for assessment of structure-borne sound in mechanical networks of vehicle structures	10.1016/j.proeng.2017.09.371
+317047	Source substitution method for obtaining the power transmission from vibrating sources in buildings	10.1016/j.apacoust.2018.07.014
+317097	Structure-borne sound power analysis for quantifying arbitrary structural modifications	10.1016/j.jsv.2022.116749
+317227	Structure-borne sound sources in buildings - Estimating the uncertainty of source properties and installed power from in	10.1051/aacus/2022012
+317269	A finite element model to predict the double hearing protector effect on an in-house acoustic test fixture.	10.1121/10.0009835
+341324	Isolation of Air- and Structure-Borne Sound	10.1007/978-3-642-03393-3_13
+341328	Simulation and Auralization of Structure-Borne Sound	10.1007/978-3-030-51202-6_14
+341964	An Inverse Force Measurement Method to Determine the Injected Structure-Borne Sound Power from an Installation into a Bu	10.1260/1351-010x.17.3.199
+342448	Radially symmetric thin plate splines interpolating a circular contour map	10.1016/j.cam.2015.06.019
+343244	Image Warping based on 3D Thin Plate Spline
+343314	Creating High-Resolution Digital Elevation Model Using Thin Plate Spline Interpolation and Monte Carlo Simulation
+343401	3D modeling of detected pleural thickenings through thin plate spline interpolation	10.1109/ecticon.2009.5137238
+343448	Thin plate spline interpolation on the unit interval	10.1007/s11075-007-9103-5
+343453	Inpainting for satellite imagery using thin plate spline radial basis function neural networks in shearlet domain	10.3233/ifs-141208
+343471	Geodesic Thin Plate Splines for Image Segmentation	10.1109/icpr.2010.547
+343479	Micro-surface construction and characterization from digital elevation model using thin plate splines in MATLAB environm	10.1115/imece2006-13471
+343481	Interpolasi Curah Hujan Ekstrim Menggunakan Model Spatial Di Provinsi Jawa Barat	10.34123/jurnalasks.v13i2.290
+343501	Applying Emax model and bivariate thin plate splines to assess drug interactions	10.2741/e90
+343502	Automatic 3D modeling of pleural thickening through thin plate spline interpolation	10.1109/ecticon.2011.5948016
+343508	Fast Brain MRI Registration with Automatic Landmark Detection Using a Single Template Image	10.1007/978-3-319-24947-6_32
+343526	Facial Action Unit Intensity Detection by Extracting Complimentary Information using Distance Metric Learning	10.1080/03772063.2018.1483746
+343590	A More Efficient Causal Mediator Model Without the No-Unmeasured-Confounder Assumption	10.1080/00273171.2019.1656051
+343600	Keyframe-Based Photometric Online Calibration and Color Correction	10.1109/iros.2018.8593595
+343607	VTON-HF: High Fidelity Virtual Try-on Network via Semantic Adaptation	10.1109/ictai52525.2021.00038
+343629	Different Life Histories and Life Styles in Spatangoid Echinoids Living in the Shallow Sublittoral Zone in the Oki-Islan	10.2108/zs180043
+343643	2D/3D SSM RECONSTRUCTION METHOD BASED ON ROBUST POINT MATCHING
+343865	Statistical Shape Analyses of Pediatric Patients with Scoliosis After Surgical Correction.	10.5137/1019-5149.jtn.38065-22.2
+343899	Precipitation Atlas for Germany (GePrA)	10.3390/atmos10120737
+343901	Significance of Skeleton-based Features in Virtual Try-On	10.48550/arxiv.2208.08076
+343907	UTTSR: A Novel Non-Structured Text Table Recognition Model Powered by Deep Learning Technology	10.3390/app13137556
+343936	Smooth digital terrain modeling in irregular domains using finite element thin plate splines and adaptive refinement	10.3934/math.20241450
+343961	Wide-Angle Image Distortion Correction and Embedded Stitching System Design Based on Swin Transformer	10.3390/app15147714
+343983	A non-parametric framework to estimate fertilization response in loblolly pine plantations using environmental covariate	10.1093/foresj/cpaa044
+343991	A Robust Nonrigid Point Set Registration Method Based on Collaborative Correspondences	10.3390/s20113248
+344012	Medical image alignment based on landmark- and approximate contour-matching	10.1117/1.jmi.8.6.064003
+344041	Shorebird Monitoring Using Spatially Explicit Occupancy and Abundance	10.3390/land12040863
+344049	Cross Sectional Analysis of Eurasian Skull Anatomy for 3D Cephalometry-Normative Data Reveal Four Different Skull Types	10.3390/jpm13061018
+344073	Empirical Correlation Weighting (ECW) Spatial Interpolation Method for Satellite Aerosol Optical Depth Products by MODIS	10.3390/rs15184462
+344102	Advancing Hydrologic Modelling Through Bias Correcting Weather Radar Data: The Valgrosina Case Study in the Italian Alps	10.1002/hyp.15339
+344119	Dimensions of Morphological Integration	10.1007/s11692-022-09574-0
+344169	Impediment to Structure-Borne Sound Propagation from Several Paralleling Arranged Vibration Isolation Mass
+344580	Hybrid isolation of structure-borne sound
+344582	Granularity in structure-borne sound source characterisation
+344584	Virtual SEA for noise prediction and structure borne sound modeling
+344591	Modelling structure-borne sound transmission across a timber-frame wall using SEA
+344596	AUGMENTED WINDOW : STRUCTURE-BORNE SOUND DRIVERS FOR SOUND-EMITTING SOLID OBJECTS AND SURFACES
+344600	Estimation of uncertainty in the structure-borne sound power transmission from a source to a receiver
+344609	Comparison of ordinary cross validation and generalized cross validation for structure-borne sound source identification
+344611	Interface mobilities for characterization of structure-borne sound sources resiliently mounted via multiple contact poin	10.1016/j.jsv.2013.05.034
+344624	International Congress on Recent Developments in Air- and Structure-Borne Sound and Vibration, 2nd, Auburn Univ., AL, Ma	10.1121/1.401733
+344627	STUDY ON THE METHOD FOR DETERMINATION OF SOURCE CHARACTERISTICS OF STRUCTURE-BORNE SOUND IN WATER PIPING SYSTEM	10.3130/aija.61.1_11
+344660	Structure-Borne Sound and Aurally Active Spaces	10.5281/zenodo.1178843
+344690	Some practical aspects of the prediction of structure-borne sound caused by house-hold equipment	10.1121/1.2933946
+344819	Measurements of structure-borne sound from building service equipment by a substitution method - Round robin comparisons	10.3397/1.3528945
+344944	Anchoring effect of NPR cables under dynamic conditions and its engineering applications	10.1038/s41598-025-90284-w
+345282	Sampling procedures on reception plates to quantify structure-borne sound power from machinery	10.1016/j.apacoust.2020.107649
+345303	Prediction of Sound Pressure Levels in Rooms Using EN 12354	10.1109/acoustics.2018.8502402
+376635	Advancing noise reduction strategies for domestic air-source heat pumps	10.3397/in_2024_3621
+376724	Structural Diagram of Vibration Protection Means of Building Structures with Moving Loads	10.22213/2413-1172-2022-4-27-36
+378513	Basic study on relationship between airborne sound transmission and structure-borne sound radiation of a finite elastic 	10.1250/ast.40.52
+379929	Recovering Spatiotemporal Correspondence between Deformable Objects by Exploiting Consistent Foreground Motion in Video
+379963	On the topology preservation of Gneiting's functions in image registration	10.1007/s11760-016-1044-9
+380300	deform: An R Package for Nonstationary Spatial Gaussian Process Models by Deformations and Dimension Expansion
+380376	Temporal and spatial downscaling for solar radiation
+380401	Efficient estimation for a smoothing thin plate spline in a two-dimensional space
+381035	ESTIMATION OF THIN PLATE SPLINE WARP PARAMETERS FROM PROTEIN SPOT POSITIONS IN 2 D ELECTROPHORESIS GELS
+381057	Thin plate smoothing spline interpolation of long term monthly mean rainfall for the wet tropics region of north-eastern
+381093	Generating Three-Dimensional Neural Cells Based on Bayes Rules and Interpolation with Thin Plate Splines	10.1007/978-3-540-24586-5_83
+381121	A study of the uniform accuracy of univariate thin plate spline interpolation	10.1016/j.apnum.2012.06.031
+381219	Triangular Mesh Modelling Based on Welch-Witkin Approximations to Thin Plate Surfaces.	10.2493/jjspe.63.45
+381227	Thin Plate Spline Latent Variable Models for dimensionality reduction	10.1109/ijcnn.2012.6252514
+381230	Reference-based probabilistic segmentation as non-rigid registration using Thin Plate Splines	10.1109/icip.2008.4712439
+381240	Localizing Against Drawn Maps via Spline-Based Registration	10.1109/iros45743.2020.9341630
+381276	Body shape analysis of Bosnian mountain horses using Procrustes statistics	10.4081/ijas.2009.s3.131
+381307	Sound-Induced Vibration to Hard Disk Drive in a Data Storage Enclosure	10.1115/isps2019-7489
+381345	The Use of tpsDig in Re-Describing Morphometry of Barbodes binotatus Caught in Java Island, Indonesia	10.1088/1755-1315/750/1/012043
+381353	Modeling Ocean Chlorophyll Distributions by Penalizing the Blending Technique	10.4236/ojms.2014.41004
+381363	Three-dimensional geometric morphometric measurement and classification of maxillary central incisors.	10.1016/j.archoralbio.2019.04.005
+381372	Web-Based 'Computer Assisted Surgical Anatomy Mapping'	10.5220/0002858102440247
+381434	Using shape contexts method for registration of contra lateral breasts in thermal images.	10.5306/wjco.v5.i5.1055
+381449	A digital mapping application for quantifying and displaying air temperatures at high spatiotemporal resolutions in near	10.7717/peerj.10106
+381451	Pulmonary lobe segmentation using the thin plate spline (TPS) with the help of the fissure localization areas	10.1117/12.2007098
+381454	A novel approach to resolving the brachial index issue of A.L. 288-1 (“Lucy”) using 3D computer models of hominid foreli	10.1096/fasebj.2019.33.1_supplement.613.9
+381463	Adaptive discrete thin plate spline smoother	10.21914/anziamj.v62.15979
+381617	Target registration error reduction for percutaneous abdominal intervention	10.1016/j.compmedimag.2020.101839
+381681	Practical On-Orbit Geometric Recalibration of GF-1 WFV Images Based on RPC Model	10.1109/lgrs.2024.3425849
+381742	Interpolation based Anime Face Style Transfer	10.1109/mapr49794.2020.9237764
+381779	Landsat-8 Sensor and Sentinel-2 Sensor Data Fusion With Multiscale Detailed Information	10.1109/lsens.2024.3499361
+381793	An improved non-rigid registration algorithm for SAR image based on thin plate spline	10.1117/12.2557330
+381851	Unsupervised Contrastive Photo-to-Caricature Translation based on Auto-distortion	10.1109/icpr48806.2021.9412569
+381891	Improving Micro-expression Recognition using Multi-sequence Driven Face Generation	10.1109/icassp49660.2025.10888509
+381949	3DGS-based Tracking of Articulated Instruments for Instruments-Tissue Interaction Estimation in Robot-assisted Minimally	10.1109/robio64047.2024.10907345
+381990	GSAlign: Geometric and Semantic Alignment Network for Aerial-Ground Person Re-Identification	10.48550/arxiv.2510.22268
+382014	Use of scalation landmarks in geometric morphometrics of squamate reptiles: a comment on homology.	10.11646/zootaxa.4816.3.12
+382023	3D Grid Based Virtual Trial Room	10.1109/aic55036.2022.9848947
+382048	A Novel Voronoi-Driven Optimization Approach for Point-Based Sensor Network Deployment	10.1109/access.2025.3581846
+382051	Document Image Rectification using Stable Diffusion Transformer	10.1109/cvprw67362.2025.00323
+382052	Intraspecific phenotype variations in olive barb Systomus sarana (Hamilton, 1822) population from different rivers is po	10.21077/ijf.2020.67.3.102563-03
+382058	Clipping spline: interactive, dynamic 4D volume clipping and analysis based on thin plate spline	10.1364/boe.544231
+382069	Automated identification of anatomical anomalies in the hyoid region of cleft lip and palate patients	10.1016/j.tria.2020.100103
+382082	Positive associations between mean ambient temperature and involuntary admissions to psychiatric facilities	10.1192/j.eurpsy.2024.1800
+382159	STRUCTURE-BORNE SOUND PROPAGATION ACROSS A DOUBLE LEAF TIMBER-FRAME WALL
+382809	Characterisation of structure-borne sound sources
+382811	Crash Type Distinction Using Structure-Borne Sound Sensing
+382812	STRUCTURE BORNE SOUND ON THE SURFACES OF AUTOMOTIVE MUFFLERS
+382813	Characterization of structure borne sound sources in dwellings
+382817	STRUCTURE BORNE-SOUND EXCITATION AND TRANSMISSION OF LIGHTWEIGHT STAIRS
+382821	Transmission of Structure-Borne Sound in Buildings above Railway Tunnels	10.1260/135101002320815701
+382826	Interface Mobilities for Low-Noise Design of Structure-Borne Sound Sources
+382828	Localizing minor damages in cars by means of structure-borne sound analysis	10.1007/978-3-658-05130-3_90
+382831	Towards a structure-borne sound source characterization for low-noise design
+382837	Approach to describe valves as sound sources for fluid- and structure-borne sound
+382840	Transmission of structure-borne sound in ships : applications to a prediction model
+382844	Approach for the Characterisation of Wooden Staircases as Structure-borne Sound Sources
+382849	Generalization of the pseudo forces method for characterizing structure-borne sound sources
+382855	Structure-borne sound transmission through resiliently suspended ceilings in timber frame floors
+382860	Two applications of the pseudoforces method for characterizing the source strength for structure-borne sound
+382881	Structure-borne sound of equipment in buildings - characterisation and application of the source strength for washing ma
+382888	Investigation Into the Importance of the Degrees of Freedom for the Characterisation of Structure-Borne Sound Sources: C	10.3813/aaa.918476
+382889	Estimating maximum Fast time-weighted vibration levels from short equivalent continuous vibration level measurements of 
+382896	Structure-Borne Sound Sensitivity of Building Structures - Assessment of the Acoustic Performances of Multilayered Struc
+382901	Study on Automotive Interior Structure-Borne Sound Based on TPA	10.1007/978-3-642-33832-8_36
+383080	Application of Poisson Effect in Rock and Soil Mass	10.1088/1742-6596/3005/1/012004
+383112	Interface Mobilities for Characterization of Structure-Borne Sound Sources with Multi-Point Coupling	10.3813/aaa.918523
+383134	Research on the Controlling Effect of NPR Cables for Anti-Dip Slope Based on the Numerical Simulation	10.1155/2021/1370398
+383190	Impacts and depositional behaviors of debris flows on natural boulder- negative Poisson's ratio anchor cable baffles	10.1016/j.jrmge.2024.03.027
+383191	A numerical method for seeking the relationship between structural modes and acoustic radiation modes of complicated str	10.1088/1742-6596/744/1/012182
+383248	Experimental Study of Debris Flows Impacting a Novel Barrier Based on Negative Poisson’s Ratio (NPR) Cables	10.1007/s00603-024-03871-0
+383266	Improvement of anchor structural unit in FLAC3D and its application to the 110 construction method	10.1038/s41598-025-88661-6
+383273	Dynamic Model of Negative Poisson’ Ratio Bolt: Theoretical Analysis and Experimental Validation	10.1007/s00603-025-05074-7
+383392	Investigation towards an active barrier for structure borne soundusing structural intensity
+383863	Perception of Structure-Borne Sound in Buildings in Context of Vibration Comfort of Human in the Buildings	10.1088/1757-899x/960/2/022033
+387204	Experimental Framework for the Setup and Validation of Individualized Bone Conduction Hearing Computational Models	10.3390/biomimetics10110738
+415453	A new design of sound-absorbing structure for prefabricated substation	10.1117/12.2611436
+434741	Acoustic comfort at Kyiv metro stations	10.3397/in_2022_0371
+437719	BUILDING COMPONENTS AND MATERIALS FOR LOW FREQUENCY AIRBORNE AND STRUCTURE-BORNE SOUND INSULATION	10.25144/23782
+438217	Characterisation of Structure-Borne Sound Source Using Reception Plate Method	10.1155/2013/742853
+439066	REDUCING STRUCTURE-BORNE SOUND TRANSMISSION USING ELASTIC LAYERS	10.25144/20185
+439507	A comparison between the structure-borne sound generated by a low-frequency vibrating plate mounted on a light-weight st
+441283	Fast Spatial Prediction from Inhomogeneously Sampled Data Based on Generalized Random Fields with Gibbs Energy Functiona
+441684	Thin Plate Spline
+441693	Finite Element Thin Plate Splines in
+441747	Thin plate spline and mathematic description of complicated surface
+441800	Efficient Thin Plate Spline Interpolation and its Application to Adaptive Optics
+441810	An Image Matching Algorithm using Thin Plate Splines ( TPS ) Transformation Model	10.5013/ijssst.a.17.08.13
+441842	Interpolation of Rainfall Data from Raingauges and Radar Using Thin Plate Smoothing Splines
+441957	Preconditioners for low order thin plate spline approximations	10.1007/978-3-540-75199-1_80
+441972	Multi-Plane and Thin Plate model for camera calibration	10.1109/iembs.1992.5762158
+442067	Combined visualization for noise mapping of industrial facilities based on ray-tracing and thin plate splines	10.1063/1.4973067
+442092	AN ELEMENTARY PROOF OF THE OPTIMAL RECOVERY OF THE THIN PLATE SPLINE RADIAL BASIS FUNCTION	10.12941/jksiam.2015.19.409
+442119	Registration of segmented histological images using thin plate splines and belief propagation	10.1117/12.2042317
+442132	SOF: A Synthetic Occluded Face Dataset	10.1109/bigdata52589.2021.9672029
+442158	Automatic Mesh Segmentation using Atlas Projection and Thin Plate Spline - Application for a Segmentation of Skull Ossic	10.5220/0003371702210225
+442192	Some notes on radial basis functions and thin plate splines	10.1145/1198555.1198641
+442205	Deformable Image Registration with Inclusion of Autodetected Homologous Tissue Features	10.1100/2012/913693
+442231	Robust Non-rigid Point Set Registration Based on Global and Local Mixture Structural Feature	10.1109/cac51589.2020.9326838
+442255	3D facial deformable using cubic spline and Thin Plate Spline	10.1109/ecticon.2009.5137137
+442301	An objective cross-validation framework for mapping rainfall hazard based on rain gauge data	10.5194/hess-2018-105
+442398	Biyoenerji Bitkisi Olarak Dallı Darının (Panicum virgatum L.) Türkiye’de Potansiyel Yetiştirme Alanlarının Belirlenmesin	10.21566/tarbitderg.581120
+442408	Primary study on single index artificial neural networks based on penalized regression splines	10.1109/ifuzzy46984.2019.9066243
+442491	Automatic 3D Model Generation based on Matching of Adaptive Control Points	10.5772/6499
+442498	ANÁLISE ESTATÃSTICA DA QUALIDADE DE UM MODELO DIGITAL DO TERRENO GERADO COM THIN PLATE SPLINE	10.14393/rbcv60n2-44875
+442501	Image Reconstruction and Evaluation: Applications on Micro-Surfaces and Lenna Image Representation	10.3390/jimaging2030027
+442510	A Thin Plate Spline-Based Feature-Preserving Method for Reducing Elevation Points Derived from LiDAR	10.3390/rs70911344
+442540	Error indicators and adaptive refinement of the discrete thin plate spline smoother	10.21914/anziamj.v60i0.14061
+442557	Robust Pose Invariant Face Recognition Using 3D Thin Plate Spline Spatial Transformer Networks	10.1184/r1/6721361.v1
+442559	Cause-Specific School Absenteeism Monitoring Identifies Community Influenza Outbreaks	10.5210/ojphi.v10i1.8757
+442649	Applying thin plate splines to the Galerkin method for the numerical simulation of a nonlinear model for population dyna	10.1016/j.cam.2024.116036
+442864	A method for synthesizing dynamic image of virtual human	10.1109/iccece58074.2023.10135229
+442959	Parallax image stitching based on subdivision mesh and deviation correction	10.1117/12.3029356
+442973	An anatomically-informed correspondence initialisation method to improve learning-based registration for radiotherapy	10.48550/arxiv.2502.19101
+443114	Infrared Image Stitching Method Based on Channel Attention and Transformer	10.1109/icsi64877.2025.11009515
+443133	Multiview photometric stereo for dense 3D reconstruction using a light-attached camera	10.1117/1.oe.64.4.044107
+443139	Validation of a diffeomorphic registration algorithm using true deformation computed from thin plate spline interpolatio	10.1109/embc44109.2020.9176059
+443182	Point matching based on affine invariant centroid trees	10.1186/s13634-022-00908-w
+443206	TALO: Pushing 3D Vision Foundation Models Towards Globally Consistent Online Reconstruction	10.48550/arxiv.2512.02341
+443213	An Efficient Image-Based Virtual Scene Generation and Stitching Algorithm	10.1109/icmsci62561.2025.10893918
+443227	Optimization and anomaly judgment of NIPT detection based on multivariate statistical model and machine learning	10.54097/aqmjsx77
+443231	Robust Supervised Spline Embedding	10.1109/tnnls.2024.3409394
+443287	A Method for the Estimation of the Timing of Heart Sound Components Through Blind Source Separation in Multi-Source Phon	10.1109/memea49120.2020.9137315
+443323	PanoTPS-Net: Panoramic Room Layout Estimation via Thin Plate Spline Transformation	10.1016/j.patcog.2025.112617
+443329	Qualitative and quantitative analyses of the Carboniferous ostracod genus Carbonita from Rod El-Hamal area, Wadi Araba, 	10.1080/08912963.2022.2060096
+443355	Point Cloud Depth Map and Optical Image Registration Based on Improved RIFT Algorithm	10.1109/iccrd51685.2021.9386501
+443362	Statistical shape analysis of Corpus Callosum in vaginismus	10.12740/app/155218
+443363	Real-Time Simulation of Ultrasound Image Deformation Using Thin Plate Spline	10.1109/sas65169.2025.11105189
+443397	Comparing the Thin Plate Spline and Gaussian Interpolation Methods in Generating Hill of Visions for X-Linked Retinitis 	10.1167/tvst.13.12.26
+443412	Predictive Thin Plate Spline Model for Estimation of Load Carriage at Varying Gradient and Speed	10.14429/dlsj.6.16869
+443435	The relationship between potential ergonomic hazard with complaints of musculoskeletal disorders	10.15562/bmj.v12i3.4400
+443442	Cranial reconstruction evaluation - comparison of European statistical shape model performance on Chinese dataset	10.1016/j.bonr.2022.101611
+443462	Estimation of Regression Discontinuity and Kink Designs with Multiple Running Variables	10.2139/ssrn.4516922
+443463	A dataset of time series of climate variables in the karst areas of Southwest China from 1951 to 2014	10.11922/11-6035.csd.2022.0004.zh
+443467	Spatial interpolation of health and demographic variables: Predicting malaria indicators with and without covariates	10.1371/journal.pone.0322819
+443474	Geometric Morphometric Research of the Molars in Tree Shrews (Tupaia belangeri) from Different Regions	10.18805/ijar.bf-1716
+443507	Deep Learning for Realistic Virtual Clothes Fitting	10.52783/cana.v32.4258
+444223	Data for sound pressure level prediction in lightweight constructions caused by structure-borne sound sources and their 	10.1016/j.dib.2023.109292
+444360	Decision Support System for Hyperspectral Remote-Sensing Data of Yellow River Estuary, China	10.1155/2021/1376167
+444627	10 - Structure-Borne Sound	10.1016/b978-012247665-5/50011-4
+444628	Coupled structure-borne sound
+444632	Structure-borne Sound Sources in Buildings
+444633	MACHINE BASES AS STRUCTURE-BORNE SOUND SOURCES
+444637	Structure-borne sound properties of rubber isolators
+444639	STRUCTURE-BORNE SOUND PROPERTIES OF WIRE ROPE ISOLATORS
+444641	Statistical Energy Analysis of Ship Structure-borne Sound
+444644	Hybrid Isolation of Structure-Borne Sound: Numerical Models
+444645	Structure borne sound from a lightrail in a fishnet stocking
+444646	STRUCTURE-BORNE SOUND FROM MACHINES IN LIGHTWEIGHT BUILDINGS
+444647	Structure borne sound energy flow through vibration isolators
+444648	Modelling structure-borne sound transmission at bolted joints
+444652	Experimental Set-up for Hybrid Isolation of Structure Borne Sound
+444654	Prediction of Structure borne sound in buildings close to subways.
+444657	Research on reduction of structure-borne sound using perforated plate
+444658	Propagation of structure-borne sound in silencers used in power plants
+444660	Noise analysis of a diesel engine based on structure-borne sound signals	10.3182/20100913-3-us-2015.00037
+444661	An Effective Methodology For Suppressing Structure-Borne Sound Radiation
+444664	Structure borne sound in motor-vehicles using statistical energy analysis
+444670	Energy distribution of structure-borne sound in three-dimensional structures
+444672	Deep Learning of Structure-Borne Sound for Contact Classification in Robotics
+444675	CHARACTERISATION OF A SERVO STEERING PUMP AS A SOURCE OF STRUCTURE BORNE SOUND
+444676	Influence of porous materials on structure-borne sound in aircraft application
+444682	RECENT DEVELOPMENTS IN AURALISATION OF STRUCTURE-BORNE SOUNDS FOR BEARING DIAGNOSIS
+444683	An in situ measurement method for characterisation of structure-borne sound sources
+444685	PREDICTION OF SHIPBOARD ACOUSTICS USING STRUCTURE-BORNE SOUND ANALYSIS TECHNIQUE SEA
+444686	Prediction and Control of Structure-Borne Sound in Buildings Adjacent to Subway Traffic	10.11372/souonseigyo1977.21.397
+444690	Predicting sound levels generated on site by structure- borne sound sources in buildings
+444691	Using Structure-borne Sound Analysis to Predict Bearing Damages in High-speed Ventilators
+444693	Structure-borne Sound Attenuation in A Multi-corner Structure with Attached Blocking Masses
+444696	Vibration Behaviour and Structure-Borne Sound Transmission of a Resiliently Supported Landing
+444700	Estimation of the injected structure-borne sound power using inversely measured contact forces
+444702	Modelling Structure-Borne Sound from Equipment in Buildings: Current Developments in EN 12354-5
+444703	Structure-borne sound transmission from vibratory equipment to coupling structures in buildings
+444715	Structure-borne sound properties of vibration isolators-Temperature, frequency and preload dependence
+444724	Prediction of structure-borne sound transmission in driver compartment using statistical energy analysis
+444730	Structure-borne sound and vibration: Vibration and waves in solid structures at audible frequencies, Part 1 a
+444732	Diagnosis of multi-Path Structure-Borne Sound Transfer from Resiliently Mounted Machinery in High-Rise Building
+444737	Frequency band averaged data for prediction of structure-borne sound power from mechanical installations in buildings
+444739	Seminar: Vibrations and Structure-Borne Sound in Civil Engineering - Theory and Applications Statistical Energy Analysis
+444740	Prediction of low frequency structure-borne sound transmission between non-adjacent rooms in buildings using SEA and FEA
+444762	Method for location of shocks with a structure-borne sound monitoring system, in particular in pressurized enclosures in	10.1121/1.401614
+444765	Using transient and steady-state SEA to quantify errors in the measured structure-borne sound power input from machinery
+444770	Research on prediction Structure-Borne Sound due to the environmental ground vibration : Part 8. Examination about the v
+444779	Proceedings of the Second International Congress on Recent Developments in Air- and Structure-Borne Sound and Vibration 
+444784	EXPERIMENTAL RESEARCH ABOUT THE RADIATION OF STRUCTURE-BORNE SOUND WHICH OCCURS DUE TO THE ENVIRONMENTAL GROUND VIBRATIO	10.3130/aija.66.7_3
+444825	Application of Transfer Path Analysis to the Structure Borne Sound from a Bogie of Railway Vehicle	10.1299/jsmeenv.2016.26.123
+444976	Structure borne sound source data of building service equipments for EN 12354 part 5 - Round Robin measurements	10.1121/1.2933588
+445017	Numerical and experimental analysis of structure-borne sound transmission in coupled systems	10.1063/1.4952681
+445088	A New Measurement Method for Separating Airborne and Structure Borne Sound from an I.C. Engine’s Valve Train Mechanism	10.4271/931335
+445282	Experimental study on the mechanical characteristics of NPR anchored rock under kilometer-deep buried high geostress con	10.1139/cgj-2024-0064
+445368	Characterisation of lightweight stairs as structure-borne sound sources	10.17638/03062777
+445565	Single rig two-stage method for characterizing structure-borne sound sources in buildings
+445629	Wastewater pipes as structure-borne sound sources: laboratory measurements and finite element analysis	10.61782/fa.2023.1088
+445645	Structure-borne sound sources in timber buildings - prediction of machinery noise using measured transmission functions
+445662	Prediction of maximum Fast time-weighted sound pressure levels from time-varying structure-borne sound sources in heavyw	10.18154/rwth-conv-238845
+445672	SYNTHESIS OF STRUCTURE-BORNE SOUND BY CONVOLUTION OF THE IMPACT FORCE OF A STANDARDIZED RUBBER BALL AND THE IMPULSE RESP
+445710	AIRBORNE AND STRUCTURE BORNE SOUND ON OFFSHORE PRODUCTION PLATFORMS	10.25144/22813
+445735	History of the Acoustics Research Unit at the University of Liverpool	10.1051/aacus/2025047
+445781	A simple method for predicting sound levels generated by structure-borne sound sources in buildings	10.1016/j.apacoust.2020.107334
+446050	Flanking transmission from structure-borne sound sources in heavyweight buildings over multiple junctions	10.3397/in_2024_2717
+446064	AltAR/Table: A Platform for Plausible Auditory Augmentation	10.21785/icad2022.005
+446216	Round-robin tests of the different types of sensors for floor impact sounds and vibrations	10.1121/10.0023014
+446307	Dynamic Modelling and Validation of Hoses in an HVAC Circuit	10.4271/2024-01-2923
+446324	A Comparison of Virtual Sensors for Combustion Parameter Prediction of Gas Engines Based on Knock Sensor Signals	10.4271/2023-01-0434
+469386	Proposition of real-time line monitoring system for realization of OPEN PHONONICS NETWORK
+469387	Improvement of real-time line monitoring system for realization of OPEN PHONONICS NETWORK
+531701	Wildlife lost in translation: Understanding low compliance with outdated wildlife hunting legislation in Sierra Leone	10.1111/csp2.70090
+531801	Finding the balance: Commodification and marginality in Tāmaki Makaurau Auckland’s hip hop fashion	10.1386/fspc_00313_1
+531876	Impact of caregivers' perceptions of malaria on their hesitancy toward childhood malaria vaccination.	10.1016/j.vaccine.2026.128389
+533990	Noisy Nonreciprocal Pairwise Comparisons: Scale Variation, Noise Calibration, and Admissible Ranking Regions
+564647	Vibration isolation, acoustics, and damping in mechanical systems : presented at the 1993 ASME design technical conferen
+564995	SOLUTION OF THE ACOUSTIC TASKS OF THE TEXTILE MACHINES BASED ON THE ACOUSTIC ENERGY BALANCE	10.18411/vntr2018-135-4
+565016	Vibration isolation for world-class performance spaces, Part II: Examples	10.1121/1.5067835
+565179	Noise Source Identification in Training Facilities and Gyms	10.3390/app12010054
+565536	Raising the bar for jack-up floating floors-Understanding laboratory test results and proposed future test methodologies	10.1121/10.0011011
+565820	Advances in generator noise mitigation: A systematic review and meta-analysis of structural design, acoustic materials, 	10.1177/1351010x261422438
+565957	Analysis, Design & Installation of Vibration Isolation for Lightweight Helipads	10.3397/nc_2024_0045
+565964	Analysis, design, and installation of vibration isolation for lightweight helipads	10.1121/10.0027715
+566046	Noise and structural vibration assessment of the Qubit 360 partition wall system	10.1121/10.0023596
+566337	Renovation of a college gymnasium into a multimedia maker-space	10.1121/1.5137182
+576858	STRUCTURE-BORNE SOUND TRANSMISSION THROUGH FRAMED BUILDINGS	10.25144/21156
+577135	A NORDIC RESEARCH PROJECT ON STRUCTURE-BORNE SOUND IN SHIPS AND CONTINUED STUDIES	10.25144/22663
+577935	Insulation of Air- and Structure-Borne Sound	10.1007/978-3-662-63342-7_13
+578716	Characterization of ventilation fans as sources of structure-borne sound
+581009	Prediction and Countermeasure of Structure-borne Sound Present State of Studies and its Problems	10.11372/souonseigyo1977.21.353
+581036	THE USE OF SURFACE POWER FOR CHARACTERISATION OF STRUCTURE-BORNE SOUND SOURCES OF LOW MODAL DENSITY	10.25144/19622
+582389	Noise Reduction of Structure-borne Sound
+584478	A spatio-spectral hybridization for edge preservation and noisy image restoration via local parametric mixtures and Lagr
+585311	Shape Modelling Using Markov Random Field Restoration of Point Correspondences	10.1007/978-3-540-45087-0_1
+585329	Markov Random Field Restoration of Point Correspondences for Active Shape Modelling
+585477	Quantifier la qualité de rétro-déformation par la méthode des thin plate-splines sur des objets asymétriques : Simulatio
+586023	Momocs : outline analysis using R	10.18637/jss.v056.i13
+586071	Nonparametric regression bases image analysis	10.1007/978-1-4939-0569-0_17
+586364	PCA-based 3D Pose Modeling for Beating Heart Tracking	10.1109/fskd.2017.8393335
+586398	INHOMOGENEOUS DECONVOLUTION IN A BIOLOGICAL IMAGES CONTEXT	10.1109/isbi.2008.4541103
+586519	Reconstructing a 3D heart surface with stereo-endoscope by learning eigen-shapes	10.1364/boe.9.006222
+586660	Discrete smooth interpolation	10.1145/62054.62057
+586711	Iterative bias reduction: a comparative study	10.1007/s11222-012-9346-4
+586751	Reconstruction of the CAD Model using TPS Surface	10.1109/iv.2019.00077
+586762	Reconstruct Dynamic Soft-Tissue With Stereo Endoscope Based on a Single-Layer Network	10.1109/tip.2022.3202367
+586782	On discriminative properties of TPS warping parameters for 3D face recognition	10.1109/iciev.2012.6317338
+586794	Improved VSF algorithm for smooth surface reconstruction from sparse medical data	10.2498/cit.1000820
+586894	Realistic and animatable face models for expression simulations in 3D	10.1117/12.838890
+586993	Obtaining MPEG-4 compliant animatable 3D face models by using TPS method	10.1109/siu.2010.5651250
+587065	Learning Shape Prior Models for Object Matching	10.1109/cvpr.2009.5206568
+587159	Direct TPS-based 3D non-rigid motion estimation on 3D colored point cloud in eye-in-hand configuration	10.1109/iros58592.2024.10802824
+587277	Air pollution mapping over a city - virtual stations and morphological indicators
+587341	Space-time modelling of blue ling for fisheries stock management	10.1002/env.2196
+587422	Mapping rainfall hazard based on rain gauge data: an objective cross-validation framework for model selection	10.5194/hess-23-829-2019
+587649	Environmental heterogeneity and variations in the velocity of bluetongue virus spread in six European epidemics	10.1016/j.prevetmed.2017.11.005
+587807	Simulation of Gaussian processes with interpolation and inequality constraints - A correspondence with optimal smoothing
+588082	Shape parametrization of bio-mechanical finite element models based on medical images	10.1080/21681163.2018.1447400
+588220	Morphological study of Ornithodoros viguerasi cooley and kohls, 1941 (Acari: Ixodida: Argasidae), with sequence informat	10.1051/acarologia/20122035
+588260	Identifying spatio-temporal patterns of transboundary disease spread: examples using avian influenza H5N1 outbreaks	10.1051/vetres/2009003
+588339	Transporting Deformations of Face Emotions in the Shape Spaces: A Comparison of Different Approaches	10.1007/s10851-021-01030-6
+588379	Localization: A Missing Link in the Pipeline of Object Matching and Registration
+588617	Retro-Deformation Using Thin Plate-Spline (TPS) Method onAsymmetric Objects: Inquiry on Perissodactyl Femora	10.1002/jmor.21003
+588694	Trends in infant mortality in Venezuela between 1985 and 2016: a systematic analysis of demographic data	10.1016/s2214-109x(18)30479-0
+588871	Evaluating methods to quantify spatial variation in the velocity of biological invasions	10.1111/ecog.01393
+588919	Which spatial interpolators I should use? A case study applying to marine species	10.1016/j.ecolmodel.2021.109501
+589133	Methods and algorithms of image segmentation and decovolution for quantitative analysis of Tissue Microarrays	10.70675/67c1d605z845bz4ac8z8336za629b4f7cd13
+589140	Methods and algorithms of segmentation and deconvolution for quantitative analysis of Tissue Microarray images	10.70675/67c1d605z845bz4ac8z8336za629b4f7cd13
+589244	Generating sub-daily time series of mean areal precipitation anywhere in Switzerland by combining a daily stochastic wea	10.70675/c2460e77z8141z48d9zb4d7z1eb86eb5803a
+590952	TWINGS: Thin Plate Splines Warp-aligned Initialization for Sparse-View Gaussian Splatting
+592357	regTPS-KLE: A Novel Approach To Approximate A Gaussian Random Field for Bayesian Spatial Modeling
+592366	Why not a thin plate spline for spatial models? A comparative study using Bayesian inference
+592779	Noah-GEM and Land Data Assimilation System (LDAS) based downscaling of global reanalysis surface fields: Evaluations usi	10.1016/j.compag.2011.12.001
+595217	Thin plate spline	10.5061/dryad.7m48r/4
+595295	Stepwise algorithm of thin plate splines
+595313	Approximate Thin Plate Spline MappingsGianlu
+595352	Finite Element Thin Plate Splinesfor Data Mining
+595365	Spatial forecast verification: Thin plate splines
+595375	Div-Curl weighted thin plate splines approximation
+595378	Thin Plate Spline Interpolation on Large 2 D Grids
+595382	A Multigrid Solver for Discrete Thin Plate Splines	10.25911/5d9efb68d9f21
+595391	NECTEC Image Warping based on 3 D Thin Plate Spline
+595396	TPS(Thin Plate Spline) 모델을 이용한 2 차원 초음파이미지 변형 추적 방법
+595423	Parameterization of thin plates with displacement data
+595437	THINPLATE: Stata module to calculate thin plate splines
+595462	Thin plate spline deformable registration of liver images
+595501	Establishment of DEM on Desert Area Using Thin Plate Splines
+595699	TEPPO ANNILA REGISTRATION OF ZEBRAFISH IMAGES USING THIN PLATE SPLINES
+595732	INVESTIGATE OF WEIGHTS IN THIN PLATE SPLINE FOR DIGITAL SURFACE MODELING
+595803	An Error Estimate For Thin Plate Spline Reconstruction On A Triangular Mesh
+595858	The reproducibility of head position for lasergraphs using thin plate splines.
+595867	E-cient Thin Plate Spline Interpolation and its Application to Adaptive Optics
+595975	Spatial and Temporal Rainfall Interpolation Using Finite Element Thin Plate Splines
+596010	Comparison of Theory and Application between Thin Plate Spline and Universal Kriging
+596018	Geometry Image Sequences Compression Method Based on Thin Plate Spine Transformation
+596238	Hierarchical Point Correspondence Method of 3D Facial Skin Based on Thin Plate Spline Deformation
+596297	3D non-rigid registration of volumetric data using thin plate spline = 박판 스플라인을 이용 볼륨 데이터의 3차원 비강직 정합
+596371	Finite element approximation of minimum generalised cross validation bivariate thin plate smoothing splines	10.25911/5d6272e1b0e5d
+596380	A comparison of Thin Plate Splines and P-splines in the Generalized Additive Model for Discrete-Choice Data
+596424	PENGGUNAAN THIN PLATE SPLINE UNTUK MEMETAKAN PENYEBARAN PENYAKIT DIARE DI KABUPATEN DAN KOTA PROPINSI JAWA TIMUR
+596438	1 Thin Plate Smoothing Spline Interpolation of Climate 2 2 . 2 Optimisation Using Generalised Cross Validation 4 2
+596496	Fingerprint matching incorporating ridge features with Adaptive Coarse filter and Thin Plate Spline Warping (TPSW) model
+596498	A Study on the Coordinate Transformation of Cadastral map to World Geodetic System Using Thin Plate Spline Interpolation
+596513	THIN PLATE SMOOTHING SPLINE INTERPOLATION OF PARAMETERS OF THE AR(1) ANNUAL RAINFALL MODEL ACROSS THE AUSTRALIAN CONTINE
+596662	National Center for Geographic Information and Analysis Image Registration using Multiquadric Functions , the Finite Ele
+596665	APPLICATIONS OF STATISTICAL ANALYSIS TECHNIQUES FOR NEUROIMAGING DATA: RANDOMIZED SINGULAR VALUE DECOMPOSITION FOR PARTI
+596684	Image Morphing by using Thin Plate Spline Transformation and Snake Model	10.11485/itetr.22.9.0_43
+596808	Dental Image Registration Using Particle Swarm Optimized for Thin Plate Splines from Semi-automatic Correspondences	10.1007/978-3-319-21212-8_4
+596824	Registration of hepatic CT images based on thin plate spline (TPS) deformation using automatically searching landmarks o	10.2495/hhme130641
+596919	Virtual Geometric Reconstruction of Australopithecine Femora: A Methodological Evaluation	10.1096/fasebj.2019.33.1_supplement.612.12
+597002	Spherical Thin Plate Spline Mesh Filter	10.54294/6ahrby
+597027	Efficient dense 3D reconstruction using image pairs	10.1109/iccse.2015.7250338
+597088	Method to Interpolate Scattered Rainfall Data Using the Thin Plate Spline, B-Spline and Energy Fairing	10.1109/fskd.2009.447
+597110	An Elementary Proof of the Optimal Recovery of the Thin Plate Spline Radial Basis Function	10.12941/jksiam.2015.19.409
+597111	Variational approach to semi-automated 2D image segmentation	10.1117/12.2529374
+597149	Visualising Differential Growth of Arabidopsis Epidermal Pavement Cells Using Thin Plate Spline Analysis	10.21769/bioprotoc.2022
+597159	Scale-Reconstructible Structure from Motion Considering Amount of Refraction	10.2493/jjspe.87.301
+597176	Estimating global exposure effect from longitudinal data on multiple surrogates	10.1080/23737484.2019.1631722
+597190	МАПИРАЊЕ ТЕКСТУРЕ ЛИЦА ГЕНЕРИСАНЕ ПАМЕТНИМ ТЕЛЕФОНОМ НА ГЕНЕРИЧКИ МОДЕЛ ЛИЦА	10.24867/12sa02lazor
+597233	Compact support Thin Plate Spline algorithm	10.1007/s11767-005-0236-1
+597332	Online Try-On: GANs and TPS	10.14504/ajr.8.s1.15
+597343	Moving Object Completion on the Compressed Domain	10.1587/transinf.e92.d.1496
+597351	Color Image Reconstruction from nonuniform Sparse samples using a thin plate Model	10.2312/egtp.19901006
+597367	An integrated approach to the segmentation and recognition of objects using level set and thin plate spline method	10.1504/ijista.2007.014260
+597380	A novel fingerprint matching scheme combining graphical model and thin plate spline model	10.1117/12.831058
+597472	A Comparison of Thin Plate and Spherical Splines with Multiple Regression	10.29252/mmr.3.1.75
+597494	PO-0848: Image-guided lung stereotactic treatments with the vero system	10.1016/s0167-8140(15)33154-6
+597553	A Fast Acquisition System for Large-Scale Optical Microscopic Integrated Circuit Chip Images Based on Thin Plate Spline	10.4028/www.scientific.net/amm.303-306.1629
+597574	Hierarchical Correspondence of 3D Faces Based on Thin Plate Spline Deformation (HCTD)	10.4028/www.scientific.net/amr.479-481.2235
+597632	Intraspecific Variation in the Wing Shape of the Mango Leafhopper, Idioscopus Clypealis, among Orchards in the Philippin	10.17706/ijbbb.2019.9.1.27-34
+597648	Elastic models application for thorax image registration	10.1088/1742-6596/90/1/012055
+597649	Improved B-spline Elastic Registration for Medical Image Based on Feature Extraction	10.2991/iset-15.2015.34
+597680	INTERPOLAÇÃO DE DADOS METEOROLÓGICOS UTILIZANDO COVARIÁVEIS PARA A REGIÃO METROPOLITANA DE BELO HORIZONTE	10.29327/249218.17.17-1
+597693	Energy-Water Balance and Ecosystem Response to Climate Change in Southwest China	10.5772/64960
+597749	The Thin Plate Spline warping based Image Morphing algorithm is the best choice.	10.7753/ijcatr0311.1011
+597867	Ajustement des données pluviométriques à l'aide des splines plaque mince de lissage: Application à la pluviométrie Camer	10.46298/arima.3996
+597909	Shape Retrieval through Angular Distance with Shortest Augmenting Path Algorithm	10.3844/jcssp.2011.1867.1874
+597923	Estimating Ocean Chlorophyll Using the Penalized Three Dimensional (3D) Blending Technique	10.4236/ojms.2018.83021
+597954	SP-0023: Large cohort studies on late effects of childhood cancer	10.1016/s0167-8140(15)32329-x
+597961	Landmark-based registration from thin plate spline to B-spline with incompressible and diffeomorphic constraints using f	10.1117/12.905008
+598025	Description of facial symmetry in patients with unilateral cleft lip and palate using geometric morphometry and computer	10.25100/re.v22i1.5770
+598078	Interpolation and optimal monitoring in space and time	10.18174/199035
+598130	USING ENERGY FLOW ANALYSIS TECHNIQUES FOR THE PREDICTION OF STRUCTURAL NOISE RADIATION	10.1051/jphyscol:1990250
+598568	Thin plate regression splines for treatment effect estimation in a local randomisation regression discontinuity design	10.1016/j.csda.2025.108306
+598607	THIN PLATE SPLINE INTERPOLATION METHOD APPLICATION TO PREDICT THE SUNFLOWER OIL INCORPORATION IN POLY (ACRYLIC ACID)-STA	10.22533/at.ed.74420080412
+598797	Assessment of radial basis function method with thin plate spline kernel for evaluable precipitable water vapor interpol	10.61186/jgst.13.1.1
+598846	2D Extreme-Point Symmetric Mode Decomposition Method	10.1088/1757-899x/790/1/012056
+598972	Attention Mechanism and Representative Batch Normalization Model for Scene Text Recognition	10.1109/eiecs59936.2023.10435519
+599041	Eigenfunction Expansion Surface Mesh Smoothing of 3D Pleural Plaques' Model from CT Data	10.1109/itc-cscc55581.2022.9895020
+599080	Comparative study on interpolation method for road traffic noise level behind buildings in Japanese city blocks for nois	10.3397/in_2023_1098
+599204	Flexible scene text recognition based on dual attention mechanism	10.1002/cpe.5863
+599207	A Fusion Algorithm Based on Deep Learning for Panoramic Image	10.53106/199115992024123506008
+599235	Geodesics in the TPS Space	10.3390/math10091562
+599253	Contour-based Medical Image Fusion for Biopsy	10.1109/icaci49185.2020.9177501
+599262	Review of Photometric Compensation in Projection System	10.1109/cost57098.2022.00045
+599264	Development of a Multi Pollutant Model to Assess Air Pollution Association with Human Health Effects	10.11159/icsta22.151
+599285	Tryly: Adaptive Virtual Fitting Room and Personal Assistant - Enhancing Online Shopping with Augmented Reality and Machi	10.1109/rmkmate64874.2025.11042607
+599326	On Some Novel Uses of Strain Tensors Beyond Visualization in Modern Shape Analysis	10.3390/math14010012
+599348	Short-term Prediction Method of Wind Field Using Improved ConvLSTM Model	10.1145/3568199.3568208
+599393	Facial Animation through Delaunay Triangulation and Affine Transformations	10.1109/iciip68302.2025.11346392
+599441	Semiparametric approaches for mitigating spatial confounding in large environmental epidemiology cohort studies	10.1002/env.70028
+599540	Blocked Force Determination on Thin Plate Structures Including Applications	10.4271/2019-01-1525
+599598	Deep TPS-PSO: Hybrid Deep Feature Extraction and Global Optimization for Precise 3D MRI Registration	10.1109/ojcs.2025.3586956
+599604	A combined hierarchical algorithm of mammograms registration using mutual information and a point based matching approac	10.1504/ijbet.2019.10018578
+599617	A point cloud filtering approach for complex valley terrains integrating terrain segmentation and surface compensation	10.1117/12.3098938
+599660	DL-VTON: An Image-Based Virtual Try-On Framework Using Deep Learning Models	10.1109/isac364032.2025.11156425
+599663	Touching Component Extraction and Separation in Arabic Manuscripts	10.5565/rev/elcvia.2019
+599666	Shape Analysis of the Corpus Callosum in Pediatric Hydrocephalus: A Comparison Between Cases With and Without Shunt Revi	10.5137/1019-5149.jtn.49954-25.3
+599691	Depth scene flow estimation based on variational method using thin-plate spline regularization	10.1117/12.2625848
+599718	Semi-Supervised Atmospheric Turbulence Mitigation Based on Hybrid Models	10.1109/access.2024.3499957
+599784	Peningkatan Kualitas Statistik Resmi Produktivitas Padi melalui Imputasi Data Non-respons Menggunakan Model Aditif Geosp	10.34123/jurnalasks.v15i2.443
+599802	Rapid Calibration of the Projector in Structured Light Systems Based on Brox Optical Flow Estimation	10.3390/photonics9060375
+599806	Comparying two methods of disparity analysis of the anterior portion of m1 in the gray voles (Rodentia, Arvicolini) in a	10.31857/s0044513424050117
+599855	Coarse-to-Fine Non-Rigid Registration for Side-Scan Sonar Mosaicking	10.48550/arxiv.2512.00052
+599913	Smooth digital terrain modelling in irregular domain using adaptive finite element thin plate spline smoother	10.48550/arxiv.2302.12974
+599965	Biharmonic Distance Driven Voronoi Diagrams Restricted on Curved Surfaces	10.4208/csiam-am.so-2025-0066
+600014	Morphological Analysis on the Body Shape of Oreochromis niloticus using Fluctuating Asymmetry as an Indicator of Stress 	10.12692/ijb/18.3.214-227
+600066	Structure feature extraction algorithm for multi-modal forearm registration	10.1117/12.3016103
+600099	A Hybrid Landmark and Contour-Matching Image Registration Model	10.15353/jcvis.v6i1.3544
+600194	Periodicity constrained and block accelerated thin plate spline approach for cardiac motion estimation	10.1016/j.bspc.2025.107655
+600227	GeoCaricature: A Landmark-Guided Thin Plate Spline Transformer Framework for Geometric Anamorphic Facial Caricature Gene	10.1109/iccit68739.2025.11491506
+600235	Nonrigid Point Set Registration Algorithm Based on Alternating Triangle and Translation Feature Descriptors	10.1109/tim.2026.3679081
+600293	High-Fidelity Virtual Try-On Systems for Online Retail Using Computer Vision and Deep Learning	10.1109/sti69347.2025.11367553
+600309	DIVERSITY OF STRUCTURAL VARIANTS OF THE m1 ANTEROKONID IN THE VOLE GENERA STENOCRANIUS AND ALEXANDROMYS (ARVICOLINI, ROD	10.31857/s0044513423060119
+600350	Comparison of Semiparametric Models in the Presence of Noise and Outliers	10.1155/jama/3904251
+600360	The Corpus Callosum in Schizoaffective Disorder: A Shape Analysis Study	10.33808/clinexphealthsci.1323653
+600392	Research on solar photovoltaic panel layout based on compressed LiDAR point cloud	10.3389/feart.2025.1490356
+600396	Refined modeling and protection of grotto monastery based on ICP algorithm and Poisson algorithm	10.1680/jinam.23.00051
+600404	Accounting for spatial habitat and management boundaries when estimating forest bird population distribution and density	10.7717/peerj.15558
+600426	A Comprehensive Analysis for Facial Animation using Thin Plate Splines and First Order Model	10.1109/nmitcon62075.2024.10698919
+600481	Comparison of Spatial Interpolation Methods for Mapping Daily Air Temperature	10.5194/egusphere-egu21-13970
+600508	Automated Multimodal Image Registration for Prostate Cancer Using Squeeze-and-Excitation ResNet with Thin Plate Spline T	10.12659/msm.949996
+600529	Short-term exposure to PM2.5 and hospital admissions for respiratory causes in the Czech Republic	10.1093/eurpub/ckac131.158
+600545	IGFUL: An Integration Gap-Filling, Unmixing, and Learning Approach for Estimating Continuous High-Resolution Landsat Nor	10.1109/jstars.2026.3692590
+600578	Longitudinal registration of thoracic CT images with radiation-induced lung diseases: A divide-and-conquer approach base	10.1016/j.cmpb.2024.108401
+600744	Structure-borne Sound Propagation in the Crankshaft Drive	10.1007/s38313-019-0025-0
+600845	Impediment to Structure-Borne Sound PropagationUsing Vibration Absorbers
+601113	A Simulation of Structure-Borne Sound Propagation in Buildings by Wave Theory : Part1. Study on Frame Model
+601221	Study on the calculation method considered with wave characteristics, of Structure-Borne Sound propagation for typical b
+601268	Measurement for structure-borne sound propagation in buildings caused by demolition and renovation work while using the 
+602392	Bivariate Latent Change Score Models in Small Sample Contexts: Comparison of Maximum Likelihood and Bayesian Estimation	10.1080/10705511.2025.2450782
+603434	Associations of DNA microsatellite locus and muscle protein amino acids in Rangifer tarandus reindeer	10.31043/2410-2733-2022-4-14-22
+603452	Analysis of influenza surveillance results in Sichuan Province in China, 2023-2025	10.3389/fmed.2026.1820896
+603558	Evaluation of a low speed stage coupling with regard to structure-borne sound propagation in a wind turbine	10.1007/s10010-023-00614-5
+603588	Railway Noise (Structure-borne Sound)
+603598	A Study on the tire structure-borne sound
+603608	Structure-borne sound beyond SEA: an overview
+603616	Structure-Borne Sound Control of Plumbing System	10.11372/souonseigyo1977.21.389
+603617	Structure-borne sound - phenomena and prediction
+603619	Apparatus for absorbing the structure-borne sound
+603621	Faculty Opinions recommendation of Odd elasticity.	10.3410/f.737948886.793587212
+603622	Hybrid Isolation of Structure Borne Sound [Poster]
+603626	Analysis of structure-borne sound of various systems
+603632	Vibration absorbers for structure-borne sound damping
+603633	MOMENT EXCITATION ON STUDIES OF STRUCTURE-BORNE SOUND
+603643	Reduction of Structure-borne Sound Generated by Kitchen
+603644	Prediction Methods on Structure Borne Sound in Building	10.11372/souonseigyo1977.27.156
+603654	The effect of mode localization on structure-borne sound	10.2514/6.1994-1682
+603655	Comments on “Structure-Borne Sound Sources in Buildings”	10.1177/1351010x9500200206
+603658	Structure-borne sound transmission on frameworks of beams
+603661	Evaluation Scale and Some Aspects on Structure-borne Sound	10.11372/souonseigyo1977.18.180
+603670	Structure-borne sound transmission in lightweight buildings
+603682	Reduction on Structure Borne Sound for Air Condition Equipment	10.11372/souonseigyo1977.21.385
+603689	Assembly for transferring structure-borne sound waves to a body
+603698	A Simulation of Subway-induced Structure-borne Sound in a Building	10.11372/souonseigyo1977.18.198
+603699	Characterisation of a Wooden Stair as Structure-borne Sound Source
+603702	Structure-borne sound microphone for protective helmets or the like
+603703	Structure-borne sound transmission through a lightweight T-junction
+603704	A front-end pre-processor for sea for structure borne sound sources
+603709	Reproduction of low-frequency audio signals by structure-borne sound
+603719	A Survey on the Structure-borne Sound Insulation Performance for House
+603720	Freefield Measurements of Radiated and Structure Borne Sound of a Ship
+603721	Slow Shake Bar Subwoofer Control of Structure-borne Sound Transmission
+603726	Device and method for the detection of structure-borne sound vibrations
+603736	231 Estimation method and countermeasures for TMD's structure borne sound
+603737	Structure-borne sound transmission within electric power steering systems
+603739	MOMENT EXCITER AND ITS APPLICATION TO EXPERIMENTS OF STRUCTURE-BORNE SOUND
+603747	Device for detecting impacts by means of structure-borne sound in a vehicle
+603752	Hybrid isolation of structure borne sound - reduction on performance sensors
+603759	Moment induced structure-borne sound emission of resiliently mounted machines
+603760	Predicting structure-borne sound power using general normalized function band
+603765	Hybrid Isolation of Structure Borne Sound - Experiments on Vibration Isolation
+603773	A method for measuring structure-borne sound for use for the technical diagnosis
+603774	Example of Structure-borne Sound Reduction by Floating Construction in Buildings	10.11372/souonseigyo1977.29.215
+603785	Test facility for measuring the structure-borne sound through vibration isolators
+603786	Measurement Example of Structure-borne Sound from Machine Room-Less Type Elevator	10.11372/souonseigyo1977.29.190
+603787	Floating Floor Attenuation of Impact Structure-borne Sound in Timber Construction
+603788	Blocked force of structure-borne sound sources using a calibrated reception plate
+603793	Controllers for hybrid isolation of structure borne sound in a demonstrator set-up
+603794	Audio system with at least one structure-borne sound converter for a motor vehicle
+603799	TOWARDS A STRUCTURE-BORNE SOUND SOURCE CHARACTERIZATION FOR DESIGN AND OPTIMIZATION
+603800	Practical approach to prediction of structure-borne sound transmission in buildings
+603801	Measurement of structure-borne sound power transmission from a machine to the floor
+603806	PROPELLER AS A SOUND SOURCE AND PREDICTION METHODS OF STRUCTURE-BORNE SOUND IN SHIPS
+603807	Tool for predicting transmission of air-borne and structure-borne sound in buildings
+603808	Structure-borne sound diagnosis for generating units enhanced by the Cepstrum method
+603813	Structure-borne sound-insulating cover, in particular for internal combustion engines
+603814	FINITE PERIODIC STRUCTURE OF BEAM FOR LOW FREQUENCY STRUCTURE-BORNE SOUND ATTENUATION
+603819	Structure-borne sound transmission between elastically coupled plates, invited lecture
+603829	Estimates of mobility for prediction of structure-borne sound transmission in buildings
+603830	The influence of force distribution on structure-borne sound power sources in buildings
+603835	Prediction of Structure-Borne Sound in Buildings Using the Substructure Synthesis Method
+603844	Wire rope isolators : An experimental inquiry into their structure borne sound properties
+603845	Structure-borne sound transmission for networks of beams incorporated in large structures
+603846	Structure-borne sound transmission in wall-floor timber junctions with damping elastomers
+603850	Structure-borne Sound Transfer Path of a Low-floor Vehicle and Its Interior Noise Property
+603857	Apparatus and method for detecting vibration signals and / or structure-borne sound signals
+603858	Measures to Avoid the Transmissions of Structure-Borne Sound: Sound Sources Next to Studios
+603859	The absence of structure - Borne sound transmission regulation in the Ontario building code
+603860	Reduction of Structure Borne Sound by Subway in Multiple Dwelling House with Base Isolation	10.11372/souonseigyo1977.29.210
+603861	when a structure-borne sound source is installed, injecting sound power into the structure.
+603862	CHARACTERISATION OF STRUCTURE-BORNE SOUND SOURCES : ACTIVE COMPONENTS AND ASSEMBLED SYSTEMS
+603869	Estimation of dominant components of excitation of multi-point structure-borne sound sources
+603873	Simplified Characterization of Structure-Borne Sound Sources for Building Servers Engineering
+603881	MODEL INVESTIGATIONS ON THE PROPAGATION OF STRUCTURE-BORNE-SOUND IN THE AREA OF SUBWAY TUNNELS
+603885	Method of mean eigenvalue in prediction of structure-borne sound emission in building equipment
+603897	A Study of Measurement Method for Structure-borne Sound Generated by Human Activities in Bathroom
+603898	COMPARISON OF STRUCTURE-BORNE SOUND POW- ER INJECTED TO HEAVYWEIGHT AND LIGHTWEIGHT CONSTRUCTIONS
+603906	ON CHARACTERISING STRUCTURE-BORNE SOUND TRANSMISSION PATHS FROM RESILIENTLY MOUNTED SHIP MACHINERY
+603908	The numerical calculation of the effects of combustion chamber chamfering on structure-borne sound
+603910	Calibration device for calibrating particular structure-borne sound signals evaluating test benches
+603911	Vibration and Structure-borne Sound of Supporting Structures in Machine Vibration Isolating Systems
+603912	Method and unit for signal processing of structure-borne sound signals in order to detect accidents
+603915	Modelling of structure-borne sound transmission via pipe systems to building structures. A framework
+603916	AN EXPERIMENTAL AND NUMERICAL STUDY OF THE APPLICABILITY OF STRUCTURE-BORNE SOUND SOURCE DESCRIPTORS
+603917	Inverse Methods for Estimating Blocked Forces of a Structure-Borne Sound Source on a Reception Plate
+603918	STRUCTURE-BORNE SOUND TRANSMISSION ACROSS PERIODIC BOX-LIKE STRUCTURES AFFECTED BY SPATIAL FILTERING
+603921	The Curreut Status for the Prediction of Propagation Properties of Structure-borne Sound in Buildings	10.11372/souonseigyo1977.21.361
+603922	Variability In Vibration Input Power From The Structure-Borne Sound Sorce On Plate And Beam Structures
+603923	Finite element simulation of a laboratory reception plate for structure-borne sound power measurements
+603926	Approximate description of structure-borne sound sources with continuous line-shaped contact interfaces
+603927	Measurements of Airborne and Structure Borne Sound for Marine Reciprocating Internal Combustion Engines	10.5988/jime.51.487
+603928	Practice of Measurement of Airborne Sound and Structure Borne Sound with Experience of Engine Suppliers	10.5988/jime.51.495
+603939	Calibration device, in particular for calibrating test stands which evaluate structure-borne sound signals
+603940	Estimation of Souce Direction of Impulsive Structure-Borne Sound Using Instantaneous Vibration Intensities
+603941	Characterization of structure-borne sound sources based on the concept of general normalized function band
+603943	APPLICATION OF SEA AND ADVANCED SEA TO STRUCTURE -BORNE SOUND TRANSMISSION ON A RECTANGULAR BEAM FRAMEWORK
+603944	Structure-borne sound characterization of structures in coupled conditions applying a time domain approach
+603949	Identification and quantification of transient structure-borne sound sources in electrical steering systems
+603956	Experimental study of the activity and mobility of structure-borne sound sources by a reception plate method
+603966	Approximate source quantities for estimating the structure-borne sound transmission into lightweight buildings
+603972	ICSV 14 Cairns • Australia 9-12 July , 2007 1 STRUCTURE-BORNE SOUND CONTRIBUTION INTO EARTH-MOVING MACHINE CABS
+603979	STRUCTURE-BORNE SOUND POWER TRANSMISSION THROUGH A POINT CONNECTION TO A FRAME STRUCTURE PACS REFERENCE: 43.40.At
+603984	Velocity sensor number requirements on using mode decomposition methods for structure borne sound power prediction
+603985	S.E.A.-MODELING OF STRUCTURE-BORNE SOUND TRANSMISSION VIA WASTEWATER PIPE SYSTEMS TO BUILDING STRUCTURES AND ROOMS
+603990	In situ measurement of structure-borne sound power of vibrating sources using building elements as reception plates
+603995	Method and system for influencing possible structure-borne sound conductions and possible noise radiations of objects	10.1121/1.1601068
+604011	Hybrid isolation of structure borne sound: broadband vibration isolation experiments with fixed-gain feedforward control
+604014	Means for generating a structure-borne sound oscillation in the event of a collision of a collision object with a vehicl
+604015	Building acoustics as a scientific discipline: Manfred Heck's research on airborne and structure-borne sound transmissio
+604018	EVALUATION OF AIR-BORNE AND STRUCTURE-BORNE SOUND TRANSMISSION IN BULDINGS USING STATISTICAL ENERGY ANALYSIS ; AN OVERVI
+604021	Architectural Acoustics and Noise : Structure-Borne Sound in Buildings : Measuring and Modeling Noise Flanking Transmiss
+604027	The separation of the structure-borne sound intensity of bending and longitudinal waves using a wave decomposition techn
+604028	Structure-borne sound and vibration: Introduction to vibration and waves in solid structures at audible frequencies, Par
+604029	Developing an integrative simulation method for the structure-borne sound behaviour of short fibre reinforced thermoplas
+604034	Measurement of total structure-borne sound power transmission from a building services machine by direct and indirect me
+604046	Vehicle, in particular motor vehicle, with at least one structure-borne sound sensor for detecting at least one body sou
+604049	A method for determining the position of the cylinder piston, using a high-resolution structure-borne sound signal or sp
+604057	Seminar : Vibrtions and Structure-borne sound in Civil Engineering - Theory and Applications A short introduction to roo
+604058	Laboratory characterisation and prediction of structure-borne sound transmission of sanitary installations in heavyweigh
+604077	SEA-modeling (Statistical Energy Analysis) of structure-borne sound transmission via wastewater pipe systems to building
+604078	40097 An example of countermeasures against structure-borne sound by voltage converters placed at the basement floor use
+604080	Solid-borne Sound Control for Building Structure : The Case Study of Structure-borne Sound Generated by the Sliding Wall
+604095	Considerations on the reduction of structure-borne sound radiation using passive and semi-active treatments and active s
+604101	40108 Report of Investigation about Structure-borne Sound of Building Facilities : Part 1. Results of Questionnaire Surv
+604108	주변고정 장방형 평판에 있어서 임의점 가진에 의한 고체전파음의 예측 ( An Estimate of Structure-Borne Sound by the Excitation at an Arbitrary Point on 
+604109	Simulation of the Propagation Properties of Structure-borne Sound in Buildings by Wave Theory ( Part 1 ) Calculation of 
+604111	Method and apparatus for detection of a structure-borne sound signal, in particular for detecting a triggered by an inci
+604112	Seminar: Vibrations and Structure-Borne Sound in Civil Engineering - Theory and Applications Vibrations and Structure-Bo
+604116	The Sound of Short Glass Fibers in Plastics : A New Integrative Simulation Concept Predicts the Directional Structure-Bo
+604117	Corrigendum to “The influence of cross-order terms in interface mobilities for structure-borne sound source characteriza	10.1016/j.jsv.2008.11.029
+604118	Study on the Proragation Characteristics of Structure Borne Sound Using the Model Made of Vinyl Chloride : Part 1 The Ca
+604121	SEA법에 의한 벽식구조 건물 구조체의 고체전달음 예측을 위한 기초적 연구 ( A Basic Study for the Prediction of Structure-borne Sound in Framed Shear Wa
+604122	Effect of an interior wall on the structure-borne sound radiation from walls : Effects of a stud and its vibration isola
+604125	Proceedings of the Second International Congress on Recent Developments in Air- and Structure-Borne Sound and Vibration 
+604126	Research on prediction Structure-Borne Sound due to the environmental ground vibraiton. Part 5. Study on structure borne
+604135	The Extraction Method of the Element of Structure Borne Sound by the Multiple Spectrum Analysis : Part 2 An Analytic Exa
+604149	349 Prediction of Structure-Borne Sound of Fluid-Loaded Structure	10.1299/jsmedmc.2009._349-1_
+604166	Estimating the Acoustic Behavior of Plastics Parts Under the Influence of Structure-Borne Sound	10.1515/polyeng.2006.26.2-4.413
+604174	Structure-Borne Sound, Insulation and Damping	10.1007/978-3-540-69460-1_9
+604202	Definition, Measurement, and Generation of Structure-Borne Sound	10.1007/978-3-662-10121-6_1
+604227	Calculation of Structure-Borne Sound and Radiation from Automotive Silencers Using Sea and Fem	10.1007/978-94-015-9173-7_29
+604274	STRUCTURE-BORNE SOUND REDUCTION CACE STUDY BY UNDERGROUND VIBRATION-ISOLATION WALL IN THE CULTURAL COMPLEX FACILITY NEAR	10.3130/aijt.7.247_7
+604300	A CASE STUDY ON AN EFFECTIVE REDUCTION IN STRUCTURE-BORNE SOUND USING UNDERGROUND VIBRATION-ISOLATION WALL AT A CULTURAL	10.3130/aijt.8.221_1
+604344	Measuring method for determining the reasons of magnetically caused structure-borne sound on electrical drive systems	10.1109/epe.2005.219254
+604403	Experimental Study on Reducing the Structure-borne Sound of Railroad Car using Partially Full-sized Under Frame Structur	10.1299/jsmemecjo.2004.7.0_387
+604420	Characterising a washing machine as a structure borne sound source on a lightweight floor	10.1121/1.2934379
+604550	CALCULATION METHOD OF STRUCTURE-BORNE SOUND IN BUILDINGS USING EXTENDED SEA AND A EXAMPLE OF ITS APPLICATION	10.3130/aija.59.17_5
+604619	Loudness of Structure-Borne Sound Heard Directly by Ear Put on Vibrating Structure	10.1260/026309203769018068
+604661	Estimation of the Pressure of Structure-Borne Sound Radiated by an Enclosure : Theory and Basic Examination by Experimen	10.1299/kikaic.55.2534
+604685	Simple Prediction of Vibration Behavior Using Measured Structure Borne Sound in Conjunction with Boundary Element Method	10.1299/kikaic.63.417
+604706	Prediction of Structure-Borne Sound of Fluid-Loaded Structure(Mechanical Systems)	10.1299/kikaic.76.2891
+604707	338 Reduction of Fan Noise on Breast Milk Warm Machine By Controlling Structure Borne Sound	10.1299/jsmedmc.2012._338-1_
+604721	Flexible Neural Tree Based Identification of the Top Dead Center from Large Gas Engine Vibration Signals	10.1109/cinti.2018.8928219
+604762	THE EVALUATION OF THE VIBRATION PROPAGATION CHARACTERISTICS IN THE BUILDING OF THE STRUCTURE BORNE SOUND DOMAIN BY THE M	10.3130/aije.73.1077
+604783	The Effect of a Concrete Plinth on Structure-Borne Sound Power Transmission: Theory and Numeric Simulations	10.1260/0263-0923.30.2.107
+604824	639 Analysis of the Contribution of Air- and Structure-Borne Sound from Fan by Using Experimental SEA	10.1299/jsmedmc.2011._639-1_
+604825	A Technique to Identify the Structure Borne Sound Sources Induced by Powertrain Vibration Behavior	10.4271/951235
+604869	Intelligent Identification of Micro-NPR Bolt Shear Deformation Based on Modular Convolutional Neural Network	10.3390/s26010184
+604975	Comparison of predicted and measured structure-borne sound of an industrial washing machine on a heavy concrete floor
+605027	Variance in predicted structure borne sound power due to simplified characterisation of the source	10.1121/1.2933590
+605034	Calculation of the structure-borne sound power emission from machines	10.1121/1.408814
+605093	Deformation mechanisms of Dazu Rock Carvings ceiling based on Negative poisson’s ratio anchor support	10.1139/cgj-2025-0277
+605207	Numerical simulation of double-row pile-NPR anchor cable support based on ABAQUS	10.54097/yvp8m189
+605213	Study on the exactness of alternative indirect force estimation methods, power dissipation calculation by power or energ	10.1121/1.4969307
+605242	HANDLING OF OVERDISPERSION CASES IN MORBIDITY DATA IN SELUMA REGENCY	10.14710/medstat.16.2.206-214
+605307	Multi-component power transmission from structure-borne sound sources into lightweight structures	10.1121/1.4806668
+605334	Study on the support strategy of excavation compensation structures based on dual-gradient grouting in cross-fault zone 	10.3389/fmats.2026.1772021
+605360	Shaking Table Test of Seismic Effects of a Fault Tunnel Supported by Anchor Cables with Negative Poisson’s Ratio	10.1061/ijgnai.gmeng-10619
+605441	Evaluation of the Supporting Effectiveness of Negative Poisson’s Ratio Anchor Cables in Antidip Slope Excavation and Sei	10.1061/ijgnai.gmeng-13573
+605520	Comparison of two methods to estimate structure-borne sound by installations in buildings
+605578	Investigation Into the Importance of the Degrees of Freedom for the Characterisation of Structure-Borne Sound Sources	10.3813/aaa.918348
+605615	Negative Poisson’s ratio anchor cable support for fault tunnels with different inclination angles under earthquake	10.1007/s11629-024-8750-5
+605638	A Study on the Braided Fabrication of Fiber Bragg Grating Sensor	10.20944/preprints202008.0122.v1
+605673	Investigation of deformation mechanisms in intersecting sections of interchange tunnels using the negative Poisson’s rat	10.1007/s11709-025-1179-2
+605796	Shaking table tests on seismic energy absorption and deformation control mechanism of negative Poisson’s ratio anchor ca	10.1016/j.jrmge.2025.12.036
+605880	Shear performance of rock joints bolted by a novel high-strength and high-ductility anchor steel under constant normal s	10.1063/5.0275543
+605882	Controlling Meter-Scale Deformations in Small-Clearance Tunnels Through Layered Slate Using High-Tension NPR Anchor Cabl	10.1155/gfl/5237929
+605904	Characterization of Negative Poisson’s Ratio anchor cable forces in loess slopes	10.1007/s11629-024-9305-5
+605912	Numerical Calibration and Stabilization Performance of Second-Generation Negative Poisson's Ratio Bolts in Deep Steeply 	10.1002/nag.70229
+605946	Semi-Analytical Solution for Excavation Compensation Method of Rock Mass Anchored by High Prestressed Negative Poisson’s	10.1007/s00603-025-04989-5
+605956	Roof deformation of the Beishan Rock Carvings with negative Poisson’s ratio anchor support under varied precipitation co	10.1007/s11629-024-9363-8
+606027	Prediction of structure-borne sound power injection by vibrational sources with a focus on ship structures	10.14279/depositonce-4214
+606077	STRUCTURE-BORNE SOUND IN FRAMED BUILDINGS	10.25144/21777
+606099	EXCITATION MECHANISMS FOR STRUCTURE BORNE SOUND	10.25144/21166
+606118	RATING OF MACHINES AS STRUCTURE-BORNE SOUND SOURCES	10.25144/20065
+606126	THE CHARACTERISATION OF STRUCTURE BORNE SOUND SOURCES	10.25144/19539
+606148	STRUCTURE-BORNE SOUND TRANSMISSION ALONG PIPING ON SHIPS
+606149	UNSTEADY VIBRATION OF SHIP STRUCTURE-BORNE SOUND SOURCES	10.25144/19371
+606173	SIMPLIFIED CHARACTERISATION OF STRUCTURE-BORNE SOUND SOURCES	10.25144/19294
+606183	STRUCTURE BORNE SOUND ENERGY FLOW THROUGH VIBRATION ISOLATORS	10.25144/19593
+606193	TESTING OF AN ELECTRIC MOTOR AS A STRUCTURE-BORNE SOUND SOURCE	10.25144/17965
+606194	STRUCTURE-BORNE SOUND AND NOISE LEVEL AT A DROP HAMMER'S MODEL	10.25144/22841
+606195	DETERMINATION OF THE PROPAGATION PATH OF STRUCTURE-BORNE SOUND	10.25144/21753
+606215	PREDICTION OF STRUCTURE-BORNE SOUND IN BUILT-UP PLATE STRUCTURES	10.25144/19742
+606249	MEASUREMENT AND CHARACTERISATION OF SOURCES OF STRUCTURE-BORNE SOUND	10.25144/19305
+606356	Structure-Borne Sound Isolation of Acoustic Test Chambers: In-Situ Validation
+606438	Vibroacoustics of timber-frame structures excited by structure-borne sound sources
+606450	CHARACTERIZATION OF STRUCTURE-BORNE SOUND SOURCES BY CLASSIFICATION AND EQUIVALENCE	10.25144/19266
+606492	SOME COMMON CHARACTERISTICS OF MULTI-POINT AND COMPONENT STRUCTURE-BORNE SOUND SOURCES	10.25144/19301
+606516	STRUCTURE-BORNE SOUND POWER EMISSION FROM MACHINES IN BUILDINGS	10.25144/20188
+606565	USING STATISTICAL ENERGY ANALYSIS FOR STRUCTURE-BORNE SOUND TRANSMISSION AT LOW FREQUENCIES	10.25144/22144
+606566	SUMMARY OF A NORDIC CO-OPERATIVE PROJECT STRUCTURE BORNE SOUND IN SHIPS FROM DIESEL ENGINES	10.25144/22847
+606629	Freshwater pipes as structure-borne sound sources: laboratory measurement and prediction	10.61782/fa.2023.1139
+606695	STRUCTURE-BORNE SOUND PREDICTION AND CONDUCTIVITY MODELLING FOR AN INFINITE REINFORCED PLATE STRUCTURE	10.25144/19628
+606728	THE PREDICTION OF STRUCTURE-BORNE SOUND POWER THROUGH MULTIPLE CONTACT POINTS BETWEEN MACHINES AND FLOORS	10.25144/20231
+606729	CHARACTERISATION OF MACHINES AS SOURCES OF STRUCTURE-BORNE SOUND EMISSION - PROGRESS OF ISO/TC43/SC1 WG22	10.25144/21146
+606765	TWO APPLICATIONS OF THE PSEUDO-FORCES METHOD FOR CHARACTERIZING THE SOURCE STRENGTH FOR STRUCTURE-BORNE SOUND	10.25144/19643
+606784	Uncertainty quantification of the diffuse sound field assumption in structure-borne sound radiation predictions	10.18154/rwth-conv-239902
+606817	THE DISTRIBUTION OF FORCE ORDERS ON STRUCTURE-BORNE SOUND SOURCE INTERFACES FOR THE CONCEPT OF INTERFACE MOBILITIES	10.25144/17723
+606892	High Frequency Structure-borne Sound Simulations using a hybrid Dynamical Energy Analysis / Advanced Transfer Path Analy
+606902	CHARACTERISATION OF TIME-VARYING STRUCTURE-BORNE SOUND SOURCES USING A RECEPTION PLATE TO PREDICT MAXIMUM FAST TIME-WEIG	10.25144/14794
+606912	ESTIMATING STRUCTURE-BORNE SOUND IN BUILDINGS USING SEA-STUDY OF VARYING CONDITIONS OF CALCULATIONS AND APPLICATION TO B	10.25144/19270
+606953	Experimental investigation of a single reception plate method to obtain two source quantities required to predict struct
+606970	Zylinderindividuelle Emissionsschätzung auf Basis von Körperschallsignalen am Gasmotor = Cylinder-individual exhaust gas
+606985	Structure-Borne Sound	10.1007/978-3-030-51202-6_5
+606988	Structure-borne sound	10.1007/978-3-540-48830-9_6
+607074	Prediction of Structure-Borne Sound in Buildings Consisting of Various Building Elements, Generated by Underground Rail 	10.1007/978-3-030-70289-2_38
+607186	Data for: Validation of a Uniaxial Structure-Borne Sound Benchmark With Emphasis on Power and Phase Accuracy	10.17632/8mxpptmzpn.1
+607332	STRUCTURE-BORNE SOUND TRANSMISSION THROUGH A LIGHTWEIGHT T-JUNCTION	10.25144/17357
+607363	Numerical Analysis on the Contribution of Each Member to Structure-Borne Sound in Reinforced Concrete Rigid-Frame Viaduc	10.1299/jsmetld.2024.33.ss3-1-3
+607426	MACHINES AS SOURCES OF STRUCTURE-BORNE SOUND: CAN SOURCE POWER BE MEASURED, CAN INSTALLED POWER BE PREDICTED?	10.25144/17721
+607471	대학교육에서의 교수서비스, 비교수서비스, 물리적 교육환경이 지각된 품질과 인지적, 정서적 만족도를 매개로 충성도에 미치는 영향 탐색	10.24159/joec.2019.25.1.225
+607491	An Engineering Method to Measure Structure-Borne Sounds Transmitted Through the Building Partitions	10.4467/2353737xct.19.069.10720
+607552	Optimized Mounting Positions for Vibratory Machines in Buildings Based on Structure-Borne Sound Power Transmission and M	10.20855/10.20855/ijav.2019.24.31392
+607588	THE RECIPROCAL SUBSTITUTION METHOD FOR MEASURING THE TRANSMISSION OF STRUCTURE BORNE SOUND	10.25144/20808
+607599	Uncertainty of structure-borne sound source quantities and the installed power from interlaboratory test results accordi	10.3397/in_2022_0756
+607604	RATING OF SMALL CIRCULATION WATER PUMPS AS SOURCES OF STRUCTURE-BORNE SOUND	10.25144/18874
+607655	Investigation of Optimal Installation Positions for Two Coherent Motors to Minimize Structure-Borne Sound Transmission t	10.3390/buildings16061176
+607692	Towards situation dependent radiation efficiency	10.3397/in_2024_3569
+607708	Experiences with source characterization methods within and beyond the scope of EN 15657	10.3397/in_2022_0777
+607767	IN SITU CHARACTERIZATION OF EXEMPLARY RAIL VEHICLE STRUCTURE BORNE SOUND SOURCES	10.25144/14257
+607772	In situ characterisation of exemplary rail vehicle structure borne sound sources	10.3397/in_2022_0305
+607817	Experience with the high mobility reception plate for source characterization according to EN 15657	10.3397/in_2024_4067
+607829	Detecting Degradation using Structure-Borne Sound in Flame Torch Cutting	10.1016/j.procs.2026.02.262
+607850	Analysis of measured transmission functions in timber buildings	10.61782/fa.2023.0986
+607854	Insertion loss of pipe clamps: Quantity for prediction or manufacturer's advertising?	10.3397/in_2024_4069
+607873	Sound transmission through raised access floors	10.1121/10.0018836
+607964	On predicting structure-borne sound in buildings generated by ground vibration sources	10.61782/fa.2023.0348
+607976	Experimental studies on the effect of ceiling materials on the sound environment of underpass concourse using the statio	10.3397/in_2023_0093
+608005	Investigating “parasitic noise” in laboratory impact noise testing	10.1121/10.0040843
+608015	Characterisation of time-varying structure-borne sound sources using a reception plate to predict maximum Fast time-weig	10.3397/in_2022_0135
+608016	LOW-FREQUENCY STRUCTURE-BORNE SOUND POWER MEASUREMENTS USING HEAVYWEIGHT RECEPTION PLATES	10.25144/24553
+608022	Input data for the prediction of noise from technical equipment using a heat pump	10.61782/fa.2023.0954
+608099	Prediction of Far-Field Sound Radiation Using Blocked Pressures and Reciprocally Measured Vibro-acoustic Frequency Respo	10.3397/in_2022_0969
+608302	Validation of a uniaxial structure-borne sound benchmark with emphasis on power and phase accuracy	10.1016/j.jsv.2019.05.049
+608319	Influence and prediction mechanisms for discomfort and memory disturbance due to structure borne sound from metro masked	10.1051/aacus/2024087

@@ -1,0 +1,1349 @@
+348	Inverse design in nanophotonics	10.1038/s41566-018-0246-9
+724	Augmented reality and virtual reality displays: emerging technologies and future perspectives	10.1038/s41377-021-00658-8
+1235	Exploiting disorder for perfect focusing	10.1038/nphoton.2010.3
+1257	Topology optimization for nano-photonics	10.1002/lpor.201000014
+1369	Terahertz integrated electronic and hybrid electronic-photonic systems	10.1038/s41928-018-0173-2
+1643	Light fields in complex media: Mesoscopic scattering meets wave control	10.1103/revmodphys.89.015005
+2443	Focusing and Compression of Ultrashort Pulses through Scattering Media	10.1038/nphoton.2011.72
+2524	Phase control algorithms for focusing light through turbid media	10.1016/j.optcom.2008.02.022
+3723	Feedback-based wavefront shaping.	10.1364/oe.23.012189
+4007	Intense terahertz radiation and their applications	10.1088/2040-8978/18/9/093004
+4864	Adjoint Method and Inverse Design for Nonlinear Nanophotonic Devices	10.1021/acsphotonics.8b01522
+5179	Strategies for reducing speckle noise in digital holography	10.1038/s41377-018-0050-9
+5384	Computational Snapshot Multispectral Cameras: Toward dynamic capture of the spectral world	10.1109/msp.2016.2582378
+5684	Nanophotonic computational design	10.1364/oe.21.013351
+6108	Controlling light in scattering media non-invasively using the photoacoustic transmission matrix	10.1038/nphoton.2013.307
+7205	Recent advances in wavefront shaping techniques for biomedical applications	10.1016/j.cap.2015.02.015
+7669	Translation correlations in anisotropically scattering media	10.1038/nphys3373
+8294	Focusing through dynamic tissue with millisecond digital optical phase conjugation	10.1364/optica.2.000728
+8331	Demixing light paths inside disordered metamaterials.	10.1364/oe.16.000067
+8439	Focusing light through random photonic media by binary amplitude modulation.	10.1364/oe.19.004017
+9079	Inverse design in photonics by topology optimization: tutorial	10.1364/josab.406048
+9223	High-speed transport-of-intensity phase microscopy with an electrically tunable lens.	10.1364/oe.21.024060
+9732	Spatio-temporal focusing of an ultrafast pulse through a multiply scattering medium.	10.1038/ncomms1434
+10026	Noninvasive nonlinear focusing and imaging through strongly scattering turbid layers	10.1364/optica.1.000170
+10621	Roadmap on wavefront shaping and deep imaging in complex media	10.1088/2515-7647/ac76f9
+12187	Terahertz Wave Air Photonics: Terahertz Wave Generation and Detection With Laser-Induced Gas Plasma	10.1109/jstqe.2010.2047007
+13513	Digital optical phase conjugation for delivering two-dimensional images through turbid media	10.1038/srep01909
+13933	Focusing light inside dynamic scattering media with millisecond digital optical phase conjugation	10.1364/optica.4.000280
+15234	Focusing on moving targets through scattering samples	10.1364/optica.1.000227
+15909	Non-invasive focusing and imaging in scattering media with a fluorescence-based transmission matrix	10.1038/s41467-020-19696-8
+17649	Analytical level set fabrication constraints for inverse design	10.1038/s41598-019-45026-0
+18084	Real-time wavefront shaping through scattering media by all-optical feedback	10.1038/nphoton.2013.248
+18303	Wavefront shaping in complex media with a 350 kHz modulator via a 1D-to-2D transform	10.1038/s41566-019-0503-6
+18706	The state-of-the-art in computer generated holography for 3D display	10.37188/lam.2022.035
+18833	Compact and ultra-efficient broadband plasmonic terahertz field detector	10.1038/s41467-019-13490-x
+18932	Measuring optical transmission matrices by wavefront shaping.	10.1364/oe.23.010158
+19275	Semiconductors for terahertz photonics applications	10.1088/0022-3727/43/27/273001
+20887	Wavefront shaping: A versatile tool to conquer multiple scattering in multidisciplinary fields	10.1016/j.xinn.2022.100292
+21722	Complex wavefront shaping for optimal depth-selective focusing in optical coherence tomography.	10.1364/oe.21.002890
+22600	Image restoration through thin turbid layers by correlation with a known object.	10.1364/oe.21.012539
+23053	Photonic topology optimization with semiconductor-foundry design-rule constraints.	10.1364/oe.431188
+23226	Time reversed optical waves by arbitrary vector spatiotemporal field generation	10.1038/s41467-020-19601-3
+23327	High-performance hybrid time/frequency-domain topology optimization for large-scale photonics inverse design.	10.1364/oe.442074
+23992	Integrated Silicon Photonic Crystals Toward Terahertz Communications	10.1002/adom.201800401
+24472	Prospects and physical mechanisms for photonic space propulsion	10.1038/s41566-018-0280-7
+24555	Deterministic control of broadband light through a multiply scattering medium via the multispectral transmission matrix	10.1038/srep10347
+24682	Predictive and generative machine learning models for photonic crystals	10.1515/nanoph-2020-0197
+25342	Laser air photonics: beyond the terahertz gap	10.1016/s1369-7021(12)70020-2
+26323	Model-based compensation of pixel crosstalk in liquid crystal spatial light modulators.	10.1364/oe.27.025046
+27304	Metasurface external cavity laser	10.1063/1.4936887
+27494	Polarization control of multiply scattered light through random media by wavefront shaping.	10.1364/ol.37.004663
+27965	Universal optimal transmission of light through disordered materials	10.1103/physrevlett.101.120601
+30197	Deep tissue optical focusing and optogenetic modulation with time-reversed ultrasonically encoded light	10.1126/sciadv.aao5520
+30711	Polarization recovery through scattering media	10.1126/sciadv.1600743
+30712	Large field-of-view non-invasive imaging through scattering layers using fluctuating random illumination	10.1038/s41467-022-29166-y
+31169	Focusing light through dynamical samples using fast continuous wavefront optimization.	10.1364/ol.42.004994
+31388	Inverse design of an ultra-compact broadband optical diode based on asymmetric spatial mode conversion	10.1038/srep32577
+32989	All-integrated terahertz modulators	10.1515/nanoph-2017-0040
+33293	Point-spread-function engineering through a complex medium	10.1364/optica.4.000054
+33295	Perspective: Wavefront shaping techniques for controlling multiple light scattering in biological tissues: Towardin vivo	10.1063/1.5033917
+34717	Comparison of nematic liquid-crystal and DMD based spatial light modulation in complex photonics	10.1364/oe.25.029874
+34952	Silicon-plasmonic integrated circuits for terahertz signal generation and coherent detection	10.5445/ir/1000089644
+36359	Control of energy density inside disordered medium by coupling to open or closed channels	10.1103/physrevlett.117.086803
+36849	Forward-Mode Differentiation of Maxwell’s Equations	10.1021/acsphotonics.9b01238
+37622	Design of optical circuit devices based on topology optimization	10.1109/lpt.2006.871686
+38251	Design of Optical Circuit Devices Using Topology Optimization Method With Function-Expansion- Based Refractive Index Dis	10.1109/lpt.2008.922921
+38316	Ultrasonically encoded wavefront shaping for focusing into random media	10.1038/srep03918
+38317	Noninvasive light focusing in scattering media using speckle variance optimization	10.1364/optica.6.001381
+39019	Spectral control of broadband light through random media by wavefront shaping.	10.1364/ol.37.003429
+41277	In vivo study of optical speckle decorrelation time across depths in the mouse brain.	10.1364/boe.8.004855
+41279	Guidestar-free image-guided wavefront shaping	10.1126/sciadv.abf5364
+41822	Terahertz gas photonics	10.1080/09500340902985361
+42085	Use of Liquid-Crystal Adaptive-Optics to Alter the Refractive State of the Eye	10.1097/00006324-199707000-00028
+42088	Fast holographic scattering compensation for deep tissue biological imaging	10.1101/2021.03.16.435380
+43544	Inverse Design of Nanophotonic Devices with Structural Integrity	10.1021/acsphotonics.0c00699
+43734	pyGDM-A python toolkit for full-field electro-dynamical simulations and evolutionary optimization of nanostructures	10.1016/j.cpc.2018.06.017
+44017	Hybrid Dilated Convolution Guided Feature Filtering and Enhancement Strategy for Hyperspectral Image Classification	10.1109/lgrs.2021.3100407
+44594	Controlling the propagation of light in disordered scattering media	10.3990/1.9789036526630
+44602	Scattering invariant modes of light in complex media	10.1038/s41566-021-00789-9
+45307	High power surface emitting terahertz laser with hybrid second- and fourth-order Bragg gratings	10.1038/s41467-018-03697-9
+45674	Bioinspired Gyrotropic Metamaterials with Multifarious Wave Adaptability and Multifunctionality	10.1002/adom.202000012
+46173	Nanophotonics-inspired all-silicon waveguide platforms for terahertz integrated systems	10.1515/nanoph-2021-0673
+46334	Optical focusing inside scattering media with time-reversed ultrasound microbubble encoded light	10.1038/ncomms9968
+47783	Terahertz quantum cascade VECSEL with watt-level output power	10.1063/1.5033910
+48277	High speed, complex wavefront shaping using the digital micro-mirror device	10.1038/s41598-021-98430-w
+50349	A high-resolution, adaptive beam-shaping system for high-power lasers.	10.1364/oe.18.009151
+50756	Recent Progresses in Terahertz Wave Air Photonics	10.1109/tthz.2011.2159550
+51454	Breaking the in-coupling efficiency limit in waveguide-based AR displays with polarization volume gratings	10.1038/s41377-024-01537-8
+51911	Wide-field multiphoton imaging through scattering media without correction	10.1126/sciadv.aau1338
+52382	Real-time, wide-field and high-quality single snapshot imaging of optical properties with profile correction using deep 	10.1364/boe.397681
+53013	Terahertz time-domain spectroscopic ellipsometry: instrumentation and calibration.	10.1364/oe.20.029063
+53791	Depth-enhanced 2-D optical coherence tomography using complex wavefront shaping.	10.1364/oe.22.007514
+53795	Focusing light inside scattering media with magnetic-particle-guided wavefront shaping	10.1364/optica.4.001337
+53848	Add drop multiplexers for terahertz communications using two-wire waveguide-based plasmonic circuits	10.1038/s41467-022-31590-z
+55391	Additive manufacture of photonic components for the terahertz band	10.1063/1.5140270
+55632	High-performance optical beam steering with nanophotonics	10.1515/nanoph-2021-0805
+56257	Single-exposure optical focusing inside scattering media using binarized time-reversed adapted perturbation.	10.1364/optica.2.000869
+56332	Upper and Lower Bounds on Black-Box Steganography	10.1007/s00145-008-9020-3
+56627	High-gain and high-speed wavefront shaping through scattering media	10.1038/s41566-022-01142-4
+57596	Wavefront shaping enhanced Raman scattering in a turbid medium.	10.1364/ol.41.001769
+57712	Ultrahigh enhancement of light focusing through disordered media controlled by Megapixel modes	10.1364/oe.25.008036
+58350	Meta-Attention Network Based Spectral Reconstruction with Snapshot Near-Infrared Metasurface	10.1002/adma.202313357
+59792	A modified hexagonal photonic crystal fiber for terahertz applications	10.1016/j.optmat.2018.03.054
+60438	Physical picture of the optical memory effect	10.1364/prj.7.001323
+60897	Prospective of photon propulsion for interstellar flight	10.1016/j.phpro.2012.08.026
+61553	Blind Image Deconvolution: Problem Formulation and Existing Approaches	10.1201/9781420007299-5
+61576	Computational Bounds for Photonic Design	10.1021/acsphotonics.9b00154
+62621	Photonic materials for interstellar solar sailing	10.1364/optica.417007
+63391	Focusing light inside live tissue using reversibly switchable bacterial phytochrome as a genetically encoded photochromi	10.1126/sciadv.aay1211
+64112	Harnessing disordered photonics via multi-task learning towards intelligent four-dimensional light field sensors	10.1186/s43074-023-00102-7
+64187	Deep-Learned Broadband Encoding Stochastic Filters for Computational Spectroscopic Instruments	10.1002/adts.202000299
+65385	A Broadband THz-TDS System Based on DSTMS Emitter and LTG InGaAs/InAlAs Photoconductive Antenna Detector	10.1038/srep26949
+66146	Robust optimization in electromagnetic scattering problems	10.1063/1.2715540
+66609	Focusing light by wavefront shaping through disorder and nonlinearity	10.1364/optica.4.001073
+66611	Controlling Light Transmission Through Highly Scattering Media Using Semi-Definite Programming as a Phase Retrieval Comp	10.1038/s41598-017-02716-x
+69168	Present and future of terahertz integrated photonic devices	10.1063/5.0146912
+70120	Noninvasive focusing through scattering layers using speckle correlations.	10.1364/ol.44.000143
+70136	Image-guided computational holographic wavefront shaping	10.1038/s41566-024-01544-6
+70446	First Earth-Imaging CubeSat with Harmonic Diffractive Lens	10.3390/rs14092230
+70842	Robust shape and topology optimization of nanophotonic devices using the level set method	10.1016/j.jcp.2019.06.057
+70913	2D beam steerer based on metalens on silicon photonics.	10.1364/oe.409711
+71085	Deep-learning-based on-chip rapid spectral imaging with high spatial resolution	10.1016/j.chip.2023.100045
+72619	A deep learning approach based on a data-driven tool for classification and prediction of thermoelastic wave’s band stru	10.1080/15376494.2021.1983088
+72739	Extreme THz fields from two-color filamentation of midinfrared laser pulses	10.1103/physreva.97.063842
+72798	Real-time frequency-encoded spatiotemporal focusing through scattering media using a programmable 2D ultrafine optical f	10.1126/sciadv.aay1192
+72954	Tunable Plasmonic Metasurfaces for Optical Phased Arrays	10.1109/jstqe.2020.2991386
+73320	Emerging applications of digital micromirror devices in biophotonic fields	10.1016/j.optlastec.2018.02.005
+73872	Optogenetic control of cell signaling pathway through scattering skull using wavefront shaping	10.1038/srep13289
+73878	Wavefront shaping for imaging-based flow velocity measurements through distortions using a Fresnel guide star.	10.1364/oe.24.022074
+74241	Subwavelength focusing inside an open disordered medium by time reversal at a single point antenna	10.1103/physreva.87.041801
+74459	Terahertz wave emission from a liquid water film under the excitation of asymmetric optical fields	10.1063/1.5064644
+76396	Materials for Terahertz Optical Science and Technology	10.1002/adom.201901984
+76660	Tomographic Imaging Using Photonically Generated Low-Coherence Terahertz Noise Sources	10.1109/tthz.2012.2208745
+76870	Broadband THz Sources from Gases to Liquids	10.34133/2021/9892763
+77517	GPC light shaper: static and dynamic experimental demonstrations	10.1364/oe.22.023759
+77545	Controlling the minimal feature sizes in adjoint optimization of nanophotonic devices using b-spline surfaces	10.1364/oe.384438
+78020	Optical information transmission through complex scattering media with optical-channel-based intensity streaming	10.1038/s41467-021-22692-1
+78086	Ultra-wideband optical leaky-wave slot antennas	10.1364/oe.19.012392
+79003	Nonlinear field-control of terahertz waves in random media for spatiotemporal focusing	10.12688/openreseurope.14508.3
+80214	Shaping the branched flow of light through disordered media	10.1073/pnas.1905217116
+81974	Coupling of energy into the fundamental diffusion mode of a complex nanophotonic medium	10.1088/1367-2630/18/4/043032
+82504	Second-harmonic focusing by nonlinear turbid medium via feedback-based wavefront shaping	10.1364/ol.42.001895
+82526	Disordered Optics: Exploiting Multiple Light Scattering and Wavefront Shaping for Nonconventional Optical Elements	10.1002/adma.201903457
+82899	Scalar vortex coronagraph mask design and predicted performance	10.1117/12.2528625
+83571	Heuristic methods and performance bounds for photonic design.	10.1364/oe.415052
+84458	Sub-Nyquist sampling boosts targeted light transport through opaque scattering media	10.1364/optica.4.000097
+84996	Learning Optimal Wavefront Shaping for Multi-Channel Imaging	10.1109/tpami.2021.3076873
+85000	Dynamic conjugate F-SHARP microscopy	10.1038/s41377-020-00348-x
+86333	Focusing metasurface quantum-cascade laser with a near diffraction-limited beam.	10.1364/oe.24.024117
+87613	Analyzing the relationship between decorrelation time and tissue thickness in acute rat brain slices using multispeckle 	10.1364/josaa.33.000270
+88375	Photonic spin control for solar wind electric sail	10.1016/j.actaastro.2012.10.017
+89557	High-speed single-exposure time-reversed ultrasonically encoded optical focusing against dynamic scattering	10.1126/sciadv.add9158
+90211	Programming balanced optical beam splitters in white paint.	10.1364/oe.22.008320
+90215	Light focusing through scattering media via linear fluorescence variance maximization, and its application for fluoresce	10.1364/oe.27.021778
+90217	Computational Bounds For Photonic Inverse Design
+90912	Rapid Exploration of Topological Band Structures Using Deep Learning	10.1103/physrevx.11.021052
+91279	Optical Imaging with Dynamic Contrast Agents	10.1002/chem.201002521
+92066	'Solar Photonic Assist' Trajectory Design for Solar Sail Missions to the Outer Solar System and Beyond
+92413	Silicon photonics targets terahertz region	10.1038/s41566-018-0242-0
+93151	Enhanced nonlinear imaging through scattering media using transmission matrix based wavefront shaping	10.1103/physreva.94.043830
+93160	Inverse design of dispersion compensating optical fiber using topology optimization	10.1364/josab.25.000088
+93170	Scattering correlations of time-gated light	10.1364/optica.5.000389
+93182	Phase conjugation with spatially incoherent light in complex media	10.1038/s41566-023-01254-5
+93896	Circumnavigating the sun with diffractive solar sails	10.1016/j.actaastro.2021.06.036
+95143	Photonic Laser Propulsion: Proof-of-Concept Demonstration	10.2514/1.32284
+96145	High-Fidelity Computational Microscopy via Feature-Domain Phase Retrieval	10.1002/advs.202413975
+97411	Toward a multimodal fusion of layered cultural object images: complementarity of optical coherence tomography and terahe	10.1364/ao.58.001281
+97544	Ultrafast carrier dynamics in terahertz photoconductors and photomixers: beyond short-carrier-lifetime semiconductors	10.1515/nanoph-2021-0785
+98421	Wavefront Shaping for Biomedical Imaging	10.1017/9781316403938
+99224	Controlling the minimal feature sizes in adjoint optimization of nanophotonic devices using b-spline surfaces.	10.1364/oe.384438
+101941	Thin-film designs by simulated annealing	10.1364/ao.35.006219
+102460	Real-time optical manipulation of particles through turbid media.	10.1364/oe.27.004858
+102466	Blind focusing through strongly scattering media using wavefront shaping with nonlinear feedback.	10.1364/oe.27.011673
+102485	Tailoring arbitrary polarization states of light through scattering media	10.1063/1.5048493
+103114	Computer generated optical volume elements by additive manufacturing	10.1515/nanoph-2020-0196
+103539	Spatial Mode Correction of Single Photons Using Machine Learning	10.1002/qute.202000103
+104222	Terahertz Metasurface Quantum-Cascade VECSELs: Theory and Performance	10.1109/jstqe.2017.2693024
+105910	Fluorescent wavefront shaping using incoherent iterative phase conjugation	10.1364/optica.458454
+105912	Intensity correlations between reflected and transmitted speckle patterns	10.1103/physreva.92.033827
+105913	Design of Three-Dimensional Optical Circuit Devices by Using Topology Optimization Method With Function-Expansion-Based 	10.1109/jlt.2013.2288107
+105916	Controlling single-photon Fock-state propagation through opaque scattering media	10.1007/s00340-013-5742-5
+105930	Three-dimensional spatially resolved optical energy density enhanced by wavefront shaping	10.1364/optica.5.000844
+109622	Overcoming the penetration depth limit in optical microscopy: Adaptive optics and wavefront shaping	10.1142/s1793545819300027
+109628	High-speed photoacoustic-guided wavefront shaping for focusing light in scattering media	10.1364/ol.412572
+109630	Nonlinear harmonic wave manipulation in nonlinear scattering medium via scattering-matrix method	10.1117/1.ap.5.4.046010
+109634	Focusing light into scattering media with ultrasound-induced field perturbation	10.1038/s41377-021-00605-7
+111160	Machine Prediction of Topological Transitions in Photonic Crystals	10.1103/physrevapplied.14.044032
+111401	Single-pulse terahertz spectroscopy monitoring sub-millisecond time dynamics at a rate of 50 kHz	10.1038/s41467-023-38354-3
+111420	Metasurface-Based Fiber-to-Chip Multiplexing Coupler	10.1002/adom.202202317
+111802	Terahertz bound states in the continuum	10.32657/10356/137303
+113540	Microgenetic optimization algorithm for optimal wavefront shaping.	10.1364/ao.54.001485
+113547	Efficient topology optimization of optical waveguide devices utilizing semi-vectorial finite-difference beam propagation	10.1364/oe.25.028210
+113564	Inverted Gabor holography principle for tailoring arbitrary shaped three-dimensional beams	10.1038/srep26312
+114675	Low-Power Laser Sailing for Fast-Transit Space Flight.	10.1021/acs.nanolett.1c04188
+116490	Terahertz Technology: Terahertz Tomographic Imaging With a Fresnel Lens	10.1364/opn.13.12.000059
+117563	Photolithographic realization of target nanostructures in 3D space by inverse design of phase modulation	10.1126/sciadv.abm6310
+117617	Influence of the Local Scattering Environment on the Localization Precision of Single Particles.	10.1103/physrevlett.124.133903
+117625	Terahertz Spatiotemporal Wave Synthesis in Random Systems	10.1021/acsphotonics.3c01671
+117629	Three-dimensional focusing through scattering media using conjugate adaptive optics with remote focusing (CAORF).	10.1364/oe.25.010368
+117654	The Novel Optical Design and Clinical Classification of a Wavefront-Shaping Presbyopia-Correcting Intraocular Lens	10.2147/opth.s400083
+119229	Multiple Image Encryption System Based on Nematic Liquid Photonic Crystal Layers	10.1109/jlt.2014.2300553
+119581	Trace formulation for photonic inverse design with incoherent sources	10.1007/s00158-022-03389-5
+119982	Computational hyperspectral devices based on quasi-random metasurface supercells.	10.1039/d3nr00884c
+120851	Speckle spatial correlations aiding optical transmission matrix retrieval: the smoothed Gerchberg-Saxton single-iteratio	10.1364/prj.462578
+120967	Aberration-free 3D imaging via DMD-based two-photon microscopy and sensorless adaptive optics	10.1364/ol.392947
+122092	Customizing the Angular Memory Effect for Scattering Media	10.1103/physrevx.11.031010
+122096	Model-based wavefront shaping microscopy.	10.1364/ol.400985
+122113	Fast and light-efficient wavefront shaping with a MEMS phase-only light modulator	10.1364/oe.541857
+122477	Coherent enhancement of optical remission in diffusive media	10.1073/pnas.2207089119
+125367	Bayesian Optimization With Improved Scalability and Derivative Information for Efficient Design of Nanophotonic Structur	10.1109/jlt.2020.3023450
+125517	Integrated Circuits Using Photonic-Crystal Slab Waveguides and Resonant Tunneling Diodes for Terahertz Communication	10.23919/piers.2018.8597616
+126785	In vivo deep tissue imaging using wavefront shaping optical coherence tomography	10.1117/1.jbo.21.10.101406
+126790	A Study on Topology Optimization of Plasmonic Waveguide Devices Using Function Expansion Method and Evolutionary Approac	10.1109/jlt.2018.2884903
+126810	Non-Invasive Imaging Through Scattering Medium by Using a Reverse Response Wavefront Shaping Technique	10.1038/s41598-019-48788-9
+126824	13-fold resolution gain through turbid layer via translated unknown speckle illumination.	10.1364/boe.9.000260
+128474	Fabrication-Adaptive Optimization with an Application to Photonic Crystal Design	10.1287/opre.2013.1252
+128560	Holographic tomography with object rotation and two-directional off-axis illumination.	10.1364/oe.25.023920
+128840	Deep learning-based modeling of photonic crystal nanocavities	10.1364/ome.425196
+129014	A Lunar-Orbiting Satellite Constellation for Wireless Energy Supply	10.3390/aerospace10110919
+130355	Inverse design of light-matter interactions in macroscopic QED	10.1088/1367-2630/abac3a
+131671	CLEAR-Orthokeratology
+131696	Wavefront shaping for glare reduction	10.1364/optica.3.001104
+131705	A practical guide to digital micro-mirror devices (DMDs) for wavefront shaping	10.1088/2515-7647/ae60d5
+134059	Nonlinear Photonic Waveguides: A Versatile Platform for Terahertz Radiation Generation (a Review)	10.1002/lpor.202200138
+134334	Scattering Optical Elements: Stand-Alone Optical Elements Exploiting Multiple Light Scattering.	10.1021/acsnano.6b02592
+134369	THz Time-Domain Characterization of Amplifying Quantum-Cascade Metasurface	10.1109/irmmw-thz46771.2020.9370982
+135690	Simulation and experimental verification for imaging of gray-scale objects through scattering layers	10.1364/ao.55.009731
+136993	Hybridized wavefront shaping for high-speed, high-efficiency focusing through dynamic diffusive media	10.1117/1.jbo.21.12.121502
+138894	Broadband terahertz photonics
+139306	Waveguide-input resonant tunnelling diode mixer for THz communications	10.1049/el.2019.3682
+139591	Pentagonal photonic crystal mirrors: scalable lightsails with enhanced acceleration via neural topology optimization	10.1038/s41467-025-57749-y
+140520	Numerical Analysis for Resonance Properties of Plasma-Wave Field-Effect Transistors and Their Terahertz Applications to 
+142727	Shaping volumetric light distribution through turbid media using real-time three-dimensional opto-acoustic feedback.	10.1364/ol.40.000443
+142754	Clinical Outcomes and Quality of Vision Associated with Bilateral Implantation of a Wavefront Shaping Presbyopia Correct	10.2147/opth.s342947
+144746	Planar integrated metasurfaces for highly-collimated terahertz quantum cascade lasers	10.1038/srep07083
+145801	Tunable quantum-cascade VECSEL operating at 1.9 THz.	10.1364/oe.438636
+148168	Silicon Carbide (SiC) Antennas for High-Temperature and High-Power Applications	10.1109/lawp.2013.2251599
+148933	Noise-tolerant wavefront shaping in a Hadamard basis	10.1117/12.2616116
+148941	Fundamental Bounds on the Precision of Classical Phase Microscopes	10.1103/physrevapplied.15.024047
+148943	A Study on Topology Optimization of Optical Circuits Consisting of Multi-Materials	10.1109/jlt.2012.2195474
+148959	Wavefront-shaping-based correction of optically simulated cataracts	10.1364/optica.7.000022
+148978	Inverse design of perfectly transmitting eigenchannels in scattering media	10.1103/physrevb.96.054209
+148981	Non-invasive optical focusing inside strongly scattering media with linear fluorescence	10.1063/5.0004071
+148995	Fast Inverse Design of 3D Nanophotonic Devices Using Boundary Integral Methods	10.1021/acsphotonics.2c01072
+148999	Quantum reference beacon-guided superresolution optical focusing in complex media	10.1126/science.aar8609
+151622	A Silicon Photonics Computational Lensless Active-Flat-Optics Imaging System	10.1038/s41598-020-58027-1
+151672	Predictions of resonant mode characteristics for terahertz quantum cascade lasers with distributed feedback utilizing ma	10.1364/oe.419526
+151799	Plasma-based terahertz wave photonics in gas and liquid phases	10.3788/pi.2023.r06
+153619	Topology optimization in nano-photonics	10.1063/1.3253908
+155482	Time-reversed ultrasonically encoded optical focusing through highly scattering ex vivo human cataractous lenses	10.1117/1.jbo.23.1.010501
+155486	Non-invasive and noise-robust light focusing using confocal wavefront shaping	10.1038/s41467-024-49697-w
+155491	Delivering broadband light deep inside diffusive media	10.1038/s41566-024-01446-7
+155542	Spatio-Temporal Imaging of Light Transport in Highly Scattering Media under White Light Illumination	10.1364/optica.3.001160
+157883	Self-referenced ultra-broadband transient terahertz spectroscopy using air-photonics.	10.1364/oe.24.010157
+158958	High performance terahertz metasurface quantum-cascade VECSEL with an intra-cryostat cavity	10.1063/1.4993600
+160466	Terahertz Technology: Coherent and Widely Tunable THz and Millimeter Waves Based on Difference- Frequency Generation in 	10.1364/opn.13.12.000057
+160760	Method to obtain the initial value for the inverse design in nanophotonics based on a time-reversal technique	10.1364/ol.428068
+162372	Concurrent Optimization of Diffraction Fields from Binary Phase Mask for Three-Dimensional Nanopatterning	10.1021/acsphotonics.2c01324
+162537	Focusing light through scattering media using the harmony search algorithm for phase optimization of wavefront shaping	10.1016/j.ijleo.2017.12.196
+162542	Spatiotemporal focusing through a thin scattering layer.	10.1364/oe.20.005189
+162553	Deep tissue scattering compensation with three-photon F-SHARP	10.1101/2021.08.18.456049
+162554	Programmable CGH on photochromic plates coded with DMD generated masks.	10.1364/oe.25.006945
+162557	Enhanced stability of the focus obtained by wavefront optimization in dynamical scattering media	10.1364/optica.6.001554
+162588	Thermal stability of wavefront shaping using a DMD as a spatial light modulator	10.1364/oe.442284
+162597	3D focusing through highly scattering media using PSF modulation	10.1063/1.5060710
+163777	Time-reversing a monochromatic subwavelength optical focus by optical phase conjugation of multiply-scattered light	10.1038/srep41384
+165098	Electric sail, photonic sail and deorbiting applications of the freely guided photonic blade	10.1016/j.actaastro.2013.07.041
+165131	Integration of resonant tunneling diode with Terahertz photonic-crystal waveguide and its application to gigabit teraher	10.1109/mwp.2014.6994588
+165870	Broadband surface-emitting THz laser frequency combs with inverse-designed integrated reflectors	10.1063/5.0163337
+167404	Adaptive design of nanoscale dielectric structures for photonics	10.1063/1.1614422
+167528	Snapshot hyperspectral imaging and practical applications	10.1088/1742-6596/178/1/012048
+167559	Photonic Laser Propulsion (PLP): Photon Propulsion Using an Active Resonant Optical Cavity	10.2514/6.2007-6131
+168572	Neural network-based processing and reconstruction of compromised biophotonic image data	10.1038/s41377-024-01544-9
+168632	Optical scattering spectroscopy by using tightly focused supercontinuum	10.1364/opex.13.009039
+169419	Design of diffractive optical elements for subdiffraction spot arrays with high light efficiency	10.1364/ao.56.008816
+170111	Orbits: Gaze Interaction for Smart Watches using Smooth Pursuit Eye Movements
+170181	Wavefront Shaping Using Improved Sparrow Search Algorithm to Control the Scattering Light Field	10.2139/ssrn.4159886
+170205	Reconstructing the Scattering Matrix from Scanning Electron Diffraction Measurements Alone	10.1103/physrevresearch.3.023159
+170218	Focusing large spectral bandwidths through scattering media.	10.1364/oe.27.028384
+170229	Enhancing light transmission through a disordered waveguide with inhomogeneous scattering and loss	10.1063/1.4973459
+170246	Controlling the intensity of light in large areas at the interfaces of a scattering medium	10.1103/physreva.94.043834
+171548	High fidelity laser beam shaping using liquid crystal on silicon spatial light modulators as diffractive neural networks	10.1364/oe.507630
+171946	Cryptography in coherent optical information networks using dissipative metamaterial gates	10.1063/1.5092216
+173742	Design of a rapid transit to Mars mission using laser-thermal propulsion	10.1016/j.actaastro.2021.11.032
+173913	Photonic THz mixers based on iron-doped InGaAs embedded in a plasmonic microcavity	10.1063/5.0153046
+173927	Improved Particle Swarm Optimization With Less Manual Intervention for Photonic Inverse Design	10.1109/lpt.2023.3325635
+174004	Advancing terahertz photomixers through the integration of photoconductive antennas with optical waveguides	10.1063/5.0246801
+174499	Terahertz quantum-cascade patch-antenna VECSEL with low power dissipation	10.1063/5.0008867
+178835	Topology optimal design for optical waveguides using time domain beam propagation method	10.1587/elex.15.20180417
+178847	Local Optimization of Wave-fronts for optimal sensitivity PHase Imaging (LowPhi)	10.1016/j.optcom.2019.124484
+178854	Single-pixel transmission matrix recovery via two-photon fluorescence	10.1126/sciadv.adi3442
+178859	Needle Beam Generated by a Laser Beam Passing Through a Scattering Medium	10.1109/jphot.2018.2871216
+178876	Non-invasive single photon imaging through strongly scattering media.	10.1364/oe.417299
+178881	Increasing the enhancement factor for DMD-based wavefront shaping.	10.1364/ol.394752
+180878	On-Chip Metamaterial Antenna Array with Distributed Bragg Deflector for Generation of Collimated Steerable Beams	10.1002/lpor.202200164
+182185	Novel efficient THz undulator using a laser-driven wire	10.1038/lsa.2017.63
+182476	OAM-basis transmission matrix in optics: a novel approach to manipulate light propagation through scattering media.	10.1364/oe.393396
+182520	Broadband Terahertz Photonic Integrated Circuit with Integrated Active Photonic Devices	10.3390/photonics8110492
+182557	Constraining Continuous Topology Optimizations to Discrete Solutions for Photonic Applications	10.1021/acsphotonics.2c00862
+182662	Parallel generation and coding of a terahertz pulse train	10.1063/5.0123697
+182925	Stoichiometric growth of SrTiO3 films via Bayesian optimization with adaptive prior mean	10.1063/5.0132768
+183064	Coherent detection of pulsed terahertz waves in solid, gaseous, and liquid media	10.1016/j.fmre.2024.08.003
+183722	Reconstructive spectrometer using double-layer disordered metasurfaces	10.1126/sciadv.adv2376
+184993	Photonic Laser Thruster (PLT): Experimental Prototype Development and Demonstration	10.2514/6.2007-6156
+186092	Multi-BOWS: multi-fidelity multi-objective Bayesian optimization with warm starts for nanophotonic structure design	10.1039/d3dd00177f
+187292	Inverse design of a light nanorouter for a spatially multiplexed optical filter	10.1364/ol.505205
+188154	Breaking Acoustic Limit of Optical Focusing Using Photoacoustic-Guided Wavefront Shaping	10.1002/lpor.202000594
+188156	Gradient-assisted focusing light through scattering media.	10.1364/ol.417606
+188162	Effect of experimental parameters on optimal reflection of light from opaque media	10.1103/physreva.93.013813
+188181	Non-invasive three-dimension control of light between turbid layers using a surface quasi-point light source for precorr	10.1038/s41598-017-10450-7
+188261	Self-consistent quantum field theory for the characterization of complex random media by short laser pulses	10.1103/physrevresearch.2.013324
+190728	High Gain Optical Beam Scanning Antenna and Its Measurement	10.1109/apace47377.2019.9020791
+191219	Multiobjective optimization in integrated photonics design.	10.1364/ol.38.002181
+191221	NOVEL DESIGN OF SYMMETRIC PHOTONIC BANDGAP BASED IMAGE ENCRYPTION SYSTEM	10.2528/pierc12050205
+191252	Strategies for global optimization in photonics design.	10.1364/josaa.27.002156
+192134	Efficient Shape and Topology Optimization Based on Sensitivity Analysis for Optical Waveguide Devices Utilizing Full-Vec	10.1109/jlt.2020.2964781
+192273	Solar Sail Transfer Trajectory Design for Comet 29P/Schwassmann-Wachmann 1 Rendezvous	10.3390/app13179590
+192416	Comparison of Physical and System Factors Impacting Hydration Sensing in Leaves Using Terahertz Time-Domain and Quantum 	10.3390/s23052721
+192484	Multifunctional metasails for self-stabilized beam-riding and optical communication	10.1039/d1na00747e
+192497	Photos: topology optimization of photonic components using a shape library	10.1007/s00366-024-02079-8
+193008	Amplifiers of free-space terahertz radiation	10.1364/optica.4.000713
+193022	General passive stability criteria for a Sun-pointing attitude using the metasurface sail	10.1016/j.ast.2022.107380
+195685	Visualization of Kinetic-Impact Effectiveness for Asteroid Deflection Using Impact-Geometry Maps	10.2514/1.a33985
+198137	Detecting relative speed changes of moving objects through scattering medium by using wavefront shaping and laser speckl	10.1364/oe.24.008382
+198150	Wavefront Shaping Concepts for Application in Optical Coherence Tomography-A Review	10.3390/s20247044
+198157	Influence of the absorber dimensions on wavefront shaping based on volumetric optoacoustic feedback.	10.1364/ol.40.005395
+198194	Digital aberration correction for enhanced thick tissue imaging exploiting aberration matrix and tilt-tilt correlation f	10.1038/s41467-025-56865-z
+198198	Inverse design of compact power divider with arbitrary outputs for 5G applications	10.1038/s41598-022-17212-0
+201083	Novel 3-D Multilayer Terahertz Packaging Technology for Integrating Photodiodes Arrays and Rectangular Waveguide-Power C	10.1109/tmtt.2020.3017723
+201659	Terahertz Wave Gas Photonics: Sensing with Gases	10.1007/s10762-010-9682-4
+202274	Wideband Electrically Controlled Vernier Frequency Tunable Terahertz Quantum Cascade Laser	10.1021/acsphotonics.9b01616
+202826	327 Gbps THz silicon photonic interconnect with sub-λ bends	10.1063/5.0168016
+203000	Hybrid Integration Between Resonant Tunneling Diodes and Unclad Microphotonic Diplexer for Dual-Channel Coherent Teraher	10.1109/jstqe.2021.3130813
+203081	Fabrication tolerant multi-layer integrated photonic topology optimization.	10.1364/oe.527442
+205939	Noise characterization of patch antenna THz photodetectors	10.1063/1.5051580
+206484	A fast calculation method of cylindrical computer-generated holograms which perform image-reconstruction of volume data	10.1364/dh.2007.dwb7
+206792	Terahertz Oscillator Chips Backside-Coupled to Unclad Microphotonics	10.1109/jstqe.2022.3215524
+209339	Harnessing randomness to control the polarization of light transmitted through highly scattering media.	10.1364/oe.22.004412
+209361	Selective coupling of optical energy into the fundamental diffusion mode of a scattering medium	10.1088/1367-2630/18/4/043032
+209378	Binary phase masks for easy system alignment and basic aberration sensing with spatial light modulators in STED microsco	10.1038/s41598-017-15967-5
+209400	Reaching the precision limit with tensor-based wavefront shaping	10.1038/s41467-024-50513-8
+209403	Dynamic exit pupil trackers for autostereoscopic displays.	10.1364/oe.21.014331
+211044	Matched filtering Generalized Phase Contrast using binary phase for dynamic spot- and line patterns in biophotonics and 	10.1364/oe.21.001849
+211498	Detectors and Sources for THz and IR	10.21741/9781644900758
+212582	Inverse design for waveguide dispersion with a differentiable mode solver.	10.1364/oe.530479
+213593	Hidden phase-retrieved fluorescence tomography.	10.1364/ol.385970
+213881	New chip-based lasers promise practical terahertz imaging.	10.1126/science.370.6517.647
+214128	Speckle spatial-correlations accelerate optical transmission matrix retrieval: the smoothed Gerchberg-Saxton single-iter	10.1364/prj.462578
+217232	An Adaptive Rectangular Microstrip Patch Antenna Array Element Using Photonic Controls	10.1109/aero.2008.4526315
+218210	Resonant Tunneling Diode Receiver for Coherent Terahertz Wireless Communication	10.23919/apmc.2018.8617565
+218383	Terahertz And Gigahertz Electronics And Photonics Iii
+220308	Electro-Thermal Beam Steering Using Bragg Reflector Waveguide Amplifier	10.1143/jjap.51.020206
+220452	Grating lobes analysis based on blazed grating theory for liquid crystal optical-phased array	10.1117/1.oe.52.9.097102
+220596	Sensing at Terahertz Frequencies	10.1007/978-3-319-42625-9_14
+221731	Optical reciprocity induced wavefront shaping for axial and lateral shifting of focus through a scattering medium	10.1038/s41598-022-10378-7
+221739	Collaborative effects of wavefront shaping and optical clearing agent in optical coherence tomography	10.1117/1.jbo.21.12.121510
+221741	Scattering correcting wavefront shaping for three-photon microscopy.	10.1364/ol.468834
+221747	Axially-offset differential interference contrast microscopy via polarization wavefront shaping.	10.1364/oe.27.003837
+221753	Wavefront shaping for forward scattering.	10.1364/oe.470194
+221790	Wavefront shaping improves the transparency of the scattering media: a review	10.1117/1.jbo.29.s1.s11507
+221801	Benchmarking analysis of computer generated holograms for complex wavefront shaping using pixelated phase modulators.	10.1364/oe.434842
+221809	Fast 3D movement of a laser focusing spot behind scattering media by utilizing optical memory effect and optical conjuga	10.1038/s41598-019-56214-3
+223277	Unsupervised adaptive coded illumination Fourier ptychographic microscopy based on a physical neural network.	10.1364/boe.495311
+224308	Diffractive Sail-Based Displaced Orbits for High-Latitude Environment Monitoring	10.3390/rs15245626
+225239	A Study on Function-Expansion-Based Topology Optimization without Gray Area for Optimal Design of Photonic Devices	10.1587/transele.2019esp0005
+225454	Scattering Compensation for Deep Brain Microscopy: The Long Road to Get Proper Images	10.3389/fphy.2020.00026
+225480	Terahertz aqueous photonics	10.1007/s12200-020-1070-7
+226392	Multi-octave spectrally tunable strong-field Terahertz laser
+226772	Accelerating adjoint variable method based photonic optimization with Schur complement domain decomposition.	10.1364/oe.27.020711
+226966	Photonic solution to phase sensing and control for light-based interstellar propulsion	10.1364/josab.414593
+227084	High-Precision Calibration of Phase-Only Spatial Light Modulators	10.1109/jphot.2021.3129082
+227527	Computational scaling in inverse photonic design through factorization caching	10.1063/5.0172019
+227869	On-chip, inverse-designed active wavelength division multiplexer at THz frequencies	10.1038/s41467-025-62557-5
+230102	Accurate method for correcting the translation position error of ptychography based on quantum particle swarm optimizati	10.1364/oe.506376
+230418	Photon Flux Amplification for Enhancing Photonic Laser Propulsive Forces	10.2514/6.2002-2177
+231040	Testing and Analysis of Computer Generated Holograms for MicroPhotonic Devices	10.1109/delta.2004.10003
+231587	Spectral decomposition of ultra-wide-band terahertz imagery	10.1117/12.719632
+231598	Emerging Vision Technology: SPI Camera an Overview	10.1109/mim.2024.10472984
+231782	Integrated Nonlinear Waveguide Optics for High-Efficiency and Wideband-Tunable Generation of THz Radiation	10.1021/acsphotonics.8b00834
+232122	Computer-Generated Phase-Only Holograms for Real-Time Image Display	10.5772/18709
+232320	Terahertz spectrometers: A key tool bridging the electronics-photonics gap	10.1016/j.optlastec.2024.111668
+235597	Wavefront Shaping by a Small-Aperture Deformable Mirror in the Front Stage for High-Power Laser Systems	10.3390/app7040379
+235603	Multiregion Light Control in Diffusive Media via Wavefront Shaping.	10.1103/physrevlett.133.146901
+235612	Finite-difference time-domain analysis of increased penetration depth in optical coherence tomography by wavefront shapi	10.1364/boe.9.003883
+235663	Single-shot time-reversed optical focusing into and through scattering media	10.1021/acsphotonics.0c01154
+235679	Stability of optimal-wave-front-sample coupling under sample translation and rotation	10.1103/physreva.91.063802
+235695	Wavefront shaping assisted design of spectral splitters and solar concentrators	10.1038/s41598-021-82110-w
+235707	Rapid wide-field imaging through scattering media by digital holographic wavefront correction	10.1364/ao.58.002845
+235708	Characterization of the spectral memory effect of scattering media.	10.1364/oe.434331
+239887	A 10 Megahertz Spatial Light Modulator
+240349	Recent progress in THz sources based on photonics methods	10.3788/co.20120501.0001b
+240809	Novel THz sources with profiled focusing field and photonic crystal electrodynamic systems	10.1109/tcset.2016.7452054
+241122	Photonic Laser Thruster: 100 Times Scaling-Up and Propulsion Demonstration	10.2514/1.b38144
+241203	Complex wavefront manipulation and holographic correction based on digital micromirror device: a study of spatial resolu	10.1117/12.2547702
+241420	Convex restrictions in physical design	10.1038/s41598-021-92451-1
+242327	Multi-Octave All-Dielectric Directional Coupler Using Integrated Half-Mirror for Ultrawideband Terahertz Systems	10.1002/lpor.202401644
+243804	Random broadband filters based on combination of metasurface and multilayer thin films for hyperspectral imaging	10.1088/1361-6463/ad4370
+245684	Improvement of Power Added Efficiency and Linearity in Doherty Amplifier using Dual Bias Control and Photonic Band-Gap S	10.1109/apmc.2007.4554589
+246768	Terahertz Optics: Component Spatial Pattern Analysis of Chemicals By Use of Terahertz Spectroscopic Imaging	10.1364/opn.14.12.000043
+247352	Laser-boosted light sail experiments with the 150-kW LHMEL II CO 2 laser	10.1117/12.482034
+248013	Topology optimization of nonlinear optical devices	10.1007/s00158-011-0640-0
+251604	Active wavefront shaping and analysis	10.1117/12.611626
+251621	Iterative optimization of time-gated reflectance for the efficient light energy delivery within scattering media.	10.1364/oe.27.010936
+251642	Practical considerations for high-fidelity wavefront shaping experiments	10.1088/2515-7647/ad5775
+251679	Limiting the incident NA for efficient wavefront shaping through thin anisotropic scattering media	10.1364/optica.413174
+251685	Double Interferometer Design for Independent Wavefront Manipulation in Spectral Domain Optical Coherence Tomography	10.1038/s41598-019-50996-2
+251696	High-fidelity and high-speed wavefront shaping by leveraging complex media	10.1126/sciadv.adn2846
+251728	Guide star based deconvolution for imaging behind turbid media	10.1186/s41476-018-0089-5
+252193	A machine learning approach to drawing phase diagrams of topological lasing modes	10.1038/s42005-023-01230-z
+254130	Artificial neural network assisted spectral scatterometry for grating quality control	10.1088/1361-6501/ad4e52
+254183	Super diffraction limit spectral imaging detection and material type identification of distant space objects.	10.1364/oe.465840
+254668	Inverse design of functional photonic patches by adjointoptimization coupled to the generalized Mie theory	10.1364/josab.491882
+255817	THz wave generation via electron beam-wave interaction in cylinderical photonic crystal waveguide	10.1109/aps.2011.5996992
+256729	Tomographic imaging using photonically generated low-coherence terahertz sources	10.1109/mwp.2011.6088667
+256756	BROADBAND TERAHERTZ WAVE GENERATION, DETECTION AND COHERENT CONTROL USING TERAHERTZ GAS PHOTONICS	10.1142/s0129156411006350
+256889	Silicon Carbide Based Transit Time Devices: The New Frontier in High-power THz Electronics	10.5772/15537
+256951	Review of THz wave air photonics	10.1117/12.2001257
+257816	Voxelized topology optimization for fabrication-compatible inverse design of 3D photonic devices.	10.1364/oe.27.021988
+257962	Predicting complete band-gaps of 2D photonic crystals by using artificial neural networks	10.1109/imoc.2017.8121135
+257986	Exploiting digital micromirror device for holographic micro-endoscopy	10.1117/12.2509429
+258102	A PDE-constrained optimization approach for topology optimization of strained photonic devices	10.1007/s11081-018-9394-5
+258210	Photonic Inverse Design of Simple Particles with Realistic Losses in the Visible Frequency Range	10.3390/photonics6010023
+258749	Artificial Neural Network for Photonic Crystal Band Structure Prediction in Different Geometric Parameters and Refractiv	10.3390/electronics12081777
+259462	Large-area photonic circuits for terahertz detection and beam profiling
+260542	Broadband metasurface design for terahertz quantum-cascade VECSEL	10.1049/el.2020.1963
+262867	Image-quality enhancement of objects in turbid media by use of a combined computational-photonics approach.	10.1364/ao.36.001045
+262960	Photonic terahertz technology	10.1088/0268-1242/20/7/e01
+264262	Complex wavefront manipulation and holographic correction based on digital	10.1117/12.2547702
+264384	Enhancing Complex Light Beam Propagation in Turbulent Atmosphere with Active Convolved Illumination	10.1021/acsphotonics.4c00687
+270236	Enhanced deep detection of Raman scattered light by wavefront shaping.	10.1364/oe.26.033565
+270281	Topology optimization of nonlinear optical waveguide devices considering output signal phase	10.1016/j.optcom.2019.01.034
+270299	Extending the Imaging Depth of Field through Scattering Media by Wavefront Shaping of Non-Diffraction Beams	10.3390/photonics10050497
+270358	Observation of mutual extinction and transparency in light scattering	10.1103/physreva.104.043515
+270365	Topological inverse design of fabrication-constrained nanophotonic devices via an adaptive projection method.	10.1364/ol.472704
+270371	Single-Shot Non-Invasive Imaging Through Dynamic Scattering Media Beyond the Memory Effect via Virtual Reference-Based C	10.1002/lpor.202400978
+270372	Tunable High-Field Terahertz Radiation from Plasma Channels	10.1002/lpor.202200627
+270377	The Island CGH, a new coding scheme: concept and demonstration.	10.1364/oe.27.026446
+270382	Efficiently scanning a focus behind scattering media beyond memory effect by wavefront tilting and re-optimization.	10.1364/oe.501692
+270391	Large-volume focus control at 10 MHz refresh rate via fast line-scanning amplitude-encoded scattering-assisted holograph	10.1038/s41467-024-47009-w
+270399	Full-polarization wavefront shaping for imaging through scattering media.	10.1364/ao.391909
+270403	Visual Performance of Eyes with Residual Refractive Errors after Implantation of an Extended Vision Intraocular Lens	10.1155/2023/7701390
+275376	Vectorial holography over a multimode fiber.	10.1364/ol.513636
+277119	Terahertz Three-Dimensional Imaging Based on Computed Tomography with Photonics-Based Noise Source	10.1088/0256-307x/34/8/084206
+277764	Integrated Resonant Tunneling Diode with Rectangular Waveguide I/O using Photonic Crystal Interface	10.1109/irmmw-thz50926.2021.9567393
+277976	LCOS Spatial Light Modulator for Digital Holography	10.4302/plp.v13i4.1123
+277989	Improved Iterative Method for Wavefront Reconstruction from Derivatives in Grid Geometry Current Optics and Photonics
+278064	Logic gates for terahertz frequencies fabricated by three-dimensional printing	10.1364/josab.402004
+278350	Identifying topology of leaky photonic lattices with machine learning	10.1515/nanoph-2023-0564
+279414	Focusing through Scattering Media Using Integrated Photonics	10.1021/acsphotonics.4c01228
+279659	Boosting the quality factor of Tamm structures to millions by quantum inspired classical annealer with factorization mac
+280920	Multi-mode lasing in terahertz metasurface quantum-cascade VECSELs	10.1063/5.0061391
+281099	Dual-Channel Switchable Metasurface Filters for Compact Spectral Imaging with Deep Compressive Reconstruction	10.3390/nano13212854
+283389	Terahertz and Gigahertz Electronics and Photonics VI
+283488	Improvement of broadband feedforward amplifier using photonic bandgap	10.1109/7260.966038
+284278	The role of tunnel ionization in terahertz gas photonics	10.1134/s1054660x09150237
+284585	GPC: Recent developments	10.1515/odps-2015-0002
+284877	Design of a multi-modality DMD-based two-photon microscope system	10.1364/oe.404652
+284946	Compact Optoelectronic THz Frequency Domain Spectroscopy System for Refractive Index Determination based on Fabry-Perot 	10.1109/iwmts.2018.8454695
+285013	High-resolution 3D light-field imaging	10.1117/1.jbo.25.10.106502
+285617	Optimization of a Multiphysics Problem in Semiconductor Laser Design	10.1137/18m1179183
+286564	The synergistic effect of focused ultrasound and biophotonics to overcome the barrier of light transmittance in biologic	10.1016/j.pdpdt.2020.102173
+288348	Finding nanostructures that reproduce colors with adaptive mesh search techniques	10.1364/josab.34.002250
+292273	Focusing optimization in multimodal graded index fiber coupling by wavefront shaping	10.1016/j.optlastec.2023.109238
+292278	Multi-point optical focusing based on enhanced multi-objective optimized wavefront shaping	10.1016/j.optcom.2023.129836
+292312	Iterative wavefront correction for complex spectral domain optical coherence tomography.	10.1364/ol.44.001347
+292328	Integration of Terahertz Resonant Tunneling Diode with Broadband Dielectric Waveguide using Corrugated Mode Converter	10.1109/apmc57107.2023.10439679
+292329	High-contrast light focusing through scattering media with multi-pixel encoding	10.35848/1882-0786/ac200e
+292350	Towards ideal focusing of diffused light via optical wavefront shaping	10.1117/1.ap.5.2.020502
+292377	Self-reference method for measuring the transmission matrices of scattering media.	10.1364/ao.398419
+292414	Fast wavefront shaping for two-photon brain imaging with large field of view correction	10.1101/2021.09.06.459064
+292429	Adaptive optics enables multimode 3D super-resolution microscopy via remote focusing	10.1515/nanoph-2021-0108
+292450	Multiple orbital angular momentum mode switching at multi-wavelength in few-mode fibers.	10.1364/oe.410202
+292463	Optical focusing in scattering media with photoacoustic wavefront shaping (PAWS)	10.1117/12.2036510
+292467	Inverse design of 3D nanophotonic devices with structural integrity using auxiliary thermal solvers	10.1515/nanoph-2025-0067
+295756	Bendable Fiber Lens for Minimally Invasive Endoscopy	10.1002/lpor.202401757
+296953	THz photonic and plasmonic devices for sensing and communication applications	10.1117/12.2519561
+298149	Efficient method for accelerating line searches in adjoint optimization of photonic devices by combining Schur complemen	10.1364/oe.451718
+298440	Reduction of spatio-temporal phase fluctuation in a spatial light modulator using linear phase superimposition	10.1364/osac.426628
+301013	Complete band-gap prediction of 2D photonic crystals by using multilayer perceptron	10.1109/intercon.2017.8079685
+301248	One-dimensional, surface emitting, disordered Terahertz lasers	10.1063/1.5131253
+301274	Delta-V Earth-Gravity-Assist Trajectories with Hybrid Solar Electric-Photonic Propulsion	10.2514/1.g006136
+301467	Frequency Selective Optoelectronic Downconversion of a Terahertz Pulse Using ErAs:In(Al)GaAs Photoconductors	10.1109/access.2021.3094358
+301651	Data Transmission using Orbital Angular Momentum Mode Multiplexing and Wavelength Division Multiplexing with a Silicon P	10.1109/ecoc52684.2021.9606096
+301674	Waveguide-integrated photoconductive THz receivers	10.1109/irmmw-thz50927.2022.9895580
+301917	Classification of defects in photonic bandgap crystal using machine learning under microsoft AzureML environment	10.1007/s11042-022-11899-z
+302194	Simulated annealing algorithm with neural network for designing topological photonic crystals.	10.1364/oe.500720
+302305	Benchmarks of Cuda-Based GMRES Solver for Toeplitz and Hankel Matrices and Applications to Topology Optimization of Phot	10.1007/s10598-022-09545-2
+302730	Physics-informed reduced-order learning from the first principles for simulation of quantum nanostructures	10.1038/s41598-023-33330-9
+302835	Deep learning improves performance of topological bending waveguides.	10.1364/oe.507479
+303373	Terahertz generation and detection through gain-enhanced interband photomixing in quantum well structures	10.1038/s41467-026-73080-6
+304721	Continuous Wave Operation of Terahertz Metasurface Quantum-cascade VECSEL with a Long Intra-cryostat Cavity	10.1364/cleo_si.2022.sw4g.1
+305021	Optimal design of the annular groove phase mask central region.	10.1364/oe.461047
+305628	High spatial resolution spectral imaging based on amplitude-phase joint modulation metasurfaces using a global optimizat	10.1364/oe.547167
+309624	Microring resonator-based photonic system for terahertz signal generation	10.1007/s11107-018-0811-7
+309722	Experimental validation of extended depth-of-field imaging via spherical coding	10.1364/cosi.2009.cthb4
+310003	Beamshaping for high-power lasers using freeform refractive optics	10.1117/12.2040660
+310103	Recent advances in computer generated hologram applications	10.1364/opn.1.7.000018
+311006	Nanophotonic Device Optimization with Adjoint FDTD	10.1364/cleo_at.2011.jtui61
+311478	Cultural Artifacts in Terahertz Light	10.1364/opn.29.3.000028
+312086	Implementation of an Off-Axis Digital Optical Phase Conjugation System for Turbidity Suppression on Scattering Medium	10.3390/app10030875
+312107	Spherical light field rendering in application for analysis by synthesis	10.1504/ijista.2008.021293
+312391	Function expansion based topology optimization of NRD guide device using hybrid method of harmony search and gradient me	10.1587/elex.20.20230012
+312772	Robust multiple focusing through scattering media via feedback wavefront shaping	10.1016/j.optlastec.2024.110939
+312778	Optogenetic signaling-pathway regulation through scattering skull using wavefront shaping
+312859	Spatial coherence control and analysis via micromirror-based mixed-state ptychography	10.1088/1367-2630/abf389
+312877	Extending the field of view of imaging behind turbid media beyond the memory effect	10.1364/osac.2.001468
+312901	Analytic framework for understanding the competing multiple light scattering processes	10.1038/s41598-019-39165-7
+312902	Particle manipulation behind turbid medium based on intensity transmission matrix	10.1364/prj.461172
+312912	Label-free deep imaging inside scattering media through virtual spatiotemporal wavefront shaping	10.1117/12.2685661
+312928	Optofluidic adaptive optics in multi-photon microscopy	10.1364/boe.481453
+312945	Scanning a focus through scattering media without using the optical memory effect.	10.1364/ol.44.005226
+312982	Quantum-inspired computational wavefront shaping enables turbulence-resilient distributed aperture synthesis imaging	10.1126/sciadv.aea4152
+313012	Robust and adjustable dynamic scattering compensation for high-precision deep tissue optogenetics	10.1038/s42003-023-04487-w
+313022	Wavefront shaping of a Bessel light field enhances light sheet microscopy with scattered light	10.1117/12.2038525
+317785	Time reversal sub-wavelength focusing in bubbly media	10.1103/physrevb.91.224202
+317919	Video-Rate Spectral Imaging Based on Diffractive-Refractive Hybrid Optics	10.1002/lpor.202400646
+320771	Trapping a terahertz wave in a photonic-crystal slab	10.1109/ipcon.2012.6358744
+320983	Electronic see-through head mounted display with minimal peripheral obscuration	10.1117/12.2547733
+321273	Air-photonics terahertz platform with versatile micro-controller based interface and data acquisition.	10.1063/5.0082593
+323203	Terahertz wave guiding by femtosecond laser filament in air	10.1364/cleo_qels.2014.ftu3d.3
+323328	Laser Air Photonics: Covering the ＂Terahertz Gap＂ and Beyond	10.6122/cjp.52.416
+323715	FTU Diagnostic System Based on THz Time-domain Spectroscopy	10.1016/j.phpro.2015.02.012
+324410	Spatial Light Modulation as a Flexible Platform for Optical Systems	10.5772/intechopen.88216
+324788	Inverse design of all-dielectric parallel-plane mirror optical resonator	10.1016/j.photonics.2020.100787
+324929	Design of polarization splitter and rotator using function-expansion based topology optimization considering two-layer s	10.15748/jasse.6.141
+324954	Terahertz time-domain spectroscopy: advanced techniques	10.1016/b978-0-12-818870-5.00004-6
+324975	Seeing around corners using time of flight	10.1145/3388769.3407534
+324997	Transmission matrix inference via pseudolikelihood decimation	10.1088/1751-8121/ac8c06
+325293	Robust Topology Optimization of Foundry-Manufacturable Photonic Devices: An Open-Source FDTD Toolbox	10.1364/fio.2020.fth1c.4
+325522	Tuning electron bunch with a longitudinally shaped laser to generate half-cycle terahertz radiation pulse	10.1088/1748-0221/16/08/p08019
+325778	Accelerate Inverse Design of Photonic Devices with GPUs	10.1109/ipc57732.2023.10360799
+325961	Impact of figures of merit in photonic inverse design.	10.1364/oe.482380
+326095	Photonic Laser Thruster: Optomechanical and Quantum Electronical Analyses	10.2514/1.b38634
+326296	A hybrid solution for spatial light modulators with a large space-bandwidth product: Opinion	10.1364/ome.500078
+326434	Controlling the transmission of broadband light through scattering media using a digital micromirror device.	10.1364/ol.495297
+326656	Thrust Model and Trajectory Design of an Interplanetary CubeSat with a Hybrid Propulsion System	10.3390/act13100384
+326677	E-Sail Optimal Trajectories to Heliostationary Points	10.3390/aerospace10020194
+326684	Fast Nano-IR Hyperspectral Imaging Empowered by Large-Dataset-Free Miniaturized Spatial-Spectral Network.	10.1021/acs.analchem.4c01211
+326754	Inverse design of incommensurate one-dimensional porous silicon photonic crystals using 2D-convolutional mixture density	10.1016/j.photonics.2024.101260
+326851	Inverse design for scalable photonic systems	10.1038/s41578-026-00915-5
+327292	Terahertz-induced second harmonic radiation from transient electron behavior in water	10.1063/5.0166408
+329707	Fourier-transform THz spectroscopy based on electric-field interferometry using THz-PMT.	10.1364/oe.518880
+329737	RF Injection Locking of THz Metasurface Quantum-Cascade VECSEL	10.1002/lpor.202300007
+334675	First demonstration of photonic laser thruster (PLT)	10.1117/12.782595
+334677	Terahertz air photonics for standoff explosive detection	10.1109/ths.2009.5168073
+334755	Physics and utilization of terahertz gas photonics
+335694	Compact and Portable Terahertz Source by Mixing Two Frequencies Generated Simultaneously by Single Solid-State Laser	10.1364/cleo_si.2011.cmff4
+335770	Photonic Lightsails: Fast and Stable Propulsion for Interstellar Travel
+335775	Initial Structure Construction for Multi-Frequency Nanophotonic Devices Based on TR-PCA Method	10.1109/lpt.2023.3292555
+335836	Predicting the Q factor and modal volume of photonic crystal nanocavities via deep learning	10.1117/12.2597618
+335941	Benchmarking Optimization Methods Enabling Efficient Designs for Diverse Nanophotonic Applications	10.1002/adom.202500195
+336504	The Path to Interstellar Flight
+337015	Terahertz photomixing in low-temperature-grown GaAs	10.1117/12.317346
+337465	Hybrid Wavefront Sensor for Strong Turbulence	10.1364/fio.2008.fmf2
+338031	New Terahertz Beam Imaging Device	10.1364/opn.7.12.000009
+338830	All-silicon low-loss THz temporal differentiator based on microring waveguide resonator platform	10.37188/lam.2024.017
+339318	Programmable Optical Encryption Based on Electrical-Field-Controlled Exciton-Trion Transitions in Monolayer WS2	10.1021/acsami.4c06020
+339416	Concepts and Applications of Nonlinear Terahertz Spectroscopy, Second Edition	10.1088/978-0-7503-6492-8
+339436	Fast Free-Form Phase Mask Design for Three-Dimensional Photolithography Using Convergent Born Series	10.1021/acsphotonics.4c01201
+339713	On-chip ultrafast wavefront shaping	10.1038/s41566-024-01404-3
+339765	Wavefront Shaping and Pupil Engineering	10.1007/978-3-662-63802-6
+339796	Deep learning assisted optical wavefront shaping in disordered medium	10.1117/12.2504425
+339842	Anti-scattering light focusing by full-polarization wavefront shaping based on digital micromirror devices	10.35848/1882-0786/ac851e
+339846	Non-invasive chemically selective energy delivery and focusing inside a scattering medium guided by Raman scattering.	10.1364/ol.456411
+339871	Wavefront shaping using a deformable mirror for focusing inside optical tissue phantoms	10.1117/12.2063539
+339894	Wavefront shaping to improve beam quality: converting a speckle pattern into a Gaussian spot	10.1088/1402-4896/acbbab
+339937	Focusing Through Scattering Media Via 1D Speckle Signal Feedback	10.1002/lpor.202401101
+339942	Modulating quantum fluctuations of scattered light in disordered media via wavefront shaping	10.1364/josab.36.003290
+339984	Tailoring complex wavefront of scattered light via wavefront shaping	10.1088/2040-8986/ab70f1
+339989	Sensorless Wavefront Correction in Two-Photon Microscopy Across Different Turbidity Scales	10.3389/fphy.2022.884053
+340034	Scalable full-wave simulation of coherent light propagation through biological tissue	10.1109/ipc48725.2021.9592927
+340072	Coded self-referencing wavefront shaping for fast dynamic scattering control	10.3788/ai.2025.10024
+340112	Reliability of wavefront shaping based on coherent optical adaptive technique in deep tissue focusing	10.1002/jbio.201900245
+344436	Sixty-Nine-Element Voice Coil Deformable Mirror for Visible Light Communication	10.3390/photonics10030322
+344921	Batch-FPM: Random Batch-Update Multi-Parameter Physical Fourier Ptychography Neural Network	10.1109/tci.2025.3574887
+346099	Inverse Design of High-Q Topological Corner States nanocavities Based on Deep Reinforcement Learning	10.1016/j.optcom.2024.131402
+346638	Compact metamaterial grating antenna in a 300-nm silicon-on-insulator waveguide	10.1109/ipc53466.2022.9975498
+348635	Making and breaking terahertz waves with fluid plasmas	10.3788/pi.2023.c05
+349254	Controlling light with DMDs	10.1109/iclo48556.2020.9285590
+349713	Trajectory of spacecraft with photonic laser propulsion in the two-body problem	10.1016/j.actaastro.2012.11.006
+349793	Hybrid Polymer THz Receiver PIC with Waveguide Integrated Photoconductive Antenna: Concept and 1st Characterization Resu	10.1364/ofc.2022.w3d.6
+350105	THz Near-Field Imaging Sensor Using Integrated Substrateless Silicon Interferometer	10.23919/gemic59120.2024.10485296
+352235	Science, technology, and application of THz air photonics	10.1117/12.880062
+352570	Mechanism and potential applications of THz air photonics	10.1364/cleo.2010.cmp1
+352590	Air Photonics: Tera - Mid Infrared Radiation	10.1007/978-94-007-0769-6_28
+353579	Terahertz Photonic Devices	10.1007/978-94-017-8828-1_5
+353680	Shape optimization of nanophotonic devices using the adjoint method	10.1364/cleo_si.2014.stu2m.6
+353925	Photonic applications based on the use of structured light	10.5821/dissertation-2117-95721
+354024	Evolutionary multi-objective optimization for multi-resonant photonic nanostructures	10.1109/nmdc.2016.7777138
+354323	Intense multi-octave supercontinuum pulses from an organic emitter covering the entire THz frequency gap
+354529	Plane wave excitation by taper array for optical leaky waveguide antenna	10.1587/elex.14.20171153
+354745	Bursts of terahertz radiation from relativistic laser-plasma interactions	10.1051/epjconf/201714905010
+354767	Large permittivity increments for efficient predictive photonic devices optimization	10.1117/12.2545703
+355146	Quantum mechanical modeling and validation of photoconductive switches for RF and antenna applications	10.1002/mop.32172
+355486	Multi-Objective Optimization Using Function-Expansion-Based Refractive Index Representation for Photonic Devices	10.1109/oecc48412.2020.9273628
+355753	Light-Sail Photonic Design for Fast-Transit Earth Orbital Maneuvering and Interplanetary Flight
+356117	Air-photonics based terahertz source and detection system	10.1140/epjs/s11734-022-00748-7
+356136	Function-expansion-based topology optimization of three-dimensional optical waveguide devices with multi-layered structu	10.1016/j.optcom.2020.126094
+356175	Artificial neural networks applied in fast-designing ultrabroad bandgap elliptical hole dielectric mode photonic crystal	10.1364/ao.431719
+356182	Increased phase precision of spatial light modulators using irrational slopes: application to attosecond metrology.	10.1364/ao.472926
+356257	Variation of Osculating Orbit Elements Using Low-Thrust Photonic Laser Propulsion in the Two-Body Problem	10.3390/aerospace9020075
+356414	Controlled light scattering of a single nanoparticle by wave-front shaping	10.1103/physreva.106.063502
+357197	Topology Optimization of Optical Devices Using Function Expansion Method and CMA-ES	10.23919/oecc/psc53152.2022.9849885
+357877	Fusion of Resonant Tunneling Diodes and Terahertz Silicon Photonics for Interconnects	10.1109/ipc60965.2024.10799657
+358280	Hybrid Classical Quantum Neural Network based classification of Photonic Band Gap crystal structure defects	10.1109/icccnt56998.2023.10307283
+359056	Predicting band structures for 2D Photonic Crystals via Deep Learning	10.48550/arxiv.2411.06063
+359130	Photonic cavity enhanced vertical-type ultrafast photoconductive photodetector for high power THz generation	10.1016/j.optlastec.2024.112336
+359291	Using Solar Sails to Rendezvous with Asteroid 2024 YR4	10.3390/technologies13080373
+359343	Transforming photonics: inverse design for optical cavity engineering	10.1088/2040-8986/adf654
+359354	Terahertz electro-optic modulation of single photons
+359508	Predicting Chern numbers in photonic crystals using generative adversarial network-based data augmentation.	10.1364/oe.544553
+361638	Scalable Metasurface Building Blocks for Arbitrary On-chip High-order Mode Manipulation	10.1109/ecoc48923.2020.9333193
+362681	Microstructured vortex and azimuthal cosine phase mask design for high-contrast imaging	10.1117/1.jatis.11.2.025002
+362819	Harmonic and Subharmonic RF Injection Locking of THz Metasurface Quantum-Cascade VECSEL	10.1021/acsphotonics.4c00608
+362901	Monocrystalline silicon metasurfaces enabled aperture-robust reconstructive spectrometer for visible light	10.1063/5.0194946
+367188	Terahertz and Gigahertz Photonics
+367255	THz Wave Generation by Difference Frequency Mixing in Photonic Crystal Cavity
+367335	Design issues for beam array generation gratings	10.1364/optcomp.1993.othc.2
+368552	Investigations and improvements of digital holographic tomography applied for 3D studies of transmissive photonics micro	10.1117/12.798314
+369032	Applications of Modular RBF/MLP Neural Networks in the Modeling of Microstrip Photonic Bandgap Structures	10.2529/piers060907154239
+370134	Peering into the future: decoding the visual revolution necessary for AR and VR	10.1117/12.3024867
+370398	Simultaneous Probing of Electron Density and Temperature Dynamics Inside Air Plasma with Intense Terahertz Pulses (Laser	10.1002/lpor.202570002
+371058	On-chip Real-time Hyperspectral Imager with Full CMOS Resolution Enabled by Massively Parallel Neural Network	10.48550/arxiv.2404.09500
+371364	Speckle reduction in wave-front sensing	10.1364/aopt.2007.awd3
+371609	Binary representation of interference patterns for phase-shifting digital hologram	10.1080/09500340903380935
+371619	Architecting, Implementing and Observing with a Metasurface vector Zernike wavefront sensor on the Keck Telescope	10.13009/ao4elt7-2023-088
+371968	A Roadmap to the Multiplanetary Civilization with Photonic Laser Thruster
+372320	Evolution of Rod Antennas for Integrated Terahertz Photonics	10.1109/irmmw-thz.2018.8509906
+372321	Optical evaluation of the microchannel spatial light modulator	10.1117/12.49648
+372517	Proximity Effect Correction for Fresnel Holograms on Nanophotonic Phased Arrays	10.1109/vr50410.2021.00058
+372963	A New Tunable Coherent FIR-THz Source	10.1364/opn.9.12.000051
+373041	Information-Optimized Extended Depth-of-Field Imaging Systems	10.1364/cosi.2007.cma2
+373139	Objective-First Nanophotonic Design	10.1007/978-94-007-6664-8_6
+373203	Detection of spatial derivatives of images using spatiotemporal techniques	10.1117/12.178260
+373233	GPC and quantitative phase imaging	10.1117/12.2217387
+373753	Spatial Nonlinear Conversion of Structured Light for Machine Learning Based Ultra-Accurate Information Networks (Laser P	10.1002/lpor.202470039
+373793	Adaptive optimization algorithm for the computational design of nanophotonic structures	10.1109/iceaa.2016.7731416
+373939	Inside Front Cover: Enhanced volumetric imaging in 2-photon microscopy via acoustic lens beam shaping (J. Biophotonics 2	10.1002/jbio.201870129
+374751	Efficient Synthetic Aperture for Phaseless Fourier Ptychographic Microscopy with Hybrid Coherent and Incoherent Illumina	10.1002/lpor.202370010
+374966	Single-shot full-Stokes imaging through scattering media	10.1364/optica.572713
+374978	A Tutorial for Inverse Design in Photonics by Topology Optimization	10.6084/m9.figshare.c.5097083
+375111	Characterization of a Sensitive Inverted Pendulum Thrust Stand for Pulsed Propulsion With Optical Heterodyne Sensor and 	10.2514/6.2025-2655
+375209	Heliocentric Orbital Repositioning of a Sun-Facing Diffractive Sail with Controlled Binary Metamaterial Arrayed Grating	10.3390/app15158755
+375275	Contribution in topological optimization and application to nanophotonics	10.70675/4903e46bz93d9z47c7z93b4zccb029007189
+375554	Spectrally Encoded Nonscanning Imaging through a Fiber	10.1021/acsphotonics.3c01582
+376207	Noise resistance characteristics of wavefront shaping techniques	10.1016/j.optlastec.2024.110740
+376230	Focusing Optimization in Multimodal Graded Index Fiber Coupling by Wavefront Shaping	10.2139/ssrn.4251306
+376233	Noninvasive linear fluorescence imaging through scattering media via wavefront shaping
+376246	Multi-wavelengthcontrollable focusing through scattering medium based on feedback-based wavefront shaping	10.1016/j.ijleo.2021.167321
+376253	Controllable multi-point light focusing of feedback wavefront shaping based on phase superposition Hadamard encoding alg	10.1016/j.ijleo.2021.168549
+376276	NIR-II fluorescence confocal imaging based on indirect wavefront shaping	10.37188/co.2023-0070
+376299	Wavefront shaping method to focus through mouse skull	10.1364/aoms.2018.ow2j.3
+376345	Low-cost wavefront shaping via the third-order correlation of light fields.	10.1364/ol.497293
+376354	Generation of Computer Generated Holograms with DMDs: a new concept	10.1109/omn.2019.8925170
+376365	Focal spot optimization through scattering media in multiphoton lithography	10.1016/j.optlaseng.2021.106607
+376369	Retracted: A practical guide to digital micro-mirror devices (DMDs) for wavefront shaping	10.1088/2515-7647/ad6dc0
+376384	High-precision aspherical wavefront shaping with combined computer generated holograms	10.1117/12.2014791
+376397	Label-Free Microscopic Imaging Based on the Random Matrix Theory in Wavefront Shaping*	10.1088/0256-307x/36/11/114203
+376401	Optical wavefront shaping in deep tissue using photoacoustic feedback	10.1088/2515-7647/ad82c1
+376417	Simultaneous control of 3D volume speckle field and 3D holography through biological tissue	10.1117/12.2650600
+376467	Three-dimensional spatial multi-point uniform light focusing through scattering media based on feedback wavefront shapin	10.1088/1674-1056/abe3e6
+376478	Double-pass wavefront shaping for scatter correction in a cataract's model	10.1364/oe.442286
+376498	Rapid wavefront shaping using an optical gradient acquisition	10.1038/s41467-025-68259-2
+376503	Wave propagation dynamics inside a complex scattering medium by the temporal control of backscattered waves	10.1364/optica.480154
+376509	Wavefront shaping through a free-form scattering object.	10.1364/oe.505974
+376540	Customizing optical patterns via feedback-based wavefront shaping.
+376559	Shaped two-photon excitation deep inside scattering tissue
+376567	Time-reversed optical focusing through scattering media by digital full phase and amplitude recovery using a single phas	10.1142/s1793545815500078
+376570	High-speed feedback based wavefront shaping for spatiotemporal enhancement of incoherent light through dynamic scatterin	10.1364/ol.491457
+376575	Reference-free in situ rapid regional calibration of phase-only spatial light modulators.	10.1364/ol.506749
+376589	Time-gated iterative phase conjugation for efficient light energy delivery in scattering media.	10.1364/oe.385557
+376591	Formation of multiple complex light structures simultaneously in 3D volume using a single binary phase mask	10.1038/s41598-023-42087-0
+376602	Influence of anisotropy factor on the memory effect: A systematic study	10.1016/j.ijleo.2021.166366
+376606	Non-contact optical wavefront shaping for focusing light and high-resolution imaging inside and behind biological scatte	10.1117/12.2507797
+376612	Crashing with disorder: Reaching the precision limit with tensor-based wavefront shaping
+376617	Mesoscopic theory of wavefront shaping to focus waves deep inside disordered media	10.1103/physreva.111.053507
+376642	Frozen Differential Scattering in Reconfigurable Complex Media	10.1002/lpor.202502660
+376658	Understanding multi-layered transmission matrices	10.1109/cvpr52734.2025.02157
+376671	Single shot depth-resolved imaging through dynamic turbid media	10.1063/5.0201501
+376674	Open channels and radiation trapping eigenstates in complex resonant media	10.1103/wqrf-tkty
+376676	Theoretical Investigation of the Influence of Correlated Electric Fields on Wavefront Shaping	10.3390/photonics11090797
+376684	Open and trapping channels in complex resonant media
+376703	Numerical simulation of phase-optimized light beams in two-dimensional scattering media.	10.1364/josaa.474318
+376707	Optical focusing inside scattering media with iterative time-reversed ultrasonically encoded near-infrared light.	10.1364/oe.491462
+376709	Performance enhancement in wavefront shaping of multiply scattered light: a review	10.1117/1.jbo.29.s1.s11512
+376712	Light focusing and additive manufacturing through highly scattering media using upconversion nanoparticles	10.37188/lam.2025.021
+380454	Multi-functional interface between integrated photonics and free space	10.1117/1.apn.2.3.036012
+384352	Large-scale phase retrieval	10.1038/s41377-021-00616-4
+385136	Observation of Spatial Differentiation in Structured Nonlinear Optics	10.1002/lpor.202500595
+386193	Low SWaP hyperspectral imaging sensor for CubeSat applications	10.1117/12.2633886
+386956	Ultra-Compact Reflective Waveguide Mode Converter Based on Slanted-Surface and Subwavelength Metamaterials	10.3390/photonics11090838
+388772	All-optical logic gates based on three-dimensional asymmetry modulation: from coherent absorption to dynamic key mapping	10.1364/oe.562510
+388990	Preface to Special Topic: Frontiers on THz photonic devices	10.1063/1.5039879
+389825	Highly-efficient subwavelength grating metamaterial antenna for silicon waveguides	10.1109/pn56061.2022.9908398
+391253	Ultra-short and highly efficient metamaterial Fresnel lens-assisted taper.	10.1364/oe.531098
+391527	From Inverse Design to Implementation of Practical Photonics	10.1109/iccad45719.2019.8942167
+391858	LiDAR/3D depth mapping systems using advanced swift FLC photonics (Conference Presentation)	10.1117/12.2653253
+391944	Terahertz time domain imaging and optical coherence tomography for the subsurface noninvasive inspection of a 21st dynas	10.1117/12.2527106
+392081	Analytically Supported Hybrid Photonic-plasmonic Crystal Design Using Artificial Neural Networks	10.1007/s11468-022-01640-9
+392160	Terahertz and mm-wave applications at ENEA-Frascati	10.1051/epjconf/201819500006
+392303	Development of terahertz integrated technology platform through fusion of resonant tunneling diodes and photonic crystal	10.21820/23987073.2018.5.33
+392363	Terahertz RTD Chip Backside-coupled to Photonic-crystal Waveguide	10.1109/irmmw-thz50926.2021.9567199
+392788	Design and characterization of all 2D fragile topological bands	10.1093/pnasnexus/pgaf285
+394112	THz air photonics for standoff detection	10.1109/icimw.2010.5612404
+394474	Progress toward handheld THz spectroscopy and THz Air Photonics	10.1109/photwtm.2010.5421987
+395067	TYDEX: Optics for THz Photonics	10.54362/1818-7919-2010-5-4-113-116
+395118	Topology optimization of nano-photonic systems	10.1364/iprsn.2012.im2b.4
+395831	Propellantless Spacecraft Formation-Flying and Maneuvering with Photonic Laser Thrusters
+396463	Introduction to the Issue on Current Trends in Terahertz Photonics and Applications	10.1109/jstqe.2012.2230373
+396498	Electromagnetic Waves and Their Application to Charged Particle Acceleration	10.5772/52246
+396932	Design and Performance of Monopole Antenna Using Photonic Crystal Substrate for UWB Applications	10.1109/cicn.2014.23
+397285	Photonic terahertz emitters and receivers
+397331	Ultra-broadband Terahertz spectroscopy with Terahertz air photonics
+397353	Research progress and trends of terahertz technology from the view of photonics
+397360	A Terahertz Transceiver Composed of Photonic Crystal and Resonant Tunneling Diodes
+397554	Ultra-broadband THz time-domain spectroscopy of common polymers with THz air-photonics	10.1364/cleo_si.2014.sf1f.2
+397674	Time-domain terahertz spectrometer for angular reflection measurements	10.1088/1742-6596/605/1/012026
+398447	Designing artificial neural networks for band structures computations in photonic crystals	10.1117/12.2510739
+398459	3D terahertz beam profiling from two color laser induced plasma with different focusing	10.1051/epjconf/201714905011
+398677	Fuel Effective Photonic Propulsion	10.1088/1757-899x/234/1/012005
+398695	Performance Analysis of a Nanocolumn-RTD VCO for Emerging THz Wireless Applications	10.1109/latincom50620.2020.9282323
+398849	Photonic Propulsion: an Option for Space Resources Transportation to and from the Main Belt
+399068	Neuroimaging: High-Speed Large-Field Multifocal Illumination Fluorescence Microscopy (Laser Photonics Rev. 14(2)/2020)	10.1002/lpor.202070013
+399214	Prediction of Topological Invariants in Photonic Crystals Using Machine Learning	10.1109/piers-fall48861.2019.9021393
+399259	Numerical simulations of partially coherent illumination for multi-scattering phase objects via a beam propagation metho	10.1364/ao.58.000954
+399521	Machine-Learning-Assisted Topology Optimization for Refractory Photonics
+399525	Terahertz Integrated Circuits Based on Photonic-crystal Waveguide Platform	10.18910/76596
+399562	Advanced Terahertz Devices Based on Photonic Crystal and Resonant Tunneling Diode	10.1109/apmc52720.2021.9661852
+399579	Perovskites for ultrafast active terahertz photonics	10.32657/10356/145567
+399909	Efficient method for accelerating line searches using a combined Schur complement domain decomposition and Born series e
+400151	The Economics of Interstellar Flight
+400592	Topology Optimization of NRD Guide Devices Using Covariance Matrix Adaptation Evolution Strategy	10.23919/apmc55665.2022.10000032
+400822	Electromagnetic bionic photonic crystal array ultra wide band antenna	10.1117/12.2640024
+400846	Terahertz Hot Electron Bolometer Coherent and Direct Detectors Utilizing Si Waveguiding Structures	10.1109/rmc55984.2022.10079345
+400945	Terahertz Imaging with a Quantum Cascade Laser and a Pixelless Imaging Chip	10.1109/icops37625.2020.9717834
+401026	Does individual stereo acuity affect performance using stereo 3D in a helmet mounted display?	10.1117/12.2588017
+401075	Recent advances in speckle decorrelation modeling and processing in digital holographic interferometry	10.4302/plp.v13i4.1126
+401077	Reconstruction enhancement via projection screening in holographic tomography	10.4302/plp.v13i2.1104
+401080	Terahertz photonics and optoelectronics	10.1117/12.2596866
+401617	Numerical Simulation of a Beam Splitter on a Silicon Chip for the Terahertz Wavelength Range	10.1109/piers55526.2022.9793057
+401836	Optical Leaky Fin Waveguide for Long Range Optical Antennas on High-Index Contrast Photonic Circuit Platforms	10.1364/prj.490085
+401878	Integration of high-resolution imaging through scattering medium into a disposable micro-endoscope via projection of 2D 	10.1038/s41598-023-46657-0
+402365	Prospects for the Implementation of an Intense Source of Ultraviolet Radiation Based on a Gas-Discharge Plasma in a Quas	10.3390/photonics10040440
+402649	Resolving sub-cycle signatures: A perspective on hallmarks of terahertz metrology	10.3389/fphot.2023.1119172
+402679	Spatial light modulator design and generation of structured electromagnetic waves using digital light processors	10.37190/oa220311
+402975	SailCor: compact coronagraph for the Helianthus sub-L1 Mission with solar photonic propulsion	10.1117/12.2688482
+404214	Active spinning control for a flexible photonic electric solar wind sail spacecraft	10.1016/j.actaastro.2025.12.044
+404401	Simplifying Photonic Topologies in Inverse Design With Contour Constraints	10.1109/lpt.2025.3623046
+404517	Numerical optimization of quantum vacuum signals	10.1103/physrevd.110.076009
+404999	Neural Network Modelling of Point-Defect Microcavities in One-Dimensional Photonic Crystals	10.1109/ccsb63463.2024.10735505
+405565	3D Printed THz Demultiplexer Circuits Using Suspended-in-Air Grating Couplers	10.1109/icce63647.2025.10929929
+405609	Power Combination of Resonant Tunneling Diodes Using Terahertz Photonic-Crystal Y-branch Circuit	10.1364/jsapo.2025.9a_n204_8
+406460	Venus Magnetotail Long-Term Sensing Using Solar Sails	10.3390/app14178016
+406518	Augmented Hohmann Transfer for Spacecraft with Continuous-Thrust Propulsion System	10.3390/aerospace12040307
+408752	Terahertz quantum-cascade metasurface VECSELs (Conference Presentation)	10.1117/12.2251447
+409404	Cavity length dependence of a metasurface quantum-cascade laser with electrically switchable polarization	10.1364/es.2020.ew4h.4
+411496	Planar objective design for multiphoton brain imaging	10.1117/12.3043500
+411821	Multi-bounce self-mixing in terahertz metasurface external-cavity lasers.	10.1364/oe.523012
+412191	Estimating Band Diagrams of Photonic Crystals with Multilayer Feed-forward Neural Network	10.1364/laop.2018.w2a.3
+412461	Visible light computational spectrometer optimized by a genetic algorithm based on amorphous silicon metasurfaces	10.3788/col202523.091301
+412663	Impact of objective bandwidth and frequency sampling density on search landscape structure and search performance in des	10.1088/2040-8986/aadff4
+417386	Focusing of light by disordered metamaterials	10.1109/cleoe-iqec.2007.4387045
+418328	Design of diffractive elements for photonic processors	10.1109/acssc.1996.600970
+418873	Edge-coupled membrane terahertz photonic transmitters with high conversion efficiency
+419591	Efficient photonic THz generation (Invited Paper)
+420375	Automatic design and optimisation of Si nanophotonics devices using finite element frequency domain solvers	10.1117/12.717509
+421337	Photonic integration improves heterodyne photomixing terahertz sources
+421361	Photonic THz Generation and Quasioptical Integration for Imaging Applications
+421594	Physics and potential applications of terahertz air photonics	10.1109/icimw.2009.5324732
+422355	Adjoint-based optimization of active nanophotonic devices	10.1364/cleo_si.2019.sw4j.5
+422467	Beating the spatial standard quantum limits via adiabatic soliton expansion and negative refraction
+423370	Photonic device technologies: Research and developments on p-type germanium lasers in the frequency range from 0.1 terah
+423598	Extremely-Tunable Terahertz Emission: Coherent Population Flopping in a DC-Biased Quantum Well	10.1364/opn.10.12.0044_1
+423724	THz Aqueous Photonics and Beyond	10.1109/irmmw-thz.2018.8510409
+423758	Computational design of nanophotonic structures using an adaptive finite element method	10.48550/arxiv.1606.01737
+423801	Improvement on Recording Density in Reflection-type Holographic Memory with Random Phase Shift Multiplexing	10.1364/ip.2005.itub5
+424328	High-Efficiency Nanophotonic Spectral Router for Multispectral Imaging Enabled by Hierarchical Parametrization-Based Inv	10.1021/acsphotonics.6c00367
+424568	Exploiting patterned illumination and detection in optical projection tomography (Conference Presentation)	10.1117/12.2508653
+424943	In situ wavefront optimization: towards the ideal performance of a biophotonics system	10.1117/12.862755
+424993	Novel Approach for Generating Ocular Wavefronts	10.1364/laop.2016.lth2c.3
+425070	A Comparison of Regularized Metrics for Phase Diversity	10.1364/fio.2008.fmm1
+425185	First-order design of off-axis reflective ophthalmic adaptive optics systems using afocal telescopes	10.1364/aopt.2009.jwf4
+425319	Inverse design of light-matter interactions	10.48550/arxiv.1910.00389
+425572	An Electro-Optic Attenuator for Terahertz Frequencies
+425636	Focusing Light Inside Scattering Media with Optical Phase Conjugation	10.7936/k7pv6hsv
+426284	Photonic Integrated Circuit for Generation of Terahertz Pumping Source by Difference-Frequency Generation	10.3788/lop52.091302
+426290	Tunable Optimally-Coded Snapshot Hyperspectral Imaging for Scene Adaptation (Laser Photonics Rev. 19(10)/2025)	10.1002/lpor.202570044
+426370	Multi-Scale Hierarchical Topology Optimization for Nanophotonic Design	10.1364/iprsn.2020.itu4a.11
+426419	Optics the key challenge for AR, VR and mixed reality evolution	10.1117/2.2201802.03
+426562	Terahertz Technology in Homeland Security	10.1364/phast.2006.pthd1
+426609	Photonic Crystals Band Diagrams Computation by Using Extreme Learning Machine	10.1364/fio.2018.jw4a.94
+426700	TISCH - Terahertz Imaging and Spectroscopy in Cultural Heritage: applications in archeology, architecture and art conser	10.1364/sensors.2016.setu3e.3
+427130	THz Plasma Diagnostics: an evolution from FIR and Millimeter waves historical applications	10.1088/1748-0221/11/08/c08005
+427201	Focusing of light energy inside a scattering medium by controlling the time-gated multiple light scattering (Conference 	10.1117/12.2286821
+427377	Recording of the multiplexed Bragg diffraction gratings using the phase mask for the near-eye display	10.1117/12.2589121
+427436	The Potential of the Gyrotrons for Bridging the THz Power Gap
+427441	Role of the pulse duration at measurements of spectral signatures of substances in THz range of frequencies	10.1117/12.2535016
+427697	Demonstration of a mN-Class Photonic Laser Thruster
+427814	2mm Catheter Design for Optical Coherence Microscopy	10.1364/iodc.2006.md3
+427889	Inverse Design of Nanophotonic Structures using Complementary Convex Optimization	10.1364/cleo.2010.cwb6
+428133	Demonstration of Terahertz Generation by Mixing Passively Q-Switched Dual-Frequency Nd:YLF Laser Pulses	10.1364/qels.2011.qtub5
+428176	Towards quantum-cascade VECSELs for terahertz heterodyne local oscillators	10.1117/12.2615672
+428219	How Sharp Must Depth Maps be For Good 3D Video Synthesis: Experimental Evaluation and Applications	10.1364/dh.2007.dwd3
+428377	Ultrasound-Mediated Imaging of Soft Materials	10.1088/2053-2563/aae893
+428565	A Large Angle Deflection Beam Splitter Designed Based on the Method of Moving Asymptotes	10.1109/ogc52961.2021.9654407
+429411	From inverse design to implementation of robust photonics	10.1364/iprsn.2018.im2b.5
+430037	Experiments with new phase image encrypting method	10.1117/12.354745
+430050	Shaping speckles: spatio-temporal focussing of an ultrafast pulse through a multiply scattering medium
+430604	Plücker Conoid-Inspired Geometry for Wave-Based Computing Systems	10.20944/preprints202504.1531.v1
+430752	Non-Nuclear Exploration of the Solar System Study
+430788	Fundamentals of photonic laser propulsion	10.1016/b978-0-443-33627-0.00004-9
+431328	Bispectrum & Basic Phase-Retrieval codes for single-shot imaging of hidden object through scattering layers	10.6084/m9.figshare.3593370.v1
+431872	Efficient Structure Transformation Based on Sensitivity-Oriented Structure Adjustment for Inverse-Designed Devices	10.3390/photonics11030265
+432143	Coherence of digital phase conjugation for implementing time reversal in scattering media	10.7498/aps.67.20172308
+432443	Correction to “Adjoint Method and Inverse Design for Nonlinear Nanophotonic Devices”	10.1021/acsphotonics.1c00396
+433215	IMAGERIE TERAHERTZ POUR L'ÉVALUATION NON DESTRUCTIVE ET LA CARACTÉRISATION DU MATÉRIEL Une thèse présentée à la Faculté 
+433743	Optical Performance and Prototyping of a Liquid Lens Laser Communications Transceiver
+434236	Focusing of Scattering Light by Improved Feedback Wavefront Shaping Technique Based on Golden Section Method	10.3788/aos201737.0626005
+434244	Three-dimensional spatially resolved optical energy density enhanced by wavefront shaping: supplementary material
+434246	Corrigendum: Reliability of wavefront shaping based on coherent optical adaptive technique in deep tissue focusing	10.1002/jbio.202190005
+434254	A Study on Topology Optimization of Plasmonic Waveguide Device Based on Sensitivity Analysis by Adjoint Variable Method
+434258	Superpixel-Based multi-point intensity customizable light focusing for reflective iterative optimization wavefront shapi	10.1016/j.ijleo.2021.167319
+434268	Wavefront shaping improves the transparency of the scattering media: a review (Publisher’s Note)	10.1117/1.jbo.29.s1.s19801
+434273	Author Correction: Non-Invasive Imaging Through Scattering Medium by Using a Reverse Response Wavefront Shaping Techniqu	10.1038/s41598-020-62442-9
+434287	Non-invasive Raman signal enhancement in a scattering medium	10.1117/12.2616114
+434294	Wavefront shaping using an adaptive mirror and a phase-diversity sensor	10.1109/cleoe.2005.1567983
+434303	Efficient full-wave simulation of wavefront shaping to focus light through biological tissue	10.1364/translational.2022.jtu3a.44
+434347	Beam Shaping through Turbid Media by Feedback-based Wavefront Shaping	10.1364/fio.2016.jw4a.110
+434356	Enhanced deep detection of Raman scattered light by wavefront shaping A	10.1364/oe.26.033565
+434388	Wavefront shaping enhanced nano-optomechanics down to the quantum precision limit
+434414	Focusing through scattering media by a single polarization transmission matrix with binary polarization modulation.	10.1364/josaa.482076
+434455	Single-pixel transmission matrix recovery via 2-photon fluorescence	10.1117/12.3022196
+434470	Optical correction in excised cataractous crystalline lenses by using wavefront shaping techniques	10.1364/boe.571198
+434487	Focusing coherent light through volume scattering phantoms with well defined optical properties via wavefront shaping	10.1117/12.2673180
+434532	Wavefront shaping for the correction of cataracts	10.6084/m9.figshare.c.4761266.v1
+434545	Optimization of iterative wavefront shaping algorithms for quantum light.	10.1364/ol.580091
+434557	Precise adjustment of the three-dimensional position of the deformable mirror in adaptive optics-assisted microscopy.	10.1364/ol.578176
+434562	Excess-noise suppression for a squeezed state propagating through random amplifying media via wave-front shaping	10.1103/physreva.103.023712
+434565	Detailed study on ill-conditioned transmission matrices when focusing light through scattering media based on wavefront 	10.1007/s00340-020-07518-0
+434638	Transmission matrix-based phase correction for optical systems.	10.1364/ol.469051
+434658	Digital Feedback Loop in Paraxial Fluids of Light: A Gate to New Phenomena in Analog Physical Simulations.	10.1103/physrevlett.133.243802
+434661	Inverse Design of Orbital Angular Momentum Mode Demultiplexer by Combining Wavefront Matching Method and Gradient Descen	10.1109/cleoe-eqec.2019.8871950
+434670	Excess-noise cancellation for quadrature-squeezed light through scattering media via two-sided wavefront shaping	10.1016/j.rinp.2024.107448
+434671	Correlating light fields through disordered media across multiple degrees of freedom	10.1103/physrevresearch.6.033265
+434675	Focusing scattered light with upconversion-nanoparticle-guided wavefront shaping	10.1103/physrevapplied.23.034071
+434679	Light focusing against tissue dynamics with real-valued intensity transmission matrix	10.1117/12.3042837
+434705	Optimizing fluorescence imaging through scattering media using structured light-assisted wavefront shaping	10.1016/j.isci.2025.113429
+434722	Subsurface spectroscopy of heterogeneous materials using optical wavefront shaping	10.1063/12.0020576
+434739	Wavefront shaping based on three-dimensional optoacoustic feedback	10.1117/12.2183967
+434778	Optimal structured light waves generation in 3D volumes using communication mode optics	10.1364/optica.559264
+434788	OpenWFS-a library for conducting and simulating wavefront shaping experiments	10.1088/2515-7647/ada7b1
+434813	Editorial: Introduction to the special issue on high-resolution optical focusing and imaging within or through thick sca	10.1142/s1793545819020024
+434823	Full-Vectorial Light Propagation Simulation of Optimized Beams in Scattering Media	10.3390/photonics10101068
+434839	Increasing enhancement factor in wavefront shaping by means of spatial filtering	10.1117/12.3014659
+434841	Distortion-free 3D imaging using wavefront shaping	10.1117/12.2269928
+434858	Topology optimal design of optical waveguides in Consideration of polarization dependence using BPM and AVM	10.1109/piers.2016.7734788
+434864	Nonmechanical beam-steering in reflective inverse diffusion	10.1117/12.2530209
+434886	Visual Performance of a Novel Wavefront Shaping Extended Depth-of-Focus Intraocular Lens on a New Hydrophobic Acrylic Pl	10.1097/j.jcrs.0000000000001742
+434903	Multiple scattering suppression by multi-focus averaging in Jones-matrix optical coherence tomography	10.1117/12.2652183
+434918	Wavefront shaping approaches for spectral domain optical coherence tomography	10.15488/10147
+435176	Creating high-contrast patterns in multiple-scattering media via wavefront shaping	10.48550/arxiv.2308.02891
+435229	Optical coherent detection through multi-scattering media by wave-mixing cleaning effect in liquid-crystal OASLM.	10.1364/ol.494091
+436573	A flexible concept for compact integrated optical functionality	10.1364/ipra.2006.ime1
+437867	Integrated Mikaelian Lens Implemented by Subwavelength Grating	10.1364/cleopr.2020.c9h_4
+440245	Efficient polar convolution based on the discrete Fourier-Bessel transform for application in computational biophotonics
+442532	Shape optimization for the strong routing of light in periodic diffraction gratings	10.1016/j.jcp.2022.111684
+446568	Refractive Index Shaping: In Vivo Optimization of an Implanted Intraocular Lens (IOL)	10.1007/978-3-030-16638-0_15
+447772	Application of a digital micromirror device in diffractive optical neural networks: space-time characteristics and limit	10.32446/0368-1025it.2025-6-93-101
+447808	CTIS spectral image reconstruction technology based on slit-scanning architecture.	10.1364/oe.528328
+449570	Creating free-space beams with metamaterial engineered optical antennas	10.1109/siphotonics64386.2025.10985105
+452437	Laser beam shaping with digital micromirror devices (Conference Presentation)	10.1117/12.2530008
+453890	Coherent cryptography with dissipative all-optical metamaterial gates
+454384	Dataset for Cryptography in coherent optical information networks using dissipative metamaterial gates	10.5258/soton/d0873
+454541	Metamaterial antenna array fed by distributed Bragg deflector for beam steering on SOI platform	10.1109/siphotonics55903.2023.10141900
+457991	Multiscale Phase Retrieval
+458992	ORAL DEFENCE ANNOUNCEMENT PEROVSKITES FOR ULTRAFAST ACTIVE TERAHERTZ PHOTONICS
+464701	Focusing through scattering media based on machine learning	10.1364/jsap.2017.5p_a413_18
+465054	Adjoint Method Supported Topology Optimization for Electromagnetic/Photonic Inverse Design	10.23919/aces66556.2025.11052563
+465660	CW Terahertz Laser Emitting Beams with Nonuniform Polarization	10.1109/caol46282.2019.9019578
+465809	Research Article Photonics Research 1 Real-time imaging through moving scattering media enabled by fixed optical modulat	10.1364/prj.581675
+466909	Numerical optimization of resonant photonic devices (Conference Presentation)	10.1117/12.2534348
+467109	Computing Band Structures of Randomly-Generated 2D Photonic Crystals with Extreme Learning Machines	10.1364/fio.2020.jtu7d.3
+467443	Characterizing Photonic Band Structures Using Topological Data Analysis	10.1109/cleo/europe-eqec52157.2021.9541650
+467966	Far-Infrared Bragg Device	10.1109/pn58661.2023.10223026
+468287	Machine learning prediction of photonic bandgaps in visible GaN topological photonic crystals	10.35848/1347-4065/ae4be7
+468569	Symbolic Learning of Topological Bands in Photonic Crystals	10.1021/acsphotonics.6c00098
+468710	Expectation-Maximization Method for RGB-D Camera Calibration with Motion Capture System	10.3390/photonics13020183
+469520	Ultra-high-speed terahertz communications using low-loss and small-dispersion photonic-crystal waveguides
+469979	Resonant Effects in Terahertz Generation with Laser-Induced Gas Plasmas	10.1051/epjconf/201819503011
+473169	Review of intense terahertz generation and its emerging applications	10.1063/5.0306279
+473723	Graph neural networks for structure-property prediction in photonic crystals	10.1117/12.3094441
+474681	Tunable Continuous-Wave Terahertz Generation / Detection Modules Based on Photonic Devices
+474863	THE PHOTONIC RAILWAY: A SUSTAINABLE DEVELOPMENTAL PATHWAY OF PHOTON PROPULSION TOWARDS INTERSTELLAR FLIGHT
+474877	Improvement of Doherty amplifier efficiency with new low-pass filter using Photonic Bandgap characteristics
+477034	F2-C: THz Imager and Science of Broadband Thz Wave Photonics
+477642	New photonic architectures and devices for generation and detection of sub-THz and THz waves
+478851	Topology optimization of ultra-fast nano-photonic switches	10.1063/1.3644234
+479454	Investigation of ultra-broadband terahertz time-domain spectroscopy with terahertz wave gas photonics	10.1007/s12200-013-0371-5
+480513	A Tunable Terahertz Continuous-wave Source and Detector based on Photonics Devices and Application Technologies
+481767	The research for a system of city photonics map based on 3D holographic display technology	10.1117/12.2031814
+481877	Terahertz Nonlinear Photonics	10.1093/acprof:oso/9780198702764.003.0017
+482038	Frontispiece: Terahertz sensing and imaging based on nanostructured semiconductors and carbon materials (Laser Photonics	10.1002/lpor.201290000
+482175	Enhancing the radiated power in the Terahertz band
+482216	Spin-Injection Terahertz Photonics
+482539	Laser Photonic Propulsion Force for Station-Keeping Applications
+482667	External-Jet (Fluid) Propulsion Analogy for Photonic (Laser) Propulsion
+482832	Monolithically integrated photonic circuit for high purity THz signal generation
+483330	Photomixer with photonic crystal type of large-scale device for generating and detecting broadband terahertz waves
+483537	Extreme Terahertz Photonics	10.1364/photonics.2014.s4c.2
+484758	Application of visual cryptography for learning in optics and photonics	10.1117/12.2237923
+484815	2nd Russia-Japan-USA Symposium on the Fundamental and Applied Problems of Terahertz Devices and Technologies (RJUS TeraT	10.1088/1742-6596/486/1/011001
+485058	Terahertz photonics: integration of terahertz components
+485475	Semiconductor Photonics Device Technology for Coherent Terahertz-wave Generation
+485559	High-Repetition-Frequency Terahertz-Wave-Pulse Generation Based on Photonic Technique
+485619	Propellant-Less Spacecraft Formation-Flying and Maneuvering with Photonic Laser Thrusters
+485740	[Optics Award Speech]Continuous-wave THz electric field visualization based on photonics technique
+485799	A compact terahertz spectroscopy system using a resonant tunneling diode and a photonic crystal cavity
+485906	Depolarization Sensing by Orthogonality Breaking: a microwave-photonics approach for snapshot polarimetric imaging
+486479	Inverse-designed nonlinear nanophotonic structures: Enhanced frequency conversion at the nano scale	10.1364/cleo_si.2016.sm2e.1
+486755	Terahertz systems based on resonant tunneling diodes and photonic crystals	10.1109/ipcon.2017.8116217
+486941	Photonic engineering of terahertz quantum cascade lasers	10.32657/10356/65315
+487157	Inverse-designed all-dielectric optical diode	10.1117/12.2237318
+487174	THz air photonics with ring-Airy laser beams	10.1364/isuptw.2016.im2b.1
+487303	Photonics beyond multiple light scattering	10.1109/cleopr.2015.7376451
+487615	Terahertz Nano-Photonic Semiconductor Devices
+487871	Progresses and Challenges Toward THz Photonics for Industrial Applications
+487997	Design of A Wideband Patch Antenna for THz Photonic Transmitter	10.1145/3167486.3167495
+488046	Recent progress in photonic and electronic semiconductor devices for terahertz applications
+488527	Terahertz Photonics in Liquids	10.1364/nlo.2019.ntu2b.3
+488661	Terahertz Information Tag System with Over-100-bit/s Reading Speed	10.1109/irmmw-thz.2019.8873917
+488883	THz liquid photonics and beyond	10.1117/12.2575014
+489526	Wavefront shaping for opaque cylindrical lenses
+489561	Near noise-free digital holographic imaging (Conference Presentation)	10.1117/12.2559728
+489739	New Generations of Rocket Engines	10.24297/jap.v17i.8747
+489844	Deterministic and robust optimization of complex nanoscale photonic structures	10.34726/hss.2020.47661
+490406	Terahertz wave emission from liquid gallium	10.1117/12.2574030
+490943	High Numerical Aperture Aberration Compensation Enabled by an Artificial Neural Network	10.1109/cleoe-eqec.2019.8872981
+490979	Design of GaN-based Resonant Tunneling Diode THz Source Device	10.1109/csqrwc.2019.8799315
+491111	TERAHERTZ PHOTONICS AND SPECTROSCOPY ON NOVOSIBIRSK FREE ELECTRON LASER	10.33764/2618-981x-2020-8-1-3-26
+491553	High-performance transmission of optical vortices through scattering media with opaque-lens field transformation theory
+491560	Hyperspectral Single-Pixel Reconstruction at THz Frequencies using Time-Resolved Nonlinear Ghost Imaging	10.1109/cleoe-eqec.2019.8872439
+491584	From inverse design to implementation of practical photonics (Conference Presentation)	10.1117/12.2515787
+491752	Ultrafast laser spectral reshaping and carrier-frequency control by intense terahertz fields in electro-optic materials	10.1364/up.2020.tu4b.3
+491812	Universal programmable metasurface building blocks for arbitrary high-order mode conversion
+492001	Research on holography in Russia	10.1070/qel17393
+492050	Integrated Circuits for Terahertz Photonics
+492063	Photonic devices help reach terahertz frequencies	10.1038/s41928-021-00699-2
+492260	[The 4th Photonics Division Award Speech] Demonstration of tunable backward terahertz-wave parametric oscillation
+492544	Adjoint-Based Inverse Design of Nonlinear Nanophotonic Devices	10.23919/cleo.2019.8750099
+492736	Topology Optimizer for Inverse Design and Fabrication of Passive Photonic Integrated Components Using Weighted Target	10.1364/assl.2021.jtu1a.45
+492854	Adjoint state method for the inverse design of photonic devices (Conference Presentation)	10.1117/12.2550762
+492860	Terahertz Aqueous Photonics and Beyond	10.1109/irmmw-thz.2019.8873933
+493449	HOLOEYE Photonics AG: HOLOEYE Spatial Light Modulators for color sequential holographic reconstruction in visual systems	10.1117/12.2595979
+493718	PhO	10.1002/9783527809080.cataz12814
+493945	Laser Communication and Coordination Control of Spacecraft Swarms
+494250	Design and Implementation of a Terahertz Lens-Antenna for a Photonic Integrated Circuits Based THz Systems	10.1038/s41598-022-05338-0
+494652	Scalable photonics: an optimized approach	10.1117/12.2586851
+494782	Photonic Crystal Band Structure Prediction Using Artificial Neural Network	10.1109/iet-iceta56553.2022.9971677
+495142	Deterministic Superfocusing of terahertz waves in random media	10.1109/irmmw-thz50927.2022.9896103
+495232	Miniaturized Photonic Terahertz Receivers for Imaging and Sensing	10.23919/eumc54642.2022.9924423
+495374	Integrated photonic circuits for terahertz applications	10.1109/irmmw-thz50927.2022.9896116
+495638	A review on teratronics: from present state to future	10.15251/djnb.2021.164.1365
+495725	Flat optics for optical image differentiation	10.1117/12.2569867
+495919	Time-resolved control of terahertz waves in random media	10.1109/cleo/europe-eqec52157.2021.9592645
+496052	ТERAHERTZ RADIATION SOURCE BASED ON LASER SRS PHOTONICS	10.32838/2663-5941/2022.1/08
+496440	Inverse Design of Compact Silicon-on-insulator Optical Resonator Based on Topology Optimization	10.1364/iprsn.2023.jtu4a.19
+496850	1-D band structure prediction in photonic fishbone structure using artificial neural network	10.1049/icp.2023.3179
+497009	Design of a Planar Antenna on a Photonic-Crystal Silicon Cavity for a Submillimetre Wave Receiver	10.23919/eucap51087.2021.9410890
+497048	Inverse design of large-area metastructuctures and integrated photonics	10.1117/12.2612662
+497052	Deterministic Terahertz Imaging Through Scattering Media	10.1109/cleo/europe-eqec57999.2023.10231536
+497272	Quantum-limited metrology of terahertz fields with integrated transducers	10.1117/12.2593516
+497633	Ultrabroadband Single-Shot Waveform Detection of Air-Plasma Based THz Sources	10.1109/cleo/europe-eqec57999.2023.10232086
+498095	Deterministic spatiotemporal focusing of terahertz waves through scattering media	10.1109/cleo/europe-eqec52157.2021.9541629
+498134	From digital holographic microscopy to optical coherence tomography - separate past and a common goal	10.4302/plp.v13i4.1130
+498213	Closing The Terahertz Gap	10.12968/s0047-9624(23)60512-7
+498427	Deterministic Terahertz wave control in complex media	10.1364/bgppm.2022.jtu2a.2
+498801	Terahertz generation and detection using Thin-film Lithium Niobate	10.1364/np.2024.npw2e.2
+498816	High-repetition-rate accumulation effects in air-plasma THz sources	10.1109/irmmw-thz60956.2024.10697606
+498902	Function Expansion Based Topology Optimization Utilizing Bayesian Optimization	10.23919/ursigass57860.2023.10265554
+498991	Introduction to the feature issue on augmented/virtual reality: optics & photonics.	10.1364/oe.486724
+499006	Imaging through Random Media Using Coherent Averaging (Laser Photonics Rev. 17(3)/2023)	10.1002/lpor.202370014
+499102	High conversion efficiency photonic THz mixers based on iron-doped InGaAs embedded in a plasmonic microcavity	10.1117/12.3015920
+499204	Accurate and Efficient Prediction of PhotonicCrystal Waveguide Bandstructures using NeuralNetworks	10.1364/optcon.485342
+499568	Single-shot Spectrometers and Realtime THz digitizers, using Diversity Electro-Optic Sampling (DEOS)	10.1109/irmmw-thz57677.2023.10298906
+499781	On-chip, inverse-designed active wavelength division multiplexer at THz frequencies	10.21203/rs.3.rs-5699333/v1
+499814	Two-stage neural network via sensitivity learning for 2D photonic crystal bandgap maximization.	10.1364/ao.470494
+499837	Using Autoencoder Artificial Neural Network to Predict Photonic Crystal Band Structure	10.18494/sam4514
+499972	Efficient inverse design of topological photonic crystals for nonlinear harmonic generation via combined neural networks	10.1364/ao.570860
+499998	Optimizing FDTD Solvers for Electromagnetics: A Compiler-Guided Approach with High-Level Tensor Abstractions	10.48550/arxiv.2504.09118
+500323	Computational screening of photonic crystals using AI-driven methods	10.1117/12.3094117
+500411	Photonic Associates: 25 Years of Research on Lasers in Space	10.2514/6.2022-2262
+500479	Estimation of the sensitivity of optical measurements using a holographic interferometer	10.32446/0368-1025it.2023-10-56-62
+500756	Interpretable Artificial Intelligence for Topological Photonics	10.1364/cleo_fs.2025.ff138_5
+501343	Sailing to the stars with photonics	10.1051/photon/202513460
+501365	BP neural network model for reverse design of two-dimensional triangular lattice photonic crystals	10.61173/tfbqm267
+501430	Proposal and initial analysis of terahertz frequency comb generator using resonant tunneling diode and photonic crystal 	10.1109/irmmw-thz61557.2025.11319763
+501526	Photonic Temporal Differentiator Using Planar Resonator at Terahertz-Frequency	10.1109/ap-s/inc-usnc-ursi52054.2024.10686984
+501653	Frequency shifting of light via multiple ultrasound waves in scattering media	10.1364/boe.541721
+501890	Photonic THz Frequency Domain Spectroscopy System with Attenuated Total Reflection	10.1109/isemc58300.2023.10370568
+502331	Topology optimization of photonics based on thermodynamic consistent variational principles	10.1364/josab.582085
+502506	A THz temporal differentiator based on silicon microring waveguide resonator platform	10.1109/irmmw-thz60956.2024.10697690
+502534	Three-dimensional energy-controllable focal spot array with extended depth of focus created by pure phase modulation.	10.1364/josaa.535032
+502593	Terahertz photomodulator on intrinsic silicon platform	10.1109/irmmw-thz61557.2025.11320109
+502867	A Hybrid PSO-TO Framework for Efficient Photonic Inverse Design	10.1109/asdit66826.2025.11290740
+503006	Dual-band All-optical Logic Gate Based on Coherent Control Principles	10.1109/piers62282.2024.10618448
+503304	Numerical Method for Band Gap Structure and Dirac Point of Photonic Crystals Based on Recurrent Neural Network	10.3390/axioms14060445
+503456	Interpretable inverse-designed cavity for nonlinear photon pair generation on-chip	10.1117/12.3001986
+503783	Machine Learning Model Design for Two-Dimensional Photonic Crystals with Point Defects	10.1109/laai69202.2025.00057
+503942	3D-Printed Demultiplexer Circuits Using Suspended-in-Air Grating Couplers for Terahertz Communications	10.1109/access.2025.3570976
+504440	Broadband Terahertz Emitters from Phase-Matched Lithium Niobate Photonics	10.1364/cleo_si.2024.sm2i.4
+504500	Hybrid silicon photonics for terahertz applications	10.1117/12.3008447
+504696	Topology Optimization for Layer-Conforming and Multi-Etch Integrated Photonic Processes	10.1364/cleo_at.2024.jth2a.23
+504824	Optical-THz Conversion with a Triply-Resonant Thin-Film Lithium Niobate Photonic Molecule	10.1364/cleo_si.2025.ss153_6
+505094	Two-dimensional silicon-based dielectric column photonic crystal point defect microcavity Neural network modelling	10.62051/ijmsts.v1n1.13
+505137	Synthetic dark-field imaging for optic damage detection	10.1117/12.3032288
+506147	Ultralow-power-consumption continuous-wave terahertz quantum cascade lasers enabled by few-period patch-antenna arrays	10.1063/5.0326325
+506327	Photonics Breakthroughs 2025: Three-Dimensional Holographic Incoherent Imaging Through Scattering Media	10.1109/jphot.2026.3697337
+506580	Ultra-intense THz Photonics and Beyond	10.1109/irmmw-thz60956.2024.10697651
+507051	All-Dielectric Bandpass Filters for IEEE 802.15.3d Terahertz Communications	10.1109/tthz.2025.3647725
+507234	The Influence of Geometric Parameters for Training an Artificial Neural Network to Predict the Band Structure of 1-D Fis	10.3390/electronics13071285
+507480	HoloHema: Digital Holographic Hematology Analyzer	10.21996/0987122a-4cc6-48ce-bfc4-86e2e6d52f19
+508294	Dispersion-Engineered Terahertz Silicon Interconnects Enabling Terabit-Scale Data Links
+508338	A neural network model for point defect microcavities of two-dimensional GaAs media background photonic crystals	10.61173/y949hr80
+508376	Revealing Emergence	10.1386/scene_00070_1
+508432	Resonant Tunneling Diode-Integrated Terahertz Transceiver Module for Wireless Communications	10.1002/adpr.202500314
+508648	Flat band fine-tuning in photonic crystals via unsupervised shape artificial intelligence	10.1016/j.ijleo.2026.172669
+508876	Terahertz Photonics On-Chip	10.1364/cleo_at.2024.jw3g.4
+509056	Topology Optimization of Nonlinear Optical Switch Using Adjoint Variable Method	10.1109/cleo-pr60912.2024.10676689
+509582	A Photonic Sail of Utmost Simplicitiy: The Ribbon	10.2514/6.2026-1833
+510025	Inverse photonic design using a holotomographic reconstruction	10.1117/12.3079445
+510042	Spatial-spectral mapping for long-duration broadband terahertz pulse generation in on-chip waveguide arrays
+510062	A Synergistic Approach for Enhancing Image Encryption by Implementing Double Random Permutation and Memristive Chaos	10.35940/ijeat.d4577.14040425
+510111	Application of Metaheuristic Optimisation Methods to the Design of Guided-Mode Resonance Filters: A Comparative Study	10.1049/ote2.70026
+510389	Inverse design of microcavities for fluorescent excitation and collection using Lorentz reciprocity and topology optimis	10.1364/oe.579625
+510482	Compact and Flexible on-Chip Spectrometer Based on Metalens-Assisted Arrayed Waveguide Grating	10.1109/jphot.2026.3672403
+510747	Anisotropy enables advanced light sheet microscopy with opaque lenses
+510767	Terahertz Electrooptic Modulation of Single-Photon Level Pulses.	10.1103/2hq3-t534
+510801	Photonics Breakthroughs 2025: Reconstructive Spectrometer using Double-layer Disordered Metasurfaces	10.1109/jphot.2026.3696089
+511622	Development of Novel Terahertz Light Source Using Resonant Tunneling Diodes	10.1364/jsapo.2025.10a_n203_6
+511676	Research on the Design and Optimization of Photonic Crystal Structures Based on Neural Networks	10.47297/wspbtswsp2755-952105.20250401
+511691	Neural network model of two-dimensional silicon-based dielectric cylinder photonic crystal point defect microcavity	10.54254/2977-3903/2025.26451
+511735	Triad for Space Civilization: Launch, Robotics, and Photonic Railways	10.1177/21680256251378715
+512018	All-Optical Terahertz Dual-Band Logic Gates Based on Unidirectional Modes	10.3390/mi17050509
+512243	Methodology for Topological Interface Engineering in 2D Photonic Crystals	10.1002/adpr.202500135
+512557	Intelligent Inverse Design of Multi-Layer Metasurface Cavities for Dual Resonance Enhancement of Nanodiamond Single Phot
+512624	XRL-QNet: an explainable reinforcement learning framework for optimizing and evaluating quantum dots fabrication	10.1088/1361-6528/ae6513
+512705	Inverse design and band gap prediction of photonic crystal point defect microcavities based on deep learning	10.1117/12.3092661
+512760	Design and virtual validation of CMOS image sensor camera	10.1117/12.3017390
+512785	Large-area photonic circuits for terahertz detection and beam profiling	10.1038/s41377-025-02089-1
+512868	Final Progress Report	10.2172/2311146
+518080	Terahertz metasurface quantum cascade lasers	10.1109/omn.2016.7565903
+518166	Metasurface quantum-cascade VECSELs from 2.5-3.5 THz	10.1109/irmmw-thz.2016.7758589
+518201	Focusing metasurface quantum-cascade VECSEL	10.1364/cleo_si.2017.sw1c.1
+518774	Quantum-cascade lasers based upon metasurfaces (Conference Presentation)	10.1117/12.2293352
+520416	Terahertz metasurface quantum-cascade VECSEL (Conference Presentation)	10.1117/12.2273447
+521934	Multifunctional Spatial Mode Multiplexers Based on All-Dielectric Metasurfaces Working at Terahertz Frequencies	10.1109/irmmw-thz50926.2021.9567558
+522000	High-power terahertz metasurface quantum-cascade VECSELs (Conference Presentation)	10.1117/12.2513477
+522427	Frequency-agile metasurface quantum-cascade lasers (Conference Presentation)	10.1117/12.2549124
+522714	Short-cavity THz QC-VECSEL with 20% fractional tuning (Conference Presentation)	10.1117/12.2510419
+523073	Solving and Using Optical Disorder for Biophotonic Applications	10.1364/fio.2023.fm5e.1
+523337	Metasurface Enhanced Lensless Endoscopy	10.1051/epjconf/202533503028
+523573	Development of high-sensitivity THz photomultiplier tube using bow-tie antenna with wide frequency coverage for spectros	10.1109/irmmw-thz60956.2024.10697848
+523728	THz quantum-cascade VECSELs based upon disordered metasurfaces	10.1117/12.2648477
+523836	Towards active mode locking in terahertz metasurface quantum-cascade lasers	10.1117/12.2649207
+523918	Metasurface phased arrays for conventional and quantum optics	10.1088/2040-8986/ad9288
+524048	Optical injection locking of a THz quantum-cascade VECSEL with an electronic source.	10.1364/ol.492182
+524277	Effects of metasurface quality factor on RF injection locking in terahertz quantum cascade-VECSELs	10.1117/12.3042415
+524454	Terahertz Metasurface Quantum Cascade VECSELs	10.1002/9783527807956.ch5
+524592	Beam combining of high-power terahertz lasers with semiconductor metasurface gratings	10.1364/optica.553819
+525060	Multi-mode THz quantum-cascade VECSELs based on disordered metasurfaces.	10.1364/oe.555335
+526306	Multi-mode lasing in metasurface QC-VECSELs under RF current modulation	10.1117/12.3003375
+526505	Dispersion-controlled quantum-walk comb generation in metasurface THz QC-VECSELs	10.1117/12.3105985
+526868	Unveiling intersubband polaritonic coupling within quantum-cascade metasurfaces	10.1109/icops58192.2024.10626519
+528931	Metasurface-Encoded Single-Pixel Hyperspectral Imaging	10.1002/adpr.202500181
+529217	Ultra-spectral perception with reconfigurable scanning capability using super-resolution diffractive neural networks	10.1117/12.3087362
+529341	Symmetry-Engineered Subwavelength Metasurfaces for Scalable Mode Order Conversion and Multiplexing	10.1109/jlt.2025.3615204
+529404	Advanced Optoelectronic Technologies: Device Optimization and Securing Production With Predictive Simulation Tool-Chains	10.1109/sispad66650.2025.11185967
+529965	Integration of Resonant Tunneling Diodes with Photonic Crystal Waveguide for Terahertz Communications
+530429	Multilayer Perceptron Models for Band Diagram Prediction in bi-dimensional Photonic Crystals	10.1109/sbfoton-iopc.2018.8610926
+530649	Hybrid metalens-wavefront shaping approach for advanced light control in multimode optical fibers	10.1117/12.3100119
+531363	Integrated transmission-reflection strong-field terahertz time-domain spectroscopy	10.1016/j.isci.2025.114263
+531385	Tunable Metasurface External-Cavity Quantum Cascade Lasers up to 5.74 THz	10.1021/acsphotonics.5c01765
+532828	Improving transverse resolution of confocal microscopy through spatiotemporal modulation	10.1117/12.2214108
+546177	Photonic Crystal Flat Panel Radiators for Wideband High Power Antennas
+546512	A study of doped patch and dipole antenna arrays with photonics MWP 2000 (Cat No. 00EX430)
+548170	On-line synthesis of diffractive elements by optical-computer feedback	10.1109/cleoe.1996.562436
+548512	Terahertz-modulated photonics
+549020	Terahertz frequency generation : electronic and photonic approach
+549911	Novel THz-Frequency Spectrometers by Integrating Widely-Tunable Monochromatic THz Sources and Detectors, or Arrays of Em
+550681	Monochromatic Tunable Tera-Photonics Sources Toward CW Operation	10.1364/otst.2005.mc1
+551033	Terahertz photonics: ultrafast physics and applications	10.1117/12.473788
+551540	1939 Ultra-broadband Photonic Patch Antenna
+552003	Analysis of Propagation Characteristic THz Wave Photonic Crystal Fiber
+552119	Photonic terahertz-wave generation, radiation and quasioptical integration
+552394	Novel Coupling Condition between Optical Fiber and Microstrip Antenna in Photonic Antenna
+552421	A Novel Design of High Power Amplifier Employing Photonic Band Gap in Millimeter Wave Band
+552850	THz Wave Photonics	10.1109/icimw.2006.368220
+553181	Highly-directed terahertz photonic transmitter by using the design of planar antenna arrays	10.1109/cleo.2008.4551250
+553284	Inverse Design Problems in Electromagnetics and Nano-Photonics	10.1109/cleopr.2005.1569403
+553607	Nonlinear Terahertz Wave Photonics in Laser-Induced Air Plasma	10.1364/nlo.2007.tuc7
+553884	Photonic THz radiation for applications in fundamental and applied research	10.1109/icecom.2005.204939
+554464	Reconfigurable photonic antennas
+554497	Ultra-broadband Photonic AntennaSystem
+554519	A New Laboratory for Terahertz Photonics
+554522	Photonics Integration for THz Generation
+554652	Dynamic terahertz photonic components and waveguides
+555333	C-14-5 Photonic generation of sub-terahertz wave with improved spurious characteristics
+555609	Generation and Detection of Terahertz Waves using Optoelectronic Techniques: Towards Terahertz Photonics
+556153	Compound Semiconductors for Terahertz Photonics	10.1109/leos.2007.4382452
+559168	Full three dimensional inverse design of dielectric slab based scattering optical elements devices
+559246	Superconductor photonics for terahertz electronics	10.1109/tic-sth.2009.5444378
+562624	The Orbital Angular Momentum of Light for Ultra-High Capacity Data Centers	10.1109/icton.2018.8473631
+563907	Design of kinoforms for laser wavefront shaping
+563909	Multiplane imaging by means of wavefront shaping
+563915	Particle Image Velocimetry with Wavefront Shaping
+563920	[Invited talk] Wavefront shaping with LCOS devices
+563926	Wavefront Shaping; Developing a demonstration setup
+563929	Temporal wavefront shaping for security applications
+563930	Adaptive Nonlinear Wavefront Shaping in Layered TMDs	10.1364/ol.595760
+563935	Wavefront shaping : plane waves out of a point source
+563942	Time-domain wavefront shaping for secure communication
+563952	Non-invasive and noise-robust confocal wavefront shaping	10.1117/12.3091582
+563985	Development of Holographic Phase Masks for Wavefront Shaping
+564000	Deep learning and wavefront shaping in localization microscopy	10.1117/12.3052544
+564050	Wavefront Shaping Guided by Optically Detectable Magnetic Resonance
+564075	MHz-rate wavefront shaping for focus through dynamic scattering media	10.1117/12.3081201
+564146	Author Correction: Image-guided computational holographic wavefront shaping	10.1038/s41566-024-01585-x
+564172	Topology Optimization for Route Modification at Optical Waveguide Intersection
+564185	Deep learning assisted optical wavefront shaping in disordered medium (Erratum)	10.1117/12.2535809
+564186	Modelling and performance assessment of wavefront shaping in time-varying media	10.1117/12.3099028
+564227	Study on Modeling of Optical Waveguide Device Based on Topology Optimization Method
+564235	Enhanced Optical Sensing via Wavefront Shaping and Microscopic Interface Engineering
+564244	Single-step decision reinforcement learning for wavefront shaping in scattering media	10.1016/j.optlaseng.2026.109740
+564300	Optical polarization control in free space and through random media using wavefront shaping
+564316	Scattering wavefront shaping guided by mask based on third-order correlation of light fields	10.1016/j.optcom.2025.131716
+564329	Second-harmonic generation imaging enhancement through scattering media via wavefront shaping
+564350	Depth dependence of the energy density inside a scattering medium probed with wavefront shaping
+564370	Fluorescent wavefront shaping using incoherent iterative phase conjugation Supplementary material
+564377	Wavefront Shaping via a Learning Algorithm Guided, Adaptive Optics Device for Focal Volume Control
+564396	Endomicroscopy through a multicore fiber using a static multispectral hologram for wavefront shaping	10.1117/12.3042876
+564399	Improving optical performance of multicomponent optomechanical systems through topology optimization
+564407	Supplementary document for Wavefront shaping for the correction of cataracts - 4265462.pdf	10.6084/m9.figshare.11282939.v1
+564409	A study on initial condition of topology optimization for three dimensional optical waveguide devices
+564422	7 Optimized sensing in complex scattering environments by wavefront shaping : Supplementary information
+564423	Supplementary document for Model-based wavefront shaping microscopy - 4759422.pdf	10.6084/m9.figshare.12783245.v2
+564436	Millisecond vectorial wavefront shaping through scattering media via full transmission-matrix measurement	10.1103/t85q-16jp
+564440	Design of optical waveguide devices based on topology optimization method using beam propagation analysis
+564456	C-3-71 Topology optimization for 3-dimensional optical waveguide devices based on function expansion method
+564488	Wavefront Shaping in the realm of Nonlinear Microscopy: prospects for label-free deep imaging in scattering media
+564507	Initial structures of function-expansion-based topology optimization for three dimensional optical waveguide devices
+564547	A study on expansion functions in function-expansion-based topology optimization design of three-dimensional optical wav
+564565	Author Correction: Optical reciprocity induced wavefront shaping for axial and lateral shifting of focus through a scatt	10.1038/s41598-022-12515-8
+564586	Large field of view multi-point light focusing in strongly perturbed scattering media based on non-dominated bat algorit	10.1016/j.optcom.2024.130592
+564612	Supplementary document for Limiting the incident NA for optimal wavefront shaping through anisotropic scattering media -	10.6084/m9.figshare.13856930.v2
+564633	Feedback-based wavefront shaping for weak light with lock-in beat frequency detection: publisher's note.	10.1364/ol.478115
+564664	Dynamic-range-expanded quantitative phase imaging	10.1364/3d.2020.jth4d.5
+564669	Do Macroscopic Changes Affect Mesoscopic Light Transport?	10.1364/noma.2022.noth1e.7
+564673	Wavefront Shaping For Measurements Through Diffusing Phase Boundaries	10.1364/fio.2016.fw2h.1
+564677	Guidestar-free wavefront shaping	10.1364/fio.2020.fw5f.2
+564679	Wavefront shaping for intraocular scattering correction	10.1364/isa.2021.itu1d.2
+564681	Far field focusing of scattered light for out-of-sight LIDAR applications	10.1364/cosi.2019.cm2a.3
+564682	Double-pass wavefront shaping for vision through cataracts	10.1364/aoms.2020.oth5b.3
+564686	Non-invasive and noise-robust confocal wavefront shaping	10.1117/12.3000340
+564687	Fast wavefront shaping using optical gradient descent optimization	10.1364/cosi.2025.cm1a.1
+564690	An accelerated T-matrix method for simulating the focusing of light in tissue using arbitrary wavefronts	10.1117/12.3098527
+564695	Motion-Based Subwavelength Field Imaging Through a Heavily Scattering Random Medium	10.1364/fio.2025.fth3d.2
+564697	Focusing of Light Beams through Turbid Media by Feedback-based Wavefront Shaping	10.1364/math.2017.mm4c.3
+564698	Computational Wavefront Shaping with Epi-mode 3D Refractive Index Microscopy	10.1364/cosi.2023.cw4b.5
+564702	Retrieving Masked Signal Through Tracking and Wavefront Shaping	10.1364/cleo_at.2022.atu4k.1
+564703	Analyzing multi-conjugate wavefront shaping corrections	10.1364/cosi.2025.cm1a.2
+564707	Simultaneous Optimization of Multiple Hidden Fluorescent Targets with Wavefront Shaping	10.1364/cleo_at.2023.atu4q.2
+564718	Flow-Field Measurements Through Phase-Boundaries Using Wavefront Shaping	10.1364/fio.2015.ftu5d.3
+564721	OCT-Based Wavefront Shaping: Towards OCT Image Enhancement and Depth-Selective Focusing	10.1364/aio.2018.aw2a.3
+564722	High-speed photoacoustic-guided wavefront shaping with a real-valued intensity transmission matrix	10.1117/12.2615878
+564726	Focused and controllable optical delivery in complex media using wavefront shaping	10.1364/pibm.2017.t4a.1
+564727	Wavefront optimization using non-linear feedback from upconverting nanoparticles	10.1364/fio.2023.jm4a.77
+564733	Guiding Photons Through the Scattering Maze: Progress and Challenges in Optical Wavefront Shaping	10.1364/acpc.2016.as3h.2
+564740	Wiener Filter Application to Wavefront Shaping Algorithm with Hadamard Matrix	10.1109/nap51477.2020.9309575
+564748	Adaptive light sheet microscopy for in vivo imaging of fluorescently labeled specimens	10.1117/12.2615709
+564757	Wavefront shaping for achieving high NA GRIN-lens-based endoscopic imaging	10.1364/ntm.2019.nt2c.4
+564763	Feedback-Assisted Wavefront Shaping for Monitoring Chemical Reactions Inside Opaque Media	10.1364/fio.2020.jm6a.16
+564765	Demonstration of a tenfold variation of light transmission through scattering media by wavefront shaping	10.1364/fio.2013.fm3c.2
+564769	Adaptive optics for wavefront shaping and analysis	10.1504/ijista.2008.021313
+564818	Wavefront shaping and optical memory effect of excised crystalline lenses: a comprehensive scattering characterization	10.1117/12.2649740
+564842	In vivo mouse tissue imaging by depth-enhanced optical coherence tomography using complex wavefront shaping	10.1364/acpc.2015.asu1i.3
+564849	Wavelens: a novel wavefront shaping assisted illumination device for in vivo fluorescence imaging of biological specimen	10.1117/12.3098034
+564859	Broadband Dispersion Optimization with a Differentiable Electromagnetic Modesolver	10.1109/ipc48725.2021.9592885
+564870	High-Fidelity and High-Speed Wavefront Shaping through Complex Media via Sparsity-Constrained Optimization	10.1364/cosi.2023.cw4b.2
+564875	Optogenetic regulation of cellular functions through an intact skull using wavefront shaping	10.1364/acpc.2015.asu1i.4
+564876	A novel adaptive optics illumination device for in vivo imaging of fluorescently labeled specimens	10.1117/12.2670906
+564883	Wavefront Shaping Through Scattering Media Using Semi-Definite Programming as a Phase Retrieval Computation Method	10.1364/math.2017.mtu2c.2
+564892	Hybrid application of complex wavefront shaping optical coherence tomography and optical clearing agents for the penetra	10.1364/acpc.2015.asu2a.158
+564910	Mesoscopic Theory of Wavefront Shaping to Focus Waves Deep Inside Disordered Opaque Media	10.1109/cleo/europe-eqec65582.2025.11111063
+564917	Wavefront shaping in complex media: From the compensation to the harnessing of disorder	10.1364/cleo_qels.2017.ftu1g.3
+564928	Application of wavefront shaping techniques for diffraction optical elements synthesis	10.1364/dh.2016.dth1e.5
+564938	Focusing light through a free-form scattering medium	10.1109/cleo/europe-eqec52157.2021.9542117
+564940	Focusing through mouse skull using wavefront shaping	10.1364/translational.2018.jw3a.19
+564949	Design of Optical Waveguide Devices Using Function-Expansion-Based Topology Optimization	10.23919/ursi-emts.2019.8931440
+564961	Navigating stable light fields through moving complex scattering media	10.1117/12.2668377
+564974	Topology Optimization Using Beam Propagation Method for Fabrication Tolerant Optical Waveguide Devices	10.23919/apmc.2018.8617529
+564990	Control of femtosecond single-filament formation via feedback-based wavefront shaping	10.1016/j.optcom.2021.126929
+564991	Enhancement of optical energy delivery through strongly scattering media by wavefront shaping techniques	10.1109/cleoe-eqec.2017.8087209
+565001	Noise-tolerant wavefront shaping in a Hadamard basis	10.1364/oe.424147
+565015	Optical Wavefront Shaping and Extinction on Small Particles, Clusters, and 3D Finite Samples	10.1109/cleo/europe-eqec65582.2025.11109526
+565054	A novel algorithm for fast and efficient multifocus wavefront shaping	10.1117/12.2291316
+565067	Wavefront shaping with Hadamard basis for soil imaging	10.1117/12.2609790
+565077	Adaptive wavefront shaping for flow-field measurements	10.1117/12.2212408
+565079	Wavefront shaping for flow-field measurements through varying phase boundaries	10.1117/12.2227052
+565084	Wavefront Shaping with Varying Degrees of Freedom	10.1109/cleo/europe-eqec65582.2025.11110955
+565101	High-resolution imaging through scattering media by integration of wavefront shaping and imaging scanning microscopy	10.1117/12.2686630
+565105	Imagining with scattered light: wavefront shaping for fluorescence imaging in complex media	10.1117/12.3016315
+565112	Fast and light-efficient wavefront shaping with a mega-pixel phase light modulator	10.1117/12.3043760
+565116	Ultrasound-mediated high-resolution optical focusing and imaging in optically scattering media	10.1109/nano.2018.8626312
+565121	Wavefront corrections over large fields of view via beam cone tomography	10.1117/12.3039528
+565141	Focusing light into desired patterns through turbid media by feedback-based wavefront shaping	10.1007/s00340-016-6466-0
+565159	Speed-enhanced scattering compensation method with sub-Nyquist sampling.	10.1364/ol.515325
+565178	Amplitude-masked photoacoustic wavefront shaping: theory and application in flowmetry	10.1117/12.2081693
+565187	Performance improvement of the feedback-based wavefront shaping in second-harmonic generation	10.1364/josab.425215
+565190	Thermal Wavefront Shaping: Application in Fluorescent Microscopy	10.1109/cleo/europe-eqec57999.2023.10232804
+565210	High-speed optical imaging and sensing for scattering biological systems	10.1117/12.3082397
+565233	Experimental Characterizing The Complex Light Scattering Properties of Finite Objects By Mutual Scattering	10.1109/cleo/europe-eqec57999.2023.10232304
+565235	High-fidelity, high-speed wavefront shaping by leveraging complex media	10.1117/12.3002657
+565237	Wavefront shaping and optical memory effect in ex-vivo cataractous crystalline lenses	10.1117/12.3004492
+565238	Multicolor Wavefront Shaping	10.1109/cleo/europe-eqec65582.2025.11111046
+565239	Accelerating complex wavefront shaping with line-scanning holography using digital micromirror devices	10.1117/12.3048288
+565255	Cross-sectional imaging through scattering media by quantum-mimetic optical coherence tomography with wavefront shaping	10.1088/2040-8986/abc8df
+565264	Adaptive optics based on neural wavefront shaping for two-photon microscopy	10.1117/12.3098829
+565266	Recent development in wavefront shaping-enabled optical focusing and its application towards deep-tissue single neuron s	10.1117/12.2574028
+565267	Ultra-wide field-of-view optical focusing with high-speed complex wavefront shaping	10.1364/jsapo.2024.16p_a37_5
+565268	A new 3D imaging technology through a diffuser using structured illumination	10.1117/12.2542985
+565285	Adaptive central moment descent for broadband scattered light manipulation.	10.1364/ol.567252
+565299	Online and noise-resilient estimation of the transmission matrix for wavefront shaping through dynamic scattering media	10.1117/12.2608792
+565317	Monte Carlo simulation of interferometric measurement and wavefront shaping under influence of shot noise and camera noi	10.1088/2515-7647/adad22
+565323	Phase Retrieval Approach for Transmission Matrix Identification in Polytetrafluoroethylene (PTFE)	10.2478/lpts-2025-0037
+565331	Wavefront shaping using thermo-optics	10.1117/12.3008739
+565342	Broadband Antenna-coupled THz Quantum Cascade Laser Frequency Combs With Inverse-designed Waveguide Facets	10.1109/irmmw-thz57677.2023.10298890
+565354	Unveiling the Relationship Between Amplitude-only Transmission Matrix and Third-Order Correlation of Light Fields in Wav
+565355	Quantum fluctuation recovery through scattering media.	10.1364/oe.574309
+565368	Optimized sensing in complex scattering environments by wavefront shaping
+565369	Toward optical correction of cataract opacities	10.1111/aos.16560
+565376	Reference-free transmission matrix retrieval and rapid focusing through scattering media via self-correcting goal optimi	10.1364/oe.581130
+565383	Beam Formation and Vernier Steering Off of a Rough Surface	10.3390/mi12080871
+565387	Computational wavefront shaping for coherent nonlinear microscopy using the nonlinear distortion operator	10.1117/12.3007809
+565407	High-precision wavefront shaping based on high-pass filtering.	10.1364/ol.554451
+565424	PhD Thesis: "Ad-hoc control of scattering for adaptive opaque lenses"
+565430	Influences of experimental parameters on characteristics of focusing through scattering media by wavefront shaping	10.1063/1.5098363
+565450	Optical wavefront shaping for the enhancement of Raman signal in scattering media	10.1117/12.2213625
+565457	Controlling the Propagation of Light through a Scattering Medium by Spatio-Temporal Wavefront Shaping	10.2184/lsj.41.8_613
+565481	Conjugate adaptive optics with remote focusing for three-dimensional focusing through scattering media
+565495	Sensing the Position of a Single Scatterer in an Opaque Medium by Mutual Scattering	10.1364/oe.482472
+565533	Delivering Broadband Light Deep into Diffusive Media	10.1109/cleo/europe-eqec57999.2023.10232038
+565581	Understanding multiconjugate wavefront-shaping corrections	10.1117/12.3043007
+565583	Area expansion effect of glare suppression with low-transmittance eigenchannels of transmission matrices	10.1117/12.3005956
+565587	Multifocus imaging via polarization wavefront shaping	10.1117/12.2546543
+565591	A computational framework for investigating the feasibility of focusing light in biological tissue via photoacoustic wav	10.1117/12.2656075
+565597	Accelerated Hadamard-Based Wavefront Shaping for Deep-Focusing in Scattering Media via Speckle Variance	10.1109/jphot.2026.3683155
+565598	Feedback-type wavefront shaping multi-point light focusing technology based on phase superposition algorithm	10.1117/12.2603113
+565615	Rapid focusing of light through turbid water based on a digital micromirror device.	10.1364/ao.542780
+565617	Nanosecond wavefront shaping to focus through agitated turbid media
+565633	Light focusing through dynamic media via real-valued intensity transmission matrix	10.1364/oe.580537
+565640	Rapid fluorescent wavefront shaping using incoherent power iterations	10.1117/12.2647605
+565684	Glare suppression focusing method for high polarization purity focus generation.	10.1364/ol.565172
+565719	Theranostic-Guided UV-A Light Corneal Wavefront Photo-Reshaping for Presbyopia Correction: A Preclinical Study	10.1002/jbio.202400462
+565720	A phase correction technique for spatial light modulators based on Mach-Zehnder interferometry	10.1117/12.3089568
+565733	Correction quality criterion for DOPC guide-stars	10.1117/12.3016732
+565734	Numerical study of reflection based energy density enhancement in turbid media via wavefront shaping	10.1364/boe.591736
+565753	Overcoming light scattering with high optical nonlinearity
+565760	Wavefront shaping to correct intraocular scattering	10.1117/12.2290388
+565769	Wavefront shaping assisted design of spectral splitters and solar concentrators: SpliCons	10.1038/s41598-021-82110-w
+565778	SLM-Microscopy: Wavefront Shaping for Microscopy with Spatial Light Modulators	10.1364/fio.2009.ftuu1
+565790	Feedback-based wavefront shaping for weak light with lock-in beat frequency detection.	10.1364/ol.467435
+565805	Learning wavefront shaping through reinforcement learning in a simulation environment	10.1117/12.2650698
+565806	Modeling scattering matrix containing evanescent modes for wavefront shaping applications in disordered media
+565807	Inverse Optical Waveguide Analysis: Leveraging Intensity Distributions to Infer Waveguide Structures	10.1109/lpt.2024.3387086
+565815	Low-power coherent light and wavefront shaping for reducing photobleaching effect in fluorescence-based imaging	10.1117/12.3011104
+565863	Time-reversed ultrasonically encoded (TRUE) optical focusing through highly scattering ex vivo human cataractous lenses 	10.1117/12.2508994
+565883	Imaging through scattering medium based on lensless Fourier transform digital holography	10.1117/12.2617699
+565910	Mesoscopic theory of optical wavefront shaping to focus deep inside opaque media	10.1051/epjconf/202533505005
+565958	A Hybrid Zernike-Lyapunov Framework for Aberration-Based Statistical Wavefront Reconstruction of Chaotic Optical Surface	10.2139/ssrn.5429280
+565975	High efficiency programmable CGH using DMD generated masks	10.1117/12.2523030
+565981	Focusing scattered light through live tissue with channel-selected wavefront shaping	10.1364/boe.603402
+566025	Towards enhanced resolution in reflection-mode light scattering microscopy	10.1088/2515-7647/ae6763
+566029	Two-photon excitation microscopy through scattering media using digital optical phase conjugation (DOPC)	10.1117/12.3017924
+566039	Target-surface multiplexed quantitative dynamic phase microscopic imaging based on the transport-of-intensity equation.	10.1364/ao.500682
+566042	Largest eigenvalue statistics of wavefront shaping in complex media
+566076	Approaching the optimum focusing of diffused light through scattering media with iterative wavefront shaping by a probab	10.21203/rs.3.rs-1198374/v1
+566095	Wavefront Shaping for Fast Focusing Light through Scattering Media Based on Parallel Wavefront Optimization and Superpix	10.1088/0256-307x/37/2/024202
+566097	High fidelity generation of complex optical field through scattering medium with iterative wavefront optimization
+566107	Scattering medium: randomly packed pinhole cameras
+566132	Customizing the optical memory effect with wavefront shaping	10.1117/12.2619708
+566139	Scattering matrix tomography: volumetric deep imaging with digital wavefront corrections	10.1117/12.3006052
+566149	Structured light-assisted wavefront shaping for enhanced and precise sensing	10.1117/12.3040548
+566154	Hybrid iterative wavefront shaping for high-speed focusing through scattering media	10.1117/12.2211434
+566157	Inverse theory of wavefront shaping in nonlinear scattering media	10.1038/s41467-026-72537-y
+566169	Fast dynamic wavefront correction for multi-photon microscopy with a high resolution MEMS phase-only modulator
+566172	Phase-optimization wavefront shaping simulations in two-dimensional scattering media based on Maxwell's equations	10.1117/12.2526701
+566175	Time-reversal focusing of ultrashort pulses through thin scattering media.	10.1364/oe.449585
+566180	Fast optimization wavefront shaping with acousto-optic deflectors (Conference Presentation)	10.1117/12.2290630
+566186	Research on light focusing through scattering media based on super-pixel modulation	10.1117/12.3077832
+566187	Multi-spectral PSF engineering through a complex medium with a transmission matrix approach (Conference Presentation)	10.1117/12.2506552
+566192	Feature-domain phase retrieval for high-fidelity computational microscopy	10.1117/12.3074374
+566210	Simulating light transmission and wavefront shaping in turbid media with a T-matrix method.	10.1364/oe.578630
+566217	A handheld adaptive optics device for personalized visual evaluation	10.1117/12.2648339
+566258	Focusing Coherent Light through Volume Scattering Phantoms via Wavefront Shaping	10.3390/s23208397
+566272	Applying sub-Nyquist sampling in optical time-reversal-based wavefront shaping to boost targeted light transport through	10.1117/12.2287064
+566281	Looking inside a 3D scattering medium to observe the 3D spatially-resolved optical energy density that is enhanced by wa	10.1109/cleoe-eqec.2017.8087589
+566291	Ultrasound-Induced Light Focusing Inside Scattering Media	10.1109/cleo/europe-eqec57999.2023.10232152
+566295	Unlocking mode programming with multi-plane light conversion using computer-generated hologram optimisation	10.1088/2515-7647/ad9209
+566312	Developing Wavefront Shaping Techniques for Focusing through Highly Dynamic Scattering Media	10.7936/k7js9pv1
+566334	Synergy of light and sound for deep-tissue optical imaging and focusing	10.1121/1.5101506
+566339	Retinal image quality through an operating microscope with wavefront shaping extended depth of focus intraocular lens in	10.1016/j.ajo.2024.04.028
+566353	Enhanced deep depth of light for Raman spectroscopy using wavefront shaping (Conference Presentation)	10.1117/12.2306802
+566363	Wavefront shaping microscopy: Controlling scattered light for deep tissue imaging	10.3990/1.9789036550178
+566391	THz Photonics	10.1201/b13886-11
+566760	Topology Optimization Approaches for Nanophotonic Applications
+567309	Satisfying solutions to inverse design problems in photonics
+567473	C-14-17 Tomographic Imaging Using Photonically Generated Low-coherence Terahertz Sources
+568610	DATASHEET - Wavefront shaping to improve beam quality: converting a speckle pattern into a Gaussian spot	10.5281/zenodo.4964616
+569141	Adaptive finite element method in nanophotonic simulations	10.1063/1.4992551
+569331	Datasets for Deep Imaging Inside Scattering Media Through Virtual Spatiotemporal Wavefront Shaping - Hyperspectral Refle	10.5281/zenodo.8231064
+570339	Metasurface-based THz Quantum Cascade Lasers	10.1017/9781108552066.011
+570628	Mesoscopic Theory of Wavefront Shaping to Focus Waves inside Disordered Media	10.48550/arxiv.2410.10487
+570909	Controlled light scattering of a single nanoparticle by wavefront shaping	10.48550/arxiv.2204.08264
+571866	Shared-aperture multitasking Pancharatnam-Berry phase dielectric nanoantenna array	10.1364/cleo_qels.2017.ftu4g.2
+574979	Optische Antennen	10.1002/piuz.200590077
+575525	Broadband conversion of higher order LP 0, m modes to Gaussian beams using silica binary phase plates	10.1364/oe.582483
+576096	Fluorescent response of dye-filled suspended-core microstructured polymer optical fiber	10.1364/ao.48.000g64
+585087	Wavefront Shaping for nonlinear Microscopy
+585812	Two-dimensional organization of a large number of stationary optical filaments by adaptive wave front control	10.1007/s00340-007-2906-1
+586300	Optimizing light storage in scattering media with the dwell-time operator	10.1103/physrevlett.123.243901
+586777	Online learning of the transmission matrix of dynamic scattering media	10.1364/optica.479962
+586994	Matricial approach for field correlation and temporal control of light propagation through strongly scattering media	10.70675/d6398519z224az41bczbf42z53b35fd0ee15
+587143	Zero-order suppression for two-photon holographic excitation	10.1364/ol.39.005953
+587178	Calibration of an adaptive microscope using phase diversity	10.1117/12.908632
+588122	Matricial approaches for spatio-temporal control of light in multiple scattering media	10.70675/8d20b43dz92eez487czb223z2742ded5b0e5
+588246	Control of scattered coherent light and photoacoustic imaging : toward light focusing in deep tissue and enhanced, sub-a	10.70675/d6bf5dd9z47cdz4711zb715z761cf1245749
+588887	Development of time-stretch terahertz waveform recorders for high repetition rate accelerator-based light sources	10.70675/1a98e53fzc74ez449dzb751ze1499f5e288a
+588990	Shaping light in resonant disordered media	10.70675/4bba86c6z3a2ez4d9dza524zdff855d1baa0
+589145	Evaluation of the interaction between waveguides and holograms for the development of directional emitters for Augmented	10.70675/6cb809c5z7b4fz4dd2z90a2z83639e5deba3
+590088	Exploiting the Time-Reversal Operator for Adaptative Optics, Selective Focusing and Scattering Pattern Analysis	10.1364/qels.2012.qf3h.3
+590204	Controlling Light Through Optical Disordered Media : Transmission Matrix Approach	10.1088/1367-2630/13/12/123021
+592213	Threading light through dynamic complex media
+605262	Adaptive coded illumination Fourier ptychography microscopy based on physical neural network	10.48550/arxiv.2304.10167
+609764	Design of nanobeam cavity with inverse objective-first algorithm	10.1109/siu.2018.8404685
+611490	Computational Spectroscopy via Large Aperture Meta-Optics	10.1364/cleo_si.2023.sth4g.5
+612323	Light field manipulation using micrometer-scale diffractive surfaces fabricated by two-photon nanolithography.	10.1364/ol.560665
+612345	Wavefront Coding for Accommodation-Invariant Near-Eye Displays	10.48550/arxiv.2510.12778
+613022	Multifocal microscopy for functional imaging of neural systems	10.1117/1.nph.11.s1.s11515
+613940	Topology-optimized microchannel active cooling for high-power diffraction gratings	10.1117/12.3074726

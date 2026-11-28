@@ -1,0 +1,718 @@
+1608	Introduction to THz Wave Photonics	10.1007/978-1-4419-0978-7
+3010	The 2023 terahertz science and technology roadmap	10.1088/1361-6463/acbe4c
+3123	Roadmap on optical security	10.1088/2040-8978/18/8/083001
+3745	7 terahertz broadband GaP electro-optic sensor	10.1063/1.118691
+3985	Performing optical logic operations by a diffractive neural network	10.1038/s41377-020-0303-2
+4552	Deep Neural Network Inverse Design of Integrated Photonic Power Splitters	10.1038/s41598-018-37952-2
+4935	Intelligent nanophotonics: merging photonics and artificial intelligence at the nanoscale	10.1515/nanoph-2018-0183
+5478	Beyond the Pixel-Wise Loss for Topology-Aware Delineation	10.1109/cvpr.2018.00331
+7356	Seeking the Ultimate Nanolaser	10.1126/science.1131322
+7869	Transmission matrix of a scattering medium and its applications in biophotonics	10.1364/oe.23.012648
+9306	Inverse design of photonic crystals through automatic differentiation	10.1021/acsphotonics.0c00327
+11825	Nanophotonic inverse design with SPINS: Software architecture and practical considerations	10.1063/1.5131263
+13053	Inverse design of digital nanophotonic devices using the adjoint method	10.1364/prj.383887
+17572	Recent Progress and Future Prospect of Photonics-Enabled Terahertz Communications Research	10.1587/transele.e98.c.1060
+21571	Optoelectronic frequency-modulated continuous-wave terahertz spectroscopy with 4 THz bandwidth	10.1038/s41467-021-21260-x
+25123	Terahertz Photonics: Optoelectronic Techniques for Generation and Detection of Terahertz Waves	10.1109/jlt.2008.927614
+27710	Inverse design of photonic devices with strict foundry fabrication constraints	10.1021/acsphotonics.2c00313
+29064	Metasurface-Based Optical Logic Operators Driven by Diffractive Neural Networks	10.1002/adma.202308993
+30314	Direct retrieval of Zernike-based pupil functions using integrated diffractive deep neural networks	10.1038/s41467-022-35349-4
+31580	Designing integrated photonic devices using artificial neural networks	10.1364/oe.27.029620
+31926	Generative Deep Learning Model for Inverse Design of Integrated Nanophotonic Devices	10.1002/lpor.202000287
+32762	NeuWS: Neural wavefront shaping for guidestar-free imaging through static and dynamic scattering media	10.1126/sciadv.adg4671
+33729	Antenna Integrated THz Uni-Traveling Carrier Photodiodes	10.1109/jstqe.2017.2725444
+35587	Upper bound on the diffraction efficiency of phase-only fanout elements	10.1364/ao.31.000027
+37891	Coherent terahertz photonics.	10.1364/oe.21.022988
+40149	THz Systems Exploiting Photonics and Communications Technologies	10.1109/jmw.2022.3228118
+43148	Deep Learning Enabled Design of Complex Transmission Matrices for Universal Optical Components	10.1021/acsphotonics.0c01481
+44015	Inverse Design for Silicon Photonics: From Iterative Optimization Algorithms to Deep Neural Networks	10.3390/app11093822
+45463	Designing integrated photonic devices using artificial neural networks.	10.1364/oe.27.029620
+45852	A Review on Terahertz Technologies Accelerated by Silicon Photonics	10.3390/nano11071646
+46330	Focusing light through scattering media by transmission matrix inversion.	10.1364/oe.25.027234
+46336	Anti-scattering light focusing by fast wavefront shaping based on multi-pixel encoded digital-micromirror device	10.1038/s41377-021-00591-w
+50358	Focusing light through scattering media by reinforced hybrid algorithms	10.1063/1.5131181
+53112	Genetic-algorithm-based deep neural networks for highly efficient photonic device design	10.1364/prj.416294
+54330	Digital nanophotonics: the highway to the integration of subwavelength-scale photonics	10.1515/nanoph-2020-0494
+58513	Large-area traveling-wave photonic mixers for increased continuous terahertz power	10.1063/1.1884262
+59014	Optimal efficiency of focusing diffused light through scattering media with iterative wavefront shaping	10.1063/5.0085943
+63171	Design and measurement of matched wire bond and flip chip interconnects for D-band system-in-package applications	10.1109/mwsym.2011.5972851
+63975	Visualization of the spatial-temporal evolution of continuous electromagnetic waves in the terahertz range based on phot	10.1364/optica.1.000365
+66619	Adaptive optical focusing through perturbed scattering media with a dynamic mutation algorithm	10.1364/prj.412884
+66782	Adaptive optical focusing through perturbed scattering media with dynamic mutation algorithm	10.1364/prj.412884
+71299	Travelling-wave photonic mixers for increased continuous-wave power beyond 1 THz	10.1088/0268-1242/20/7/006
+73491	Recent progress of continuous-wave terahertz systems for spectroscopy, non-destructive testing, and telecommunication	10.1117/12.2290207
+73871	Simulated annealing optimization in wavefront shaping controlled transmission.	10.1364/ao.57.006233
+74851	The Intelligent Design of Silicon Photonic Devices	10.1002/adom.202301337
+75454	Topological inverse design of nanophotonic devices with energy constraint	10.1364/oe.421202
+76871	Analysis of Deep Neural Network Models for Inverse Design of Silicon Photonic Grating Coupler	10.1109/jlt.2021.3057473
+76891	NeurOLight: A Physics-Agnostic Neural Operator Enabling Parametric Photonic Device Simulation	10.48550/arxiv.2209.10098
+78008	Multi-objective optimization genetic algorithm for multi-point light focusing in wavefront shaping.	10.1364/oe.27.036459
+78019	Artificial intelligence-assisted light control and computational imaging through scattering media	10.1142/s1793545819300064
+78740	Towards THz integrated photonics	10.1038/nphoton.2010.169
+80199	A comparative study of optimization algorithms for wavefront shaping	10.1142/s1793545819420021
+81214	Mobile THz communications using photonic assisted beam steering leaky-wave antennas.	10.1364/oe.427575
+82929	Orbital angular momentum mode logical operation using optical diffractive neural network	10.1364/prj.432919
+83621	Software-defined nanophotonic devices and systems empowered by machine learning	10.1016/j.pquantelec.2023.100469
+84989	A thorough study on genetic algorithms in feedback-based wavefront shaping	10.1142/s1793545819420045
+86019	Automated Design of Complex Dynamic Systems	10.1371/journal.pone.0086696
+87603	Research on intelligent algorithms for amplitude optimization of wavefront shaping.	10.1364/ao.56.003240
+88340	Deep Neural Network Inverse Design of Integrated Nanophotonic Devices.	10.48550/arxiv.1809.03555
+88838	Improving Fabrication Fidelity of Integrated Nanophotonic Devices Using Deep Learning	10.48550/arxiv.2303.12136
+91843	Machine learning classification for field distributions of photonic modes	10.1038/s42005-018-0060-1
+94543	THz Measurements, Antennas, and Simulations: From the Past to the Future	10.1109/jmw.2022.3216210
+98467	Bayesian Optimization With Improved Scalability and Derivative Information for Efficient Design of Nanophotonic Structur	10.1109/jlt.2020.3023450
+100670	Multi-task topology optimization of photonic devices in low-dimensional Fourier domain via deep learning	10.1515/nanoph-2022-0361
+101792	Inverse design of nanophotonic devices using generative adversarial networks	10.1016/j.engappai.2022.105259
+104103	Validation and characterization of algorithms and software for photonics inverse design	10.1364/josab.506412
+107372	Intelligent algorithms: new avenues for designing nanophotonic devices [Invited]	10.3788/col202119.011301
+107504	Photonic-dispersion neural networks for inverse scattering problems	10.1038/s41377-021-00600-y
+108524	Inverse design of a nano-photonic wavelength demultiplexer with a deep neural network approach	10.1364/oe.462038
+108701	Modal classification in optical waveguides using deep learning	10.1080/09500340.2018.1552331
+108883	Metasurface empowered lithium niobate optical phased array with an enlarged field of view	10.1364/prj.463118
+110320	Physics constrained unsupervised deep learning for rapid, high resolution scanning coherent diffraction reconstruction	10.1038/s41598-023-48351-7
+111121	Photonic Terahertz-Wave Generation Using Slot-Antenna-Integrated Uni-Traveling-Carrier Photodiodes	10.1109/jstqe.2017.2657678
+111319	Towards Practical Terahertz Imaging System With Compact Continuous Wave Transceiver	10.1109/jlt.2021.3092779
+111605	Optical multi-beam steering and communication using integrated acousto-optics arrays	10.1038/s41467-025-59831-x
+112251	Overview of Millimeter and Terahertz Wave Application Research	10.53829/ntr200903sf1
+115191	Advances in Terahertz Communications Accelerated by Photonics Technologies	10.23919/ps.2019.8818026
+117622	Intensity-only measurement of partially uncontrollable transmission matrix: demonstration with wave-field shaping in a m	10.1364/oe.24.018631
+117655	Interleaved segment correction achieves higher improvement factors in using genetic algorithm to optimize light focusing	10.1088/2040-8986/aa84dc
+118356	Learning-based chosen-plaintext attack on diffractive-imaging-based encryption scheme	10.1016/j.optlaseng.2019.105979
+119247	Semiconductor-based terahertz photonics for industrial applications	10.1364/ofc.2017.w4b.4
+121016	Data-Efficient Machine Learning Algorithms for the Design of Surface Bragg Gratings	10.1021/acsaom.3c00198
+123425	Compact and stable THz vector spectroscopy using silicon photonics technology.	10.1364/oe.22.007178
+125065	Edge-coupled membrane terahertz photonic transmitters based on metal-semiconductor-metal traveling-wave photodetectors	10.1063/1.1533846
+125133	Device saturation behavior of submillimeter-wave membrane photonic transmitters	10.1109/lpt.2004.823774
+126809	Physics-based neural network for non-invasive control of coherent light in scattering media.	10.1364/oe.465702
+126819	Edge enhancement through scattering media enabled by optical wavefront shaping	10.1364/prj.388062
+126988	Deep Learning Analysis of Polaritonic Wave Images	10.1021/acsnano.1c07011
+128650	Continuous-wave THz vector imaging system utilizing two-tone signal generation and self-mixing detection.	10.1364/oe.25.020718
+128669	Integrated Circuits for Terahertz Communication Beyond 100 GHz: Are We There Yet?	10.1109/iccw.2019.8757165
+128894	Smart and Rapid Design of Nanophotonic Structures by an Adaptive and Regularized Deep Neural Network	10.3390/nano12081372
+129060	AI-driven photonics: Unleashing the power of AI to disrupt the future of photonics	10.1063/5.0220766
+130711	Nanophotonics-enabled optical data storage in the age of machine learning	10.1063/5.0065634
+133800	Progress and opportunities in the development of nonmechanical beam steering for electro-optical systems	10.1117/1.oe.58.12.120901
+134100	A review of automation of laser optics alignment with a focus on machine learning applications	10.1016/j.optlaseng.2023.107923
+134179	Inverse Design of Photonic Systems	10.1002/lpor.202300500
+135698	Efficient optimization of SHG hotspot switching in plasmonic nanoantennas using phase-shaped laser pulses controlled by 	10.1364/oe.26.033678
+136977	Parameter-free optimization algorithm for iterative wavefront shaping.	10.1364/ol.427215
+138967	Novel neural network based optimization approach for photonic devices	10.1007/s11082-013-9869-8
+139061	Machine learning enables design of on-chip integrated silicon T-junctions with footprint of 1.2 μm×1.2μm	10.1016/j.nancom.2020.100312
+139063	Side-lobe level reduction in bio-inspired optical phased-array antennas.	10.1364/oe.25.030105
+139150	Design and optimization of optical passive elements using artificial neural networks	10.1364/josab.36.000999
+139296	Deep Inverse Photonic Design: A Tutorial	10.2139/ssrn.4204784
+141193	Illustrated tutorial on global optimization in nanophotonics	10.1364/josab.506389
+142274	An improved aperiodic OPA design based on large antenna spacing	10.1016/j.optcom.2020.125852
+142753	High-speed single-shot optical focusing through dynamic scattering media with full-phase wavefront shaping.	10.1063/1.5009113
+145238	Inverse design of nano-photonic wavelength demultiplexer with a deep neural network approach	10.1364/oe.462038
+148947	Transmission matrix approaches for nonlinear fluorescence excitation through multiple scattering media.	10.1364/ol.43.002831
+148968	Intelligently optimized digital optical phase conjugation with particle swarm optimization	10.1364/ol.381930
+151806	Pulsed free space two-port photonic vector network analyzer with up to 2 THz bandwidth.	10.1364/oe.418120
+153136	Integrated photonic THz transmitter employing ultra-broadband travelling-wave 1.55 /spl mu/m photodetectors	10.1109/mwp.2002.1158862
+154049	Inverse design meets nanophotonics: From computational optimization to artificial neural network	10.1016/b978-0-323-85796-3.00001-9
+157902	Broadband photonic terahertz-wave emitter integrating uni-traveling-carrier photodiode and self-complementary planar ant	10.1117/1.oe.53.3.031209
+158409	Gradient-probability-driven discrete search algorithm for on-chip photonics inverse design.	10.1364/oe.432313
+159299	High-Speed Duplex Free Space Optical Communication System Assisted by a Wide-Field-of-View Metalens	10.1021/acsphotonics.3c00363
+159395	Incorporating Directionality in Transversal-Resonator-Based Bandpass Filters With Tunable Transfer Function Characterist	10.1109/tcsi.2023.3320036
+160248	Characterization of Sub-THz Photonic-Transmitters Based on GaAs-AlGaAs Uni-Traveling-Carrier Photodiodes and Substrate-R	10.1109/lpt.2008.926855
+162581	Long-distance pattern projection through an unfixed multimode fiber with natural evolution strategy-based wavefront shap	10.1364/oe.462275
+162584	Focusing light through multimode fibres using a digital micromirror device: a comparison study of non-holographic approa	10.1364/oe.420718
+164521	Continuous-wave terahertz field imaging based on photonics-based self-heterodyne electro-optic detection.	10.1364/ol.38.002307
+165445	Key Roles of Plasmonics in Wireless THz Nanocommunications-A Survey	10.3390/app9245488
+165454	High-Speed and Cost-Effective Reflective Terahertz Imaging System Using a Novel 2D Beam Scanner	10.1109/jlt.2020.2988890
+165721	Photonics-Aided THz-Wireless Transmission over 4.6 km Free Space by Plano-Convex Lenses
+172879	Terahertz Communications Technologies Based on Photonic and Electronic Approaches
+173488	300 GHz Photonic Self-Mixing Imaging-System with vertical illuminated Triple-Transit-Region Photodiode Terahertz Emitter	10.1109/mwp.2019.8892098
+174083	Machine-learning-assisted photonic device development: a multiscale approach from theory to characterization	10.1515/nanoph-2025-0049
+174150	Empowering nanophotonic applications via artificial intelligence: pathways, progress, and prospects	10.1515/nanoph-2024-0723
+174158	Optoelectronic Heterodyne THz Receiver for 100-300 GHz Communication Links	10.1109/access.2024.3366448
+176310	Machine-learning-based beam steering in a hybrid plasmonic nano-antenna array	10.1364/josab.458574
+182429	300-GHz Intermodulation/Noise Characterization Enabled by a Single THz Photonics Source	10.1109/lmwc.2020.3020817
+182652	Design and analysis of guided modes in photonic waveguides using optical neural network	10.1016/j.ijleo.2020.165785
+182730	Deep learning methods for solving non-uniqueness of inverse design in photonics	10.1016/j.optcom.2023.130122
+182764	Arrayed uni-traveling-carrier photodiodes for pulsed THz wave beam steering	10.1109/mwp53341.2021.9639421
+183013	Opto-intelligence spectrometer using diffractive neural networks	10.1515/nanoph-2024-0233
+184853	Photonically enabled communication systems beyond 1000 GHz	10.1109/mwp.2008.4666633
+190686	Nanostructured Photonic Power Splitter Design via Convolutional Neural Networks	10.23919/cleo.2019.8750271
+190865	Semiconductor-Based Terahertz Photonics for Industrial Applications	10.1109/jlt.2017.2786260
+191275	New concepts for a Photonic Vector Network Analyzer based on THz heterodyne phase-coherent techniques
+191283	Breakthroughs in Photonics 2013: Terahertz Wave Photonics	10.1109/jphot.2014.2309648
+191823	Universal deep learning representation of effective refractive index for photonics channel waveguides	10.1364/josab.36.002636
+192175	Ultra-high-resolution software-defined photonic terahertz spectroscopy	10.1364/optica.397506
+192277	Terahertz photodiode integration with multi-octave-bandwidth dielectric rod waveguide probe.	10.1364/ol.504354
+192354	High-power UTC-photodiodes for an optically pumped subharmonic terahertz receiver.	10.1364/oe.470375
+192487	Multi-headed tandem neural network approach for non-uniqueness in inverse design of layered photonic structures	10.1016/j.optlastec.2024.110997
+193286	Single-shot phase diversity wavefront sensing in deep turbulence via metasurface optics	10.1038/s41566-025-01772-4
+194604	Frequency Tunability of Terahertz Photonic Transmitters	10.1063/1.2176848
+198165	A novel method of global optimisation for wavefront shaping based on the differential evolution algorithm	10.1016/j.optcom.2020.126541
+198184	Optical Cryptanalysis Method Using Wavefront Shaping	10.1109/jphot.2017.2661809
+198185	Hybrid optimization algorithm based on neural networks and its application in wavefront shaping.	10.1364/oe.424002
+198774	Efficient Hotspot Switching in Plasmonic Nanoantennas using Phase-shaped Laser Pulses controlled by Neural Networks	10.1364/oe.26.033678
+199272	White light three-dimensional imaging using a quasi-random lens.	10.1364/oe.426021
+199924	Deep learning-based hyperspectral image reconstruction from emulated and real computed tomography imaging spectrometer d	10.1117/1.oe.61.5.053103
+201962	Terahertz balanced self-heterodyne spectrometer with SNR-limited phase-measurement sensitivity.	10.1364/oe.23.026689
+202400	Design of multi-parameter photonic devices using machine learning pattern recognition	10.1117/12.2559583
+202402	Planar 0.05-1.1 THz Laminate-Based Transition Designs for Integrating High-Frequency Photodiodes With Rectangular Wavegu	10.1109/jlt.2018.2885647
+202694	Framework for Expediting Discovery of Optimal Solutions with Blackbox Algorithms in Non-Topology Photonic Inverse Design	10.1021/acsphotonics.1c01819
+202859	Robust Photonic Terahertz Vector Imaging Scheme Using an Optical Frequency Comb	10.1109/jlt.2022.3146438
+205365	Sub-THz Photonic-Transmitters Based on Separated-Transport-Recombination Photodiodes and a Micromachined Slot Antenna	10.1109/lpt.2007.897439
+206216	Addressing annotation and data scarcity when designing machine learning strategies for neurophotonics	10.1117/1.nph.10.4.044405
+206434	Feature-based machine learning for the efficient design of nanophotonic structures	10.1016/j.photonics.2022.101077
+206663	Image reconstruction through a nonlinear scattering medium via deep learning	10.1364/prj.523728
+209315	Bat algorithm-enabled binary optimization for scattered light focusing	10.7567/1882-0786/ab3e5a
+211228	Deep Iterative Phase Retrieval for Ptychography	10.1109/icassp43922.2022.9746811
+213332	High-resolution broadband terahertz spectroscopy via electronic heterodyne detection of photonically generated terahertz	10.1364/ol.39.005669
+213709	Inverse Design of Photonic Crystal Nanobeam Cavity Structure via Deep Neural Network
+213804	Open source evolutionary structured optimization	10.1145/3377929.3398091
+213860	Ultra-low phase-noise photonic terahertz imaging system based on two-tone square-law detection.	10.1364/oe.400405
+214687	Automated Discovery of Coupled-Mode Setups	10.1103/physrevx.15.021038
+214709	Photonic data analysis in 2050	10.1016/j.vibspec.2024.103685
+217137	THz Photonics Technology and Its Applications	10.1109/mwp.2005.203530
+217899	Automating Photonic Design with Machine Learning	10.1109/group4.2018.8478722
+218886	Comparison of denoising tools for the reconstruction of nonlinear multimodal images	10.1364/boe.477384
+221721	Wavefront shaping using simulated annealing algorithm for focusing light through turbid media	10.1117/12.2291377
+221818	Probabilistic Phase Shaping Guided Wavefront Control of Complex Media with Information-Limited Intensity Measurements	10.1002/lpor.202300110
+226931	Photonic Integrated Chips for THz Beam Steering	10.1364/acpc.2021.m5e.3
+227146	POViT: Vision Transformer for Multi-Objective Design and Characterization of Photonic Crystal Nanocavities	10.3390/nano12244401
+227389	Carrier conversion from terahertz wave to dual-wavelength near-infrared light for photonic terahertz detection in wirele	10.1364/oe.499472
+227692	Automatic Differentiation Accelerated Shape Optimization Approaches to Photonic Inverse Design in FDFD/FDTD	10.1002/lpor.202301199
+230650	Semi-Analytical Calculation of Terahertz Signal Generated from Photocurrent Radiation in Traveling-Wave Photonic Mixers	10.1007/s10762-008-9388-z
+232394	Advancing Aerospace Inspection With Terahertz Technology	10.4018/979-8-3693-1954-3.ch010
+232402	Advances in machine learning optimization for classical and quantum photonics	10.1364/josab.507268
+235615	Efficient glare suppression with Hadamard-encoding-algorithm-based wavefront shaping.	10.1364/ol.44.004067
+239637	Photonic devices for tunable continuous-wave terahertz generation and detection	10.1117/12.2045639
+240800	Components towards a photonics aided THz vector network analyzer	10.1364/ofc.2016.w4k.4
+241628	Optically controlled THz power tuning based on interference at transmission line.	10.1364/oe.423308
+241825	Inverse design for integrated photonics using deep neural network	10.1364/iprsn.2021.if3a.6
+242165	Group refractive index via auto-differentiation and neural networks	10.1038/s41598-023-29952-8
+242221	A compact SiGe D-band power amplifier for scalable photonic-enabled phased antenna arrays	10.1038/s41598-023-47908-w
+242384	Roadmap on Optics and Photonics for Security and Encryption	10.1109/access.2025.3597226
+242390	Photonic Terahertz Hyperspectral Imaging with Swept-Frequency Dual Combs	10.1002/lpor.202400696
+245752	Introduction: Terahertz Wave Photonics	10.1364/josab.26.000tw1
+246463	An On-Demand Inverse Design Method for Nanophotonic Devices Based on Generative Model and Hybrid Optimization Algorithm	10.1007/s11468-023-02075-6
+246947	Genetic-algorithm-assisted coherent enhancement absorption in scattering media by exploiting transmission and reflection	10.1364/oe.426496
+247452	Momentum-Assisted Adjoint Method for Highly Efficient Inverse Design of Large-Scale Digital Nanophotonic Devices	10.1109/jphot.2023.3240189
+251631	Dynamic mutation enhanced greedy strategy for wavefront shaping	10.1016/j.optlastec.2023.110018
+251707	High-Speed Light Focusing through Scattering Medium by Cooperatively Accelerated Genetic Algorithm	10.1364/oe.469238
+256277	Near Infrared Diode Laser THz Systems	10.5194/ars-16-167-2018
+257085	Reflection-geometry sub-terahertz-wave imaging for biological materials using an integrated photonic transceiver	10.1117/12.892526
+258084	Phase-Stretch Adaptive Gradient-Field Extractor (PAGE)	10.5772/intechopen.90361
+259237	Always-Feasible Photonic Inverse Design with a Differentiable Conditional Design Generator	10.1021/acsphotonics.4c01522
+259261	BOSON-1: Understanding and Enabling Physically-Robust Photonic Inverse Design with Adaptive Variation-Aware Subspace Opt	10.23919/date64628.2025.10993227
+259333	A physics-aware neural network for effective refractive index prediction of photonic waveguides	10.1007/s11082-024-08009-8
+259350	Inverse design of dispersion for photonic devices based on LSTM and gradient-free optimization algorithms hybridization	10.1364/josab.491490
+259625	An alternative AI-based inverse design paradigm for photonic devices	10.1016/j.optlastec.2025.112981
+260605	Metasurface empowered aliasing-free optical phase array in Lithium Niobate waveguides platform	10.1364/prj.463118
+263172	Ultra-broadband Photonic Patch Antenna	10.1109/mwsym.2006.249813
+263399	Beam Scanning Antenna with Photonically Tuned EBG Phase Shifters	10.1109/aps.2006.1711047
+264692	Integrated diode circuits for greater than 1 THz	10.18130/v3nj60
+270001	Exploring High-Performance Slow Light Grating Waveguides By Means of Deep Learning	10.1109/lpt.2022.3203475
+270292	Large-scale, high-contrast glare suppression with low-transmittance eigenchannels of aperture-target transmission matric	10.1364/ol.418934
+270294	Generation of Focal Patterns With Uniform Intensity Distribution From Speckle by Hadamard-Genetic Algorithm	10.1109/jphot.2021.3075111
+273081	Identification of spatial intensity profiles from femtosecond laser machined depth profiles via neural networks.	10.1364/oe.431441
+273150	Application of Machine Learning Methods for Identifying Wave Aberrations from Combined Intensity Patterns Generated Usin	10.3390/technologies13060212
+275260	Machine learning enhanced design and knowledge discovery for multi-junction photonic power converters	10.1038/s41598-025-16408-4
+275711	Inverse design and optimization of an aperiodic multi-notch fiber Bragg grating using neural networks.	10.1364/ao.514987
+276908	Double-beam CW THz system with photonic phase modulator for sub-THz glucose hydration sensing	10.1109/mwsym.2016.7540168
+277259	300 GHz Plasmonic Mixer	10.1109/mwp.2019.8892017
+277469	Solving the missing cone problem by deep learning	10.1117/1.ap.2.2.020501
+277638	Universal Terahertz Integrated Systems: Bridging the ‘THz’ and ‘Application’ Gap in the Next Decade	10.1109/imarc45935.2019.9118734
+279446	Miniaturized Continuous-Wave Terahertz Spectrometer With 3.6 THz Bandwidth Enabled by Photonic Integration and Microelec	10.1109/access.2024.3368912
+279552	Multi-Agent Reinforcement Learning for Inverse Design in Photonic Integrated Circuits	10.48550/arxiv.2506.18627
+279627	Stochastic and multi-objective design of photonic devices with machine learning	10.1038/s41598-024-57315-4
+279667	MAPS: Multi-Fidelity AI-Augmented Photonic Simulation and Inverse Design Infrastructure	10.23919/date64628.2025.10993033
+284640	Fast inverse design of nanophotonics using differential evolution and back-propagation	10.1016/j.optcom.2022.128155
+286723	Supervised machine learning prediction and investigation of nonlinear optical rectification in Ge/Si0.15Ge0.85 asymmetri	10.1016/j.rineng.2025.106589
+287062	All-Optical Encryption Controlled by Multiphotonic Absorption in Carbon Nanotubes	10.3390/photonics11111029
+292407	Multiple feedback based wavefront shaping method to retrieve hidden signal	10.1063/5.0094021
+300980	Photonics-based multi-spectral THz imaging using a dual-mode laser and a telecentric f-θ lens	10.1364/cleo_si.2019.stu3f.7
+301068	Photonic Integrated Chips for Millimeter-Wave and THz Beam Steering Antennas	10.1109/icton.2019.8840204
+301357	Design and Fabrication of sub-THz Steerable Photonic Transmitter 1×4 Array for Short-Distance Wireless Links	10.1109/eucnc/6gsummit51104.2021.9482473
+301394	A Quasi-Optical Testbed for Wideband THz On-Wafer Measurements	10.1109/tthz.2019.2894505
+301464	Coherent Multilayer Photonic Nanoantenna Array with off-Aperture Phase Adjustment	10.1021/acsphotonics.1c00608
+301576	BraggNet: Complex Photonic Integrated Circuit Reconstruction Using Deep Learning	10.1109/jstqe.2021.3096421
+302405	Machine learning applied to inverse systems design	10.23919/ondm54585.2022.9782836
+302770	A Semantic Segmentation Framework for Hyperspectral Imagery Based on Tucker Decomposition and 3DCNN Tested with Simulate	10.3390/rs15051399
+303117	Model-free estimation of the Cramér-Rao bound for deep learning microscopy in complex media	10.1038/s41566-025-01657-6
+303160	PIC2O-Sim: A Physics-Inspired Causality-Aware Dynamic Convolutional Neural Operator for Ultra-Fast Photonic Device FDTD 	10.48550/arxiv.2406.17810
+303487	Photonic-Enabled Terahertz Phase Arrays Using Dielectric Rod Waveguides for 6G Wireless Communications	10.1109/ims40175.2024.10600234
+303507	Terahertz On-Chip Communications With Hybrid Electronic-Photonic Interconnects	10.1109/tthz.2025.3594895
+303741	PIC2O-Sim: A physics-inspired causality-aware dynamic convolutional neural operator for ultra-fast photonic device time-	10.1063/5.0242728
+308372	Photonic Oscillators for THz Signal Generation	10.1002/9780470744857.ch4
+308701	Design of rampart slot array antenna in integrated 850GHz photonic transmitter	10.1109/apmc.2005.1606231
+310321	Inverse-designed low-index-contrast structures on silicon photonics platform for vector-matrix multiplication	10.48550/arxiv.2302.00793
+311493	Wavelength Controllable Forward Prediction and Inverse Design of Nanophotonic Devices Using Deep Learning	10.1109/ecoc48923.2020.9333397
+311990	Accurate and efficient prediction of photonic crystal waveguide bandstructures using neural networks	10.1364/optcon.485342
+312935	Feedback-based wavefront shaping based on light intensity distribution for focusing light through scattering media	10.1063/5.0050779
+312989	Neural network enabled fringe projection through scattering media.	10.1364/oe.527431
+312990	Mapping the global design space of integrated photonic components using machine learning pattern recognition	10.31219/osf.io/xmnjs
+313034	Optimized Design of Graphene Waveguide Composite Structure Pressure Sensor Based on Machine Learning	10.1109/tim.2024.3457932
+313790	Elaboration of Microstructured Subterahertz Filters Via Liga Technology and Investigation of Their Selective Properties	10.54362/1818-7919-2012-7-4-25-42
+320939	THz and IR detectors in applications : (Invited)	10.1109/caol46282.2019.9019428
+321130	The photonics and ARCoating testbeds in Nevergrad
+322324	Guest Editorial-Terahertz Technology: Bridging the Microwave-to-Photonics Gap	10.1109/tmtt.2010.2050185
+324169	Sub-THz and THz Signal Generation Using Photonic and Electronic Techniques (Invited Paper)	10.1109/imc-5g47857.2019.9160391
+324513	Development and research of sub-terahertz astronomy and telecommunication equipment	10.1063/5.0032083
+324528	Optical-to-THz Frequency Down-Conversion Utilizing Two-Dimensional Plasmons	10.1109/irmmw-thz.2019.8873711
+324796	Inverse design of 2D nanophotonics devices: 1×N optical power splitters, and photonic nanojet	10.1117/12.2525678
+325238	Applications of Stochastic Optimization and Machine Learning in Photonic Nanostructures and Quantum Optical Systems	10.31390/gradschool_dissertations.5165
+326348	invrs-gym: a toolkit for nanophotonic inverse design research
+326483	Meshless optical mode solving using scalable deep deconvolutional neural network	10.1038/s41598-022-25613-4
+326658	A Finite-Difference Time-Domain (FDTD) solver with linearly scalable performance in an FPGA cluster	10.1109/cluster52292.2023.00033
+326746	Secured THz communication in photonic microcell networks based on spatial wave mixing of steered beams	10.1016/j.osn.2024.100773
+326926	Deep learning accelerated discovery of photonic power dividers	10.1515/nanoph-2022-0715
+327119	Reinforcement Learning Enabled Nanophotonic Devices	10.1002/lpor.202501347
+327252	3D Terahertz Antenna Measurement: A comparison between solid-state electronics and photomixing approaches	10.1109/map.2024.3405312
+327635	2D Wide Field-of-View (FOV) Metalens Focal Plane Array (FPA) based Silicon Photonic Beam Steering for Optical Wireless C	10.1364/ofc.2025.th2a.41
+327636	Waveguide-Integrated Photoconductive Receiver for THz Wireless Links	10.1109/irmmw-thz60956.2024.10697641
+327825	Machine Learning-Assisted Design Automation of Integrated Photonic Devices	10.1109/iseda65950.2025.11101099
+327993	Weld Defect Detection in Laser Beam Welding Using Multispectral Emission Sensor Features and Machine Learning	10.3390/s25165120
+329313	A Design Method of Optical Phased Array With Insufficient Phase Tuning Range	10.1109/jphot.2020.2970543
+330695	Amplitude and Phase Imaging of CW-THz Waves Using a Photomixing System with Coherent Detection	10.1007/s10762-025-01032-0
+335938	Transfer-Learning Deep Raman Models Using Semiempirical Quantum Chemistry	10.1021/acs.jcim.5c00513
+335987	Digitized Adjoint Method for Inverse Design of Digital Nanophotonic Devices	10.48550/arxiv.1902.00654
+336433	Compact Photonic Transmitter Based on Annular Ring Antenna for THz Applications	10.12928/telkomnika.v16i5.10647
+336810	Outlook for inverse design in nanophotonics
+337010	Optimizing Photonic Nanostructures via Multi-fidelity Gaussian Processes	10.48550/arxiv.1811.07707
+338026	Terahertz Transceiver	10.1364/opn.11.12.000046
+339825	A modular GUI-based program for genetic algorithm-based feedback-assisted wavefront shaping	10.1088/2515-7647/ad6ed3
+339845	Maximum length sequence algorithm for wavefront shaping	10.1117/12.2526548
+339879	Mode conversion via wavefront shaping.	10.1364/oe.26.022208
+339890	360° on Chip Optical Beam Steering Based on Superposition of Planar Spiral Orbital Angular Momentum Waves	10.1109/cleoe-eqec.2019.8873009
+339953	Wavefront shaping with a Hadamard basis for scattering soil imaging.	10.1364/ao.442957
+340000	Genetic algorithm for feedback-based wavefront shaping in optical imaging	10.1117/12.2509520
+340095	Roles of scattered and ballistic photons in imaging through scattering media: a deep learning-based study
+341368	All-plasmonic sub-terahertz wireless communication link	10.1038/s41467-025-64926-6
+343896	Reinforcement-Learning-Based Foggy-Aware Optimal Placement Method for Analog and MixedSignal Circuits	10.1109/iscas58744.2024.10558520
+345567	Pseudo Adjoint Optimization: Harnessing the Solution Curve for SPICE Acceleration	10.1145/3676536.3676789
+345829	Phase-Coded Computational Imaging For Accommodation-Invariant Near-Eye Displays	10.1109/icip40778.2020.9191236
+346000	All-optical color image encryption using multimode fiber speckles and diffractive deep neural networks.	10.1364/oe.571745
+346013	High Accurate and Efficient 3D Network for Image Reconstruction of Diffractive-Based Computational Spectral Imaging	10.1109/access.2024.3451560
+349905	On-demand orbital angular momentum modes through hollow-core multimode fiber via a neural network model.	10.1364/oe.580998
+350471	Inverse design of photonic integrated devices: Optimization and machine learning	10.1063/5.0283179
+350527	Photonic, Broadband, and High-Resolution Characterization of a 415 GHz Waveguide Bandpass Filter	10.1109/tthz.2025.3557312
+350657	Ultrafast inverse design of quantum dot optical spectra via a joint TD-DFT learning scheme and deep reinforcement learni	10.1063/5.0127546
+350667	Characterization of Widefield THz Optics Using Phase Shifting Interferometry	10.1109/tthz.2023.3320554
+350851	Physics-informed Bayesian optimization of nanophotonic devices	10.1364/iprsn.2025.itu1a.2
+353567	Terahertz photonics: techniques and applications feature issue introduction	10.1364/prj.4.000tp1
+354792	Machine learning based compact photonic structure design for strong light confinement
+355296	Continuous-wave THz imaging system using microwave photonic double sideband modulation	10.1117/12.2565368
+355299	A scalable framework for solving fractional diffusion equations	10.1145/3392717.3392769
+355489	Deep Neural Networks for Designing Integrated Photonics	10.1364/ofc.2020.th1a.6
+355722	300 GHz vector imaging system based on self-mixing detection	10.1117/12.2565372
+355865	LLM4Laser: Large Language Models Automate the Design of Lasers
+356002	Photonic THz near-field imaging: Characterizing high-frequency components from 100 GHz to 4 THz	10.1109/irmmw-thz50927.2022.9895869
+356018	Interconnection challenges on integrated terahertz photonic systems	10.1117/12.2582982
+356146	Terahertz nanodevices for photonic integrated circuits	10.1117/12.2616671
+356249	Reinforcement learning enabled the design of compact and efficient integrated photonic devices
+356425	POViT: Vision Transformer for Multi-objective Design and Characterization of Nanophotonic Devices	10.48550/arxiv.2205.09045
+356463	Photonic heterodyne generation of phase-coded terahertz signals	10.1016/j.optcom.2021.127253
+356498	Photonics-Based Transmitters and Receivers	10.1007/978-3-030-73738-2_26
+356519	Recent developments of photonic integrated chips for THz beamsteering	10.1049/icp.2023.2543
+356893	Stable continuous-wave THz vector imaging based on an optical frequency comb	10.1117/12.2604690
+357085	Automatic differentiation accelerated shape optimization approaches to photonic inverse design on rectilinear simulation	10.48550/arxiv.2311.05646
+357478	ErAs:In(Al)GaAs Terahertz Transceivers for Compact Pulsed Free Space Photonic Vector Network Analyzer	10.1007/s10762-025-01043-x
+357585	Deep Learning-based Inverse Design of the Complete Photonic Band Gap in Two-Dimensional Photonic Crystals.	10.2174/1573413718666220701143205
+357604	Purely Photonic Wireless Link at 120 GHz With a Photoconductive Antenna as Heterodyne Receiver	10.1109/irmmw-thz57677.2023.10299068
+357629	AI-based Fast Design for General Fiber-to-waveguide Grating Couplers	10.2528/pierm23072703
+357853	Silicon Photonic Beam Steerer Based on Metalens Focal Plane Array with Direction Fine-Tuning	10.1364/cleo_si.2024.sw4o.5
+358246	Machine Learning-Driven Optimization of Quantum Dot Superlattices for Enhanced Photonic Properties	10.59324/ejaset.2024.2(5).13
+358292	Unwrapping non-locality in the image transmission through turbid media	10.1364/oe.521581
+358478	Inverse Design of Photonic Crystal Waveguides Using Neural Networks and Dispersion Optimization
+358616	120 Gbit/s aggregated channel transmission in the 600 GHz band using topological waveguide	10.23919/eumc61614.2024.10732201
+359310	Continuous-wave terahertz photonics	10.1063/5.0292242
+359495	POST: photonic swin transformer for automated and efficient prediction of PCSEL	10.1515/nanoph-2025-0317
+361605	Optical beam steering for LIDAR via tunable plasmonic metasurfaces	10.1109/pn50013.2020.9166964
+363587	Flat optical phased array receiver incorporating an on-chip metalens concentrator.	10.1364/ol.452895
+367621	A 1-18 GHz photonically-reconfigurable phased-array antenna	10.1109/aero.1998.685864
+367705	Commercialization of THz-IR photonics for homeland security and material inspection
+371027	Inverse design of 2D nanophotonics devices: 1xN optical power splitters, negative refractive index medium, and photonic 	10.1117/12.2525678
+371657	Side-lobe level reduction in 1D photonic array antennas	10.1109/sbfoton-iopc.2018.8610882
+371759	Deep Learning-based Inverse Design of the Complete Photonic Band Gapin Two-Dimensional Photonic Crystals	10.2174/1573413718666220701143205
+372009	Ultrafast Beam Steering Enabled by Photonics & Plasmonics	10.1364/ofc.2018.th3g.1
+372089	THz Photonic Transmitters with Type-II Hybrid Absorber UTC-PDs and Dual-Ridged Horn Antennas for High-Power and Extremel	10.1109/ipcon.2018.8527215
+372298	Design of CW THz PhotonicTtransmitter based on Low Pass-Filter and Bow-tie Wideband Antenna	10.11591/ijece.v8i5.pp3801-3808
+372357	Future Prospect of Terahertz Technology	10.2184/lsj.33.814
+373097	High-speed ASOPS based THz time-domain spectrometer	10.1109/icimw.2009.5325538
+374895	Predicting Fundamental Transverse Electric Mode of Slab Waveguide Based on Physics-Informed Neural Networks	10.21608/ejaps.2023.181263.1047
+375153	Large Language Model for Assisted Robot Programming in Micro-Assembly	10.1016/j.procir.2024.10.083
+375613	Integrated Microwave-Photonics (iMWP) for Mobile Terahertz Systems	10.1109/irmmw-thz.2018.8510119
+375668	THz Wave Power Enhancement Using a Microstrip Line-based Combiner Integrated with Arrayed UTC-PDs	10.20944/preprints202404.1534.v1
+376529	Simulation of Coherent Remission in Planar Disordered Medium	10.23919/aces57841.2023.10114726
+376535	Regularized cost function in wavefront shaping for advancing the contrast of structured light.	10.1364/ao.506920
+376579	Deep Learning Enables Robust and Precise Light Focusing on Treatment Needs
+376586	Towards smart optical focusing: Deep learning-empowered wavefront shaping in nonstationary scattering media
+376600	Guidestar-Free Adaptive Optics with Asymmetric Apertures	10.1145/3809501
+376607	Anti-scattering optical information transmission based on iterative wavefront shaping in perturbation environment	10.1016/j.rinp.2023.106767
+376657	Real-time imaging through dynamic scattering media enabled by fixed optical modulations
+376717	Improving Depth Sensitive Fluorescence Spectroscopy With Wavefront Shaping by Spectral and Spatial Filtering	10.1109/access.2019.2955564
+382894	Multiplane light conversion design with physical neural network	10.1364/dh.2022.m6a.2
+383926	Convolution Neural Network Based Degenerated Mode Decomposition Via Near-Field Images from Linear and Circular Polarizer	10.2139/ssrn.4167303
+384683	Broadband high-purity mode converter based on diffractive neural networks.	10.1364/oe.560227
+384760	High-precision, real-time wavefront sensing via sparse diffractive deep neural networks.	10.1364/oe.534316
+386716	CNN-assisted inverse design of wavelength demultiplexer with digital metamaterials	10.1117/12.2585385
+390334	Electrically tunable on-chip quantum Deutsch-Jozsa algorithm with lithium niobate metasurfaces	10.1039/d4ra02001d
+390754	Continuous THz-wave generation using antenna-integrated MUTC-PD and DFB laser array	10.1109/acp/poem59049.2023.10368695
+391043	Machine learning for photonics	10.1117/12.2633108
+391888	Advances in CODE V design in terahertz imaging system	10.56028/aetr.6.1.533.2023
+391931	Photonic Integrated Terahertz Spectrometer with Kilohertz Measurement Rate at Discrete Frequencies	10.1109/irmmw-thz61557.2025.11320082
+391962	Photonic THz Beam Steering Using Fiber Chromatic Dispersion	10.1007/s10762-024-00975-0
+391997	On-chip metalens-based beamformer enabling in-situ beamforming in a silicon optical phased array.	10.1364/oe.569162
+392134	Focusing light through random photonic layers by four-element division algorithm	10.1117/12.2288207
+395232	Terahertz wave applications using photonic technologies	10.1109/ursigass.2011.6050609
+396153	Phase-sensitive terahertz self-heterodyne system based on photonic techniques	10.1109/mwp.2012.6474116
+396635	Terahertz communications driven by photonics towards real-time 100-Gbit/s transmission
+397608	Design of nano-photonic phased-array antennas for wide-angle beam-steering	10.1109/icact.2016.7423415
+398227	Photonic Terahertz Solutions for Sensing, Spectroscopy and Wireless Communication	10.1364/ofc.2019.tu2d.2
+398248	Deep Neural Network Inverse Modeling for Integrated Photonics	10.1364/ofc.2019.w3b.5
+398510	A novel configuration of THz photonic transmitter	10.11591/ijeecs.v13.i1.pp258-264
+398621	New perspectives for biomedical imaging at depth	10.1117/12.2551299
+399267	A new design of photonic transmitter for terahertz spectroscopy and imaging applications	10.11591/ijeei.v7i1.633
+399268	Silicon nitride 60 GHz antenna for IoT applications	10.1109/csndsp49049.2020.9249629
+399442	Chip-scale terahertz systems	10.1117/12.2530003
+399813	Current state and prospects of detectors in the terahertz range Part 1. Direct detection of terahertz radiation	10.51368/2307-4469-2021-9-1-68-82
+399938	X-ray imaging meets deep learning	10.1117/12.2603690
+400517	Dimensionality reduction and optimization for the inverse design of photonic integrated devices	10.1117/12.2617543
+400768	120GHz Schottky Terahertz Transceivers with Graphene FET Sub-Harmonic Mixers	10.1109/telfor52709.2021.9653328
+401054	Classification of Intensity Distributions of Transmission Eigenchannels of Disordered Nanophotonic Structures Using Mach	10.3390/app12136642
+401121	Author Correction: Coherent photonic Terahertz transmitters compatible with direct comb modulation	10.1038/s41598-022-15273-9
+401374	Design of Terahertz One-dimensional Photonic Crystal Cavity Based on Neural Network and Optimization Algorithm	10.1109/irmmw-thz50927.2022.9895635
+401801	Conceptual design and analysis of a compact liquid crystal on silicon non-mechanical optical beam steering antenna for l	10.1117/12.2648857
+401902	Dimensionality reduction in designing advanced silicon photonic components	10.1117/12.2603513
+401949	A Framework for Discovering Optimal Solutions in Photonic Inverse Design
+402101	Detection of a Terahertz Wireless Signal Using Photonics-Based System with Electro-Optic Polymer Device	10.1109/piers59004.2023.10220963
+402171	Silicon photonic integrated circuit-based terahertz wireless signal generator and performance analysis for signal distor	10.1049/icp.2023.2233
+402657	Research on optimization techniques of multi-frame blind deconvolution image restoration algorithm	10.1117/12.2651789
+402746	Photon-Enhanced AI Platforms for Multimodal Therapeutics	10.63721/25jpair0119
+402920	Inverse design of robust photonic components	10.1117/12.2650529
+402934	Arbitrary Phase Optimization Through Adaptively-Scheduled Nanophotonic Inverse Design	10.38088/jise.1346005
+403100	Optimizing the Excitation Amplitudes in Thz Photonic Integrated Phased Arrays Using a Genetic Algorithm	10.46620/ursiemts25/lfks2447
+403505	Support Vector Machine Kernels as Quantum Propagators
+403705	Application Of Terahertz Electromagnetic Waves in The Field of Detection	10.54097/hx558989
+403733	Physics-Informed Graph Neural Network for Inverse Design of Integrated Photonic Biosensors
+403746	Optical phased arrays for wavefront shaping in forward scattering media	10.1515/nanoph-2025-0273
+403992	Efficient nanophotonic devices optimization using deep neural network trained with physics-based transfer learning metho	10.1038/s41598-025-23519-5
+404191	PCF-LLM: scaling LLMs for multimodal understanding of structured scientific data in photonic crystal fiber sensors	10.1016/j.inffus.2025.104022
+404353	Inverse Design of Photonic Systems (Laser Photonics Rev. 18(5)/2024)	10.1002/lpor.202470031
+404505	Enhanced terahertz wave generation by an antenna-coupled 4 × 1 UTC-PD array and a T-junction combiner.	10.1364/ol.568757
+404700	Automated Design of Photonic Circuits Utilizing Deep Learning	10.1109/jlt.2025.3555301
+404960	BONNI: Gradient-Informed Bayesian and Interior Point Optimization for Efficient Inverse Design in Nanophotonics	10.48550/arxiv.2602.18148
+405002	Enhanced Photonic Chip Design via Interpretable Machine Learning Techniques	10.48550/arxiv.2505.09266
+405050	Inverse Design of Photonic Crystal Surface Emitting Lasers is a Sequence Modeling Problem	10.48550/arxiv.2403.05149
+405210	Photonic power splitter design based on deep learning and gradient descent method	10.1117/12.3002496
+405453	Cost-effective Photonics-based THz Frequency-division Multiplexer by Electro-optically Tunable RTF Lasers	10.23919/moc65514.2025.11269239
+405599	Accelerated inverse design of passive Si Photonics
+405623	Topological band optimization of nested photonic crystals based on deep learning	10.1063/5.0273621
+405690	Terahertz Integrated Beam-Steerable Antenna Enabled by Resonant Tunneling Diodes and Silicon Photonics	10.1109/irmmw-thz61557.2025.11319981
+405796	Hybrid Silicon-Interposer Platform With Integrated Suspended Antenna for Compact Photonic Terahertz Communications	10.1109/jlt.2025.3600999
+406196	Towards efficient PCSEL design: a fully AI-driven approach	10.3788/col202624.043602
+406714	Design of robust topological edge states clock-shaped multiplexer in anisotropic photonic crystals enhanced by neural ne	10.1016/j.photonics.2025.101423
+407262	Interpretable Geometry Sensitivity for Inverse Design of Integrated Photonics
+412338	Image information transmission based on self-rotating beam arrays encoding/decoding.	10.1364/oe.566340
+412378	Design and Fabrication of a Metalens for Beam Shaping in an End-fire Optical Phased Array	10.1109/cleo/europe-eqec65582.2025.11109398
+418791	Analysis of the Phased Antenna Array With Photonic Material
+418989	Photoconductive Generation and Detection of Guided-Wave and Free-Space Terahertz Waveforms(Signal Generation and Process
+419087	Broadband-response and frequency-tunable terahertz photonic transmitters with high efficiency	10.1109/cleo.2005.202048
+419574	THz wave air photonics and its applications
+419607	Frequency tenability of terahertz photonic transmitter
+419652	Ultrabroadband Photonic Receiver Concepts for Terahertz Frequencies
+420865	Sub-THz photonic-transmitters based on GaAs/AlGaAs Uni-traveling Carrier Photodiode and micromachined circular disk mono	10.1109/cleo.2008.4551369
+420992	THz Generation and Applications with Photonic Sources	10.1109/mwsym.2007.380035
+423714	Ultra-compact terahertz 50:50 power splitter designed by a perceptron-based algorithm	10.1364/optcon.464459
+423794	Generative Deep Learning Model for a Multi-level Nano-Optic Broadband Power Splitter	10.48550/arxiv.2003.03747
+424670	scaling Radar	10.1049/el.2015.3536
+424692	Microwave and Terahertz Photonics
+424744	Special issue on THz technology: bridging the microwave-to-photonics gap	10.1109/tmtt.2009.2022242
+427593	Ultra-High Repetition Rate Terahertz Time-Domain Spectroscopy
+427879	Simulating Optical Field Mode Profiles using Artificial Neural Networks for use in Open Source Eigenmode Expansion	10.1364/cleo_at.2021.jw1a.72
+428919	Reaping the benefits of machine learning pattern recognition in nanophotonic component design	10.1117/12.2506787
+429341	Waveguide packaged UTC-PD module for terahertz applications	10.1117/12.2611399
+429452	Body Scanner	10.1002/9783527643981.bphot088
+429563	Millimeter-Wave Imaging using k-space Compression	10.1364/cosi.2009.ctua3
+429609	Inverse Design of On-chip Optical Attenuators via Artificial Neural Networks	10.1364/oedi.2019.ow3d.5
+430238	Prediction of laser beam spatial profiles in a high-energy laser facility by use of deep learning	10.1364/oe.540193
+430804	Deep-Learning-Assisted Inverse Design in Nanophotonics	10.1007/978-3-031-20473-9_4
+430870	Assessing the design complexity of nanophotonic structures using machine learning	10.1117/12.2661602
+431279	Simulation of a System of Nanoantennas Located in a TSV Channel as a System for Receiving and Transmitting Data	10.1134/s1063739723700385
+431303	Current state and prospects of detectors in the terahertz rangePart 1. Direct detection of terahertz radiation	10.51368/2307-4469-2021-9-1-68-82
+432406	BOSON -1 : Understanding and Enabling Physically-Robust Photonic Inverse Design with Adaptive Variation-Aware Subspace O	10.23919/date64628.2025.10993227
+432824	High-speed miniaturized electro-optic devices	10.1117/12.3028677
+434320	Estimation and application of the transmission matrix of a turbulent atmospheric channel	10.1117/12.3033132
+434416	Reference-less wavefront shaping in a Hopfield-like rough intensity landscape.	10.1364/oe.492055
+434492	Multi-focus manipulation system based on separable natural evolution strategy aberration self-calibration	10.35848/1882-0786/ad2afe
+434546	Image Recovery Through Scattering Media via GAN Reconstruction and SNES Optimization	10.1109/aicas57966.2023.10168553
+434624	Simulating optical memory effects and the scanning of foci using wavefront shaping in tissue-like scattering media	10.1117/12.2670438
+434656	InP optical phased array for high-speed wavefront shaping through scattering media.	10.1364/ol.563500
+434763	Wavefront shaping for scattering imaging based on no-reference image quality assessment	10.1117/12.3038802
+434845	Retrieving Scattering Matrices With Gaussian Regularized Adaptive Statistical Prior	10.1002/lpor.202500120
+434888	Harnessing coherent-wave control for sensing applications	10.1103/wwbs-pftg
+434915	Measuring the transmission matrix of scattering media using DMD based on Self-reference interference and super-pixel met	10.7498/aps.72.20230660
+440780	AI-Driven Robotics for Optics
+447188	Self-interference defocusing multichannel diffractive optical element for neural-networks-assisted aberration recognitio	10.1016/j.optlaseng.2025.109551
+447744	Towards fast ptychography image reconstruction of EUV masks by deep neural networks	10.1117/12.2685227
+453156	Neural network modeling and uncertainty quantification of photonic crystals incorporating an anisotropic defect layer	10.1088/1367-2630/ae36c9
+457065	Design of 2D Optical Phased Array Emitters with Half-Wavelength Spacing and Less than -20 dB Crosstalk	10.1364/cleo_at.2020.af3m.6
+460988	TERAHERTZ TECHNOLOGY: CURRENT ADVANCES AND FUTURE PROSPECTS	10.21474/ijar01/22698
+463499	Navigating through complex photonic design space using machine learning methods	10.1117/12.2524909
+464715	Optimization of photonic devices for integrated and free-space optical systems	10.1117/12.3044201
+464841	Machine Learning Enhanced Design Optimization and Knowledge Discovery for Multi-Junction Photonic Power Converters	10.1109/nusod64393.2025.11199491
+465029	Towards wireless THz communications: Photonic-driven source and transistor-based detector	10.1109/ict.2018.8464900
+465221	Multipolar Photoconductive Antennas for THz Emission Driven by a Dual-Frequency Laser Based on Transverse Modes	10.3390/electronics12224679
+465472	Components and Devices for a Compact Multistatic Optoelectronic THz Spectroscopy System	10.1109/icmmts62835.2025.10926045
+465865	Photonic THz emitter with a parasitic-loading patch antenna and a 3D-printed dielectric lens.	10.1364/ao.580832
+465920	Ultra-Broadband Photonic Receiver for (Sub-) THz Communication Between 100 and 600 GHz Enabling Line Rates Up to 84 Gbit	10.1109/tthz.2025.3594501
+465938	Secure Optical Network Transmission of 16QAM Signals Enabled by Phase Coding and Dispersive Stretching	10.1109/jlt.2026.3687195
+465953	Accelerating simulations in inverse photonic design through factorization caching	10.1117/12.3002568
+466028	Adaptive Sensing beyond Non-Adaptive Information Limits: End-to-End Co-Design of Geometry, Policy, and Inference
+466033	Upscaling the output power of a photo-mixing THz source driven by a dual-frequency laser operating on two transverse mod	10.1117/12.2514721
+467288	Retrieving the Design Parameters of Silicon Photonic Devices from Optical Responses Using an Inverse Neural Network Mode	10.1109/siphotonics68911.2026.11520713
+467515	High-Efficiency Photonic Antenna for Terahertz Generation in the 275-296 GHz Band Based on MUTC-PD	10.1109/acp66871.2025.11350038
+467625	Photonic-Integrated InGaAs/SiC UTC-PD-Fed Microstrip Stub Array Antenna for 300-GHz Fan-Beam Generation	10.23919/isap63122.2025.11362206
+467782	Characterization of D- and Y-Band Filters with a Photonic THz System Continuously Tunable from 130 to 510 GHz	10.23919/eumc65286.2025.11235218
+467999	Transfer learning for dispersion-driven inverse design across photonic devices	10.1117/12.3098857
+468364	Complex Aware Transformer-CNN for Refractive Index Prediction in Plasmonic Waveguide	10.1109/apci65531.2025.11136908
+468646	Ultrawide-angle diffraction-limited 2D beam steering via hybrid integrated metasurface-photonic circuit
+468856	Physics-Based Flow Matching for Full-Field Prediction of Silicon Photonic Devices
+470152	Deep learning discovery of silicon photonic components	10.1117/12.2651507
+470535	Performance analysis of tabletop single-pulse terahertz detection at rates up to 1.1 MHz	10.1103/physrevapplied.21.054020
+471272	Physical encryption and decryption for secure data transmission in optical networks leveraging the temporal Talbot effec
+476085	Photonics and terahertz tchnologies: part 1	10.1117/12.905562
+476929	A photonic, hybrid integrated, THz heterodyne source
+476955	Terahertz Wave Applications with Photonic Technologies
+477797	Recent Developments in Small Size Antenna 5 2 . 4 GHz PHOTONIC ANTENNA FOR WIRELESS LOCAL AREA NETWORK
+478112	Towards THz integrated photonics The demonstration of an integrated terahertz transceiver featuring a quantum cascade la
+478171	THz Air Photonics	10.1007/978-1-4419-0978-7_5
+478619	THz photonics: The synergy of micro-microwaves and quasi-optics	10.1109/irmmw-thz.2011.6104897
+478955	Photonic generation of continuous terahertz waves and its application to sensing and communications	10.1117/12.861731
+479282	Photonics and terahertz technologies: part 2	10.1117/12.905564
+479547	THz photonics, beyond 10G wireless (invited)
+479643	Photonically enabled THz communication links (invited)
+480349	Recent Developments in Small Size Antenna 4 PHOTONIC ANTENNA FOR LONG RANGE WIRELESS COMMUNICATION
+483193	Convergence of photonics and electronics for Terahertz wireless communications - the ITN CELTA project
+483437	Special Section on Terahertz Waves Coming to the Real World High-Speed Coherent Transmission Using Advanced Photonics in
+484000	Photonics solution for single chip terahertz transceiver	10.1109/coin.2014.6950555
+484674	Selected Photonic THz Technologies	10.1002/9781118920411.ch7
+484895	High-power photonic antenna arrays
+484918	Multiband Photonic Phased-Array Antenna
+485215	Recent development in integrated photonic solutions for THz systems
+486685	Keynote speech 1: Progress in THz technology enabled by photonics	10.1109/gsmm.2017.7970287
+486913	Photonic and electronic integration of cw THz systems and its impact on system cost scaling	10.1109/irmmw-thz.2017.8067117
+487435	Photonics technologies for high-power coherent THz generation	10.1109/piers.2016.7735468
+487526	Fiber-based Terahertz Time-Domain Spectroscopy Systems Operated in the Telecom Band	10.4995/thesis/10251/86148
+487530	Protección de datos usando un sistema experimental de encriptación de correlador de transformada conjunta	10.18257/raccefyn.263
+487657	The growing importance of photonic terahertz systems
+487709	THz Short-range Transmission Technology Based on Photonics	10.22648/etri.2019.j.340606
+487876	Machine Learning Methods for Nanophotonic Design, Simulation, and Operation
+488170	Inverse design of engineered photonic nanostructures with artificial intelligence (Conference Presentation)	10.1117/12.2516100
+488686	Photonic Controlling THz-Wave Beam Steering with Sub-milliseconds Repetition Period	10.1109/apmc46564.2019.9038808
+488747	Machine learning for quantum and classical photonic devices (Conference Presentation)	10.1117/12.2531731
+489004	Industrial Applications with Semiconductor-Based CW Terahertz System	10.1109/irmmw-thz.2019.8874177
+489147	Spatial Generation of Gauss Beam Array for Photonic Applications	10.7212/zkufbd.v9i2.1321
+489991	Design of low-profile and photonic-enabled antenna systems
+490044	Photonic Solutions for Terahertz Sensing and Wireless Communication
+490058	Millimeter-and Terahertz-Wave Imaging Technology Enabled by Photonics
+490788	TuB4.1 - Chip Based THz Emitter for Ultra-high Speed THz Wireless Communication (Invited)	10.1109/phosst.2019.8794888
+490882	Terahertz Frequency-Domain Measurement Techniques Based on Photonics	10.2184/lsj.47.1_27
+490913	Silicon Photonics for Coherent Terahertz Generation and Detection	10.1109/icton.2019.8840408
+490946	Dielectric Rod Antenna Array for Photonic-Based Sub-Terahertz Beamforming	10.1109/irmmw-thz.2019.8874432
+491409	Terahertz-wave Applications Enabled by Photonics	10.23919/ursiap-rasc.2019.8738333
+491564	Golomb Ruler Based Discrete Frequency Multimodal Continuous Wave THz Spectroscopy System	10.1109/iwmts.2019.8823651
+491580	Semiconductor-based terahertz photonics for industrial applications (Conference Presentation)	10.1117/12.2511230
+491845	Design and optimization of quantum well electro-absorptive modulators using machine learning	10.1117/12.2510903
+491863	A nonlocal optimization method for computational inverse design in nanophotonics
+492372	Artificial Intelligence Meets Engineered Photonic Materials: introduction to special issue	10.1364/ome.442854
+492527	Advances in Bayesian optimization for photonics and quantum atom optics applications	10.1364/iprsn.2021.jth1e.2
+492613	Field Trials of Photonics Based Terahertz Non-Destructive Testing Technologies	10.1364/cleo_si.2020.sm4f.5
+492726	Photonics-based multi-spectral THz imaging using a dual-mode laser and a telecentric $\mathrm{f}-\Theta$ Lens	10.23919/cleo.2019.8749784
+492794	Dimensionality reduction for the on-chip integration of advanced photonic devices and functionalities	10.1109/ecoc52684.2021.9606084
+492984	Optical Data Analysis: Decoding Optical Data with Machine Learning (Laser Photonics Rev. 15(2)/2021)	10.1002/lpor.202170017
+493007	Feasibility study of THz multiplexer and demultiplexer employing arrayed waveguide gratings	10.1117/12.2544053
+493110	Current state and prospects of detectors in the terahertz range. Part 2. Heterodyne detection of terahertz radiation	10.51368/2307-4469-2021-9-6-499-512
+493133	From inverse design to implementation of practical (quantum) photonics (Conference Presentation)	10.1117/12.2531397
+493156	A Quasi-optical Testbed for Terahertz On-Wafer Device and Circuit Characterization	10.1109/apusncursinrsm.2019.8888457
+494063	Editorial: Terahertz Sensing and Diagnosis	10.3389/fphy.2021.754840
+494160	Deep Neural Network Inverse Design of Integrated Nanophotonic Devices
+494245	Sample-efficient machine-learning method for designing photonic nanostructures (Conference Presentation)	10.1117/12.2554910
+495026	Photonic Assisted Beam Steering Enabled by Hybrid Integration of InP-based Antenna Array and Polymer-based Optical Phase	10.1109/irmmw-thz50927.2022.9895702
+495089	Physics-Aware Predictive Models for Tunable Photonics Devices	10.1109/acp55869.2022.10088959
+495119	Machine learning pattern recognition in integrated silicon photonics design	10.1109/pn50013.2020.9166993
+496328	Photonics-Based Projects at IEMN	10.1007/978-3-030-73738-2_47
+496332	Accelerated Adjoint Shape Optimization via Automatic Differentiation	10.1364/cleo_fs.2023.fw3c.5
+496601	Agile dispersion engineering of photonic waveguides by using neural network aided inverse design	10.1364/oecc.2021.w4f.5
+496743	Photonics-based transceivers for THz communications and sensors	10.1109/mwp53341.2021.9639426
+496753	Broadband terahertz measurements of optical properties of materials	10.1109/mms55062.2022.9825577
+496782	Multipolar Terahertz Antennas	10.1109/irmmw-thz50927.2022.9895535
+496883	Miniaturized Terahertz Photonic Chips	10.1109/cleo/europe-eqec57999.2023.10231981
+496931	Editorial Introduction to JSTQE Special Issue on Terahertz Photonics (2023)	10.1109/jstqe.2023.3324750
+496952	Machine learning enabled the design of compact and efficient wavelength demultiplexing photonic devices	10.1109/ipc57732.2023.10360715
+497536	Hypersphere Optimization: Approximated Gradient-Based Binary Optimization on Smooth Manifold for Photonic Inverse Design	10.48550/arxiv.2209.02129
+498306	Terahertz Technology in Microwave and Photonics for Effective Communications	10.1201/9781003599111
+499004	Integrated Microprobes for Terahertz Near-Field Time-Domain Spectroscopy	10.1109/irmmw-thz50927.2022.9895719
+499387	Machine learning meets photonics	10.1117/12.2676656
+499656	Side lobe suppression analysis of spiral array optical antenna	10.1117/12.2687176
+500248	Unmixing Optical Signals from Undersampled Volumetric Measurements by Filtering the Pixel Latent Variables
+500607	"Development of a Photonics-based Wireless Signal Receiver for Terahertz Communication at 375 GHz "	10.46620/ursiatrasc24/offl7219
+500647	Novel Approaches to Discovery and Optimization in Physics: Symbolic Regression, Bayesian Optimization, and Topological P
+500683	Carrier Conversion From Terahertz Wave To Dual-Wavelength Near-Infrared Light Injection-Locked Optical Comb For Photonic	10.46620/ursiatrasc24/bkns6582
+500970	Robust Bayesian Optimization of a Photonic Y-splitter Using a Tunable Acquisition Function	10.1364/fio.2024.jw5a.11
+501177	Active silicon photonic Van-Atta retroreflector platform for free-space optical communication	10.1117/12.3044272
+501238	THz and Mid Infrared Photonics with Applications to Environmental Detection and Metabolomics	10.1109/icton67126.2025.11125136
+501538	Terahertz-wave Generation Based on Tunable DFB Laser and MUTC-PD	10.1109/ogc59456.2023.10314646
+501649	THz Photonics: A Journey from Scientific Curiosity to Transformative Technology	10.1109/irmmw-thz61557.2025.11319719
+501713	Dimensionality Reduction in Photonics Design - New Methods and Applications	10.1109/pn62551.2024.10621802
+501848	Compact Mode Locked Laser Diode Driven Terahertz Time Domain Spectroscopy System	10.1109/icmmts62835.2025.10925979
+501946	Photonic Integrated Frequency-Domain Terahertz Spectrometer	10.1109/cleo/europe-eqec65582.2025.11110601
+502027	AI-Designed Photonics Gratings with Experimental Verification
+502249	Generative-deep-learning-model-based fabrication error prediction for digital inverse-designed devices	10.1109/acp66871.2025.11350876
+502453	Physics-Aware Inverse Design for Nanowire Single-Photon Avalanche Detectors via Deep Learning
+502658	The Evolution and Future of Terahertz Communications: What to Expect in the Next 10 Years	10.1109/irmmw-thz61557.2025.11319656
+502803	From photonics-based terahertz imaging systems to MMIC chip-based shoe scanners: development status and future perspecti	10.1117/12.3049597
+503444	Prediction of fundamental modes in ridge waveguides with convolutional neural networks	10.1117/12.3056918
+503620	On-Chip Terahertz Wave Power Enhancement Using an $\mathbf{8} \boldsymbol{\times} \mathbf{1}$ UTC-PD Array Integrated wi	10.23919/piers-fall62445.2025.11394162
+503740	Software- and hardware-accelerated inverse design of photonic devices	10.1117/12.3065466
+503812	Machine-learning-based integrated photonic device optimization with data-driven eigenmode expansion	10.1117/12.3002785
+503911	Integrating Discrete-valued Search and Continuous Gradient Information through Probabilistic Approaches	10.1109/piers62282.2024.10617981
+504072	U-Net-driven inverse design of multilayer nonlinear quantum photonic waveguides	10.1117/12.3106280
+504190	A Highly Decoupled SOI Configured Photonic Hybrid Plasmonic Nano MIMO Antenna for Terahertz Communications	10.1016/j.rineng.2026.110934
+504255	Design rule-compliant inverse design for silicon photonics using deep generative networks with embedded length-scale con	10.1117/12.3081409
+504402	Photonic Device Designs Assisted by Reinforcement Learning	10.1364/cleo_fs.2024.fth1r.5
+505018	Creating advanced photonics AI assistants	10.1002/phvs.202400014
+505087	High-Resolution Terahertz Hyperspectral Imaging With Swept-Frequency Dual-Comb	10.1109/mwp62612.2024.10736324
+505239	Inverse design of photonic devices with machine learning and optimization techniques	10.1117/12.3001441
+505263	Inverse design of two-dimensional photonic crystals through physics-informed deep learning	10.1117/12.3000747
+505276	Non-inertia beam steering for optical wireless communication: a multimode fiber-based solution	10.1117/12.3056419
+505376	MUTC-PD-Based High-Efficiency Photonic Terahertz Generation and Radiation in the 275-296 GHz Band	10.3390/mi17020196
+505420	Designing strongly coupled polaritonic structures via statistical machine learning	10.1073/pnas.2526690122
+505582	Photonic Integrated Terahertz Imager	10.1109/icmmts62835.2025.10926048
+505610	Transformer-based learned dimensional collapse for silicon photonic inverse design	10.1117/12.3080973
+505778	Low-cost THz electro-optic detection in single-shot and at MHz acquisition rates, using photonic time-stretch	10.1117/12.3086642
+506028	Photonic Terahertz Vector Analysis with Optical Frequency Comb Modulation	10.1109/mwp65272.2025.11371781
+506517	Simplified Deep Learning Driven Design of Blue Light Grating Couplers	10.1002/adom.202501822
+506615	Accelerating photonic gas sensor design: machine learning-driven inverse optimization of silicon photonics Bragg grating	10.1038/s41598-026-43725-z
+506674	Flexible design of double-layer grating polarization response integrated on an InSb detector using an artificial neural 	10.1364/oe.560382
+506781	Applications and challenges of AI-based photonic device design	10.1080/15599612.2026.2640758
+506795	Learning to explain: translating dermatological XAI insights to industrial photonics	10.1117/12.3099832
+506946	Transfer Learning-Enhanced Physics-Informed Neural Networks for Photonic Device Simulation with Mode Modeling Method	10.1364/optcon.578400
+507114	Evolving paradigms in photonics design: the shift toward artificial intelligence	10.1088/2040-8986/ae6928
+507247	Learned manifold reparameterization for DRC-compatible inverse design in silicon photonics	10.1117/12.3099627
+507266	FPGA-Based Adjoint Method Accelerator for Rapid Optical Inverse Design	10.1109/tcsi.2025.3636104
+507330	Neural network inspired backpropagation algorithm for nanophotonic optimization	10.3788/col202624.013601
+507372	Integrated Photonics-Assisted THz Beamformer for Fast Beam Squint-Free Steering and Wireless Communication	10.1002/lpor.202502319
+507387	Advancing Photonic Inverse Design with Interpretable Machine Learning	10.1002/adpr.202500284
+507470	Performance Enhancement for Photonics-Aided THz System Based on Block-Wise Statistical Permutation Probabilistic Shaping	10.1109/jlt.2026.3678331
+507589	Will Accurate Fields Mislead Photonic Design? FromGlobal Accuracy to Port Readout
+507657	A deep learning approach for high-resolution and enhanced efficiency in photonic power dividers	10.1063/5.0255080
+507872	Intrinsically DRC-Compliant Nanophotonic Design via Learned Generative Manifolds
+508022	Gen-Fab: a variation-aware generative model for predicting fabrication variations in nanophotonic devices	10.1007/s00158-026-04272-3
+508621	Inverse Design of Non-Hermitian Skin States in Photonic Crystals via Deep Learning	10.1016/j.optcom.2025.131719
+509045	Optimising Photonic Inverse Design via Interpretable Machine Learning	10.1364/bicop.2025.tu1b.4
+509172	Dimensionality Reduction in the Design Domain of Photonic Crystal Waveguides for Deep Neural Networks by Implementing Tr	10.1109/cleo-pr60912.2024.10676672
+509559	Photonic Heterodyne Terahertz Receiver with a Usable IF Bandwidth of 40 GHz	10.1109/irmmw-thz61557.2025.11320037
+509639	Optimizing DMD embeddings for optical computing with physics-inspired data preprocessing	10.1117/12.3080900
+509683	Photonics-enabled broadband continuous-wave terahertz computed tomography	10.3788/col202523.063901
+509835	Photonic-based integrated millimeter-wave/terahertz sources and receivers	10.1117/12.3057441
+509868	FTIR spectroscopy for THz devices: recent advances in receiver and emitter characterization	10.1117/12.3064246
+509881	Silicon Photonic Beam Steerer Based on Metalens Focal Plane Array
+510076	Sampling concepts for Photonic THz Homodyne Systems	10.1109/icmmts62835.2025.10926010
+510232	Photonic generation of terahertz multi-beams by photomixer arrays exploiting fiber chromatic dispersion.	10.1364/ol.583514
+510268	Inverse Design and Deep Learning Methods in Photonics	10.1109/icton67126.2025.11125172
+510692	Efficient ML-Based Prediction for All-Optical AND Gate Design in 2D Photonic Crystals	10.1109/iementech202669403.2026.11434170
+510702	High-Precision Inverse Design of Multi-Category Grating Couplers Based on KAN-Transformer	10.1109/jlt.2025.3574780
+510720	REVOLUTIONIZING SILICON PHOTONIC DEVICE DESIGN THROUGH DEEP GENERATIVE MODELS: AN INVERSE APPROACH AND EMERGING TRENDS	10.55640/ijaair-v02i06-02
+510750	Scattering on the cloud: scaling-up wave physics computations	10.1117/12.3002884
+510763	Performance Analysis of a Prime-Parameterized Fibonacci Spiral-Based Optical Phased Array
+510978	Analysis of Photonics-Enabled FMCW THz Spectrometers for Non-Destructive Thickness Measurements	10.1109/icton62926.2024.10647586
+511108	Autonomous agentic design for photonics
+511268	Robust Hotspot Detection in Photonic Crystals Using a Hybrid Capsule-Transformer Deep Learning Model	10.1155/cplx/8211411
+511282	A Novel Generative Inverse Approach Towards Silicon-Based Nano-Photonic Power Splitter Design Generation	10.1109/jstqe.2025.3535573
+511724	Inverse-Designed On-Chip Orbital Angular Momentum Mode Converter for Optical Convolution Acceleration	10.1002/nap2.70002
+511954	From ML to physics informed neural networks: scalable digital twin for stress-aware design in photonic structures	10.1117/12.3080131
+512580	Inverse design of 3D integrated high-efficiency grating couplers using deep learning	10.1088/1674-1056/adf69c
+512731	Revolutionizing optical wireless communication with silicon-based spin-encoded metalens	10.1117/12.3022035
+512819	Research on the Enhanced Application of Artificial Neural Network Models in Photonic Crystal Design	10.54097/vw4b3m73
+513298	Deep learning paradigms for freeform photonic system modeling and design	10.1117/12.3065130
+514621	Photonic Sources for Compact CW-THz Systems	10.1109/icmmts62835.2025.10926034
+515081	Research on Neural Network-Based Inverse Design of Dispersion in Graded One-Dimensional Photonic Crystals	10.47297/taposatwsp2633-456916.20250611
+520514	Efficient nanophotonic devices optimization using deep neural network trained with physics-based transfer learning (PBTL	10.1038/s41598-025-23519-5
+525271	Wavefront sensing in deep turbulence using metasurface optics and machine learning	10.1117/12.3052398
+528601	Dielectric Metasurface Diffraction Neural Network-Based Mode, Wavelength, Polarization Division Demultiplexer	10.1109/cleo/europe-eqec65582.2025.11111041
+531495	Exploiting the Stochastic Gradient Descent Algorithm for Spatially Varying Deconvolution	10.1109/stsiva66383.2025.11156507
+532323	Impact of Antenna Mutual Coupling, Propagation, and Nonreciprocity on Propagation-Based Key Establishment
+546577	Terahertz and gigahertz electronics and photonics II : 31 July - 2 August 2000, San Diego, USA
+546604	Tunable Wavelength Based Photonic Architectures for the Dynamic Control of Phased Array Antennas
+546921	Progress in applying THz-wave parametric oscillators - Development of a tera-photonics spectroscopic system ( TSS ) and 
+546938	28-Photonic Materials , Devices and Systems - Millimeter-wave and Terahertz Devices - 28 RLE Progress Report 144 28-1 Mi
+548339	Photonic ionic cloth radio amplifier for pumping IR radiation from living systems	10.1364/oam.1992.fe5
+550586	Terahertz photonics for imaging	10.1109/mikon.2004.1358580
+550827	A 650 GHz photonic transmitter design using CPW-fed slot antenna	10.1109/aps.2004.1330311
+552154	Quasi-CW THz-imaging based on a high-efficiency tunable photonic transmitter
+554170	Design of Novel Photonic Antennas for Optical Wireless Communications Using Beam Propagation Method	10.1109/icetet.2008.215
+554552	Advances in integrated THz photonics systems
+555541	Terahertz and gigahertz electronics and photonics VI : 21-22 January 2007, San Jose California, USA
+555734	CW Sub Terahertz Wave Generation and Its Application for Spectroscopic Measurements with Photonic Millimeter-Wave Source
+556426	Characterization of a Sub-THz Photonic Transmitter Based on a Separated-Transport-Recombination Photodiode	10.1109/cleo.2007.4452663
+557523	Photonic Links for High-Performance Arraying of Antennas
+557565	Photonic BalunforAntenna Measurements Freeof Coaxial Cables	10.1109/iwat.2008.4511331
+558984	New approach for an electrooptic THz-detector array using photonic mixing device camera	10.1364/cleo.2009.cwm3
+559062	Photonic configuration for spectrally and directionally tunable Tera-Hertz radiation source	10.1109/comcas.2009.5385951
+559465	Broadband (0.3∼11THz) reflection spectroscopy using terahertz air photonics	10.1557/proc-1163-k02-01
+562660	Inverse design of next-generation nanophotonic devices	10.1109/siu.2018.8404360
+564501	Performance Enhancement of Microwave Subwavelength Imaging and DOA Estimation by Using Signal Processing Techniques
+564557	Arbitrary control of orbital angular momentum entanglement using a diffractive deep neural network-based inverse design 	10.1117/12.3044246
+564732	Neural Wavefront Shaping in the Photon-Starved Regime	10.1364/cosi.2023.cw4b.3
+564742	Scoring based genetic algorithm for wavefront shaping to optimize multiple objectives	10.1364/fio.2022.jw4a.21
+564831	Neural Wavefront Shaping	10.1364/ls.2024.fth3a.3
+564886	Inverse design of on-chip optical filter by tandem neural networks	10.1109/acp66871.2025.11350820
+564915	A numerical study of various wavefront shaping schemes in disordered medium	10.1109/atc58710.2023.10318859
+565153	Recent development of optical wavefront shaping towards robust and optimum optical focusing and stimulation at depths in	10.1117/12.2601990
+565169	NeuWS: neural wavefront shaping for guidestar-free imaging through static and dynamic optical aberrations	10.1117/12.3006249
+565221	330 to 500 GHz Terahertz Photoconductive mixer with Hybrid Lens-Horn Structure	10.1109/icocn67308.2025.11145695
+565241	A universal and improved mutation strategy for iterative wavefront shaping	10.21203/rs.3.rs-2324538/v1
+565260	Integration of genetic and bat algorithms towards a parameter-free optimization scheme in iterative wavefront shaping	10.1117/12.2601210
+565466	Deep learning-empowered wavefront shaping in scattering media	10.32657/10356/147459
+565613	OAM Mode Demultiplexing and Routing using Twisted-Diffraction Neural Network	10.1109/acp66871.2025.11350538
+565637	Single-Shot Optical Wavefront Distortion Recovery and Prediction via Digital Twin Neural Network	10.1002/lpor.202501641
+565706	Amplitude optimization of wavefront shaping using adaptive binary harmony search algorithm	10.1117/12.2532661
+565744	Improving depth sensitive fluorescence spectroscopy with wavefront shaping	10.1117/12.2526882
+565763	Improving focusing efficiency of light through scattering media using deep learning	10.1117/12.3086679
+565783	STAR-FDTD: space-time modulated acousto-optic guidestar in disordered media	10.1088/2515-7647/ad6ed2
+565812	Theoretical framework for chip-scale wavefront shaping with transverse spatial mode modulation.	10.1364/oe.558486
+565814	Parallel guidance of wavefront shaping multi-color light focusing based on spatial and frequency domain information of s	10.1063/5.0177854
+565847	Achieving Dispersion-Free and Non-Iterative Glare Suppression in Multimode Optical Fibers	10.1002/lpor.202402283
+565967	Modelling light focusing via wavefront shaping under controlled dynamic scattering.	10.1364/oe.585757
+566072	An iterative method based FLC-SLM system design for forming multiple complex structures simultaneously in 3D volume with
+566089	Wavefront shaping through scattering media using an improved Grey Wolf Optimization algorithm	10.1117/1.oe.64.11.113102
+566182	On optimality of focusing light through scattering media with wavefront shaping technique	10.1117/12.3092347
+566221	Simulation of wavefront shaping through scattering media	10.1117/12.2615557
+566250	Active Convolved Illumination with Deep Transfer Learning for Complex Beam Transmission through Atmospheric Turbulence	10.48550/arxiv.2512.19540
+566300	Spatial correlation-based quadratic cost function for wavefront shaping through scattering media	10.1117/1.jbo.29.11.115002
+566366	Backscattered light field control based on self-adaption genetic algorithm	10.7498/aps.74.20250455
+567126	Data for "Minimalist terahertz wireless transceiver in integrated photonics"	10.5281/zenodo.18610851
+567139	Science of Broadband THz Wave Photonics: Generation and Detection with Gases
+567994	Optimization and machine learning for the inverse design of photonic integrated devices
+568332	Supplementary document for Bounds as blueprints: towards optimal and accelerated photonic inverse design - 7795604.pdf	10.6084/m9.figshare.31324588.v1
+569055	Imaging through Disordered Optical Fiber System Using Unsupervised Learning	10.1364/cleo_si.2022.stu5p.4
+569456	Deep-learning enabled design of the flow of light in complex nanophotonic devices	10.1117/12.2658891
+571052	Development of Core Technology for THz Short Distance Transmission based on Photonics	10.22648/etri.2019.r.000420
+581800	Deep learning analysis of polaritonic waves images	10.48550/arxiv.2108.07222
+584689	From English to PCSEL: LLM helps design and optimize photonic crystal surface emitting lasers	10.48550/arxiv.2104.12145
+584758	Towards transverse multiplexing of THz photo-driven emitters driven by a dual-transverse-mode dual-frequency laser	10.1117/12.2530266
+587973	Coverage Optimization With Beamsteering-Based Indoor Optical Wireless Communications	10.1109/icc45041.2023.10279711
+611198	quint-less Phased Array Antenna Near-field Subwavelength Focusing with True-time Optical Delay Line
+611510	3D lensless fiber endoscopy exploiting deep learning and diffractive optical elements	10.1364/3d.2022.3tu3a.1
+611555	Accelerated Deconvolution for Multiplexed Sensor Array Videos Using Neural Networks	10.1364/cosi.2025.cw1b.2
+611636	Gradient Descent Optimization of Diffractive Neural Networks for High-capacity, Scalable and Low Crosstalk Mode-Waveleng	10.1364/cleo_si.2025.ss132_3
+611801	Wavefront correction with a diffractive optical neural network in-the-loop.	10.1364/ol.582667
+612069	Deep CNN Prior Based Image Reconstruction for Multispectral Imaging	10.1109/siu49456.2020.9302259
+612190	Optimized Approach for Image Design Processing in Optical Networks: A Comparative Study	10.2478/amns.2023.2.00306
+612224	Robust Visual Tracking via Implicit Low-Rank Constraints and Structural Color Histograms
+612307	Randomized probe imaging through deep k-learning.	10.1364/oe.445498
+612563	Sub-photon accuracy noise reduction of single shot coherent diffraction pattern with atomic model trained autoencoder	10.1364/oe.523999
+612570	Sub-photon accuracy noise reduction of a single shot coherent diffraction pattern with an atomic model trained autoencod	10.1364/oe.523999
+612606	Real-time inference of vortex beam modes in time-varying atmospheric turbulence via diffractive optical neural networks	10.1088/2040-8986/ae4e43
+612791	Efficient Gerchberg-Saxton algorithm deep unrolling for phase retrieval with a complex forward path	10.1117/1.apn.5.2.026005
+612885	Real-time 3D Point Cloud Reconstruction for Monocular Endoscope	10.1145/3649601.3698717
+612933	Compressive single-pixel imaging via a wavelength-multiplexed spatially incoherent diffractive optical processor
+612967	TurPy: a physics-based and differentiable optical turbulence simulator for algorithmic development and system optimizati
+613667	Optical vortex classification via machine learning
+614018	Twisting van der Waals Heterostructures Enables Thermographic In-Sensor Computing and Logics	10.1002/adma.202519646

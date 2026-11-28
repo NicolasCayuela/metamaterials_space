@@ -6,8 +6,20 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="128x128" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="https://unpkg.com/deck.gl@9.0.36/dist.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link rel="dns-prefetch" href="https://api.openalex.org">
+<link rel="preload" as="image" href="data/density_far.webp" type="image/webp">
+<link rel="preload" as="image" href="data/domains.webp" type="image/webp">
+<script>
+  // Kick off metadata + spatial tile index immediately in parallel with deck.gl
+  window.__PREFETCH = {
+    meta: fetch('data/meta.json').then(r => r.json()),
+    labels: fetch('data/labels.json').then(r => r.json()),
+    tileIdx: fetch('data/tiles/index.json').then(r => r.ok ? r.json() : null).catch(() => null),
+  };
+</script>
+<script defer src="https://unpkg.com/deck.gl@9.0.36/dist.min.js"></script>
 <style>
   :root {
     --bg: #050510;
@@ -17,9 +29,12 @@
     --muted: #8b8da8;
     --accent: #ffb347;
   }
-  html, body { margin: 0; padding: 0; height: 100%; background: var(--bg); overflow: hidden;
-               font-family: "Segoe UI", system-ui, sans-serif; color: var(--text); }
-  #map { position: absolute; inset: 0; }
+  html, body { margin: 0; padding: 0; height: 100%; height: 100dvh; background: var(--bg);
+               overflow: hidden; overscroll-behavior: none;
+               font-family: "Segoe UI", system-ui, sans-serif; color: var(--text);
+               -webkit-text-size-adjust: 100%; }
+  #map { position: absolute; inset: 0; touch-action: none; -webkit-user-select: none; user-select: none; }
+  #map canvas { touch-action: none; }
 
   .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
            backdrop-filter: blur(8px); }
@@ -42,6 +57,7 @@
   /* transverse facet chips, grouped (wave map) */
   #mechChips { position: absolute; top: 62px; right: 16px; z-index: 10;
                width: 320px; max-height: 70vh; overflow-y: auto;
+               touch-action: pan-y; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
                background: var(--panel); border: 1px solid var(--border);
                border-radius: 9px; backdrop-filter: blur(8px); padding: 10px 12px;
                display: none; }
@@ -78,14 +94,15 @@
              transition: transform .25s ease, opacity .25s ease; }
   #leftCol.hidden { transform: translateX(-330px); opacity: 0; pointer-events: none; }
   #searchPanel { padding: 12px; position: relative; }
-  #panelToggle { position: absolute; top: 76px; left: 16px; z-index: 11;
+  #panelToggle { position: absolute; top: 76px; left: 322px; z-index: 11;
                  width: 30px; height: 44px; display: flex; align-items: center;
                  justify-content: center; cursor: pointer; color: var(--text);
                  background: var(--panel); border: 1px solid var(--border);
                  border-radius: 0 8px 8px 0; backdrop-filter: blur(8px);
-                 transition: left .25s ease; font-size: 14px; user-select: none; }
+                 transition: left .25s ease, background .15s ease; font-size: 14px;
+                 user-select: none; -webkit-tap-highlight-color: transparent; }
   #panelToggle:hover { background: rgba(48,50,82,.9); }
-  #leftCol:not(.hidden) ~ #panelToggle { left: 322px; }
+  #panelToggle.collapsed { left: 16px; }
   #searchWrap { position: relative; }
   #searchBox { width: 100%; box-sizing: border-box; background: #0c0d1f; color: var(--text);
                border: 1px solid var(--border); border-radius: 5px; padding: 8px 30px 8px 10px;
@@ -97,7 +114,8 @@
                  color: var(--muted); cursor: pointer; background: rgba(255,255,255,.06); }
   #searchClear:hover { color: #fff; background: rgba(255,255,255,.14); }
   #searchClear.show { display: flex; }
-  #searchResults { margin-top: 8px; max-height: 46vh; overflow-y: auto; }
+  #searchResults { margin-top: 8px; max-height: 46vh; overflow-y: auto;
+                   touch-action: pan-y; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
   .sr { padding: 7px 8px; border-radius: 5px; cursor: pointer; font-size: 12px; line-height: 1.4; }
   .sr:hover { background: rgba(255,255,255,.06); }
   .sr .m { color: var(--muted); font-size: 11px; }
@@ -239,14 +257,16 @@
             z-index: 10; font-size: 10px; letter-spacing: .2em; color: var(--muted);
             text-transform: uppercase; }
 
-  /* hover tooltip near cursor */
-  #hoverTip { position: absolute; z-index: 40; display: none; pointer-events: none;
-              max-width: 280px; padding: 7px 10px; font-size: 12px; line-height: 1.35;
+  /* hover tooltip near cursor (GPU-composited translate3d, zero reflow on mousemove) */
+  #hoverTip { position: fixed; top: 0; left: 0; z-index: 40; display: none; pointer-events: none;
+              max-width: 290px; padding: 7px 10px; font-size: 12px; line-height: 1.35;
               color: var(--text); background: rgba(8,9,20,.96);
               border: 1px solid var(--border); border-radius: 7px;
-              box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+              box-shadow: 0 4px 16px rgba(0,0,0,.5);
+              will-change: transform; contain: layout style; }
   #hoverTip .ht-t { color: #fff; font-weight: 600; }
   #hoverTip .ht-m { color: var(--muted); font-size: 10.5px; margin-top: 3px; }
+  #hoverTip .ht-m:empty { display: none; }
 
   /* domain legend row: clickable filter */
   #domLegend .row { cursor: pointer; padding: 2px 4px; border-radius: 6px;
@@ -255,6 +275,220 @@
   #domLegend .row.active { background: rgba(255,179,71,.14);
                            box-shadow: inset 0 0 0 1px rgba(255,179,71,.4); }
   #domLegend .row.dimmed { opacity: .4; }
+
+  /* author bar */
+  #authorBar { display: none; position: absolute; top: 64px; left: 50%;
+               transform: translateX(-50%); z-index: 12; padding: 8px 14px;
+               font-size: 12px; align-items: center; gap: 10px; }
+  #authorClear { cursor: pointer; color: var(--muted); display: inline-flex;
+                 align-items: center; justify-content: center; }
+
+  /* scrollable card abstract */
+  #cardAbstract { touch-action: pan-y; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+
+  /* ── touch devices: suppress hover-only UI & enlarge slider thumbs ── */
+  @media (pointer: coarse) {
+    #hoverTip { display: none !important; }
+    .cbtn::after { display: none !important; }
+    #yearTrack, #citTrack { height: 28px; }
+    #yearTrack .rail, #yearTrack .fill, #citTrack .rail { top: 12px; }
+    #yearTrack input, #citTrack input { height: 28px; touch-action: pan-x; }
+    #yearTrack input::-webkit-slider-thumb, #citTrack input::-webkit-slider-thumb {
+      width: 24px; height: 24px;
+    }
+    #yearTrack input::-moz-range-thumb, #citTrack input::-moz-range-thumb {
+      width: 22px; height: 22px;
+    }
+  }
+
+  /* ── mobile / compact viewport HUD (360px - 768px) ─────────────────── */
+  @media (max-width: 768px) {
+    #brand { display: none; }
+
+    #title { top: calc(10px + env(safe-area-inset-top));
+             max-width: calc(100vw - 124px); padding: 0 4px; }
+    #title .t1 { font-size: 12px; letter-spacing: .18em; line-height: 1.25; }
+    #title .t2 { font-size: 8.5px; letter-spacing: .14em; margin-top: 2px; }
+
+    #loader { top: calc(56px + env(safe-area-inset-top)); font-size: 9.5px; }
+
+    #panelToggle, #panelToggle.collapsed {
+      position: fixed;
+      top: calc(10px + env(safe-area-inset-top));
+      left: calc(10px + env(safe-area-inset-left));
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      font-size: 18px;
+      z-index: 22;
+      box-shadow: 0 3px 14px rgba(0,0,0,.45);
+    }
+
+    #leftCol {
+      position: fixed;
+      top: calc(62px + env(safe-area-inset-top));
+      left: calc(10px + env(safe-area-inset-left));
+      right: calc(10px + env(safe-area-inset-right));
+      width: auto;
+      max-height: calc(100dvh - 76px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+      overflow-y: auto;
+      gap: 8px;
+      padding-bottom: 6px;
+      z-index: 21;
+      touch-action: pan-y;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      visibility: visible;
+    }
+    #leftCol.hidden {
+      transform: translateY(-10px);
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    #searchPanel { padding: 11px 12px; }
+    #searchBox { font-size: 16px; min-height: 44px; padding: 10px 44px 10px 12px; border-radius: 8px; }
+    #searchClear { width: 36px; height: 36px; right: 4px; font-size: 14px; }
+    #searchResults { max-height: 36dvh; }
+    .sr { padding: 10px; font-size: 13.5px; min-height: 44px; box-sizing: border-box; }
+    .sr .m { font-size: 11.5px; }
+
+    #yearPanel { padding: 12px 14px 14px; }
+    #yearHead { align-items: center; }
+    #yearPlay { display: inline-flex; align-items: center; justify-content: center;
+                min-width: 36px; min-height: 36px; padding: 0 8px; margin-right: 6px;
+                border: 1px solid var(--border); border-radius: 8px;
+                background: rgba(255,255,255,.06); font-size: 13px;
+                -webkit-tap-highlight-color: transparent; }
+
+    #controls { justify-content: space-between; width: 100%; }
+    .cbtn { width: 44px; height: 44px; font-size: 19px;
+            -webkit-tap-highlight-color: transparent; }
+    .cbtn::after { display: none !important; }
+
+    #mechToggle {
+      position: fixed;
+      top: calc(10px + env(safe-area-inset-top));
+      right: calc(10px + env(safe-area-inset-right));
+      min-height: 44px;
+      padding: 0 12px;
+      line-height: 42px;
+      border-radius: 10px;
+      z-index: 22;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #mechChips {
+      position: fixed;
+      top: calc(62px + env(safe-area-inset-top));
+      left: calc(10px + env(safe-area-inset-left));
+      right: calc(10px + env(safe-area-inset-right));
+      width: auto;
+      max-height: calc(62dvh - env(safe-area-inset-top));
+      z-index: 21;
+      padding: 12px;
+    }
+    .chip { padding: 8px 12px; font-size: 12px; min-height: 36px;
+            display: inline-flex; align-items: center; box-sizing: border-box; }
+
+    #domLegend {
+      position: fixed;
+      bottom: calc(12px + env(safe-area-inset-bottom));
+      left: calc(10px + env(safe-area-inset-left));
+      max-width: calc(100vw - 20px - env(safe-area-inset-left) - env(safe-area-inset-right));
+      max-height: 48dvh;
+      overflow-y: auto;
+      touch-action: pan-y;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      min-width: 152px;
+      padding: 9px 12px;
+      z-index: 12;
+    }
+    #domLegend.collapsed { padding: 0 12px; }
+    #domLegend .lt { min-height: 40px; margin-bottom: 0; gap: 10px;
+                     -webkit-tap-highlight-color: transparent; }
+    #domLegend:not(.collapsed) .lt { margin-bottom: 6px; }
+    #domLegend .row { min-height: 38px; padding: 4px 6px; font-size: 12.5px; }
+
+    #authorBar {
+      position: fixed;
+      top: calc(60px + env(safe-area-inset-top));
+      max-width: calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right));
+      padding: 6px 8px 6px 12px;
+      font-size: 11.5px;
+      gap: 8px;
+      box-sizing: border-box;
+      z-index: 18;
+    }
+    #authorName { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    #authorClear { min-width: 36px; min-height: 36px; font-size: 15px; border-radius: 6px; }
+
+    #articleCard {
+      position: fixed;
+      top: auto;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: auto;
+      max-height: 62dvh;
+      overflow-y: auto;
+      border-radius: 16px 16px 0 0;
+      border-left: none;
+      border-right: none;
+      border-bottom: none;
+      z-index: 25;
+      padding-bottom: env(safe-area-inset-bottom);
+      touch-action: pan-y;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      box-shadow: 0 -8px 32px rgba(0,0,0,.65);
+    }
+    #articleCard .hdr {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: rgba(16, 18, 38, .97);
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      padding: 8px 8px 8px 16px;
+    }
+    #articleCard .hdr::before {
+      content: "";
+      position: absolute;
+      top: 6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 36px;
+      height: 4px;
+      border-radius: 2px;
+      background: rgba(255,255,255,.18);
+    }
+    #articleCard .hdr .x {
+      width: 44px;
+      height: 44px;
+      font-size: 20px;
+      border-radius: 10px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #articleCard .body { padding: 10px 16px 18px; }
+    #articleCard .t { font-size: 15.5px; }
+    #cardAbstract { max-height: none !important; overflow-y: visible !important; font-size: 12.5px !important; }
+    .abtn { min-height: 44px; display: flex; align-items: center; justify-content: center;
+            padding: 0 12px; font-size: 12px; -webkit-tap-highlight-color: transparent; }
+
+    #legend .inner {
+      width: calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right));
+      max-width: 420px;
+      max-height: 82dvh;
+      overflow-y: auto;
+      box-sizing: border-box;
+      padding: 18px;
+      touch-action: pan-y;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+    }
+    #legendClose { display: inline-block; padding: 10px 16px; font-size: 14px; }
+  }
 </style>
 </head>
 <body>
@@ -273,7 +507,7 @@
   <div class="t2" id="subtitle">~600k papers · 1987–2026</div>
 </div>
 
-<div id="panelToggle" title="hide/show panel">‹</div>
+<div id="panelToggle" role="button" tabindex="0" aria-label="Toggle search and filters" aria-expanded="true" title="hide/show panel">‹</div>
 <div id="leftCol">
   <div id="searchPanel" class="panel">
     <p class="ptitle">Search Papers</p>
@@ -316,12 +550,10 @@
   </div>
 </div>
 
-<div id="authorBar" class="panel" style="display:none;position:absolute;top:64px;
-     left:50%;transform:translateX(-50%);z-index:12;padding:8px 14px;
-     font-size:12px;display:none;align-items:center;gap:10px">
+<div id="authorBar" class="panel">
   <span style="color:var(--accent)" id="authorName"></span>
   <span id="authorCount" style="color:var(--muted)"></span>
-  <span id="authorClear" style="cursor:pointer;color:var(--muted)">✕</span>
+  <span id="authorClear" role="button" aria-label="Clear author filter">✕</span>
 </div>
 
 <div id="articleCard" class="panel">
@@ -341,7 +573,7 @@
     </div>
   </div>
 </div>
-<div id="hoverTip"></div>
+<div id="hoverTip"><div class="ht-t" id="htTitle"></div><div class="ht-m" id="htMeta"></div></div>
 <div id="loader">loading points…</div>
 
 <div id="legend">
@@ -364,27 +596,6 @@
 </div>
 
 <script>
-const {DeckGL, OrthographicView, OrbitView, BitmapLayer, ScatterplotLayer,
-       TextLayer, LineLayer, PathLayer, TerrainLayer, IconLayer,
-       DataFilterExtension, CollisionFilterExtension} = deck;
-
-// soft radial glow sprite for 3D stars
-const GLOW = (() => {
-  const c = document.createElement('canvas');
-  c.width = c.height = 64;
-  const g = c.getContext('2d');
-  const grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-  grad.addColorStop(0.0, 'rgba(255,255,255,1)');
-  grad.addColorStop(0.25, 'rgba(255,255,255,.85)');
-  grad.addColorStop(0.55, 'rgba(255,255,255,.25)');
-  grad.addColorStop(1.0, 'rgba(255,255,255,0)');
-  g.fillStyle = grad;
-  g.fillRect(0, 0, 64, 64);
-  return c;
-})();
-
-let REC = 16; // x u16, y u16, cit u8, year u8, z u8, pad u8, id u64
-
 // viridis LUT (16 stops, lerped to 256) so points keep the nebula palette
 const VIRIDIS = (() => {
   const stops = [
@@ -414,28 +625,224 @@ function wrapLabel(name) {
   return words.slice(0, best).join(' ') + '\n' + words.slice(best).join(' ');
 }
 
-// left panel collapse toggle
+// Mobile / touch / low-RAM capability detection
+const IS_MOBILE = window.matchMedia('(max-width: 768px), (pointer: coarse)').matches;
+const IS_TOUCH = window.matchMedia('(pointer: coarse)').matches;
+const MQ_COMPACT = window.matchMedia('(max-width: 768px)');
+const IS_COMPACT = MQ_COMPACT.matches;
+const DEV_MEM = navigator.deviceMemory || 0;
+const IS_LOW_MEM = IS_MOBILE || (DEV_MEM > 0 && DEV_MEM <= 4);
+const SKIP_HI_RES_DENSITY = IS_LOW_MEM || !!(navigator.connection && navigator.connection.saveData);
+const MAX_DPR = IS_MOBILE ? (DEV_MEM > 0 && DEV_MEM <= 4 ? 1 : 1.25) : 1.5;
+
+// left panel collapse toggle (collapsed by default on <= 768px so map is immediately visible)
+let setPanelHidden = () => {};
 (() => {
   const tog = document.getElementById('panelToggle');
   const col = document.getElementById('leftCol');
-  tog.onclick = () => {
-    const hidden = col.classList.toggle('hidden');
-    tog.textContent = hidden ? '›' : '‹';
-    tog.style.left = hidden ? '16px' : '322px';
+  setPanelHidden = (hidden) => {
+    col.classList.toggle('hidden', hidden);
+    tog.classList.toggle('collapsed', hidden);
+    tog.setAttribute('aria-expanded', String(!hidden));
+    if (MQ_COMPACT.matches) {
+      tog.textContent = hidden ? '☰' : '✕';
+      if (!hidden) {
+        const mc = document.getElementById('mechChips');
+        if (mc) mc.classList.remove('open');
+      }
+    } else {
+      tog.textContent = hidden ? '›' : '‹';
+    }
   };
-  tog.style.left = '322px';
+  tog.onclick = () => setPanelHidden(!col.classList.contains('hidden'));
+  tog.onkeydown = (e) => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tog.onclick(); }
+  };
+  if (typeof MQ_COMPACT.addEventListener === 'function') {
+    MQ_COMPACT.addEventListener('change', () => setPanelHidden(col.classList.contains('hidden')));
+  }
+  setPanelHidden(IS_COMPACT);
 })();
 
+// Inline Web Worker source: fetches & decodes points_000.bin + cits16.bin off the
+// main thread using aligned typed arrays, then transfers buffers with zero copy.
+const POINT_WORKER_SRC = `
+self.onmessage = async (e) => {
+  try {
+    const { chunkUrls, cits16Url, cits32Url, total, rec, x0, y0, W, H, needZq, viridis } = e.data;
+    const isLE = new Uint8Array(new Uint16Array([1]).buffer)[0] === 1;
+    const positions = new Float32Array(total * 2);
+    const radii = new Float32Array(total);
+    const colors = new Uint8Array(total * 4);
+    const years = new Uint16Array(total);
+    const citB = new Uint8Array(total);
+    const domB = new Uint8Array(total);
+    domB.fill(255);
+    const zq = needZq ? new Uint8Array(total) : null;
+    let ids = new Uint32Array(total);
+    let ids64 = null;
+    let maxId = 0;
+
+    // Fetch citations in parallel with point chunks
+    const citsPromise = (async () => {
+      try {
+        let r = await fetch(cits16Url);
+        if (r.ok) {
+          const b = await r.arrayBuffer();
+          return { buf: b, bits: 16 };
+        }
+        r = await fetch(cits32Url);
+        if (r.ok) {
+          const b = await r.arrayBuffer();
+          return { buf: b, bits: 32 };
+        }
+      } catch (_) {}
+      return null;
+    })();
+
+    const inv65535W = W / 65535;
+    const inv65535H = H / 65535;
+    const inv255 = 1 / 255;
+    let nLoaded = 0;
+
+    for (const url of chunkUrls) {
+      const resp = await fetch(url);
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      const buf = await resp.arrayBuffer();
+      const m = (buf.byteLength / rec) | 0;
+      const limit = Math.min(m, total - nLoaded);
+
+      if (isLE && rec === 16 && (buf.byteLength & 15) === 0) {
+        const u8 = new Uint8Array(buf);
+        const u16 = new Uint16Array(buf);
+        const u32 = new Uint32Array(buf);
+        for (let j = 0; j < limit; j++) {
+          const i = nLoaded + j;
+          const o8 = j << 4, o16 = j << 3, o32 = j << 2;
+          positions[i << 1]     = x0 + u16[o16] * inv65535W;
+          positions[(i << 1) + 1] = y0 + u16[o16 + 1] * inv65535H;
+          const c = u8[o8 + 4];
+          const heat = c * inv255;
+          radii[i] = 0.6 + heat * 2.2;
+          const zb = u8[o8 + 6];
+          const li = zb > 215 ? 255 : 40 + zb;
+          const li3 = li * 3;
+          const wmix = 0.35 + heat * 0.5;
+          const invW = 1 - wmix;
+          const w255 = 255 * wmix;
+          const co = i << 2;
+          colors[co]     = viridis[li3]     * invW + w255;
+          colors[co + 1] = viridis[li3 + 1] * invW + w255;
+          colors[co + 2] = viridis[li3 + 2] * invW + w255;
+          colors[co + 3] = 150 + heat * 105;
+          years[i] = 1900 + u8[o8 + 5];
+          citB[i] = c;
+          domB[i] = u8[o8 + 7];
+          if (zq) zq[i] = zb;
+          const lo = u32[o32 + 2];
+          const hi = u32[o32 + 3];
+          if (ids64) {
+            ids64[i] = (BigInt(hi) << 32n) | BigInt(lo);
+          } else if (hi !== 0) {
+            ids64 = new BigUint64Array(total);
+            for (let k = 0; k < i; k++) ids64[k] = BigInt(ids[k]);
+            ids64[i] = (BigInt(hi) << 32n) | BigInt(lo);
+            ids = null;
+          } else {
+            ids[i] = lo;
+            if (lo > maxId) maxId = lo;
+          }
+        }
+      } else {
+        const dv = new DataView(buf);
+        for (let j = 0; j < limit; j++) {
+          const i = nLoaded + j, o = j * rec;
+          positions[i << 1]     = x0 + dv.getUint16(o, true) * inv65535W;
+          positions[(i << 1) + 1] = y0 + dv.getUint16(o + 2, true) * inv65535H;
+          const c = dv.getUint8(o + 4);
+          const heat = c * inv255;
+          radii[i] = 0.6 + heat * 2.2;
+          const zb = rec >= 16 ? dv.getUint8(o + 6) : 128;
+          const li = zb > 215 ? 255 : 40 + zb;
+          const li3 = li * 3;
+          const wmix = 0.35 + heat * 0.5;
+          const invW = 1 - wmix;
+          const w255 = 255 * wmix;
+          const co = i << 2;
+          colors[co]     = viridis[li3]     * invW + w255;
+          colors[co + 1] = viridis[li3 + 1] * invW + w255;
+          colors[co + 2] = viridis[li3 + 2] * invW + w255;
+          colors[co + 3] = 150 + heat * 105;
+          years[i] = 1900 + dv.getUint8(o + 5);
+          citB[i] = c;
+          domB[i] = rec >= 16 ? dv.getUint8(o + 7) : 255;
+          if (zq) zq[i] = zb;
+          const pid = dv.getBigUint64(rec >= 16 ? o + 8 : o + 6, true);
+          if (!ids64 && pid <= 0xffffffffn) {
+            const v = Number(pid);
+            ids[i] = v;
+            if (v > maxId) maxId = v;
+          } else {
+            if (!ids64) {
+              ids64 = new BigUint64Array(total);
+              for (let k = 0; k < i; k++) ids64[k] = BigInt(ids[k]);
+              ids = null;
+            }
+            ids64[i] = pid;
+          }
+        }
+      }
+      nLoaded += limit;
+    }
+
+    const citsRes = await citsPromise;
+    let citMaxReal = 10000;
+    if (citsRes) {
+      const ca = citsRes.bits === 16 ? new Uint16Array(citsRes.buf) : new Uint32Array(citsRes.buf);
+      let mx = 0;
+      const cn = Math.min(ca.length, nLoaded);
+      for (let i = 0; i < cn; i++) if (ca[i] > mx) mx = ca[i];
+      if (mx > 0) citMaxReal = mx;
+    }
+
+    const idArr = ids64 || ids;
+    const xfer = [positions.buffer, radii.buffer, colors.buffer, years.buffer,
+                  citB.buffer, domB.buffer, idArr.buffer];
+    if (zq) xfer.push(zq.buffer);
+    if (citsRes) xfer.push(citsRes.buf);
+
+    self.postMessage({
+      ok: true, nLoaded, maxId, idsAre64: !!ids64, citMaxReal,
+      citsBits: citsRes ? citsRes.bits : 0,
+      positions: positions.buffer, radii: radii.buffer, colors: colors.buffer,
+      years: years.buffer, citB: citB.buffer, domB: domB.buffer,
+      ids: idArr.buffer, zq: zq ? zq.buffer : null,
+      cits: citsRes ? citsRes.buf : null,
+    }, xfer);
+  } catch (err) {
+    self.postMessage({ ok: false, error: String(err) });
+  }
+};
+`;
+
 async function init() {
-  // cache-bust the small JSON the render/label scripts rewrite, so a browser
-  // doesn't keep a stale labels.json (e.g. missing minDz) after an update
-  const v = Date.now();
-  const meta = await (await fetch(`data/meta.json?v=${v}`)).json();
-  const labels = await (await fetch(`data/labels.json?v=${v}`)).json();
+  const {DeckGL, OrthographicView, OrbitView, BitmapLayer, ScatterplotLayer,
+         TextLayer, LineLayer, PathLayer, TerrainLayer, IconLayer,
+         DataFilterExtension, CollisionFilterExtension} = deck;
+
+  // Resolve prefetched metadata + labels + spatial quadtree index in parallel
+  const pf = window.__PREFETCH || {};
+  const [meta, labels, tileIdx] = await Promise.all([
+    pf.meta || fetch('data/meta.json').then(r => r.json()),
+    pf.labels || fetch('data/labels.json').then(r => r.json()),
+    pf.tileIdx !== undefined ? pf.tileIdx
+      : fetch('data/tiles/index.json').then(r => r.ok ? r.json() : null).catch(() => null),
+  ]);
 
   // meta-driven section config (the wave map reuses this same app)
   if (meta.title) document.getElementById('mainTitle').textContent = meta.title;
   if (meta.subtitle) document.getElementById('subtitle').textContent = meta.subtitle;
+
   // domain halo legend
   if (meta.domainColors && meta.domainNames) {
     const leg = document.getElementById('domLegend');
@@ -451,10 +858,8 @@ async function init() {
       }).join('') +
       '<div class="hint">Overlapping halos = papers bridging domains · click a row to isolate</div></div>';
     leg.classList.add('show');
+    if (IS_COMPACT) leg.classList.add('collapsed');
     leg.querySelector('.lt').onclick = () => leg.classList.toggle('collapsed');
-    // each row isolates its domain (dims the others); re-click clears it.
-    // domFilter / setDomFilter are defined later in init(); the closure
-    // captures them lazily so the handler is safe to bind here.
     const rows = leg.querySelectorAll('.body .row');
     rows.forEach((row, i) => {
       row.onclick = () => setDomFilter(i, rows);
@@ -464,127 +869,296 @@ async function init() {
   const sec = location.pathname.includes('/metamaterials/') ? 'metamaterials' : 'space';
   document.querySelectorAll('#nav a').forEach(a =>
     a.classList.toggle('active', a.dataset.sec === sec));
-  let contours = [];
-  fetch('data/contours.json').then(r => r.ok ? r.json() : [])
-    .then(c => { contours = c; refreshLayers(); }).catch(() => {});
 
-  // static deployment (GitHub Pages) has no /api: talk to OpenAlex directly.
-  const staticMode = true;
   const [x0, y0, x1, y1] = meta.bbox;
   const W = x1 - x0, H = y1 - y0;
-  const MAP_BOUNDS = [x0, y0, x1, y1];      // shared, so layer props stay ===
+  const MAP_BOUNDS = [x0, y0, x1, y1];
   const CX = (x0 + x1) / 2, CY = (y0 + y1) / 2;
-  // fit leaves room for the title bar; left panels float over the map edge
-  const FIT = Math.log2(Math.min((innerWidth - 60) / W, (innerHeight - 130) / H));
+  const FIT = Math.log2(Math.min(
+    (innerWidth - (IS_COMPACT ? 24 : 60)) / W,
+    (innerHeight - (IS_COMPACT ? 110 : 130)) / H
+  ));
+
+  // Pre-wrap labels and precompute sizes/priorities once (avoids per-frame work)
+  const allFields = (labels.fields || []).map(d => ({
+    ...d,
+    _t: wrapLabel(d.name),
+    _sz: Math.min(34, 22 + Math.log10(d.count) * 2),
+    _minDz: d.minDz ?? 0,
+  }));
+  const allSubfields = (labels.subfields || []).map(d => ({
+    ...d,
+    _t: wrapLabel(d.name),
+    _sz: Math.min(21, 15 + Math.log10(d.count)),
+    _prio: Math.log10(d.count),
+  }));
+  const allTopics = (labels.topics || []).map(d => ({
+    ...d,
+    _t: wrapLabel(d.name),
+    _prio: Math.log10(d.count) - 3,
+  }));
 
   const boundarySegs = (labels.boundaries || []).map(s => ({s: [s[0], s[1]], t: [s[2], s[3]]}));
   const domBoundarySegs = (labels.domain_boundaries || []).map(s => ({s: [s[0], s[1]], t: [s[2], s[3]]}));
   const subBoundarySegs = (labels.sub_boundaries || []).map(s => ({s: [s[0], s[1]], t: [s[2], s[3]]}));
-  // square frame: every frontier line ends on it (GRS style)
   boundarySegs.push(
     { s: [x0, y0], t: [x1, y0] }, { s: [x1, y0], t: [x1, y1] },
     { s: [x1, y1], t: [x0, y1] }, { s: [x0, y1], t: [x0, y0] });
 
-  // ── progressive binary point stream ─────────────────────────────
-  REC = meta.record_bytes || 16;
-  const total = meta.count;
-  const positions = new Float32Array(total * 2);
-  const radii = new Float32Array(total);
-  const colors = new Uint8Array(total * 4);
-  const domColors = meta.domainColors ? new Uint8Array(total * 4) : null;
-  const years = new Float32Array(total);
-  const citB = new Uint8Array(total);        // citations byte (log-scaled)
-  const filtVal = new Float32Array(total * 2);  // [year, citByte] per point
-  const zq = new Uint8Array(total);          // elevation (local density)
-  const domB = new Uint8Array(total).fill(255); // domain index per point (255 = unassigned)
-  const ids = new BigUint64Array(total);
-  let nLoaded = 0, layerCount = 0;
+  // Singleton extensions & static layer prop constants (never re-allocated per render)
+  const DATA_FILTER_EXT = new DataFilterExtension({ filterSize: 2 });
+  const DATA_FILTER_EXTS = [DATA_FILTER_EXT];
+  const NO_EXTS = [];
+  const COLLISION_EXT = new CollisionFilterExtension();
+  const COLLISION_EXTS = [COLLISION_EXT];
+  const FONT_SETTINGS = { sdf: true, buffer: 8 };
+  const COLLISION_SUB_PROPS = { sizeScale: 1.5 };
+  const COLLISION_TOP_PROPS = { sizeScale: 2.2 };
+  const NO_DEPTH_TEST = { depthTest: false };
+  const WHITE = [255, 255, 255, 255];
+  const AMBER = [255, 198, 110, 255];
+  const OUTLINE_DARK = [0, 0, 8, 255];
+  const OUTLINE_SUB = [4, 6, 16, 255];
+  const OUTLINE_TOP = [0, 0, 10, 255];
+  const FRONTIER_COL = [255, 255, 255, domBoundarySegs.length ? 160 : 255];
+  const DOM_FRONTIER_COL = [110, 180, 255, 255];
+  const BEACON_LINE_COL = [255, 255, 255, 60];
+  const AUTH_PATH_COL = [255, 179, 71, 120];
+  const AUTH_GLOW_COL = [255, 190, 80, 70];
+  const AUTH_FILL_COL = [255, 205, 95, 255];
 
-  async function streamPoints() {
-    const chunks = meta.chunks || ['points.bin'];
-    for (const name of chunks) {
-      // chunks can be plain names (served from data/) or absolute URLs
-      // (e.g. GitHub Release assets for the static deployment)
-      const resp = await fetch(/^https?:/.test(name) ? name : 'data/' + name);
-      const reader = resp.body.getReader();
-      let leftover = new Uint8Array(0);
-      while (true) {
-        const {done, value} = await reader.read();
-        if (done) break;
-        let chunk;
-        if (leftover.length) {
-          chunk = new Uint8Array(leftover.length + value.length);
-          chunk.set(leftover); chunk.set(value, leftover.length);
-        } else chunk = value;
-        const usable = chunk.length - (chunk.length % REC);
-        leftover = chunk.slice(usable);
-        const dv = new DataView(chunk.buffer, chunk.byteOffset, usable);
-        const m = usable / REC;
-        for (let j = 0; j < m; j++) {
-          const o = j * REC, i = nLoaded + j;
-          positions[i * 2]     = x0 + dv.getUint16(o, true) / 65535 * W;
-          positions[i * 2 + 1] = y0 + dv.getUint16(o + 2, true) / 65535 * H;
-          const c = dv.getUint8(o + 4);
-          radii[i] = 0.6 + (c / 255) * 2.2;
-          const heat = c / 255;
-          const zb = REC >= 16 ? dv.getUint8(o + 6) : 128;
-          // base hue = local density through the nebula palette (viridis),
-          // blended towards white with citations: color survives any zoom
-          const li = Math.min(255, 40 + zb);
-          const wmix = 0.35 + heat * 0.5;
-          colors[i * 4]     = VIRIDIS[li * 3]     * (1 - wmix) + 255 * wmix;
-          colors[i * 4 + 1] = VIRIDIS[li * 3 + 1] * (1 - wmix) + 255 * wmix;
-          colors[i * 4 + 2] = VIRIDIS[li * 3 + 2] * (1 - wmix) + 255 * wmix;
-          colors[i * 4 + 3] = 150 + heat * 105;
-          // domain index lives in the pad slot (byte 7) of each 16-byte record
-          const db = REC >= 16 ? dv.getUint8(o + 7) : 255;
-          domB[i] = db;
-          if (domColors) {
-            // domain colour per point, used when the year filter hides
-            // the tinted nebula rasters
-            const dc = meta.domainColors[db] || [200, 205, 230];
-            domColors[i * 4]     = dc[0] * (1 - heat * 0.4) + 255 * heat * 0.4;
-            domColors[i * 4 + 1] = dc[1] * (1 - heat * 0.4) + 255 * heat * 0.4;
-            domColors[i * 4 + 2] = dc[2] * (1 - heat * 0.4) + 255 * heat * 0.4;
-            domColors[i * 4 + 3] = 170 + heat * 85;
-          }
-          years[i] = 1900 + dv.getUint8(o + 5);
-          citB[i] = c;
-          filtVal[i * 2] = years[i];
-          filtVal[i * 2 + 1] = c;
-          if (REC >= 16) {
-            zq[i] = dv.getUint8(o + 6);
-            ids[i] = dv.getBigUint64(o + 8, true);
-          } else {
-            ids[i] = dv.getBigUint64(o + 6, true);
+  // Binary contours (432 KB vs 1.83 MB JSON), loaded asynchronously after first frame
+  let contoursBin = null;
+  let contoursJson = null;
+  function loadContours() {
+    fetch('data/contours.bin')
+      .then(r => r.ok ? r.arrayBuffer() : null)
+      .then(buf => {
+        if (buf && buf.byteLength >= 28) {
+          const dv = new DataView(buf);
+          if (dv.getUint32(0, true) === 0x52544E43) { // 'CNTR'
+            const nPaths = dv.getUint32(4, true);
+            const totalVerts = dv.getUint32(8, true);
+            const bx0 = dv.getFloat32(12, true), by0 = dv.getFloat32(16, true);
+            const bw = dv.getFloat32(20, true) - bx0;
+            const bh = dv.getFloat32(24, true) - by0;
+            let off = 28;
+            const siView = new Uint32Array(buf, off, nPaths + 1);
+            const startIndices = new Uint32Array(siView);
+            off += (nPaths + 1) * 4;
+            const levels = new Uint8Array(buf, off, nPaths);
+            off += nPaths + ((-nPaths) & 3);
+            const verts = new Uint16Array(buf, off, totalVerts * 2);
+            const pathPos = new Float32Array(totalVerts * 2);
+            const pathCol = new Uint8Array(totalVerts * 4);
+            const invW = bw / 65535, invH = bh / 65535;
+            for (let p = 0; p < nPaths; p++) {
+              const a = levels[p] < 6 ? 45 : 70;
+              const s = startIndices[p], e = startIndices[p + 1];
+              for (let v = s; v < e; v++) {
+                const v2 = v << 1, v4 = v << 2;
+                pathPos[v2]     = bx0 + verts[v2] * invW;
+                pathPos[v2 + 1] = by0 + verts[v2 + 1] * invH;
+                pathCol[v4] = 5; pathCol[v4 + 1] = 8; pathCol[v4 + 2] = 25; pathCol[v4 + 3] = a;
+              }
+            }
+            contoursBin = {
+              length: nPaths,
+              startIndices,
+              attributes: {
+                getPath: { value: pathPos, size: 2 },
+                getColor: { value: pathCol, size: 4 },
+              },
+            };
+            refreshLayers();
+            return;
           }
         }
-        nLoaded += m;
-        document.getElementById('loader').textContent =
-          `loading points… ${(nLoaded / 1e6).toFixed(1)}M / ${(total / 1e6).toFixed(1)}M`;
-        // show points immediately: first batch renders right away,
-        // then refresh fast early, then less often
-        const step = layerCount === 0 ? 1
-                   : layerCount < 1_000_000 ? 100_000 : 2_000_000;
-        if (nLoaded - layerCount >= step) refreshLayers();
-        await new Promise(r => setTimeout(r, 0));
-      }
+        return fetch('data/contours.json').then(r => r.ok ? r.json() : null)
+          .then(c => { if (c) { contoursJson = c; refreshLayers(); } });
+      })
+      .catch(() => {});
+  }
+
+  // ── point buffers (populated off-thread by Web Worker) ───────────
+  const HAS_3D = !!document.getElementById('mode3d');
+  const REC = meta.record_bytes || 16;
+  const total = meta.count;
+  let positions = null;
+  let radii = null;
+  let colors = null;
+  let domColors = null;       // lazy: only built when filters hide the nebula
+  let years = null;           // Uint16Array (half RAM of Float32Array)
+  let citB = null;
+  let filtVal = null;         // lazy: only built when a filter is first activated
+  let zq = null;              // only allocated when HAS_3D is true
+  let domB = null;
+  let ids = null;             // Uint32Array when all IDs < 2^32, else BigUint64Array
+  let idsAre64 = false;
+  let maxId = 0;
+  let nLoaded = 0, layerCount = 0;
+  let pointCits = null;       // Uint16Array (cits16.bin) or Uint32Array (cits.bin)
+  let citRealMin = 0;
+  let citMaxReal = 10000;
+  const rcit = i => pointCits ? pointCits[i] : 1e9;
+
+  function ensureDomColors() {
+    if (domColors || !meta.domainColors || !nLoaded) return domColors;
+    domColors = new Uint8Array(total * 4);
+    const inv255 = 1 / 255;
+    for (let i = 0; i < nLoaded; i++) {
+      const dc = meta.domainColors[domB[i]] || [200, 205, 230];
+      const heat = citB[i] * inv255;
+      const hm = heat * 0.4, ih = 1 - hm, w = 255 * hm;
+      const o = i << 2;
+      domColors[o]     = dc[0] * ih + w;
+      domColors[o + 1] = dc[1] * ih + w;
+      domColors[o + 2] = dc[2] * ih + w;
+      domColors[o + 3] = 170 + heat * 85;
     }
+    return domColors;
+  }
+
+  function ensureFiltVal() {
+    if (filtVal || !nLoaded) return filtVal;
+    filtVal = new Float32Array(total * 2);
+    for (let i = 0; i < nLoaded; i++) {
+      filtVal[i << 1] = years[i];
+      filtVal[(i << 1) + 1] = pointCits ? pointCits[i] : citB[i];
+    }
+    return filtVal;
+  }
+
+  async function loadPointsOffThread() {
+    const chunks = meta.chunks || ['points.bin'];
+    const chunkUrls = chunks.map(name =>
+      /^https?:/.test(name) ? name : new URL('data/' + name, location.href).href);
+    const cits16Url = new URL('data/cits16.bin', location.href).href;
+    const cits32Url = new URL('data/cits.bin', location.href).href;
+
+    const applyResult = (d) => {
+      positions = new Float32Array(d.positions);
+      radii = new Float32Array(d.radii);
+      colors = new Uint8Array(d.colors);
+      years = new Uint16Array(d.years);
+      citB = new Uint8Array(d.citB);
+      domB = new Uint8Array(d.domB);
+      idsAre64 = d.idsAre64;
+      ids = d.idsAre64 ? new BigUint64Array(d.ids) : new Uint32Array(d.ids);
+      maxId = d.maxId;
+      zq = d.zq ? new Uint8Array(d.zq) : null;
+      if (d.cits) {
+        pointCits = d.citsBits === 16 ? new Uint16Array(d.cits) : new Uint32Array(d.cits);
+      }
+      citMaxReal = d.citMaxReal || 10000;
+      nLoaded = d.nLoaded;
+      filtVal = null;
+      domColors = null;
+      papersData = null;
+      buildStarlight();
+      buildBeacons();
+      if (mechMask) rebuildMechOverlay();
+      refreshLayers();
+      document.getElementById('loader').style.display = 'none';
+      scheduleViewportPrefetch();
+    };
+
+    // Fast path: inline Blob Worker (off-thread fetch + decode, zero-copy transfer)
+    try {
+      const blob = new Blob([POINT_WORKER_SRC], { type: 'application/javascript' });
+      const wUrl = URL.createObjectURL(blob);
+      const worker = new Worker(wUrl);
+      URL.revokeObjectURL(wUrl);
+      const res = await new Promise((resolve, reject) => {
+        worker.onmessage = (e) => { worker.terminate(); resolve(e.data); };
+        worker.onerror = (err) => { worker.terminate(); reject(err); };
+        worker.postMessage({
+          chunkUrls, cits16Url, cits32Url, total, rec: REC,
+          x0, y0, W, H, needZq: HAS_3D, viridis: VIRIDIS,
+        });
+      });
+      if (res && res.ok) { applyResult(res); return; }
+    } catch (_) {}
+
+    // Fallback: main-thread single-pass decode (no per-chunk setTimeout stalls)
+    positions = new Float32Array(total * 2);
+    radii = new Float32Array(total);
+    colors = new Uint8Array(total * 4);
+    years = new Uint16Array(total);
+    citB = new Uint8Array(total);
+    domB = new Uint8Array(total).fill(255);
+    if (HAS_3D) zq = new Uint8Array(total);
+    ids = new Uint32Array(total);
+    let ids64 = null;
+    const citsP = fetch('data/cits16.bin')
+      .then(r => r.ok ? r.arrayBuffer().then(b => new Uint16Array(b)) : null)
+      .then(a => a || fetch('data/cits.bin').then(r => r.ok ? r.arrayBuffer().then(b => new Uint32Array(b)) : null))
+      .catch(() => null);
+
+    const invW = W / 65535, invH = H / 65535, inv255 = 1 / 255;
+    for (const url of chunkUrls) {
+      const buf = await (await fetch(url)).arrayBuffer();
+      const dv = new DataView(buf);
+      const m = Math.min((buf.byteLength / REC) | 0, total - nLoaded);
+      for (let j = 0; j < m; j++) {
+        const i = nLoaded + j, o = j * REC;
+        positions[i << 1] = x0 + dv.getUint16(o, true) * invW;
+        positions[(i << 1) + 1] = y0 + dv.getUint16(o + 2, true) * invH;
+        const c = dv.getUint8(o + 4), heat = c * inv255;
+        radii[i] = 0.6 + heat * 2.2;
+        const zb = REC >= 16 ? dv.getUint8(o + 6) : 128;
+        const li3 = (zb > 215 ? 255 : 40 + zb) * 3;
+        const wmix = 0.35 + heat * 0.5, iw = 1 - wmix, w255 = 255 * wmix;
+        const co = i << 2;
+        colors[co]     = VIRIDIS[li3] * iw + w255;
+        colors[co + 1] = VIRIDIS[li3 + 1] * iw + w255;
+        colors[co + 2] = VIRIDIS[li3 + 2] * iw + w255;
+        colors[co + 3] = 150 + heat * 105;
+        years[i] = 1900 + dv.getUint8(o + 5);
+        citB[i] = c;
+        domB[i] = REC >= 16 ? dv.getUint8(o + 7) : 255;
+        if (zq) zq[i] = zb;
+        const pid = dv.getBigUint64(REC >= 16 ? o + 8 : o + 6, true);
+        if (!ids64 && pid <= 0xffffffffn) {
+          const v = Number(pid);
+          ids[i] = v;
+          if (v > maxId) maxId = v;
+        } else {
+          if (!ids64) {
+            ids64 = new BigUint64Array(total);
+            for (let k = 0; k < i; k++) ids64[k] = BigInt(ids[k]);
+          }
+          ids64[i] = pid;
+        }
+      }
+      nLoaded += m;
+    }
+    if (ids64) { ids = ids64; idsAre64 = true; }
+    pointCits = await citsP;
+    if (pointCits) {
+      let mx = 0;
+      const cn = Math.min(pointCits.length, nLoaded);
+      for (let i = 0; i < cn; i++) if (pointCits[i] > mx) mx = pointCits[i];
+      if (mx > 0) citMaxReal = mx;
+    }
+    buildStarlight();
+    buildBeacons();
+    if (mechMask) rebuildMechOverlay();
     refreshLayers();
     document.getElementById('loader').style.display = 'none';
+    scheduleViewportPrefetch();
   }
 
   // ── transverse-mechanism facet overlay (wave map) ────────────────
-  let mechBits = null;          // u32 per point, aligned with points order
-  let mechMask = 0;             // active facet bits
-  let mechPos = null, mechCol = null, mechN = 0;
+  let mechBits = null;
+  let mechMask = 0;
+  let mechPos = null, mechCol = null, mechN = 0, mechData = null;
   const FACET_COLORS = [
     [255,122,217],[122,220,255],[255,209,102],[138,255,128],[255,138,92],
     [180,138,255],[92,255,201],[255,92,122],[160,232,255],[255,230,128],
     [192,255,92],[255,154,217]];
   const facetColor = bi => FACET_COLORS[bi % FACET_COLORS.length];
   if (meta.mechanisms && meta.mechanisms.length) {
-    // facet bits (2.4 MB) are only needed once the Keywords panel is used
     let _mechP = null;
     const loadMech = () => _mechP || (_mechP = fetch('data/mech.bin')
       .then(r => r.ok ? r.arrayBuffer() : null).then(b => {
@@ -594,7 +1168,11 @@ async function init() {
     const box = document.getElementById('mechChips');
     const tog = document.getElementById('mechToggle');
     tog.style.display = 'block';
-    tog.onclick = () => { loadMech(); box.classList.toggle('open'); };
+    tog.onclick = () => {
+      loadMech();
+      const opened = box.classList.toggle('open');
+      if (opened && MQ_COMPACT.matches) setPanelHidden(true);
+    };
     let curGroup = null, row = null;
     meta.mechanisms.forEach((m, bi) => {
       const name = m.name || m, group = m.group || 'Keywords';
@@ -626,11 +1204,11 @@ async function init() {
     });
   }
   function rebuildMechOverlay() {
-    if (!mechBits || !mechMask) { mechN = 0; refreshLayers(); return; }
+    if (!mechBits || !mechMask || !nLoaded) {
+      mechN = 0; mechData = null; refreshLayers(); return;
+    }
     const sel = [];
     const m = Math.min(nLoaded, mechBits.length);
-    // honour the active year/citation filters so the overlay never
-    // shows points the base layer has hidden
     for (let i = 0; i < m; i++)
       if ((mechBits[i] & mechMask)
           && years[i] >= yearRange[0] && years[i] <= yearRange[1]
@@ -640,267 +1218,349 @@ async function init() {
     mechCol = new Uint8Array(mechN * 4);
     for (let j = 0; j < mechN; j++) {
       const i = sel[j];
-      mechPos[j * 2] = positions[i * 2];
-      mechPos[j * 2 + 1] = positions[i * 2 + 1];
-      // colour = first active facet this paper matches
+      mechPos[j << 1] = positions[i << 1];
+      mechPos[(j << 1) + 1] = positions[(i << 1) + 1];
       const hits = mechBits[i] & mechMask;
       const bi = 31 - Math.clz32(hits & -hits);
       const [cr, cg, cb] = facetColor(bi);
-      mechCol[j * 4] = cr; mechCol[j * 4 + 1] = cg;
-      mechCol[j * 4 + 2] = cb; mechCol[j * 4 + 3] = 230;
+      const o = j << 2;
+      mechCol[o] = cr; mechCol[o + 1] = cg;
+      mechCol[o + 2] = cb; mechCol[o + 3] = 230;
     }
+    mechData = mechN > 0 ? {
+      length: mechN,
+      attributes: {
+        getPosition: { value: mechPos, size: 2 },
+        getFillColor: { value: mechCol, size: 4 },
+      },
+    } : null;
     refreshLayers();
   }
 
-  // ── milky-way twinkle: brightest points shimmer ──────────────────
-  const TW = 25_000;
-  let twN = 0, twTick = 0;
-  const twPos = new Float32Array(TW * 2);
-  const twRad = new Float32Array(TW);
-  const twColors = new Uint8Array(TW * 4);
-  const twPhase = new Float32Array(TW);
-  const twSpeed = new Float32Array(TW);
-  function initTwinkle() {
-    twN = Math.min(TW, nLoaded);
-    for (let i = 0; i < twN; i++) {
-      twPos[i * 2] = positions[i * 2];
-      twPos[i * 2 + 1] = positions[i * 2 + 1];
-      twRad[i] = radii[i] * 1.15;
-      twColors[i * 4] = 255; twColors[i * 4 + 1] = 255; twColors[i * 4 + 2] = 255;
-      twColors[i * 4 + 3] = 0;
-      twPhase[i] = Math.random() * Math.PI * 2;
-      twSpeed[i] = 0.25 + Math.random() * 0.75;
+  // ── static starlight accents (zero idle rAF / 0% idle CPU & GPU) ──
+  // Replaces the old 30fps full-scene twinkle loop with crisp varied star
+  // highlights over the brightest papers; rebuilt only when filters change.
+  const STAR_MAX = 3_500;
+  let starN = 0, starData = null;
+  const starPos = new Float32Array(STAR_MAX * 2);
+  const starRad = new Float32Array(STAR_MAX);
+  const starCol = new Uint8Array(STAR_MAX * 4);
+  function buildStarlight() {
+    if (!nLoaded) { starN = 0; starData = null; return; }
+    const filt = filterActive();
+    const lim = Math.min(STAR_MAX * 3, nLoaded);
+    let j = 0;
+    for (let i = 0; i < lim && j < STAR_MAX; i++) {
+      if (filt && (years[i] < yearRange[0] || years[i] > yearRange[1]
+                   || rcit(i) < citRealMin)) continue;
+      // deterministic hash for natural star brightness variation
+      const h = ((i * 2654435761) >>> 24);
+      if (h < 150) continue;
+      const a = 75 + (((h - 150) * 1.45) | 0);
+      starPos[j << 1] = positions[i << 1];
+      starPos[(j << 1) + 1] = positions[(i << 1) + 1];
+      starRad[j] = radii[i] * 1.1;
+      const o = j << 2;
+      starCol[o] = 255; starCol[o + 1] = 252; starCol[o + 2] = 245;
+      starCol[o + 3] = a > 220 ? 220 : a;
+      j++;
     }
+    starN = j;
+    starData = starN > 0 ? {
+      length: starN,
+      attributes: {
+        getPosition: { value: starPos, size: 2 },
+        getRadius:   { value: starRad, size: 1 },
+        getFillColor:{ value: starCol, size: 4 },
+      },
+    } : null;
   }
-  // Every twinkle tick rebuilds the layers and redraws the whole map (all
-  // points), so it is the map's main idle cost. Off on weak devices (<=4 cores
-  // or <=4 GB), capped at 30 fps elsewhere, skipped when
-  // the page is hidden or the map sits in a display:none iframe (innerWidth 0,
-  // e.g. another homepage playground tab), and stepped down 30 -> 15 -> off
-  // when rAF shows the main thread is saturated (slow CPU / software GL).
-  let twT = 0, twFps = (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4 ? 0 : 30, twDrawn = 0, twLast = 0, twEMA = 0, twMin = 1e9, twFrames = 0;
-  function twinkleStep(now) {
-    requestAnimationFrame(twinkleStep);
-    now = now || performance.now();
-    if (document.hidden || window.innerWidth === 0 || !twFps) { twLast = 0; return; }
-    if (twLast) {
-      const ms = now - twLast;
-      if (ms > 4 && ms < 500) {
-        if (ms < twMin) twMin = ms;
-        twEMA = twFrames ? twEMA * 0.95 + ms * 0.05 : ms;
-        twFrames += ms;                      // warm-up measured in ms, not frames
-        if (twFrames > 2500 && twEMA > 1.45 * twMin && twEMA > 21) {
-          twFps = twFps > 15 ? 15 : 0; twFrames = 0;
-          if (!twFps) {                      // off: clear the sparkles once
-            twColors.fill(0); tw3Col && tw3Col.fill(0);
-            twTick++; deckgl.setProps({ layers: makeLayers(currentZoom) });
-            return;
-          }
-        }
+
+  // ── spatial quadtree tiles (title + DOI in one small ~55 KB gz tile) ──
+  const tileNodes = tileIdx && tileIdx.nodes ? new Int32Array(tileIdx.nodes) : null;
+  const topMap = new Map();          // top ~1,200 papers (beacons + giants)
+  const TILE_CACHE_MAX = IS_MOBILE ? 10 : 24; // smaller LRU ceiling on mobile
+  const tileCache = new Map();       // tid -> Map<idx, "title" | "title\tdoi">
+  const tileInFlight = new Map();    // tid -> { promise, abort, pinned }
+  let activeHoverTid = -1;
+
+  function parseTileText(text) {
+    const map = new Map();
+    const len = text.length;
+    let start = 0;
+    while (start < len) {
+      let end = text.indexOf('\n', start);
+      if (end < 0) end = len;
+      const tab = text.indexOf('\t', start);
+      if (tab > start && tab < end) {
+        const idx = parseInt(text.slice(start, tab), 10);
+        if (!Number.isNaN(idx)) map.set(idx, text.slice(tab + 1, end));
       }
+      start = end + 1;
     }
-    twLast = now;
-    if (now - twDrawn < 1000 / twFps - 2) return;
-    twDrawn = now;
-    twT = now * 0.001;                        // was +0.016 per 60 fps frame = seconds
-    if (is3D && tw3N) {
-      for (let i = 0; i < tw3N; i++) {
-        const s = Math.sin(twT * tw3Speed[i] + tw3Phase[i]);
-        const a = s > 0.78 ? (s - 0.78) / 0.22 : 0;   // rare, sharp flashes
-        tw3Col[i] = (a * a * 255) | 0;
-      }
-      twTick++;
-      deckgl.setProps({ layers: makeLayers(currentZoom) });
-    } else if (twN) {
-      const filt = filterActive();
-      for (let i = 0; i < twN; i++) {
-        // filters (years AND min-citations) hide twinkle stars exactly like
-        // their real points: no fake clickable-looking sparkles
-        if (filt && (years[i] < yearRange[0] || years[i] > yearRange[1]
-                     || rcit(i) < citRealMin)) {
-          twColors[i * 4 + 3] = 0;
-          continue;
-        }
-        const s = Math.sin(twT * twSpeed[i] + twPhase[i]);
-        const a = s > 0.55 ? (s - 0.55) / 0.45 : 0;   // sharp sparkle bursts
-        twColors[i * 4 + 3] = (a * a * 235) | 0;
-      }
-      twTick++;
-      deckgl.setProps({ layers: makeLayers(currentZoom) });
+    return map;
+  }
+
+  function entryTitle(raw) {
+    if (!raw) return '';
+    const t = raw.indexOf('\t');
+    return t < 0 ? raw : raw.slice(0, t);
+  }
+  function entryDoi(raw) {
+    if (!raw) return '';
+    const t = raw.indexOf('\t');
+    return t < 0 ? '' : raw.slice(t + 1);
+  }
+
+  function tileForWorld(wx, wy) {
+    if (!tileNodes) return -1;
+    const ux = Math.max(0, Math.min(65535, Math.round(((wx - x0) / W) * 65535)));
+    const uy = Math.max(0, Math.min(65535, Math.round(((wy - y0) / H) * 65535)));
+    let nd = 0;
+    while (nd >= 0) {
+      const b = nd * 6;
+      const q = (ux >= tileNodes[b] ? 1 : 0) | (uy >= tileNodes[b + 1] ? 2 : 0);
+      nd = tileNodes[b + 2 + q];
+    }
+    return nd <= -2 ? -nd - 2 : -1;
+  }
+
+  function tileForPoint(idx) {
+    if (!tileNodes || !positions || idx < 0 || idx >= nLoaded) return -1;
+    return tileForWorld(positions[idx << 1], positions[(idx << 1) + 1]);
+  }
+
+  function lruGetTile(tid) {
+    const m = tileCache.get(tid);
+    if (!m) return null;
+    tileCache.delete(tid);
+    tileCache.set(tid, m);
+    return m;
+  }
+
+  function lruSetTile(tid, map) {
+    if (tileCache.has(tid)) tileCache.delete(tid);
+    tileCache.set(tid, map);
+    if (tileCache.size > TILE_CACHE_MAX) {
+      const oldest = tileCache.keys().next().value;
+      tileCache.delete(oldest);
     }
   }
 
+  function abortStaleHoverTile(nextTid) {
+    if (activeHoverTid >= 0 && activeHoverTid !== nextTid) {
+      const prev = tileInFlight.get(activeHoverTid);
+      if (prev && !prev.pinned) {
+        prev.abort.abort();
+        tileInFlight.delete(activeHoverTid);
+      }
+      activeHoverTid = -1;
+    }
+  }
+
+  function fetchSpatialTile(tid, opts) {
+    if (tid < 0) return Promise.resolve(null);
+    const cached = lruGetTile(tid);
+    if (cached) return Promise.resolve(cached);
+
+    const isHover = !!(opts && opts.hover);
+    const isPinned = !!(opts && opts.pinned);
+    if (isHover) abortStaleHoverTile(tid);
+
+    const existing = tileInFlight.get(tid);
+    if (existing) {
+      if (isPinned) existing.pinned = true;
+      if (isHover) activeHoverTid = tid;
+      return existing.promise;
+    }
+
+    const abort = new AbortController();
+    const rec = { abort, pinned: isPinned, promise: null };
+    if (isHover) activeHoverTid = tid;
+
+    const url = `data/tiles/${String(tid).padStart(3, '0')}.txt`;
+    rec.promise = fetch(url, { signal: abort.signal })
+      .then(r => r.ok ? r.text() : '')
+      .then(txt => {
+        const map = parseTileText(txt);
+        lruSetTile(tid, map);
+        return map;
+      })
+      .catch(err => {
+        if (err && err.name === 'AbortError') return null;
+        return null;
+      })
+      .finally(() => {
+        if (tileInFlight.get(tid) === rec) tileInFlight.delete(tid);
+        if (activeHoverTid === tid) activeHoverTid = -1;
+      });
+
+    tileInFlight.set(tid, rec);
+    return rec.promise;
+  }
+
+  // Legacy citation-chunk fallback (only used if data/tiles/index.json is absent)
+  const TITLE_CHUNK = 10_000;
+  const legacyTitleChunks = [];
+  function legacyTitleOf(i) {
+    const c = legacyTitleChunks[(i / TITLE_CHUNK) | 0];
+    return Array.isArray(c) ? (c[i % TITLE_CHUNK] || '') : null;
+  }
+  function loadLegacyTitles(i) {
+    const k = (i / TITLE_CHUNK) | 0;
+    if (!legacyTitleChunks[k]) {
+      legacyTitleChunks[k] = fetch(`data/titles/${String(k).padStart(3, '0')}.txt`)
+        .then(r => r.ok ? r.text() : '')
+        .then(t => (legacyTitleChunks[k] = t ? t.split('\n') : []))
+        .catch(() => (legacyTitleChunks[k] = []));
+    }
+    return Promise.resolve(legacyTitleChunks[k]);
+  }
+
+  function lookupEntrySync(idx) {
+    if (idx < 0) return null;
+    const top = topMap.get(idx);
+    if (top !== undefined) return top;
+    if (tileNodes) {
+      const tid = tileForPoint(idx);
+      if (tid >= 0) {
+        const m = lruGetTile(tid);
+        if (m) return m.get(idx) ?? '';
+      }
+      return null;
+    }
+    return legacyTitleOf(idx);
+  }
+
+  function titleOf(idx) {
+    const raw = lookupEntrySync(idx);
+    return raw ? entryTitle(raw) : (raw === '' ? '' : null);
+  }
+
+  function loadTopTitles() {
+    if (tileNodes) {
+      fetch('data/tiles/top.txt')
+        .then(r => r.ok ? r.text() : '')
+        .then(txt => {
+          if (!txt) return;
+          const m = parseTileText(txt);
+          m.forEach((v, k) => topMap.set(k, v));
+          if (beaconN) { buildBeacons(); refreshLayers(); }
+        })
+        .catch(() => {});
+    } else {
+      loadLegacyTitles(0).then(() => {
+        if (beaconN) { buildBeacons(); refreshLayers(); }
+      });
+    }
+  }
+
+  // Idle viewport-center prefetch when zoomed in so even the FIRST hover is instant
+  let prefetchTimer = null;
+  function scheduleViewportPrefetch() {
+    if (!tileNodes || !nLoaded || is3D || IS_MOBILE) return;
+    if (navigator.connection && navigator.connection.saveData) return;
+    if (currentZoom - FIT < 1.0) return;
+    clearTimeout(prefetchTimer);
+    prefetchTimer = setTimeout(() => {
+      const run = () => {
+        if (document.hidden || !viewState) return;
+        const tid = tileForWorld(viewState.target[0], viewState.target[1]);
+        if (tid >= 0 && !tileCache.has(tid) && !tileInFlight.has(tid)) {
+          fetchSpatialTile(tid, { hover: false, pinned: false });
+        }
+      };
+      if (typeof requestIdleCallback === 'function') requestIdleCallback(run, { timeout: 600 });
+      else run();
+    }, 260);
+  }
+
   // ── citation beacons: the field's giants stay visible at any zoom ──
-  // points.bin is sorted citations-desc, so the most-cited papers are the
-  // leading indices. We draw them as a dedicated always-on layer with a
-  // pixel floor so they never shrink away or fade out on dezoom.
-  const BEACON_CIT = 165;          // log-cit byte threshold (only true giants)
+  const BEACON_CIT = 165;
   const BEACON_MAX = 600;
-  let beaconN = 0;
+  let beaconN = 0, beaconData = null;
   const beaconPos = new Float32Array(BEACON_MAX * 2);
   const beaconRad = new Float32Array(BEACON_MAX);
   const beaconCol = new Uint8Array(BEACON_MAX * 4);
-  const beaconIdx = new Int32Array(BEACON_MAX);   // beacon j -> global point i
-  let beaconLabels = [];     // [{x,y,t,cit}] for the readable name layer
+  const beaconIdx = new Int32Array(BEACON_MAX);
+  let beaconLabels = [];
   function shortTitle(s) {
     if (!s) return '';
     s = s.trim();
     return s.length > 34 ? s.slice(0, 33).trimEnd() + '…' : s;
   }
   function buildBeacons() {
+    if (!nLoaded) { beaconN = 0; beaconData = null; return; }
     const filt = filterActive();
     const labs = [];
     let j = 0;
     for (let i = 0; i < nLoaded && j < BEACON_MAX; i++) {
-      if (citB[i] < BEACON_CIT) break;            // sorted desc: none higher after
+      if (citB[i] < BEACON_CIT) break;
       if (filt && (years[i] < yearRange[0] || years[i] > yearRange[1]
                    || rcit(i) < citRealMin)) continue;
       const t = Math.min(1, (citB[i] - BEACON_CIT) / (200 - BEACON_CIT));
-      beaconPos[j * 2] = positions[i * 2];
-      beaconPos[j * 2 + 1] = positions[i * 2 + 1];
-      beaconRad[j] = 2.5 + t * 4.5;               // 2.5..7 px, bigger = more cited
-      beaconCol[j * 4]     = 255;                 // warm white-gold core
-      beaconCol[j * 4 + 1] = 245 - (1 - t) * 30;
-      beaconCol[j * 4 + 2] = 205 - (1 - t) * 60;
-      beaconCol[j * 4 + 3] = 225;
+      beaconPos[j << 1] = positions[i << 1];
+      beaconPos[(j << 1) + 1] = positions[(i << 1) + 1];
+      beaconRad[j] = 2.5 + t * 4.5;
+      const o = j << 2;
+      beaconCol[o]     = 255;
+      beaconCol[o + 1] = 245 - (1 - t) * 30;
+      beaconCol[o + 2] = 205 - (1 - t) * 60;
+      beaconCol[o + 3] = 225;
       beaconIdx[j] = i;
       const ttl = titleOf(i);
-      if (ttl) labs.push({ x: positions[i * 2], y: positions[i * 2 + 1],
+      if (ttl) labs.push({ x: positions[i << 1], y: positions[(i << 1) + 1],
                            t: shortTitle(ttl), cit: citB[i] });
       j++;
     }
     beaconN = j;
     beaconLabels = labs;
+    beaconData = beaconN > 0 ? {
+      length: beaconN,
+      attributes: {
+        getPosition:  { value: beaconPos, size: 2 },
+        getRadius:    { value: beaconRad, size: 1 },
+        getFillColor: { value: beaconCol, size: 4 },
+      },
+    } : null;
   }
 
-  // ── GRS-style article card + pulse animation ─────────────────────
+  // ── GRS-style article card + finite arrival pulse (zero idle burn) ─
   let pinned = null;   // {x, y}
   let pulseT = 0, pulseRAF = null;
+  const PIN_DATA = [0, 1];
+  function stopPulse() {
+    if (pulseRAF) { cancelAnimationFrame(pulseRAF); pulseRAF = null; }
+  }
   function startPulse() {
-    cancelAnimationFrame(pulseRAF);
-    const step = () => {
-      if (!pinned) return;
-      pulseT += 0.028;
-      deckgl.setProps({ layers: makeLayers(currentZoom) });
+    stopPulse();
+    pulseT = 0;
+    const t0 = performance.now();
+    let lastDraw = 0;
+    const DURATION_MS = 2200;
+    const step = (now) => {
+      if (!pinned) { pulseRAF = null; return; }
+      if (document.hidden) { pulseRAF = null; return; }
+      const elapsed = now - t0;
+      if (elapsed >= DURATION_MS) {
+        // settle on a crisp static glowing double ring -> 0 fps idle
+        pulseT = Math.PI * 0.5;
+        pulseRAF = null;
+        deckgl.setProps({ layers: makeLayers(currentZoom) });
+        return;
+      }
+      if (now - lastDraw >= 38) { // ~26 fps during brief 2.2s arrival pulse
+        lastDraw = now;
+        pulseT = elapsed * 0.0045;
+        deckgl.setProps({ layers: makeLayers(currentZoom) });
+      }
       pulseRAF = requestAnimationFrame(step);
     };
-    step();
-  }
-  const fullCache = new Map();
-  async function getPaperFull(idStr) {
-    let p = fullCache.get(idStr);
-    if (p) return p;
-    // points carry themes.db rowids, not OpenAlex ids; resolve via the baked
-    // per-point DOI so the static card can fetch the real OpenAlex record
-    let oaId = idStr, pdix;
-    await loadDois();
-    if (pointDois) {
-      try { pdix = getIdIndex().get(BigInt(idStr.slice(1))); } catch (e) {}
-      const doi = pdix !== undefined ? (pointDois[pdix] || '').trim() : '';
-      if (doi) oaId = 'doi:' + doi;
-    }
-    try {   // OpenAlex direct: venue, authors, FWCI, date, type
-      if (oaId === idStr) throw new Error('no doi');  // skip 404
-      const w = await (await fetch(
-        `https://api.openalex.org/works/${oaId}?select=id,title,display_name,publication_year,publication_date,cited_by_count,fwci,type,authorships,primary_location,primary_topic`)).json();
-      if (!w || !w.id) throw new Error('not found');
-      p = {
-        id: idStr,
-        title: w.title || w.display_name || '',
-        year: w.publication_year,
-        date: w.publication_date,
-        citations: w.cited_by_count || 0,
-        fwci: w.fwci,
-        type: w.type,
-        venue: w.primary_location?.source?.display_name || '',
-        authors: (w.authorships || []).slice(0, 4).map(a => a.author?.display_name).filter(Boolean),
-        nAuthors: (w.authorships || []).length,
-        topic: w.primary_topic?.display_name || '',
-        subfield: w.primary_topic?.subfield?.display_name || '',
-      };
-    } catch (e) {   // no DOI / offline / budget: baked title-only card
-      if (pdix !== undefined) await loadTitles(pdix);
-      const ttl = pdix !== undefined ? titleOf(pdix) || '' : '';
-      p = { id: idStr, title: ttl || 'Untitled paper', year: null, date: '',
-            citations: pdix !== undefined && pointCits ? pointCits[pdix] : 0,
-            fwci: null, type: '', venue: '', authors: [], nAuthors: 0,
-            topic: '', subfield: '' };
-    }
-    fullCache.set(idStr, p);
-    return p;
-  }
-  async function openCard(idStr, px, py) {
-    const p = await getPaperFull(idStr);
-    if (!p) return;
-    pinned = { x: px, y: py };
-    document.getElementById('cardTitle').textContent = p.title;
-    const badges = [];
-    if (p.topic) badges.push(`<span class="badge">${p.topic}</span>`);
-    if (p.type) badges.push(`<span class="badge type">${p.type}</span>`);
-    document.getElementById('cardBadges').innerHTML = badges.join('');
-    document.getElementById('cardStats').innerHTML = `
-      <div class="stat"><div class="v">${p.fwci != null ? p.fwci.toFixed(2) : '-'}</div><div class="k">FWCI</div></div>
-      <div class="stat"><div class="v">${p.citations.toLocaleString()}</div><div class="k">CITED</div></div>
-      <div class="stat"><div class="v">${p.year ?? '-'}</div><div class="k">YEAR</div></div>`;
-    document.getElementById('cardDate').innerHTML = p.date
-      ? `<span class="ic">📅</span><span>${p.date}</span>` : '';
-    document.getElementById('cardVenue').innerHTML = p.venue
-      ? `<span class="ic">📕</span><span>${p.venue}</span>` : '';
-    const aDiv = document.getElementById('cardAuthors');
-    if (p.authors.length) {
-      aDiv.innerHTML = '<span class="ic">👥</span>';
-      const span = document.createElement('span');
-      p.authors.slice(0, 8).forEach((name, i) => {
-        if (i) span.appendChild(document.createTextNode(', '));
-        span.appendChild(document.createTextNode(name));
-      });
-      if (p.nAuthors > 8) span.appendChild(document.createTextNode(', …'));
-      aDiv.appendChild(span);
-    } else aDiv.innerHTML = '';
-    document.getElementById('cardAbstract').textContent =
-      p.abstract ? p.abstract : '';
-    document.getElementById('cardAbstract').style.display =
-      p.abstract ? 'block' : 'none';
-    // DOI (-> journal) / arXiv first; else search the title (the old
-    // openalex.org/<rowid> fallback was a dead link - rowid != OA id)
-    document.getElementById('cardOpen').href =
-      p.url || (p.title
-        ? 'https://scholar.google.com/scholar?q=' + encodeURIComponent(p.title)
-        : '#');
-    document.getElementById('articleCard').style.display = 'block';
-    startPulse();
+    deckgl.setProps({ layers: makeLayers(currentZoom) });
+    pulseRAF = requestAnimationFrame(step);
   }
 
-  // ── hover tooltip: lightweight title preview near the cursor ─────
-  const tipEl = document.getElementById('hoverTip');
-  const titleCache = new Map();      // rowid string -> title (or full paper)
-  // titles, aligned with points.bin order, split in chunks of TITLE_CHUNK
-  // lines (tools/split_titles.py) and fetched on demand: one ~54 MB file was
-  // the biggest download of the page. points.bin is sorted by citations, so
-  // chunk 0 holds every beacon title and is the only one loaded up front.
-  const TITLE_CHUNK = 10_000;
-  const titleChunks = [];                // k -> string[] once loaded, Promise while loading
-  function titleOf(i) {
-    const c = titleChunks[(i / TITLE_CHUNK) | 0];
-    return Array.isArray(c) ? (c[i % TITLE_CHUNK] || '') : null;
-  }
-  function loadTitles(i) {
-    const k = (i / TITLE_CHUNK) | 0;
-    if (!titleChunks[k]) {
-      titleChunks[k] = fetch(`data/titles/${String(k).padStart(3, '0')}.txt`)
-        .then(r => r.ok ? r.text() : '')
-        .then(t => (titleChunks[k] = t ? t.split('\n') : []))
-        .catch(() => (titleChunks[k] = []));
-    }
-    return Promise.resolve(titleChunks[k]);
-  }
-  loadTitles(0).then(() => {
-    if (beaconN) { buildBeacons(); refreshLayers(); }  // names for giants
-  });
-  // static deploy: DOI per point (click -> OpenAlex by doi) and an author ->
-  // points index (author search without a backend). Both align to points.bin
-  // order; baked by scripts/big/bake_static.py. Lazy-loaded on first use so
-  // they don't add ~40 MB to every page load.
+  // Lazy fallbacks (only ever fetched if spatial tiles are missing or author search is used)
   let pointDois = null, authorIdx = null, _doiP = null, _authP = null;
   function loadDois() {
     if (!_doiP) _doiP = fetch('data/dois.txt').then(r => r.ok ? r.text() : null)
@@ -912,108 +1572,339 @@ async function init() {
       .then(j => { if (j) authorIdx = j; }).catch(() => {});
     return _authP;
   }
-  // real citation count per point (uint32, points.bin order). Used for the
-  // tooltip AND the min-citations filter (the points.bin byte is too coarse
-  // at the low end to threshold on, so we filter on the real count instead).
-  let pointCits = null;
-  let citRealMin = 0;        // active min-citation threshold (real count)
-  let citMaxReal = 10000;    // slider upper bound (max real citations)
-  const rcit = i => pointCits ? pointCits[i] : 1e9;   // missing -> keep
-  function rebuildCitFilter() {
-    // push real citation counts into the GPU filter buffer's 2nd channel
-    if (!pointCits) return;
-    const n = Math.min(pointCits.length, nLoaded || pointCits.length);
-    for (let i = 0; i < n; i++) filtVal[i * 2 + 1] = pointCits[i];
-    papersData = null;       // force getFilterValue re-upload
-    refreshLayers();
+
+  const fullCache = new Map();
+  let cardAbort = null;
+  let cardSeq = 0;
+
+  function renderCard(p, loadingExtra) {
+    document.getElementById('cardTitle').textContent = p.title || 'Untitled paper';
+    const badges = [];
+    if (p.topic) badges.push(`<span class="badge">${escapeHtml(p.topic)}</span>`);
+    if (p.type) badges.push(`<span class="badge type">${escapeHtml(p.type)}</span>`);
+    document.getElementById('cardBadges').innerHTML = badges.join('');
+    document.getElementById('cardStats').innerHTML = `
+      <div class="stat"><div class="v">${p.fwci != null ? p.fwci.toFixed(2) : '-'}</div><div class="k">FWCI</div></div>
+      <div class="stat"><div class="v">${(p.citations ?? 0).toLocaleString()}</div><div class="k">CITED</div></div>
+      <div class="stat"><div class="v">${p.year ?? '-'}</div><div class="k">YEAR</div></div>`;
+    document.getElementById('cardDate').innerHTML = p.date
+      ? `<span class="ic">📅</span><span>${escapeHtml(p.date)}</span>` : '';
+    document.getElementById('cardVenue').innerHTML = p.venue
+      ? `<span class="ic">📕</span><span>${escapeHtml(p.venue)}</span>`
+      : (loadingExtra ? '<span class="ic">⏳</span><span style="color:var(--muted)">Loading details from OpenAlex…</span>' : '');
+    const aDiv = document.getElementById('cardAuthors');
+    if (p.authors && p.authors.length) {
+      aDiv.innerHTML = '<span class="ic">👥</span>';
+      const span = document.createElement('span');
+      p.authors.slice(0, 8).forEach((name, i) => {
+        if (i) span.appendChild(document.createTextNode(', '));
+        span.appendChild(document.createTextNode(name));
+      });
+      if (p.nAuthors > 8) span.appendChild(document.createTextNode(', …'));
+      aDiv.appendChild(span);
+    } else aDiv.innerHTML = '';
+    const absEl = document.getElementById('cardAbstract');
+    absEl.textContent = p.abstract ? p.abstract : '';
+    absEl.style.display = p.abstract ? 'block' : 'none';
+    document.getElementById('cardOpen').href =
+      p.url || (p.title
+        ? 'https://scholar.google.com/scholar?q=' + encodeURIComponent(p.title)
+        : '#');
+    document.getElementById('articleCard').style.display = 'block';
   }
-  function buildCitLut() {
-    if (!pointCits) return;
-    let mx = 0;
-    const n = Math.min(pointCits.length, nLoaded || pointCits.length);
-    for (let i = 0; i < n; i++) if (pointCits[i] > mx) mx = pointCits[i];
-    if (mx > 0) citMaxReal = mx;                   // slider upper bound
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, c =>
+      c === '&' ? '&amp;' : c === '<' ? '&lt;' : c === '>' ? '&gt;'
+      : c === '"' ? '&quot;' : '&#39;');
   }
-  fetch('data/cits.bin').then(r => r.ok ? r.arrayBuffer() : null).then(b => {
-    if (b) { pointCits = new Uint32Array(b); buildCitLut(); rebuildCitFilter(); }
-  }).catch(() => {});
-  let hoverIndex = -1;               // current hovered point index
-  let hoverTimer = null;             // debounce timer for the title fetch
-  let hoverFetchSeq = 0;             // cancels stale fetches
-  let tipLastX = 0, tipLastY = 0;    // last cursor position for the tip
-  function positionTip(x, y) {
-    // keep the tip on-screen: flip to the left/up near the edges
-    const w = tipEl.offsetWidth || 200, h = tipEl.offsetHeight || 40;
-    let px = x + 14, py = y + 14;
-    if (px + w > innerWidth - 8) px = x - w - 14;
-    if (py + h > innerHeight - 8) py = y - h - 14;
-    tipEl.style.left = Math.max(8, px) + 'px';
-    tipEl.style.top = Math.max(8, py) + 'px';
-  }
-  function showTip(html, x, y) {
-    tipEl.innerHTML = html;
-    tipEl.style.display = 'block';
-    positionTip(x, y);
-  }
-  function hideTip() {
-    tipEl.style.display = 'none';
-    hoverIndex = -1;
-    clearTimeout(hoverTimer);
-    hoverFetchSeq++;                 // invalidate any in-flight fetch
-  }
-  // title for a hovered point: reuse the title cache or the full-paper cache
-  // when the card has already loaded this paper, else nothing (title chunks
-  // in data/titles/ cover the static deploy; this is only a cache reader).
-  async function fetchHoverTitle(idStr, index, x, y) {
-    const rowKey = idStr.replace(/^W/, '');
-    if (titleCache.has(rowKey)) { return titleCache.get(rowKey); }
-    if (fullCache.has(idStr)) { return fullCache.get(idStr).title; }
-    return null;
-  }
-  function onPaperHover(info) {
-    if (!info || info.index < 0) { hideTip(); return; }
-    const idx = info.index;
-    const x = info.x, y = info.y;
-    const rowKey = ids[idx] != null ? ids[idx].toString() : '';
-    const yr = years[idx] ? `${years[idx] | 0}` : '';
-    const cn = pointCits ? pointCits[idx] : 0;
-    const citTxt = cn ? ` · ${cn.toLocaleString()} cit.` : '';
-    const metaLine = yr || citTxt ? `<div class="ht-m">${yr}${citTxt}</div>` : '';
-    if (idx !== hoverIndex) {
-      hoverIndex = idx;
-      clearTimeout(hoverTimer);
-      // instant when the title chunk is loaded; else fetch it (debounced)
-      const instant = titleOf(idx) ||
-        titleCache.get(rowKey) ||
-        (fullCache.has('W' + rowKey) ? fullCache.get('W' + rowKey).title : null);
-      if (instant) {
-        showTip(`<div class="ht-t">${instant}</div>${metaLine}`, x, y);
-      } else {
-        showTip(`<div class="ht-t">Paper #${rowKey}</div>` +
-                `<div class="ht-m">loading…</div>`, x, y);
-        hoverTimer = setTimeout(async () => {
-          await loadTitles(idx);
-          const title = titleOf(idx) || await fetchHoverTitle('W' + rowKey, idx, x, y);
-          if (hoverIndex === idx && title) {
-            showTip(`<div class="ht-t">${title}</div>${metaLine}`,
-                    tipLastX, tipLastY);
-          }
-        }, 120);
+
+  async function resolveLocalTileEntry(pdix) {
+    if (pdix == null || pdix < 0) return '';
+    let raw = lookupEntrySync(pdix);
+    if (raw !== null) return raw;
+    if (tileNodes) {
+      const tid = tileForPoint(pdix);
+      if (tid >= 0) {
+        const m = await fetchSpatialTile(tid, { hover: false, pinned: true });
+        if (m) return m.get(pdix) || '';
       }
     } else {
-      positionTip(x, y);            // same point: just follow the cursor
+      await loadLegacyTitles(pdix);
+      return legacyTitleOf(pdix) || '';
     }
+    return '';
+  }
+
+  async function getPaperFull(idStr, pdix, signal, directOpenAlex) {
+    const cached = fullCache.get(idStr);
+    if (cached) return cached;
+
+    let oaId = directOpenAlex ? idStr : '';
+    let localTitle = '', doi = '';
+
+    if (pdix == null && !directOpenAlex && idStr.startsWith('W')) {
+      pdix = lookupPointIndexById(idStr.slice(1));
+    }
+
+    if (pdix != null && pdix >= 0) {
+      const raw = await resolveLocalTileEntry(pdix);
+      localTitle = entryTitle(raw);
+      doi = entryDoi(raw);
+      if (!doi && !tileNodes) {
+        await loadDois();
+        if (pointDois) doi = (pointDois[pdix] || '').trim();
+      }
+      if (doi) oaId = 'doi:' + doi;
+    }
+
+    let p;
+    try {
+      if (!oaId) throw new Error('no doi');
+      const resp = await fetch(
+        `https://api.openalex.org/works/${oaId}?select=id,doi,title,display_name,publication_year,publication_date,cited_by_count,fwci,type,authorships,primary_location,primary_topic`,
+        { signal }
+      );
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      const w = await resp.json();
+      if (!w || !w.id) throw new Error('not found');
+      const paperUrl = doi ? ('https://doi.org/' + doi) : (w.doi || '');
+      p = {
+        id: idStr,
+        title: w.title || w.display_name || localTitle || 'Untitled paper',
+        year: w.publication_year ?? (pdix != null && years ? years[pdix] : null),
+        date: w.publication_date || '',
+        citations: w.cited_by_count ?? (pdix != null && pointCits ? pointCits[pdix] : 0),
+        fwci: w.fwci,
+        type: w.type || '',
+        venue: w.primary_location?.source?.display_name || '',
+        authors: (w.authorships || []).slice(0, 8).map(a => a.author?.display_name).filter(Boolean),
+        nAuthors: (w.authorships || []).length,
+        topic: w.primary_topic?.display_name || '',
+        subfield: w.primary_topic?.subfield?.display_name || '',
+        url: paperUrl,
+      };
+    } catch (e) {
+      if (e && e.name === 'AbortError') return null;
+      p = {
+        id: idStr,
+        title: localTitle || 'Untitled paper',
+        year: pdix != null && years ? years[pdix] : null,
+        date: '',
+        citations: pdix != null && pointCits ? pointCits[pdix] : 0,
+        fwci: null, type: '', venue: '', authors: [], nAuthors: 0,
+        topic: '', subfield: '',
+        url: doi ? 'https://doi.org/' + doi : '',
+      };
+    }
+    fullCache.set(idStr, p);
+    return p;
+  }
+
+  async function openCard(idStr, px, py, pdix, directOpenAlex) {
+    const seq = ++cardSeq;
+    if (cardAbort) cardAbort.abort();
+    cardAbort = new AbortController();
+    const signal = cardAbort.signal;
+
+    if (MQ_COMPACT.matches) {
+      setPanelHidden(true);
+      const mc = document.getElementById('mechChips');
+      if (mc) mc.classList.remove('open');
+    }
+
+    pinned = { x: px, y: py };
+    startPulse();
+
+    // Instant preview from local buffers / spatial tile before OpenAlex returns
+    const cached = fullCache.get(idStr);
+    if (cached) {
+      renderCard(cached, false);
+      return;
+    }
+    if (pdix != null && pdix >= 0) {
+      const raw = lookupEntrySync(pdix);
+      const localTitle = entryTitle(raw);
+      const localDoi = entryDoi(raw);
+      renderCard({
+        id: idStr,
+        title: localTitle || `Paper #${idStr.slice(1)}`,
+        year: years ? years[pdix] : null,
+        citations: pointCits ? pointCits[pdix] : 0,
+        fwci: null, type: '', venue: '', authors: [], nAuthors: 0,
+        topic: '', subfield: '',
+        url: localDoi ? 'https://doi.org/' + localDoi : '',
+      }, true);
+    }
+
+    const p = await getPaperFull(idStr, pdix, signal, directOpenAlex);
+    if (!p || seq !== cardSeq) return;
+    renderCard(p, false);
+  }
+
+  // ── hover tooltip: zero-reflow translate3d + spatial tiles + abort ─
+  const tipEl = document.getElementById('hoverTip');
+  const htTitle = document.getElementById('htTitle');
+  const htMeta = document.getElementById('htMeta');
+  const titleCache = new Map();
+  let hoverIndex = -1;
+  let hoverTimer = null;
+  let loadingTipTimer = null;
+  let tipVisible = false;
+  let tipW = 200, tipH = 40;
+  let tipLastX = 0, tipLastY = 0;
+
+  function placeTip(x, y) {
+    let px = x + 14, py = y + 14;
+    if (px + tipW > innerWidth - 8) px = x - tipW - 14;
+    if (py + tipH > innerHeight - 8) py = y - tipH - 14;
+    if (px < 8) px = 8;
+    if (py < 8) py = 8;
+    tipEl.style.transform = `translate3d(${px | 0}px,${py | 0}px,0)`;
+  }
+
+  function showTipText(title, metaText, x, y) {
+    htTitle.textContent = title;
+    htMeta.textContent = metaText;
+    if (!tipVisible) {
+      tipEl.style.display = 'block';
+      tipVisible = true;
+    }
+    // Measure ONCE when content changes, never during pointer movement
+    tipW = tipEl.offsetWidth || 200;
+    tipH = tipEl.offsetHeight || 40;
+    placeTip(x, y);
+  }
+
+  function hideTip() {
+    if (tipVisible) {
+      tipEl.style.display = 'none';
+      tipVisible = false;
+    }
+    hoverIndex = -1;
+    clearTimeout(hoverTimer);
+    clearTimeout(loadingTipTimer);
+    abortStaleHoverTile(-1);
+  }
+
+  function formatHoverMeta(idx) {
+    const yr = years && years[idx] ? String(years[idx]) : '';
+    const cn = pointCits ? pointCits[idx] : 0;
+    const citTxt = cn ? `${cn.toLocaleString()} cit.` : '';
+    if (yr && citTxt) return `${yr} · ${citTxt}`;
+    return yr || citTxt;
+  }
+
+  function handleHoverIndex(idx, x, y) {
+    if (IS_TOUCH) return;
+    if (idx < 0 || !ids || idx >= nLoaded) { hideTip(); return; }
     tipLastX = x; tipLastY = y;
+    if (idx === hoverIndex) {
+      if (tipVisible) placeTip(x, y);
+      return;
+    }
+    hoverIndex = idx;
+    clearTimeout(hoverTimer);
+    clearTimeout(loadingTipTimer);
+
+    const rowKey = String(ids[idx]);
+    const metaText = formatHoverMeta(idx);
+
+    // 1. Instant path: top-cited map, spatial tile LRU cache, or full-paper cache
+    const instant = titleOf(idx) ||
+      titleCache.get(rowKey) ||
+      (fullCache.has('W' + rowKey) ? fullCache.get('W' + rowKey).title : null);
+    if (instant) {
+      showTipText(instant, metaText, x, y);
+      return;
+    }
+
+    // 2. Cache miss: cancel any stale hover fetch for a different tile, wait
+    //    35ms so fast mouse sweeps never spam requests, and delay "loading…"
+    //    95ms so fast tile loads render directly without flicker.
+    const tid = tileNodes ? tileForPoint(idx) : -1;
+    abortStaleHoverTile(tid);
+
+    loadingTipTimer = setTimeout(() => {
+      if (hoverIndex === idx) {
+        showTipText(`Paper #${rowKey}`, metaText ? `${metaText} · loading…` : 'loading…',
+                    tipLastX, tipLastY);
+      }
+    }, 95);
+
+    hoverTimer = setTimeout(async () => {
+      if (hoverIndex !== idx) return;
+      let ttl = '';
+      if (tileNodes && tid >= 0) {
+        const m = await fetchSpatialTile(tid, { hover: true, pinned: false });
+        if (m) ttl = entryTitle(m.get(idx) || '');
+      } else {
+        await loadLegacyTitles(idx);
+        ttl = legacyTitleOf(idx) || '';
+      }
+      clearTimeout(loadingTipTimer);
+      if (hoverIndex === idx) {
+        if (ttl) showTipText(ttl, metaText, tipLastX, tipLastY);
+        else showTipText(`Paper #${rowKey}`, metaText, tipLastX, tipLastY);
+      }
+    }, 35);
+  }
+
+  const isTouchEvent = (info, ev) => {
+    const pt = (ev && (ev.pointerType || (ev.srcEvent && ev.srcEvent.pointerType)))
+      || (info && info.srcEvent && info.srcEvent.pointerType);
+    return pt === 'touch';
+  };
+  const onPaperHover = (info, ev) => {
+    if (IS_TOUCH || isTouchEvent(info, ev)) return;
+    handleHoverIndex(info && info.index >= 0 ? info.index : -1,
+                     info ? info.x : 0, info ? info.y : 0);
+  };
+  const onBeaconHover = (info, ev) => {
+    if (IS_TOUCH || isTouchEvent(info, ev)) return;
+    handleHoverIndex(info && info.index >= 0 ? beaconIdx[info.index] : -1,
+                     info ? info.x : 0, info ? info.y : 0);
+  };
+  const onAuthorHover = (info, ev) => {
+    if (IS_TOUCH || isTouchEvent(info, ev)) return;
+    handleHoverIndex(info && info.index >= 0 && authIdx ? authIdx[info.index] : -1,
+                     info ? info.x : 0, info ? info.y : 0);
+  };
+
+  // ── fast O(1) id -> point index lookup (12.5 MB Int32Array vs 65 MB BigInt Map) ─
+  let idLut = null;     // Int32Array when maxId <= 10M, else Map
+  let idLutCount = 0;
+  function lookupPointIndexById(idVal) {
+    if (!nLoaded || !ids) return undefined;
+    if (idLutCount !== nLoaded) {
+      if (!idsAre64 && maxId > 0 && maxId <= 10_000_000) {
+        idLut = new Int32Array(maxId + 1);
+        idLut.fill(-1);
+        for (let i = 0; i < nLoaded; i++) idLut[ids[i]] = i;
+      } else {
+        idLut = new Map();
+        for (let i = 0; i < nLoaded; i++) idLut.set(String(ids[i]), i);
+      }
+      idLutCount = nLoaded;
+    }
+    if (idLut instanceof Int32Array) {
+      const n = Number(idVal);
+      if (n >= 0 && n < idLut.length) {
+        const idx = idLut[n];
+        return idx >= 0 ? idx : undefined;
+      }
+      return undefined;
+    }
+    return idLut.get(String(idVal));
   }
 
   // ── author mode: highlight one author's papers + trajectory ──────
-  let authPos = null, authN = 0, authPath = null, authRows = null;
+  let authPos = null, authN = 0, authPath = null, authRows = null, authIdx = null;
+  let authPointsData = null, authPathData = null;
   async function authorMode(name) {
     try {
-      // baked authors.json: {surname: [[rowid, year], ...]}. Match on the
-      // query's last token (surname), exact then prefix.
       await loadAuthors();
-      if (!authorIdx) return;
+      if (!authorIdx || !nLoaded) return;
       const toks = name.toLowerCase().replace(/[^\w]+/g, ' ').trim().split(' ');
       const sn = toks[toks.length - 1];
       let hits = authorIdx[sn];
@@ -1023,36 +1914,45 @@ async function init() {
           if (k.startsWith(sn)) { hits = hits.concat(authorIdx[k]); if (hits.length > 2000) break; }
       }
       const rows = (hits || []).map(([row, year]) => ({ row, year }));
-      const index = getIdIndex();
-      const pts = [];   // [x, y, year, rowid]
+      const pts = [];   // [x, y, year, rowid, pointIdx]
       for (const w of rows) {
-        const i = index.get(BigInt(w.row));
+        const i = lookupPointIndexById(w.row);
         if (i !== undefined)
-          pts.push([positions[i * 2], positions[i * 2 + 1], w.year || 0,
-                    w.row]);
+          pts.push([positions[i << 1], positions[(i << 1) + 1], w.year || 0, w.row, i]);
       }
       authN = pts.length;
       authPos = new Float32Array(authN * 2);
       authRows = pts.map(p => p[3]);
-      pts.forEach((p, j) => { authPos[j * 2] = p[0]; authPos[j * 2 + 1] = p[1]; });
-      // chronological trajectory (rows are year-ordered by the API)
+      authIdx = new Int32Array(authN);
+      for (let j = 0; j < authN; j++) {
+        authPos[j << 1] = pts[j][0];
+        authPos[(j << 1) + 1] = pts[j][1];
+        authIdx[j] = pts[j][4];
+      }
       authPath = pts.filter(p => p[2] > 0).map(p => [p[0], p[1]]);
+      authPointsData = authN > 0 ? {
+        length: authN,
+        attributes: { getPosition: { value: authPos, size: 2 } },
+      } : null;
+      authPathData = authPath.length > 1 ? [authPath] : null;
       document.getElementById('authorName').textContent = name;
       document.getElementById('authorCount').textContent =
         `${authN} papers on map (${rows.length} matched)`;
-      const bar = document.getElementById('authorBar');
-      bar.style.display = 'flex';
+      document.getElementById('authorBar').style.display = 'flex';
       refreshLayers();
     } catch (e) {}
   }
   function clearAuthor() {
-    authN = 0; authPos = null; authPath = null; authRows = null;
+    authN = 0; authPos = null; authPath = null; authRows = null; authIdx = null;
+    authPointsData = null; authPathData = null;
     document.getElementById('authorBar').style.display = 'none';
     refreshLayers();
   }
   document.getElementById('authorClear').onclick = clearAuthor;
   document.getElementById('cardClose').onclick = () => {
     pinned = null;
+    stopPulse();
+    if (cardAbort) { cardAbort.abort(); cardAbort = null; }
     document.getElementById('articleCard').style.display = 'none';
     refreshLayers();
   };
@@ -1085,21 +1985,18 @@ async function init() {
         ? baseSubtitle
         : `${yearRange[0]} – ${yearRange[1]} · filtered view`;
     computeVisFrac();
-    buildBeacons();                       // giants track the filter too
-    if (mechMask) rebuildMechOverlay();   // overlay tracks the filter
+    buildStarlight();
+    buildBeacons();
+    if (mechMask) rebuildMechOverlay();
     else refreshLayers();
   }
   document.getElementById('y0').oninput = setYears;
   document.getElementById('y1').oninput = setYears;
 
-  // min-citations slider works in REAL citations (not the coarse 0-255
-  // byte): the position maps exponentially onto [0, maxCit] so the low end
-  // has fine control. The filter runs on the real per-point count (filtVal).
   function updateCitLabel() {
     const el = document.getElementById('citVal');
     if (!el) return;
-    el.textContent = citRealMin > 0 ? `≥ ${citRealMin.toLocaleString()} cit.`
-                                    : '0';
+    el.textContent = citRealMin > 0 ? `≥ ${citRealMin.toLocaleString()} cit.` : '0';
   }
   const cm = document.getElementById('cmin');
   cm.oninput = () => {
@@ -1107,8 +2004,9 @@ async function init() {
     citRealMin = t <= 0 ? 0 : Math.round(Math.pow(citMaxReal + 1, t) - 1);
     updateCitLabel();
     computeVisFrac();
-    buildBeacons();                       // giants track the filter too
-    if (mechMask) rebuildMechOverlay();   // overlay tracks the filter
+    buildStarlight();
+    buildBeacons();
+    if (mechMask) rebuildMechOverlay();
     else refreshLayers();
   };
 
@@ -1117,14 +2015,12 @@ async function init() {
   const playBtn = document.getElementById('yearPlay');
   playBtn.style.cursor = 'pointer';
   playBtn.onclick = () => {
-    if (playTimer) {                       // stop
+    if (playTimer) {
       clearInterval(playTimer); playTimer = null;
       playBtn.textContent = '▶';
       return;
     }
     playBtn.textContent = '⏸';
-    // replay within the user-chosen slider bounds: y0 stays fixed,
-    // y1 sweeps from y0 to the selected end year
     const yStart = yearRange[0], yEnd = yearRange[1];
     let y = yStart;
     document.getElementById('y0').value = yStart;
@@ -1132,7 +2028,7 @@ async function init() {
     setYears();
     playTimer = setInterval(() => {
       y += 1;
-      if (y > yEnd) {                      // done: restore + stop
+      if (y > yEnd) {
         clearInterval(playTimer); playTimer = null;
         playBtn.textContent = '▶';
         document.getElementById('y1').value = yEnd;
@@ -1144,102 +2040,93 @@ async function init() {
     }, 350);
   };
 
+  // ── layers & lazy color/filter buffers ───────────────────────────
+  let colorMode = 'neb';
+  let domFilter = null;
+  let citMode = false;
 
-  // ── layers ───────────────────────────────────────────────────────
-  let colorMode = 'neb';    // neb | year | cit
-  let domFilter = null;     // null = all domains; else domain index to isolate
-  let citMode = false;      // impact mode: size/brighten points by citations
-
-  // toggle domain isolation from a clicked legend row (hoisted: the legend
-  // builder binds this before this line runs)
   function setDomFilter(i, rows) {
     domFilter = (domFilter === i) ? null : i;
     if (rows) rows.forEach((row, k) => {
       row.classList.toggle('active', domFilter === k);
       row.classList.toggle('dimmed', domFilter != null && domFilter !== k);
     });
-    if (mechMask) rebuildMechOverlay();   // overlay tracks visible points
+    if (mechMask) rebuildMechOverlay();
     else refreshLayers();
   }
   const filterActive = () =>
     yearRange[0] > YMIN || yearRange[1] < YMAX || citRealMin > 0;
 
-  // fraction of points surviving the filters: drives the progressive
-  // fade of the static halo/nebula rasters (~3ms on 550k points)
   let visFrac = 1;
   function computeVisFrac() {
-    if (!filterActive()) { visFrac = 1; return; }
+    if (!filterActive() || !nLoaded) { visFrac = 1; return; }
     let v = 0;
+    const y0v = yearRange[0], y1v = yearRange[1];
     for (let i = 0; i < nLoaded; i++)
-      if (years[i] >= yearRange[0] && years[i] <= yearRange[1]
-          && rcit(i) >= citRealMin) v++;
+      if (years[i] >= y0v && years[i] <= y1v && rcit(i) >= citRealMin) v++;
     visFrac = nLoaded ? v / nLoaded : 1;
   }
 
-  // alternative color buffers, built lazily on first switch
-  let yearColB = null, citColB = null;
+  let yearColB = null, citColB = null, citRadiiB = null;
   function buildYearColors() {
     if (yearColB) return yearColB;
-    // cold blue (old) → violet → orange → bright yellow (recent)
     const stops = [[40,60,160],[110,60,190],[210,90,120],[255,160,60],[255,235,90]];
     yearColB = new Uint8Array(total * 4);
-    for (let i = 0; i < total; i++) {
+    for (let i = 0; i < nLoaded; i++) {
       const t = Math.max(0, Math.min(1, (years[i] - YMIN) / YSPAN));
       const s = t * (stops.length - 1), a = Math.floor(s),
             b = Math.min(stops.length - 1, a + 1), f = s - a;
-      yearColB[i*4]   = stops[a][0]*(1-f) + stops[b][0]*f;
-      yearColB[i*4+1] = stops[a][1]*(1-f) + stops[b][1]*f;
-      yearColB[i*4+2] = stops[a][2]*(1-f) + stops[b][2]*f;
-      yearColB[i*4+3] = 200;
+      const o = i << 2;
+      yearColB[o]   = stops[a][0]*(1-f) + stops[b][0]*f;
+      yearColB[o+1] = stops[a][1]*(1-f) + stops[b][1]*f;
+      yearColB[o+2] = stops[a][2]*(1-f) + stops[b][2]*f;
+      yearColB[o+3] = 200;
     }
     return yearColB;
   }
   function buildCitColors() {
     if (citColB) return citColB;
-    // dim slate (uncited) → amber → white-hot (highly cited)
     citColB = new Uint8Array(total * 4);
-    for (let i = 0; i < total; i++) {
-      const t = citB[i] / 255;
-      citColB[i*4]   = 70 + t * 185;
-      citColB[i*4+1] = 75 + t * 150;
-      citColB[i*4+2] = 110 + t * 60;
-      citColB[i*4+3] = 130 + t * 125;
+    for (let i = 0; i < nLoaded; i++) {
+      const t = citB[i] / 255, o = i << 2;
+      citColB[o]   = 70 + t * 185;
+      citColB[o+1] = 75 + t * 150;
+      citColB[o+2] = 110 + t * 60;
+      citColB[o+3] = 130 + t * 125;
     }
     return citColB;
   }
-  // impact mode: radius grows with citation byte (log-scaled already),
-  // brighter than the uniform base radius for highly-cited papers
-  let citRadiiB = null;
   function buildCitRadii() {
     if (citRadiiB) return citRadiiB;
     citRadiiB = new Float32Array(total);
-    for (let i = 0; i < total; i++) {
+    for (let i = 0; i < nLoaded; i++) {
       const t = citB[i] / 255;
-      citRadiiB[i] = 0.5 + t * t * 7;   // quadratic: top papers pop, rest tiny
+      citRadiiB[i] = 0.5 + t * t * 7;
     }
     return citRadiiB;
   }
   function baseColors() {
-    if (citMode) return buildCitColors();      // impact mode brightens by cit
+    if (citMode) return buildCitColors();
     if (colorMode === 'year') return buildYearColors();
     if (colorMode === 'cit') return buildCitColors();
-    return (filterActive() && domColors) ? domColors : colors;
+    return (filterActive() && meta.domainColors) ? ensureDomColors() : colors;
   }
-  // domain isolate filter: dim points whose domain != domFilter by lowering
-  // alpha. Built per (base, domFilter) into a reusable buffer.
-  let domDimB = null;
+
+  let domDimB = null, domDimKey = '';
   function pickColors() {
     const base = baseColors();
     if (domFilter == null) return base;
+    const key = `${base === domColors ? 'd' : colorMode}|${citMode}|${domFilter}|${layerCount}`;
+    if (domDimB && domDimKey === key) return domDimB;
+    domDimKey = key;
     if (!domDimB || domDimB.length !== total * 4) domDimB = new Uint8Array(total * 4);
     const n = layerCount || nLoaded;
     for (let i = 0; i < n; i++) {
-      const o = i * 4;
-      const match = domB[i] === domFilter;
+      const o = i << 2;
       domDimB[o]     = base[o];
       domDimB[o + 1] = base[o + 1];
       domDimB[o + 2] = base[o + 2];
-      domDimB[o + 3] = match ? base[o + 3] : Math.round(base[o + 3] * 0.10);
+      domDimB[o + 3] = domB[i] === domFilter ? base[o + 3] : ((base[o + 3] * 0.10) | 0);
     }
     return domDimB;
   }
@@ -1247,101 +2134,118 @@ async function init() {
     return citMode ? buildCitRadii() : radii;
   }
 
-  // stable data object: recreated ONLY when more points arrive, so the
-  // twinkle animation never re-uploads the multi-GB point buffers
+  // Memoized papers data object: only allocates/uploads getFilterValue when a filter is active
   let papersData = null, papersDataKey = '';
-  function getPapersData() {
-    const key = `${filterActive() && !!domColors}|${colorMode}|${domFilter}|${citMode}`;
-    if (!papersData || papersData.length !== layerCount
-        || papersDataKey !== key) {
+  function getPapersData(filtOn) {
+    if (!nLoaded || !positions) return null;
+    const key = `${filtOn}|${colorMode}|${domFilter}|${citMode}|${layerCount}`;
+    if (!papersData || papersDataKey !== key) {
       papersDataKey = key;
-      papersData = { length: layerCount, attributes: {
-        getPosition: { value: positions, size: 2 },
-        getRadius:   { value: pickRadii(), size: 1 },
-        getFillColor:{ value: pickColors(), size: 4 },
-        getFilterValue: { value: filtVal, size: 2 },
-      }};
+      const attrs = {
+        getPosition:  { value: positions, size: 2 },
+        getRadius:    { value: pickRadii(), size: 1 },
+        getFillColor: { value: pickColors(), size: 4 },
+      };
+      if (filtOn) {
+        attrs.getFilterValue = { value: ensureFiltVal(), size: 2 };
+      }
+      papersData = { length: layerCount, attributes: attrs };
     }
     return papersData;
   }
-  // ── 3D terrain mode ─────────────────────────────────────────────
+
+  // Memoized visible fields subset (avoids allocating a new array & re-laying out SDF text)
+  let cachedFieldsData = allFields, cachedFieldsKey = -1;
+  function getVisibleFields(dz) {
+    let mask = 0;
+    for (let i = 0; i < allFields.length; i++) {
+      if (dz >= allFields[i]._minDz) mask |= (1 << i);
+    }
+    if (mask !== cachedFieldsKey) {
+      cachedFieldsKey = mask;
+      cachedFieldsData = allFields.filter(d => dz >= d._minDz);
+    }
+    return cachedFieldsData;
+  }
+
+  // ── 3D terrain mode (fully lazy: zero canvas/lighting/mesh overhead unless #mode3d exists) ─
   let is3D = false;
-  const ZMAX = Math.min(W, H) * 0.15;       // peak height in world units
-  const lighting3D = new deck.LightingEffect({
-    ambient: new deck.AmbientLight({ color: [200, 210, 255], intensity: 0.55 }),
-    sun: new deck.DirectionalLight({
-      color: [255, 240, 215], intensity: 1.5,
-      direction: [-0.6, 0.4, -1],            // low NW sun → long shadows
-    }),
-  });
-  // floating 3D stars: positions + altitude-gradient colors, built lazily
-  let pos3 = null, col3 = null, scl3 = null, n3 = 0;
-  let tw3N = 0, tw3Col = null, tw3Phase = null, tw3Speed = null, tw3Data = null;
+  const ZMAX = Math.min(W, H) * 0.15;
+  let _glowCanvas = null, _lighting3D = null;
+  function getGlow() {
+    if (_glowCanvas) return _glowCanvas;
+    const c = document.createElement('canvas');
+    c.width = c.height = 64;
+    const g = c.getContext('2d');
+    const grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    grad.addColorStop(0.0, 'rgba(255,255,255,1)');
+    grad.addColorStop(0.25, 'rgba(255,255,255,.85)');
+    grad.addColorStop(0.55, 'rgba(255,255,255,.25)');
+    grad.addColorStop(1.0, 'rgba(255,255,255,0)');
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 64, 64);
+    return (_glowCanvas = c);
+  }
+  function getLighting3D() {
+    if (_lighting3D) return _lighting3D;
+    return (_lighting3D = new deck.LightingEffect({
+      ambient: new deck.AmbientLight({ color: [200, 210, 255], intensity: 0.55 }),
+      sun: new deck.DirectionalLight({
+        color: [255, 240, 215], intensity: 1.5, direction: [-0.6, 0.4, -1],
+      }),
+    }));
+  }
+  let pos3 = null, col3 = null, scl3 = null, n3 = 0, stars3Data = null;
   function build3DPoints() {
-    n3 = Math.min(nLoaded, 60_000);         // most-cited first (sorted)
+    if (!nLoaded || !zq) return;
+    n3 = Math.min(nLoaded, 60_000);
     pos3 = new Float32Array(n3 * 3);
     col3 = new Uint8Array(n3 * 4);
-    scl3 = new Float32Array(n3);            // pixel radius per star
+    scl3 = new Float32Array(n3);
     for (let i = 0; i < n3; i++) {
       const zf = zq[i] / 255;
-      pos3[i * 3]     = positions[i * 2];
-      pos3[i * 3 + 1] = positions[i * 2 + 1];
+      pos3[i * 3]     = positions[i << 1];
+      pos3[i * 3 + 1] = positions[(i << 1) + 1];
       pos3[i * 3 + 2] = zf * ZMAX + ZMAX * 0.10 + Math.random() * ZMAX * 0.08;
-      // nebula palette by local density, lightly lifted by citations:
-      // the viridis theme stays clearly visible in 3D
       const heat = (radii[i] - 0.6) / 2.2;
-      const li3 = Math.min(255, 40 + zq[i]);
+      const li3 = Math.min(255, 40 + zq[i]) * 3;
       const wm = 0.12 + heat * 0.25;
-      col3[i * 4]     = VIRIDIS[li3 * 3]     * (1 - wm) + 255 * wm;
-      col3[i * 4 + 1] = VIRIDIS[li3 * 3 + 1] * (1 - wm) + 255 * wm;
-      col3[i * 4 + 2] = VIRIDIS[li3 * 3 + 2] * (1 - wm) + 255 * wm;
-      col3[i * 4 + 3] = 120;                    // soft base, twinkle pops
-      scl3[i] = 2 + (radii[i] / 2.8) * 4;       // small glow halos
+      const o = i << 2;
+      col3[o]     = VIRIDIS[li3]     * (1 - wm) + 255 * wm;
+      col3[o + 1] = VIRIDIS[li3 + 1] * (1 - wm) + 255 * wm;
+      col3[o + 2] = VIRIDIS[li3 + 2] * (1 - wm) + 255 * wm;
+      col3[o + 3] = 145;
+      scl3[i] = 2 + (radii[i] / 2.8) * 4;
     }
-    // 3D twinkle subset: brightest stars shimmer above the relief
-    tw3N = Math.min(n3, 8_000);
-    tw3Col = new Uint8Array(tw3N);          // alpha per star
-    tw3Phase = new Float32Array(tw3N);
-    tw3Speed = new Float32Array(tw3N);
-    tw3Data = Array.from({ length: tw3N }, (_, i) => i);
-    for (let i = 0; i < tw3N; i++) {
-      tw3Phase[i] = Math.random() * Math.PI * 2;
-      tw3Speed[i] = 0.25 + Math.random() * 0.75;
-    }
+    stars3Data = {
+      length: n3,
+      attributes: {
+        getPosition: { value: pos3, size: 3 },
+        getSize:     { value: scl3, size: 1 },
+        getColor:    { value: col3, size: 4 },
+      },
+    };
   }
-  // terrain mounted from startup (hidden in 2D): the mesh is generated once
-  // in the background, so toggling 3D is instant. TerrainLayer compares
-  // bounds / elevationDecoder by reference and re-fetches + re-meshes the
-  // terrain when they change, so they must be the same objects on every
-  // makeLayers() call (it runs per twinkle frame).
-  // the 3D toggle button may be absent from the UI: then skip the hidden
-  // terrain entirely (saves height.png + texture download and meshing)
-  const HAS_3D = !!document.getElementById('mode3d');
-  const TERRAIN_BOUNDS = [x0, y0, x1, y1];
+  const TERRAIN_BOUNDS = MAP_BOUNDS;
   const TERRAIN_DECODER = { rScaler: ZMAX / 255, gScaler: 0, bScaler: 0, offset: 0 };
-  // no specular: flat empty zones stay pitch black and melt into space
   const TERRAIN_MATERIAL = { ambient: 0.42, diffuse: 0.95, shininess: 1, specularColor: [0, 0, 0] };
   const terrainLayer = (visible) => new TerrainLayer({
     id: 'terrain',
     elevationData: 'data/height.png',
-    texture: 'data/density_far.webp',        // punchier skin for the mountains
+    texture: 'data/density_far.webp',
     bounds: TERRAIN_BOUNDS,
     elevationDecoder: TERRAIN_DECODER,
-    meshMaxError: Math.min(W, H) / 700,     // fast mesh generation
+    meshMaxError: Math.min(W, H) / 700,
     material: TERRAIN_MATERIAL,
     visible,
   });
 
   const make3DLayers = () => [
     terrainLayer(true),
-    n3 > 0 && new IconLayer({
-      id: 'stars3d',                  // soft glowing stars above the relief
-      data: { length: n3, attributes: {
-        getPosition: { value: pos3, size: 3 },
-        getSize:     { value: scl3, size: 1 },
-        getColor:    { value: col3, size: 4 },
-      }},
-      iconAtlas: GLOW,
+    stars3Data && new IconLayer({
+      id: 'stars3d',
+      data: stars3Data,
+      iconAtlas: getGlow(),
       iconMapping: { star: { x: 0, y: 0, width: 64, height: 64, mask: true } },
       getIcon: () => 'star',
       sizeUnits: 'pixels',
@@ -1350,316 +2254,340 @@ async function init() {
       opacity: 0.9,
       parameters: { depthWriteEnabled: false },
     }),
-    tw3N > 0 && new IconLayer({
-      id: 'twinkle3d',                // shimmering overlay on bright stars
-      data: tw3Data,
-      getPosition: i => [pos3[i * 3], pos3[i * 3 + 1], pos3[i * 3 + 2]],
-      getSize: i => scl3[i] * 4.5,
-      getColor: i => [255, 255, 255, tw3Col[i]],
-      iconAtlas: GLOW,
-      iconMapping: { star: { x: 0, y: 0, width: 64, height: 64, mask: true } },
-      getIcon: () => 'star',
-      sizeUnits: 'pixels',
-      billboard: true,
-      pickable: false,
-      updateTriggers: { getColor: twTick },
-      parameters: { depthWriteEnabled: false },
-    }),
     new TextLayer({
-      // eslint: keep after stars so labels draw on top
       id: 'fields3d',
-      data: labels.fields,
+      data: allFields,
       getPosition: d => [d.x, d.y, ZMAX * 1.12],
-      getText: d => wrapLabel(d.name),
+      getText: d => d._t,
       getSize: 20,
       getColor: [255, 255, 255, 245],
       fontFamily: '"Segoe UI", sans-serif',
       fontWeight: 700,
       outlineWidth: 6,
-      outlineColor: [0, 0, 8, 255],
-      fontSettings: { sdf: true, buffer: 8 },
+      outlineColor: OUTLINE_DARK,
+      fontSettings: FONT_SETTINGS,
       lineHeight: 1.15,
       billboard: true,
     }),
   ].filter(Boolean);
 
-  // all zoom thresholds are relative to FIT (the "whole map" zoom), so the
-  // LOD bands work whatever the dataset's world size is
-  const makeLayers = (zoom) => { if (is3D) return make3DLayers(); const dz = zoom - FIT;
-    // author search = spotlight: dim the nebula + base so the author's
-    // highlighted points stand out
-    const authDim = authN > 0 ? 0.22 : 1; return [
-    HAS_3D && terrainLayer(false), // hidden: keeps the 3D mesh warm (only if 3D is offered)
-    new BitmapLayer({
-      id: 'density-far',          // contrasty smoothed nebula for dezoom
+  // Defer high-res 4096x4096 density.webp (1.02 MB download + 67 MB GPU texture)
+  // until the user actually zooms past dz > 0.15 where it becomes visible.
+  // On mobile / low-RAM devices, skip density.webp entirely to prevent WebGL OOM.
+  let nearDensityUnlocked = false;
+
+  const makeLayers = (zoom) => {
+    if (is3D) return make3DLayers();
+    const dz = zoom - FIT;
+    const filtOn = filterActive();
+    const authDim = authN > 0 ? 0.22 : 1;
+    const baseNebOp = authDim * (filtOn ? 0 : 1);
+    const farOp = SKIP_HI_RES_DENSITY
+      ? baseNebOp
+      : baseNebOp * Math.max(0, Math.min(1, (1.4 - dz) / 1.2));
+    const nearOp = SKIP_HI_RES_DENSITY
+      ? 0
+      : baseNebOp * Math.max(0, Math.min(1, (dz - 0.2) / 1.2));
+    if (!SKIP_HI_RES_DENSITY && nearOp > 0.005) nearDensityUnlocked = true;
+    const isoOp = Math.max(0, Math.min(0.85, (dz + 0.4) / 1.4));
+    const haloOp = authDim * Math.max(0.25, Math.min(1, (2.2 - dz) / 1.4)) * visFrac;
+    const subOp = Math.max(0, Math.min(1, (dz - 0.8) / 0.4));
+    const pData = getPapersData(filtOn);
+
+    const layers = [];
+    if (HAS_3D) layers.push(terrainLayer(false));
+
+    layers.push(new BitmapLayer({
+      id: 'density-far',
       bounds: MAP_BOUNDS,
       image: 'data/density_far.webp',
-      opacity: authDim * (filterActive() ? 0 : 1) * Math.max(0, Math.min(1, (1.4 - dz) / 1.2)),
-    }),
-    new BitmapLayer({
-      id: 'density',
-      bounds: MAP_BOUNDS,
-      image: 'data/density.webp',
-      opacity: authDim * (filterActive() ? 0 : 1) * Math.max(0, Math.min(1, (dz - 0.2) / 1.2)),
-    }),
-    new PathLayer({
-      id: 'isolines',                 // crisp vector topo contours
-      data: contours,
-      getPath: d => d.p,
-      getColor: d => [5, 8, 25, d.l < 6 ? 45 : 70],
-      getWidth: 1,
-      widthUnits: 'pixels',
-      widthMinPixels: 0.5,
-      opacity: Math.max(0, Math.min(0.85, (dz + 0.4) / 1.4)),
-      parameters: { depthTest: false },
-    }),
-    new ScatterplotLayer({
-      id: 'papers',
-      data: getPapersData(),
-      radiusUnits: 'pixels',
-      // dezoom → tiny dim stars over the nebula; zoom → full-size points
-      radiusScale: Math.max(0.15, Math.min(1, Math.pow(2, dz - 1.5))),
-      pickable: true,
-      // dezoom: nebula + twinkle only (no white wash); points fade in with zoom
-      opacity: authDim * (filterActive() ? 0.9
-        : Math.max(0, Math.min(1, (dz - 0.5) / 1.5))),
-      extensions: [new DataFilterExtension({filterSize: 2})],
-      filterRange: [yearRange, [citRealMin, 1e9]],
-      updateTriggers: { all: layerCount },
-      onHover: onPaperHover,
-      onClick: info => {
-        if (info.index >= 0)
-          openCard('W' + ids[info.index].toString(),
-                   positions[info.index * 2], positions[info.index * 2 + 1]);
-      },
-    }),
-    // citation beacons: most-cited papers, always visible (pixel floor,
-    // no opacity fade) so the giants read even at full dezoom
-    beaconN > 0 && new ScatterplotLayer({
-      id: 'beacons',
-      data: { length: beaconN, attributes: {
-        getPosition:  { value: beaconPos, size: 2 },
-        getRadius:    { value: beaconRad, size: 1 },
-        getFillColor: { value: beaconCol, size: 4 },
-      }},
-      radiusUnits: 'pixels',
-      radiusScale: Math.max(0.6, Math.min(1.5, Math.pow(2, dz - 1.0))),
-      radiusMinPixels: 2.5,        // never shrink away on dezoom
-      radiusMaxPixels: 10,
-      stroked: true,
-      lineWidthUnits: 'pixels',
-      getLineWidth: 0.4,
-      getLineColor: [255, 255, 255, 60],
-      opacity: 0.95,              // constant: no zoom fade
-      pickable: true,
-      updateTriggers: { all: beaconN },
-      onHover: info => onPaperHover(info && info.index >= 0
-        ? Object.assign({}, info, { index: beaconIdx[info.index] }) : info),
-      onClick: info => {
-        if (info.index >= 0) {
-          const gi = beaconIdx[info.index];
-          openCard('W' + ids[gi].toString(),
-                   positions[gi * 2], positions[gi * 2 + 1]);
-        }
-      },
-    }),
-    twN > 0 && new ScatterplotLayer({
-      id: 'twinkle',
-      data: { length: twN, attributes: {
-        getPosition: { value: twPos, size: 2 },
-        getRadius:   { value: twRad, size: 1 },
-        getFillColor:{ value: twColors, size: 4 },
-      }},
-      radiusUnits: 'pixels',
-      radiusScale: Math.max(0.35, Math.min(1.3, Math.pow(2, dz - 1.5))),
-      pickable: false,
-      updateTriggers: { getFillColor: twTick },
-      parameters: { depthTest: false },
-    }),
-    mechN > 0 && new ScatterplotLayer({
-      id: 'mech-overlay',             // faceted highlight, colour per facet
-      data: { length: mechN, attributes: {
-        getPosition: { value: mechPos, size: 2 },
-        getFillColor: { value: mechCol, size: 4 },
-      }},
-      getRadius: 2.2,
-      radiusUnits: 'pixels',
-      pickable: false,
-      parameters: { depthTest: false },
-    }),
-    (meta.domainColors) && new BitmapLayer({
-      id: 'domain-halos',               // translucent KDE halos per domain
-      bounds: MAP_BOUNDS,
-      image: 'data/domains.webp',
-      // filters fade the halos proportionally to the surviving points
-      // instead of cutting them off
-      opacity: authDim * Math.max(0.25, Math.min(1, (2.2 - dz) / 1.4)) * visFrac,
-    }),
-    domBoundarySegs.length > 0 && new LineLayer({
-      id: 'domain-frontiers',
-      data: domBoundarySegs,
-      getSourcePosition: d => d.s,
-      getTargetPosition: d => d.t,
-      getColor: [110, 180, 255, 255],
-      getWidth: 3.2,
-      widthUnits: 'pixels',
-    }),
-    new LineLayer({
+      visible: farOp > 0.005,
+      opacity: farOp,
+    }));
+
+    if (!SKIP_HI_RES_DENSITY && nearDensityUnlocked) {
+      layers.push(new BitmapLayer({
+        id: 'density',
+        bounds: MAP_BOUNDS,
+        image: 'data/density.webp',
+        visible: nearOp > 0.005,
+        opacity: nearOp,
+      }));
+    }
+
+    if (contoursBin) {
+      layers.push(new PathLayer({
+        id: 'isolines',
+        data: contoursBin,
+        _pathType: 'open',
+        getWidth: 1,
+        widthUnits: 'pixels',
+        widthMinPixels: 0.5,
+        visible: isoOp > 0.005,
+        opacity: isoOp,
+        parameters: NO_DEPTH_TEST,
+      }));
+    } else if (contoursJson) {
+      layers.push(new PathLayer({
+        id: 'isolines',
+        data: contoursJson,
+        getPath: d => d.p,
+        getColor: d => [5, 8, 25, d.l < 6 ? 45 : 70],
+        getWidth: 1,
+        widthUnits: 'pixels',
+        widthMinPixels: 0.5,
+        visible: isoOp > 0.005,
+        opacity: isoOp,
+        parameters: NO_DEPTH_TEST,
+      }));
+    }
+
+    if (pData) {
+      const pProps = {
+        id: 'papers',
+        data: pData,
+        radiusUnits: 'pixels',
+        radiusScale: Math.max(0.15, Math.min(1, Math.pow(2, dz - 1.5))),
+        pickable: true,
+        opacity: authDim * (filtOn ? 0.9 : Math.max(0, Math.min(1, (dz - 0.5) / 1.5))),
+        extensions: filtOn ? DATA_FILTER_EXTS : NO_EXTS,
+        onHover: IS_TOUCH ? null : onPaperHover,
+        onClick: info => {
+          if (info.index >= 0) {
+            const i = info.index;
+            openCard('W' + String(ids[i]), positions[i << 1], positions[(i << 1) + 1], i, false);
+          }
+        },
+      };
+      if (filtOn) pProps.filterRange = [yearRange, [citRealMin, 1e9]];
+      layers.push(new ScatterplotLayer(pProps));
+    }
+
+    if (beaconData) {
+      layers.push(new ScatterplotLayer({
+        id: 'beacons',
+        data: beaconData,
+        radiusUnits: 'pixels',
+        radiusScale: Math.max(0.6, Math.min(1.5, Math.pow(2, dz - 1.0))),
+        radiusMinPixels: 2.5,
+        radiusMaxPixels: 10,
+        stroked: true,
+        lineWidthUnits: 'pixels',
+        getLineWidth: 0.4,
+        getLineColor: BEACON_LINE_COL,
+        opacity: 0.95,
+        pickable: true,
+        onHover: IS_TOUCH ? null : onBeaconHover,
+        onClick: info => {
+          if (info.index >= 0) {
+            const gi = beaconIdx[info.index];
+            openCard('W' + String(ids[gi]), positions[gi << 1], positions[(gi << 1) + 1], gi, false);
+          }
+        },
+      }));
+    }
+
+    if (starData) {
+      layers.push(new ScatterplotLayer({
+        id: 'starlight',
+        data: starData,
+        radiusUnits: 'pixels',
+        radiusScale: Math.max(0.35, Math.min(1.3, Math.pow(2, dz - 1.5))),
+        pickable: false,
+        opacity: authDim,
+        parameters: NO_DEPTH_TEST,
+      }));
+    }
+
+    if (mechData) {
+      layers.push(new ScatterplotLayer({
+        id: 'mech-overlay',
+        data: mechData,
+        getRadius: 2.2,
+        radiusUnits: 'pixels',
+        pickable: false,
+        parameters: NO_DEPTH_TEST,
+      }));
+    }
+
+    if (meta.domainColors) {
+      layers.push(new BitmapLayer({
+        id: 'domain-halos',
+        bounds: MAP_BOUNDS,
+        image: 'data/domains.webp',
+        visible: haloOp > 0.005,
+        opacity: haloOp,
+      }));
+    }
+
+    if (domBoundarySegs.length > 0) {
+      layers.push(new LineLayer({
+        id: 'domain-frontiers',
+        data: domBoundarySegs,
+        getSourcePosition: d => d.s,
+        getTargetPosition: d => d.t,
+        getColor: DOM_FRONTIER_COL,
+        getWidth: 3.2,
+        widthUnits: 'pixels',
+      }));
+    }
+
+    layers.push(new LineLayer({
       id: 'frontiers',
       data: boundarySegs,
       getSourcePosition: d => d.s,
       getTargetPosition: d => d.t,
-      getColor: [255, 255, 255, domBoundarySegs.length ? 160 : 255],
+      getColor: FRONTIER_COL,
       getWidth: domBoundarySegs.length ? 1.4 : 2.2,
       widthUnits: 'pixels',
-    }),
-    new LineLayer({
-      id: 'sub-frontiers',              // subfield sub-grid, takes over on zoom
+    }));
+
+    layers.push(new LineLayer({
+      id: 'sub-frontiers',
       data: subBoundarySegs,
       getSourcePosition: d => d.s,
       getTargetPosition: d => d.t,
-      getColor: [255, 255, 255, 255],   // nested sub-grid, plain white
+      getColor: WHITE,
       getWidth: 1.6,
       widthUnits: 'pixels',
-      visible: dz >= 0.8,
-      opacity: Math.max(0, Math.min(1, (dz - 0.8) / 0.4)),
-    }),
-    authPath && authPath.length > 1 && new PathLayer({
-      id: 'author-path',                // chronological trajectory
-      data: [authPath],
-      getPath: d => d,
-      getColor: [255, 179, 71, 120],
-      getWidth: 1.6,
-      widthUnits: 'pixels',
-      parameters: { depthTest: false },
-    }),
-    // soft glow under the author's points so they read at any zoom
-    authN > 0 && new ScatterplotLayer({
-      id: 'author-glow',
-      data: { length: authN, attributes: {
-        getPosition: { value: authPos, size: 2 },
-      }},
-      getRadius: 9, radiusUnits: 'pixels', radiusMinPixels: 7,
-      radiusMaxPixels: 28,
-      getFillColor: [255, 190, 80, 70],
-      pickable: false,
-      parameters: { depthTest: false },
-    }),
-    authN > 0 && new ScatterplotLayer({
-      id: 'author-papers',              // highlighted author's work
-      data: { length: authN, attributes: {
-        getPosition: { value: authPos, size: 2 },
-      }},
-      getRadius: 5,
-      radiusUnits: 'pixels',
-      radiusMinPixels: 4,               // always visible, even full dezoom
-      radiusMaxPixels: 16,
-      stroked: true,
-      filled: true,
-      getFillColor: [255, 205, 95, 255],
-      getLineColor: [255, 255, 255, 255],
-      getLineWidth: 1.4,
-      lineWidthUnits: 'pixels',
-      // clickable on its own: the base layer may have the point
-      // filtered out (year/citation sliders), the highlight stays
-      pickable: true,
-      onClick: info => {
-        if (info.index >= 0 && authRows)
-          openCard('W' + authRows[info.index],
-                   authPos[info.index * 2], authPos[info.index * 2 + 1]);
-      },
-      parameters: { depthTest: false },
-    }),
-    pinned && new ScatterplotLayer({
-      id: 'pin',
-      data: [0, 1],   // two rings, phase-shifted pulse
-      getPosition: () => [pinned.x, pinned.y],
-      getRadius: d => 8 + 5 * (0.5 + 0.5 * Math.sin(pulseT + d * Math.PI)),
-      radiusUnits: 'pixels',
-      stroked: true,
-      filled: false,
-      getLineColor: d => [255, 179, 71,
-        Math.round(230 * (0.5 + 0.5 * Math.cos(pulseT + d * Math.PI)))],
-      getLineWidth: 2,
-      lineWidthUnits: 'pixels',
-      updateTriggers: { getRadius: pulseT, getLineColor: pulseT },
-    }),
-    new TextLayer({
+      visible: dz >= 0.8 && subOp > 0.005,
+      opacity: subOp,
+    }));
+
+    if (authPathData) {
+      layers.push(new PathLayer({
+        id: 'author-path',
+        data: authPathData,
+        getPath: d => d,
+        getColor: AUTH_PATH_COL,
+        getWidth: 1.6,
+        widthUnits: 'pixels',
+        parameters: NO_DEPTH_TEST,
+      }));
+    }
+
+    if (authPointsData) {
+      layers.push(new ScatterplotLayer({
+        id: 'author-glow',
+        data: authPointsData,
+        getRadius: 9, radiusUnits: 'pixels', radiusMinPixels: 7, radiusMaxPixels: 28,
+        getFillColor: AUTH_GLOW_COL,
+        pickable: false,
+        parameters: NO_DEPTH_TEST,
+      }));
+      layers.push(new ScatterplotLayer({
+        id: 'author-papers',
+        data: authPointsData,
+        getRadius: 5,
+        radiusUnits: 'pixels',
+        radiusMinPixels: 4,
+        radiusMaxPixels: 16,
+        stroked: true,
+        filled: true,
+        getFillColor: AUTH_FILL_COL,
+        getLineColor: WHITE,
+        getLineWidth: 1.4,
+        lineWidthUnits: 'pixels',
+        pickable: true,
+        onHover: IS_TOUCH ? null : onAuthorHover,
+        onClick: info => {
+          if (info.index >= 0 && authRows) {
+            const gi = authIdx ? authIdx[info.index] : undefined;
+            openCard('W' + authRows[info.index],
+                     authPos[info.index << 1], authPos[(info.index << 1) + 1], gi, false);
+          }
+        },
+        parameters: NO_DEPTH_TEST,
+      }));
+    }
+
+    if (pinned) {
+      layers.push(new ScatterplotLayer({
+        id: 'pin',
+        data: PIN_DATA,
+        getPosition: () => [pinned.x, pinned.y],
+        getRadius: d => 8 + 5 * (0.5 + 0.5 * Math.sin(pulseT + d * Math.PI)),
+        radiusUnits: 'pixels',
+        stroked: true,
+        filled: false,
+        getLineColor: d => [255, 179, 71,
+          Math.round(230 * (0.5 + 0.5 * Math.cos(pulseT + d * Math.PI)))],
+        getLineWidth: 2,
+        lineWidthUnits: 'pixels',
+        updateTriggers: { getPosition: pinned, getRadius: pulseT, getLineColor: pulseT },
+      }));
+    }
+
+    layers.push(new TextLayer({
       id: 'fields',
-      // LOD by cluster size: the biggest cells are named at full zoom-out,
-      // mid topics appear on a slight zoom, small ones on a deeper zoom -
-      // so each visible cell has a title without piling up dezoomed.
-      // per-label LOD precomputed offline (field_lod.py): each title appears
-      // at the zoom where its text box stops overlapping a bigger neighbour,
-      // so the overview is readable and crowded EM cells surface on zoom-in
-      data: labels.fields.filter(d => dz >= (d.minDz ?? 0)),
+      data: getVisibleFields(dz),
       getPosition: d => [d.x, d.y],
-      getText: d => wrapLabel(d.name),
-      getSize: d => Math.min(34, 22 + Math.log10(d.count) * 2),
-      getColor: [255, 255, 255, 255],
+      getText: d => d._t,
+      getSize: d => d._sz,
+      getColor: WHITE,
       fontFamily: '"Segoe UI", sans-serif',
       fontWeight: 700,
       outlineWidth: 6,
-      outlineColor: [0, 0, 8, 255],
-      fontSettings: { sdf: true, buffer: 8 },
+      outlineColor: OUTLINE_DARK,
+      fontSettings: FONT_SETTINGS,
       lineHeight: 1.15,
       getTextAnchor: 'middle',
       getAlignmentBaseline: 'center',
-      // white topic labels are NEVER collision-culled (a named cell must
-      // always render); overlaps are prevented offline by spreading the label
-      // positions in labels.json (declutter_fields.py), not by hiding them
       visible: dz < 3.4,
       billboard: true,
-      parameters: { depthTest: false },
-    }),
-    new TextLayer({
+      parameters: NO_DEPTH_TEST,
+    }));
+
+    layers.push(new TextLayer({
       id: 'subfields',
-      data: labels.subfields,
+      data: allSubfields,
       getPosition: d => [d.x, d.y],
-      getText: d => wrapLabel(d.name),
-      getSize: d => Math.min(21, 15 + Math.log10(d.count)),
-      getColor: [255, 198, 110, 255],   // amber: our own signature
+      getText: d => d._t,
+      getSize: d => d._sz,
+      getColor: AMBER,
       fontFamily: '"Segoe UI", sans-serif',
       fontWeight: 700,
       outlineWidth: 5,
-      outlineColor: [4, 6, 16, 255],
-      fontSettings: { sdf: true, buffer: 8 },
+      outlineColor: OUTLINE_SUB,
+      fontSettings: FONT_SETTINGS,
       lineHeight: 1.15,
       getTextAnchor: 'middle',
       getAlignmentBaseline: 'center',
-      visible: dz >= 0.9 && dz < 3.4,          // subfields nested inside
+      visible: dz >= 0.9 && dz < 3.4,
       billboard: true,
-      // GRS-style: overlapping labels are hidden, bigger subfields win.
-      // tighter test box (1.5 vs 2.2) lets small but distinct subfields
-      // like "Left Handed Metamaterial" survive next to a big neighbour
-      extensions: [new CollisionFilterExtension()],
+      extensions: COLLISION_EXTS,
       collisionGroup: 'labels',
-      collisionTestProps: { sizeScale: 1.5 },
-      getCollisionPriority: d => Math.log10(d.count),
-    }),
-    new TextLayer({
-      id: 'topics',
-      data: labels.topics || [],
-      getPosition: d => [d.x, d.y],
-      getText: d => wrapLabel(d.name),
-      getSize: 17,
-      getColor: [255, 255, 255, 255],   // white + heavy outline: readable
-      fontFamily: '"Segoe UI", sans-serif',
-      fontWeight: 700,
-      outlineWidth: 6,
-      outlineColor: [0, 0, 10, 255],
-      fontSettings: { sdf: true, buffer: 8 },
-      lineHeight: 1.15,
-      getTextAnchor: 'middle',
-      getAlignmentBaseline: 'center',
-      visible: dz >= 3.2,                      // then topics at deep zoom
-      billboard: true,
-      extensions: [new CollisionFilterExtension()],
-      collisionGroup: 'labels',
-      collisionTestProps: { sizeScale: 2.2 },
-      getCollisionPriority: d => Math.log10(d.count) - 3,
-    }),
-  ].filter(Boolean); };
+      collisionTestProps: COLLISION_SUB_PROPS,
+      getCollisionPriority: d => d._prio,
+    }));
+
+    if (allTopics.length > 0) {
+      layers.push(new TextLayer({
+        id: 'topics',
+        data: allTopics,
+        getPosition: d => [d.x, d.y],
+        getText: d => d._t,
+        getSize: 17,
+        getColor: WHITE,
+        fontFamily: '"Segoe UI", sans-serif',
+        fontWeight: 700,
+        outlineWidth: 6,
+        outlineColor: OUTLINE_TOP,
+        fontSettings: FONT_SETTINGS,
+        lineHeight: 1.15,
+        getTextAnchor: 'middle',
+        getAlignmentBaseline: 'center',
+        visible: dz >= 3.2,
+        billboard: true,
+        extensions: COLLISION_EXTS,
+        collisionGroup: 'labels',
+        collisionTestProps: COLLISION_TOP_PROPS,
+        getCollisionPriority: d => d._prio,
+      }));
+    }
+
+    return layers;
+  };
 
   // ── view state / URL hash sync ──────────────────────────────────
   function parseHash() {
@@ -1671,9 +2599,10 @@ async function init() {
   let viewState = {
     target: h ? h.target : [CX, CY, 0],
     zoom: h ? h.zoom : FIT,
-    minZoom: FIT - 0.1, maxZoom: 12,   // can't dezoom past the full map
+    minZoom: FIT - 0.1, maxZoom: 12,
   };
   let currentZoom = viewState.zoom;
+  if (!SKIP_HI_RES_DENSITY && currentZoom - FIT > 0.15) nearDensityUnlocked = true;
   let hashTimer = null;
 
   function refreshLayers() {
@@ -1683,14 +2612,15 @@ async function init() {
 
   const deckgl = new DeckGL({
     container: 'map',
-    pickingRadius: 8,            // tolerate near-misses when clicking points
+    pickingRadius: IS_TOUCH ? 14 : 8,
+    // Cap DPR at 1.5 desktop, 1.25 mobile (1.0 when deviceMemory <= 4) for VRAM/battery safety
+    useDevicePixels: Math.min(window.devicePixelRatio || 1, MAX_DPR),
+    _animate: false,
     views: new OrthographicView({ flipY: false }),
     initialViewState: viewState,
     controller: { inertia: 300 },
     layers: [],
     onViewStateChange: ({ viewState: vs }) => {
-      // keep the visible window inside the map: clamp the camera target so
-      // you can never pan the nebula out of view
       const sc = Math.pow(2, vs.zoom);
       const hw = innerWidth / 2 / sc, hh = innerHeight / 2 / sc;
       const cx = (W <= hw * 2) ? CX
@@ -1699,7 +2629,8 @@ async function init() {
         : Math.max(y0 + hh, Math.min(y1 - hh, vs.target[1]));
       vs.target = [cx, cy, 0];
       viewState = vs;
-      if (Math.abs(vs.zoom - currentZoom) > 0.1) {
+      const unlockNow = !SKIP_HI_RES_DENSITY && !nearDensityUnlocked && (vs.zoom - FIT > 0.15);
+      if (unlockNow || Math.abs(vs.zoom - currentZoom) > 0.1) {
         currentZoom = vs.zoom;
         deckgl.setProps({ layers: makeLayers(vs.zoom) });
       }
@@ -1708,36 +2639,34 @@ async function init() {
         history.replaceState(null, '',
           `#${vs.zoom.toFixed(2)}/${vs.target[0].toFixed(2)}/${vs.target[1].toFixed(2)}`);
       }, 300);
+      scheduleViewportPrefetch();
       return vs;
     },
-    getCursor: ({ isDragging, isHovering }) =>
-      isDragging ? 'grabbing' : (isHovering ? 'pointer' : 'grab'),
+    getCursor: IS_TOUCH
+      ? () => 'default'
+      : ({ isDragging, isHovering }) => isDragging ? 'grabbing' : (isHovering ? 'pointer' : 'grab'),
   });
+
+  // Render initial nebula + frontiers + labels immediately (<100ms first frame)
   refreshLayers();
-  streamPoints().then(() => {
-    if (!twN) { initTwinkle(); }
-    buildBeacons();                 // giants visible at every zoom
-    buildCitLut();                  // full byte->real-citation lookup
-    rebuildCitFilter();             // real citations into the GPU filter
-    // overlays toggled mid-stream covered only the loaded subset: rebuild
-    // over the full point set now that everything is in
-    if (mechMask) rebuildMechOverlay();
-    refreshLayers();
-  });
-  // start twinkling as soon as the first points are in
-  const twWait = setInterval(() => {
-    if (nLoaded > 100_000 || (nLoaded >= total && nLoaded > 0)) {
-      initTwinkle(); buildBeacons(); clearInterval(twWait);
+
+  // Start non-critical background asset loads in parallel right after first frame
+  loadPointsOffThread();
+  loadTopTitles();
+  loadContours();
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      hideTip();
+      stopPulse();
     }
-  }, 500);
-  requestAnimationFrame(twinkleStep);
+  });
 
   function flyTo(x, y, zoom) {
-    viewState = { ...viewState, target: [x, y, 0], zoom,
-                  transitionDuration: 900 };
+    viewState = { ...viewState, target: [x, y, 0], zoom, transitionDuration: 900 };
     deckgl.setProps({ initialViewState: viewState });
     currentZoom = zoom;
-    setTimeout(refreshLayers, 950);
+    setTimeout(() => { refreshLayers(); scheduleViewportPrefetch(); }, 950);
   }
 
   // ── controls ─────────────────────────────────────────────────────
@@ -1752,16 +2681,14 @@ async function init() {
     this.textContent = is3D ? '2D' : '3D';
     this.setAttribute('data-tip', is3D ? 'Back to 2D map' : '3D relief: drag to rotate');
     if (is3D) {
-      if (!pos3 || n3 < Math.min(nLoaded, 300_000)) build3DPoints();
+      if (!pos3 || n3 < Math.min(nLoaded, 60_000)) build3DPoints();
       deckgl.setProps({
-        effects: [lighting3D],
+        effects: [getLighting3D()],
         views: new OrbitView({ orbitAxis: 'Z' }),
         initialViewState: {
           target: [viewState.target[0], viewState.target[1], 0],
           zoom: Math.max(viewState.zoom, FIT),
           rotationX: 50, rotationOrbit: -25,
-          // camera stays above the horizon: the flat dark backside of the
-          // terrain rectangle is never visible
           minRotationX: 22, maxRotationX: 88,
           minZoom: FIT - 0.5, maxZoom: 12,
         },
@@ -1798,21 +2725,26 @@ async function init() {
   };
 
   // ── search ───────────────────────────────────────────────────────
-  // static mode: lookup.bin maps the top-cited paper ids → map position
-  let lkIds = null, lkX = null, lkY = null;
-  async function loadLookup() {
-    if (lkIds) return;
-    try {
-      const buf = await (await fetch('data/lookup.bin')).arrayBuffer();
-      const nlk = buf.byteLength / 12;
-      lkIds = new BigUint64Array(nlk); lkX = new Uint16Array(nlk); lkY = new Uint16Array(nlk);
-      const dv = new DataView(buf);
-      for (let i = 0; i < nlk; i++) {
-        lkIds[i] = dv.getBigUint64(i * 12, true);
-        lkX[i] = dv.getUint16(i * 12 + 8, true);
-        lkY[i] = dv.getUint16(i * 12 + 10, true);
-      }
-    } catch (e) {}
+  let lkIds = null, lkX = null, lkY = null, _lkP = null;
+  function loadLookup() {
+    if (lkIds) return Promise.resolve();
+    if (!_lkP) _lkP = fetch('data/lookup.bin')
+      .then(r => r.ok ? r.arrayBuffer() : null)
+      .then(buf => {
+        if (!buf) return;
+        const nlk = (buf.byteLength / 12) | 0;
+        lkIds = new BigUint64Array(nlk);
+        lkX = new Uint16Array(nlk);
+        lkY = new Uint16Array(nlk);
+        const dv = new DataView(buf);
+        for (let i = 0; i < nlk; i++) {
+          const o = i * 12;
+          lkIds[i] = dv.getBigUint64(o, true);
+          lkX[i] = dv.getUint16(o + 8, true);
+          lkY[i] = dv.getUint16(o + 10, true);
+        }
+      }).catch(() => {});
+    return _lkP;
   }
   function lookupId(idNum) {
     if (!lkIds) return null;
@@ -1825,20 +2757,15 @@ async function init() {
     }
     return null;
   }
-  let idIndex = null;   // BigInt id -> point index (built on demand)
-  function getIdIndex() {
-    if (!idIndex || idIndex.size < nLoaded) {
-      idIndex = new Map();
-      for (let i = 0; i < nLoaded; i++) idIndex.set(ids[i], i);
-    }
-    return idIndex;
-  }
-  async function doSearch(q) {
+  let searchAbort = null;
+  async function doSearch(q, signal) {
     await loadLookup();
     const r = await (await fetch(
       'https://api.openalex.org/works?search=' + encodeURIComponent(q) +
       '&filter=topics.domain.id:3,cited_by_count:%3E0&per_page=10' +
-      '&select=id,title,publication_year,cited_by_count,primary_topic')).json();
+      '&select=id,title,publication_year,cited_by_count,primary_topic',
+      { signal }
+    )).json();
     return { results: (r.results || []).map(w => {
       let idNum, pos = null;
       try {
@@ -1860,61 +2787,72 @@ async function init() {
   const sb = document.getElementById('searchBox');
   const srDiv = document.getElementById('searchResults');
   const sClear = document.getElementById('searchClear');
-  sClear.onclick = () => { sb.value = ''; srDiv.innerHTML = '';
-                           sClear.classList.remove('show');
-                           if (authN) clearAuthor(); sb.focus(); };
+  sClear.onclick = () => {
+    if (searchAbort) { searchAbort.abort(); searchAbort = null; }
+    sb.value = ''; srDiv.innerHTML = '';
+    sClear.classList.remove('show');
+    if (authN) clearAuthor(); sb.focus();
+  };
   let searchTimer = null;
   sb.oninput = () => {
     clearTimeout(searchTimer);
+    if (searchAbort) { searchAbort.abort(); searchAbort = null; }
     const q = sb.value.trim();
     sClear.classList.toggle('show', sb.value.length > 0);
     if (q.length < 3) { srDiv.innerHTML = ''; return; }
-    // author mode: "@name" or "author:name" highlights every paper
-    // by that author (baked authors.json, matched on surname)
-    const am = q.match(/^(?:@|author:\s*)(.+)$/i);   // author mode (lazy-loads index)
+    const am = q.match(/^(?:@|author:\s*)(.+)$/i);
     if (am && am[1].trim().length >= 3) {
       searchTimer = setTimeout(() => {
         srDiv.innerHTML = '';
         authorMode(am[1].trim());
-      }, 500);
+      }, 450);
       return;
     }
     searchTimer = setTimeout(async () => {
-      // leaving author syntax for a keyword query exits author mode
       if (authN) clearAuthor();
       srDiv.innerHTML = '<div class="sr off">searching…</div>';
+      searchAbort = new AbortController();
+      const signal = searchAbort.signal;
       try {
-        const r = await doSearch(q);
+        const r = await doSearch(q, signal);
+        if (signal.aborted) return;
         srDiv.innerHTML = '';
         if (!r.results.length) srDiv.innerHTML = '<div class="sr off">no results</div>';
         for (const w of r.results) {
           const el = document.createElement('div');
           el.className = 'sr' + (w.x === null ? ' off' : '');
-          el.innerHTML = `<div>${w.title}</div>
+          el.innerHTML = `<div>${escapeHtml(w.title)}</div>
             <div class="m">${w.year ?? ''} · ${(w.citations||0).toLocaleString()} cit.
-            ${w.x === null ? '· not on map' : '· ' + (w.subfield || '')}</div>`;
+            ${w.x === null ? '· not on map' : '· ' + escapeHtml(w.subfield || '')}</div>`;
           if (w.x !== null) el.onclick = () => {
-            openCard(w.id, w.x, w.y);
+            if (MQ_COMPACT.matches) { sb.blur(); setPanelHidden(true); }
+            openCard(w.id, w.x, w.y, undefined, true);
             flyTo(w.x, w.y, 6);
           };
           srDiv.appendChild(el);
         }
-        // author-mode shortcut row (works on any query; static lazy-loads)
         {
           const ar = document.createElement('div');
           ar.className = 'sr';
-          ar.innerHTML = `<div>👤 all papers by “${q}”</div>
+          ar.innerHTML = `<div>👤 all papers by “${escapeHtml(q)}”</div>
             <div class="m">author mode · highlights + trajectory</div>`;
-          ar.onclick = () => { srDiv.innerHTML = ''; authorMode(q); };
+          ar.onclick = () => {
+            srDiv.innerHTML = '';
+            if (MQ_COMPACT.matches) { sb.blur(); setPanelHidden(true); }
+            authorMode(q);
+          };
           srDiv.appendChild(ar);
         }
-      } catch (e) { srDiv.innerHTML = '<div class="sr off">search failed</div>'; }
-    }, 400);
+      } catch (e) {
+        if (e && e.name === 'AbortError') return;
+        srDiv.innerHTML = '<div class="sr off">search failed</div>';
+      }
+    }, 350);
   };
-
 }
 
-init();
+if (typeof deck !== 'undefined') init();
+else window.addEventListener('DOMContentLoaded', init, { once: true });
 </script>
 </body>
 </html>

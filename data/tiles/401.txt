@@ -1,0 +1,94 @@
+866	Time-Dependent Problems and Difference Methods	10.1002/9781118548448
+19851	Time reverse modeling of low-frequency microtremors: Application to hydrocarbon reservoir localization	10.1029/2007gl032097
+39260	Modeling the propagation of elastic waves using spectral elements on a cluster of 192 GPUs	10.1007/s00450-010-0109-1
+67225	High-resolution multi-component distributed acoustic sensing	10.1111/1365-2478.12634
+68512	A new Heterogeneous Multiscale Method for the Helmholtz equation with high contrast	10.1137/16m1108820
+78734	Deep neural helmholtz operators for 3D elastic wave propagation and inversion	10.1093/gji/ggae342
+80940	Using the Morris sensitivity analysis method to assess the importance of input variables on time-reversal imaging of sei	10.1007/s11600-019-00356-5
+95530	Small-data-driven fast seismic simulations for complex media using physics-informed Fourier neural operators	10.1190/geo2021-0573.1
+97635	Neural Eikonal solver: Improving accuracy of physics-informed neural networks for solving eikonal equation in case of ca	10.1016/j.jcp.2022.111789
+107811	Multiple-Input Fourier Neural Operator (MIFNO) for source-dependent 3D elastodynamics	10.1016/j.jcp.2025.113813
+118994	Compact second-order time-domain perfectly matched layer formulation for elastic wave propagation in two dimensions	10.1177/1081286515569266
+123574	Acceleration of computation speed for elastic wave simulation using a Graphic Processing Unit	10.1071/eg10039
+137788	Measurement of Surface-Wave Phase-Velocity Dispersion on Mixed Inertial Seismometer - Distributed Acoustic Sensing Seism	10.1785/0120210028
+172765	Obtaining reliable source locations with time reverse imaging: limits to array design, velocity models and signal-to-noi	10.5194/se-9-1487-2018
+191015	Accelerating the 3D Elastic Wave Forward Modeling on GPU and MIC	10.1109/ipdpsw.2013.216
+192743	A Global Optimized Implicit Staggered-Grid Finite-Difference Scheme for Elastic Wave Modeling	10.1002/cjg2.20204
+195221	Taylor Expansion Errors in Gaussian Beam Summation
+206698	Modeling the response of shaped DAS fibres to microseismic moment tensor sources	10.1190/segam2018-2998378.1
+206864	Feasibility of Using Fourier Neural Operators for 3D Elastic Seismic Simulations	10.2172/2001189
+209413	Testing of a permanent orbital surface source and distributed acoustic sensing for monitoring of unconventional reservoi	10.1190/geo2020-0403.1
+210705	Unlocking DAS amplitude information through coherency coupling quantification	10.26443/seismica.v4i1.1488
+231320	An experimental model of a acousto-electromagnetic sensor for detecting land mines	10.1109/aps.1998.702113
+231665	A Wave Front-based Gaussian Beam Method for Computing High Frequency Waves
+231764	An optimized finite-difference scheme based on the improved PSO algorithm for wave propagation	10.1190/segam2019-3216363.1
+239997	Imaging and seismic modelling inside volcanoes using machine learning	10.1038/s41598-023-27738-6
+240006	Reducing Frequency Bias of Fourier Neural Operators in 3D Seismic Wavefield Simulations Through Multi-Stage Training
+242894	Seamless GPU Acceleration for C++-Based Physics with the Metal Shading Language on Apple’s M Series Unified Chips	10.1785/0220220241
+263557	Near field imaging of subsurface targets using active arrays and elastic waves	10.1109/dspws.2004.1437945
+275800	Unstructured mesh based elastic wave modelling on GPU: a double-mesh grid method	10.1093/gji/ggx339
+275829	Performance Evaluation of Fully Anisotropic Elastic Wave Propagation on NVIDIA Volta GPUs	10.3997/2214-4609.201901307
+275948	Industry-scale finite-difference elastic wave modeling on graphics processing units using the out-of-core technique	10.1190/geo2015-0267.1
+275997	FAWS: FPGA Acceleration of Large-Scale Wave Simulations	10.1109/asap57973.2023.00025
+284599	Analysis of numerical dispersion in wave-field simulation
+295218	A multi-GPU and CUDA-aware MPI-based spectral element formulation for ultrasonic wave propagation in solid media.	10.1016/j.ultras.2023.107049
+299075	Removing Time Dispersion from Elastic Wave Modeling with the pix2pix Algorithm Based on cGAN	10.3390/rs15123120
+299162	Fast and power efficient GPU-based explicit elastic wave propagation analysis by low-ordered orthogonal voxel finite ele	10.1016/j.jocs.2025.102659
+299314	Obtaining reliable localizations with Time Reverse Imaging: limits to array design, velocity models and signal-to-noise 	10.5194/se-2018-76-rc2
+312557	A Feature Enhanced Autoencoder Integrated With Fourier Neural Operator for Intelligent Elastic Wavefield Modeling	10.1109/tgrs.2025.3542082
+322050	Optimal finite-difference schemes for elastic wave based on improved cosine-combined window function	10.1080/08123985.2020.1801344
+322144	A new implementation of convolutional PML for second-order elastic wave equation	10.1080/08123985.2021.1993441
+328235	Accuracy-constrained optimisation methods for staggered-grid elastic wave modelling	10.1111/1365-2478.12571
+337289	The role of fiber geometry and gauge length in multiparameter elastic FWI of coiled DAS fiber data	10.1190/segam2020-3427798.1
+337546	Boundary waves and stability of the perfectly matched layer
+337955	Topics in Analysis and Computation of Linear Wave Propagation
+338441	Optimized staggered-grid finite-difference operators based on combined window	10.1190/nsapc2015-021
+338544	Perfectly Matched Layers and High Order Difference Methods for Wave Equations
+338800	GPU-Accelerated Simulation of Elastic Wave Propagation	10.1109/hpcs.2018.00044
+351433	The elastic wave fields modeling by symplectic discrete singular convolution differentiator method	10.1002/cjg2.1728
+351470	Towards Discrimination of Elastic Wave Modes with Shaped DAS Fibre-optic Cables	10.3997/2214-4609.201801628
+351515	Low-ordered Orthogonal Voxel Finite Element with INT8 Tensor Cores for GPU-based Explicit Elastic Wave Propagation Analy	10.1007/978-3-031-63759-9_31
+351612	Performance of 3D Wave Field Modeling Using the Staggered Grid Finite Difference Method with General-Purpose Processors	10.3390/en13174573
+351633	Seismic simulation for distributed acoustic sensing data using a novel stress and strain-rate elastic wave equation	10.1016/j.petsci.2025.09.015
+351923	Simulation and reconstruction for 3D elastic wave using multi-GPU and CUDA-aware MPI	10.1016/j.cageo.2024.105616
+352132	A Posteriori Error Estimate and Adaptive Algorithm of the Finite Element Method for Elastic Scattering From Anisotropic 	10.1002/nme.70177
+373384	Technology of Supercomputer Simulation of Seismic Wave Fields in Complicated Media	10.14529/cmse150406
+373674	Multicomponent distributed acoustic sensing: concept, theory, and applications
+373692	Distributed Acoustic Sensing using straight, sinusoidally and helically shaped fibres for seismic applications
+375179	Elastic wavefield separation of DAS-VSP data based on nonstationary polarization projection	10.1190/geo2024-0217.1
+375227	Automated hyperparameter optimization for simulating boundary conditions for acoustic and elastic wave propagation using	10.1190/geo2022-0231.1
+385367	Monitoring Spatiotemporal Seismic Velocity Changes Using Seismic Interferometry and Distributed Acoustic Sensing in Mexi	10.1029/2024jb030697
+393272	Numerical Analysis of Distributed Acoustic Sensing Data Full-waveform Inversion	10.1088/1755-1315/660/1/012051
+393705	Performance Optimization of Fully Anisotropic Elastic Wave Propagation on 2nd Generation Intel® Xeon Phi(TM) Processors	10.1109/ipdpsw.2018.00158
+393720	Elastic wavefield separation of DAS-VSP data based on non-stationary polarization projection	10.1190/geo2024-0217.1
+394653	Pseudo-spectral model of elastic-wave propagation through toothed-whale head anatomy, and implications for biosonar.	10.1121/10.0041770
+424106	Direct Full Waveform Inversion of DAS Fiber-Optic Data	10.3997/2214-4609.202410385
+426930	Ambient seismic wavefield composition from spectral analysis of downhole DAS data in urban and rural environments	10.3997/2214-4609.202310816
+430337	Chapter 8: Numerical Solutions to the Wave Equation	10.1190/1.9781560803423.ch8
+431750	Reducing Frequency Bias of Fourier Neural Operators in 3D Seismic Wavefield Simulations Through Multistage Training	10.1785/0220250085
+446341	Surpassing the Challenges of Cement Evaluation on Pre-Salt Wells	10.30632/spwla-2024-0026
+472243	Borehole Seismic Imaging using DAS: Horizontal Wells, FORGE Geothermal Site, & Elastic Waves	10.3997/2214-4609.2025641028
+472257	Intel Xeon Optimizations for Elastic Wave Propagators	10.3997/2214-4609.201600569
+472680	Numerical simulation of vehicle-induced DAS signals through simulation and field data	10.1190/image2025-4316052.1
+473012	Elastic wave modelling using a globally optimized implicit staggered-grid finite-difference scheme	10.1190/fwi2015-038
+473087	A new approach to remove the numerical dispersion in elastic wave modeling using R-Cycle-GAN networks	10.1093/jge/gxad074
+473415	Energy partitioning into the strain tensor components for diffuse elastic waves in three-dimensional homogeneous isotrop	10.1121/10.0042396
+473625	LAWS: Large-Scale Accelerated Wave Simulations on FPGAs	10.1145/3543622.3573160
+473643	A deep learning approach to separating scattered direct waves from reflection seismic records on rugged surface: Synthet	10.1111/1365-2478.13250
+474690	Solving large forward and adjoint/inverse elastic wave propagation problems on GPU clusters
+476443	An open-source implementation of GPU-accelerated Finite-Difference Time Domain (FDTD) simulations in the Unity game engi	10.1121/10.0016180
+476716	Optimization strategies for implementing elastic wave propagators in Intel Xeon phi coprocessors	10.1190/ice2016-6520801.1
+514064	Seamless GPU acceleration for C++ based physics using the M1’s uniﬁed processing units, a case study for elastic wave pr
+514632	Conditioning Distributed Acoustic Sensing Measurements for Borehole Seismic Imaging	10.2523/iptc-21944-ms
+514891	Accelerating wave simulations with neural dispersion correctors	10.2139/ssrn.6603333
+514930	Multi-Component Distributed Acoustic Sensing Simulation Using a Novel Stress and Strain-Rate Elastic Wave Equation	10.3997/2214-4609.202510267
+515474	DANTE: Physics-Informed Neural Operator for DAS-to-Velocity Waveform Reconstruction Without Co-located Seismometers
+515543	Numerical Analysis of Distributed Acoustic Sensing Responses to Microseismic Sources with Varied Fiber Optic Layouts in 	10.1190/geo-2024-0520
+515558	Application of Elastic Reverse Time Migration to Ultrasonic Echo Data in Civil Engineering	10.58286/27182
+559847	Investigation of the Interaction of Elastic Waves with Buried Mines	10.21236/ada379655
+592479	Correcting Neural Operator Spectral Bias via Diffusion Posterior Sampling with Sparse Observations
+597503	Late-time Instability for UPML and Periodic Boundary in Elongated Multilayer Thin Plate Simulations	10.13164/re.2019.0108
+599488	A CP-FDTD Preprocessor in Cartesian and Rectangular Coordinates	10.61653/joast.v56i3.2004.783
+604889	Fourier Transform-Based Neural Operator for Solving Partial Differential Equations	10.1109/cisp-bmei68103.2025.11259145
+608232	Analytical Expression for Cross-Spectrum of Ambient-Noise Surface Waves in Distributed Acoustic Sensing with Multiple or	10.1093/gji/ggag071
+608412	What changes when we use ambient noise recorded by fiber optics?	10.5194/egusphere-egu2020-6022

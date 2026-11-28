@@ -1,0 +1,1479 @@
+551	Phase-change materials for non-volatile photonic applications	10.1038/nphoton.2017.126
+1595	Broadband transparent optical phase change materials for high-performance nonvolatile photonics	10.1038/s41467-019-12196-4
+1646	A New Family of Ultralow Loss Reversible Phase-Change Materials for Photonic Integrated Circuits: Sb2S3 and Sb2Se3	10.1002/adfm.202002447
+2329	Numerical techniques for modeling guided-wave photonic devices	10.1109/2944.826883
+4403	Wide Bandgap Phase Change Material Tuned Visible Photonics	10.1002/adfm.201806181
+4653	Topology optimization and fabrication of photonic crystal structures.	10.1364/opex.12.001996
+4789	Systematic design of photonic crystal structures using topology optimization: Low-loss waveguide bends	10.1063/1.1688450
+4973	Wide band gap phase change material tuned visible photonics	10.1002/adfm.201806181
+5241	Photonic crystal slab Laplace operator for image differentiation	10.1364/optica.5.000251
+5754	Control of Light Transmission through Opaque Scattering Media in Space and Time	10.1103/physrevlett.106.103901
+6291	On-chip transformation optics for multimode waveguide bends	10.1038/ncomms2232
+6785	Adaptive finite element method for simulation of optical nano structures	10.1002/pssb.200743192
+6954	Topology optimization of photonic crystal structures: a high-bandwidth low-loss T-junction waveguide	10.1364/josab.22.001191
+8625	Time-domain beam propagation method and its application to photonic crystal circuits	10.1109/50.818913
+10333	Self-collimating photonic crystal polarization beam splitter.	10.1364/ol.32.000530
+10389	Topology Optimization of Photonic and Phononic Crystals and Metamaterials: A Review	10.1002/adts.201900017
+10521	Bound-to-continuum terahertz quantum cascade laser with a single-quantum-well phonon extraction/injection stage	10.1088/1367-2630/11/12/125022
+10872	Eigenmode expansion methods for simulation of optical propagation in photonics: pros and cons	10.1117/12.473173
+12090	Extremely low-loss terahertz waveguide based on silicon photonic-crystal slab.	10.1364/oe.23.031977
+13176	Photonic crystal power-splitter based on directional coupling.	10.1364/opex.12.003599
+13608	Polarization beam splitter based on a two-dimensional photonic crystal of pillar type	10.1063/1.2360201
+13988	Ultra-compact photonic crystal waveguide spatial mode converter and its connection to the optical diode effect.	10.1364/oe.20.028388
+14721	Two-dimensional photonic crystals designed by evolutionary algorithms	10.1063/1.1862783
+14898	Controlled switching of phase-change materials by evanescent-field coupling in integrated photonics [Invited]	10.1364/ome.8.002455
+15042	Design of two-dimensional photonic crystals with large absolute band gaps using a genetic algorithm	10.1103/physrevb.68.035109
+16503	Structured illumination microscopy using a photonic chip	10.1038/s41566-020-0620-2
+16606	A plasmonic splitter based on slot cavity	10.1364/oe.19.013831
+17324	Complex lasers with controllable coherence	10.1038/s42254-018-0010-6
+17432	High-performance absorbing boundary conditions for photonic crystal waveguide simulations	10.1109/7260.916327
+17614	Inhomogenous dielectric metamaterials with space-variant polarizability.	10.1103/physrevlett.98.243901
+19995	Myths and truths about optical phase change materials: A perspective	10.1063/5.0054114
+20030	Photonic band gap fiber accelerator	10.1103/physrevstab.4.051301
+20485	Robust topology optimization of three-dimensional photonic-crystal band-gap structures.	10.1364/oe.22.022632
+21564	Multi-Level Electro-Thermal Switching of Optical Phase-Change Materials Using Graphene	10.1002/adpr.202000034
+21574	Roadmap for phase change materials in photonics and beyond	10.1016/j.isci.2023.107946
+21626	Dispersion-based beam splitter in photonic crystals.	10.1364/ol.29.000617
+22297	Mode scalability in bent optical fibers	10.1364/oe.15.015674
+22592	Multilayer thin-film structures with high spatial dispersion	10.1364/ao.42.001330
+22840	First-order optical spatial differentiator based on a guided-mode resonant grating	10.1364/oe.26.010997
+23036	Thermo-optical Effect in Phase-Change Nanophotonics	10.1021/acsphotonics.6b00032
+23691	Phase change thin films for non-volatile memory applications	10.1039/c9na00366e
+23823	A knowledge empowered explainable gene ontology fingerprint approach to improve gene functional explication and predicti	10.1016/j.isci
+23909	Photonic waveguide mode to free-space Gaussian beam extreme mode converter	10.1038/s41377-018-0073-2
+24754	Line-defect-induced bending and splitting of self-collimated beams in two-dimensional photonic crystals	10.1063/1.2112186
+25436	Analysis of splitters for self-collimated beams in planar photonic crystals.	10.1364/opex.12.001823
+26249	A study of high-index-contrast 90 degree waveguide bend structures	10.1364/oe.8.000517
+29134	Sub-terahertz on-off switch based on a two-dimensional photonic crystal infiltrated by liquid crystals	10.1016/j.optcom.2008.05.041
+29189	Cylindrical mirror light pipes	10.1016/0927-0248(94)00172-3
+30214	Directional coupler and nonlinear Mach-Zehnder interferometer based on metal-insulator-metal plasmonic waveguide	10.1364/oe.18.021030
+30387	Low divergence Terahertz photonic-wire laser.	10.1364/oe.18.006390
+30546	Design and optimization of an achromatic photonic crystal bend.	10.1364/oe.11.001378
+30555	Photonic crystal beam splitters.	10.1364/ao.43.006187
+30564	Terahertz photonic crystal quantum cascade lasers.	10.1364/oe.15.016818
+30921	Intermediate Phase-Change States with Improved Cycling Durability of Sb2S3 by Femtosecond Multi-Pulse Laser Irradiation	10.1002/adfm.202103327
+31564	Broadband Reflective Optical Limiter Using GST Phase Change Material	10.1109/jphot.2018.2796448
+31873	Polarization volume grating with high efficiency and large diffraction angle.	10.1364/oe.24.017746
+32293	Achieving 50 femtosecond resolution in MeV ultrafast electron diffraction with a double bend achromat compressor	10.1103/physrevlett.124.134803
+32472	Phase change materials in photonic devices	10.1063/5.0027868
+32584	Terahertz modulator using photonic crystals	10.1016/j.optcom.2006.07.053
+32964	Bi-directional evolutionary optimization for photonic band gap structures	10.1016/j.jcp.2015.09.010
+33099	Benchmark of FEM, waveguide, and FDTD algorithms for rigorous mask simulation	10.1117/12.631696
+33724	FOURIER BASED COMBINED TECHNIQUES TO DESIGN NOVEL SUB-WAVELENGTH OPTICAL INTEGRATED DEVICES	10.2528/pier11072907
+33763	Exceptional coupling in photonic anisotropic metamaterials for extremely low waveguide crosstalk	10.1364/optica.394987
+34058	Designing Novel Photonic Devices by Bio-Inspired Computing	10.1109/lpt.2010.2051222
+34095	Photonic quasi-crystal terahertz lasers	10.1038/ncomms6884
+34264	Higher-order time-domain methods for the analysis of nano-photonic systems	10.1016/j.photonics.2008.08.006
+34866	Topology optimization of a photonic crystal waveguide termination to maximize directional emission	10.1063/1.1885170
+35472	An improved ADI-FDTD method and its application to photonic simulations	10.1109/68.992583
+36365	Terahertz-based attosecond metrology of relativistic electron beams	10.1103/physrevaccelbeams.22.012803
+36447	Integrated metamaterials for efficient and compact free-space-to-waveguide coupling.	10.1364/oe.22.027175
+36741	Three-dimensional dielectric photonic crystal structures for laser-driven acceleration	10.1103/physrevstab.11.011301
+36960	Transverse localization of transmission eigenchannels	10.1038/s41566-019-0367-9
+37461	Technological line for creation and research of diffractive optical elements	10.1117/12.2527274
+37948	Interlaboratory study on Sb2S3 interplay between structure, dielectric function, and amorphous-to-crystalline phase chan	10.1016/j.isci.2022.104377
+38794	Full-vectorial finite element method in a cylindrical coordinate system for loss analysis of photonic wire bends.	10.1364/oe.14.011128
+39010	Advances in information processing and biological imaging using flat optics	10.1038/s44287-024-00057-2
+40207	Sapphire Photonic Crystal Waveguides for Terahertz Sensing in Aggressive Environments	10.1002/adom.201800573
+40415	Endurance of chalcogenide optical phase change materials: a review	10.1364/ome.456428
+40537	Engineering of fast mode conversion in multimode waveguides.	10.1364/ol.37.005118
+41046	Photonic crystal polarizers and polarizing beam splitters	10.1063/1.1574174
+41293	Multimode interference effect in plasmonic subwavelength waveguides and an ultra-compact power splitter	10.1016/j.optcom.2007.05.058
+41361	Alternating Phase Focusing for Dielectric Laser Acceleration	10.1103/physrevlett.121.214801
+42628	Transmission characteristics of finite periodic dielectric waveguides.	10.1364/oe.14.003263
+42635	Genetic optimization of photonic bandgap structures.	10.1364/oe.15.008218
+43184	Terahertz wave narrow bandpass filter based on photonic crystal	10.1016/j.optcom.2010.02.046
+44128	Fundamentals and Applications of Chalcogenide Phase-Change Material Photonics	10.1002/adts.201900094
+44310	Terahertz photonic crystal switch in silicon based on self-imaging principle.	10.1364/oe.14.003887
+46717	Broadband transparent optical phase change materials	10.1364/cleo_at.2017.jth5c.4
+46970	Bandgap optimization of two-dimensional photonic crystals using semidefinite programming and subspace methods	10.1016/j.jcp.2010.01.023
+47675	Hyperuniform disordered terahertz quantum cascade laser	10.1038/srep19325
+47815	Epsilon-Near-Zero Si Slot-Waveguide Modulator	10.1021/acsphotonics.8b00945
+48668	Plasmonic modulator optimized by patterning of active layer and tuning permittivity	10.1016/j.optcom.2012.07.117
+48947	Optimization of photonic crystal structures.	10.1364/josaa.21.002223
+49788	Reversible displacive transformation in MnTe polymorphic semiconductor	10.1038/s41467-019-13747-5
+50000	50∕50 beam splitter using a one-dimensional metal photonic crystal with parabolalike dispersion	10.1063/1.2750385
+50031	Terahertz two-dimensional high-Q photonic crystal waveguide cavities.	10.1364/ol.33.000348
+50157	Reconfigurable and scalable 2,4-and 6-channel plasmonics demultiplexer utilizing symmetrical rectangular resonators cont	10.1038/s41598-021-93167-y
+50400	An Ultracompact Surface Plasmon Polariton-Effect-Based Polarization Rotator	10.1109/lpt.2011.2165206
+52171	Low-truncation-error finite difference equations for photonics simulation. I. Beam propagation	10.1109/50.654995
+52223	Terahertz quantum cascade lasers based on two-dimensional photonic crystal resonators.	10.1364/oe.16.005206
+55398	Ultra-compact and broadband electro-absorption modulator using an epsilon-near-zero conductive oxide	10.1364/prj.6.000277
+55464	Graded photonic crystal terahertz quantum cascade lasers	10.1063/1.3273056
+55509	Terahertz Photonic Crystal Waveguides Based on Sapphire Shaped Crystals	10.1109/tthz.2016.2555981
+55536	Simultaneous low-loss and low-dispersion in a photonic-crystal waveguide for terahertz communications	10.7567/1882-0786/aaf4b3
+57148	Geometry projection method for optimizing photonic nanostructures.	10.1364/ol.32.000077
+57170	Active photonic crystal terahertz laser.	10.1364/oe.17.000941
+57240	Multi-frequency finite-difference frequency-domain algorithm for active nanophotonic device simulations	10.1364/optica.3.001256
+61392	Design, fabrication and optical characterization of quantum cascade lasers at terahertz frequencies using photonic cryst	10.1364/opex.13.008960
+61505	Ultrafast Multilevel Optical Tuning with CSb2Te3 Thin Films	10.1002/adom.201800360
+62887	Optimization of a two-dimensional photonic-crystal waveguide branch by simulated annealing and the finite-element method	10.1364/josab.21.000289
+63081	Finite Element Modeling Methods for Photonics
+63082	Avalanche atomic switching in strain engineered Sb2Te3-GeTe interfacial phase-change memory cells	10.1088/2399-1984/aa8434
+63310	Quadridirectional eigenmode expansion scheme for 2-D modeling of wave propagation in integrated optics	10.1016/j.optcom.2004.02.064
+63820	A combinatorial approach to metamaterials discovery	10.1088/2040-8978/13/5/055102
+64385	Broadband waveguide intersection with low crosstalk in two-dimensional photonic crystal circuits by using topology optim	10.1364/oe.14.009502
+64408	Inverse design of photonic crystal devices	10.1109/jsac.2005.851190
+66054	Directional emitter and beam splitter based on self-collimation effect	10.1364/oe.15.001234
+66404	Numerical analysis of curvature loss in optical waveguides by the finite-element method	10.1109/50.249899
+67015	Enabling Active Nanotechnologies by Phase Transition: From Electronics, Photonics to Thermotics.	10.1021/acs.chemrev.2c00171
+67043	Exceptional coupling in photonic anisotropic metamaterials for extremely low waveguide crosstalk: publisher’s note	10.1364/optica.394987
+67289	Temporal focusing of ultrashort pulsed Bessel beams into Airy-Bessel light bullets	10.1364/oe.20.017220
+68223	JCMsuite: An Adaptive FEM Solver for Precise Simulations in Nano-Optics	10.1364/ipnra.2008.itue4
+70528	Breakthroughs in Photonics 2014: Phase Change Materials for Photonics	10.1109/jphot.2015.2413594
+71300	Wavelength scale terahertz two-dimensional photonic crystal waveguides.	10.1364/opex.12.005723
+73232	Broadband topology-optimized photonic crystal components for both TE and TM polarizations.	10.1364/opex.13.008606
+73293	Predictable surface emission patterns in terahertz photonic-crystal quantum cascade lasers.	10.1364/oe.17.009491
+74297	Metamaterial-waveguide bends with effective bend radius < λ₀/2.	10.1364/ol.40.005750
+74647	26.1: Invited Paper: Quantum Photonic Imager (QPI): A Novel Display Technology that Enables more than 3D Applications	10.1002/sdtp.10255
+75190	Some Techniques for Computing Wave Propagation in Optical Waveguides	10.4208/cicp.2006.v1.p1056
+76402	Phase-change devices for simultaneous optical-electrical applications	10.1038/s41598-017-10425-8
+77624	Optical and thermal properties of Ge2Sb2Te5, Sb2Se3, and Sb2S3 for reconfigurable photonic devices [Invited]	10.1364/ome.503178
+78097	Ultra-short lossless plasmonic power splitter design based on metal-insulator-metal waveguide	10.1088/1555-6611/ab5577
+78753	Design and fabrication technology for high performance electrical pumped terahertz photonic crystal band edge lasers wit	10.1063/1.3476565
+79035	Sapphire waveguides and fibers for terahertz applications	10.1016/j.pcrysgrow.2021.100523
+79686	Optical switching beyond a million cycles of low-loss phase change material Sb2Se3	10.1364/ome.509434
+79781	Phase change memory materials and their applications	10.1070/rcr5033
+79816	Multi-Solution Genetic Algorithm Approach to Surface Structure Determination Using Direct Methods	10.1107/s0108768197010422
+80879	A terahertz photonic crystal cavity with high Q-factors	10.1007/s00340-013-5579-y
+81015	Topology optimization for transient response of photonic crystal structures	10.1364/josab.27.002040
+81040	Highly efficient photonic-crystal splitters based on one-way waveguiding	10.1364/josab.30.000173
+81147	Unidirectional photonic wire laser	10.1038/nphoton.2017.129
+81256	Structural Phase Transitions between Layered Indium Selenide for Integrated Photonic Memory	10.1002/adma.202108261
+81680	Three-dimensional finite difference beam propagation algorithms for photonic devices	10.1109/50.202835
+81739	Experimental demonstration of a wavelength demultiplexer based on negative-refractive photonic-crystal components	10.1063/1.2779927
+81955	Rainbow holograms	10.1364/opn.2.7.000050
+82298	Measurement of spatial coherence of light [Invited]	10.1364/josaa.475374
+84318	Designer Multimode Localized Random Lasing in Amorphous Lattices at Terahertz Frequencies	10.1021/acsphotonics.6b00711
+86023	Narrow stop band microwave filters by using hybrid generalized quasi-periodic photonic crystals	10.1016/j.cjph.2017.10.008
+86120	Laser switching and characterisation of chalcogenides: systems, measurements, and applicability to photonics [Invited]	10.1364/ome.7.003741
+86710	Topology optimization of waveguide bends with wide, flat bandwidth in air-bridge-type photonic crystal slabs	10.1063/1.2739317
+88654	Bragg-Mirror Suppression for Enhanced Bandwidth in Terahertz Photonic Crystal Waveguides	10.1109/jstqe.2019.2932025
+88762	Stimuli-Responsive Phase Change Materials: Optical and Optoelectronic Applications	10.3390/ma14123396
+89349	Systematic photonic crystal device design: global and local optimization and sensitivity analysis	10.1109/jqe.2005.862038
+92117	Photonic crystal horn and array antennas.	10.1103/physreve.68.016609
+92128	Experimental verification of numerically optimized photonic crystal injector, Y-splitter, and bend	10.1109/jsac.2005.851169
+92162	A three-dimensional wide-angle BPM for optical waveguide structures.	10.1364/oe.15.000402
+92168	Preconditioned superprism-based photonic crystal demultiplexers: analysis and design.	10.1364/ao.45.008466
+92256	Investigation of terahertz waves propagating through far infrared/CO2 laser stealth-compatible coating based on one-dime	10.1016/j.infrared.2016.10.006
+92434	LED-Switchable High-QPackaged THz Microbeam Resonators	10.1109/tthz.2016.2634547
+92563	High-Q THz Photonic Crystal Cavity on a Low-Loss Suspended Silicon Platform	10.1109/tthz.2020.3019928
+94141	Study of Traveling Wave Tube With Folded-Waveguide Circuit Shielded by Photonic Crystals	10.1109/ted.2010.2043176
+94181	Strategy of Search and Refinement by GA in 2-D Photonic Crystals With Absolute PBG	10.1109/jqe.2010.2091107
+94195	Continuous-wave vertically emitting photonic crystal terahertz laser	10.1002/lpor.201300035
+94552	Recent advances of transition radiation: fundamentals and applications	10.1016/j.mtelec.2023.100025
+95117	Highly-efficient directional emission from photonic crystal waveguides for coupling of freely propagated terahertz waves	10.1364/oe.15.009281
+95854	Beam-propagation method based on matrix diagonalization	10.1364/josaa.9.000142
+95860	A bidirectional beam propagation method for periodic waveguides	10.1109/68.986801
+96255	Miniaturized Design of a 1 × 2 Plasmonic Demultiplexer Based on Metal-Insulator-Metal Waveguide for Telecommunication Wa	10.1007/s11468-023-01795-z
+97788	Spatiotemporally modulated full-polarized light emission for multiplexed optical encryption	10.1038/s41467-024-52358-7
+98404	Fourier Modal Method and Its Applications in Computational Nanophotonics	10.1117/1.jnp.7.079898
+98573	Fourier plane imaging microscopy	10.1063/1.4895157
+98692	Design of wide-angle broadband Luneburg lens based optical couplers for plasmonic slot nano-waveguides	10.1063/1.4824280
+98983	Integrated optical cross strip polarizer concept	10.1023/a:1010894801196
+99219	Strong polarization conversion in periodically loaded strip waveguides	10.1109/68.701526
+100386	Photonic-to-plasmonic mode converter.	10.1364/ol.39.003488
+100421	Near-Infrared and Optical Beam Steering and Frequency Splitting in Air-Holes-in-Silicon Inverse Photonic Crystals	10.1021/acsphotonics.7b00739
+100480	Optical Properties of Amorphous and Crystalline GeTe Nanoparticle Thin Films: A Phase-Change Material for Tunable Photon	10.1021/acsanm.0c00463
+100651	Reversible Thermally Driven Phase Change of Layered In2Se3 for Integrated Photonics.	10.1021/acs.nanolett.3c01247
+103304	Recent Advances in Metamaterial Integrated Photonics	10.1109/ipcon.2019.8908505
+103660	High transmission efficiency of arbitrary waveguide bends formed by graded index photonic crystals	10.1364/josab.28.002098
+103784	Frequency splitter based on the directional emission from surface modes in dielectric photonic crystal structures.	10.1364/oe.23.013972
+103836	LED-Switchable High-Q Packaged THz Microbeam Resonators	10.1109/tthz.2016.2634547
+103977	Generation of guided space-time wave packets using multilevel indirect photonic transitions in integrated photonics	10.1103/physrevresearch.3.033161
+104074	Polarization-selective reconfigurability in hybridized-active-dielectric nanowires	10.1126/sciadv.abn9459
+104717	Space mapping technique for design optimization of antireflection coatings in photonic devices	10.1109/jlt.2003.808641
+104730	Experimental demonstration of bending and splitting of self-collimated beams in two-dimensional photonic crystals	10.1063/1.2713859
+105041	A multi-mesh finite element method for phase-field based photonic band structure optimization	10.1016/j.jcp.2017.12.031
+107340	Photonic crystal waveguide crossing based on transformation optics	10.1016/j.optcom.2019.06.025
+107960	Electro-absorption Modulator with Dual Carrier Accumulation Layers Based on Epsilon-Near-Zero ITO	10.1007/s11468-015-0146-5
+107965	High-efficiency virtual cathode oscillator with photonic crystal	10.1063/1.5038277
+108318	Dual lattice photonic-crystal beam splitters	10.1063/1.1935770
+108400	Terahertz photonic crystal resonators in double-metal waveguides.	10.1364/oe.15.012418
+108742	Engineering Interface-Dependent Photoconductivity in Ge2Sb2Te5 Nanoscale Devices	10.1021/acsami.8b17602
+109773	Nanoplasmonic power splitters based on the horizontal nanoplasmonic slot waveguide	10.1063/1.3615306
+110142	Spoof plasmon waveguide enabled ultrathin room temperature THz GaN quantum cascade laser: a feasibility study.	10.1364/oe.21.028054
+110380	Normal-to-topological insulator martensitic phase transition in group-IV monochalcogenides driven by light	10.1038/s41427-019-0188-9
+111065	Breakthroughs in Photonics 2013: Quantitative Phase Imaging: Metrology Meets Biology	10.1109/jphot.2014.2309647
+111276	High-Q THz Photonic Crystal Cavity on a Low-Loss Suspended Silicon Platform	10.1109/tthz.2020.3019928
+111282	Designing fast and efficient electrically driven phase change photonics using foundry compatible waveguide-integrated mi	10.1364/oe.446984
+112201	FEM modeling of 3D photonic crystals and photonic crystal waveguides	10.1117/12.585895
+112552	Time-resolved reversible optical switching of the ultralow-loss phase change material Sb2Se3	10.1088/2040-8986/ac5ece
+112597	Applied electromagnetic optics simulations for nanophotonics	10.1063/5.0041275
+112682	3D laser nano-printing on fibre paves the way for super-focusing of multimode laser radiation	10.1038/s41598-018-32970-6
+114591	Recent advances in metamaterial integrated photonics	10.1364/aop.495828
+114741	Phase change material-based nano-cavity as an efficient optical modulator	10.1088/1361-6528/abcb7a
+115087	Investigation of terahertz waves propagating through far infrared/CO 2 laser stealth-compatible coating based on one-dim	10.1016/j.infrared.2016.10.006
+115273	Phase-change materials: Empowered by an unconventional bonding mechanism	10.1557/mrs.2019.204
+115433	Sub-1-Volt Electrically Programmable Optical Modulator Based on Active Tamm Plasmon	10.1002/adma.202310556
+116154	Designing for beam propagation in periodic and nonperiodic photonic nanostructures: extended Hamiltonian method	10.1109/leos.2003.1253160
+116207	High-efficiency polarization beam splitters based on a two-dimensional polymer photonic crystal	10.1088/1464-4258/8/3/019
+118570	Bricked Subwavelength Gratings: A Tailorable On-Chip Metamaterial Topology	10.1002/lpor.202000478
+118862	A metallic photonic crystal high power microwave mode converter	10.1063/1.4811645
+119239	Optimal design of one-dimensional photonic crystal filters using minimax optimization approach.	10.1364/ao.54.001399
+119372	Gate-Tunable Plasmon-Induced Transparency Modulator Based on Stub-Resonator Waveguide with Epsilon-Near-Zero Materials	10.1038/s41598-019-39047-y
+119471	Time-resolved reversible optical switching of the ultralow-loss phase change material Sb2Se3	10.1088/2040-8986/ac5ece
+119683	Multiscale simulations of growth-dominated Sb_2Te phase-change material for non-volatile photonic applications	10.1038/s41524-023-01098-1
+120112	Ultrahigh-Performance ENZ Modulator Based on a Stack of Three-Layer Graphene and ITO	10.1109/jstqe.2021.3108461
+120493	Photonic Band Gap Structures for Accelerator Applications	10.1063/1.1842558
+121056	Sb2S3 as a low-loss phase-change material for mid-IR photonics	10.1364/ome.511923
+122178	Balanced and unbalanced waveguide power splitters based on connected bi-omega particles	10.1049/el.2013.1565
+123460	On-chip TIRF nanoscopy by applying Haar wavelet kernel analysis on intensity fluctuations induced by chip illumination.	10.1364/oe.403804
+124051	Reconfigurable metasurface-based 1 × 2 waveguide switch	10.1364/prj.428577
+125375	Polarimetry analysis and optical contrast of Sb2S3 phase change material	10.1364/ome.450781
+126221	Modes on a bent optical waveguide	10.1049/ip-j:19870039
+126278	3M PBS for high-performance LCOS optical engine	10.1117/12.485562
+127866	Experimental demonstration of metamaterial anisotropy engineering for broadband on-chip polarization beam splitting.	10.1364/oe.389070
+128522	Efficient smoothed finite element time domain analysis for photonic devices.	10.1364/oe.23.022199
+128777	Compact high-performance polarization beam splitter based on a silicon photonic crystal heterojunction	10.1016/j.optmat.2020.110256
+128887	Phase and grain size engineering in Ge-Sb-Te-O by alloying with La-Sr-Mn-O towards improved material properties	10.1016/j.matdes.2020.109392
+129880	Photonic Band Gap structures: A new approach to accelerator cavities	10.1063/1.44089
+129904	Characterisation of low-loss waveguide bends with offset-optimisation for compact photonic integrated circuits	10.1049/ip-opt:20000814
+129949	Designing for beam propagation in periodic and nonperiodic photonic nanostructures: extended Hamiltonian method.	10.1103/physreve.70.036612
+129972	Surface-emitting photonic crystal terahertz quantum cascade lasers	10.1063/1.3012385
+130028	Multichanneled filter based on a branchy defect in microstrip photonic crystal	10.1063/1.2176851
+130127	Accurate finite difference beam propagation method for complex integrated optical structures-IEEE Photonics Technology L
+130248	Reversible Single-Pulse Laser-Induced Phase Change of Sb2S3 Thin Films: Multi-Physics Modeling and Experimental Demonstr	10.1002/adom.202401214
+130643	Multiscale simulations of growth-dominated Sb2Te phase-change material for non-volatile photonic applications	10.1038/s41524-023-01098-1
+133209	Photonic crystal technology for terahertz system integration	10.1117/12.2225151
+133224	Optical switching beyond a million cycles oflow-loss phase change material Sb₂Se₃.	10.1364/ome.509434
+133445	Optimized surface-emitting photonic-crystal terahertz quantum cascade lasers with reduced resonator dimensions	10.1063/1.3489941
+133471	Noise Coupling Mitigation in PWR/GND Plane Pair by Means of Photonic Crystal Fence: Sensitivity Analysis and Design Para	10.1109/tadvp.2009.2036596
+133524	Design of a Wavelength Selective Medium by Graded Index Photonic Crystals	10.1109/jqe.2013.2252884
+133564	THz quantum cascade lasers operating on the radiative modes of a 2D photonic crystal.	10.1364/ol.39.003962
+133973	Tailoring Crystallization Kinetics of Chalcogenides for Photonic Applications	10.1002/aelm.202100974
+134035	Multi-Level Optical Switching by Amorphization in Single- and Multi-Phase Change Material Structures	10.1002/adom.202301835
+135029	Photonic bandgap dielectric waveguide filter	10.1109/7260.993293
+135206	Design of efficient photonic crystal bend and power splitter using super defects	10.1364/josab.25.001805
+135238	Variational Effective Index Method for 3D Vectorial Scattering Problems in Photonics: TE Polarization
+135397	On testing laser ablation processes for asteroid deflection
+135802	Thermo-optic tuning of silicon nitride microring resonators with low loss non-volatile $$\hbox {Sb}_{2}\hbox {S}_{3}$$ p	10.1038/s41598-022-21590-w
+136128	Tunable spatial demultiplexer based on the Fabry-Perot filter	10.1364/oe.14.008470
+136146	Numerical investigations into a fiber laser based dielectric reverse dual-grating accelerator	10.1016/j.nima.2013.10.083
+136236	Competitiveness of the BPM in studying the optical beams at critical incidence on dielectric interfaces	10.1007/s11082-016-0886-2
+136250	Comb-like optical transmission spectra generated from one-dimensional two-segment-connected two-material waveguide netwo	10.1016/j.physleta.2014.02.028
+137403	Optical switching beyond a million cycles of low-loss phase change material Sb$_2$Se$_3$	10.1364/ome.509434
+138562	CMOS compatible novel integration solution for broad range tunable photodetection using phase-change material based hete	10.1038/s41598-020-67950-2
+138926	Two dimension photonic crystal Y-branch beam splitter with variation of splitting ratio based on hybrid defect controlle	10.1007/s00339-014-8701-z
+139105	Optimal ultra-miniature polarimeters in silicon photonic integrated circuits	10.1063/1.5098492
+139201	Highly efficient surface-emitting semiconductor lasers exploiting quasi-crystalline distributed feedback photonic patter	10.1038/s41377-020-0294-z
+139436	Toward Accurate Thermal Modeling of Phase Change Material-Based Photonic Devices.	10.1002/smll.202304145
+139572	High-throughput screening to identify two-dimensional layered phase-change chalcogenides for embedded memory application	10.1038/s41524-024-01387-3
+140154	Transformation optics with windows	10.1117/12.2061404
+140586	A comparative FDTD study of various PML configurations for the termination of nonlinear photonic bandgap waveguide struc	10.1109/tmag.2003.810208
+140626	Propagation characteristics of two-dimensional photonic crystals in the terahertz range	10.1109/icimw.2006.368446
+140727	Improved amplitude-frequency characteristics for T-splitter photonic crystal waveguides in terahertz regime	10.1007/s00340-009-3470-7
+141687	Optimization of the Optical Microelements Using High-Performance Computer Systems	10.1007/s11141-015-9550-0
+142705	Adiabatic Mode Conversion in Multimode Waveguides Using Chirped Computer-Generated Planar Holograms	10.1109/lpt.2011.2138127
+144614	Equalization in photonic bandgap multiwavelength filters by the Newton binomial distribution	10.1364/josab.28.001668
+144641	Y-shaped beam splitter by graded structure design in a photonic crystal	10.1007/s11434-012-5007-4
+144722	Longitudinal computer-generated holograms for digital frequency control in electronically tunable terahertz lasers	10.1063/1.4753814
+144780	Exploiting speckle correlations to improve the resolution of wide-field fluorescence microscopy	10.1364/optica.2.000424
+145135	Topology optimization of 3D photonic crystals with complete bandgaps.	10.1364/oe.427702
+145166	Unraveling the structural and bonding nature of antimony sesquichalcogenide glass for electronic and photonic applicatio	10.1039/d1tc01433a
+145291	Polarimetric analysis of cross-talk phenomena induced by the pixelation in PA-LCoS devices	10.1016/j.optlastec.2022.108125
+145349	Magnetron-sputtered and thermal-evaporated low-loss Sb-Se phase-change films in non-volatile integrated photonics	10.1364/ome.462426
+145394	Design of beam splitters by using defect layered 1D quaternary photonic crystals	10.1007/s12596-023-01124-x
+146778	Efficient procedures for the optimization of defects in photonic crystal structures.	10.1364/josaa.24.001177
+146803	Research on the Wide-Angle and Broadband 2D Photonic Crystal Polarization Splitter	10.1163/156939306775777242
+146816	High order mode formation of externally coupled hybrid photonic-band-gap cavity	10.1063/1.2431451
+148251	Rays inserting method (RIM) to design dielectric optical devices	10.1016/j.optcom.2016.10.002
+148335	Analysis of Straight Periodic Segmented Waveguide Using the 2-D Finite Element Method	10.1109/jlt.2014.2321047
+148434	Optimized design of multiple bends for maximum power transfer in optical waveguide	10.1016/j.ijleo.2022.169448
+150424	Distributed Bragg deflector coupler for on-chip shaping of optical beams.	10.1364/oe.27.033180
+150773	Design optimization of a low-loss and wide-band sharp 120° waveguide bend in 2D photonic crystals	10.1016/j.optcom.2016.01.048
+151158	Topologically evolved photonic crystals: breaking the world record in band gap size	10.1117/12.915650
+151256	Generation of terahertz hollow beams by a photonic quasi-crystal flat lens	10.7567/apex.9.062003
+151671	Phase change material based hot electron photodetection.	10.1039/d0nr06456d
+151759	Bonding nature and optical contrast of $TiTe_2$/$Sb_2Te_3$ phase-change heterostructure	10.1016/j.mssp.2021.106080
+151782	Low Energy Switching of Phase Change Materials Using a 2D Thermal Boundary Layer.	10.1021/acsami.2c12936
+151809	Photonic Band Gap Material Topological Design at Specified Target Frequency	10.1002/adts.202100125
+152605	TE-Pass Polarizer Based on Epsilon-Near-Zero Material Embedded in a Slot Waveguide	10.1109/lpt.2016.2584108
+152728	Unified Coupled-Mode Theory for Geometric and Material Perturbations in Optical Waveguides	10.1109/jlt.2022.3167895
+153145	High-Q whispering gallery mode dielectric resonator bandpass filter with microstrip line coupling and photonic bandgap m	10.1109/75.862224
+153613	The impedance/admittance transformation - an efficient concept for the analysis of optical waveguide structures	10.1364/ipr.1999.rmd3
+153743	Accelerating finite difference time domain simulations with reconfigurable dataflow computers	10.1145/2641361.2641372
+154427	Transmission characteristics of various bent periodic dielectric waveguides	10.1007/s11082-008-9251-4
+154504	Power splitters for waveguides composed by ultralow refractive index metallic nanostructures	10.1063/1.2033132
+154638	B-CALM: An open-source GPU-based 3D-FDTD with multi-pole dispersion for plasmonics	10.1007/s11082-012-9558-z
+157634	Genetic algorithm designed silicon integrated photonic lens operating at 1550 nm	10.1063/1.3479046
+158105	Circulant preconditioning in the volume integral equation method for silicon photonics.	10.1364/josaa.36.001079
+158403	Photonic crystal topological design for polarized and polarization-independent band gaps by gradient-free topology optim	10.1364/oe.430079
+158545	All-optical diode for terahertz optical power rectification based on two-dimensional photonic crystals	10.1016/j.mejo.2023.105779
+160634	Unraveling the optical contrast in Sb2Te and AgInSbTe phase-change materials	10.1088/2515-7647/ac051b
+164539	Low-loss ultrafast and nonvolatile all-optical switch enabled by all-dielectric phase change materials	10.1016/j.isci.2022.104375
+164563	Thermal Transport in Chalcogenide-Based Phase Change Materials: A Journey from Fundamental Physics to Device Engineering	10.1002/adma.202414031
+164605	Reconfigurable Photonic Circuit for Controlled Power Delivery to Laser-Driven Accelerators on a Chip	10.1103/physrevapplied.11.064014
+165140	THz quantum cascade lasers based on a hyperuniform design	10.1117/12.2083678
+165200	Spontaneous and induced radiation by electrons/positrons in natural and photonic crystals. Volume free electron lasers (	10.1016/j.nimb.2015.04.004
+165382	L-shape Si-waveguide for THz-communication	10.1016/j.ijleo.2018.09.157
+165516	Chip-scale full-Stokes spectropolarimeter in silicon photonic circuits	10.1364/prj.385008
+165798	Photonic Jet-Shaped Optical Fiber Tips versus Lensed Fibers	10.3390/photonics8090373
+165845	Graded ring-core photonic crystal fiber for the transmission of OAM modes with high mode purity and quality in C+L bands	10.1016/j.optcom.2022.128486
+165904	Phase-change materials based on amorphous equichalcogenides	10.1038/s41598-023-30160-7
+166004	Understanding and Circumventing Failure Mechanisms in Chalcogenide Optical Phase Change Material Ge2Sb2Se4Te	10.1002/adom.202402751
+166765	All optical modulation in vertically coupled indium tin oxide ring resonator employing epsilon near zero state	10.1038/s41598-023-44438-3
+167365	Broadband photonic crystal waveguide 60 degrees bend obtained utilizing topology optimization.	10.1364/opex.12.005916
+167378	A novel application of two-dimensional photonic crystals: polarization beam splitter	10.1088/0022-3727/38/18/011
+167420	Adaptive focal plane array: an example of MEMS, photonics, and electronics integration	10.1117/12.606983
+167431	Uniform circular photonic bandgap structures (PBGSs) for harmonic suppression of a bandpass filter	10.1016/j.aeue.2006.10.007
+167569	Genetic optimization of two-dimensional photonic crystals for large absolute band-gap	10.1016/j.optcom.2009.03.071
+167950	Realization of 4-Bit Multilevel Optical Switching in Ge2Sb2Te5 and Ag5In5Sb60Te30 Phase-Change Materials Enabled in the 	10.1021/acsaelm.0c00809
+167990	Propagation of Degenerate Band-Edge Modes Using Dual Nonidentical Coupled Transmission Lines	10.1103/physrevapplied.7.064030
+168199	Dynamic correction of aberrations in microscopic imaging systems using an artificial point source	10.1117/12.544115
+168307	Programming multilevel crystallization states in phase-change-material thin films	10.1364/ome.499809
+168687	Higher order reentrant post modes in cylindrical cavities	10.1063/1.4991751
+170325	Efficient simulation of non-linear effects in 2D optical nanostructures to TM waves	10.1016/j.optcom.2009.09.039
+172469	Photonic Crystal-Coupler for Sheet Beam THz Vacuum Electron Tubes	10.1109/led.2016.2587903
+172502	THz-Wave Generation from GaP THz Photonic Crystal Waveguides under Difference-Frequency Mixing	10.4236/opj.2012.223030
+172528	High brightness terahertz quantum cascade laser with near-diffraction-limited Gaussian beam	10.1038/s41377-024-01567-2
+172927	Proposal for Efficient Terahertz-Wave Difference Frequency Generation in an AlGaAs Photonic Crystal Waveguide	10.1109/jlt.2012.2192908
+172929	Stable single-mode operation of surface-emitting terahertz lasers with graded photonic heterostructure resonators	10.1063/1.4809918
+173623	High-Throughput Total Internal Reflection Fluorescence and Direct Stochastic Optical Reconstruction Microscopy Using a P	10.3791/60378
+173642	Analytical and numerical study of T-shaped plasmonic demultiplexer based on Fano and induced transparency resonances	10.1088/1361-6463/ac33d6
+173763	Flexible Terahertz Photonic Light-Cage Modules for In-Core Sensing and High Temperature Applications	10.1021/acsphotonics.2c00386
+173768	Multi passbands filter for THz applications based on the one-dimensional photonic crystals heterostructure	10.1016/j.ijleo.2021.168056
+173905	Machine Learning Models for Photonic Crystals Band Diagram Prediction and Gap Optimisation	10.2139/ssrn.4204785
+173907	D-Shaped photonic crystal fiber with graphene coating for terahertz polarization filtering and sensing applications	10.1016/j.yofte.2023.103373
+174009	Tunable Polarization Encoder Capable of Polarization Conversion and Separation Based on a Layered Photonic Structure	10.1109/jstqe.2022.3219112
+174025	Sb₂S₃ as a low-loss phase-change material for mid-IR photonics	10.1364/ome.511923
+175785	Large-Scale Simulation for Optical Propagation in 3-D Photonic Crystal Using the FDTD Method With Parallel Processing	10.1109/tmag.2007.892462
+175860	Finite size effects in surface emitting Terahertz quantum cascade lasers.	10.1364/oe.17.006703
+175875	Photonic Bandgap Microcavities With Flat-Top Response	10.1109/jstqe.2007.894187
+176086	Dynamic compensation of gradient index rod lens aberrations by using liquid crystals	10.1364/ao.57.007618
+176137	Tunability of Sb2Se3 phase change material for multi-domain optoelectronics	10.1016/j.apmt.2024.102338
+176757	Asymptotic research in computer optics	10.18287/1613-0073-2015-1490-151-161
+176768	Cloud Computing for Rigorous Coupled-Wave Analysis	10.1155/2012/398341
+177893	Scalar theory of low-contrast Bragg waveguides	10.1070/qe2007v037n09abeh013507
+178833	Demonstration of mode conversion in an irregular waveguide.	10.1364/ol.31.000383
+181822	A novel optical beam splitter based on photonic crystal with hybrid lattices	10.1088/1674-1056/21/6/064220
+181830	Bends and splitters for self-collimated beams in two-dimensional triangular lattice photonic crystals	10.1117/1.3651796
+181867	Terahertz power splitter based on ferrite photonic crystal	10.1016/j.ijleo.2012.06.095
+181943	A novel photonic crystal band-pass filter using degenerate modes of a point-defect microcavity for terahertz communicati	10.1002/mop.28204
+181980	Investigation of frequency-selective devices based on a microstrip 2D photonic crystal	10.1134/s1028335816040017
+182012	Terahertz narrow-band filter based on rectangle photonic crystal	10.1080/09500340.2015.1073808
+182169	Multimode, Aperiodic Terahertz Surface-Emitting Laser Resonators	10.3390/photonics3020032
+182237	Technological aspects of manufacturing terahertz photonic crystal waveguides based on sapphire shaped crystals	10.1117/12.2270168
+182818	Near-Field Light-Bending Photonic Switch: Physics of Switching Based on Three-Dimensional Poynting Vector Analysis	10.3390/photonics9030154
+182990	Optical and thermal properties of Ge₂Sb₂Te₅, Sb₂Se₃,and Sb2S3 for reconfigurable photonic devices	10.1364/ome.503178
+183437	Multiple p-n junction subwavelength gratings for transmission-mode electro-optic modulators	10.1038/srep46508
+184017	Polarization-Insensitive Surface Plasmon Polarization Electro-Absorption Modulator Based on Epsilon-Near-Zero Indium Tin	10.1186/s11671-018-2446-0
+184779	Bidirectional beam propagation method based on the method of lines for the analysis of photonic band gap structures	10.1023/a:1023955615239
+184788	Design of Polarization Beam Splitter in Two-Dimensional Triangular Photonic Crystals	10.1088/0256-307x/21/7/028
+184931	Adaptive FEM Solver for the Computation of Electromagnetic Eigenmodes in 3D Photonic Crystal Structures	10.1007/978-3-540-32862-9_24
+185062	Hybrid photonic-bandgap accelerating cavities	10.1088/1367-2630/11/11/113022
+185935	Modeling and simulation of nanoscale devices with a desktop supercomputer	10.1117/12.681085
+188114	Shortcut to Mode Conversion via Level Crossing in Engineered Multimode Waveguides	10.1109/lpt.2013.2290037
+190198	Boundary Integral Equation Methods for Simulation and Design of Photonic Devices	10.7907/xxpx-9h78.
+190724	Multi-channel terahertz wavelength division demultiplexer with defects-coupled photonic crystal waveguide	10.1080/09500340.2015.1111457
+191575	Design of dual-mode dual-band photonic crystal bandpass filters for terahertz communication applications	10.1002/mop.29196
+191836	Phase-change silicon as an ultrafast active photonic platform.	10.1002/adfm.201910784
+191911	The role of structural order and stiffness in the simultaneous enhancement of optical contrast and thermal stability in 	10.1039/c8tc06409a
+191968	Compact and Fabrication-Tolerant Waveguide Bends Based on Quadratic Reflectors	10.1109/jlt.2020.2986576
+192209	Thermo-optic tuning of silicon nitride microring resonators with low loss non-volatile \documentclass[12pt]{minimal} \us	10.1038/s41598-022-21590-w
+192258	Tailoring the Structural and Optical Properties of Germanium Telluride Phase-Change Materials by Indium Incorporation	10.3390/nano11113029
+193586	Designing photonic materials with complete band gaps by topology optimization	10.1088/1361-665x/aaedda
+193646	High-speed hybrid plasmonic electro-optical absorption modulator exploiting epsilon-near-zero effect in indium-tin-oxide	10.1117/1.jnp.12.036011
+194526	Balancing accuracy against computation time: 3D FDTD for nanophotonics device optimization	10.1117/12.590732
+194561	Spectral engineering of terahertz quantum cascade lasers using focused ion beam etched photonic lattices	10.1049/el:20064168
+194643	Stop Band Filter by Using Hybrid Quasi-periodic One Dimensional Photonic Crystal in Microwave Domain
+194660	Design Optimization of Waveguide Bends in Photonic Crystals	10.1109/tmag.2009.2012761
+194717	Differential interference contrast microscope using photonic crystals for phase imaging and three-dimensional shape reco	10.1364/ao.48.001347
+195242	Reflections on Total Internal Reflection	10.1364/opn.20.2.000028
+195615	59-1: Invited Paper: From Lab to Fab: Challenges and Requirements for High-Volume MicroLED Manufacturing Equipment	10.1002/sdtp.14810
+195839	Impact of crystallization process in multilevel optical switching in Ge 2 Sb 2 Te 5 and Ag 5 In 5 Sb 60 Te 30 phase-chan	10.1088/1361-6463/abb50c
+198440	An on-chip polarization splitter based on the radiation loss in the bending hybrid plasmonic waveguide structure	10.1063/1.4997234
+201519	Continuous-wave operation of 2.7 THz photonic crystal quantum cascade lasers	10.1049/el.2010.2036
+201841	Modeling and optimization of photonic crystal devices based on transformation optics method.	10.1364/oe.22.002725
+202026	Photonic crystal waveguides for particle acceleration	10.1109/piers.2017.8261892
+202153	Frequency Tunability and Spectral Control in Terahertz Quantum Cascade Lasers With Phase-Adjusted Finite-Defect-Site Pho	10.1109/tthz.2017.2707800
+202242	Acceleration of Crystallization Kinetics in Ge-Sb-Te-Based Phase-Change Materials by Substitution of Ge by Sn	10.1002/adfm.202004803
+202631	Ultra-compact plasmonic unidirectional wavelength multiplexer/demultiplexer based on slot cavities	10.1007/s10043-022-00722-7
+203103	Optical Phase Change Materials	10.1146/annurev-matsci-080522-094849
+205090	Photonic-Crystal Antenna Substrates
+205206	Study of microstrip models of bandpass filters based on 1D photonic crystals	10.1134/1.1862365
+205245	Design of ultra-compact metallo-dielectric photonic crystal filters.	10.1364/opex.13.006175
+205316	Topology optimised photonic crystal waveguide intersections with high-transmittance and low crosstalk	10.1049/el:20062027
+205337	Pseudo-spectral time-domain simulation of the transmission and the group delay of photonic devices	10.1007/s11082-008-9216-7
+205357	Efficient multiresolution time-domain analysis of arbitrarily shaped photonic devices	10.1049/iet-opt:20080018
+205383	An Ab Initio Approach to the Inverse Problem-Based Design of Photonic Bandgap Devices	10.7907/tzg8-r064.
+206336	Bonding Nature and Optical Properties of As2Te3 Phase-Change Material	10.1002/pssr.202100626
+206811	Understanding and Circumventing Failure Mechanisms in Chalcogenide Optical Phase Change Material Ge 2 Sb 2 Se 4 Te	10.1002/adom.202402751
+207279	Two-dimensional optical edge detection	10.1038/s41566-020-0621-1
+208452	Accelerating simulation of ensembles of locally differing optical structures via a Schur complement domain decomposition	10.1364/ol.39.006458
+208545	An Improved Jacobi-Davidson Method for the Computation of Selected Eigenmodes in Waveguide Cross Sections	10.1109/tmag.2010.2046315
+208892	Large-angle beam splitter with sensitive adjustable power ratio based on superprism effect	10.1088/0022-3727/46/49/495109
+209353	Mode conversion of ultrafast pulses by grating structures in layered dielectric waveguides	10.1109/50.633602
+209666	Combination of Surface Plasmon Polaritons and Subwavelength Grating for Polarization Beam Splitting	10.1007/s11468-019-01032-6
+212927	The optimization of large gap-midgap ratio photonic crystal with improved Bisection-Particle Swarm Optimization	10.1016/j.optcom.2010.08.048
+212991	Polarization-insensitive subwavelength sharp bends in asymmetric metal/multi-insulator configuration.	10.1364/oe.19.003063
+213121	A General Scaling Rule for Matched Bend Waveguides	10.1109/jlt.2011.2174335
+213123	Complex-coupled photonic crystal THz lasers with independent loss and refractive index modulation.	10.1364/oe.19.010707
+213133	1 × 2 Beam splitter with high efficiency based on nonreciprocal photonic crystal waveguide	10.1080/09205071.2012.703058
+213164	A geometry optimization framework for photonic crystal design	10.1016/j.photonics.2011.06.005
+213185	Efficient sensitivity analysis approach based on finite element solutions of photonic structures	10.1016/j.optcom.2013.10.031
+213186	Single and Dual Photonic Jets With Tipped Waveguides: An Integral Approach	10.1109/lpt.2012.2206377
+213245	Design of a Photonic Crystal Waveguide for Terahertz-Wave Difference-Frequency Generation	10.1109/lpt.2012.2190890
+213354	Complete photonic bandgap-based polarization splitter on silicon-on-insulator platform	10.1117/1.jnp.10.026023
+213720	Broadband mode converter and multiplexer based on dielectric-loaded plasmonic waveguides	10.1016/j.cap.2019.11.007
+213871	Design of broadband reflector at the visible wavelengths using particle swarm optimization	10.1063/1.5090287
+214488	Are phase change materials ideal for programmable photonics?	10.1364/ome.456895
+217123	Synthesis of 2-dimensional photonic crystals.	10.1364/oe.11.000317
+217238	Using the Complex Jacobi Method to Simulate Kerr Non-linear Photonic Components	10.1007/s11082-006-0021-x
+217342	Photonic crystal band gap optimization by generic algorithms	10.1109/imoc.2007.4404365
+217380	Iterative data reconstruction in a thin photonic data storage medium using three-dimensional absorbers in a scattering v	10.1364/ol.34.000998
+217647	New vector-BPM in cylindrical coordinates based on the Method of Lines	10.1364/ipr.1995.ithb3
+217682	3D microphotonic probe for high resolution deep tissue imaging	10.1364/oe.27.022352
+218263	Impacts of tapered sidewall profile on subwavelength grating wideband reflectors	10.1117/1.jnp.9.093058
+221715	Adiabatic Mode Conversion in Multimode Waveguides Using Computer-Generated Planar Holograms	10.1109/lpt.2010.2052098
+225199	Compact terahertz wave polarization beam splitter using photonic crystal.	10.1364/ao.55.007093
+225673	Design of Photonic Crystal Klystrons
+225880	Analysis of advanced photonic devices with time-dependent coupled mode equations	10.1117/1.oe.51.5.054001
+225885	High Power Microwave and Optical Volume Free Electron Lasers (VFELs)
+226002	Compact terahertz wave polarization beam splitter based on self-collimating photonic crystals	10.1016/j.ijleo.2012.08.056
+226452	Numerical Study of Photonic-Crystal-Based Dielectric Accelerators	10.1088/1742-6596/1350/1/012060
+226461	Large-mode-area optical fiber for photonic nanojet generation.	10.1364/ol.44.002474
+226528	Tuning beam power-splitting characteristics through modulating a photonic crystal slab’s output surface	10.1088/1361-6463/50/2/025107
+226643	Beam splitting characteristics of two-dimensional photonic crystals based on surface modulation	10.1016/j.optcom.2019.01.021
+226852	Multiplet independent resonance modes in multiplexed gratings.	10.1364/oe.27.028254
+226893	Impact of crystallization process in multilevel optical switching in Ge2Sb2Te5 and Ag5In5Sb60Te30 phase-change materials	10.1088/1361-6463/abb50c
+226917	Three distinct optical-switching states in phase-change materials containing impurities: From physical origin to materia	10.1016/j.jmst.2020.09.043
+227134	Millimeter-Wave Retro-Directive Frequency Coded Lens by Curved One-Dimensional Photonic Crystal Resonator	10.1109/access.2022.3226124
+227184	An Open-Source Multifunctional Testing Platform for Optical Phase Change Materials	10.1002/smsc.202300098
+227474	Port reconfigurable phase-change resonator	10.1063/5.0133183
+227813	Optimizing Wavelength for Enhanced Cycling Durability of Laser-Induced Phase Change in Sb2S3 Films: A Survey on Optical 	10.1002/adom.202302722
+227893	Controlling the Crystallization Kinetics of Low Loss Phase Change Material Sb2S3	10.1002/apxr.202500005
+228679	Nanograting-Enhanced Optical Fibers for Visible and Infrared Light Collection at Large Input Angles	10.3390/photonics8080295
+229184	A Dual-Slot Electro-Optic Modulator Based on an Epsilon-Near-Zero Oxide	10.1109/jphot.2019.2927756
+230387	Design for 2D anisotropic photonic crystal with large absolute band gaps by using a genetic algorithm	10.1140/epjb/e2004-00075-3
+230398	Novel two-dimensional photonic crystals designed by evolutionary algorithms	10.1117/12.570841
+230453	Numerical Optimization of Photonic Crystal Structures	10.1166/jctn.2007.032
+230457	Arbitrary angle waveguide bends in two-dimensional photonic crystals	10.1016/j.optcom.2008.04.049
+230559	Symmetry reduction for maximization of higher-order stop-bands in two-dimensional photonic crystals	10.1080/09500340802272316
+230631	Improved transmission for photonic crystal Y-junctions	10.1007/s00202-005-0318-y
+230682	Waveguide bend designs in three-dimensional woodpile photonic crystals	10.1063/1.2833385
+231498	High-Stability and Low-Noise Multilevel Switching in In3SbTe2 Material for Phase Change Photonic Memory Applications	10.1002/pssr.202000354
+231745	Sb2S3-based optical switch exploiting the Brewster angle phenomenon [Invited]	10.1364/ome.502327
+232393	High-efficiency tunable T-shaped beam splitter based on one-way waveguide	10.1088/2040-8986/aaeaac
+232551	Optimized Design of 60° Bend in Optical Waveguide for Efficient Power Transfer	10.1007/978-981-15-4932-8_6
+234691	FAME	10.1145/3446329
+235171	A few ants are enough: ACO with iteration-best update
+239458	Non-diffracting beam generated from a photonic integrated circuit based axicon-like lens.	10.1364/oe.419618
+239556	Three port photonic and plasmonic demultiplexers based on Cross and U-shaped stub structures: Application for filtering 	10.1063/5.0085955
+240345	Guiding terahertz wave within a line defect of photonic crystal slab	10.1002/mop.27203
+240400	Improved Y-splitter photonic crystal waveguides in terahertz regime	10.1007/s00340-010-3928-7
+240666	Maximizing complete band gaps in two-dimensional photonic crystals by using artificial immune network	10.1109/imoc.2015.7369172
+240733	Second Kind Integral Equation Formulation for the Mode Calculation of Optical Waveguides	10.1016/j.acha.2016.06.009
+240783	Process engineering study of photonic nanojet from highly intense to higher propagation using FDTD method	10.1016/j.ijleo.2016.06.095
+240883	Review and analysis of photonic crystal beam splitters for optical communication applications	10.1109/icgciot.2015.7380449
+241119	Polarimetry with Disordered Photonic Structures	10.1021/acsphotonics.9b01420
+241166	Inverse design of photonic structures using an artificial bee colony algorithm.	10.1364/ao.389475
+241393	Reshaping light: reconfigurable photonics enabled by broadband low-loss optical phase change materials	10.1117/12.2513385
+241520	Spin separation based on-chip optical polarimeter via inverse design	10.1515/nanoph-2021-0455
+241552	A single-lens universal interferometer: Towards a class of frugal optical devices	10.1063/1.5108587
+241908	Spatial and temporal control of glassy-crystalline domains in optical phase change materials	10.1111/jace.19541
+241956	Compact Photonic Crystal Polarization Beam Splitter Based on the Self-Collimation Effect	10.3390/photonics8060198
+242524	LNoS: Lithium Niobate on Silicon Spatial Light Modulator	10.1364/optica.573232
+244253	Hybrid plasmonic electro-optical absorption modulator based on epsilon-near-zero characteristics of ITO	10.1117/12.2288912
+245344	Electromagnetic field in a slab of photonic crystal by BPM	10.1016/s0143-8166(01)00004-5
+245545	Y-shaped beam splitters for self-collimated beams in 2D photonic crystals	10.1209/epl/i2004-10479-7
+245570	Ultracompact high-efficiency polarizing beam splitter with a hybrid photonic crystal and conventional waveguide structur	10.1364/ol.28.002384
+245764	Design of Photonic Crystal Resonant Cavity Using Overmoded Dielectric Photonic Band Gap Structures	10.2529/piers061007043414
+245781	Accurate Perfectly Matched Layer Finite-Volume Time-Domain Method for Photonic Bandgap Devices	10.1109/lpt.2007.913334
+245953	High-efficiency antireflection structures for terahertz self-collimating photonic crystals	10.1364/josab.26.001967
+245962	Achieving large higher-order stop-bands in two-dimensional photonic crystals using a real-valued genetic algorithm	10.1088/1464-4258/10/8/085203
+246102	Flujos de energía, agua, materiales e información en la Comunidad de Madrid	10.1364/ao.389475
+246602	Optical tweeze-sectioning microscopy for 3D imaging and manipulation of suspended cells	10.1126/sciadv.adx3900
+247688	Extreme Broadband Transparent Optical Phase Change Materials for High-Performance Nonvolatile Photonics
+247878	Graphene oxide enhanced phase change tolerance of Ge2Sb2Se4Te1 for all-optical multilevel non-volatile photonics memory	10.1364/josab.471940
+248057	Sensitivity analysis and optimization of eigenmode localization in continuum systems	10.1007/s00158-015-1235-y
+249621	Analytical investigations of planar optical waveguides with arbitrary index profile	10.1023/a:1006983618149
+251612	Tunable asymmetric mode conversion using the dark-mode of three-mode waveguide system.	10.1364/oe.22.028683
+251879	Ridge waveguide assisted highly efficient transverse-electric-pass polarizer based on a hybrid plasmonic waveguide	10.1364/ao.57.005533
+256873	LOW LOSS METAL DIPLEXER AND COMBINER BASED ON A PHOTONIC BAND GAP CHANNEL-DROP FILTER AT 109 GHz	10.2528/pier10110808
+256961	Ultralow-loss photonic-crystal waveguides for gigabit terahertz-wave communications	10.1109/mwp.2013.6724006
+257037	First experimental demonstration of a photonic band gap channel-drop filter at 240 GHz.	10.1063/1.3488376
+257388	Numerical simulation of terahertz-wave propagation in photonic crystal waveguide based on sapphire shaped crystal	10.1088/1742-6596/673/1/012001
+257479	A multiscale continuous Galerkin method for stochastic simulation and robust design of photonic crystals	10.1016/j.jcpx.2019.100016
+257597	Hollow core photonic crystal for terahertz gyrotron oscillator	10.1088/0022-3727/48/4/045104
+257607	Novel symmetric hierarchical mixed finite element analysis for nanophotonic devices	10.1109/nrsc.2014.6835095
+257611	Self-regulated transport in photonic crystals with phase-changing defects	10.1103/physreva.97.013804
+257657	T-shaped polarization beam splitter based on two-dimensional photonic crystal waveguide structures	10.1007/s10043-016-0277-8
+258085	Plasmonic Metasurfaces Enabled Ultra-Compact Broadband Waveguide TM-Pass Polarizer	10.1002/andp.202000422
+258292	Hardware-neutral tools for the exploration of optical phenomena in near-resonant atomic systems	10.1142/s0129183121500418
+258484	Direct imaging of a photonic jet at shaped fiber tips.	10.1364/ol.435867
+258694	FAME: Fast Algorithms for Maxwell's Equations for Three-dimensional Photonic Crystals
+258776	The Design of Large Curved Waveguide Based on Sunflower Graded Photonic Crystal	10.3390/photonics10070781
+259029	Topology Optimization of Low-Loss Z-Bend 2D Photonic Crystal Waveguide	10.3390/photonics10020202
+259217	Low-loss strong index modulated ultra-thermally stable optical phase-change material for broadband nonvolatile photonics	10.1063/5.0120033
+261252	Extreme terahertz electric-field enhancement in high-Q photonic crystal slab cavity with nanoholes.	10.1364/oe.26.030851
+262782	Study of Photonic Crystal Based Directive Antennas
+263099	Design of photonic crystal splitters/combiners	10.1117/12.571237
+263100	Bandgap optimization of 2D photonic crystals	10.1117/12.524297
+263254	A Novel 2D Genetic Algorithm for Band Gap Optimization of Two-Dimensional Photonic Crystals	10.1109/cec.2006.1688719
+263299	Exact equivalent-profile formulation for bent optical waveguides
+263358	Simulation of Guided-Wave Photonic Devices with Variational Mode-Matching	10.1063/1.2730473
+263367	Genetic algorithm for band gap optimization under light line in two-dimensional photonic crystals	10.1109/cleopr.2009.5292388
+263467	Computation of linear and nonlinear stationary states of photonic structures using modern iterative solvers	10.1007/s11082-007-9077-5
+263532	Volume Free Electron Laser with a \Grid" Photonic Crystal in a Cylindrical Waveguide	10.12693/aphyspola.115.971
+264224	Collimating a Free-Space Gaussian Beam by Means of a Chip-Scale Photonic Extreme Mode Converter	10.1109/omn.2018.8454625
+264505	Photonic-crystal mediated charged particle beam velocity modulation and electromagnetic wave generation	10.1088/1367-2630/14/1/013014
+265613	Facile integration of electro-optic SiO2/ITO heterointerfaces in MIS structures for CMOS-compatible plasmonic waveguide 	10.37188/lam.2023.038
+265635	Heterojunction polarization beam splitter based on self-collimation in photonic crystal	10.7498/aps.67.20171815
+265825	Plasmonic Absorber Based on Engineered Cu-ITO Structure on Silicon With Low Voltage Tuning and High Extinction Ratio	10.1109/jlt.2024.3362363
+266951	Markovian non-Gaussian approximation for light propagation in a random medium	10.1088/0959-7174/4/4/008
+268076	Compact resonant bandpass filter based on PBG structure	10.1049/el:20030292
+269718	RETRACTED ARTICLE: Ultra compact 2D- PhC based sharp bend splitters for terahertz applications	10.1007/s11082-023-04956-w
+274645	Optically-reconfigurable phase change material nanoantenna-embedded metamaterial waveguide	10.1364/ome.418529
+275039	Tunable terahertz piezoelectric-based one-dimensional photonic crystal	10.1016/j.ijleo.2023.171248
+275167	Photonic Crystal as a Section of Modulation and Interaction With a Virtual Cathode in Two-Section Vircator	10.1109/ted.2020.3037278
+275508	Optimizing laser-induced phase transformations in Sb2S3 thin films: Simulation framework and experiments	10.1063/5.0224152
+275622	Enhancement of perovskite spontaneous emission by phase change materials	10.1088/1361-6463/ad1dbd
+275623	Three-dimensional gap plasmon power splitters suitable for photonic integrated circuits	10.1007/s11082-011-9448-9
+275642	Photonic demultiplexer with three channels based on Fano and electromagnetically induced transparency resonances	10.1080/09205071.2025.2497454
+276340	DESIGNING OF PHOTONIC CRYSTAL ACCELERATOR FOR RADIATION BIOLOGY
+276370	Effect of Lattice Constant and Air Hole Diameter on the Mode Profile in Triangular and Square Lattice Photonic Crystal F
+276684	Compact beam splitters based on self-imaging phenomena in one-dimensional photonic crystal waveguides	10.3788/col201210.111301
+276792	Terahertz polarization beam splitter based on two photonic crystal cavities	10.1016/j.ijleo.2014.08.130
+276930	Proposal and theoretical design of THz bandpass filters using metallic photonic crystal resonators	10.1109/eumc.2016.7824291
+277540	Higher-order modes excitation in generator with photonic crystal	10.1016/j.rinp.2019.102758
+277541	Improved coupled-mode theory for high-index-contrast photonic platforms	10.1103/physreva.102.063506
+277607	Efficient unidirectional and broadband vertical-emitting optical coupler assisted by aperture-coupled nanopatch antenna 	10.1364/oe.27.009941
+277831	Frequency-Coded Lens by Photonic Crystal Resonator for mm-Wave Chipless RFID Applications	10.1109/iwmts51331.2021.9486828
+277863	ITO-based electro-optical modulator integrated in silicon-on-insulator waveguide using surface plasmon interference	10.1016/j.physb.2020.412313
+278227	High-efficiency unidirectional vertical emitter achieved by an aperture-coupling nanoslot antenna array.	10.1364/oe.434538
+278280	On Scattering of Finite-Size and Finite-Volume One-dimensional Photonic Crystal Resonator Tag for THz Identification	10.1109/iwmts54901.2022.9832453
+279412	Fiber-based angular demultiplexer using nanoprinted periodic structures on single-mode multicore fibers	10.1038/s41467-025-57440-2
+279606	Phase-Change Sb₂S₃ Multilayer Fabry-Perot Devices: A Novel Approach to Nonvolatile Reprogrammable Multiphase Spatial Mod	10.1002/lpor.202401683
+281662	Optimizing epsilon-near-zero based plasmon assisted modulators through surface-to-volume ratio.	10.1364/oe.457063
+283694	Electromagnetic design search and optimisation of photonic bandgap devices on distributed computational resources	10.1049/cp:20040465
+284048	Photonic crystal mode terahertz lasers	10.1063/1.3117229
+284103	An efficient beam-propagation method for pulse propagation modelling of photonic crystal MMI devices	10.23919/eumc.2009.5296531
+284407	Genetic algorithm for band gap optimization under light line in two-dimensional photonic crystal slab	10.1109/cleopr.2009.5292388
+284733	Reconfigurable and programmable optical devices with phase change materials Sb2S3 and Sb2Se3	10.1117/12.2633641
+286481	Modeling of thin dielectric layers in finite difference schemes	10.1364/ipr.1999.rtui5
+286515	Polarization-independent self-collimation bends and beam splitters in 32,4,3,4 Archimedean photonic crystals	10.7498/aps.59.7060
+286697	Electronic Structures of Ge2Sb2Te5/Co2FeX (X: Al, Si) Interfaces for Phase Change Spintronics	10.1021/acsomega.8b02016
+287852	High-efficiency aperiodic two-dimensional high-contrast-grating hologram	10.1117/12.2212981
+288841	R-matrix propagator with perfectly matched layers for the study of integrated optical components	10.1364/josaa.16.002983
+290148	Optimization for waveguide bends in 2D + 3D hetero-structure	10.1016/j.ijleo.2013.05.065
+290307	Ultrafast pulse propagation in periodic optical media: a generalized finite-difference time-domain approach	10.1364/ol.19.001064
+292272	Active wavefront shaping for multimode fiber optical tweezers with structured light	10.1016/j.optlaseng.2024.108639
+292301	Normalized parameters for Y-branch optical waveguides.	10.1364/ol.16.000636
+295753	Nonvolatile Displays Based on Phase Change Materials	10.1002/adom.202300481
+295996	Lossless Phase Change Materials for Adjustable Tamm Plasmon Polaritons in the Near-Infrared	10.1002/adom.202402889
+297731	Control of slow-light effect in metamaterial-loaded Si waveguide	10.23919/cleo.2019.8749476
+298428	Investigation of 2D Photonic Crystals and Their Applications on Terahertz Quantum Cascade Lasers, Optical Trapping and S	10.5075/epfl-thesis-5745
+298664	Super-resolution microscopy on a photonic chip	10.1038/s41566-020-0656-3
+299378	Genetic Algorithms Applied to the Design of 3D Photonic Crystals	10.1007/978-3-642-21501-8_36
+299649	Advances in the FDTD design and modeling of nano- and bio-photonics applications	10.1016/j.photonics.2011.06.003
+299800	Polarization Beam Splitter Based on an Annular Photonic Crystal of Negative Refraction	10.1088/0256-307x/29/3/034203
+300019	Artificial immune systems optimization of the absolute bandgap of photonic crystals	10.1109/imoc.2013.6646545
+300026	Terahertz polarization beam splitter based on photonic crystal and multimode interference	10.1007/s11801-014-4119-2
+300123	Modal methods for 3D modelling of advanced photonic structures	10.1109/icton.2012.6253755
+300335	Design and Performance Analysis of a Multi Wavelength Terahertz Modulator Based on Triple-Lattice Photonic Crystals	10.3807/josk.2014.18.5.589
+300430	Photonic nanojet produce from a rectangular grooves based finite length diffraction grating	10.1016/j.ijleo.2016.08.062
+300777	Embeded filtering in PCB integrated ultra high speed dielectric waveguides using photonic band gap structures	10.1109/epeps.2017.8329753
+300785	Computing the Flow of Light: Nonstandard Fdtd Methodologies for Photonics Design	10.1117/3.2250614
+300809	Design and optimization of Y-Junction and T-Junction splitters using photonic crystal	10.1016/j.matpr.2020.08.617
+300878	Discontinuities in photonic waveguides: rigorous Maxwell-based 3D modeling with the finite element method.	10.1364/josaa.390480
+301149	Optimal Selective Arbitrary-Spaced Filters Optimization Using GA Synthesis in One-Dimensional Silicon Photonic Crystal	10.1007/s12633-018-9883-3
+301339	Efficient Scalar Bidirectional Beam Propagation Analysis for Photonic Devices With Circular Symmetry	10.1109/lpt.2020.3042899
+301411	Engineering the light coupling between metalens and photonic crystal resonators for robust on-chip microsystems	10.1117/1.jom.1.2.024001
+301417	Waveguide Bends for Suppressed Mode Coupling	10.1109/jqe.2019.2958364
+301736	Chip-based wide field-of-view total internal reflection fluorescence microscopy.	10.1364/ol.460496
+301837	Dependence of optical properties on the microstructure of Sb-Se film for the reconfigurable photonic device in the mid-i	10.1007/s10854-022-08345-z
+302018	3D Printed Horn Coupler for Hybrid Photonic Crystal THz Waveguides	10.1109/irmmw-thz50926.2021.9567582
+302065	Photonic polymeric structures and electrodynamics simulation method based on a coupled oscillator finite-difference time	10.1364/oe.414211
+302095	Discrete exterior calculus for photonic crystal waveguides	10.1002/nme.7144
+302151	Waveguide-based total internal reflection fluorescence microscope enabling cellular imaging under cryogenic conditions.	10.1364/oe.433945
+302206	Generation of a Synthetic Database for the Optical Response of One-Dimensional Photonic Crystals Using Genetic Algorithm	10.3390/math10234484
+303551	Single-mode fiber multi-level all-optical switching using GSST-graphene oxide hybrid thin film structure	10.1063/5.0211865
+303722	Phase-Controlled Synthesis and Phase-Change Properties of Colloidal Cu-Ge-Te Nanoparticles	10.1021/acs.chemmater.4c01009
+306012	Guided-Mode Resonance based All-dielectric Optical Intensity Modulator	10.1109/ipc48725.2021.9592867
+306143	Plasmonic electro-optic modulators based on epsilon-near-zero materials: comparing the classical drift-diffusion and Sch	10.1364/oe.544216
+306886	Numerical Simulation of a Hollow-Core Woodpile-Based Mode Launcher for Dielectric Laser Accelerators	10.3390/app12052609
+308188	High-Q whispering gallery mode resonator filter with photonic bandgap spurious mode suppression	10.1109/freq.2000.887402
+308321	Photonic Bandgap Planar Filters Design Based on Wave Concept
+308404	Yee-mesh-based finite difference eigenmode analysis algorithms for optical waveguides and photonic crystals	10.1364/ipr.2004.ife4
+308460	Towards numerical vector Helmholtz solutions in integrated photonics	10.1109/icton.2003.1263132
+308473	Experimental Work With Photonic Band Gap Fiber: Building A Laser Electron Accelerator	10.1063/1.2409226
+308955	Polarization beam splitter based on self-collimation effect in two-dimensional photonics crystal	10.1088/0256-307x/24/7/048
+309049	A Memory-efficient Strategy for the FDTD Implementation Applied to the Photonic Crystals Problems	10.2529/piers061002103800
+309250	Large separating angle multiway beam splitter based on photonic crystal ring resonators	10.1117/12.851552
+309706	Time domain integral equation; 3D Model	10.1364/ipr.2004.ifa2
+309724	Interfacing the Finite Difference Beam Propagation Method with fast Semi-Analytic Techniques	10.1364/ipr.2000.ithb1
+310057	An a posteriori error estimator for $$hp$$ -adaptive continuous Galerkin methods for photonic crystal applications	10.1007/s00607-012-0244-6
+310495	FDTD Method and HPC for Large-Scale Computational Nanophotonics	10.1007/978-94-024-0850-8_25
+311087	Oblique Wide Angled Beam Propagation	10.1364/ipr.1996.imf4
+312350	Phase Change Materials for Optics and Photonics: feature issue introduction	10.1364/ome.474034
+312379	Importance of Density for Phase-Change Materials Demonstrated by Ab Initio Simulations of Amorphous Antimony	10.1103/physrevlett.134.046101
+312561	Efficient PML boundaries for anisotropic waveguide simulations using the finite element method	10.25439/rmt.27581340
+312633	Beam steering using optical parametric amplification in Kerr medium: a space-time analogy of parametric slow-light.	10.1364/oe.20.027396
+313760	Investigating the characteristics of TM-pass/TE-stop polarizer designed using plasmonic nanostructures	10.1364/ao.54.004464
+317474	Tensorial tomographic differential phase-contrast microscopy	10.1109/iccp54855.2022.9887674
+319245	Reduction of Bending Loss for the TM mode in a strip-waveguide using a metamaterial in SOI-based platform	10.1364/laop.2016.ltu2a.3
+321221	Photonic bandstructure engineering of THz quantum-cascade lasers	10.1063/1.3661168
+322761	A high-frequency monotron employing two-dimensional, dielectric photonic-crystal, diode resonator	10.1109/icimw.2010.5612858
+322837	Parallel FDTD Simulation of Photonic Crystals and Thin-Film Solar Cells	10.1109/pdcat.2012.106
+323043	DESIGN OF A PHOTONIC CRYSTAL ACCELERATOR FOR BASIC RADIATION BIOLOGY
+323078	Computational Optical Imaging Using the Finite- Difference Time-Domain Method: Photonics and Nanotechnology
+323094	Comment on “Tunable terahertz-mirror and multi-channel terahertz-filter based on one-dimensional photonic crystals conta	10.1063/1.3697896
+323095	Response to “Comment on ‘Tunable terahertz-mirror and multi-channel terahertz-filter based on one-dimensional photonic c	10.1063/1.3697897
+323165	Photonic crystals assisted slow wave structure for THz vacuum devices	10.1109/ivec.2013.6571039
+323216	Polarization Beam Splitter Based on the Self-Collimation of the Two-Dimensional Metallic Photonic Crystal	10.1109/sopo.2012.6270935
+323243	Numerical Investigations of THz-Wave Generation in Photonic Crystal Waveguide	10.1109/lpt.2014.2327056
+323269	Origin and reduction of wakefields in photonic crystal accelerator cavities	10.1103/physrevstab.17.051301
+323427	OPTIMAL DESIGN OF PHOTONIC BAND-GAP STRUCTURE BASED ON KRIGING SURROGATE MODEL	10.2528/pierm16091803
+323561	Evaluation of Scanner-Based Focus Finding Methods on Rough Surfaces	10.2961/jlmn.2015.03.0012
+323651	Novel Photonic Crystal slow wave structures for sub-mm/THz wave-generation application	10.1109/imarc.2014.7038973
+323684	Fast and accurate finite element analysis of large-scale three-dimensional photonic devices with a robust domain decompo	10.1364/oe.22.004437
+323762	A terahertz isolator based on a silicon heterojunction photonic crystal	10.1016/j.ijleo.2015.08.022
+323868	Sub-THz notch filters based on photonic bandgaps in overmoded waveguides	10.1109/irmmw-thz.2015.7327739
+323985	Artificial immune system optimisation of complete bandgap of bidimensional anisotropic photonic crystals	10.1049/iet-opt.2014.0131
+324390	Quantum Transmission Line Modeling and Experimental Investigation of the Output Characteristics of a Terahertz Quantum C	10.1109/tthz.2020.2970341
+324912	Photonic Crystal Power Splitter with linear waveguides in a Low Dielectric-Index Material	10.1109/iceca52323.2021.9675986
+325031	Polarization-independent hybrid plasmonic coupler based on T-shaped slot waveguide	10.1063/1.5140842
+325130	Adjustable unidirectional beam splitters in two dimensional photonic crystals	10.1007/s11082-020-02602-3
+325312	A 3-D printed Platform for a Photonic Terahertz Spectrometer to Measure a Photonic Crystal Waveguide	10.1109/irmmw-thz50927.2022.9896115
+325367	A FEM Enhanced Transfer Matrix Method for Optical Grating Design	10.1109/jlt.2021.3067153
+325387	Numerical investigation of highly efficient and tunable terahertz-wave generation using a low-group-velocity and low-dis	10.35848/1347-4065/abaa93
+325445	Graphene oxide enhanced phase change tolerance of Ge₂Sb₂Se₄Te₁ for all-optical multilevel non-volatile photonics memory	10.1364/josab.471940
+325504	Efficient Bloch mode calculation of periodic systems with arbitrary geometry and open boundary conditions in the complex	10.1364/oe.432985
+325552	New phase change materials for active photonics	10.1117/12.2631038
+325723	A novel nested three-ring-core photonic crystal fiber for OAM transmission	10.1016/j.ijleo.2022.169981
+326369	On-chip generation of adjustable cylindrical vector beams.	10.1364/oe.494462
+326597	Highly Efficient Terahertz Waveguide Using Two-Dimensional Tellurium Photonic Crystals with Complete Photonic Bandgaps	10.3390/cryst14060518
+326716	Broadband Terahertz Near-Field Excitation and Detection of Silicon Photonic Crystal Modes	10.1021/acsphotonics.3c01312
+326785	Phase-change materials for photonic applications	10.1051/photon/202412545
+326919	Multiscale simulations of amorphous and crystalline AgSnSe2 alloy for reconfigurable nanophotonic applications	10.1002/mgea.62
+326964	The Photoinduced Response of Antimony from Femtoseconds to Minutes	10.1002/adma.202414687
+327237	On-chip guided wave THz photonic switching with a phase change material on a dielectric waveguide encompassed with a nov	10.1016/j.ijleo.2024.171889
+327926	Silicon nitride PIC beam formers for light sheet fluorescent microscopy	10.1364/boe.568862
+328269	Open-source 3D active sample stabilization for fluorescence microscopy	10.1016/j.bpr.2025.100208
+330548	Theoretical Design of M-PhC Bandpass Filter in THz Regime	10.23919/apmc.2018.8617516
+330649	Finite-Difference Time-Domain Method Applied to Photonic Crystals	10.1201/9781315221106-8
+333573	A beam-propagation technique to analyze integrated photonic circuits	10.1002/mop.4650051205
+333625	Design characteristics of photonic antennas for wireless optical communication	10.1109/tencon.2000.888739
+333650	Finite-difference time-domain simulations of linear integrated photonic devices	10.1109/aps.1992.221950
+333657	Unique photonics system design that increases the resolution of an LCD	10.1117/12.151165
+333666	Simulation and computer aided design of large-scale photonic integrated circuits using the beam propagation method (BPM)	10.1109/leos.1997.630691
+333698	Subwavelength Multilayer Binary Grating Design for Implementing Photonic Crystals	10.1364/qo.1997.qtha.4
+333852	A novel and efficient time domain full-band method for photonics applications	10.1109/imoc.2005.1580063
+333917	Parallel Power Computation for Photonic Crystal Devices	10.4310/maa.2006.v13.n2.a3
+333937	Characterization of uniplanar compact photonic-bandgap finite-width conductor-backed coplanar waveguide by using an elec	10.1109/tmtt.2005.863058
+333985	Review of finite-element characterization of photonic devices	10.1080/09500340308235240
+334179	A new kind of light splitter made of a photonic crystal using the effect of a partial bandgap	10.1088/1464-4258/8/6/003
+334208	Neuro-Fuzzy Optimization of Photonic Crystal Structures	10.1109/eurcon.2007.4400535
+334323	Systematic photonic crystal device global and local optimization, and sensitivity analysis	10.1117/12.629706
+334325	Designing an improved photonic crystal waveguide termination by topology optimization	10.1117/12.613182
+334348	The Continuing Role of Beam Propagation Methods in Photonics Design	10.1109/icton.2007.4296079
+334389	Parallel 3D FDTD Simulator for Photonic Crystals	10.1109/hpcmp-ugc.2007.59
+334448	Accurate Time Domain Method for Simulation of Microstructured Electromagnetic and Photonic Structures
+334456	Differences of Band Gap Characteristics of Square and Triangular Lattice Photonic Crystals in Terahertz Range
+334550	Wakefields in photonic crystal cavities	10.1103/physrevstab.12.071301
+334609	Polarization beam splitter for self-collimated beams in photonic crystals	10.7498/aps.57.1737
+334640	A compact T-branch beam splitter based on anomalous reflection in two-dimensional photonic crystals	10.3788/col20080610.0709
+334669	Beam splitter and beam bends based on self-collimation effect in two-dimensional photonic crystals	10.1080/09500340902957378
+334922	Genetic optimization of two-dimensional photonic crystals for large absolute band gaps under light line	10.1080/09500340903003313
+335385	Light-control splitting ratio tunable Y-type Terahertz waves to beam splitter based on two-dimensional photonic crystal	10.11972/j.issn.1001-9014.2020.05.005
+335680	Novel compact photonic bandgap structures using rectangular increasing-distance spiral slots	10.1002/mop.20527
+335705	Topology optimization of a 120° bending high temperature superconducting photonic crystal waveguide	10.1016/j.rinp.2024.107651
+335778	Improved Performance of Flip Chip assembled MMIC Amplifierson LTCC using a Photonic Bandgap Structure	10.6092/unibo/amsacta/1040
+336279	Coherent injection of light into an absorbing scattering medium with a microscopic pore	10.1364/ol.43.002189
+336724	Design and implementation of a compact high-throughput echelle spectrometer using off-the-shelf off-axis parabolic mirro	10.1117/12.2525987
+336728	Phase-Change and Ovonic Materials (Second Edition)	10.1002/pssr.202100078
+336916	Finite element characterization of nonlinear multiple quantum well structures	10.1117/12.185111
+337117	Bioinspired Nanophotonic Angle-Independent and Ultralarge Light Dispersion Allowing Simultaneous Near-Infrared-Spectrosc	10.1021/acsphotonics.3c01588
+337204	Topology Optimization of Nanophotonic Devices
+338796	Pulsed laser deposition of Sb2S3 films for phase-change tunable nanophotonics	10.1088/1367-2630/ad1696
+338801	An Ultra-Compact Optical Modulator using Indium Tin Oxide Materialand Metal-Dielectric-Metal Waveguide Structure	10.35940/ijeat.e7859.088619
+338881	Reciprocal waveguide coupled mode theory	10.7498/aps.69.20200194
+340885	Surface Plasmon Polariton Modulator with Periodic Patterning of Indium Tin Oxide Layers	10.1063/1.3644212
+344324	Efficient cascaded wavelength conversion under two-peak modulated Stark-chirped rapid adiabatic passage via grating stru	10.1016/j.rinp.2021.104524
+346029	Characteristics of temporal dynamics of liquid crystal spatial modulators as a limitation of the performance of tunable 	10.32446/0368-1025it.2025-1-83-89
+347434	Classification of Metamaterial-Based Defected Photonic Crystal Structure from Band-Pass Filter Characteristics Using Sof	10.1007/978-981-10-8863-6_3
+347980	Anisotropic metamaterials for scalable photonic integrated circuits: a review on subwavelength gratings for high-density	10.1515/nanoph-2024-0627
+349103	Decoding the Atomic Structure of Ga2Te5 Pulsed Laser Deposition Films for Memory Applications Using Diffraction and Firs	10.3390/nano13142137
+349804	Analysis of Two-Dimensional Photonic Crystal Optical Power Splitter with Microcavity	10.1587/transele.e96.c.73
+350505	High-temperature terahertz intrawaveguide spectroscopy using hollow-core sapphire photonic crystal waveguide	10.1117/12.2526292
+350571	Multiscale simulations of Ge-Sb-Se-Te phase-change alloys for photonic memory applications	10.20517/jmi.2025.47
+352003	Improved photonic crystal based 90° bends for THz transmission	10.1109/icimw.2010.5612467
+352024	Terahertz waveguides based on photonic crystal	10.1117/12.853049
+352044	Analysis of nonlinear optical properties of photonic crystal beam splitters	10.1117/12.854854
+352053	Equal intensity polarization-independent beam splitter based on photonic crystal self-collimation ring resonator	10.7498/aps.60.064217
+352104	Proposal of novel and efficient polarization beam splitter	10.7498/aps.60.104215
+352445	Finite-Difference Frequency-Domain Method in Nanophotonics
+352645	Parallel three-dimensional full-time domain applied to photonic structures	10.1049/iet-opt.2009.0086
+352723	A novel bandpass filter using higher-order degenerate modes of planar photonic crystal microcavity in terahertz regime	10.23919/eumc.2012.6459387
+352743	Compact terahertz wave broadband reflectors based on silicon photonic crystal slabs	10.1117/12.999574
+352774	Design of high efficiency photonic crystal terahertz filter	10.7498/aps.60.014202
+352814	Wavelength division demultiplexing by photonic crystal waveguides with asymmetric corrugated surfaces	10.3788/col20100808.0761
+352940	Dimensionality reduction in computational photonics	10.3990/1.9789036529976
+352955	Designer Laser Resonators based on Amplifying Photonic Crystals	10.5772/39539
+352978	Modeling Tunable Microwave Antenna with Photonic Crystals	10.1166/jctn.2012.2095
+353230	Monolithically integrated two-dimensional arrays of surface-emitting photonic-crystal terahertz lasers	10.1007/s10762-013-9989-z
+353279	Efficient FDTD Simulation of Active Photonic Devices With Multiple Temporal Resolutions	10.1109/lpt.2012.2183865
+353388	A Compact 90° Bent Equal Output Ports of Photonic Crystal Beam Splitter with Complete Band Gap Based on Defect Resonance	10.2528/pierm12102805
+353528	Transmission Characterstics of Chalcogenide Glass Photonic Crystal at Terahertz Frequencies
+353779	Characteristics of a Quadruple-Wavelength THz Modulator Based on Compound Lattice Photonic Crystal with Opposite-Side St	10.1007/s10812-015-0181-1
+354209	Topology Optimization of Photonic Band Gap Crystals	10.4028/www.scientific.net/amm.553.824
+354230	Theoretical Investigation of Intersections of Metal-Insulator-Silicon-Insulator-Metal Waveguides	10.1109/jphot.2016.2627639
+354525	Simulation of axial virtual cathode oscillator with photonic crystal foil grid structure output in CST Particle Studio	10.1109/ivec.2016.7561965
+354859	Line-defect photonic crystal terahertz quantum cascade laser	10.1063/1.5120025
+354890	Photonic Quasi-crystal Fiber for Orbital Angular Momentum Modes with Ultra-flat Dispersion
+354906	Automated high-order curved mesh generator with high-level dynamic programming language julia for photonic applications	10.1016/j.matpr.2020.09.706
+354979	Waveguide-integrated dielectric laser particle accelerators through the inverse design of photonics	10.23919/cleo.2019.8750451
+354998	Beam Propagation Method Based on Fast Fourier Transform and Finite Difference Schemes and Its Application to Optical Dif	10.21608/bfemu.2020.129254
+355001	Development of subwavelength diffractive optical elements manufacturing process for photonic devices	10.1088/1742-6596/1410/1/012247
+355054	Dispersion in broadband terahertz photonic crystal waveguides employing Bragg-mirror suppression	10.1109/iccem47450.2020.9219519
+355303	Low Loss Suspended Silicon Waveguide and Photonic Crystal for THz Regime	10.1109/cleoe-eqec.2019.8872554
+355394	Superfast method for one-dimensional photonic problems computation	10.25210/jfop-2002-002009
+356566	Wavelength demultiplexing by using a defect layered 1D quaternary photonic band gap structure	10.1007/s12596-023-01502-5
+356712	A study of the crystallization kinetics of Sb-Se-Ge and Sb-Se-Ge-In chalcogenide glasses for applications as phase chang	10.1080/01411594.2023.2262704
+356749	Integrated resonant cavities on substrateless terahertz dielectric waveguide platform	10.1109/irmmw-thz50926.2021.9567011
+356773	Ultracompact Integrated Mode-Order Converter and Reciprocal Optical Diode with Etched Subwavelength Structures	10.3390/photonics10050563
+356934	Low-Frequency Terahertz Photonic Crystal Waveguide with a Lilac-Shaped Defect Based on Stereolithography 3D Printing	10.3390/app12168333
+357276	Optical Brewster interfaces enabled object identification and 3D reconstruction	10.1063/5.0223545
+357577	Rotational Bloch Boundary Conditions and the Finite-Element Implementation in Photonic Devices	10.3390/photonics10060691
+357633	Phase-change behavior of RuSbTe thin film for photonic applications with amplitude-only modulation	10.1038/s41598-024-59235-9
+357681	Tellurium Photonic Crystal-Based Terahertz Polarization Splitter Using a Diamond-Shaped Ferrite Pillar Array	10.3390/cryst14121015
+358266	Active Beam Steering Enabled by Photonic-Crystal Surface-Emitting Laser.	10.1021/acsnano.3c09793
+358812	Broadband Complete Polarization Control via Inverse-Designed Photonic Crystal Slabs	10.1002/adom.202303218
+359218	Experimental Demonstration of Frozen-Mode Enabled Slow-Wave Photonic Device in Coupled Silicon Ridge Waveguides	10.1109/jlt.2024.3480855
+359382	Elemental Selenium Phase-Change Material for Scalable Ultra-Low-Loss Programmable Photonics	10.1002/adma.202520056
+359412	Cladding-Free On-Chip Ultracompact Photonic Devices	10.1002/lpor.202402117
+360302	Incorporating Si into Sb2Se3: Tailoring Optical Phase Change Materials via Nanocomposites	10.1002/adom.202503389
+361162	Feature issue introduction: Optical Phase Change Materials	10.1364/ome.8.002967
+363484	Design of aperiodic demultiplexers and optical diodes by optimizing photonic crystals	10.1364/osac.2.002244
+363553	All Dielectric Mode Order Transformation Photonic Structure Design by Evolutionary Optimization Approach	10.1109/icton.2018.8473587
+363898	Optimization of Slot Waveguide Modulator Based on Epsilon-Near-Zero Effect	10.1364/fio.2020.jtu1b.9
+364225	Energy-efficient High-speed Optical Modulators Based on the Interplay of Epsilon-Near-Zero Effect in Graphene and ITO	10.1364/josab.529432
+364362	Efficient binary and QAM optical modulation in ultra-compact MZI structures utilizing indium-tin-oxide	10.1038/s41598-022-12298-y
+367407	Assessing the suitability of the BPM and FDTD methods for optical waveguiding problems in photonics.	10.1364/ipr.2000.iwb4
+367429	Numerical methods for modeling photonic devices and systems	10.1117/12.391462
+367507	Rigorous characterization of photonic devices using the finite element method	10.1117/12.347917
+367921	Dispersion-based applications in photonic crystals	10.1117/12.529649
+367941	Terahertz generation in photonic crystals	10.1117/12.523821
+367944	Fabrication of terahertz two-dimensional photonic crystal lens on silicon-on-insulator	10.1117/12.542666
+368193	A dimensionality reduction technique for scattering problems in photonics
+368261	Wavelength Demultiplexer Composed of Photonic Crystal Superprism and Superlens	10.1109/cleopr.2005.1569404
+368460	Iterative-solvers for numerical analysis of photonic devices	10.1002/mop.21571
+368464	Photonic lattice-based quantum cascade lasers at terahertz frequencies	10.1117/12.685946
+368474	Two-dimensional Photonic Crystals with a Large Photonic Band Gap Designed by a Rapid Genetic Algorithm	10.1109/nems.2006.334803
+368593	Terahertz Signal Generation in 1-D Photonic Crystals	10.15174/au.2004.225
+368779	Air-guiding photonic crystal waveguides for terahertz radiation	10.1117/12.691649
+368838	Topology Optimization for Photonic Crystal Waveguide Intersection with Wide and Flat Bandwidths in Ultra-Fast All-Optica	10.1109/ecoc.2006.4801136
+368936	Optimization of photonic crystal interfaces for high efficiency coupling of terahertz waves	10.1109/icimw.2008.4665786
+369050	PDE Constrained Optimization and Design of Frozen Mode Crystals	10.4208/cicp.2008.v3.p878
+369137	Improved Parallel 3D FDTD Simulator for Photonic Crystal	10.1109/dod.hpcmp.ugc.2008.85
+369177	EXPERIMENTAL DESIGN OF A SINGLE BEAM PHOTONIC FREE-ELECTRON LASER
+371257	Leap-frog-based BPM (LF-BPM) method for solving nanophotonic structures	10.1117/12.2289201
+371311	Computer simulation of wave processes in optical media for nanophotonic devices	10.1117/12.2574185
+371359	InGaAs/GaAsSb Terahertz Quantum Cascade Lasers	10.1364/cleo_si.2011.cmf5
+371984	Grey Wolf Optimizer, Whale Optimization Algorithm, and Moth Flame Optimization for Optimizing Photonics Crystals	10.1007/978-3-031-09835-2_9
+372217	Efficient Parametric Cavity Enhanced Terahertz Generation Based on Quasi-Phase Matched GaP Bonded Structures	10.1364/cleo_si.2011.cmw2
+372240	All Optical Control of Beam Dynamics in a DLA	10.48550/arxiv.1901.04536
+372278	An Open-Source Multi-functional Testing Platform for Optical Phase Change Materials	10.48550/arxiv.2307.06216
+372991	Characteristics of Perfectly Matched Layer Using Collocation Method	10.1364/photonics.2016.th3a.74
+373034	Theoretical study on THz components and systems based on photonic crystal	10.1109/icimw.2004.1422277
+373545	Slab waveguide communication study using Finite Difference Method (FDM) with fourth-order compact scheme	10.1016/j.rio.2024.100681
+373825	All-Optical Fourier Phase Contrast Microscope	10.1364/opn.18.12.000028
+374008	Continuously tunable optical states of highly textured Sb2Te3	10.1364/ome.564116
+374109	Reformulation of Coupled-Mode Theory of Parallel Waveguides for Analysis of Arbitrary Beams	10.1109/icsee.2018.8646249
+374273	Fabrication, characterization and numerical modeling of Sb2Se3 nano-patterned structures	10.1364/ome.504959
+374730	Solution-based processing of Ge2Sb2Se4Te optical phase change materials	10.1364/ome.542387
+374786	On the suitability of rigorous coupled-wave analysis for fast optical force simulations	10.1088/2040-8986/ad8c58
+375098	For the anniversary of professor L.L. Doskolovich	10.18287/1613-0073-2016-1638-226-235
+375817	Resonant Bonding Dependence of the Phase Change Characteristics of a VO2-Sb2Se Film for Tunable Photonic Devices in the 	10.1021/acs.cgd.3c00048
+376265	Waveguide mode conversion using anti-symmetric gratings	10.1109/ofc.2005.192522
+376294	Mode conversion in Y-branch waveguides	10.1117/12.50882
+376433	An efficient multimode vectorial nonlinear propagation solver beyond the weak guidance approximation	10.1364/josab.521161
+380278	Pulsed laser deposition of Sb2S3 films for phase-change tunable nanophotonics	10.1088/1367-2630/ad1696
+382726	Theoretical analysis of ultra-fast multi-wavelength switch containing Kerr nonlinear material and its application as sim	10.1364/ao.397403
+388245	Ultra-Sharp Multi-Mode Waveguide Bending Assisted with Metamaterial-Based Mode Converters (Laser Photonics Rev. 12(3)/20	10.1002/lpor.201870019
+388257	Broadband silicon photonic polarimeter using subwavelength grating metamaterial waveguides	10.1117/12.2548519
+388697	Investigation of Geometric Landscape and Structure-Property Relations for Colloidal Superstructures Using Genetic Algori	10.1021/acs.jpcb.9b05335
+390836	A Study of a Silicon Quasi-Periodic Segmented Waveguide	10.1590/2179-10742023v22i2267287
+391022	Accuracy Assessment of FDTD Method for the Analysis of Sub-Wavelength Photonic Structures	10.1587/transele.e99.c.780
+391164	Proposal and numerical verification of an ultrasmall terahertz source using integrated photonic crystal waveguides for h	10.35848/1347-4065/acc18d
+391242	Liquid-crystal polarization volume gratings for near-eye displays	10.1117/12.2577992
+391385	Numerical methods for shape optimization of photonic nanostructures	10.5445/ir/1000131006
+391408	1D topological photonic crystals for reconfigurable terahertz sensing and filtering	10.1016/j.ssc.2025.116212
+391620	300 GHz directional coupler enabled by effective-media	10.23919/eumc61614.2024.10732484
+391631	Characterization of photonic bandgap fiber using ACE3P	10.1063/1.4965636
+391673	Beam splitting using self-collimation phenomenon in photonic crystal	10.1364/josab.30.003140
+391696	Unstructured Transmission Line Modelling (TLM) Method for Modelling of Advanced Photonic Structures	10.1109/telsiks57806.2023.10316055
+391704	A novel photonic crystal bandpass filter using degenerate modes of point-defect microcavity for terahertz communication 	10.1109/apmc.2012.6421671
+391740	A novel beam splitter based on graded photonic crystals	10.1142/s0217984914501711
+391800	Improved transmission for 60 degree waveguide bend in Kagome photonic crystal lattice	10.1109/iraniancee.2014.6999492
+391827	Topology Optimization of Superconducting Photonic Crystal Power Beam Splitter	10.1364/josab.537318
+392111	A Convex Approximation for a PDE Constrained Fractional Optimization Problem with an Application to Photonic Crystal Des	10.4208/aamm.oa-2022-0003
+392832	Reconfigurable photonics enabled by optical phase change materials (Conference Presentation)	10.1117/12.2314894
+393030	Study of Phononic and Photonic Crystal Problems by Topological Optimization Method
+393932	Photonics for THz quantum cascade lasers	10.3929/ethz-a-006213928
+393961	Terahertz Ultra Fast Switching Device Based Photonic Crystals
+394136	Hollow-core terahertz waveguide based on out-of-plane two-dimensional photonic band gad crystal cladding	10.1109/icimw.2010.5612472
+394197	Novel FEM modal simulator for photonic structures completely free of spurious modes	10.1109/ico-ip.2011.5953774
+394210	Scattering optimization of photonic cluster: from minimal to maximal reflectivity	10.1155/2011/462505
+394876	Compact Couplers for Photonic Crystal Laser-Driven Accelerator Structures
+394950	Experimental High-Gradient Testing of an Elliptical-Rod Photonic Band-Gap (PBG) Structure at X-Band
+394965	Polarization converter in layer stacks of low contrast of refractive index for photonic integrated circuits
+394973	Assessment of crossover schemes in genetic algorithms applied for the optimization of photonic crystals band gap
+395081	Compact high-Q photonic resonator inside a metallic ridge terahertz waveguide	10.1109/irmmw-thz.2013.6665756
+395199	Tapered metallic Photonic Crystal slow wave structure for terahertz vacuum electron devices	10.1109/ucmmt.2013.6641534
+395226	Simulation of photonic components based on bandgap structures	10.1109/smicnd.2010.5649042
+395253	Active photonic crystal terahertz laser operating in upper bands	10.1109/cleoe.2011.5942514
+395298	A concave photonic crystal waveguide with a corrugated surface for high-quality focusing (Chinese Title: 带有凹形褶皱表面的高质量二维光	10.3788/col20110901.011301
+395427	Scattering Optimization of Photonic Cluster: From Minimal to Maximal Reflectance	10.1155/2011/462505
+395714	DESIGNING OF PHOTONIC CRYSTAL ACCELERATOR FOR RADIATION
+395751	WAKE-FIELD REDUCTION IN HYBRID PHOTONIC CRYSTAL ACCELERATOR CAVITIES
+395759	PHOTONIC CRYSTAL AS A PASSIVELY DRIVEN STRUCTURE TO BOOST BEAM ENERGY
+395793	The photonic free-electron laser: a numerical study of its fundamental physics
+395878	A Terahertz Multi-Channel Filter Based on Compound Photonic Crystal Containing the Doped Semiconductor
+396082	Study on the characteristics of quadruple-wavelength THz modulator base on compound lattice photonic crystal with direct	10.2495/icct130951
+396092	Simulation of the field emission diode oscillator with photonic crystal resonator	10.1109/ivec.2012.6262202
+396097	Photonic crystal filter with fractal structure 2D modeling	10.1109/elnano.2013.6552089
+396571	Design of New Compact Photonic Band Gap Filter and Their Advantages	10.12720/ijeee.3.2.84-88
+396809	Microstrip filters based on 2-D photonic crystal	10.1109/crmico.2014.6959532
+396909	A novel approach to design photonic crystal based optical power splitter with a flow control mechanism	10.1109/icece.2014.7027001
+396959	Theoretical demonstration of GaAs/AlAs optically confined double photonic structure for THz generation	10.7567/jjap.53.090303
+397168	Subdomain Propagation Method for an Efficient Modal Analysis of Photonic Waveguides	10.1109/jqe.2014.2371493
+397355	A hybrid FDTD-transfer matrix method applicable to adiabatic photonic simulation
+397391	Feasibility of Applying Terahertz Wave to Detect Target Covered with Photonic Crystal Coating	10.3788/fgxb20173802.0248
+397911	A mirror-less, multi-beam photonic free-electron laser oscillator pumped far beyond threshold	10.18429/jacow-fel2015-tup005
+397920	Study of Two-Dimensional Photonic Crystal Arrays for Beam Splitters	10.5755/j01.ms.22.2.12928
+398309	Using Genetic Algorithm for Optimizing 1D Thue-Morse Photonic Crystal-Based Filter	10.1515/joc-2017-0130
+398314	Design of new refractive Gaussian to top-hat beam shaper with gradient photonic crystal	10.1109/irmmw-thz.2017.8066968
+398349	Photonic bandgap optimized by artificial bee colony algorithm	10.1117/12.2568924
+398470	Full-wave electromagnetic optimizations of photonic crystals involving dielectric rods	10.1109/piers-fall.2017.8293623
+398603	An Ultra-CompactOptical Modulator using Indium Tin Oxide Materialand Metal-Dielectric-Metal Waveguide Structure	10.35940/ijeat.e7859.088619
+398963	Direct Integration of Beam Steering Structure on Photonic Crystal Surface Emitting Lasers	10.1109/oecc48412.2020.9273676
+399041	Corrigendum: “Simultaneous low-loss and low-dispersion in a photonic-crystal waveguide for terahertz communications” [Ap	10.7567/1882-0786/ab4c26
+399222	Optimization of PBG-Waveguides for Terahertz-Driven Electron Acceleration	10.1109/tps.2020.2980496
+399383	Design and theoretical demonstration of an on-chip metal Bragg grating switch based on two-beam interference	10.1088/1361-6463/ab7ac9
+399465	Chip-based super-resolution structured illumination microscopy (Conference Presentation)	10.1117/12.2557750
+399512	THz RADIATOR BASED ON PHOTONIC BAND GAP CRYSTAL FOR SwissFEL∗
+399515	Photonic Crystal ( PhC )-based Dielectric Laser Accelerator ( DLA )
+399561	Observation of 1D self-healing Airy beams on a silicon photonic chip	10.1364/cleo_si.2021.sw3c.7
+399636	Phase Change Material-Based Nanophotonic Cavities for Reconfigurable Photonic Device Applications	10.1007/978-981-13-8891-0_3
+399761	Thermally-Enabled Transmission Line Laser Model with Arbitrary Sampled Gain Spectra	10.1109/nusod52207.2021.9541527
+400261	Quantitative characterization of photonic sail candidates using nanocantilever displacement	10.1016/j.actaastro.2022.03.013
+400451	Temporal analogue of the Fresnel diffraction by a phase plate in linear and nonlinear optical fibers	10.1109/cleo/europe-eqec52157.2021.9542448
+400647	Arbitrary-order three-point finite difference method for the modal analysis of chiral waveguides.	10.1364/oe.447966
+400819	Integrated nanophotonic optical diodes designed by genetic algorithms.	10.1364/ao.431718
+401290	Correction: Photonic-dispersion neural networks for inverse scattering problems	10.1038/s41377-021-00635-1
+401291	Wavelength demultiplexing by using double defect layered 1D quaternary photonic band gap structures	10.1007/s12596-023-01521-2
+401306	Silicon carbide photonic crystal optimized by artificial bee colony algorithm	10.1117/12.2665261
+401313	Wavelength demultiplexing by using double defect layered 1D ternary photonic band gap structures	10.1007/s12596-023-01442-0
+401406	Finite Element Modelling Methods for Photonics	10.1109/cleo/europe-eqec57999.2023.10231355
+401744	A simple method for programming and analyzing multilevel crystallization states in phase-change materials thin film
+401871	Numerically efficient full-vectorial rational Chebyshev pseudo-spectral modal analysis for optical Waveguides	10.1007/s11082-023-05279-6
+402003	Photonic Crystal THz Leaky-Wave Antenna 3D-Printed in Alumina	10.1109/irmmw-thz57677.2023.10299104
+402078	Giant Switchable Broadband Volatile Thermo-Optic Properties of Phase Change Semiconductors	10.1109/cleo/europe-eqec57999.2023.10232512
+402253	Field-based recovery technique for improved adaptive finite element analysis of photonic devices	10.1007/s11082-023-05445-w
+402326	Curved Photonic Crystal Resonator for Wide-Angle Retro-Directivity	10.1109/iwmts58186.2023.10207851
+402347	Higher orders enhancement in gratings produced by a vertically aligned LCoS	10.1117/12.3016264
+402509	CLEO®/Highly Focused Photonic Nanojet by Molded High Curvature Fiber Micro-Lenses	10.1109/cleo/europe-eqec57999.2023.10232814
+402583	Control of wave scattering for robust coherent transmission in a disordered medium	10.1103/physreva.108.033523
+402770	Terahertz Polarization Isolator Using Two-Dimensional Square Lattice Tellurium Rod Array	10.3390/mi15060745
+402983	Phase-Change and Ovonic Materials (Fourth Edition)	10.1002/pssr.202300129
+403223	H-matrix Solver for the Acceleration of Boundary Integral Equation for Photonic Crystal Fiber	10.2528/pierm23032408
+403621	Performance analysis of faber polynomial based local propagators for photonics	10.1007/s11082-025-08072-9
+403686	Improvement of Optical Confinement for Terahertz Vertical-Cavity Surface-Emitting Laser with Square-Lattice Photonic Cry	10.3390/coatings13060972
+403708	Enhanced TM-Mode 3D Coupled Wave Theory for Photonic Crystal Surface-Emitting Terahertz Quantum Cascade Lasers	10.1364/josab.563319
+403742	Efficient Finite Element Modeling of Photonic Structures with Combined Symmetry Operations for Waveguide Modal Analysis	10.1109/lcw63366.2024.10776583
+403960	Nonmelting Disordering Facilitated by Electron Delocalization.	10.1021/acsnano.5c00755
+403981	Quantitative phase imaging verification in large field-of-view lensless holographic microscopy via two-photon 3D printin	10.1038/s41598-024-74866-8
+403993	Demonstration of a photonic integrated circuit for quantitative phase imaging	10.1364/prj.523534
+404074	Transmission spectrum optimization of superconducting photonic crystals based on the moving asymptotic method	10.1016/j.nxmate.2025.101079
+404357	Terahertz waveguides: the fundamental component for future world connectivity	10.1109/irmmw-thz60956.2024.10697485
+404570	Efficient finite element modeling of photonic modal analysis augmented by combined symmetry.	10.1364/oe.537314
+404611	Efficient THz wave generation through intermodal four-wave mixing in the Ge waveguides with different geometries	10.1080/02726343.2024.2399618
+404673	Spectral Galerkin mode-matching method for applications in photonics.	10.1103/physreve.109.055303
+404795	Topology Optimization Enabled High Performance and Easy-to-Fabricate Hybrid Photonic Crystals	10.1002/adts.202400893
+405029	Amplitude- and Phase-Programmable Dual-Color Photonic Chip for High-Contrast Structured Illumination Microscopy	10.1021/acsphotonics.5c02733
+405150	Yttrium-induced tunable bandgap for optical data storage applications	10.1039/d4ra05458j
+405322	Author Correction: Planarized THz quantum cascade lasers for broadband coherent photonics	10.1038/s41377-024-01467-5
+405743	Dynamic control of laser driven electron acceleration in a photonic structure using programmable optical pulses
+405929	Low-rank reconstruction for mid-infrared spectroscopy using broadband ultra-wide-angle photonic filters and IReg algorit	10.1016/j.rinp.2024.107622
+406064	High-throughput screening of superlattice-like Ge-Sb-M (M = Sn, Se) thin films for multi-level phase change photonics ma	10.20517/microstructures.2024.100
+409104	Paraxial Analysis of Binary Polarization Gratings (bin-PGs)	10.1117/12.2530111
+412314	Temporal Airy-Talbot effect in linear optical potentials	10.3788/col202119.082601
+412533	A Novel Design of I-Shaped Terahertz Broadband Low-Loss Filter Based on Graded Photonic Crystal	10.1109/imcec.2018.8469492
+413589	Spectral encoding based on narrowband/broadband modulations of QBIC for computational spectral imaging.	10.1364/oe.551005
+418265	Finite photonic band gap material based waveguides, power splitters and switches	10.1109/aps.1998.702080
+418369	Finite element modeling of photonic devices	10.1117/12.373623
+418430	Analysis of Integrated Photonics Devices by a New Simplified Propagation Method	10.1515/joc.2000.21.2.60
+418488	Modeling of axially nonuniform photonic devices using finite-element base vectorial BPM	10.1117/12.373632
+418690	Passive and delay-free wavefront correction using photonic crystals in receivers for optical free-space communications	10.1117/12.463889
+418691	Wide-Angle Beam Propagation Modeling of Variable-Angle Photonic Circuits	10.1364/ipr.1995.ithg9
+418692	FDTD modeling of a grating-assisted coupler integrated with a photonic bandgap resonant cavity	10.1109/aps.1997.630160
+418836	Low-pass filters of wide stop-band based on photonic band-gap structures
+418856	A Topological Phase Approach to Optimisation of 2D Photonic Crystal Geometries
+419060	Wide bandwidth transmission through a deformed-lattice photonic .crystal channel waveguide Y-splitter.	10.1364/ipr.2003.pd1
+419152	Erratum: “Pure harmonic suppression of a bandpass filter using binomially distributed photonic bandgap structures”, Micr	10.1002/mop.20763
+419184	ADVANCED MODELING OF HIGHCONTRAST PHOTONIC STRUCTURES	10.1007/1-4020-4167-5_03
+419188	FDTD-SUPML simulation of photonic integrated circuits	10.1109/isemc.2005.1513566
+419275	Comment on 'Optimization of photonic crystal structures', J. Opt. Soc. Am. A 21, 2223-2232 (2004)'
+419381	Synthesis of two-dimensional photonic crystals for large band gaps	10.1117/12.635638
+419865	Vertical emitting Terahertz Quantum Cascade Lasers based on photonic crystal cavities	10.1109/cleo.2006.4627655
+419907	Dual Quarter-Wave Retardation Based Polarization Beam Splitting in Photonic Crystal Slabs	10.1364/meta.2006.thd1
+419963	Topology Optimization for Photonic Crystal Waveguide with Wide and Flat Bandwidths in Ultra-Fast All-Optical Switch (PC-	10.1109/leos.2006.278975
+420066	Application of Photonic Crystals in sub-terahertz-wave Switch	10.1109/mape.2007.4393628
+420120	Postprocessing of FDTD solutions for precise calculations of eigenfrequencies of photonic periodic structures utilizing 	10.1109/jlt.2004.827660
+420164	Compact photonic crystal superprism demultiplexers based on diffraction compensation	10.1109/cleo.2006.4627891
+420307	Coupled mode modeling in guided-wave photonics: A variational, hybrid analytical-numerical approach	10.1109/mmet.2008.4580906
+420310	A Polarization Beam Splitter for Optical Telecommunications Based on Two-Dimensional Metallic Photonic Crystal Structure	10.1143/jjap.45.5039
+420382	A novel finite element method for the modeling of multiple reflections in photonic integrated circuits	10.1117/12.662864
+420595	Design of photonic crystals and binary supergratings using Boolean particle swarm optimization
+420615	The effective algorithm for 3D modeling of electromagnetic waves' propagation through photonic crystals
+420616	Large absolute photonic band gaps design in two-dimensional photonic crystals using a genetic algorithm
+420822	Terahertz photonic crystals	10.1109/cleo.2008.4552319
+420913	Terahertz Integrated Photonic Crystal Devices	10.1109/group4.2006.1708226
+420949	Demonstration of wide higher-order stop-bands in two-dimensional photonic crystals using a real-valued genetic algorithm	10.1109/ipgc.2008.4781344
+421144	Polarization beam splitter for two-dimensional photonic crystal self-collimation devices	10.1117/12.731063
+421237	Smart Design of IR Scene Generation Using Metallic Photonic Crystals	10.18260/1-2-620-38568
+421240	Photonic muscle active optics for space telescopes (active optics with 1023 actuators)	10.1117/12.826504
+421605	Fourier decomposition methods for passive photonic device characterization	10.1117/12.807065
+421687	Design and testing of photonic band gap channel-drop-filters	10.1109/icimw.2009.5324590
+422805	Spatial differentiation of three-dimensional optical beams using guided-mode resonant grating
+423255	Active Media FDTD Nanophotonic Device Simulator	10.4231/d3707wp91
+423273	Inverse design of photonic crystals by topology optimization
+423614	EXTENDED TIME-DOMAIN FINITE-DIFFERENCE BEAM PROPAGATION METHODS	10.1364/ipr.1999.rtui3
+423627	Optical Engineering: Reflection-Type Integral Imaging for Three-Dimensional Projection Displays	10.1364/opn.13.12.000040
+423825	A thin and small 3D/2D convertible display using an organic light emitting diode (OLED) panel based on integral imaging	10.1364/dh.2007.dtua5
+424026	Two-Stage Simulation for Coupling Schemes in the Device Communication using Ray Tracing and Beam Propagation Method	10.1109/estc.2018.8546368
+424897	A New 3D Time Domain Full-Band Method Using Orthogonal Edge Basis Functions for Photonics Applications	10.1364/fio.2006.jwd85
+424956	HOLOGRAPHIC WAVEGUIDE COUPLES LIGHT WITHOUT EXTERNAL MICRO-OPTICS	10.1364/opn.7.10.000011
+425096	Propagating beam analysis based on the finite-difference formula for a general position of interfaces	10.1364/ipr.1999.rmh4
+425449	Topology optimization of a superconducting photonic crystal power beam splitter	10.1364/josab.537318
+426454	Topology Optimization of 3D Photonic Bandgap Crystals
+426667	Analysis of the Propagation Properties of 90°-bend Periodic Segmented Waveguides Using the 2D Finite Element Method	10.1590/2179-10742018v17i1861
+427208	Port Reconfigurable Phase-Change Optical Resonator	10.48550/arxiv.2201.12800
+427395	Direct programming of confined Surface Phonon Polariton Resonators using the plasmonic Phase-Change Material In$_3$SbTe$	10.48550/arxiv.2310.12841
+427445	Liquid Crystal on Silicon Devices: Modeling and Advanced Spatial Light Modulation Applications	10.3390/books978-3-03921-829-5
+427451	Reversible single-pulse laser-induced phase change of Sb$_2$S$_3$ thin films: multi-physics modeling and experimental de	10.48550/arxiv.2405.02249
+427762	Design on Terahertz Polarization Beam Splitter Based on Self-Collimating Effect of Photonic Crystal	10.3788/aos201838.0423001
+427903	Edwin Land, 3-D, and Holography	10.1364/opn.5.10.000041
+428581	General Analytical Coupled-mode Solution of Multiwaveguide Systems	10.1109/icsee.2018.8646310
+429124	Using infrared nano-spectroscopy to analyze the influence of defects on the local electronic properties in resistively s
+429323	Optimised compact 90° optical waveguide bend	10.1109/mmet.2008.4580913
+429528	Design of ITO based hybrid silicon optical modulator	10.1109/icmap.2018.8354630
+429842	Planar-Oriented Passive Components	10.1002/0471221643.ch8
+430022	Photo-Response Analysis of Oxygenated Ge2Sb2Te5	10.1109/ogc52961.2021.9654355
+430447	Capping Layer Effects on $Sb_{2}S_{3}$-based Reconfigurable Photonic Devices	10.48550/arxiv.2305.03631
+430587	Optical Electromagnetic Field Analysis Using Python	10.1201/9781003357674
+430685	Dielectric laser acceleration of non-relativistic electrons at a photonic structure
+430707	Temperature-Dependent THz Properties and Emission of Organic Crystal BNA	10.5281/zenodo.7857371
+430799	Photonic nano-jet generated by suspended core fiber	10.1016/j.optlastec.2023.110044
+430971	Hybrid terahertz photonic integrated circuits based on Ge 2 Sb 2 Te 5 phase change material atop of silicon waveguides	10.1016/j.optmat.2025.117216
+431023	Analysis of Ring Core Hollow Photonic Crystal Fiber Based on Chalcogenide Glass for Transmission of Orbital Angular Mome	10.1007/978-981-97-4884-6_6
+431356	Volatile broadband switchable thermo-optic properties of phase change chalcogenide semiconductors	10.1117/12.2677104
+431366	Finite Element Beam Propagation Method Based on Coordinate Transformation for Optimal Design of Optical Waveguide Device	10.1587/transele.2023esp0004
+431888	Replication data for: Fluorescence fluctuation-based super-resolution microscopy using multimodal waveguided illuminatio	10.18710/jen4sb
+432021	Quantum Transmission Line Modelling and Experimental Investigation of the Output Characteristics of a Terahertz Quantum 	10.1109/tthz.2020.2970341
+432500	Lifetime super-resolution optical fluctuation imaging	10.1111/jmi.12786
+432699	Non-Invasive Super-Resolution Imaging Through Scattering Media Using Object Fluctuation (Laser Photonics Rev. 18(6)/2024	10.1002/lpor.202470038
+432838	Optimized analysis of waveguides bends and Y-junctions with the Method of Lines	10.21203/rs.3.rs-1813573/v1
+433569	Noise Learning of Instruments for High-contrast, High-resolution and Fast Hyperspectral Microscopy and Nanoscopy	10.21203/rs.3.rs-2399544/v1
+434519	Mode conversion and absorption in an optical waveguide under cascaded complex modulations	10.1007/s11082-018-1617-7
+435078	Experimental demonstration of phase-matched THz generation in plasma-activated silicon nanophotonic emitters	10.1109/irmmw-thz.2013.6665513
+435182	kHz-speed optically induced phase gratings with liquid crystal light valves in transient dynamic mode.	10.1364/ol.438289
+436600	Design and fabrication of dielectric nanostructured bending adaptor for optical frequencies	10.1109/omems.2012.6318858
+436622	Nanoscale conducting oxide plasmonic slot waveguide modulator	10.1364/fio.2013.ftu4e.3
+437267	Method for fabricating circular polarization beam splitters based on polarization holography	10.1364/ol.534102
+438303	Perfectly matched layer absorbing boundary conditions for a vectorial BPM based on the Fourier series expansion	10.1117/12.406410
+447726	Characteristics of temporal dynamics of liquid crystal spatial modulators as a performance limitation of tunable diffrac	10.1007/s11018-025-02428-z
+449884	Recent advances in integrated photonics with subwavelength and resonant metamaterials	10.1117/12.3000757
+452670	Reconfigurable broadband TM-pass polarizer enabled by anisotropic phase change metamaterial	10.1364/ome.554488
+453908	Subwavelength metamaterial grating couplers on silicon nitride platform
+454560	Bricked patterning: a new concept to enhance the capabilities of subwavelength grating waveguides	10.1109/gfp51802.2021.9673970
+457030	Electrically-driven permeability-controlled optical modulator using Mach-Zehnder interferometer with metamaterial	10.1364/cleo_qels.2013.qm1a.6
+457124	Dispersion-engineered nanophotonic devices based on subwavelength metamaterial waveguides	10.1109/ipc47351.2020.9252329
+457777	Integrated subwavelength bimodal interferometer using a multilayer hyperbolic metamaterial.	10.1364/ol.535004
+458180	Compact and wideband multiport plasmonic coupler-splitter based on coding metamaterials	10.1364/josab.493499
+460321	Broadband low-crosstalk compact waveguides enabled by anisotropic metamaterial substrate.	10.1364/oe.564933
+461693	High performance integrated silicon polarization beam splitter based on all-dielectric metamaterial cladding
+461702	High-efficiency single etch step surface grating couplers engineered by subwavelength structured metamaterials
+463017	Dispersion-engineered phase change material integrated silicon photonic modulators with controlled insertion losses	10.1117/12.2677460
+463730	Dynamics of a multibeam Photonic Free Electron Laser
+464266	Efficient Design Approach of Metallic Photonic Crystal Bandpass Filter using Off-Centered Post-Wall Irises for 5G Applic
+464311	Erratum: “Diffusing wave spectroscopy: A unified treatment on temporal sampling and speckle ensemble methods” [APL Photo	10.1063/5.0070547
+464313	Towards efficient three-dimensional wide-angle beam propagation methods and theoretical study of nanostructures for enha
+464575	Terahertz Slab-Mode Beam Launchers using Photonic Crystal Waveguides and Integrated Optics	10.1364/cleopr.2020.c12b_2
+464665	Efficient All-Optical Modulation via ENZ-Statedriven ITO Ring Resonator with Layered Bus-Ring Integration	10.1109/ipc65510.2025.11282221
+464676	Graded birefringent photonic crystals for efficient polarization beam splitting	10.1364/iont.2012.ith5b.4
+464856	A polarization beam splitter based on self-collimation with two-dimensional photonic crystals	10.1109/iwem.2016.7504989
+464938	Fast Design of Millimeter-wave Bandpass Filter Using Metallic Photonic Crystal Structure	10.1109/iws58240.2023.10222584
+465256	Efficient Polarization Beam Splitter Based on Two-dimensional Photonic Crystal	10.3788/gzxb20103910.1795
+465308	Can elemental selenium act as optical phase-change material? An insight into its optical behavior	10.1063/5.0333841
+465965	Welcome to the IEEE Journal of Selected Topics in Quantum Electronics Issue on Metamaterial Photonics and Integration	10.1109/jstqe.2019.2915712
+466447	A Dual-wavelength Terahertz Wave Power Splitter Based on Photonic Crystal	10.3788/gzxb20144301.0123002
+466505	A computational study of dielectric photonic-crystal-based accelerator cavities
+466639	Micro-genetic algorithm design of hybrid conventional waveguide and photonic crystal structures
+466776	[Young Scientist Presentation Award Speech] Highly Sensitive Terahertz Sensing using High- Q Photonic Crystal Cavity
+467385	Upper band operation of active photonic crystal terahertz lasers	10.1117/12.908232
+467418	Phase change materials for reconfigurable photonic integrated circuits	10.56367/oag-046-11815
+467495	Optimization of band gaps of 2D photonic crystals by the rapid generic algorithm	10.1007/s11801-011-8141-3
+467522	Photonic Crystal Resonators with a Tree Structure of Resonant Elements	10.1109/apede53724.2022.9912858
+467525	Design of 0.35THz 2D photonic crystal bandpass filter	10.1117/12.2034198
+467621	Simulation of Photonic Crystal Energy Bands Using FDFD based on MPI	10.23919/aces-china66523.2025.11333014
+467711	Design of Planar BPF Based on Hexagonal-Lattice Metallic PhC Structure in 28GHz Band	10.23919/apmc55665.2022.9999918
+467726	Optical switching dynamics of sub-micrometer Sb2Se3 thin films for active photonics	10.1117/12.2682125
+467745	Optimization of Photonic BandGap Structure Based on Genetic Algorithm and AH FDTD Method	10.23919/aces-china52398.2021.9581764
+467973	A 3-D Printed Holey-Photonic-Crystal Leaky-Wave Antenna	10.1109/cama65664.2025.11335353
+467996	Optical Phase Transition in Tin Diselenide for Photonic Non-Volatile Memory Applications	10.1109/cleo/europe-eqec65582.2025.11109168
+468040	PIC-based optical beam formers for STED microscopy	10.1117/12.3042372
+468472	Accelerated Discovery of Optical Phase-Change Materials for Integrated Photonics through Data-Driven Approaches	10.1088/1742-6596/3129/1/012071
+468733	Atomistic understanding of two-dimensional monatomic phase-change material for non-volatile optical applications
+469964	On-chip structured illumination microscopy (cSIM) with large imaging area	10.1109/ipc53466.2022.9975649
+470078	A Terahertz Slab Photonic Crystal Circulator	10.1109/mape62875.2024.10813633
+470227	Design and Analysis of Self-Collimation-Based Photonic Crystal Beam Splitter	10.4028/www.scientific.net/amr.887-888.417
+470296	Sb2S3-Based Optical Switch Exploiting the Brewster Angle Phenomenon
+470480	Optimizing Finite Structures to Suppress the Photonic Density of States
+471232	A simple tool for the optimization of 1D phononic and photonic bandgap filters	10.1016/j.jcp.2025.113723
+471353	TOPOLOGY OPTIMIZATION OF MANUFACTURABLE PHOTONIC CRYSTALS WITH COMPLETE BANDGAPS	10.2172/1873636
+472932	Topology-optimization framework for photonic band gaps with TM- and TE-polarized sources based on the photonic density o	10.1364/oe.587431
+474130	PHOTONIC BANDGAP FIBERWAKEFIELD EXPERIMENT AT SLAC
+474146	Photonic Bandgap Fiber Wakefield Experiment at SLAC
+474430	Modelling photonic crystal devices using second order finite volume method
+474489	Design of terahertz wavelength division multiplexer based on photonic crystals
+474631	DESIGN AND HIGH POWER TEST OF PHOTONIC BANDGAP STRUCTURES FOR ACCELERATOR APPLICATIONS
+474656	Computer Simulation of 2-Dimensional Photonic Crystal Waveguide by Fast Multipole Method
+474788	Novel Dual-Mesh Finite Volume Time Domain Method for the Analysis of Photonic Crystal Based Devices
+475236	Gain photonic crystal terahertz quantum-cascade lasers	10.1109/photwtm.2010.5421990
+475387	Genetic Algorithm Search of Absolute Photonic Band Gap in 2D Anisotropic Tellurium Photonic Crystals	10.1364/laop.2010.thb4
+475417	Photonic heterostructures: A new concept for high power surface emission in THz quantum cascade lasers	10.1109/cleoe.2011.5943703
+475729	Polarization-independent self-collimation bends and beam splitters in 3(2),4,3,4 Archimedean photonic crystals	10.7498/aps.59.7060
+475747	Study on photonic crystal grating slow-wave circuits for millimeter-wave ribbon-beam traveling wave tubes	10.7498/aps.60.018402
+476313	ACCELERATION TECHNIQUE OF FDTD MODEL WITH HIGH ACCURACY FOR NANOSTRUCTURE PHOTONICS	10.2528/pierm11060607
+476832	A multi-beam photonic free-electron laser
+476967	DYNAMICS OF A MULTI-BEAM PHOTONIC FREE ELECTRON LASER *
+477021	Pierce gain calculations for a photonic free-electron laser
+477072	Dispersion of THz Photonic Crystal Fiber with Varying Air Hole
+477120	Linear Gain and Gain Saturation in a Photonic Free-Electron Laser
+477126	A parallel FDTD computation of the photonic crystal transmittance
+477245	X-Band Photonic Bandgap (PBG) Accelerator Structure Breakdown Experiment
+477421	The characteristic of wavelength-add-drop in 2D terahertz photonic crystal filter
+477447	Design of dynamically tunable photonic crystal mirrors in THz free electron lasers	10.3788/hplpb20132501.0077
+477472	WAKE FIELDS IN PHOTONIC CRYSTAL ACCELERATOR STRUCTURES AND APPLICATION TO RF SOURCES
+477486	Dispersion Engineering and Disorder in Photonic Crystals for Accelerator Applications
+477512	Fabrication of Micro Photonic Crystals for Handling of Terahertz Electromagnetic Waves
+477947	An hp-finite element approximation of guided modes in photonic crystal waveguides using transparent boundary conditions
+477974	Velocity-modulated beam driven electromagnetic waves generation in photonic crystals and application in particle acceler
+477980	Application 52 - Development of photonic crystal resonators for terahertz wave sensing by using nanoparticle stereolitho	10.1016/b978-0-444-56336-1.50065-5
+478011	Numerical study on transmission characteristics of photonic crystal waveguides for submillimeter and terahertz frequency
+478030	Aneesur Rahman Prize for Computational Physics Lecture: Photonic Crystals and Genetic Algorithms: Adventures of a Comput
+478157	Active photonic crystal terahertz laser operating in higher bands	10.1364/cleo_si.2011.cthe3
+478242	THz photonic crystal quantum-cascade lasers: Frequency tuning during lasing operation	10.1109/icimw.2010.5612618
+478372	Improved Photonic Crystal 90° Bends for Millimeter-Wave Transmission	10.1007/978-3-642-27334-6_110
+478452	A compact and novel polarization beam splitter based on negative refractive photonic crystal slab	10.1117/12.905340
+478473	Novel modeling techniques for photonic devices	10.1109/nusod.2011.6041163
+478730	High power extraction in (THz) surface-emitting lasers using type-II photonic heterostructures	10.1364/cleo_si.2012.cth4n.1
+479018	Compact terahertz wave beam splitter based on self-collimating photonic crystals	10.1109/emeit.2011.6024051
+479122	Proposal of composite photonic structure element for efficient terahertz generation	10.1002/pssc.201200432
+479132	Dispersion characteristics of terahertz photonic crystal waveguide	10.1109/wocc.2010.5510624
+479142	Advances in photonics design and modeling for nano- and bio-photonics applications	10.1117/12.881624
+479232	Investigation of Resonance Frequency Dependence on Cavity Geometry in Orthogonal Splitter with Photonic Crystal Structur	10.1088/1742-6596/350/1/012023
+479324	Photonic Crystal Waveguides in Terahertz Regime	10.1088/1742-6596/276/1/012009
+479435	THz quantum cascade lasers operating on radiative states of a 2D photonic crystals resonator	10.1109/cleoe-iqec.2013.6800780
+480051	Relaxation oscillation of the wave front tilt in a photonic free-electron laser
+480123	M-shaped one-dimensional photonic crystal terahertz wave polarization beam splitter
+480274	Analysis on the Response Characteristics of THz All-optical Switch Based on Photonic Crystal
+480293	DESIGN OF A WAKEFIELD EXPERIMENT IN A TRAVELING-WAVE PHOTONIC BAND GAP ACCELERATING STRUCTURE*
+480563	Analysis and Design of a 4 ports TE/TM Mode and Frequency Splitter in Anisotropic Photonic Crystal Structure (マイクロ波)
+480586	A Study on Topology Optimization Function Expansion Method for Dispersion Property of Photonic Crystal Waveguide Device
+480619	A NOVEL SPLINE-FUNCTION BEAM-PROPAGATION-METHOD (SF-BPM) FOR COMPUTER SIMULATION OF WAVE PROPAGATION IN PHOTONIC STRUCTU
+480777	Computational Photonics: Finite difference time domain (FDTD) formulation	10.1017/cbo9780511794247.012
+480815	A Novel Optical Beam Splitter Based on Photonic Crystals	10.1364/n3.2013.nsa3a.56
+481041	Theory and design of microwave photonic free-electron lasers	10.3990/1.9789036534581
+481226	Surface emitting terahertz Photonic Crystal Quantum Cascade Laser realized by Bragg boundary condition	10.1364/cleo_si.2012.ctu2b.4
+481627	Terahertz Wave Confinement in Pillar Photonic Crystal with a Tapered Waveguide and a Point Defect	10.1088/0256-307x/29/12/124205
+481672	Terahertz wave polarization splitter using full band-gap photonic crystals	10.1007/s10762-014-0131-7
+481711	Application of Extended Taylor Series based Finite Difference Method in photonics	10.1109/icton.2013.6603003
+481847	Computational Photonics: Beam propagation method (BPM)	10.1017/cbo9780511794247.013
+481871	Optical contrast analysis and reflectance optimization of photonic clusters: an analytical approach	10.1088/2040-8978/15/3/035701
+481985	Terahertz photonic crystal quantum cascade laser coupled to a second order Bragg vertical extractor	10.1109/cleoe-iqec.2013.6800781
+482249	THz Photonics Based on Organic Materials
+482498	Transmission properties of THz silicon photonic crystal fiber
+482502	Photonics Crystals: The Future of Microwave Signal Processing
+482609	Four-wavelength THz filter based on photonic crystal ring resonator
+483095	Highly accurate sensitivity analysis for photonic devices based on vector finite element method
+483188	Finite element time domain method with a unique coupled mesh system for electromagnatics and photonics
+483264	ic Bandpass Filter using Higher-Order Modes ofPhotonic Crystal Point Defect Cavity for Sub- Terahertz Bands
+483398	Compact waveguide bandpass filter employing two-dimensional metallic photonic crystals for millimeter to terahertz frequ
+483645	Polarization splitter in silicon-on-insulator photonic crystal; design and simulation	10.1364/fio.2015.ftu2b.5
+483977	Photonic crystal-structure for corrugated rectangular waveguide slow-wave structure	10.1109/ivec.2016.7561886
+484034	Phase change materials for emerging photonics	10.1364/cleo_qels.2016.ftu1a.5
+484349	The light splitter based on the octagonal photonic quasicrystals	10.1109/piers.2016.7734347
+484550	BPM Analysis of Integrated Photonic Devices	10.1002/9781119083405.ch5
+484574	Two Channel Thermally Tunable Band-Stop Filter for Wavelength Selective Switching Applications by Using 1D Ternary Super	10.1007/s10948-015-2969-x
+484837	Democratization of next-generation imaging, sensing, and diagnostics tools through computational photonics (Presentation	10.1117/12.2193960
+485045	A backward-wave photonic free-electron laser oscillator
+485264	A new topology optimization algorithm for photonic band gap structures
+485399	Exponential Krylov subspace time integration for nanophotonics applic- ations
+485439	Accuracy assessment of FDTD method for the analysis of nano-photonic structures
+485869	Quasi-continuous tuning in coupled cavity terahertz quantum cascade lasers with an integrated photonic lattice
+486031	Achieving high quality factor photonic crystal resonators consists of porous metal rods with nano scale porosity in the 
+486498	Optically controlled high-speed terahertz wave modulator based on the nonlinear compound lattice photonic crystal	10.2495/icie20130051
+486767	8-order filter based on 2-D photonic crystal with dual-mode microstrip resonators	10.1088/1757-899x/255/1/012020
+486806	Defect Line Terahertz Quantum Cascade Laser
+486875	Design of pseudo-elliptic bandpass filter using higher-order modes of photonic crystal point defect cavity for sub-terah	10.1109/mwsym.2015.7166815
+487003	Proposal and Design of metallic-photonic-crystal-resonator filters with attenuation poles using coupling matrix method	10.1109/piers.2016.7734791
+487153	The influence of structure parameters on terahertz wave filter based on photonic crystal ring cavity	10.5220/0005290600730076
+487173	Application of Genetic Algorithm for Optimization Photonic Crystals	10.22385/jctecs.v11i0.161
+487242	New Trends in Computational Photonics	10.1364/laop.2016.ltu5d.3
+487434	Design and analysis of beam splitters and GRIN lenses using 2D photonic crystals in silicon for telecommunications	10.1117/12.2055300
+487467	Techniques related to FDTD simulation for the analysis of circular photonic devices having angular periodic structures	10.1109/piers.2016.7734786
+487531	The Design of a New Photonic Crystal Splitter	10.2991/ipemec-15.2015.20
+487541	Focus on lasers, imaging, and photonics	10.1063/pt.3.3770
+487820	Liquid Sensing of Hexagonal Photonic Crystal Fibers for Terahertz Wave	10.3788/fgxb20194002.0272
+488015	Automated multi-hole optimization of photonic crystal nanocavity based on FEM simulation
+488288	Methods of Electromagnetic Simulation for the High-Efficient Analysis of Circular SubWavelength Photonic Structures and 
+488452	Efficient silicon photonic micro-antenna for waveguide-to-free-space coupling	10.1364/iprsn.2020.ith2h.4
+488483	Sb2S3 and Sb3Se3 as Next Generation Low Loss Phase Change Materials for Photonic Applications	10.1364/noma.2020.noth2c.3
+488582	Structured Illumination Microscopy Based on Silicon Nitride Photonic Integrated Circuits	10.1364/acpc.2020.t4d.2
+488627	A high-precision FEM scheme for modal analysis of photonic waveguides using high-order edge elements	10.1109/omn.2019.8925157
+488757	Investigation of complex nonlinear processes in systems with intense relativistic electron beams	10.1109/dcnair.2019.8875584
+488982	Designing optimal waveguide bends by using a memetic algorithm	10.1117/12.2540172
+488985	Research of Volume Free-Electron Laser with Photonic Crystal Structure for Operation in Sub-Terahertz Range	10.1109/irmmw-thz.2019.8874324
+489183	Design of GaAs-Photonic Crystal Based Polarization Splitter	10.1109/imicpw.2019.8933187
+489191	Higher-order numerical derivatives for photonic applications	10.1117/12.2568985
+489828	Defect engineering of phase-change materials for ultralow-power electronics and optoelectronics (Conference Presentation	10.1117/12.2518380
+489984	Advanced simulations of photonic structures by FDTD method
+490183	Design of a Hybrid Cladding Structure Photonic Crystal Fiber for OAM Modes Transmission
+490821	Photonic crystal waveguide for difference frequency generation in terahertz range	10.1088/1742-6596/1400/6/066050
+490901	Independent Control of Mode Selection and Power Extraction in Terahertz Quantum Cascade Lasers	10.1109/irmmw-thz.2019.8874227
+491023	Slow Wave Structure based on Defect Photonic Crystal Waveguide	10.1109/ivec.2019.8744801
+491134	Optimization of Volume Free-Electron Laser with Photonic Crystal Foil Grid Structure for Operation in Sub-Terahertz Rang	10.1109/ivec.2019.8745266
+491212	A Comparative Study of Modal Methods for Photonic and Plasmonic Structures	10.1109/ukrcon.2019.8879930
+491445	Matrix-Free Time Domain Gradient Smoothing Method With Stretched-Coordinates Perfectly Matched Layer for Analysis of Pho	10.1109/jlt.2020.3003431
+492120	PHOTONIC INTEGRATED CIRCUITS FOR SUPER-RESOLUTION OPTICAL MICROSCOPY
+492846	Study of Slow Wave Structure with Double Corrugated Waveguide Shielded by Photonic Crystals	10.1109/ivec.2019.8745009
+492857	RADIAL BASIS FUNCTION METHOD FOR COMPUTATIONAL PHOTONICS	10.37099/mtu.dc.etdr/1259
+492907	Design and Fabrication of 850GHz Defect Photonic Crystal Waveguide Slow Wave Structure	10.1109/ivec51707.2021.9722538
+492948	Ultrafast Optics: Sub-10-fs Timing for Ultrafast Electron Diffraction with THz-Driven Streak Camera (Laser Photonics Rev	10.1002/lpor.202170013
+493023	GeSbTe diffraction grating on a silicon waveguide	10.1109/pn50013.2020.9167032
+493430	ITO ENZ photonics: from modulators to optical limiters (Conference Presentation)	10.1117/12.2549578
+493469	Efficient Design and Experimental Verification of High-Q MPhC BPF for mm-Wave Applications	10.23919/eumc48046.2021.9338015
+493551	Accurate and efficient leap-frog beam propagation method for modeling micro and nanophotonic structures.	10.1364/ao.398025
+493669	Discontinuities in open photonic waveguides: Rigorous 3D modeling with the finite element method
+494139	University of Repository Design of Photonic Crystal Klystrons
+494164	Efficient mesh methods for calculation of integrated photonics problems	10.25210/armimp-2022-14
+494421	Optimization of the light coupling between metalens and photonic crystal resonators for robust on-chip microsystems	10.1364/cleo_at.2021.jtu3a.116
+494663	Phase change reconfigurable nanophotonics on a foundry-processed SOI platform	10.1109/ipc48725.2021.9593078
+495116	Power efficient, uniform TIRF illumination via a photonic lantern for quantitative super-resolution imaging	10.1117/12.2608193
+495367	Non-volatile photonic applications with phase-change materials	10.1117/12.2589497
+495450	Simulation of Gap Structure Optical Waveguide with Phase Change Materials	10.1109/apccas55924.2022.10090290
+495472	A multi-physics cellular automata model for simulating phase change photonics devices	10.1117/12.2594509
+495488	Next-generation phase change materials for programmable integrated photonics	10.1117/12.2617818
+495576	Phase-Change and Ovonic Materials (Third Edition)	10.1002/pssr.202200226
+495662	Transmission line photonic crystals: a comparison of Green's formalism, lumped circuit element model, and finite element	10.1016/b978-0-12-819388-4.00026-5
+495673	Threshold gain of coherently coupled aperiodic lattice Y lasers.	10.1364/ol.417552
+496104	Fourier Modal Method And Its Applications In Computational Nanophotonics Pdf Read
+496188	Correction to: Metaheuristics based tuning of robust PID controllers for controlling voltage and current on photonics an	10.1007/s11082-023-04794-w
+496363	Artificial Immune System Model for the Inverse Design of 2-D Photonic Crystal	10.1364/fio.2022.jw5a.62
+496628	Mode-locked semiconductor heterostructure lasers integrated with multilayer graphene	10.1109/irmmw-thz50927.2022.9895751
+496788	Optimization of Two-Dimensional Photonic Crystals with Artificial Bee Colony Algorithm	10.1109/nusod52207.2021.9541512
+496860	Optimal Design of Photonic Devices Using Coordinate Transformation Finite Element Beam Propagation Method	10.23919/ursigass57860.2023.10265357
+497013	Chemical Vapor Deposition of Sb2S3 as Optical Phase Change Material for Photonic Applications	10.1109/cas59036.2023.10303663
+497145	Optical Properties of Crystalline and Amorphous Gallium Monosulfide	10.1109/cas59036.2023.10303660
+497179	The Optical Path Method for the Problem of Oblique Incidence of a Plane Electromagnetic Wave on a Plane-Parallel Scatter	10.3390/math11020466
+497337	Small-scale online simulations in guided-wave photonics	10.1117/12.2612208
+497445	Programmable and reconfigurable silicon photonic circuits using the low-loss phase change material Sb2Se3 (Conference Pr	10.1117/12.2634035
+497673	Surface-emitting photonic crystal terahertz quantum cascade laser adopting uniform triangular prism photonic crystal wit	10.35848/1347-4065/ac5a00
+497793	Additive manufacturing of solid diffractive optical elements via near index matching
+497984	Numerical solutions to an inverse problem for a non-linear Helmholtz equation	10.48550/arxiv.2302.01475
+498559	Feature issue introduction: Phase Change Materials for Optics and Photonics	10.1364/ome.474034
+498599	Transient multi-THz spectroscopy of single and multilayer 2D perovskite single crystals	10.1109/irmmw-thz50927.2022.9895584
+498854	Finite Volume Based Full Vectorial Modesolver for Micro Structured Fibers and Plasmonic Waveguides	10.1109/wocc61718.2024.10786086
+498881	Derivative-free optimization for optical chirality enhancement	10.1051/epjconf/202430905005
+499014	Antimony trisulfide programmable photonics	10.1117/12.2633252
+499099	Investigation of photonic crystal structure for staggered double grating slow wave structure	10.1109/ivec56627.2023.10157757
+499119	The Method of Optical Paths for the Numerical Solution of Integrated Photonics Problems	10.1134/s0965542523060040
+499154	Antimony sulphide: programmable photonics and beyond	10.1117/12.3028531
+499177	G-band Traveling Wave Tube Based on the Elliptical Pillar Defect Photonic Crystal	10.1109/ivec56627.2023.10157053
+499186	Lens-free photonic integrated circuit for sub-diffraction resolution and large field-of-view fluorescence imaging	10.1117/12.3043103
+499285	Investigation of Low Bend Loss in THz Photonic Crystal Waveguides	10.1109/icicn59530.2023.10393128
+499339	Switchable waveguide mode converter based on phase change material	10.1117/12.2662230
+499526	Epsilon-Near-Zero Material based C-Band Electro-absorption Modulator for Integrated Nanophotonic Systems	10.1109/gcon58516.2023.10183536
+499557	Design and Optimization of 2D Photonic Crystal Based Compact All Optical T Splitter for Photonic Integrated Circuits	10.2528/pierm23080801
+499578	Design of power beam splitter based on photonic crystal waveguide	10.1117/12.2674027
+499611	Continuous-wave terahertz quantum cascade lasers based on quasi-flatband BIC and 2D dual-patch arrays.	10.1364/oe.564176
+499621	Optical Characterization of Low-loss Phase Change Material Sb2S3 Based on Quantitative Phase Microscopy	10.1109/piers59004.2023.10221329
+499884	Tuneable modulating metasurface at visible and near-IR wavelengths	10.1117/12.3000623
+500405	Modal Analysis of Planar Waveguides Based on the Immersed Interface Method	10.7498/aps.72.20230595
+500625	Nonlinear conversion in lithium niobate slotted photonic crystal waveguides for terahertz photonic applications	10.1016/j.optcom.2025.132268
+500856	Three-Dimensional Sparse Lattices for High-Throughput Fluorescence Microscopy	10.1364/isa.2024.im3g.2
+501034	Temporal Reflection in a Nonlinear Photonic Integrated Circuit	10.1109/cleo/europe-eqec65582.2025.11109960
+501378	Design of beam splitters by using double defect layered 1D quaternary photonic band gap structures	10.1007/s12596-024-01830-0
+501543	One-dimensional photonic crystal-loaded strategy for traveling wave tubes	10.1080/09205071.2025.2475921
+501669	Full-core antimony sulfide platform for reconfigurable on-chip photonics.	10.1364/ol.577678
+501779	High-Power Terahertz Photonic Crystal Surface-Emitting Laser with High Beam Quality	10.3390/photonics11020150
+501931	Unravelling and circumventing failure mechanisms in chalcogenide optical phase change materials
+502038	Photonics with phase-change materials: theoretical and computational perspectives	10.1117/12.3065447
+502215	On-chip reconfigurable mode converter by rectangle Sb2S3 inlaid in 4H-SiC	10.1117/12.3032359
+502451	Optical Properties of GeTe/Sb2Te3-Based Phase-Change Memory Heterostructures Grown by Pulsed Laser Deposition	10.1002/pssr.202500492
+502543	W-Band Sapphire Dielectric Waveguide for Coupling Sub-THz Signals Generated by Optical Difference Frequency Generation D	10.1109/icramet67419.2025.11350125
+502635	Coupled-mode theory for astrophotonics
+502641	Bridging Guided Waves and Non-Diffractive Free Space Waves	10.1109/metamaterials65622.2025.11174174
+502842	Ultra-low loss compact active TM mode pass polarizer using phase change material in silicon waveguide	10.1088/2040-8986/ad3ced
+502910	Application of Deterministic Optimization Methods for the Design Photonic Crystal Waveguide Fragments with Bends	10.3103/s1060992x25602301
+503042	Intensity Control in Y Branch Power Splitters using Structural Distortions in Photonic Band Gap (PBG) Lattice Structures	10.1109/icosec67334.2025.11459624
+503163	Designing a Switchable High-Optical- Contrast Material Platform for Visible Reconfigurable Nanophotonics	10.1109/led.2024.3411011
+503816	Amplitude and phase controlled photonic chip for dual-color structured illumination microscopy, HiLo microscopy, and pro	10.1117/12.3080756
+504206	Integration of Photonic Crystals with Terahertz for Next-Generation Analytical Imaging and Biosensing: A Review	10.1016/j.aca.2026.345771
+504711	Comparison of GST and Sb2S3 Phase Change Materials for Reconfigurable Integrated Mid-Infrared Supercontinuum Sources	10.1364/mics.2024.mtu5c.4
+504877	Photonic Crystal Structures for Terahertz Technologies: Advances, Challenges and Future Directions	10.30919/es2190
+504999	Design of beam splitters with different beam splitting ratios by using double defect layered 1D ternary photonic band ga	10.1007/s12596-024-01990-z
+505123	Novel Finite Element Complex Domain Beam Propagation Method for Photonic Devices	10.1109/icton62926.2024.10647900
+505374	Tunable Filtering via Lossy Mode Resonance in Integrated Photonics	10.3390/photonics12111086
+505454	A Multi-Parameter Tunable and Compact Plasmon Modulator in the Near-Infrared Spectrum	10.3390/photonics11060530
+505620	Sb2S3-Based Reconfigurable Optical Filter Cavity for Applications in the Visible and Infrared Spectrum	10.1002/adpr.202500309
+506204	The Changing Face of Phase Change Photonics	10.1364/aop.566688
+507160	2D photonic-crystal-type surface relief grating for light with an azimuth angle	10.1007/s10043-024-00892-6
+507566	Visible-light modulators and power limitators based on spin crossover material thin films	10.1117/12.3042766
+507590	Terahertz Hybrid Waveguides: Design Optimization for Bandwidth, Loss, and Dispersion	10.1109/access.2026.3691367
+507717	Full Vectorial Mode Solver Based on Perfectly Matched Layer Mode Expansion	10.1109/jphot.2026.3694199
+508459	Research on ultra-wideband Terahertz transmission lines based on silicon photonic crystals	10.1016/j.rineng.2026.110050
+508571	Photonic Crystal Temperature Sensors Based on the Terahertz Band	10.12677/cmp.2026.151001
+508708	Machine Learning Prediction of Global Photonic Bandgaps in GaN Visible Topological PhCs with Triangular Holes	10.7567/ssdm.2025.h-2-02
+508922	Two-Dimensional Tophat-Like Beam Generation Using Integrated Photonics Chip	10.1364/cleo_at.2025.jps100_39
+509190	Study on Efficient Propagation Analysis for Photonic Device Optimization Utilizing Structural Symmetry	10.23919/oecc/psc62146.2025.11111277
+509217	Ge2Sb2Se4 Te Phase Change Material Monolithic Platform for Integrated Photonics	10.1364/cleo_si.2024.sm2o.3
+509691	Experimental Evaluation of Retro-Directivity in Curved Photonic Crystal Resonator at Sub-Terahertz	10.1109/irmmw-thz60956.2024.10697763
+509733	Integrated photonic chip for structured light pattern generation in microscopy	10.1117/12.3043623
+509786	A photonic integrated circuit for 2D/3D structured illumination microscopy	10.1117/12.3080314
+510026	Continuous electrical tuning of reflectivity using phase-change materials	10.1063/5.0308633
+510100	Numerical Simulation for Modeling Beam Dynamics in Structured Optical Systems	10.1364/jsapo.2025.7a_n204_9
+510348	Lossless resistive micro-heater design for reconfigurable phase-change photonics	10.1364/ol.597158
+510356	Designing an optimal photonic crystal fabric structure using FDTD and evolutionary algorithms for visible light applicat	10.1117/12.3094146
+510553	And Yet Another FEM-Based Mode Solver for Dielectric Waveguides
+510597	Characterizing optical and geometrical properties of semiconductor thin films with a split-step angular spectrum approac	10.1117/12.3043608
+510888	High-accuracy eigenmode computation in slab waveguides with arbitrary material profiles: a transfer matrix approach.	10.1364/oe.576647
+511216	Near-IR Ultra-High-Contrast Optical Switch Based on AIST Multilayer Fabry-Perot Stacks	10.1109/edtm65772.2026.11496916
+511243	First-Principles Thermodynamic Analysis of Ternary Chalcogenide Phase Change Materials
+511256	Design of W-Band Pillbox Window with Impedance Matching Section for Photonic Crystal (PhC) Based High-Power Source	10.1109/mapcon65020.2025.11426497
+511270	Electrical switch of phase change materials: toward the control of crystallinity for multi-level reconfigurable nanophot	10.1117/12.3027437
+511455	Coded Corner Reflector for Angular Sensing	10.1109/icmmts62835.2025.10926036
+511506	Design and manufacture of a photonic crystal light sail	10.1117/1.jnp.19.046008
+511940	Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb$_2$S$_3$ from Machine Learning
+512355	Computational Vision Framework for In-Line Prediction of CMOS/CCD Imaging Performance via Spatial Frequency Response and	10.1166/jno.2025.3802
+512362	Designing a Low-Loss Phase Change Material Platform for High-Performance Tunable Photonic Multi-Level Devices	10.1109/led.2025.3650589
+514302	Descent Topological Gradient Optimization Algorithm Applied to 1D and 2D Charged Photonic Crystals	10.4236/jamp.2025.137137
+514424	Integrated Electro-Optic Thin-Film Lithium Niobate THz Wave Sensor	10.1109/irmmw-thz61557.2025.11319664
+514986	Compact TM-pass polarizer based on a slot-assisted hollow hybrid plasmonic waveguide.	10.1364/ao.562184
+515233	Augmenting Out-of-Depth Visibility with Planar Photonic Chips: A Step Toward Ultrahigh Depth-of-Field Applications	10.1021/acsphotonics.5c01040
+515300	Low-Loss Switchable Topological Photonic Crystal Enabled by Submicron-Scale Patterning and Phase-Change of Sb 2 Se 3	10.1021/acsphotonics.5c03107
+515394	Phase-engineered photonic-crystal cavities empowering high-brightness terahertz quantum cascade surface-emitting lasers	10.1117/12.3046366
+519987	Low loss switchable topological photonic crystal enabled by submicron-scale patterning and phase-change of Sb2Se3	10.1021/acsphotonics.5c03107.s001
+521751	Distributed optical proximity correction with deep-learning lithographic model for i-line photolithography	10.1117/12.2593408
+529824	Microstructural design of 2D and 3D photonic crystals via topology optimization
+529997	Optimizing the Maximum Rate of Normalized Power of Terahertz Switch Constant State Based on Photonic Crystals
+530087	Design of Narrowband Band-Pass Filters with Inductive Posts using Metallic Photonic Crystal Waveguide in Quasi-Millimete
+531104	Imaging photonic crystals using hemispherical digital condensers and phase-recovery techniques.	10.1364/ao.57.003756
+531995	Microstructured sapphire shaped crystals for anitiresonant and bandgap terahertz waveguiding	10.1051/epjconf/201819509003
+532473	Epsilon-Near-Zero Based Electro-Optical and All-Optical Modulator for Intensity and Phase Modulation	10.1109/oecc56963.2023.10209693
+532480	Non-Volatile Indium Tin Oxide Electro-Optic Switch	10.1109/group4.2019.8853921
+532512	Dual-Wavelength Broadband ENZ Optical Modulator Operating at 850 nm and 1550 nm	10.1364/fio.2025.jw4a.53
+532529	Mid-infrared optical waveguide modulator based on the epsilon-near-zero effect of ITO	10.1109/cleopr.2015.7376524
+532559	Epsilon-Near-Zero Material based Dual-Polarization On-Chip Electro-Optic Modulator	10.1364/fio.2023.jm7a.66
+532608	High-Mobility Transparent Conducting Oxides for Compact Epsilon-Near-Zero Silicon Integrated Optical Modulators	10.1364/fio.2017.jw3a.46
+532698	Modeling Epsilon-Near-Zero Plasmonic Electro-Optic Modulators	10.1109/pn66844.2025.11097082
+532900	High TM Mode Transmission by Subwavelength-Gratings-Modified-Slab Ridge Waveguide	10.1109/acp/ipoc63121.2024.10809657
+533927	Exceptional points in coupled microdisk THz quantum cascade lasers	10.1109/cleoe-iqec.2013.6800779
+534934	Dispersion Engineering and Low-Loss Optimization of Footprint-Efficient and Rotationally Asymmetric Resonators	10.1364/cleo_at.2023.jw2a.68
+535785	Reducing loss and crosstalk in two-mode ridge waveguide bend by step-like thickness structuring	10.1117/12.2621293
+536281	Resonant mode calculation method for extremely large-scale optical ring resonators.	10.1364/oe.528452
+537077	Design of Photonic Quasicrystal Mirrors Using Adjoint Shape Optimization	10.1364/fio.2018.jw3a.53
+544176	Hetero-Structure Photonic Crystal Demultiplexer Based on Ultra-Low Refractive Index Nanowires: Towards Temperature-Insen	10.1364/meta.2006.wd12
+544905	Optimization in the design of photonic integrated devices	10.1364/oam.1990.fjj3
+545186	An Explicit Finite Difference Beam Propagation Method: Application to Semiconductor Rib Waveguide Analysis	10.1364/ipr.1990.tue12
+545949	ON THE SIMULATION OFGUIDED-WAVE PHOTONIC BAND GAP FILTERS
+546069	Application of Photonic Crystal Systems to Electron Acceleration
+546350	Design and Optimization of Photonic Devices by use of the Finite Element Method	10.1142/9789812776280_0039
+546504	Terahertz spectroscopy of silicon micromachined three-dimensional photonic bandgap crystal	10.1007/978-3-642-85176-6_102
+546514	HIGH ENERGY ELECTRONS AND SYNCHROTRON RADIATION FROM A PHOTONIC BAND-GAP FIBER ACCELERATOR	10.1142/9789812777447_0024
+546518	New directions in photonics simulation: Lanczos recursion and finite-difference time-domain
+546533	24pWG-3 "THz wave generation in the photonic crystal cavity by difference frequency mixing"
+546759	광소자의 해석을 위한 효율적인 3차원 광전파방법 ( Efficient 3-D Beam Propagation Algorithm for Application Photonic Devices Analysis )
+546908	광소자의 설계 및 분석을 위한 효율적이며 안정적인 광전파법 ( An Efficient and Stable Beam Propagation Method for Application to Photonic Device An
+546945	Invited to the Session: "Advances in FDTD" organized by Dr. S. C. Hagness in PIERS 2000 MODELING OF PHOTONIC BANDGAP (PB
+547163	Coherent THz wave generation by photomixing in photonic crystal cavity	10.1109/cleopr.2001.967793
+547237	An Iterative Bidirectional Beam Propagation Method for Multi-Interface Reflective Photonic Devices	10.1364/ipr.1999.rtul2
+547280	High-Accuracy Finite Difference Equations for Simulation of Photonic Structures	10.1364/ipr.1999.rtui1
+547290	Use of Eigenfield as the incident fields in finite-difference time-domain analysis of photonic-bandgap waveguide devices	10.1364/ipr.2000.ithi15
+547486	Performance of the wide-angle beam propagation method with optimized transparent boundary conditions for numerical simul	10.1117/12.373604
+547892	Simulation of planar intergrated photonics devices with the finite-difference time-domain method	10.1364/oam.1991.mpp2
+548099	Rigorous analysis of photonic devices by using the finite element method	10.1109/edmo.2000.919053
+548154	Bidirectional beam propagation modeling of photonic structures based on mode expansion and matching	10.1117/12.174981
+548380	Multiple Order Delay Holograms for Polarization and Color Selectivity	10.1364/domo.1996.dthb.2
+548390	Comprehensive device simulation via solution of the 2-D Helmholtz equation	10.1364/oam.1992.mw4
+548486	Synthesis of photonic devices by inverse scattering techniques	10.1117/12.345525
+548536	[특집-Nano Photonics 기술]THz 광결정 수동소자
+548614	On the simulation photonic band gap Filters
+549003	Random Dielectric Photonic Structures for Accelerating Particles
+549149	2-D THz photonic crystals fabricated by Deep Reactive Ion Etching in Si
+549217	Application of Photonic Band Gap Structures in High Power Microwave Sources
+549290	UsingPhotonic Crystals tocreate aQuantumCascade Lasers atTerahertz Wavelengths
+549300	Transmission mechanisms of waveguide bends in two-dimensional photonic crystals
+549316	Application of planar photonic-bandgap structure in microwave&millimeter-wave IC
+549409	Simulation and Optimization of Photonic Crystals Using the Multiple Multipole Program	10.1201/9781420026627.ch4
+549460	Lowpass Filter Design For Eliminate The Harmonic Signals Using Photonic Bandgap Structure
+549496	High-Order Accuracy Methods for the Modeling and Design of Microoptics and Photonic Devices
+549687	Tuning of transmission characteristics with double layer metallic photonic crystals in the sub-THz region
+549812	Design , Fabrication and Optical Characterisation of Photonic Crystal based Quantum Cascade Lasers at Terahertz Frequenc	10.1109/cleopr.2005.1569679
+549889	Development and application of full-wave time-domain numerical modeling techniques for the analysis of linear and nonlin
+549940	THz generation in one dimensional photonic crystal structures	10.1364/iqec.2004.ithg10
+550050	Developments in FDTD as applied to photonics	10.1364/ipra.2006.itua1
+550083	Photonic Crystals in the Terahertz Region	10.1007/978-3-540-40032-5_13
+550144	Using evolutionary algorithms for designing photonic crystals	10.1109/cleo.2005.202167
+550146	Applied Grid Computing: Optimisation of Photonic Devices	10.1007/978-3-540-45209-6_76
+550188	Air hole photonic crystal beamsplitters integrated in ridge waveguide	10.1049/cp:20050434
+550291	A New Time Domain Full-Band Method Using Orthogonal Edge Basis Functions for Photonics Applications	10.1364/fio.2005.fwi8
+550311	Optimized planar photonic crystal waveguide 60/spl deg/ bend with more than 200 nm wide 1-dB transmission bandwidth	10.1109/ofc.2005.192724
+550402	Efficient photonic crystal power-splitter	10.1364/fio.2004.fwh27
+550457	Строгий анализ структур типа Photonic Bandgap с прямоугольными координатными границами	10.20535/s0021347003120021
+550496	Ill-conditioning of the finite-difference beam-propagation-method for the numerical modeling of photonic structures	10.1117/12.525563
+550556	Lens design with planar 1D photonic crystal	10.1117/12.567522
+550587	Reflex klystron using photonic crystal	10.1109/ivelec.2004.1316229
+550640	Two-dimensional photonic crystal polarization splitter	10.1117/12.575424
+550667	Two-dimensional photonic crystal beamsplitters	10.1109/cleopr.2003.1274782
+550670	Terahertz-regime realization and optical characterization of two-dimensional photonic crystal waveguides on a silicon-on	10.1117/12.507762
+550720	Envelope ADI-FDTD method with PML boundary condition for photonic simulations	10.1117/12.444958
+550804	Using photonic crystals to create a quantum cascade lasers at terahertz wavelengths	10.1109/cleoe.2005.1568361
+550829	Experimental Demonstration of Hybrid Lattice Photonic Crystal Directional Couplers as Wavelength Selective Filters	10.1364/ipra.2005.itue3
+550904	Optical switching of 1-D microstrip photonic bandgap structures	10.1109/icmmt.2002.1187868
+551016	Software package for the analysis, modeling and representation of polarization-dependent properties in photonics devices	10.1117/12.498658
+551306	In search of highly effective modeling tools for the CAD of photonic devices and components	10.1117/12.447649
+551608	Optimized Photonic Crystal Accelerating Cavities
+552031	A Modeling of Photonic Crystal Fiber with a Boundary Integral Equations
+552206	Simulation and Design of the Photonic Crystal Microwave Accelerating Structure
+552254	Propagation Characteristic of 2D Triangular Lattice Photonic Crysta in THz Range
+552297	Characteristic Analysis of Photonic Crystal Resonant Cavity in the Terahertz Region	10.1007/s11801-008-7094-7
+552312	Energy Efficiency of Laser-Driven Linear Accelerator Based on Photonic Crystal Fiber
+552463	Photonic crystal waveguides based active and passive devices for phased array antenna systems
+552469	One-dimensional Photonic Crystal with Large Band Gaps Designed by Annealing-Genetic Algorithm
+552486	Designing the emission of THz Quantum Cascade Lasers with surface plasmon photonic structures.
+552492	Design and Analysis of Microstrip Multi-Channeled Filter Using Photonic Crystal Branchy Defect
+552581	A physics based rank revealing multiplication scheme for the fast analysis of photonic crystal devices
+552623	A Novel Source Formulation for the Analysis of Photonic Crystal Microstrip Structure Using PML-FDTD Method
+552727	Fabrication of topology optimized photonic crystal waveguide Z-bend displaying large bandwidth with very low bend loss
+552809	Photonic Crystal Power Substrate for Wideband Suppression of Power / Ground Bounce Noise and Radiated Emission in High-s
+552833	Genetic Algorithm Optimization ofaCPW-FedOn-Chip Slot LoopAntenna on Photonic Crystal Substrate UsingSilicon Micromachin
+552886	Investigation of Band-Pass Filters Based on 2-D Photonic Crystal	10.1109/crmico.2007.4368812
+552887	Microstrip models of bandpass filters based on 2D-photonic crystals	10.1109/crmico.2008.4676472
+552975	Highly Tunable Waveguides and Bends Based on Graded Photonic Crystals	10.1364/nano.2006.nwa4
+553355	Mode solvers and mode expansion methods for integrated photonics	10.1109/mmet.2008.4580901
+553602	ADI schemes for time-domain simulation of 2-D photonic structures	10.1364/ipr.2004.ifa4
+553625	Mathematical simulation of nonlinear waveguiding systems based on 2D photonic crystals	10.3103/s0027134908030053
+553664	Application of PSTD with UPML boundary condition for modeling photonic integrated device	10.1109/apmc.2005.1606764
+553778	Photonic band gap waveguide simulation using FETD- and FEFD- methods with multimodal boundary terminations	10.1049/cp:20040485
+553830	Dispersion and stability analysis for a finite difference beam propagation method.	10.1364/oe.16.008755
+553981	Optimal design of two-dimensional photonic crystal polarization splitters	10.7498/aps.54.2358
+554032	Research of metal-dielectric photonic crystal accelerating structures	10.1109/icmmt.2008.4540758
+554251	Application of the multiple-scattering method to analysis of systems with semi-infinite photonic waveguides.	10.1364/josaa.24.003309
+554623	hp-Finite element method for photonics applications
+554630	Wakefields in Photonic Crystal Accelerator Cavities
+554640	Robust Optimization of Aperiodic Photonic Structures
+554660	Photonic Crystal Structures for Particle Acceleration
+554719	A New Cavity Defect for Terahertz Photonic Crystal Slabs
+554843	Novel Multiresolution Time Domain Analysis for Photonic Devices
+554891	Characteristic of 2D square lattice photonic crystal in THz range
+554907	Preliminary studies on the photonic crystal accelerating structure
+555137	Photonic Crystals for a Handheld THz Source: The photonic Free-Electron Laser
+555216	Propagation Characteristic of 2D Triangular Lattice Photonic Crystal in THz Range
+555574	A time domain vector finite element method for the full wave simulation of nonlinear photonic devices
+555709	Genetic algorithm searching of one-dimensional photonic crystal with broad band gap based on pixel-filled-in method*
+555875	A fast full-wave analysis of electromagnetic wave propagation in large 3D photonic bandgap structures	10.1109/aps.2007.4395975
+555907	Quantum-cascade photonic crystal laser	10.1109/icimw.2008.4665458
+555930	Photonic Crystal Reflection Prisms	10.1109/cleo.2007.4452843
+556063	THz photonic crystal waveguide coupled cavities	10.1109/cleo.2008.4551730
+556280	Flexible Modeling Approaches for Nanophotonics	10.1364/ipnra.2008.imf5
+556335	Topology Optimization for Photonic Crystal Waveguide Bends with Wide and Flat Bandwidths in Air-Bride type Photonic Crys	10.1109/cleo.2007.4453204
+556394	Rod shape optimization in photonic crystal bends by the finite element method	10.1117/12.782348
+556398	Monolithic photonic crystal quantum-cascade laser	10.1088/1742-6596/193/1/012061
+556571	In-plane and surface emitting high performance THz pillar type photonic crystal lasers with complete photonic bandgaps	10.1109/cleoe-eqec.2009.5192585
+556589	A new method for optimization of a photonic crystal waveguide termination	10.1117/12.851555
+556611	Surface-emitting photonic crystal terahertz semiconductor lasers	10.1364/cleo.2009.cthh6
+556685	Design of triangular lattice photonic crystals using genetic algorithms	10.7498/aps.56.927
+556752	Time Domain FD-BPM for Calculating Pulse Propagation Properties of MMI Device with Photonic Crystal Structure	10.1109/cjmw.2008.4772364
+556763	THz photonic-crystal lasers with boundary-conditions control	10.1109/cleo.2008.4551300
+556768	Low divergence, single-lobed, surface emission from THz photonic-crystal quantum cascade lasers	10.1364/cleo.2009.cpdb5
+556947	Inverse design beyond photonic crystals: an introduction to scattering optical elements	10.1117/12.699642
+557047	Online tuning of active photonic crystal quantum-cascade lasers	10.1109/cleoe-eqec.2009.5191965
+557071	Design of single-mode polarization splitter with a configuration of asymmetric Y-junction in two-dimensional honeycomb p	10.1117/12.734898
+557202	Photonic crystals with a complete bandgap for TM-modes used as resonators for terahertz quantum-cascade lasers	10.1109/cleoe-iqec.2007.4386621
+557495	Photonic Band-gap Materials for Particle Acceleration
+557789	Study on the via of high-impedance surface photonic bandgap structure
+558072	One-Dimensional Photonic Crystal with Large Band Gaps Designed by Genetic Algorithm
+558195	Potentials of 1D-Photonic Crystal Written on Sub-Wavelength Diameter Fibre for THz Sensing
+558262	Optimization of nanophotonic structures by using genetic algoritms and evolutionary strategies
+558278	Transmission characteristic of terahertz wave band in 2D honey-comb lattice 2D photonic crystal
+558310	FREE ELECTRON LASER WITH A ” GRID ” PHOTONIC CRYSTAL WITH VARIABLE PERIOD : THEORY AND EXPERIMENT
+559074	Three-dimensional photonic crystal demultiplexers	10.1117/12.816987
+559128	Design of self-collimating photonic crystal polarization beam splitter	10.1117/12.840118
+559179	Photonic crystals for on-off switching of sub-terahertz electromagnetic waves	10.1109/icimw.2008.4665419
+559585	Pulse propagation in photonic crystal Multimode Interference waveguides using time doma in beam-propagation method	10.1109/mwsym.2009.5165698
+562595	Laser Induced Reversible Phase Transition of Sb2S3 for Tunable Nanophotonics	10.1364/cleo_si.2024.sm2o.7
+562627	Phase-change materials for reconfigurable nanophotonic structures	10.1117/12.2633834
+562664	Programmable multilevel nanophotonics with chalcogenide phase-change materials	10.1117/12.3010496
+564157	Polarization conversion characteristics of a triangular dielectric waveguide
+564276	Investigation for all polarization conversions of the guided-modes in a bending waveguide	10.1016/j.optcom.2017.09.040
+564292	PE-10 Efficient Optical Mode Conversion Induced by MSSW in 3-Dimensional Optical Waveguide
+564535	POLARIZATION CONVERSION DEVICE BASED ON A WAVEGUIDE WITH PINS	10.31219/osf.io/whqu2
+564701	Polarization Conversions In Dielectric Strip Waveguides	10.1117/12.978426
+564783	Inverse designed arbitrary fiber mode convertors with high efficiency for OAM generations and MDM applications	10.1364/cleo_si.2021.sm1p.2
+564811	Projecting a Wide Surface-Normal Gaussian Beam from an Apodised Grating Supporting Spatially-Broad Standing Wave Resonan	10.1364/cleo_si.2020.sf1j.1
+564868	Vectorial beam propagation simulation of a novel polarization conversion waveguide structure	10.1117/12.201979
+564877	Basic operation mechanisms of phase-front accelerators	10.1364/ipr.1990.tuh3
+565104	The Effect of Metal Thickness on Si Wire to Plasmonic Slot Waveguide Mode Conversion	10.19113/sdufbed.88342
+565110	Conservation of Orbital Angular Momentum and Polarization through Biological Waveguides	10.1117/12.2593851
+565196	General condition of unidirectional mode conversion in periodic waveguide	10.1088/2040-8986/aaec24
+565374	Inverse design and demonstration of on-chip laser-driven particle accelerators (Conference Presentation)	10.1117/12.2546237
+565609	Efficient algorithm for scalar to full-vectorial mode conversion in optical waveguides.	10.1364/ao.568670
+565748	Adiabatic perturbation theory for mode analysis in optical waveguides with large index variations without eigen value de	10.1364/oe.558844
+565894	Isotropically resolved label-free tomographic imaging based on tomographic moulds for optical trapping	10.1038/s41377-021-00535-4
+566191	Efficient numerical calculation method for eigenmodes of diluted waveguide	10.1117/12.3074175
+566544	Correction to: Nanophotonics and Machine Learning	10.1007/978-3-031-20473-9_7
+566644	Photonic Band Gap resonators for microwave applications
+566649	large bandwidth 60o bend in photonic crystal waveguides
+566726	Guided wave photonic band gap filters for space applications
+567736	Nonlinear Photon Sieves for High-Fidelity Wavefront Engineering (Laser Photonics Rev. 19(22)/2025)	10.1002/lpor.70549
+568436	Supplementary document for Metrology in Nanophotonics using Quantitative Phase Imaging - 4402325.pdf	10.6084/m9.figshare.11673534.v1
+568836	Inverse Design of Long-range Intensity Correlations in Scattering Media	10.1364/fio.2018.jtu2a.101
+568969	Evolutionary optimization of nanophotonic multilayered structures
+569159	A Multi-frequency Finite-difference Frequency-domain Algorithm for Active Nanophotonic Device Simulations	10.1364/cleo_qels.2017.ftu3h.2
+569303	Advancements in Computational Nanophotonics: FDFD and DtN	10.1364/iprsn.2013.im2b.1
+569431	Photonic hook switch: two photon polymerisation experiment protocol	10.24108/preprints-3112464
+569479	A 2-layer, 0.7μm-pitch Dual Photodiode Pixel CMOS Image Sensors with Metaphotonic Color Router	10.1109/iedm50572.2025.11353616
+569491	Highly Tailored Computational Electromagnetics Methods for Nanophotonic Design and Discovery Dirichlet-to-Neumann maps i
+569532	Merging Nanophotonics with Optical Fibers through 3D Nanoprinting: a novel platform for flexible beam manipulation
+569798	Propagation Characteristics ofTwo-Dimensional Photonic Crystals intheTerahertz Range	10.1007/s00340-006-2529-y
+569981	Programmable and switchable nanophotonics using ultralow-loss phase change materials	10.1117/12.2661041
+570080	Tailoring phase change materials for nanophotonic applications	10.1117/12.2661125
+570089	Phase-change Nanophotonics
+572626	Ultra-compact plasmonic wave splitter in NIR domain	10.1109/metamaterials.2017.8107844
+572756	Revisable Tuning of Tamm Plasmon Polaritons	10.1364/jsapo.2024.19a_p08_6
+573170	Miniaturization of spectrometer based on a current-detecting surface plasmon resonance sensor	10.1299/jsmermd.2025.1a2-o01
+574741	Ultra-small on-chip polarization splitters in hybrid plasmonic waveguides	10.1364/fio.2015.fw5c.1
+575651	Based on High-Level Reflectivity Thin Film Spatial Demultiplexer Research
+576226	Compact waveguide bend implemented by a subwavelength Mikaelian lens	10.1364/ol.599943
+577900	Vertical Plasmonic Electro-Absorption Modulator Based on Transparent Conductive Oxides	10.1364/fio.2025.fm5e.6
+578091	Computer microwave diagnostic system for measurement of parameters of sandwich-like micro- and nano-structures	10.1109/crmico.2008.4676559
+585055	Development of the differential method associated with the Fast Fourier Factorization for the modelization of photonic d	10.70675/0f20f156z4911z441czb987z4e45a0d44a41
+585096	Massive parallel photonic jets in guided optics
+586758	Efficient cascaded wavelength conversion under two-peak Stark-chirped rapid adiabatic passage via grating structures	10.1016/j.rinp.2021.104524
+587771	Application des fibres creuses à cristal photonique pour la réalisation de résonateurs micro-ondes et de guides d’onde t
+588297	Numerical solution to modal field equation with a finite difference beam propagation method: application to Bragg fiber	10.1117/12.481183
+588890	Electrical Control of Multilevel Optical Reflectivity in Phase-Change Materials	10.1117/12.3097360
+591061	Integrable cascaded frequency conversion using the time rescaling shortcut to adiabaticity
+592538	Façonnage rapide de front d'onde pour la microscopie non linéaire en profondeur	10.70675/01201b09z2eaaz4e92zae17za940fe36a425
+597148	Study of the Structure of Composite Materials Based on PbSb2Te4 Obtained by the Czochralski Method	10.1134/s1087659624600467
+598837	Neural networks as a statistical model for optical scatterometry	10.1364/domo.1998.dtha.4
+608838	A compact polarization splitter utilizing directional coupler with left-handed material	10.1016/j.ijleo.2011.08.004
+609151	A High-Performance Circular Polarizer	10.1109/icocn63276.2024.10648563
+610816	Two bandpass filters with absorbing materials (A)
+612158	Tunable multi-channel optical filter based on the near-infrared ultralow-loss phase change material Sb2Se3.	10.1364/oe.586098
+613186	Photonic Crystal Millimetre Wave and Terahertz Waveguides and Functional Components

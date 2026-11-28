@@ -1,0 +1,907 @@
+435	Measurement of interfacial processes at electrode surfaces with the electrochemical quartz crystal microbalance	10.1021/cr00014a006
+488	Quartz crystal microbalance setup for frequency and Q-factor measurements in gaseous and liquid environments	10.1063/1.1145396
+2536	A review of MEMS oscillators for frequency reference and timing applications	10.1088/0960-1317/22/1/013001
+3667	Effects of Some Organic Additives on Lithium Deposition in Propylene Carbonate	10.1149/1.1516770
+3874	A simple setup to simultaneously measure the resonant frequency and the absolute dissipation factor of a quartz crystal 	10.1063/1.1147494
+4048	QCM Operation in Liquids:  An Explanation of Measured Variations in Frequency and Q Factor with Liquid Conductivity	10.1021/ac951203m
+4126	High-performance crystal oscillator circuits: theory and application	10.1109/4.318
+4936	Hawking spectrum and high frequency dispersion.	10.1103/physrevd.54.1568
+6917	Aluminum Corrosion in Lithium Batteries An Investigation Using the Electrochemical Quartz Crystal Microbalance	10.1149/1.1394077
+9408	The acceleration sensitivity of quartz crystal oscillators: a review	10.1109/freq.1987.201053
+10019	Quartz Crystal Microbalance Electronic Interfacing Systems: A Review	10.3390/s17122799
+10611	Acoustic Black Hole in a Stationary Hydrodynamic Flow of Microcavity Polaritons	10.1103/physrevlett.114.036402
+10921	Black holes in Einstein-aether theory	10.1088/0264-9381/23/18/009
+10982	Calibration of the Electrochemical Quartz Crystal Microbalance	10.1149/1.2086033
+11318	Influence of Roughness on the Admittance of the Quartz Crystal Microbalance Immersed in Liquids	10.1021/ac0107610
+11714	Quartz Crystal Resonators and Oscillators - For Frequency Control and Timing Applications - A Tutorial	10.13140/2.1.2134.0962
+12236	High-Precision D-Band FMCW-Radar Sensor Based on a Wideband SiGe-Transceiver MMIC	10.1109/tmtt.2014.2365460
+13050	Spread spectrum communications using chirp signals	10.1109/eurcom.2000.874794
+13760	Characteristics and Sources of Phase Noise in Stable Oscillators	10.1109/freq.1987.201009
+13916	The Study of Surface Film Formation on Noble-Metal Electrodes in Alkyl Carbonates/Li Salt Solutions, Using Simultaneous 	10.1021/la981275j
+15196	Fundamental limits on the frequency stabilities of crystal oscillators	10.1109/58.393101
+16051	Chemical Bath Deposition of Cadmium Sulfide Thin Films. In Situ Growth and Structural Studies by Combined Quartz Crystal	10.1149/1.2069515
+16571	In Situ Electrochemical Quartz Crystal Microbalance Study of Potential Oscillations during the Electrodeposition of Cu/C	10.1021/la980825a
+16935	Study of anion adsorption on polycrystalline Pt by electrochemical quartz crystal microbalance	10.1016/s1388-2481(00)00102-8
+16948	A review of the recent development of MEMS and crystal oscillators and their impacts on the frequency control products i	10.1109/ultsym.2008.0167
+17311	Ultrasensitive quartz crystal microbalance with porous gold electrodes	10.1063/1.1643531
+18274	A Study of Depletion Layer Effects on Equivalent Circuit Parameters Using an Electrochemical Quartz Crystal Impedance Sy	10.1021/ac981390z
+18275	Analysis of the Radial Dependence of Mass Sensitivity for Modified-Electrode Quartz Crystal Resonators	10.1021/ac9706032
+18482	Platinum oxide film formation-reduction: an in-situ mass measurement study	10.1016/0022-0728(93)80361-k
+19616	A Theory of a Quartz Crystal Microbalance Based upon a Mason Equivalent Circuit	10.1143/jjap.29.963
+21130	Scanning Electrochemical Microscopy in Combination with Piezoelectric Quartz Crystal Impedance Analysis for Studying the	10.1021/jp044731n
+21384	Observation of morphological relaxation of copper and silver electrodes in solution using a quartz microbalance	10.1016/0022-0728(87)80202-4
+22865	General appraoch to the interpretation of electrochemical quartz crystal microbalance data. 1. Cyclic voltammetry: kinet	10.1021/j100161a056
+23189	An in-situ electrochemical quartz crystal microbalance study of the underpotential deposition of copper on Au(111) elect	10.1016/0022-0728(93)03169-p
+23488	Elucidation of the effects of competitive adsorption of Cl-and Br- ions on the initial stages of Pt surface oxidation by	10.1016/s0013-4686(01)00841-6
+23495	Environmental sensitivities of quartz oscillators	10.1109/58.139120
+24493	A study of the electrosorption of bromide and iodide ions on gold using the quartz crystal microbalance	10.1016/0022-0728(88)80039-1
+25194	Temperature-Induced Apparent Mass Changes Observed during Quartz Crystal Microbalance Measurements of Atomic Layer Depos	10.1021/ac030141u
+25894	A 240 GHz ultra-wideband FMCW radar system with on-chip antennas for high resolution radar imaging	10.1109/mwsym.2013.6697495
+26645	Electrochemical quartz crystal microbalance analysis of CO-tolerance at PtFe alloy electrodes	10.1016/s0013-4686(02)00333-x
+26648	Ion and solvent transfer discrimination at a nickel hydroxide film exposed to LiOH by combined electrochemical quartz cr	10.1016/s0022-0728(00)00373-9
+26661	Response of the Electrochemical Quartz Crystal Microbalance for Gold Electrodes in the Double-Layer Region	10.1149/1.1836987
+26675	Resonator self-temperature-sensing using a dual-harmonic-mode crystal oscillator	10.1109/freq.1989.68851
+27004	The aging of bulk acoustic wave resonators, filters and oscillators	10.1109/freq.1991.145888
+27005	The aging of bulk acoustic wave resonators, filters and oscillators	10.1109/freq.1991.145888
+27469	A Practical Model of Quartz Crystal Microbalance in Actual Applications	10.3390/s17081785
+27855	In situ measurements of water adsorption on a platinum electrode by an electrochemical quartz crystal microbalance	10.1016/0022-0728(92)80494-o
+28297	Application of an electrochemical quartz crystal microbalance to a study of water adsorption at gold surfaces in acidic 	10.1016/0022-0728(94)02965-2
+28342	An EQCM Study of the Electrochemical Copper(II)/Copper(I)/Copper System in the Presence of PEG and Chloride Ions	10.1149/1.1602083
+28783	EQCM-D technique for complex mechanical characterization of energy storage electrodes: Background and practical guide	10.1016/j.ensm.2019.05.026
+29640	Kinetic studies of reduction of nitrate ions at Sn-modified Pt electrodes using a quartz crystal microbalance	10.1016/j.jelechem.2004.11.039
+30137	A film bulk acoustic resonator in liquid environments	10.1088/0960-1317/15/10/017
+30179	Method of Extracting Unloaded Q Applied Across Different Resonator Technologies	10.1109/ultsym.2008.0446
+30639	Multichannel Quartz Crystal Microbalance	10.1021/ac9904260
+30673	Dissolution of noble metals and their alloys studied by electrochemical quartz crystal microbalance	10.1016/j.jelechem.2006.01.007
+30709	On the origin of the outgoing black hole modes.	10.1103/physrevd.53.7082
+31092	Simultaneous ellipsometric and microgravimetric measurements during the electrochemical growth of polyaniline	10.1016/0022-0728(90)87136-8
+31662	Next Generation AT-Cut Quartz Crystal Sensing Devices	10.3390/s110504474
+31688	17.8 A 190nW 33kHz RC oscillator with ±0.21% temperature stability and 4ppm long-term stability	10.1109/isscc.2014.6757443
+32158	Measurement of viscoelastic changes at electrodes modified with redox hydrogels with a quartz crystal device	10.1039/ft9959104083
+32425	Substrate-decoupled, bulk-acoustic wave gyroscopes: Design and evaluation of next-generation environmentally robust devi	10.1038/micronano.2016.15
+33750	Electrodeposition and properties of nanostructured platinum films studied by quartz crystal impedance measurements at 10	10.1016/s0013-4686(00)00464-3
+34145	Unstable circular null geodesics of static spherically symmetric black holes, Regge poles, and quasinormal frequencies	10.1103/physrevd.81.104039
+34900	Microbalance chemical sensor based on thin-film bulk acoustic wave resonators	10.1063/1.2112187
+34964	Copper dissolution in acidic sulphate media studied by QCM and rrde under ac signal	10.1016/0013-4686(92)85111-w
+35579	Electrochemical behavior of thin-film LiMn2O4 electrode in aqueous media	10.1016/s0013-4686(01)00774-5
+36132	The low-cost packet radio	10.1109/proc.1987.13703
+36136	Spread-time code-division multiple access	10.1109/26.387455
+36195	Study of electrochemical phase formation and dissolution by ac quartz electrogravimetry	10.1016/0013-4686(89)87140-3
+36221	The quartz crystal microbalance; radial/polar dependence of mass sensitivity both on and off the electrodes	10.1088/0957-0233/1/7/002
+36856	High-Frequency Impedance Analysis of Quartz Crystal Microbalances. 2. Electrochemical Deposition and Redox Switching of 	10.1021/ac00090a021
+36936	Density correlations and analog dynamical Casimir emission of Bogoliubov phonons in modulated atomic Bose-Einstein conde	10.1140/epjd/e2009-00314-3
+37601	FBAR-CMOS Oscillator Array for Mass-Sensing Applications	10.1109/jsen.2010.2042711
+38925	Uncooled IR imaging array based on quartz microresonators	10.1109/84.506201
+38972	Characterization of the SEI on a Carbon Film Electrode by Combined EQCM and Spectroscopic Ellipsometry	10.1149/1.1538223
+39679	Circuit for continuous motional series resonant frequency and motional resistance monitoring of quartz crystal resonator	10.1063/1.1484254
+39680	Temperature-compensated capacitance-frequency converter with high resolution	10.1016/j.sna.2014.09.022
+40335	A robust ultra-broad-band wireless communication system using SAW chirped delay lines	10.1109/22.739199
+40409	Temperature-insensitive dual-mode resonant sensors - a review	10.1109/jsen.2001.923588
+40465	Electrochemical Quartz Crystal Microbalance Study of Corrosion of Phases in AA2024	10.1149/1.1524172
+41952	Comments on the effects of nonuniform mass loading on a quartz crystal microbalance	10.1109/58.726433
+41962	A high-frequency electronically tunable quadrature oscillator	10.1109/4.142608
+42010	Investigations on metal depositions and dissolutions with an improved EQCMB based on quartz crystal impedance measuremen	10.1016/s0013-4686(00)00463-1
+42043	Electrochemical behaviour of an inhibitor film formed on copper surface	10.1016/j.corsci.2004.06.029
+42056	Applicability of QCM-D for Quantitative Measurements of Nano- and Microparticle Deposition Kinetics: Theoretical Modelin	10.1021/acs.analchem.0c03115
+42729	Novel integrated FBAR sensors: a universal technology platform for bio- and gas-detection	10.1109/icsens.2003.1279132
+42885	Electrochemical Behaviors of Silicon Electrode in Lithium Salt Solution Containing Alkoxy Silane Additives	10.1149/1.2940310
+43558	In-situ quartz microbalance study of the electrosynthesis of poly(3-methylthiophene)	10.1016/0022-0728(90)87101-o
+43585	0.00016 deg/√hr Angle Random Walk (ARW) and 0.0014 deg/hr Bias Instability (BI) from a 5.2M-Q and 1-cm Precision Shell I	10.1109/inertial48129.2020.9090086
+44163	Application of Micromachined $Y$ -Cut-Quartz Bulk Acoustic Wave Resonator for Infrared Sensing	10.1109/jmems.2010.2100030
+44458	Electrochemical quartz crystal microbalance study of copper ad-atoms on highly ordered Au(111) electrodes in sulfuric ac	10.1016/0022-0728(94)03861-v
+45272	A wireless spread-spectrum communication system using SAW chirped delay lines	10.1109/22.915460
+45322	Electrochemical quartz crystal microbalance study of copper ad-atoms on gold and platinum electrodes Part I. Adsorption 	10.1016/0022-0728(94)03621-9
+46167	Long-term aging of oscillators	10.1109/58.251287
+46174	An improved holder for the electrochemical quartz crystal microbalance and its cyclic voltammetry characteristics	10.1002/elan.1140050305
+46193	Resonators for the microcomputer compensated crystal oscillator	10.1109/freq.1989.68852
+47111	Analytical Applications of the Electrochemical Quartz Crystal Microbalance	10.1021/bk-1992-0487.ch012
+49130	Electrochemical quartz crystal microbalance study of the electrodeposition mechanisms of Cu2-xSe thin films	10.1016/s0013-4686(00)00450-3
+49143	Improving the accuracy and operating range of quartz microbalance sensors by a purposely designed oscillator circuit	10.1109/19.963169
+50170	Study of dissolution mechanisms of nickel in sulfuric acid solution by electrochemical quartz crystal microbalance	10.1016/s0010-938x(97)81157-2
+50183	Flicker noise measurement of HF quartz resonators	10.1109/58.827421
+50292	Quantification of the Mass and Viscoelasticity of Interfacial Films on Tin Anodes Using EQCM-D	10.1021/acsami.5b07966
+50965	Departing from Thermality of Analogue Hawking Radiation in a Bose-Einstein Condensate.	10.1103/physrevlett.124.060401
+51193	A High-Quality-Factor Film Bulk Acoustic Resonator in Liquid for Biosensing Applications	10.1109/jmems.2010.2093568
+51288	Mass Transport Investigated with the Electrochemical and Electrogravimetric Impedance Techniques. 1. Water Transport in 	10.1021/jp962903d
+51382	17.7 A 1.89nW/0.15V self-charged XO for real-time clock generation	10.1109/isscc.2014.6757442
+52416	Transport of neutral species in electroactive polymer films	10.1039/ft9918702047
+53617	Influence of a static magnetic field on nickel electrodeposition studied using an electrochemical quartz crystal microba	10.1016/j.jelechem.2004.09.014
+53758	Compensation of temperature effects in quartz crystal microbalance measurements	10.1063/1.1433904
+54826	A film bulk acoustic resonator oscillator based humidity sensor with graphene oxide as the sensitive layer	10.1088/1361-6439/aa654e
+54854	Temperature Drift Compensation for Hemispherical Resonator Gyro Based on Natural Frequency	10.3390/s120506434
+56022	EQCM studies of the electrodeposition and corrosion of tin-zinc coatings	10.1016/s0013-4686(01)00670-3
+56025	An electrochemical quartz crystal microbalance study of the hydrogen underpotential deposition at a Pt electrode	10.1016/s0022-0728(98)00448-3
+56086	Study of dissolution mechanisms of copper in perchloric acid solution containing NaCl by channel flow double electrode a	10.1016/0010-938x(96)00006-6
+56121	Applications of the Quartz Crystal Microbalance to Electrochemistry	10.1201/9781003209003-1
+57401	Dual-mode oscillators for clocks and sensors	10.1109/ultsym.1999.849128
+57528	Ac quartz crystal microbalance applied to the studies of the nickel hydroxide behaviour in alkaline solutions	10.1016/0013-4686(91)85166-5
+58764	A high-stability, ultra-low-power quartz differential oscillator circuit for demanding radio applications
+60306	EIS and Ac-Electrogravimetry Study of PB Films in KCl, NaCl, and CsCl Aqueous Solutions	10.1021/jp035387h
+60316	Nonlinearity Reduction in Disk Resonator Gyroscopes Based on the Vibration Amplification Effect	10.1109/tie.2019.2939971
+60331	A microcomputer-compensated crystal oscillator using a dual-mode resonator	10.1109/freq.1989.68854
+60377	Microgravimetric monitoring of transport of cations during redox reactions of indium(III) hexacyanoferrate(III,II)	10.1016/s0022-0728(98)00095-3
+61566	Electrochemical Quartz Crystal Impedance Study of Redox Hydrogel Mediators for Amperometric Enzyme Electrodes	10.1021/ac970413r
+61782	Adsorption of an Organic Corrosion Inhibitor on Iron and Gold Studied with a Rotating EQCM	10.1149/1.1369367
+63113	Quartz crystal resonators and oscillators for frequency control and timing applications	10.13140/2.1.2134.0962
+63166	Quartz crystal microbalance studies of deposition and dissolution mechanisms of electrochromic films of diheptylviologen	10.1016/0022-0728(88)87015-3
+63285	PbTe electrodeposition studied by combined electrochemical quartz crystal microbalance and cyclic voltammetry	10.1016/s0022-0728(00)00038-3
+63299	Electrochemical Quartz Crystal Microbalance Study of Halide Adsorption and Concomitant Change of Surface Excess of Water	10.1021/la960817z
+64559	Fundamental limits on the frequency instabilities of quartz crystal oscillators	10.1109/freq.1994.398289
+64585	Development and Implementation of RFID Technology	10.5772/100
+64751	Quartz crystal microbalance study of the growth of indium hexacyanoferrate films during electrodeposition and coagulatio	10.1016/0022-0728(95)04408-6
+64836	Electrochemical quartz crystal microbalance and in situ infrared spectroscopic studies on the redox reaction of Prussian	10.1016/s0022-0728(99)00306-x
+66304	Combining AFM and EQCM for the in situ investigation of surface roughness effects during electrochemical metal depositio	10.1039/b204390d
+66349	An EQCM electroacoustic study of poly(vinylferrocene) modified electrodes in different aqueous electrolytes	10.1016/s0013-4686(00)00452-7
+66422	Development of 3D Fused Quartz Hemi-Toroidal Shells for High-Q Resonators and Gyroscopes	10.1109/jmems.2019.2945713
+66442	A new method for continuous monitoring of series resonance frequency and simple determination of motional impedance para	10.1109/58.911746
+66476	The role of potassium and hydrogen ions in the Prussian Blue ⇄ Everitt's Salt process.	10.1016/s0013-4686(98)00072-3
+66490	A MEMS-based quartz resonator technology forGHhz applications	10.1109/freq.2004.1418425
+68112	Variation-Tolerant Quick-Start-Up CMOS Crystal Oscillator With Chirp Injection and Negative Resistance Booster	10.1109/jssc.2015.2499240
+69787	Quartz crystal microbalance measurements during oxidation/reduction of hydrous Ir oxide electrodes	10.1016/0022-0728(91)85314-f
+69881	An Instrument for Simultaneous EQCM Impedance and SECM Measurements	10.1021/ac990796o
+69912	Miniaturized, highly sensitive single-chip multichannel quartz-crystal microbalance	10.1063/1.1532750
+69944	An electrochemical quartz crystal microbalance and in situ SFM study of Ti in sulphuric acid	10.1016/s0010-938x(00)00079-2
+69951	Integration of an electrochemical quartz crystal microbalance into a scanning electrochemical microscope for mechanistic	10.1016/s0013-4686(00)00465-5
+69966	Study of the Role of Boric Acid During the Electrochemical Deposition of Ni in a Sulfamate Bath	10.1016/s1452-3981(23)13012-4
+69992	Significant step in ultra-high stability quartz crystal oscillators	10.1049/el.2010.1828
+70071	Advances in the Mass Sensitivity Distribution of Quartz Crystal Microbalances: A Review	10.3390/s22145112
+71686	Depletion layer effects on the response of the electrochemical quartz crystal microbalance	10.1021/ac00070a011
+71838	Gravimetric measurement in redox polymer electrodes with the EQCM beyond the Sauerbrey limit	10.1016/s1388-2481(99)00031-4
+73700	A compact, energy-efficient 240 GHz FMCW radar sensor with high modulation bandwidth	10.1109/gemic.2016.7461639
+73811	A high-Q birdbath resonator gyroscope (BRG)	10.1109/transducers.2013.6627150
+75413	The feasibility of combating multipath interference by chirp spread spectrum techniques over Rayleigh and Rician fading 	10.1109/isssta.1994.379577
+75529	Ion and water transports in Prussian blue films investigated with electrochemical quartz crystal microbalance	10.1016/s1388-2481(01)00144-8
+75558	A digitally temperature-compensated crystal oscillator	10.1109/4.871329
+75698	Detection Principles of Temperature Compensated Oscillators with Reactance Influence on Piezoelectric Resonator	10.3390/s20030802
+75753	Electrochemical Quartz Crystal Microbalance Study on the Kinetics of Nickel Monolayer and Multilayer Electrodeposition o	10.1021/jp000503r
+77438	Scanning Electrochemical Microscopy. 36. A Combined Scanning Electrochemical Microscope-Quartz Crystal Microbalance Inst	10.1021/ac971217n
+77741	Study of the electrodeposition of In2S3 thin films	10.1016/j.tsf.2004.11.023
+77805	A silicon die as a frequency source	10.1109/freq.2010.5556366
+77872	Compensation of frequency split by directional lapping in fused quartz micro wineglass resonators	10.1088/1361-6439/aac221
+77878	A thickness-shear quartz resonator force sensor with dual-mode temperature compensation	10.1109/jsen.2003.815780
+77879	EQCM Studies of the Redox Processes during and after Electropolymerization of Films of Transition-Metal Complexes of Vin	10.1021/jp971860d
+77939	Development of circuit for measuring both Q variation and resonant frequency shift of quartz crystal microbalance	10.1109/58.330261
+79745	Full duplex transmission operation of a 2.45-GHz asynchronous spread spectrum using a SAN convolver	10.1109/58.238098
+79773	Experimental observation of curved light-cones in a quantum field simulator	10.1073/pnas.2301287120
+79852	The modified design of ring electrode quartz crystal resonator for uniform mass sensitivity distribution	10.1109/tuffc.2013.2788
+80001	Characterization of adsorption of glycine on gold and titanium electrodes using electrochemical quartz crystal microbala	10.1016/s0010-938x(01)00003-8
+82116	17.9 A 9mW 54.9-to-63.5GHz Current-Reuse LO Generator with a 186.7dBc/Hz FoM by Unifying a 20GHz 3rd-Harmonic-Rich Curre	10.1109/isscc19947.2020.9063044
+82269	The development of a rotating electrochemical quartz crystal microbalance for the study of leaching and deposition of me	10.1088/0957-0233/11/5/317
+84506	Analysis of the mass response of the electrochemical quartz-crystal nanobalance in horizontal and vertical geometry	10.1016/s1388-2481(99)00083-1
+84609	On the normal acceleration sensitivity of contoured quartz resonators with the mode shape displaced with respect to rect	10.1063/1.348594
+84663	Electrochemical Quartz Crystal Microbalance Studies of the Passive Behavior of Cr in a Sulfuric Acid Solution	10.1149/1.1393569
+84674	The Exploration and Confirmation of the Maximum Mass Sensitivity of Quartz Crystal Microbalance	10.1109/tuffc.2018.2860597
+84677	The electrochemical quartz-microbalance in media of changing viscoelastic properties, and the design and characterizatio	10.1002/bbpc.19940980215
+84817	Electrochemical Quartz Crystal Microbalance with Dissipation Monitoring: A Technique to Optimize Enzyme Use in Bioelectr	10.1002/cctc.201300900
+84899	Hysteresis in quartz resonators-a review	10.1109/58.79613
+87195	Single-chip coplanar 94-GHz FMCW radar sensors	10.1109/75.755051
+87306	On the normal acceleration sensitivity of contoured quartz resonators rigidly supported along rectangular edges	10.1063/1.345206
+87346	A 90μW 12MHz Relaxation Oscillator with a -162dB FOM	10.1109/isscc.2008.4523200
+87415	Unidirectional Current in a Polyacetylene Hetero-ionic Junction	10.1021/ja0493695
+89857	A simple equation predicting the amplitude of motion of quartz crystal resonators	10.1063/1.2359138
+89858	A new beam-scanning technique by controlling the coupling angle in a coupled oscillator array	10.1109/75.668707
+89877	Transient Quartz Crystal Microbalance Behaviors Compared	10.1149/1.1427080
+89922	Open circuit potential transients and electrochemical quartz crystal microgravimetry measurements of dissolution of copp	10.1016/j.corsci.2003.09.008
+89930	A continuous motional series resonant frequency monitoring circuit and a new method of determining Butterworth-Van Dyke 	10.1063/1.1150649
+90040	A contribution to solve the problem of coating properties extraction in quartz crystal microbalance applications	10.1109/tuffc.2006.1632695
+90045	Electrochemical Quartz Crystal Microbalance with Dissipation Real-Time Hydrodynamic Spectroscopy of Porous Solids in Con	10.1021/acs.analchem.6b02684
+90082	Impedance Analysis of the Quartz Micro-Balance Signal	10.1002/bbpc.19930970340
+92561	An improved low power crystal oscillator
+92798	Simultaneous AFM and QCM Measurements	10.1149/1.1603255
+93014	A rotated Y-cut quartz resonator with a linear temperature-frequency characteristic	10.1016/s0924-4247(97)01390-3
+93028	A Comparative Study on the Viscoelasticity and Morphology of Polyaniline Films Galvanostatically Grown on Bare and 4-Ami	10.2116/analsci.17.613
+93074	The effect of AM noise on correlation phase-noise measurements	10.1109/tuffc.2007.338
+93873	Hawking fragmentation and Hawking attenuation in Weyl semimetals	10.1103/physrevresearch.4.013055
+94844	Quantum-corrected finite entropy of noncommutative acoustic black holes	10.1016/j.aop.2015.08.009
+95253	Correction to "Design and Experimental Results for a Direct-Sequence Spread-Spectrum Radio Using Differential Phase-Shif	10.1109/jsac.1987.1146659
+95597	Cyclic voltammetric generation and electrochemical quartz crystal microbalance characterization of passive layer of nick	10.1007/s10008-004-0643-5
+95739	In-situ-Monitoring of Electrochemical Double Layer Structure Changes at Gold with a Phase-Controlled Quartz Microbalance	10.1002/bbpc.19950990411
+95838	Electrochemical quartz crystal microbalance measurements of CO adsorption and oxidation on Pt in various electrolytes	10.1016/s0013-4686(97)00092-3
+95864	Response of the EQCM for electrostatic and specific adsorption on gold and silver electrodes	10.1039/a702879b
+95919	Electrochemical quartz crystal microbalance study of perchlorate and perrhenate anion adsorption on polycrystalline gold	10.1016/s1388-2481(00)00044-8
+96014	Phase noise measurements of 10-MHz BVA quartz crystal resonators	10.1109/58.827422
+97629	Fundamental aspects of electrochemically controlled wetting of nanoscale composite materials.	10.1039/c7fd00060j
+98746	Study of cupric hexacyanoferrate-modified platinum electrodes using probe beam deflection and electrochemical quartz cry	10.1016/s0013-4686(96)00379-9
+98756	The microcomputer compensated crystal oscillator a progress report	10.1109/freq.1996.559954
+98824	Oxidation kinetics of metal films at 300 K studied by the piezoelectric quartz crystal microbalance technique	10.1016/0040-6090(91)90267-2
+98868	Reduction of quartz crystal oscillator flicker-of-frequency and white phase noise (floor) levels and acceleration sensit	10.1109/freq.1992.269995
+98891	A sensitivity metric and software to guide the analysis of soft films measured by a quartz crystal microbalance	10.1039/c6an00143b
+99042	An overview of quartz MEMS devices	10.1109/freq.2010.5556352
+99048	Analyzing Spur-Distorted Impedance Spectra for the QCM	10.1155/2009/259746
+99062	Design and Performance of a New Thin-Layer Radial-Flow Holder for a Quartz Crystal Resonator of an Electrochemical Quart	10.1002/elan.200603651
+99122	A Two Sweeping VCO Source for Heterodyne FMCW Radar	10.1109/tim.2012.2212510
+99483	Nonlinear Effects In Black Hole Ringdown From Scattering Experiments I: spin and initial data dependence of quadratic mo	10.1103/physrevd.109.104050
+99608	Nonlinear effects in black hole ringdown from scattering experiments: Spin and initial data dependence of quadratic mode	10.1103/physrevd.109.104050
+101879	The influence of pressure and humidity on the medium and long-term frequency stability of quartz oscillators	10.1109/freq.1988.27615
+102047	Greatly Improved Small Inductance Measurement Using Quartz Crystal Parasitic Capacitance Compensation	10.3390/s100403954
+102102	A quartz crystal microbalance study on a metallic nickel electrode	10.1007/s10008-003-0461-1
+102207	Temporal resolution of ion and solvent transfers at nickel hydroxide films exposed to LiOH	10.1016/s0167-2738(02)00261-8
+102232	Effect of Immersion Angle of a One-Face Sealed Quartz Crystal Microbalance in Liquid	10.1021/ac0257086
+102244	Direct Measurement of Surface Complex Loading and Surface Dipole and Their Effect on Simple Device Behavior	10.1021/jp046337v
+102246	Major Improvements of Quartz Crystal Pulling Sensitivity and Linearity Using Series Reactance	10.3390/s91008263
+102341	Oscillator AM-to-FM noise conversion due to the dynamic frequency-drive sensitivity of the crystal resonator	10.1109/freq.2008.4623085
+105270	Wall-jet electrochemical quartz crystal microgravimetry: oxidation of Co(II)-ethylenediamine complexes on copper electro	10.1016/s0013-4686(00)00460-6
+105453	Electrochemical quartz crystal microbalance study on hydrogen absorption and desorption into/from palladium and palladiu	10.1016/j.jelechem.2006.01.014
+108697	Quasinormal mode analysis in BEC acoustic black holes	10.1103/physrevd.75.084024
+108963	Frequency shift calculations for quartz resonators	10.1109/freq.1991.145916
+108993	Electrochemical printing:in situcharacterization using an electrochemical quartz crystal microbalance	10.1088/0960-1317/15/12/033
+109030	The influence of adsorbed hydrogen and extended cycling on the EQCM response of electrodeposited Pt electrodes	10.1016/s0013-4686(00)00448-5
+109070	A miniaturized biconvex quartz-crystal microbalance with large-radius spherical thickness distribution	10.1063/1.1796535
+109078	High-frequency thin-film multijunction thermal converter on a quartz crystal chip	10.1109/tim.2003.810011
+109104	Assessing the Mass Sensitivity for Different Electrode Materials Commonly Used in Quartz Crystal Microbalances (QCMs)	10.3390/s19183968
+109365	Quartz Crystal Microbalance with Approximately Uniform Sensitivity Distribution	10.1021/acs.analchem.8b01529
+109369	Measured vs. volume model-predicted flicker-of-frequency instability in VHF quartz crystal resonators	10.1109/freq.1993.367395
+109559	Use of a single multiplexed CMOS oscillator as direct frequency read-out for an array of eight AlN Contour-Mode NEMS Res	10.1109/icsens.2010.5689874
+110763	High-Resolution Coherent Probe Spectroscopy of a Polariton Quantum Fluid.	10.1103/physrevlett.129.103601
+112846	Comparative analysis of MEMS, programmable, and synthesized frequency control devices versus traditional quartz based de	10.1109/freq.2008.4623027
+112852	Design and Characterization of a Rotating Electrochemical Quartz-Crystal-Microbalance Electrode	10.1149/1.1393193
+112900	Effect of the diffuse double layer on the interpretation of EQCM results in dilute NaClO4 solutions	10.1016/s0022-0728(00)00362-4
+112904	The electrochemical quartz crystal microbalance (EQCM) in the studies of complex electrochemical reactions	10.1016/s0013-4686(00)00445-x
+112905	Analysis of stresses generated during hydrogen extraction from and injection into Ni(OH)2/NiOOH film electrode	10.1016/s0378-7753(00)00464-x
+112925	Acceleration, vibration and shock effects-IEEE standards Project P1193	10.1109/freq.1992.269960
+113148	Combined electrochemical quartz crystal microbalance (EQCM) and probe beam deflection (PBD): validation of the technique	10.1016/s0022-0728(98)00358-1
+113210	High Resolution Switching Mode Inductance-to-Frequency Converter with Temperature Compensation	10.3390/s141019242
+113390	Sensitivity of quartz oscillators to the environment: characterization methods and pitfalls	10.1109/58.105240
+113488	An Adaptive Measurement System for the Simultaneous Evaluation of Frequency Shift and Series Resistance of QCM in Liquid	10.3390/s21030678
+116614	The Electrochemical Quartz Crystal Microbalance	10.1002/9783527610426.bard030207
+116808	An EQMB examination of Cu surface oxides in borate buffer	10.1016/j.electacta.2003.11.033
+116871	An investigation into the characteristics of deep reactive ion etching of quartz using SU-8 as a mask	10.1088/0960-1317/18/10/105001
+117016	Improved electronic interfaces for AT-cut quartz crystal microbalance sensors under variable damping and parallel capaci	10.1063/1.2960571
+117047	Dual-mode crystal oscillators with resonators excited on B and C modes	10.1109/freq.1994.398278
+117119	Laterally Coupled Quartz Resonators	10.1021/ac000692+
+117509	A novel microcomputer temperature-compensating method for an overtone crystal oscillator	10.1109/tuffc.2005.1561660
+117530	Estimation of Quartz Resonator Q and other Figures of Merit by an Energy Sink Method	10.1109/tuffc.2007.399
+121206	Oscillator circuit configuration for quartz-crystal-resonatorsensors subject to heavy acoustic load	10.1049/el:20000493
+121223	Influence of interchannel spacing on the dynamical properties of multichannel quartz crystal microbalance.	10.1109/tuffc.2004.1320773
+121288	Measurement of the mass sensitivity of QCM with ring electrodes using electrodeposition	10.1016/j.elecom.2020.106744
+121359	A simple single model for quartz crystal resonator low level drive sensitivity and monolithic filter intermodulation	10.1109/58.279141
+121394	Computer aided design of quartz crystal oscillators	10.1109/58.393112
+121402	Study and Design of a Fast Start-Up Crystal Oscillator Using Precise Dithered Injection and Active Inductance	10.1109/jssc.2019.2920084
+121571	Brief history of the development of ultra-precise oscillators for ground and space applications	10.1109/freq.1996.559818
+121755	A 1.7nW PLL-assisted current injected 32KHz crystal oscillator for IoT	10.23919/vlsic.2017.8008551
+121764	Acceleration-induced frequency-shifts in quartz resonators	10.1109/freq.1989.68894
+121820	A Sensitivity-Enhanced Film Bulk Acoustic Resonator Gas Sensor with an Oscillator Circuit and Its Detection Application	10.3390/mi8010025
+121946	Viscoelasticity in the diffuse electric double layerElectronic supplementary information (ESI) available: QCM impedance 	10.1039/b206305k
+121948	An ultra-compact and low-power oven- controlled crystal oscillator design for precision timing applications	10.1109/tuffc.2010.1638
+125940	A NEW MEMS-BASED QUARTZ RESONATOR TECHNOLOGY	10.31438/trf.hh2004.10
+126022	A Revisit To Phase Noise Model Of Leeson	10.1109/freq.2007.4319072
+126104	Measurement and analysis of thermal hysteresis in resonators and TCXOs	10.1109/freq.1988.27629
+126161	Kinetics of viscoelasticity in the electric double layer following steps in the electrode potential studied by a fast el	10.1039/d0an01965h
+126217	Stability of high quality quartz crystal oscillators: an update	10.1109/freq.1989.68839
+126282	100-MHz Low-Phase-Noise Microprocessor Temperature-Compensated Crystal Oscillator	10.1109/tcsii.2015.2415652
+126327	Electrochemical quartz crystal microbalance studies of potentiodynamic electrolysis of aqueous chloride solution: surfac	10.1016/0022-0728(92)80253-z
+126455	Clay-modified electrodes as studied by the quartz crystal microbalance: Redox processes of ruthenium and iron complexes	10.1016/s0022-0728(97)00549-4
+126462	Overall redox switching characteristics of osmium-containing poly(4-vinylpyridine) films immersed in aqueous p-toluenesu	10.1016/0022-0728(95)03834-4
+126472	Computation method for the short-term stability of quartz crystal resonators obtained from passive phase noise measures	10.1109/tuffc.2013.2725
+126637	Experimental evidence for mode shape influence on acceleration-induced frequency shifts in quartz resonators	10.1109/58.63114
+126659	Design Considerations of Miller Oscillators for High-Sensitivity QCM Sensors in Damping Media	10.1109/tuffc.2007.490
+126672	Effect of Noise on Determining Ultrathin-Film Parameters from QCM-D Data with the Viscoelastic Model	10.3390/s23031348
+130204	Simultaneous Atomic Force Microscope and Quartz Crystal Microbalance Measurements: Interactions and Displacement Field o	10.1143/jjap.41.3974
+130526	Advances in acceleration sensitivity measurement and modeling	10.1109/freq.1992.269953
+130746	In situ atomic force microscopy observation of lithium deposition at an elevated temperature	10.1016/s0378-7753(01)00511-0
+130756	Clay-modified electrodes as studied by the quartz crystal microbalance: adsorption of ruthenium complexes	10.1016/s0022-0728(97)00445-2
+130771	BVA-type quartz oscillator for spacecraft	10.1109/freq.1991.145931
+130777	93% power reduction by automatic self power gating (ASPG) and multistage inverter for negative resistance (MINR) in 0.7V
+130825	Vibration-Induced PM Noise in Oscillators and Its Suppression	10.5772/6476
+130902	Mass transport study of Nafion® coatings saturated with [Os(bpy)3]2+ by an electrochemical quartz crystal microbalance	10.1016/0022-0728(95)04078-3
+130912	Vibration-induced PM noise in oscillators and measurements of correlation with vibration sensors	10.1109/freq.2005.1573980
+130920	Anisotropy-independent through micromachining of quartz resonators by ion track etching	10.1109/58.655199
+130962	Electrochemical Quartz Crystal Microbalance Gravimetric and Viscoelastic Studies of Nickel Hydroxide Battery Electrodes	10.1149/1.1357170
+131124	An Electrochemical Quartz Crystal Microbalance Study on Electrodeposition of Aluminum and Aluminum-Manganese Alloys	10.1149/2.0381708jes
+131126	Thermal hysteresis in quartz crystal resonators and oscillators	10.1109/freq.1990.177495
+131250	Performances and Limits of a Parallel Oscillator for Electrochemical Quartz Crystal Microbalances	10.1021/ac010883s
+131314	CdTe electrodeposition and stripping: an electrochemical quartz crystal analysis	10.1016/s0022-0728(97)00142-3
+131427	Investigations by electrochemical quartz crystal impedance system-electrodeposition of silver and polyaniline	10.1002/cjoc.19990170510
+131435	Simple and ultrafast resonance frequency and dissipation shift measurements using a fixed frequency drive	10.1016/j.snb.2018.11.052
+131467	Looking At The Metal/Solution Interface With The Electrochemical Quartz Crystal Microbalance	10.1201/9780203913154.ch1
+135915	Electrochemical characteristics of the Mn(iii)/Mn(ii) and Co(iii)/Co(ii) systems at platinum in anhydrous acetic acid so	10.1023/a:1003262204942
+135967	Understanding Quartz Crystals and Oscillators
+135981	A feasibility study of ZnO-based FBAR devices for an ultra-mass-sensitive sensor application	10.1002/mop.20351
+136034	High-resolution multiple channel frequency counter using spartan-3E FPGA	10.1109/issimm.2016.7803734
+136060	Solvent structure at the metal/solution interface and the response of the EQCM	10.1016/s0013-4686(00)00416-3
+136159	The Aging of Resonators and Oscillators Under Various Test Conditions	10.1109/freq.1987.201060
+136300	Investigations on Conducting Polymer Films with a Fast Electrochemical Quartz Crystal Microbalance	10.1002/bbpc.19910951144
+136333	Modeling the Effect of Imperfections in Glassblown Micro-Wineglass Fused Quartz Resonators	10.1115/1.4036679
+136334	A Versatile Timing Microsystem Based on Wafer-Level Packaged XTAL/BAW Resonators With Sub-$\mu$W RTC Mode and Programmab	10.1109/jssc.2013.2282111
+136442	Quartz crystal oscillator circuit for high resolution microgravimetric sensors in fluids	10.1049/el:20061854
+136650	Electrochemical quartz crystal microbalance in modern corrosion research Study of the pretreatment of galvanized steel	10.1039/a703236f
+136707	Stresses induced by hydrogen absorption and desorption in Pd nanofilms	10.1016/s0925-8388(00)01465-1
+140823	Advances in acceleration sensitivity measurement and modeling	10.1109/freq.1992.269953
+141280	In-Liquid Quality Factor Improvement for Film Bulk Acoustic Resonators by Integration of Microfluidic Channels	10.1109/led.2009.2019973
+141413	SAW device implementation of a weighted stepped chirp code signal for direct sequence spread spectrum communications sys	10.1109/58.852080
+141851	Kinetics of aluminium film oxidation measured by a modified quartz crystal microbalance	10.1016/0040-6090(93)90669-g
+141927	Aging prediction of quartz crystal units	10.1109/freq.1988.27632
+141960	The active-bridge oscillator for use with liquid loaded QCM sensors	10.1109/freq.2001.956260
+141986	Phase noise suppression through parametric filtering	10.1063/1.4975798
+142014	Real time in situ ellipsometric and gravimetric monitoring for electrochemistry experiments	10.1063/1.2743273
+142109	Investigation on Mass Sensitivity of N-M Type Electrode Quartz Crystal Microbalance	10.3390/s19092125
+142147	Apparent negative mass in QCM sensors due to punctual rigid loading	10.1088/1757-899x/42/1/012046
+142208	Low-Power Crystal and MEMS Oscillators: The Experience of Watch Developments	10.1007/978-90-481-9395-0
+142269	ACC oscillator for in-liquid quartz microbalance sensors	10.1109/icsens.2003.1279063
+142277	A Differential Two-Pin Crystal Oscillator-Concept, Analysis, and Implementation	10.1109/tcsii.2006.882209
+142278	Frequency-temperature and aging performance of microcomputer compensated crystal oscillators	10.1109/freq.1989.68855
+142510	Finite-element analysis of a quartz digital accelerometer	10.1109/58.105253
+142516	High-frequency overtone TCXO based on mixing of dual crystal oscillators	10.1109/tuffc.2007.364
+142596	An Automotive D-Band FMCW Radar Sensor Based on a SiGe-Transceiver MMIC	10.1109/lmwc.2021.3121656
+147735	Self-temperature-testing of the quartz resonant force sensor	10.1109/19.816110
+147893	Electrochemical and quartz microbalance technique studies of anode material for secondary lithium batteries	10.1016/s0378-7753(97)02594-9
+148007	Adaptive temperature compensation of GPS disciplined quartz and rubidium oscillators	10.1109/freq.1996.560284
+148011	Thickness shear mode quartz crystal resonators with optimized elliptical electrodes	10.1088/1674-1056/20/4/047701
+148094	Adsorption of iodide ion on polycrystalline gold studied by the specular reflection method and the electrochemical quart	10.1016/s0013-4686(96)00438-0
+148113	Optimized DRIE etching of ultra-small quartz resonators	10.1109/freq.2003.1275198
+148135	Solving the cable problem between crystal sensor and electronics by use of a balanced bridge oscillator circuit	10.1109/freq.1999.841479
+148213	Dynamic Modeling of the Multiring Disk Resonator Gyroscope	10.3390/mi10030181
+148348	Effect of Current Distribution on Quartz Crystal Microbalance Measurements	10.1149/1.1838291
+148389	Advanced Impedance Spectroscopy for QCM Sensor in Liquid Medium	10.3390/s22062337
+148442	A combined piezoelectric and EQCM study of underpotential deposition of silver on gold electrodes	10.1016/0013-4686(94)e0018-u
+148662	The Effects of Acceleration on Precision Frequency Sources
+148673	Phase noise measurements in dual-mode SC-cut crystal oscillators	10.1109/58.827423
+148675	A 64μs Start-Up 26/40MHz Crystal Oscillator with Negative Resistance Boosting Technique Using Reconfigurable Multi-Stage	10.1109/vlsic.2018.8502281
+148780	Modeling of quartz crystal oscillators by using nonlinear dipolar method	10.1109/tuffc.2003.1201461
+152078	Chemically Sensitized Thin-Film Bulk Acoustic Wave Resonators as Humidity Sensors	10.1149/1.3496003
+154337	Quartz crystal microbalance based on torsional piezoelectric resonators	10.1063/1.2756740
+154468	Specification and measurement of the frequency versus temperature characteristics of crystal oscillators	10.1109/freq.1989.68874
+154558	Electrochemical nanogravimetric studies of adsorption, deposition, and dissolution processes occurring at platinum elect	10.1351/pac-con-10-06-11
+154567	QCM Mass Sensitivity Analysis Based on Finite Element Method	10.1109/tasc.2018.2886811
+154585	Ultrahigh vacuum apparatus for quartz crystal microbalance measurements in the temperature range 4-400 K	10.1063/1.1848661
+154751	Quartz crystal microbalance: A new design eliminates sensitivity outside the electrodes, often wrongly attributed to the	10.1116/1.580755
+154769	Investigation of Stresses Generated during Lithium Transport through the RF Sputter-Deposited Li[sub 1-δ]CoO[sub 2] Film	10.1149/1.1584438
+154849	Tactical BVA quartz resonator performance	10.1109/freq.1993.367441
+154883	Enhanced phase noise model for quartz crystal oscillators	10.1109/freq.2002.1075958
+154927	High frequency fundamental VCXO for SDH system	10.1109/freq.1996.560245
+154947	An oscillator circuit for dual-harmonic tracking of frequency and resistance in quartz resonator sensors	10.1088/0957-0233/20/12/124005
+154955	Soft Viscoelastic Particles in Contact with a Quartz Crystal Microbalance (QCM): A Frequency-Domain Lattice Boltzmann Si	10.1021/acs.analchem.1c01612
+155007	Electrochemical quartz crystal microbalance probing the electro-formed and electro-reduced products on a copper electrod	10.1016/s0013-4686(00)00487-4
+155100	Uniformization of Mass Sensitivity Distribution of Silver Electrode QCM	10.1109/tuffc.2020.3008790
+155220	A parametric quartz crystal oscillator	10.1109/tuffc.2003.1256305
+155403	Ultra-Wideband FMCW Radar with over 40 GHz Bandwidth below 60 GHz for High Spatial Resolution in SiGe BiCMOS	10.1109/ims30576.2020.9224087
+160492	One chip demodulator using RF front-end SAW correlator for 2.4 GHz asynchronous spread spectrum modem	10.1109/wncmf.1994.530826
+160640	Thin film bulk acoustic wave resonator (TFBAR) gas sensor	10.1109/ultsym.2004.1418122
+160744	A chirp-based wideband spread spectrum modulation technique for WLAN applications	10.1109/isssta.2000.878086
+161322	A low-profile high-performance crystal oscillator for timekeeping applications	10.1109/freq.1997.639205
+161463	A Modulation QCM Applied to Copper Electrodeposition and Stripping	10.1002/elan.202100471
+161475	Influence of swelling phenomena on mobile species transfer during redox switching of [Os(bipy)2(PVP)10Cl]+ films in mixe	10.1039/ft9969204121
+161477	GPS disciplined offset-frequency quartz oscillator	10.1109/freq.2003.1275131
+161493	Quartz resonator frequency shifts computed using the finite element method	10.1002/nme.1620360303
+161526	A 240-GHz circularly polarized FMCW radar based on a SiGe transceiver with a lens-coupled on-chip antenna	10.1017/s1759078715000379
+161618	Honeycomb-like disk resonator with high immunity to fabrication error for gyroscopic application	10.1109/memsys.2017.7863612
+161619	Thermoelastic quality-factor enhanced disk resonator gyroscope	10.1109/memsys.2017.7863582
+161620	Weighing Ions in Solution with the Quartz Crystal Microbalance	10.1149/1.2048509
+161674	Technique for measuring the acceleration sensitivity of SC-cut quartz resonators	10.1109/freq.1988.27637
+161685	122 GHz single-chip dual-channel SMD radar sensor with integrated antennas for distance and angle measurements	10.1109/eurad.2014.6991304
+161696	Design and Measurement of a Doppler Radar With New Quadrature Hybrid Mixer for Vehicle Applications	10.1109/tmtt.2009.2035874
+161736	Effect of energy trapping on performance of QCM	10.1109/freq.2005.1573970
+161858	Theory and design of crystal oscillators immune to acceleration: present state of the art	10.1109/freq.2000.887364
+161915	Analysis of the Uniformization of the QCM Mass Sensitivity Distribution through a Dot Multiring Electrode Structure	10.1021/acs.analchem.1c03443
+161944	A temperature insensitive quartz resonator force sensor	10.1088/0957-0233/11/11/304
+162020	Simultaneous determination of both the calibration constant in an electrochemical quartz crystal microbalance and the ac	10.1016/s1388-2481(99)00142-3
+162087	Precise derivation for the equivalent circuit parameters of a crystal resonator with series capacitor	10.1109/tuffc.2012.2323
+162109	A CCII-based wide frequency range square/triangular wave generator	10.1109/retis.2015.7232920
+162233	Ultra-stable crystal ovens and simple characterisation	10.1049/el:20071052
+162241	Manufacturing method of high frequency quartz oscillators over 1 GHz	10.1109/freq.1999.840797
+162321	Real-time Monitoring of Apatite Deposition Using Electrochemical Quartz Crystal Microbalance	10.4012/dmj.22.467
+162331	New phase-noise model for crystal oscillators: application to the Clapp oscillator	10.1109/tuffc.2003.1251125
+162371	Comparison among precision temperature compensated crystal oscillators	10.1109/freq.2005.1573996
+162436	A regulation-free sub-0.5V 16/24MHz crystal oscillator for energy-harvesting BLE radios with 14.2nJ startup energy and 3	10.1109/isscc.2018.8310179
+162479	PM-AM correlation measurements and analysis	10.1109/fcs.2012.6243729
+167588	Warped space-time for phonons moving in a perfect nonrelativistic fluid	10.1209/epl/i2003-00103-6
+167686	Thin film bulk acoustic wave resonator (TFBAR) gas sensor	10.1109/ultsym.2004.1418122
+168589	Electrodeposition and dissolution of yttrium-hexacyanoferrate layers	10.1016/j.electacta.2006.04.006
+168621	In situ electrochemical quartz crystal microbalance studies of water electrolysis at a palladium cathode in acidic aqueo	10.1016/0022-0728(90)87266-m
+168630	Electrochemical quartz crystal microbalance determination of nickel formal partial charge number during nickel-underpote	10.1016/j.elecom.2007.02.001
+168635	Inverted mesa-type quartz crystal resonators fabricated by deep-reactive ion etching	10.1109/tuffc.2006.1665070
+168807	“In-situ” Quartz Crystal Microbalance Responses and Electrochemistry Regarding Langmuir-Blodgett Film of Viologen Polyio	10.1246/bcsj.66.1091
+168978	A temperature insensitive quartz microbalance	10.1109/freq.1997.638518
+168989	Looking at the Metal/Solution Interface with the Electrochemical Quartz Crystal Microbalance: Theory and Experiment	10.1201/9780429223662-1
+169032	ADOQ: a quartz crystal oscillator simulation software	10.1109/freq.2001.956375
+169228	Exploiting Time-Domain Approach for Extremely High $Q$ -Factor Measurement	10.1109/tim.2015.2418682
+169316	Kinetics of CuEtX film formation on copper piezoelectrodes	10.1016/s0022-0728(02)01193-2
+169373	Fast start-up crystal oscillator circuits	10.1109/freq.1995.484055
+169466	Predicting phase noise in crystal oscillators	10.1109/freq.2003.1275142
+169517	Dynamic temperature model and dynamic temperature compensation of crystal oscillators	10.1109/58.285472
+169636	Mobile species uptake by polymer-modified electrodes	10.1039/an9921701251
+169721	The Resistance-Amplitude-Frequency Effect of In-Liquid Quartz Crystal Microbalance	10.3390/s17071476
+169753	Proximity Effect in Quartz Crystal Microbalance	10.1021/ac7022519
+169755	Stability of Sodium Couple in Organic and Inorganic Molten Salt Electrolytes Investigated with Electrochemical Quartz Cr	10.1149/1.1355684
+169770	Oscillatory Changes of the Heterogeneous Reactive Layer Detected with the Motional Resistance during the Galvanostatic D	10.1021/acs.langmuir.5b03694
+169778	Electrochemical nanogravimetric studies of platinum in acid media	10.1007/s10008-010-1071-3
+169931	Reducing Phase Noise in Multi-Phase Oscillators	10.1109/tcsi.2016.2525078
+169944	The design and implementation of a 120-MHz pierce low-phase-noise crystal oscillator	10.1109/tuffc.2011.1950
+170144	Uniformization of QCM’s Mass Sensitivity Distribution by Optimizing its Metal Electrode Configurations	10.1109/jsen.2021.3056108
+175944	Measurements of the Influence of Acceleration and Temperature of Bodies on their Weight	10.1063/1.2844956
+176996	In-situ polypyrrole film formation using ferric nitrate as oxidizing agent	10.1023/a:1026376206336
+177011	Spectroelectrochemical and EQCM studies on the oxidation of glycil-peptides in alkaline medium	10.1016/s0022-0728(00)00008-5
+177057	A dual mode oscillator based on narrow-band crystal oscillators with resonator filters	10.1109/freq.1997.639211
+177180	Colpitts-type oscillator for high frequency application	10.1109/freq.2004.1418559
+177188	Reducing errors, complexity, and measurement time of PM noise measurements	10.1109/freq.1993.367408
+177318	Application of a wall jet disk electrode combined with an electrochemical quartz crystal microbalance to the study of th	10.1016/s0022-0728(97)80049-6
+177406	Expulsion of borate ions from the silver/solution interfacial region during underpotential deposition discharge of Bi II	10.1039/ft9938900251
+177429	A history of the development of CMOS oscillators: The dark horse in frequency control	10.1109/fcs.2011.5977872
+177450	An analysis of the normal acceleration sensitivity of contoured quartz resonators rigidly supported along the edges	10.1109/ultsym.1988.49399
+177500	Latest Technology, Technological Challenges, and Market Trends for Frequency Generating and Timing Devices [Application 	10.1109/mmm.2012.2206952
+177689	An experimental study of frequency jumps during the aging of quartz oscillators	10.1109/58.535494
+177712	A Low-Power Fast Start-Up Crystal Oscillator With an Autonomous Dynamically Adjusted Load	10.1109/tcsi.2018.2880282
+177755	A Phase compensation method for MEMS quadruple mass gyroscope in zero bias drift	10.1109/jsen.2020.3026754
+177761	Reducing the acceleration sensitivity of AT-strip quartz crystal oscillators	10.1109/freq.2010.5556379
+177815	Early stages in the electroplating of copper and silver on gold	10.1016/s0921-5093(00)01363-0
+177865	Electrochemical quartz-crystal microbalance study of silver and copper electrodeposition on bare and iodine-covered plat	10.1016/j.jelechem.2004.02.014
+177879	Measured resonance characteristics of a 2-GHz-fundamental quartz resonator	10.1109/tuffc.2004.1324408
+177900	92% start-up time reduction by variation-tolerant chirp injection (CI) and negative resistance booster (NRB) in 39MHz cr	10.1109/vlsic.2014.6858449
+177917	New Method for 100-MHz High-Frequency Temperature-Compensated Crystal Oscillator	10.1109/tuffc.2020.3013664
+177987	A Mems Pressure Sensor Based on Double- Ended Tuning Fork Resonator with on-Chip Thermal Compensation	10.1109/transducers.2019.8808719
+178125	Determination of the potential range responsible for the replacement of surface film on LiMn2O4	10.1016/j.electacta.2003.09.041
+178146	In situ atomic force microscopy combined with a quartz-crystal microbalance study of Ag electrodeposition on Pt thin fil	10.1007/s003390051183
+178164	Formulation of nonlinear negative resistance for calculation of start-up characteristics of crystal oscillators	10.1109/freq.1996.560244
+178414	Rotating ring-disk electrochemical quartz crystal microbalance: a new tool for in situ studies of oxide film formation	10.1016/j.jelechem.2003.11.047
+178439	Two-mode quartz resonators for digital temperature compensated quartz oscillators	10.1109/freq.1992.269982
+178464	On the tracking of resonance and antiresonance of a piezoelectric resonator. II. Accurate models of the phase locked loo	10.1109/58.165566
+178477	Residual phase noise and transmit/receive isolation in a submillimeter-wave FMCW radar	10.1109/mwsym.2014.6848268
+178565	Dynamic measurement of amplitude-frequency effect of VHF resonators	10.1109/tuffc.2006.1588401
+186098	Dual-frequency temperature-compensated Quartz Crystal Oscillator
+186292	Frequency interference between two quartz crystal microbalances	10.1109/icsens.2002.1037276
+186300	A low phase-noise oscillator design for high stability OCXOS	10.1109/freq.1996.560250
+186315	Study on behaviour of QCM sensor in loading variation	10.1016/s0925-4005(97)80249-3
+186405	Laser-Assisted Wet Etching of Quartz Crystal Resonators	10.1109/jmems.2017.2785620
+186414	Development of a High-Resolution Quartz Resonator Force and Weight Sensor With Increased Reliability	10.1109/tmech.2004.828643
+186422	Comparison of the absolute mass sensitivity of ring electrode QCM and standard QCM using electrodeposition	10.1016/j.elecom.2020.106826
+186572	Analysis of start-up characteristics of crystal oscillators	10.1109/freq.1991.145922
+186652	Analog TCXO using cubic functional voltage generator	10.1109/freq.1996.559899
+186697	Short- and long-term stability of resonant quartz temperature sensors	10.1109/tuffc.2008.838
+186843	High-performance DSP-TCXO using twin-crystal oscillator	10.1109/fcs.2014.6859849
+186854	A low frequency oscillator structure	10.1109/ecctd.2009.5275054
+186862	Phase noise in two-dimensional spectrum of video signal in FMCW homodyne radar	10.1109/mikon.2000.914017
+186958	The vibration-induced phase noise of a visco-elastically supported crystal resonator	10.1109/freq.1989.68901
+187006	Drive level dependency in quartz resonators	10.1109/freq.2005.1574036
+187011	Experimental studies on flicker noise in quartz crystal resonators as a function of electrode volume, drive current, typ	10.1109/freq.1996.560264
+187044	The effects of tine coupling and geometrical imperfections on the response of DETF resonators	10.1088/0960-1317/23/12/125011
+187137	Temperature compensation of a quartz tuning-fork clock crystal via post-processing	10.1109/fcs.2012.6243746
+187209	Ultralow-Power Class-C Complementary Colpitts Crystal Oscillator	10.1109/lssc.2020.3014048
+187220	High precision nonlinear computer modelling technique for quartz crystal oscillators	10.1109/freq.1991.145920
+187281	High-stability quartz oscillators on internally-heated quartz resonators with AT and SC cuts	10.1109/freq.1991.145934
+187331	Phase noise limitation due to amplitude frequency effects in state-of-the-art quartz oscillators	10.1109/freq.1996.560263
+187439	Monolithic quartz structure vibrating beam accelerometer (VBA)	10.1109/freq.1994.398303
+187524	Experimental characterization and modeling of low-cost oscillators for improved carrier phase synchronization	10.1109/i2mtc.2017.7969973
+187527	Improved Electronic Interfaces for Heavy Loaded AT Cut Quartz Crystal Microbalance Sensors	10.1109/freq.2007.4319097
+187528	Frequency-temperature considerations for digital temperature compensation	10.1109/freq.1991.145927
+187852	Investigation of Hydrophobicity/Hydrophilicity Transitions with an Electrochemical Quartz Crystal Microbalance	10.1149/1.1341238
+195887	Multifrequency core structure of an invariant quartz oscillatory system
+196064	Quartz crystal microbalance studies on electrochemical behavior of electrodeposited Pd-Ni alloys	10.1016/j.electacta.2005.03.083
+196132	The fairy world of quartz vibrating MEMS	10.1109/eftf.2012.6502370
+196207	Four-point SC-cut crystal unit design calculations for reduced acceleration sensitivity	10.1109/freq.1992.270057
+196215	Quartz crystal oscillators with direct resonator heating	10.1109/freq.1991.145925
+196280	Analysis of the Effect of Electrode Materials on the Sensitivity of Quartz Crystal Microbalance	10.3390/nano12060975
+196313	Sensitivity and Accuracy of Dielectric Measurements of Liquids Significantly Improved by Coupled Capacitive-Dependent Qu	10.3390/s21103565
+196415	Magnetron sputtered Au-Pd-In alloys: microgravimetric and electrochemical characterisation in simulated physiological so	10.1016/s0010-938x(01)00169-x
+196506	High Q, precision SC cut resonators with low acceleration sensitivity	10.1109/freq.2002.1075866
+196553	Acceleration sensitivity as a function of temperature	10.1109/freq.1989.68900
+196618	Simultaneous detection of surface coverage and structure of krypton films on gold by helium atom diffraction and quartz 	10.1063/1.3658819
+196626	UV Light Detection Using Resonance Frequency of Piezoelectric Quartz Crystal	10.1109/ted.2021.3072351
+196638	Fundamental limitations of oscillator performance
+196643	A Fast Electrochemical Quartz Crystal Microbalance,which Acquires Frequency and Bandwidth on Multiple Overtones	10.1002/elan.201600580
+196674	Time-resolved electrochemical quartz crystal microbalance	10.1016/0022-0728(94)03345-5
+196712	Photoelectrochemical quartz crystal microgravimetry. Development and use as an in situ photoelectrode corrosion and stab	10.1016/0022-0728(93)80419-i
+196721	Principles of quartz multifrequency oscillatory systems with digital compensation of temperature and vibrational instabi	10.1109/ukrmico.2016.7739620
+196757	Long-term performance of precision crystal oscillators in a near-Earth orbital environment	10.1109/freq.1992.269979
+196830	Photolithography and Selective Etching of an Array of Surface Mount Device 32.768 kHz Quartz Tuning Fork Resonators: Def	10.1143/jjap.40.5480
+196960	3.8 A 0.954nW 32kHz Crystal Oscillator in 22nm CMOS with Gm-C-Based Current Injection Control	10.1109/isscc42615.2023.10067462
+197005	A 76.8  MHz temperature compensated MEMS reference oscillator for wireless handsets	10.1016/j.mejo.2015.03.008
+197142	Adjustment of resonator G-sensitivity by circuit means	10.1109/freq.1990.177529
+197150	Analysis and Verification of the Relationship between the Maximum Mass Sensitivity of Quartz Crystal Microbalance and El	10.1088/0256-307x/36/7/070701
+197171	A Comparison of Frequency Pullability in Oscillators Using a Single AT-Cut Quartz Crystal and Those Using Two Single AT-	10.3390/s6070746
+197239	A circuit for high frequency crystal oscillators	10.1109/freq.2003.1275154
+197332	A carbon single crystal electrode for an electrochemical quartz crystal microbalance study	10.1016/s0022-0728(96)01018-2
+197364	In situ monitoring Ni electrodeposition and stripping on gold electrode surface in a static magnetic field using an elec	10.1016/j.snb.2006.09.017
+197389	A crystal oscillator with automatic amplitude control and digitally controlled pulling range of ±100 ppm	10.1109/iscas.2002.1010740
+197446	Long-term stability of a hermetically packaged MEMS disk oscillator	10.1109/eftf-ifc.2013.6702095
+197453	Scanning Electrode Quartz Crystal Analysis	10.1021/ac960688r
+197459	Quartz crystal resonator G-sensitivity measurement methods and recent results	10.1109/freq.1989.68899
+197489	A highly double-decoupled self-oscillation gyroscope operating at atmospheric pressure	10.1109/icsens.2008.4716531
+197576	Two-Scale Envelope-Domain Analysis of Injected Chirped Oscillators	10.1109/tmtt.2018.2868661
+197582	18.5 A 54MHz Crystal Oscillator With 30× 18.5 Start-Up Time Reduction Using 2-Step Injection in 65nm CMOS	10.1109/isscc.2019.8662403
+197708	Doubly rotated quartz resonators with a low amplitude-frequency effect: the LD-cut	10.1109/58.971721
+197839	A Quartz Crystal Microbalance, Which Tracks Four Overtones in Parallel with a Time Resolution of 10 Milliseconds: Applic	10.3390/s20205915
+205668	Lateral Field Excitation (LFE) of Thickness Shear Mode (TSM) Acoustic Waves in Thin Film Bulk Acoustic Resonators (FBAR)	10.1109/iembs.2006.259241
+205954	Measurement of radio channels using an elastic convolver and spread spectrum modulation. I. Implementation	10.1109/19.328901
+206357	Wideband propagation measurements of the VHF-mobile radio channel in different areas of Austria	10.1109/isssta.1998.723835
+206990	A new technique of absorption spectroelectrochemistry at grazing incidence in combination with piezoelectric quartz crys	10.1016/0013-4686(93)80109-d
+207014	Gas sensor using high-frequency quartz crystal microbalance	10.1109/freq.2001.956274
+207220	Ultra-Low Power 32kHz Crystal Oscillators: Fundamentals and Design Techniques	10.1109/ojsscs.2021.3113889
+207221	The effects of metal depositions upon acceleration induced frequency shifts for quartz crystal units	10.1109/freq.1993.367445
+207224	Flow Cell for EQCM Adsorption Studies	10.1149/1.1613293
+207361	Electrochemical investigations on the influence of electrolyte composition of Watts baths with special regard to throwin	10.1023/a:1024439400709
+207406	A miniature TCXO for GPS/GNSS application	10.1109/spawda.2014.6998545
+207407	Long-Term Performance of a Space-System OCXO	10.1109/fcs.2019.8856101
+207462	The quartz crystal oscillator realization using current conveyors	10.1109/81.242325
+207498	Dual-Mode Crystal Oscillator with Simultaneous Excitation of Two Overtones in a Stress Compensated Quartz Resonator	10.1109/freq.2007.4319069
+207583	Developments in Ultra-Stable Quartz Oscillators for Deep Space Reliability
+207783	A 32 MHz Crystal Oscillator with Fast Start-Up Using Dithered Injection and Negative Resistance Boost	10.1109/esscirc.2019.8902894
+207787	Miniaturized ultrahigh frequency fundamental quartz resonators	10.1587/elex.1.346
+207789	An analysis of the in-plane acceleration sensitivity of contoured quartz resonators rigidly supported along the edges	10.1109/freq.1989.68896
+207826	Design and Fabrication of MJTCs on Quartz Substrates at NIST	10.1109/tim.2009.2008596
+207871	Characterization of thermally controlled quartz crystal microbalances	10.1109/metroaerospace.2016.7573287
+207901	New Quartz Oscillator Switching Method for Nano-Henry Range Inductance Measurements	10.3390/s120303105
+207920	NRD guide pulse radar front-end for level sensor applications at 60 GHz	10.1109/eumc.2005.1608924
+207968	Twin-CQCM and Twin-TQCM Sensors With Wide Operating Temperature Range for Outgassing and Atomic Oxygen Measurement	10.1109/jsen.2021.3058324
+208082	Investigation of Electrosorption of Organic Molecules onto Gold and Nickel Electrodes Using an Electrochemical Quartz Cr	10.1006/jcis.1999.6544
+208554	'Single-pin' integrated crystal oscillators	10.1109/31.45710
+208637	Microcomputer-Compensated Crystal Oscillator for Low-Power Clocks
+208686	Motional Resistance Evaluation of the Quartz Crystal Microbalance to Study the Formation of a Passive Layer in the Inter	10.1021/acs.langmuir.5b02233
+208878	Investigation of self-temperature-sensing of SC-Cut with simultaneous excitation of two higher overtones in dual-mode cr	10.1109/freq.2008.4622982
+208909	100 MHz crystal oscillator with extremely low phase noise	10.1109/freq.1999.840774
+208979	Slowly varying function method applied to quartz crystal oscillator transient calculation	10.1109/58.660161
+217675	A SAW-based group demodulator for onboard processing in communications satellites	10.1109/glocom.1991.188591
+217871	An asynchronous spread spectrum wireless-modem using a SAW convolver	10.1109/ultsym.1988.49370
+218110	Precision Grinding of Ultra-Thin Quartz Wafers	10.1115/1.2901658
+218962	Corrosion and corrosion inhibition of nickel in HClO4 solutions using the EQCM technique	10.1023/a:1003465528709
+219048	A novel voltage controlled crystal oscillator (VCXO)	10.1109/freq.2009.5168224
+219079	Electrochemical quartz crystal microbalance studies of redox polymer films	10.1002/masy.19940800122
+219218	Aging models and parameters of quartz crystal resonators and oscillators	10.1109/spawda.2015.7364512
+219244	Temperature Modeling and Compensation of Double h Quartz Tuning Fork Gyroscope	10.1016/j.proeng.2011.08.140
+219293	1[GHz] high frequency colpitts oscillator	10.1109/freq.2005.1573987
+219311	A new kind of view for a Double oven Crystal Oscillator	10.1109/freq.2007.4319182
+219497	Methodology of design of electronic circuit oscillators for QCM sensors in liquid media	10.1109/freq.2004.1418570
+219527	Highly Stable Miniaturized OCXO with Heater-Embedded Ceramic Package	10.1109/fcs.2018.8597561
+219675	Electrode-Solution Interface Studied with Electrochemical Quartz Crystal Nanobalance	10.1201/9780203750469-34
+219700	Computational design of quartz crystal nanobalance for uniform sensitivity distribution	10.1109/icsens.2010.5690037
+219872	Low drive level crystal oscillator circuit	10.1109/freq.1997.639217
+219886	Quantization of mesoscopic quartz piezoelectric crystal equivalent circuit	10.7498/aps.54.1361
+220015	Characterization methods for the sensitivity of quartz oscillators to the environment	10.1109/freq.1989.68872
+220063	Structure Analysis of Adsorbed Layers Formed from Methanol on Platinum Electrodes with an Electrochemical Quartz Crystal	10.1246/bcsj.67.2069
+220066	Temperature Sensitivity of a Quartz Crystal Microbalance for TGA in Space	10.1109/metroaerospace.2018.8453623
+220092	A 43 nW, 32 kHz, ±4.2 ppm Piecewise Linear Temperature-Compensated Crystal Oscillator With ΔΣ-Modulated Load Capacitance	10.1109/jssc.2021.3139649
+220110	A Colpitts-Type Crystal Oscillator for Gigahertz Frequency	10.1109/freq.2006.275386
+220131	The Anodic Growth and the Stability of Thin Passive Films on Titanium Electrodes	10.1002/bbpc.19920961016
+220278	The evolution of time measurement, Part 2: quartz clocks [Recalibration]	10.1109/mim.2011.6041381
+220321	Local sensitivity of an electrochemical quartz crystal microbalance: Spatial localization of the low frequency mode	10.1063/1.1145993
+220334	A fully integrated wafer-scale sub-mm3 FBAR-based wireless mass sensor	10.1109/fcs.2014.6859916
+220478	On the normal acceleration sensitivity of contoured quartz resonators stiffened by quartz cover plates supported by clip	10.1063/1.351730
+220497	Design and characterization of an active bridge oscillator as a QCM sensor for the measurement of liquid properties and 	10.1016/j.sna.2018.04.012
+220498	An analysis of the normal acceleration sensitivity of contoured quartz resonators stiffened by identical top and bottom 	10.1109/freq.1991.145915
+220503	Drive level dependence in quartz crystal resonators at low drive levels: a review	10.1049/cp:20040809
+220542	Optimizing Phase-Noise Performance: Theory and Design Techniques for a Crystal Oscillator	10.1109/mmm.2017.2679998
+220553	Electrochemical QCM Studies of Aluminum Deposition and Alloy Formation on Au(111) in Ambient Temperature Molten Salts/Be	10.1149/1.1417556
+220774	Spurious signals induced by vibration of crystal filters	10.1109/ultsym.1988.49400
+220835	A High-Q Quartz Crystal Microbalance with Mass Sensitivity up to 1017 Hz/kg*	10.1088/0256-307x/36/12/120702
+220896	Theoretical model and optimization of a novel temperature sensor based on quartz tuning fork resonators	10.1088/0031-8949/2007/t129/070
+220922	Surface electrode configurations for quartz MEMS double-ended tuning fork resonator	10.1049/mnl.2012.0621
+220924	Performance tests on an MCXO combining ASIC and hybrid construction	10.1109/freq.1991.145926
+220939	A Program to Analyse the Origin of Noise in Ultra-Stable Quartz Crystal Resonators	10.1109/freq.2007.4319263
+221265	Multistage chemical etching for high-precision frequency adjustment in ultrahigh-frequency fundamental quartz resonators	10.1109/tuffc.2005.1516014
+221349	The quality factor of quartz DETF for resonant sensors: simulation, analysis and verification	10.1088/1361-6439/ac266b
+223758	A New Direct Crystal-Controlled Oscillator for Ultra-Short-Wave Frequencies	10.1109/jrproc.1942.232367
+231154	Emergent gravity: the BEC paradigm	10.48550/arxiv.0907.2839
+231305	An asynchronous multi-channel spread spectrum transceiver using a SAW convolver	10.1109/ultsym.1989.66977
+231388	Fiber-optic subcarrier multiplexed CDMA local-area networks for subband image transmission	10.1109/49.545709
+232039	Channel sounder for the tactical VHF-range	10.1109/milcom.1997.645013
+232376	Environmental Sensitivities of Quartz Crystal Oscillators
+232488	Cyclic Voltammetric, Chronoamperometric and Quartz Crystal Microbalance Study on Hydrogen Absorption into and Dissolutio
+232753	TCMO(TM): A Versatile MEMS Oscillator Timing Platform
+232986	Corrosion of Au-Pd-In alloy in simulated physiological solutions	10.1023/a:1012280108270
+233060	The influence of lead upd on the oxidation of glucose at platinum electrodes an electrochemical quartz crystal microbala	10.1016/0013-4686(93)85091-c
+233077	Reducing oscillator PM noise from AM-PM noise correlation	10.1049/el.2014.2210
+233211	Voltage-controlled narrowband and wide, variable-range four-segment quartz crystal oscillator	10.1109/tuffc.2012.2230
+233250	Quartz Temperature Sensors of Torsional Vibration Formed from Doubly Rotated Plates	10.1143/jjap.33.3005
+233299	Model for a Quartz-Crystal Tuning Fork Using Plate Spring Approximated to Torsion Spring Adopted at the Joint of the Arm	10.1143/jjap.42.3110
+233310	Aging of dual mode resonator for microcomputer compensated crystal oscillator	10.1109/freq.2005.1573922
+233507	New advances in the investigation of passivation mechanisms and passivity by combination of a.c. relaxation techniques: 	10.1016/0010-938x(90)90100-j
+233549	A new low-cost high-performance quartz tuning-fork temperature sensor	10.1108/02602280310468242
+233598	A CMOS cubic voltage generator for a temperature compensated crystal oscillator (TCXO)	10.1109/freq.2008.4623059
+233600	Method of fitting Q-circles of measured mechanical resonators	10.1109/ultsym.2010.5935965
+233664	Phase noise, and phase models: Recent developments, new insights and open problems	10.1587/nolta.5.365
+233754	Hysteresis measurements of 20 MHz third overtone SC-cut MCXO resonators	10.1109/freq.1998.717893
+233779	Automatic formal derivation of the oscillation condition	10.1109/freq.1997.639210
+233782	Analog ALC crystal oscillators for high-temperature applications	10.1109/4.818915
+233828	In Situ Quartz Crystal Microbalance Study of Self-Assembly and Mass Transfer Processes of a Redox-Active Osmium Complex	10.1021/jp961871r
+233834	Exploration of the Mass Sensitivity of Quartz Crystal Microbalance under Overtone Modes Using Electrodeposition Method	10.1021/acs.analchem.1c04648
+233848	New digital compensation technique for the design of a microcomputer compensated crystal oscillator	10.1109/41.382142
+233960	In situ monitoring of dissolution-precipitation mechanisms using coupled quartz crystal microbalance/atomic emission spe	10.1533/9781845693688.158
+234072	Oscillator PM Noise Reduction From Correlated AM Noise	10.1109/tuffc.2016.2521614
+234085	An array of monolithic FBAR-CMOS oscillators for mass-sensing applictions	10.1109/sensor.2009.5285771
+234200	Electrochemical QCM Studies of CdTe Formation and Dissolution in Ammoniacal Basic Aqueous Electrolytes	10.1149/1.1884785
+234259	The Effect of Electrode Thickness on Mass Sensitivity of QCM Cannot Be Ignored	10.1109/tuffc.2020.3030636
+234311	A VHF, quartz crystal oscillator exhibiting exceptional vibration immunity	10.1109/freq.1996.559897
+234427	Energy trapping in mesa-shaped quartz crystal microbalance	10.1109/icsens.2002.1037277
+234586	Temperature compensated crystal oscillator employing new shape GT cut quartz crystal resonator	10.1109/freq.1991.145929
+234737	Method for QCM Resonator Device Equivalent Circuit Parameter Extraction and Electrode Quality Assessment	10.3390/mi12091086
+234738	Ultralow-frequency oscillator with switched capacitors	10.1002/ecjb.4420750410
+234793	Study of electrochemically deposited thin poly(N-vinylcarbazole) films	10.1016/0039-9140(94)e0059-z
+234868	Negative resistance design for crystal oscillators	10.1080/00207218908921137
+234880	Quantum Fluctuations of Current and Voltage for Mesoscopic Quartz Piezoelectric Crystal at Finite Temperature	10.1088/0256-307x/23/11/003
+234972	Wireless Precision Piezoelectric Thermometer Using an RF Excitation-Detection Technique with an NMR Probe	10.1006/jmrb.1994.1095
+235042	Characteristics of Dependence on Immersion Angle of a One-Face Sealed Quartz Crystal Microbalance in a Newtonian Liquid	10.1081/ci-120020225
+235056	An experimental study of long term aging of quartz oscillators	10.1109/freq.1995.484062
+235089	Open Circuit Reactions Complicating the Electroprecipitation of Poly(vinylferricinium) Films from Methylene Chloride	10.1021/ac990990a
+235113	Application of the quartz crystal microbalance technique in corrosion studies. A review	10.17675/2305-6894-2020-9-1-6
+235121	Modified Modeling Method of Quartz Crystal Resonator Frequency-Temperature Characteristic With Considering Thermal Hyste	10.1109/tuffc.2020.3014887
+235128	Effects of Oscillation Amplitude Variations on QCM Response to Microspheres of Different Sizes	10.3390/s23125682
+235137	Acceleration “G” compensated quartz crystal oscillators	10.1109/freq.2009.5168164
+235138	Analysis of aging of piezoelectric crystal resonators	10.1109/tuffc.2003.1256304
+235224	Electrochemical quartz crystal microbalance measurement of a Li4Ti5O12 composite electrode in a carbonate electrolyte	10.1016/j.jpowsour.2015.06.148
+235258	Techniques minimize the phase noise in crystal oscillator circuits	10.1109/fcs.2012.6243701
+235349	Micromachined quartz resonator-based high performance thermal sensors	10.1109/icsens.2010.5690612
+243018	Sub-Deg-per-Hour Edge-Anchored Bulk Acoustic Wave Micromachined Disk Gyroscope	10.1109/jmems.2021.3107941
+246273	Synthesis of SAW-correlator with integrated spectrum-shaping	10.1109/ultsym.1989.66992
+246357	Experimental results on a quartz microresonator IR sensor	10.1109/ultsym.1997.663060
+246831	A robust SAW-based chirp-π/4 DQPSK system for indoor applications	10.1109/icc.2000.853604
+247049	A SAW matched filter based spread spectrum technique for indoor multiple access systems	10.1109/mwsym.1995.406130
+247332	A digital transmission approach for indoor millimeter waveband systems	10.1109/icupc.1993.528505
+247840	Review of stress frequency effect of quartz crystal resonators and its applications
+248076	Electrochemical study of methylalkylviologens using an electrochemical quartz crystal microbalance	10.1016/s0022-0728(98)00460-4
+248116	Theory of cross-coupled oscillator system for RF quadrature generation	10.1109/occsc.2002.1029116
+248208	Design Space Exploration of Hemi-Toroidal Fused Quartz Shell Resonators	10.1109/isiss.2019.8739447
+248255	An analysis of frequency of a quartz crystal tuning fork by Sezawa's approximation-the effect of clamped position of its	10.1109/freq.1999.840814
+248298	New cut of a quartz resonator with a linear temperature/frequency characteristic	10.1049/el:19870120
+248361	Method for measurement of the sensitivity of crystal resonators to repetitive stimuli	10.1109/freq.2002.1075857
+248375	Radial dependence of mass sensitivity for modified-electrode quartz crystal resonators	10.1109/ultsym.1996.583983
+248655	OCXO design using composite-heating of the crystal resonator	10.1109/58.279145
+248662	Relative Surface Area of the EQCM Quartz Crystals Vibrators	10.1149/1.1394041
+248675	Miniature Oven Controlled Crystal Oscillator (OCXO) on a CMOS Chip	10.1109/freq.2006.275418
+248700	New Analysis from the Strength of Materials of Sauerbrey's Equation Concerning the Quartz Crystal Microbalance	10.1143/jjap.45.4232
+248783	High-frequency bulk acoustic resonant microbalances in liquid	10.1109/freq.2005.1573905
+248855	Theoretical and experimental results for the acceleration sensitivity of rectangular crystal resonators	10.1109/freq.1999.840813
+248897	Advanced bridge instrument for the measurement of the phase noise and of the short-term frequency stability of ultra-sta	10.48550/arxiv.0706.1858
+249407	1/f frequency fluctuations and nonlinearity of quartz resonators and quartz crystal oscillators	10.1109/freq.1994.398288
+249432	The study of activation energy(Ea) by aging and high temperature storage for quartz resonator's life evaluation	10.1109/spawda.2010.5744286
+249480	An analysis of oscillation frequency characteristics in a CMOS oscillating circuit using a coupling quartz crystal reson	10.1109/freq.1990.177548
+249501	A high-stability quartz crystal microbalance electrode for simultaneous solution-phase electrochemistry/microgravitometr	10.1063/1.1144022
+249553	Integrated Multichannel Electrochemical-Quartz Crystal Microbalance Sensors for Liquid Sensing	10.1109/access.2019.2962324
+249611	Kinetic Applications of the Electrochemical Quartz Crystal Microbalance (EQCM)	10.1016/s0069-8040(99)80017-x
+249620	Electrochemical preparation of oxide materials for electrochemistry and electronics	10.1007/s100080050107
+249773	Miniaturization of Spherically Contoured Rectangular AT-cut Quartz-Crystal Resonators by using Reactive Ion Etching	10.1143/jjap.45.5283
+249783	High-frequency, plano-convex quartz oscillators made by a dual-face lapping machine	10.1109/freq.2000.887363
+249851	A high-precision mode matching method for rate-integrating honeycomb disk resonator gyroscope	10.1109/nems51815.2021.9451462
+249857	Application of Heat-Enhancement for Improving the Sensitivity of Quartz Crystal Microbalance	10.3390/bios12080643
+249867	"G"-Compensated, Miniature, High-Performance Quartz Crystal Oscillators
+249958	Using quartz crystal microbalances to simultaneously sense mass accumulation and solution properties	10.1109/sensor.1991.149000
+249997	Analysis of the natural frequency of a quartz double-end tuning fork with a new deformation model	10.1088/0960-1317/26/6/065006
+250053	Design and Optimization of a Multichannel Quartz Crystal Microbalance Sensor Array for Multiple Target Gas Detection	10.1109/sensors43011.2019.8956647
+250064	Precision Temperature Control System with Low EMI for Applications in Analyzing Thermal Properties of Highly Sensitive P	10.3390/s22218525
+250094	Characterization of Thermal Gradient Effects on a Quartz Crystal Microbalance	10.3390/s22197256
+250221	Batch fabrication of AT-cut crystal resonators up to 200 MHz	10.1109/freq.1999.841428
+250239	High performance VCXO with 622.08MHz Fundamental Quartz Crystal Resonator	10.1109/freq.2006.275351
+250330	Compound Resonators and Microweighing Sensors	10.1109/freq.2006.275375
+250345	Model for a Quartz-Crystal Tuning Fork Using Torsion Spring at the Joint of the Arm and the Base and Analysis of Its Fre	10.1143/jjap.41.3422
+250415	A Temperature-Compensated Crystal Oscillator With Piecewise Polynomial Varactor Compensation Achieving ±3.75-ppm Inaccur	10.1109/tcsii.2021.3138774
+250493	Noise and resolution in 2 MHz, 6 MHz, 9 MHz and 27 MHz QCM sensors in liquid media	10.1109/icsens.2003.1279133
+250544	Simultaneous Monitoring and Evaluation of Current and Mass Transients with the QCMB in the Millisecond Range	10.1002/(sici)1521-4109(199905)11:6<412::aid-elan412>3.0.co;2-z
+250567	Wet Etching of Quartz Using a Solution Based on Organic Solvents and Anhydrous Hydrofluoric Acid	10.3390/ma15186475
+250575	Thermogravimetric analysis with a heated quartz crystal microbalance	10.1109/fcs.2012.6243694
+250581	Overtone Mass Sensitivity of Quartz Crystal Microbalance Sensor with Asymmetric N-M Type Electrode Configuration	10.1021/acs.analchem.2c04510
+250781	Double-resonance quartz crystal oscillator and excitation of a resonator immersed in liquid media	10.1109/tuffc.2011.1871
+250790	A Bayesian method for oscillator stability analysis	10.1109/58.808879
+250837	Miniature OCXO using DHR technology	10.1109/freq.1997.639213
+250864	The noise conversion method for oscillatory systems	10.1109/tuffc.2004.1324398
+250961	Design and validation of a low-cost open-source impedance based quartz crystal microbalance for electrochemical research	10.1016/j.ohx.2022.e00374
+250963	Fused quartz cylindrical resonators for low-cost vibration gyroscopes	10.23919/icins.2018.8405896
+251026	Analysis of noise in quartz crystal oscillators by using slowly varying functions method	10.1109/58.753024
+251046	Stiffness of Contacts between Adsorbed Particles and the Surface of a QCM-D Inferred from the Adsorption Kinetics and a 	10.1002/adts.202300190
+251061	The technical development of crystals and oscillators in China and their market situation	10.1109/tuffc.2006.1588388
+251062	Temperature processing of an ultra stable quartz oscillator	10.1109/58.971705
+251064	A Novel Self-Modulation Method for Whole-Angle Resonator Gyroscope Based on High Harmonic Compensation	10.1109/jsen.2024.3442207
+251238	A Fully Differential 40 MHz Switched-Capacitor Crystal Oscillator with Fast Start-Up	10.1109/esscirc55480.2022.9911475
+251283	Monitoring alterations in a salt layer’s deliquescence properties during the atmospheric corrosion of a metal surface us	10.1016/j.corsci.2024.111845
+251356	Micro-Temperature Sensor Based on Quartz Tuning Fork Resonator	10.19026/rjaset.5.4855
+251366	Temperature compensation of crystal oscillators using an Artificial Neural Network	10.1109/fcs.2012.6243582
+256323	Superradiant phononic emission from the analog spin ergoregion in a two-component Bose-Einstein condensate	10.5802/crphys.145
+256403	Analogue stochastic gravity phenomena in two-component Bose-Einstein condensates: Sound cone fluctuations	10.1103/physrevd.99.104011
+260274	Influence of external swelling stress on the frequency characteristics of a volatile organic compound (VOC) sensor based	10.1080/10739149.2020.1737540
+263786	Experimental results on a quartz microresonator IR sensor	10.1109/ultsym.1997.663060
+265507	Range Measurements Using Spread Spectrum Sound Waves Modulated with Pseudo Random M-sequences	10.9746/sicetr1965.39.879
+265550	Code optimization for direct sequence spread spectrum and SAW-matched filter implementation	10.1109/58.852081
+265714	A Low Power, Frequency-Trimmable, Crystal Oscillator
+266118	Coupled relaxation oscillators with highly stable and accurate quadrature outputs	10.1109/amicd.1996.569377
+266149	Oscillator with tunable phase capability	10.1049/el.2017.2811
+266181	High Frequency Viscosity Sensing with FBARs	10.1109/freq.2006.275362
+266184	A new digitally temperature compensated crystal oscillator for a mobile telephone system	10.1109/freq.1988.27620
+266261	A fully integrated high gain 85-106 GHz packaged receiver module in CMOS 65 nm for FMCW radar	10.1109/mwsym.2017.8058819
+266322	Quartz crystal oscillator used as temperature sensor	10.1109/iecon.1991.238941
+266332	Finite element analysis on electrode structure of QCM	10.1109/ccdc.2009.5192819
+266372	Stiffness-Mass Decoupled Honeycomb-like Disk Resonator Gyroscope	10.1109/memsys.2019.8870838
+266461	An MCXO test system and its function in MCXO performances	10.1109/freq.2001.956383
+266474	In-Situ and Ex-Situ Monitoring of Electrochemical Deposition of Silver Using Quartz Crystal Resonators	10.1246/bcsj.68.1641
+266490	Chemical Sensitivity of the Thickness-Shear-Mode Quartz-Resonator Nanobalance	10.1149/1.1837115
+266510	Prediction, simulation, and verification of the phase noise in 80-MHz low-phase-noise crystal oscillators	10.1109/tuffc.2015.007153
+266569	The active-bridge oscillator	10.1109/freq.1998.717929
+266736	In situ monitoring of potential oscillations in the reduction of IO3- by electrochemical quartz crystal microbalance	10.1016/s1388-2481(03)00051-1
+266737	Experimental study and theoretical prediction of aging induced frequency shift of crystal resonators and oscillators	10.1016/j.microrel.2003.08.002
+266752	Evaluation and evaporation to exact resonance frequency (32.768kHz) of semifinished and unsealed surface mount device (S	10.1016/s0042-207x(02)00273-7
+266929	Oscillatory $Q$ Factor in Film Bulk Acoustic Resonators With Integrated Microfluidic Channels	10.1109/jsen.2011.2138129
+266989	Recent progress in the performances of ultrastable quartz resonators and oscillators	10.1051/smdo/2016014
+266997	Recent results on quartz crystal LD-cuts operating in oscillators	10.1109/freq.2004.1418504
+267035	Study and design of integrated crystal oscillator	10.1109/wcsp.2009.5371715
+267077	Extension of the frequency aging model of crystal resonators and oscillators by the Arrhenius factor	10.1109/spawda.2016.7830003
+267132	Comparison of the effects of intermodulation and amplitude to phase conversion in a transistor stage upon the oscillator	10.1109/freq.1998.717900
+267136	Electrochemical Quartz Crystal Microbalance Analysis of Nitrogen Oxide-Promoted Platinum Dissolution in HClO4	10.1021/jp5013494
+267185	Uniform Mass Sensitivity Distribution of Elliptically Designed Electrodes Based on a Quartz Crystal Microbalance	10.1021/acsomega.1c04957
+267203	Frequency Change of Quartz Crystal Resonator Caused during Ion Beam Etching	10.1143/jjap.46.4647
+267372	Direct mounting of quartz crystal on a CMOS PLL chip	10.1109/freq.2004.1418447
+267420	Internal heated quartz resonator with low sensitivity to an accelerator	10.1109/freq.1995.484093
+267448	State-of-the-art in the design and manufacture of low acceleration sensitivity resonators	10.1109/freq.2004.1418543
+267497	Quartz tuning fork-A potential low temperature thermometer in high magnetic fields	10.1063/1.5124736
+267503	5.7 A 39.25MHz 278dB-FOM 19µW LDO-free stacked-amplifier crystal oscillator (SAXO) operating at I/O voltage	10.1109/isscc.2016.7417926
+267510	Computational simulation of vibration displacement on piezoelectric quartz crystal using finite element method	10.1109/freq.2004.1418518
+267544	Development of high-stability miniaturized oven controlled crystal oscillator	10.1109/fcs.2016.7546743
+267554	Dynamic noise-feedback and mode-coupling mechanism silences the VCXOS phase noise	10.1109/rws.2008.4463415
+267618	Is an oscillator based measurement adequate in a liquid environment?	10.1109/freq.2001.956270
+267623	Study on QCM Mass Sensitivity for Different Electrode Structures	10.1109/asemd.2018.8558872
+267652	Multi-mode crystal oscillator for simultaneous excitation of three thickness-shear modes in stress compensated resonator	10.1109/freq.2009.5168234
+267657	Acceleration charge sensitivity in AT-quartz resonators	10.1109/freq.1995.484048
+267685	Rectifying behaviour of n-titanium dioxide-polybithiophene semiconductor-polymer bilayers: an electrochemical quartz cry	10.1039/ft9938903941
+267693	An ultrafast quartz crystal microbalance based on a frequency comb approach delivers sub-millisecond time resolution	10.1063/1.5115979
+267762	Quartz crystal impedance and EQCM measurements applied to dithienothiophene-based polymers	10.1039/b002049o
+267772	Design considerations for high-frequency crystal oscillators	10.1109/4.78281
+267970	FBAR Sensor Array for in Liquid Operation	10.1109/jsen.2010.2051944
+268036	Application of finite element method and SPICE simulation for design optimization of oven-controlled crystal oscillators	10.1109/58.971719
+268087	Drive level dependence versus residual phase noise of fifth overtone AT cut quartz crystals	10.1109/freq.2000.887359
+268158	Low dose proton radiation sensitivity of quartz resonators	10.1049/cp:19960075
+268224	Electrochemical Quartz Crystal Microbalance in a Channel Flow Cell:  A Study of Copper Dissolution	10.1021/jp066173d
+268315	The efficiency of combining the stabilization and measurement functions of a quartz multi-frequency oscillation system	10.1109/ukrmico.2017.8095370
+268354	A new type of balanced-bridge controlled oscillator	10.1109/freq.1997.639206
+268366	The prediction, simulation and verification of the phase noise in low-phase-noise crystal oscillator	10.1109/fcs.2015.7138806
+268408	Monolithic quartz structure vibrating beam accelerometer (VBA) prototype test results	10.1109/freq.1996.559927
+268428	Measurement of minute corrosion of copper thin film by a quartz crystal microbalance.	10.2472/jsms.39.357
+268436	Influence of the Surface Roughness of Platinum Electrodes on the Calibration of the Electrochemical Quartz-Crystal Nanob	10.1021/acs.analchem.7b01040
+268588	Electrochemical and EQCM studies of growth and dissolution processes of deposits on gold electrodes: uranyl-hexacyanofer	10.1016/j.jelechem.2003.10.041
+268638	A two terminal-pair coaxial AC bridge with auto source balance at NIM	10.1109/cpem.2012.6251117
+268642	An acceleration compensated precision quartz oscillator	10.1109/freq.1988.27621
+268650	Mode-coupling and phase-injection mechanism enables EMI-insensitive crystal oscillator circuits	10.1109/telsks.2009.5339500
+268732	Application of Quartz Microresonators to Uncooled Infrared Imaging Arrays	10.13140/rg.2.1.2687.9843
+268966	Physical model of phase noise in feedback oscillator	10.1109/eftf-ifc.2013.6702086
+268980	Review of the revised military specification for quartz crystal oscillators	10.1109/freq.1987.201063
+269100	Identification and Compensation Method of Unbalanced Error in Driving Chain for Rate-Integrating Hemispherical Resonator	10.3390/s24134328
+269227	Analysis of the electrochemical quartz crystal microbalance response during oxidation of carbon oxides adsorption produc	10.1007/s10008-009-0926-y
+269274	A new generation DSP-OCXO using crystal temperature sensor	10.1109/fcs.2012.6243600
+269333	A 0.18-μm CMOS fully integrated 0.7-6 GHz PLL-based complex dielectric spectroscopy system	10.1109/cicc.2014.6945984
+269347	Wafer-level chip scale MEMS oscillator for wireless applications	10.1109/fcs.2012.6243689
+269374	The effect of power-drive level on the calibration of the bridge instrument for the measurement of the quartz stability	10.1109/freq.2009.5168227
+269482	Analysis of direct spectrum measurement of a sinusoidal signal impaired by either fractional Gaussian phase noise or fra	10.1109/tuffc.2009.1323
+269549	A 0.45 ppm and low phase noise analog crystal oscillator using a four order temperature compensation algorithm	10.1016/j.aeue.2018.04.005
+269575	Long-term frequency aging for unpowered space-class oscillators	10.1109/tuffc.2009.1290
+269593	Design and Analysis of a Novel Quartz Crystal Microbalance Utilizing Distributed Mass Loading Area for Improved Sensitiv	10.1109/jsen.2023.3242172
+269647	New insights into the Belousov-Zhabotinskii reaction derived from EQCM measurements at a gold electrode	10.1039/c0cp02551h
+280161	A Selective Overtone MEMS-based Quartz Oscillator with Low Acceleration Sensitivity	10.1109/iedm45741.2023.10413831
+281937	Amplifying the Hawking Signal in BECs	10.1155/2014/713574
+282095	Quantum simulation of discrete curved spacetime by the Bose-Hubbard model: from analog acoustic black hole to quantum ph	10.1016/j.aop.2017.11.010
+282141	Quantum Potential induced UV-IR coupling in Analogue Hawking radiation: From Bose-Einstein Condensates to canonical acou	10.1103/physrevd.96.064027
+284983	Low Noise, Low Power Interface Circuits and Systems for High Frequency Resonant Micro-Gyroscopes
+286208	Study of Ultra-Wideband Wireless Communication System Based on π / 4 -DQPSK Chirp Spread Spectrum	10.1109/icmmt.2007.381482
+286222	Study of MXene Ti3C2Tx quantum dot thin film on quartz bulk acoustic wave uncooled infrared sensors	10.1364/oe.468458
+286278	Measurement of diversity-combining performance enhancement for fast FH	10.1109/milcom.1989.103893
+286563	SAW quadrature binary modulation system applications	10.1109/58.238101
+286868	Active-Impedance Analysis of Narrow-Band Crystal Oscillators with Resonator Filters and Its Application to Dual-Mode Cry
+286908	Construction of Low Noise Electrochemical Quartz Crystal Microbalance
+286912	Current-ratio temperature compensation in bipolar relaxation oscillator	10.1109/esscir.1998.186291
+286935	A compact low-cost doppler sensor MMIC in SiGe technology for the ISM band at 24 GHz
+287034	Frequency Measuring Transducers Based on the Piezoresonance Oscillator Systems with External MEMS Control	10.11648/j.ijssn.20130104.11
+287310	The adsorption of t-butanol on gold - an electrochemical and electrochemical quartz microbalance study	10.1016/s0022-0728(00)00537-4
+287485	Finite element modeling and analysis of multi-channel quartz crystal microbalance	10.1109/icsens.2003.1279070
+287583	Crystal Oscillator Design	10.1002/047134608x.w8186
+287711	Electrochemical quartz crystal microbalance studies of partially oxidized tetracyanoplatinum salts	10.1039/jm9960600993
+287770	Miniaturization of a wide range load sensor using AT-cut quartz crystal resonator	10.1109/mhs.2009.5351808
+287797	Effects of radiation on performance of space-borne quartz crystal oscillators	10.1109/freq.2009.5168163
+287839	Sensing characteristics of pure-shear film bulk acoustic resonator in viscous liquids	10.1142/s0217984917500865
+287897	Nonlinear acceleration sensitivity of quartz resonators	10.1109/fcs.2015.7138783
+287921	Thin Film Electroacoustic Devices for Biosensor Applications
+288135	About Quartz Crystal Resonator Noise: Recent Study	10.1063/1.3140547
+288151	A high precision quartz oscillator with performance comparable to rubidium oscillators in many respects	10.1109/freq.1996.560251
+288166	Frequency-temperature analysis of MEMS AT-cut quartz resonators	10.1109/freq.2003.1275244
+288227	Nonlinear dependencies and phase noise in precision crystal oscillator	10.1109/freq.2000.887415
+288242	Ultra-stable OCXO using dual-mode crystal oscillator	10.1109/freq.2000.887400
+288375	Probing the electrical impedance of thin films on a quartz crystal microbalance (QCM), making use of frequency shifts an	10.1063/1.4966247
+288404	An analysis of the in-plane acceleration sensitivity of contoured quartz resonators stiffened by identical top and botto	10.1109/freq.1992.270052
+288420	CMOS Implementation of Wide Frequency Bandwidth Resonator's Q-Factor Measurement Circuit	10.1109/iscas.2019.8702319
+288437	A simple way of characterizing high Q oscillators	10.1109/freq.1988.27619
+288567	Frequency jumps on BVA and other precision quartz crystal resonators and burst-noise on overtone mode high-frequency qua	10.1109/freq.1996.559877
+288617	Highly Enhanced Inductance Sensing Performance of Dual-Quartz Crystal Converter	10.3390/s19092188
+288636	Size-Effect-Based Dimension Compensations in Wet Etching for Micromachined Quartz Crystal Microstructures	10.3390/mi15060784
+288729	EQCM with air-gap excitation electrode. Calibration tests with copper and oxygen coatings	10.1016/s0013-4686(03)00410-9
+288836	Frequency-stabilised LD module with a Z-cut quartz Fabry-Perot resonator for coherent communication	10.1049/el:19900264
+289035	Relationship of AM to PM noise in selected RF oscillators	10.1109/freq.1993.367409
+289212	Further Research on Systematic Synthesis for CCCCTA Quadrature Oscillators	10.2174/1872212111666170530130108
+289305	Acceleration sensitivity of BVA resonators	10.1109/freq.1996.559895
+289309	Quartz resonator for MEMS oscillator	10.1109/eftf.2014.7331488
+289536	Single-sided grooved type or double-sided grooved type resonators manufactured by chemical etching process of two or abo	10.1109/freq.2001.956253
+289561	Composite-amplifier Wien-bridge oscillator with improved limit-cycle stability	10.1049/el:19921470
+289599	Electrochemical Studies for Interaction between [Cu(salen)] and La(III) Ion in N,N-Dimethylformamide	10.1246/cl.2001.1256
+289642	Ultra small AT-cut quartz resonators at 155.52 MHz made by a batch process	10.1109/freq.2001.956258
+289662	Modeling quality factor in AT-cut quartz-crystal resonators	10.1109/sbmicro.2013.6676121
+289768	A study of quartz tuning fork resonators in the second flexural mode	10.1109/58.384454
+290062	Multiple Quartz Crystals Connected in Parallel for High-Resolution Sensing of Capacitance Changes	10.3390/s22135030
+290093	A Study of Temperature Compensated Crystal Oscillator Based on Stress Processing	10.1109/freq.2007.4319079
+290111	On the Frequency and Q Factor Response of the Quartz Crystal Microbalance to Liquid Overlayers
+290313	Experimental studies of noise in a dual mode oscillator	10.1109/freq.1999.841547
+290318	Sine-wave oscillator with quadrature output currents	10.1080/00207219008921182
+290329	Utilization of a Quartz Crystal Microbalance to Obtain Au-Hg Phase Diagrams	10.1021/la9908788
+290346	High stability miniature size OCXO using a SC-cut crystal resonator and simultaneous oscillations	10.1109/fcs.2017.8088854
+290391	Development status of the microcomputer compensated crystal oscillator	10.1049/cp:19960044
+290455	An EQCM Study of the Corrosion of Synthetic Aluminium Alloys	10.1149/1.3229952
+290588	An oscillator for space	10.1109/freq.2003.1275130
+290626	Suppression of the unwanted response of an SC-cut crystal unit	10.1109/freq.1991.145893
+290751	Microgravimetric and Spectroscopic Analysis of Solid-Electrolyte Interphase Formation in Presence of Additives	10.1002/cphc.201801001
+290752	Temperature and trim effect compensation of a VCXO using a multidimensional segmented polynomial array	10.1109/fcs.2016.7546745
+290760	Aspect ratio dependent etching in advanced deep reactive ion etching of quartz	10.1109/dtip.2017.7984500
+290856	Development of a FPGA-based SoC Instrument for the characterization of High Sensitivity QCM Oscillator Sensors	10.1109/iecon.2006.347394
+290860	Operando Gravimetric and Energy Loss Analysis of Na3V2(PO4)2F3 Composite Films by Electrochemical Quartz Microbalance wi	10.1021/acsnano.4c13052
+290863	Ultrastable Quartz Oscillator for Spacecraft
+291046	An Electrochemical Quartz Crystal Impedance Study on the Rising of an Aqueous Solution Meniscus for a Partially Immersed	10.2116/analsci.17.265
+291184	Tools for the Development of Electrochemical Sensors: an EQCM Flow Cell with Flow Focusing	10.1002/elan.201100559
+291200	Secondary standard for PM and AM noise at 5, 10, and 100 MHz	10.1109/freq.1992.270001
+291300	A DDS-based Multi-harmonic Frequency Meter for QCM Sensor Applications	10.1016/j.proeng.2014.11.664
+291307	Voltage controlled temperature compensated crystal oscillator using 2-port crystal resonator	10.1109/freq.1991.145930
+291428	An Efficient Conflict-Free 2-D FFT for FMCW Radar Imaging on DSP	10.1109/tim.2024.3476605
+291470	Modeling and Compensation of Readout, Actuation, and Damping Errors for Whole-Angle Hemispherical Resonator Gyroscope	10.1109/jsen.2025.3529863
+291723	Miniature quartz resonator force transducer
+293706	Accurate quasinormal modes of the analogue black holes	10.1103/physrevd.110.064083
+304080	Film Bulk Acoustic Wave Resonator for Trace Chemical Warfare Agents Simulants Detection in Micro Chromatography	10.1109/transducers.2019.8808278
+310092	Comparison between theoretical and actual results for a spread spectrum system in a multipath environment	10.1049/el:19930931
+310226	Application of SAW matched filters for time code division multiple access (TCDMA) systems	10.1109/isssta.1996.563218
+310251	Study of Ultra-Wideband Wireless Communication System Based on Chirp-BOK Modulation
+312468	Surface acoustic wave convolvers for spread-spectrum mobile and wireless communications	10.1109/elmagc.1999.801421
+314446	Effects of the imperfect interface and viscoelastic loading on vibration characteristics of a quartz crystal microbalanc	10.1007/s00707-018-2155-x
+315790	The Amplitude-Frequency Effect in Quartz Resonators	10.1080/00150190490460858
+315799	MEMS packaging for reliable resonators and oscillators	10.1109/mwsym.2012.6259391
+328725	Real time thin-film thickness monitoring sensors: a comparative study of dual mode Solidly Mounted Resonators with comme	10.1109/ultsym.2019.8926219
+331397	Decoherence and loss of entanglement in acoustic black holes.	10.1103/physrevlett.108.261301
+335672	A novel voltage controlled high frequency crystal oscillator circuits	10.1109/telsks.2009.5339499
+336873	A spread-spectrum system for indoor nonline-of-sight mobile applications	10.1109/25.833000
+337049	Carrier frequency offset-spread spectrum multiple access (CFO-SSMA) method	10.1109/isssta.1994.379571
+337074	Dual-harmonic oscillator with frequency and resistance outputs for quartz resonator sensors	10.1109/icsens.2008.4716673
+337413	Advanced mobile communications radiointerface (CTDMA) architecture based on SAW components	10.1109/ultsym.1997.663031
+337663	A convolver based spread spectrum data communication system	10.1109/vetec.1993.510940
+338037	Pulse compression using weighted combined Barker codes	10.1109/cjece.1990.6591467
+338260	SAW-correlator module for spread-spectrum DPSK asynchronous demodulation	10.1109/ultsym.1990.171341
+338731	Bulk wave membrane quartz resonators fabricated by a hollow cathode RF plasma etching technique	10.1109/58.251296
+338883	A SAW-based commutation signaling modem for broadband indoor wireless communication	10.1109/58.677608
+340464	A Terahertz FMCW Radar with 169-GHz Synthetic Bandwidth and Reconfigurable Polarization in 40-nm CMOS	10.1109/rfic61188.2025.11082882
+372457	SAW device implementation of a new weighted stepped chirp code signal for direct sequence spread spectrum communications	10.1109/ultsym.1997.663033
+373121	A demonstrator for a low cost cordless multi-carrier spread-spectrum system	10.1109/ultsym.1998.762169
+373381	Pseudo-random code vocabulary extension using dual signal correlation processing	10.15826/icrt.2019.02.1.09
+373630	The Quartz Crystal Microbalance In Electrochemistry	10.1002/0471266965.com054
+380449	Gravitational waves and primordial black holes from the T-model inflation with Gauss-Bonnet correction	10.1142/s0217732325502189
+388356	A classical-mechanical analogue of Hawking black hole radiation	10.1109/metamaterials54993.2022.9920720
+392494	Resolving cosmological singularity problem in logarithmic superfluid theory of physical vacuum	10.1088/1742-6596/1557/1/012038
+406971	Investigation of Polymer-Coated Film Bulk Acoustic Wave Resonator for Acetone Vapor Detection	10.1109/greencom-ithings-cpscom.2013.307
+407818	Acoustically Isolated MEMS Baw Gyroscopes	10.1109/mems49605.2023.10052331
+414000	Analogue Gravitational Lensing in Bose-Einstein Condensates	10.3390/universe9100443
+423884	Tapped dispersive SAW delay line yields powerful signal processing capability in communication systems	10.1109/mwsym.1999.780214
+424276	Black Holes and Wave Mechanics
+424951	A highly reliable spread spectrum system for indoor applications	10.1109/isssta.1996.563181
+425069	A new spread spectrum system using spectral correlation technology	10.1109/milcom.1997.646563
+425794	Combined Matched-Filter/Serial-Search Acquisition Concept for Direct-Sequence Systems	10.1109/milcom.1987.4795200
+427924	A novel WDM-CDMA optical fiber communication system with asynchronous despreading technology	10.1109/ultsym.1999.849424
+428280	New SAW-convolver demodulation technique using Costas-loop synchronization for high-speed spread-spectrum signal	10.1109/22.915459
+428406	A SAW-based high-speed spread-spectrum WLAN using chirp π/4-DQPSK modulation	10.1109/ultsym.2000.922574
+428437	A Pseudo Noise Modulated CW-Radar with Saw-Convolver for Signal Processing	10.1109/euma.1987.333768
+428732	Development and saw device implementation of a new weighted stepped chirp code signal for direct sequence spread spectru	10.1109/ultsym.1997.663033
+429751	Performance of combined SAW convolver/serial-search acquisition for DSSS system with single-tone jamming	10.1109/icct.1996.545200
+430332	Investigation of the Physical Properties, Performance and Application of MEMS Sensors Based on Bulk Acoustic Waves excit
+432841	TAD Digital Quadrature Detection and Its Application to Magnetic Sensing	10.3379/jmsjmag.30.212
+434124	Topics in Ultra-cold Bose Gases: the Bose-Hubbard Model; Analogue Models for an Expanding Universe and for an Acoustic B	10.26686/wgtn.16922617.v1
+435463	Amplifier Limitation Mechanisms in Quartz Crystal Oscillators
+438078	The Effect of Surface Roughness on the performance of Quartz Crystal Resonators	10.1109/spawda48812.2019.9019282
+438247	An analysis of frequency of a quartz crystal tuning fork resonator by modifidy Sezawa's theory	10.1109/spawda.2012.6464087
+438275	Simulation and demonstration for the thermoelectric cooler to improve warm-up time of OCXO	10.1109/iceiec.2017.8076616
+438957	A Modified Maxwell Model for the Aging of AT-Cut Quartz Crystal Resonators	10.1109/spawda60286.2023.10412271
+440747	Mergers of hairy black holes: Constraining topological couplings from entropy	10.1103/physrevd.110.064032
+444131	Gravitational waves from the E-model inflation with Gauss-Bonnet correction	10.1088/1475-7516/2025/08/036
+472477	Dual Phonon Universe in a Spinor Bose Gas
+514383	Ultrahigh-Resolution MEMS Humidity Sensing Elements Based on Film Bulk Acoustic Wave Resonators	10.4028/www.scientific.net/kem.562-565.1257
+516232	Modeling Output-to-Output Electromagnetic Crosstalk and Resulting Root Mean Square Jitter in High-Performance Clock Sour	10.1109/mmm.2024.3441448
+516461	Electronic system for measuring frequency in GHz range	10.1109/siitme50350.2020.9292255
+519567	Acoustic black holes, white holes, and wormholes in Bose-Einstein condensates in two dimensions	10.1103/PhysRevA.111.043309
+519900	Passive Quadrature Reduction In Vibratory MEMS BAW Gyroscopes	10.1109/inertial60399.2024.10502106
+533676	On-demand analogue spacetime in superconducting networks: Grey holes, dynamical instability and exceptional points	10.21468/scipostphys.20.2.047
+534718	A ug 2 01 4 The entropy of the noncommutative acoustic black hole based on generalized uncertainty principle
+535147	Entanglement entropy of an acoustic black hole
+536410	Quasinormal Modes of Black Holes: Efficient and Highly Accurate Calculations with Recurrence-Based Methods	10.1103/2bg3-t96k
+562213	Thin Film Bulk Acoustic Wave Resonators for Continuous Monitoring in the Physical, Chemical and Biological Realms	10.1557/proc-1222-dd02-18
+578700	Experimental Research on the Acceleration Sensitivity of Quartz Crystal Oscillators	10.4028/www.scientific.net/amm.241-244.869
+579375	Laser Treatment of Quartz Crystal Blanks for the Modification of Properties of Resonators	10.1109/fcs.2019.8856009
+586051	Metodologia de desino de circuitos electronicos osciladores para la realizacion de sensores microbalanza de cuarzo en me
+586118	An acoustic black hole in a stationary hydrodynamic flow of microcavity polaritons	10.1103/physrevlett.114.036402
+588959	Effect of Quartz Crystal Thermal Structure on its Performances in Ultra Stable Oscillators
+590092	Ultra-High Energy Cosmic Rays and Absolute Reference Frame defined by External Field
+590405	Black holes with quantum corrections in $3d$: The case of Page curve in Lindblad, greybody factor, and Lyapunov exponent
+592072	Analogue spacetime based on 2-component Bose-Einstein condensates	10.1007/3-540-70859-6_6
+597698	Introduction to the Special Fiftieth Anniversary Issue	10.1109/tuffc.2005.1503956
+611594	Proceedings of the Annual Frequency Control Symposium (24th Annual) Held at Atlantic City, NJ, on 27-29 Apr 1970

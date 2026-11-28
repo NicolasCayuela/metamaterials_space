@@ -1,0 +1,983 @@
+168	Smart Radio Environments Empowered by Reconfigurable Intelligent Surfaces: How it Works, State of Research, and Road Ahe	10.1109/jsac.2020.3007211
+384	Wireless Communications With Reconfigurable Intelligent Surface: Path Loss Modeling and Experimental Measurement	10.1109/twc.2020.3024887
+439	Smart Radio Environments Empowered by Reconfigurable Intelligent Surfaces: How It Works, State of Research, and The Road	10.1109/jsac.2020.3007211
+594	A New Wireless Communication Paradigm through Software-Controlled Metasurfaces	10.1109/mcom.2018.1700659
+859	Intelligent Reflecting Surface Versus Decode-and-Forward: How Large Surfaces are Needed to Beat Relaying?	10.1109/lwc.2019.2950624
+1244	Intelligent Reflecting Surfaces: Physics, Propagation, and Pathloss Modeling	10.1109/lwc.2019.2960779
+1262	Cascaded Channel Estimation for Large Intelligent Metasurface Assisted Massive MIMO	10.1109/lwc.2019.2948632
+1458	Reconfigurable Intelligent Surfaces vs. Relaying: Differences, Similarities, and Performance Comparison	10.1109/ojcoms.2020.3002955
+1571	Reconfigurable Intelligent Surfaces for Wireless Communications: Principles, Challenges, and Opportunities	10.1109/tccn.2020.2992604
+2239	Beam Focusing for Near-Field Multi-User MIMO Communications	10.1109/twc.2022.3158894
+2891	MIMO Transmission Through Reconfigurable Intelligent Surface: System Design, Analysis, and Implementation	10.1109/jsac.2020.3007055
+3695	Stacked Intelligent Metasurfaces for Efficient Holographic MIMO Communications in 6G	10.1109/jsac.2023.3288261
+4349	Holographic MIMO Communications: Theoretical Foundations, Enabling Technologies, and Future Directions	10.1109/comst.2023.3309529
+4651	Large Intelligent Surface/Antennas (LISA): Making Reflective Radios Smart	10.23919/jcin.2019.8917871
+7284	A Survey on STAR-RIS: Use Cases, Recent Advances, and Future Research Challenges	10.1109/jiot.2023.3279357
+9157	An Angle-Insensitive 3-Bit Reconfigurable Intelligent Surface	10.1109/tap.2021.3130108
+9158	Hybrid Reconfigurable Intelligent Metasurfaces: Enabling Simultaneous Tunable Reflections and Sensing for 6G Wireless Co	10.1109/mvt.2023.3332580
+9159	Intelligent Omni-Surfaces for Full-Dimensional Wireless Communications: Principles, Technology, and Implementation	10.1109/mcom.001.201097
+10772	Stacked Intelligent Metasurface-Aided MIMO Transceiver Design	10.1109/mwc.013.2300259
+11017	Holographic Integrated Sensing and Communication	10.1109/jsac.2022.3155548
+12623	Backscatter Communication Assisted by Reconfigurable Intelligent Surfaces	10.1109/jproc.2022.3169622
+12907	Intelligent Omni-Surfaces: Ubiquitous Wireless Transmission by Reflective-Refractive Metasurfaces	10.1109/twc.2021.3094869
+13414	Reconfigurable Holographic Surface Enabled Multi-User Wireless Communications: Amplitude-Controlled Holographic Beamform	10.1109/twc.2022.3144992
+13586	Intelligent metasurface system for automatic tracking of moving targets and wireless communications based on computer vi	10.1038/s41467-023-36645-3
+14175	Beyond Intelligent Reflecting Surfaces: Reflective-Transmissive Metasurface Aided Communications for Full-Dimensional Co	10.1109/tvt.2020.3024756
+14176	Accurate Closed-Form Approximations to Channel Distributions of RIS-Aided Wireless Systems	10.1109/lwc.2020.3010512
+14428	On the Path-Loss of Reconfigurable Intelligent Surfaces: An Approach Based on Green’s Theorem Applied to Vector Fields	10.1109/tcomm.2021.3081452
+15020	Intelligent Reflecting Surface Enabled Covert Communications in Wireless Networks	10.1109/mnet.011.1900579
+15997	Single-RF MIMO: From Spatial Modulation to Metasurface-Based Modulation	10.1109/mwc.021.2000376
+16513	Two-Dimensional Direction-of-Arrival Estimation Using Stacked Intelligent Metasurfaces	10.1109/jsac.2024.3414613
+16880	Reconfigurable Intelligent Surfaces for 6G: Emerging Hardware Architectures, Applications, and Open Challenges	10.1109/mvt.2024.3415570
+17041	Pervasive Machine Learning for Smart Radio Environments Enabled by Reconfigurable Intelligent Surfaces	10.1109/jproc.2022.3174030
+18427	Single Sensor to Estimate DOA With Programmable Metasurface	10.1109/jiot.2021.3051014
+18998	Holographic Communication Using Intelligent Surfaces	10.1109/mcom.001.2001156
+19129	Exact Coverage Analysis of Intelligent Reflecting Surfaces With Nakagami-MChannels	10.1109/tvt.2021.3050046
+19254	Reconfigurable Holographic Surfaces for Ultra-Massive MIMO in 6G: Practical Design, Optimization and Implementation	10.1109/jsac.2023.3288248
+19735	Using Intelligent Reflecting Surfaces for Rank Improvement in MIMO Communications	10.1109/icassp40776.2020.9052904
+20244	A Novel Communication Paradigm for High Capacity and Security via Programmable Indoor Wireless Environments in Next Gene	10.1016/j.adhoc.2018.11.001
+20513	Reconfigurable Intelligent Surfaces: Simplified-Architecture Transmitters-From Theory to Implementations	10.1109/jproc.2022.3170498
+21029	Realizing Wireless Communication Through Software-Defined HyperSurface Environments	10.1109/wowmom.2018.8449754
+21033	MIMO Evolution Beyond 5G Through Reconfigurable Intelligent Surfaces and Fluid Antenna Systems	10.1109/jproc.2022.3170247
+22166	Reconfigurable Holographic Surface: Holographic Beamforming for Metasurface-Aided Wireless Communications	10.1109/tvt.2021.3079465
+22473	Exact Coverage Analysis of Intelligent Reflecting Surfaces With Nakagami-M Channels	10.1109/tvt.2021.3050046
+22476	Stacked Intelligent Metasurfaces for Multiuser Beamforming in the Wave Domain	10.1109/icc45041.2023.10279173
+23076	Energy Efficiency Maximization of Massive MIMO Communications With Dynamic Metasurface Antennas	10.1109/twc.2022.3194070
+23081	Active Reconfigurable Intelligent Surfaces: Expanding the Frontiers of Wireless Communication-A Survey	10.1109/comst.2024.3423460
+23388	How to Deploy Intelligent Reflecting Surfaces in Wireless Network: BS-side, User-side, or Both Sides?	10.23919/jcin.2022.9745477
+23395	Design and Application of Intelligent Reflecting Surface (IRS) for Beyond 5G Wireless Networks: A Review	10.3390/s22072436
+23715	Reflection probability in wireless networks with metasurface-coated environmental objects: an approach based on random s	10.1186/s13638-019-1403-7
+24066	Intelligent Omni-Surfaces: Simultaneous Refraction and Reflection for Full-Dimensional Wireless Communications	10.1109/comst.2022.3202813
+24069	Reradiation and Scattering From a Reconfigurable Intelligent Surface: A General Macroscopic Model	10.1109/tap.2022.3149660
+26542	Near-Field Wideband Extremely Large-Scale MIMO Transmissions With Holographic Metasurface-Based Antenna Arrays	10.1109/twc.2024.3387709
+26932	Reconfigurable Intelligent Surfaces: Channel Characterization and Modeling	10.1109/jproc.2022.3186087
+27415	Reconfigurable Intelligent Surfaces: Design, Implementation, and Practical Demonstration	10.23919/emsci.2022.0011
+27745	Stacked Intelligent Metasurfaces for Multiuser Downlink Beamforming in the Wave Domain	10.1109/twc.2025.3547779
+28152	Accurate Direction-of-Arrival Estimation Method based on Space-Time Modulated Metasurface	10.1109/tap.2022.3184556
+28601	Terahertz Reconfigurable Intelligent Surfaces (RISs) for 6G Communication Links	10.3390/mi13020285
+29060	Programmable Metasurface-Based Multicast Systems: Design and Analysis	10.1109/jsac.2020.3000809
+30347	Reconfigurable Holographic Surfaces for Future Wireless Communications	10.1109/mwc.001.2100204
+30847	Holographic MIMO for LEO Satellite Communications Aided by Reconfigurable Holographic Surfaces	10.1109/jsac.2022.3196110
+32229	Introduction to Multiple Antenna Communications and Reconfigurable Surfaces	10.1561/9781638283157
+32510	Reconfigurable Intelligent Surface-Aided Near-Field Communications for 6G: Opportunities and Challenges	10.1109/mvt.2023.3345608
+33027	Machine-learning-enabled metasurface for direction of arrival estimation	10.1515/nanoph-2021-0663
+33041	Emerging Technologies in Intelligent Metasurfaces: Shaping the Future of Wireless Communications	10.1109/tap.2025.3571069
+33599	Reconfigurable Intelligent Surfaces for 5G and beyond Wireless Communications: A Comprehensive Survey	10.3390/en14248219
+33601	Stacked Intelligent Metasurface Enabled LEO Satellite Communications Relying on Statistical CSI	10.1109/lwc.2024.3368238
+36641	Safeguarding MIMO Communications with Reconfigurable Metasurfaces and Artificial Noise	10.1109/icc42927.2021.9501003
+36645	Transparent dynamic metasurface for a visually unaffected reconfigurable intelligent surface: controlling transmission/r	10.1364/oe.435648
+37993	Wireless 2.0: Toward an Intelligent Radio Environment Empowered by Reconfigurable Meta-Surfaces and Artificial Intellige	10.1109/mvt.2020.3017927
+38001	Stacked Intelligent Metasurfaces for Integrated Sensing and Communications	10.1109/lwc.2024.3447272
+38007	Channel Estimation for Stacked Intelligent Metasurface-Assisted Wireless Networks	10.1109/lwc.2024.3369874
+38008	Flexible Intelligent Metasurfaces for Downlink Multiuser MISO Communications	10.1109/twc.2025.3526843
+38514	Interplay Between RIS and AI in Wireless Communications: Fundamentals, Architectures, Applications, and Open Research Pr	10.1109/jsac.2021.3087259
+38692	Efficient Beamforming and Radiation Pattern Control Using Stacked Intelligent Metasurfaces	10.1109/ojcoms.2023.3349155
+39396	Software-Defined Reconfigurable Intelligent Surfaces: From Theory to End-to-End Implementation	10.1109/jproc.2022.3169917
+39399	Channel Estimation With Hybrid Reconfigurable Intelligent Metasurfaces	10.1109/tcomm.2023.3244213
+40192	Demystifying the Power Scaling Law of Intelligent Reflecting Surfaces and Metasurfaces	10.1109/camsap45676.2019.9022637
+41512	Theory, Analysis, and Design of Metasurfaces for Smart Radio Environments	10.1109/jproc.2022.3171921
+41704	An Interpretable Neural Network for Configuring Programmable Wireless Environments	10.1109/spawc.2019.8815428
+41712	Physically Consistent Modeling of Stacked Intelligent Metasurfaces Implemented With Beyond Diagonal RIS	10.1109/lcomm.2024.3401580
+42499	Survey on reconfigurable intelligent surfaces below 10 GHz	10.1186/s13638-021-02048-5
+42513	Intelligent Omni-Surfaces: Reflection-Refraction Circuit Model, Full-Dimensional Beamforming, and System Implementation	10.1109/tcomm.2022.3207804
+44828	Reconfigurable Intelligent Surfaces for 6G: Nine Fundamental Issues and One Critical Problem	10.26599/tst.2023.9010001
+45071	MARISA: A Self-configuring Metasurfaces Absorption and Reflection Solution Towards 6G	10.1109/infocom48880.2022.9796976
+45082	Artificial Neural Network for Direction-of-Arrival Estimation and Secure Wireless Communications Via Space-Time-Coding D	10.1002/adom.202201900
+46318	Macromodeling of Reconfigurable Intelligent Surface Based on Microwave Network Theory	10.1109/tap.2022.3187645
+46581	AI-Assisted MAC for Reconfigurable Intelligent-Surface-Aided Wireless Networks: Challenges and Opportunities	10.1109/mcom.001.2001146
+48572	Metamaterial-Based Reconfigurable Intelligent Surface: 3D Meta-Atoms Controlled by Graphene Structures	10.36227/techrxiv.14479290.v1
+48837	2-Bit RIS Prototyping Enhancing Rapid-Response Space-Time Wavefront Manipulation for Wireless Communication: Experimenta	10.1109/ojcoms.2024.3439558
+49837	A Comprehensive Review of Direction-of-Arrival Estimation and Localization Approaches in Mixed-Field Sources Scenario	10.1109/access.2024.3398351
+49861	Exploration of Intercell Wireless Millimeter-Wave Communication in the Landscape of Intelligent Metasurfaces	10.1109/access.2019.2933355
+49876	Integrated sensing and communication based on space-time-coding metasurfaces	10.1038/s41467-025-57137-6
+52033	Intelligent Time-Varying Metasurface Transceiver for Index Modulation in 6G Wireless Networks	10.1109/lawp.2020.3025333
+52040	Recent Progress in Reconfigurable and Intelligent Metasurfaces: A Comprehensive Review of Tuning Mechanisms, Hardware De	10.1002/advs.202203747
+52910	Deep Learning-based Phase Reconfiguration for Intelligent Reflecting Surfaces	10.1109/ieeeconf51394.2020.9443516
+53213	Energy-Efficient Power Control and Beamforming for Reconfigurable Intelligent Surface-Aided Uplink IoT Networks	10.1109/twc.2022.3182773
+53234	Metasurface-enabled smart wireless attacks at the physical layer	10.1038/s41928-023-01011-0
+54395	Electromagnetic Based Communication Model for Dynamic Metasurface Antennas	10.1109/twc.2022.3167783
+55693	Reconfigurable Intelligent Surfaces and Capacity Optimization: A Large System Analysis	10.1109/twc.2023.3265420
+56938	Design and Optimization of Liquid Crystal RIS-Based Visible Light Communication Receivers	10.1109/jphot.2022.3211730
+56945	Accurate 2-D DoA Estimation Based on Active Metasurface With Nonuniformly Periodic Time Modulation	10.1109/tmtt.2022.3222322
+58974	Design of Reconfigurable Intelligent Surfaces by Using S-Parameter Multiport Network Theory-Optimization and Full-Wave V	10.1109/twc.2024.3450722
+59396	Near-Field Channel Modeling for Holographic Mimo Communications	10.1109/mwc.005.2300457
+59764	Exploiting STAR-RISs in Near-Field Communications	10.1109/twc.2023.3296191
+59780	Hybrid Digital-Wave Domain Channel Estimator for Stacked Intelligent Metasurface Enabled Multi-User MISO Systems	10.1109/wcnc57260.2024.10571026
+59784	Stacked Intelligent Metasurfaces for Wireless Communications: Applications and Challenges	10.1109/mwc.001.2500002
+59819	Resource Allocation in SWIPT Networks Under a Nonlinear Energy Harvesting Model: Power Efficiency, User Fairness, and Ch	10.1109/tvt.2018.2848963
+61224	Conformal Metasurfaces: A Novel Solution for Vehicular Communications	10.1109/twc.2022.3213901
+62335	Tensor-Based Channel Estimation for Extremely Large-Scale MIMO-OFDM With Dynamic Metasurface Antennas	10.1109/twc.2025.3551144
+63799	Holographic Integrated Sensing and Communications: Principles, Technology, and Implementation	10.1109/mcom.003.2200399
+64184	Reconfigurable Refractive Surfaces: An Energy-Efficient Way to Holographic MIMO	10.1109/lcomm.2022.3189980
+64194	High-Precision Direction-of-Arrival Estimations Using Digital Programmable Metasurface	10.1002/aisy.202100164
+64218	Transmit Beamforming Design for ISAC With Stacked Intelligent Metasurfaces	10.1109/tvt.2024.3517709
+64227	Performance of Double-Stacked Intelligent Metasurface-Assisted Multiuser Massive MIMO Communications in the Wave Domain	10.1109/twc.2025.3533913
+64229	3D Localization With a Single Partially-Connected Receiving RIS: Positioning Error Analysis and Algorithmic Design	10.1109/tvt.2023.3275987
+65382	UAVs with Reconfigurable Intelligent Surfaces: Applications, Challenges, and Opportunities	10.48550/arxiv.2012.04775
+65832	Metasurface Manipulation Attacks: Potential Security Threats of RIS-Aided 6G Communications	10.1109/mcom.005.2200162
+65838	Multi-user ISAC through Stacked Intelligent Metasurfaces: New Algorithms and Experiments	10.1109/globecom52923.2024.10901440
+65841	On the Efficient Design of Stacked Intelligent Metasurfaces for Secure SISO Transmission	10.1109/tifs.2024.3494247
+67114	Full Duplex Holographic MIMO for Near-Field Integrated Sensing and Communications	10.23919/eusipco58844.2023.10289894
+67603	Stacked Intelligent Metasurfaces for Wireless Sensing and Communication: Applications and Challenges	10.48550/arxiv.2407.03566
+69252	Beamforming Design and Power Allocation for Transmissive RMS-Based Transmitter Architectures	10.1109/lwc.2021.3120284
+69261	Two-dimensional direction-of-arrival estimation based on time-domain-coding digital metasurface	10.1063/5.0124291
+69298	Target Detection and Positioning Aided by Reconfigurable Surfaces: Reflective or Holographic?	10.1109/twc.2024.3480353
+69300	Reconfigurable intelligent surfaces as the key-enabling technology for smart electromagnetic environments	10.1080/23746149.2023.2299543
+70486	User Association for Millimeter-Wave Networks: A Machine Learning Approach	10.1109/tcomm.2020.2983036
+70591	Reconfigurable Holographic Surface: A New Paradigm to Implement Holographic Radio	10.1109/mvt.2022.3233157
+71086	Multifunctional Space-Time-Modulated Metasurface for Direction of Arrival Estimation and RCS Manipulation in a Single Sy	10.1109/tmtt.2023.3330898
+71672	A Dynamic Grouping Strategy for Beyond Diagonal Reconfigurable Intelligent Surfaces With Hybrid Transmitting and Reflect	10.1109/tvt.2023.3288690
+71724	Discrete-Value Group and Fully Connected Architectures for Beyond Diagonal Reconfigurable Intelligent Surfaces	10.1109/tvt.2023.3299882
+73001	A Long-Range and Nearly Passive RFID-Controlled Information Metasurface	10.1002/adom.202203114
+73612	Dual-polarized reflectarray for generating dual beams with two different orbital angular momentum modes based on indepen	10.1364/oe.26.023185
+74957	Cooperative Reflection and Synchronization Design for Distributed Multiple-RIS Communications	10.1109/jstsp.2022.3173749
+76095	Iterative Joint Beamforming Training with Constant-Amplitude Phased Arrays in Millimeter-Wave Communication	10.1109/lcomm.2014.040214.140351
+76550	Reconfigurable Intelligent Computational Surfaces: When Wave Propagation Control Meets Computing	10.1109/mwc.005.2200487
+77058	Intelligent Beam Steering for Wireless Communication Using Programmable Metasurfaces	10.1109/tits.2023.3241214
+79201	MetaSense: Boosting RF Sensing Accuracy Using Dynamic Metasurface Antenna	10.1109/jiot.2021.3070225
+81402	Intelligent Reflecting Surface-aided Phase-Shift Backscatter Communication	10.1109/imcom48794.2020.9001811
+81423	Hybrid Reconfigurable Intelligent Surfaces-Assisted Near-Field Localization	10.1109/lcomm.2022.3215253
+81425	Stacked Intelligent Metasurface Performs a 2D DFT in the Wave Domain for DOA Estimation	10.1109/icc51166.2024.10622963
+81441	Reconfigurable Holographic Metasurface Aided Wideband OFDM Communications Against Beam Squint	10.1109/tvt.2021.3070361
+81845	Metasurface-in-the-Middle Attack	10.1145/3507657.3528549
+83081	Performance Analysis of Intelligent Reflecting Surface-Assisted Wireless System With Non-Ideal Transceiver	10.1109/ojcoms.2021.3068866
+84539	Engineering the Eigenspace Structure of Massive MIMO Links Through Frequency-Selective Surfaces	10.1109/lawp.2019.2949236
+85629	RIS-Assisted Advanced Spatial Modulation Techniques for Ambient Backscattering Communications	10.1109/tgcn.2021.3100009
+86433	Near-Field Beamforming Optimization for Holographic XL-MIMO Multiuser Systems	10.1109/tcomm.2023.3338737
+88925	Direction-of-Arrival (DOA) Estimation based on Spacetime-Modulated Metasurface	10.1109/apusncursinrsm.2019.8888325
+88970	Dual Codebook Design for Intelligent Omni-Surface Aided Communications	10.1109/twc.2022.3174849
+91041	Deep Learning for Secure UAV-Assisted RIS Communication Networks	10.1109/iotm.001.2300132
+91771	Mirror, Mirror on the Wall: Wireless Environment Reconfiguration Attacks Based on Fast Software-Controlled Surfaces	10.1145/3488932.3497767
+91795	Energy-Efficient Beamforming for Downlink Multi-User Systems With Dynamic Metasurface Antennas	10.1109/lcomm.2024.3513554
+94704	Intelligent Omni-Surface: Ubiquitous Wireless Transmission by Reflective-Transmissive Metasurface	10.1109/twc.2021.3094869
+94715	Robust Sum-Rate Maximization in Transmissive RMS Transceiver-Enabled SWIPT Networks	10.1109/jiot.2022.3228868
+94726	On the Integration of Reconfigurable Intelligent Surfaces in Real-World Environments: A Convenient Approach for Estimati	10.36227/techrxiv.16628260.v1
+94800	Dual-Polarized Stacked Metasurface Transceiver Design With Rate Splitting for Next-Generation Wireless Networks	10.1109/jsac.2025.3531526
+94820	Full-Duplex Enabled Intelligent Reflecting Surface Systems: Opportunities and Challenges	10.1109/mwc.001.2000343
+96900	Single-pixel polarimetric direction of arrival estimation using programmable coding metasurface aperture	10.1038/s41598-021-03228-5
+97714	Beam Focusing for Multi-User MIMO Communications with Dynamic Metasurface Antennas	10.1109/icassp39728.2021.9413746
+97764	Reviews Based on the Reconfigurable Intelligent Surface Technical Issues	10.3390/electronics12214489
+99889	Research of Transparent RIS Technology toward 5G evolution & 6G	10.53829/ntr202111fa2
+100889	Task-Based Quantization with Application to MIMO Receivers	10.4310/cis.2020.v20.n2.a3
+100931	Robust Beamforming Design for Near-Field DMA-NOMA mmWave Communications With Imperfect Position Information	10.1109/twc.2024.3511719
+100948	FIRES: Fluid Integrated Reflecting and Emitting Surfaces	10.1109/lwc.2025.3602219
+104252	Wireless Sensing Using Dynamic Metasurface Antennas: Challenges and Opportunities	10.1109/mcom.001.1900696
+104279	RIS-Aware Indoor Network Planning: The Rennes Railway Station Case	10.1109/icc45855.2022.9838688
+104315	Energy Beamforming for RF Wireless Power Transfer With Dynamic Metasurface Antennas	10.1109/lwc.2023.3343563
+104349	Flexible Intelligent Metasurfaces for Enhancing MIMO Communications	10.1109/tcomm.2025.3550318
+104350	Enhancing NOMA Backscatter IoT Communications With RIS	10.1109/jiot.2023.3308786
+104352	Dual-channel near-field holographic MIMO communications based on programmable digital coding metasurface and electromagn	10.1038/s41467-025-56209-x
+107862	Wave-Controlled Metasurface-Based Reconfigurable Intelligent Surfaces	10.1109/mwc.005.2100401
+107891	Mutual Information Optimization for SIM-Based Holographic MIMO Systems	10.1109/lcomm.2024.3449950
+107894	Channel Estimation with Simultaneous Reflecting and Sensing Reconfigurable Intelligent Metasurfaces	10.1109/spawc51858.2021.9593172
+107900	Channel Estimation for Dynamic Metasurface Antennas	10.1109/twc.2023.3328496
+107911	Intelligent Omni-Surface Enhanced Aerial Secure Offloading	10.1109/tvt.2022.3150769
+107926	An Efficient Ray-Based Modeling Approach for Scattering From Reconfigurable Intelligent Surfaces	10.1109/tap.2024.3359288
+107930	Stacked Intelligent Metasurface-Based Transceiver Design for Near-Field Wideband Systems	10.1109/tcomm.2025.3544929
+110414	MetaSketch: Wireless Semantic Segmentation by Reconfigurable Intelligent Surfaces	10.1109/twc.2022.3144340
+110487	Digital RIS (DRIS): The Future of Digital Beam Management in RIS-Assisted OWC Systems	10.1109/jlt.2022.3176762
+110651	Wideband Multi-User MIMO Communications with Frequency Selective RISs: Element Response Modeling and Sum-Rate Maximizati	10.1109/iccworkshops53468.2022.9814515
+111732	Information-theoretic Measures for Reconfigurable Metasurface-enabled Direct Digital Modulation Systems: An Electromagne	10.2528/pier23121401
+114432	QoE Optimization for Virtual Reality Services in Multi-RIS-Assisted Terahertz Wireless Networks	10.1109/jsac.2023.3345394
+114513	Holographic Beamforming for Ultra Massive MIMO With Limited Radiation Amplitudes: How Many Quantized Bits Do We Need?	10.1109/lcomm.2022.3151801
+115644	Deep Contextual Bandits for Orchestrating Multi-User MISO Systems with Multiple RISs	10.1109/icc45855.2022.9838369
+118691	A geometry-based stochastic channel model and its application for intelligent reflecting surface assisted wireless commu	10.1049/cmu2.12075
+119927	Near-field Localization with Dynamic Metasurface Antennas	10.1109/icassp49357.2023.10097166
+119946	Near-Field Beamforming for Stacked Intelligent Metasurfaces-Assisted MIMO Networks	10.1109/lwc.2024.3438840
+119989	RIS-Aided Wideband Holographic DFRC	10.1109/taes.2024.3374272
+119999	Going Beyond a Simple RIS: Trends and Techniques Paving the Path of Future RIS	10.1109/ojap.2024.3360900
+124517	Energy-Efficient Tri-Hybrid Precoding with Dynamic Metasurface Antennas	10.1109/ieeeconf59524.2023.10476911
+124544	Detecting Angle of Arrival on a Hybrid RIS Using Intensity-Only Data	10.1109/lawp.2023.3288123
+124563	Reconfigurable Intelligent Surface-Enhanced OFDM Communications via Delay Adjustable Metasurface
+124586	Reconfigurable Refractive Surface-Enabled Multi-User Holographic MIMO Communications	10.1109/twc.2023.3323013
+125718	Joint Detections of Frequency and Direction of Arrival in Wideband Based on a Programmable Metasurface	10.1109/tap.2023.3304386
+126418	Systematic Physics-Compliant Analysis of Over-the-Air Channel Equalization in RIS-Parametrized Wireless Networks-on-Chip	10.1109/jsac.2024.3399205
+127888	Hybrid RIS and DMA Assisted Multiuser MIMO Uplink Transmission With Electromagnetic Exposure Constraints	10.1109/jstsp.2022.3174701
+128149	Reconfigurable Intelligent Surfaces For Wireless Communications	10.1109/nrsc57219.2022.9971201
+129292	Protego: securing wireless communication via programmable metasurface	10.1145/3495243.3560547
+129365	Secure Performance Analysis of RIS-aided Wireless Communication Systems	10.1109/globecom46510.2021.9685201
+129397	Simple Link-Budget Estimation Formulas for Channels Including Anomalous Reflectors	10.1109/tap.2023.3264982
+129400	A comprehensive review of metasurface-assisted direction-of-arrival estimation	10.1515/nanoph-2024-0423
+129411	Progress on intelligent metasurfaces for signal relay, transmitter, and processor	10.1038/s41377-024-01729-2
+129417	A Novel Comprehensive Multiport Network Model for Stacked Intelligent Metasurfaces (SIM) Characterization and Optimizati	10.1109/tcomm.2025.3579696
+130235	Near-Far Field Beamforming for Holographic Multiple-Input Multiple-Output	10.23919/jcin.2023.10173734
+132770	Beamforming in Intelligent Environments based on Ultra-Massive MIMO Platforms in Millimeter Wave and Terahertz Bands	10.1109/icassp40776.2020.9053786
+134346	Fault Adaptive Routing in Metasurface Controller Networks	10.1109/nocarc.2018.8541148
+134462	Composite Vortex Manipulation as a Design Tool for Reflective Intelligent Surfaces	10.1109/lawp.2023.3288944
+134463	Wavefront Shaping for Wireless Communications in Complex Media: From Time Reversal to Reconfigurable Intelligent Surface	10.1109/jproc.2022.3187339
+134472	A Reconfigurable Intelligent Surface Using a 2-Bit Programmable Metasurface for Communications	10.1109/aps/ursi47566.2021.9703874
+134495	Design of Intelligence Reflector Metasurface Using Deep Learning Neural Network for 6G Adaptive Beamforming	10.1109/access.2022.3220701
+134498	Accurate Modeling of Intelligent Reflecting Surface for Communication Systems	10.1109/twc.2023.3237955
+134520	Stacked Intelligent Metasurface Enabled Near-Field Multiuser Beamfocusing in the Wave Domain	10.1109/vtc2024-spring62846.2024.10683447
+134532	Intelligent Reflector Metasurface Design for 6G Adaptive Beamforming Using Model-Level Multi-Scale Edge Guided Attention	10.1002/dac.70351
+134534	Movable Intelligent Surface (MIS) for Wireless Communications: Architecture, Modeling, Algorithm, and Prototyping
+135523	Intelligent Omni-Surfaces for Full-Dimensional Wireless Communications: Principle, Technology, and Implementation	10.48550/arxiv.2104.12313
+135565	Mirror, Mirror on the Wall	10.1145/3488932.3497767
+136195	Multi-IRS-Aided Millimeter-Wave Multi-User MISO Systems for Power Minimization Using Generalized Benders Decomposition	10.1109/twc.2023.3257053
+136819	Intelligent Reflecting Surface-Enabled Anti-Detection for Secure Sensing and Communications	10.1109/mwc.006.2400129
+138046	RIS-Assisted Spatial Modulation and Space Shift Keying for Ambient Backscattering Communications	10.1109/icc42927.2021.9500428
+139831	Realization of Reconfigurable Intelligent Surface-Based Alamouti Space-Time Transmission	10.1109/wcsp49889.2020.9299726
+139949	Joint Detections of Frequency and Direction of Arrival in Wideband Based a on Programmable Metasurface	10.1109/tap.2023.3304386
+141641	Breaking the Degrees-of-Freedom Limit of Holographic MIMO Communications: A 3-D Antenna Array Topology	10.1109/tvt.2024.3372704
+142530	Reconfigurable Holographic Surface: A New Paradigm for Ultra-Massive MIMO	10.1109/tccn.2025.3547043
+145878	Interference Mitigation in RIS-assisted 6G Systems for Indoor Industrial IoT Networks	10.1109/sam53842.2022.9827809
+145955	BEST-RIM: A mmWave Beam Steering Approach Based on Computer Vision-Enhanced Reconfigurable Intelligent Metasurfaces	10.1109/tvt.2023.3243358
+145978	Sustainable Wireless Networks via Reconfigurable Intelligent Surfaces (RISs): Overview of the ETSI ISG RIS	10.1109/mcomstd.2025.3572259
+145984	A Machine Learning Framework for the Design of STCDME Structures in RIS Applications	10.1109/tmtt.2023.3312978
+145992	Physics-Informed Metaheuristics for Fast RIS Codebook Compilation	10.1109/mcom.001.2300582
+146006	Joint 3D User and 6D Hybrid Reconfigurable Intelligent Surface Localization	10.1109/tvt.2024.3414933
+147174	An electromechanically reconfigurable intelligent surface for enhancing sub-6G wireless communication signal	10.1016/j.jiixd.2023.06.009
+150665	Review on Channel Estimation for Reconfigurable Intelligent Surface Assisted Wireless Communication System	10.3390/math11143235
+152290	Workload Characterization of Programmable Metasurfaces	10.1145/3345312.3345470
+152316	Malicious mmWave reconfigurable surface: eavesdropping through harmonic steering	10.1145/3508396.3512879
+152331	Self-adaptive deep reinforcement learning for THz beamforming with silicon metasurfaces in 6G communications.	10.1364/oe.458823
+152459	State of the Art on Stacked Intelligent Metasurfaces Communication, Sensing and Computing in the Wave Domain	10.23919/eucap63536.2025.10999805
+152478	Programmable Meta-Reflector for Multiple Tasks in Intelligent Connected Environments	10.1002/admt.202400006
+152482	Flexible Intelligent Metasurface for Enhancing Multi-Target Wireless Sensing	10.1109/tvt.2025.3584865
+152486	A Survey on Resource Allocation and Energy Efficient Maximization for IRS-Aided MIMO Wireless Communication	10.1109/access.2024.3415374
+157003	Reconfigurable Intelligent Computational Surfaces for MEC-Assisted Autonomous Driving Networks: Design Optimization and 	10.1109/tits.2024.3486555
+157150	Performance Analysis of Wireless Communication Systems Assisted by Fluid Reconfigurable Intelligent Surfaces	10.1109/lwc.2025.3608040
+159382	When Full-Duplex Transmission Meets Intelligent Reflecting Surface: Opportunities and Challenges	10.36227/techrxiv.12369152
+160780	Multi-path separation and parameter estimation by single DMA in fading channel	10.1049/cmu2.12341
+162339	Reconfigurable Intelligent Surfaces for THz: Hardware Impairments and Switching Technologies	10.1109/iceaa61917.2024.10701743
+163969	Double-Sided Beamforming in VLC Systems Using Omni-Digital Reconfigurable Intelligent Surfaces	10.1109/mcom.002.2300043
+164159	Metasurface-Based Receivers with 1-bit ADCS for multi-user Uplink Communications	10.1109/icassp48485.2024.10447070
+166393	Joint Optimization of Reconfigurable Intelligent Surfaces and Dynamic Metasurface Antennas for Massive MIMO Communicatio	10.1109/sam53842.2022.9827859
+166483	A Reconfigurable Intelligent Surface With Surface-Wave Assisted Beamforming Capabilities	10.1109/tap.2025.3565007
+166530	Stacked Intelligent Metasurfaces for Fully-Analog Wideband Beamforming Design	10.1109/apwcs61586.2024.10679332
+166541	Spatial Spectrum Direction Finding by Programmable Metasurface With Time Modulation	10.1109/lawp.2023.3311425
+166558	Near-Field Communications for DMA-NOMA Networks	10.1109/jiot.2024.3417630
+169682	Beam-steering capability for OAM-based reflectarray at 5G-mmWave frequencies	10.1049/mia2.12333
+170321	Cooperative Backscatter Communications With Reconfigurable Intelligent Surfaces: An APSK Approach	10.1109/twc.2024.3438874
+172242	Conformal Frequency-Diverse Metasurface for Computational AoA Detection	10.1109/lawp.2023.3312041
+174538	3D Beamforming in Reconfigurable Intelligent Surfaces-assisted Wireless Communication Networks
+174585	An Equivalence Principle-Based Hybrid Method for Propagation Modeling in Radio Environments With Reconfigurable Intellig	10.1109/tap.2024.3402339
+174652	DRL Approach for Spectral-Energy Trade-off in RIS-assisted Full-duplex Multi-user MIMO Systems	10.1109/wcnc55385.2023.10118961
+174667	Generalized High-Precision and Wide-Angle DOA Estimation Method Based on Space-Time-Coding Digital Metasurfaces	10.1109/jiot.2024.3445451
+174680	Two-Dimensional Off-Grid DOA Estimation With Metasurface Aperture Based on MMV Sparse Bayesian Learning	10.1109/tim.2023.3318716
+174782	Channel Estimation for Stacked Intelligent Metasurfaces in Rician Fading Channels	10.1109/lwc.2025.3543648
+176298	Near-Field Wideband Extremely Large-scale MIMO Transmission with Holographic Metasurface Antennas	10.48550/arxiv.2205.02533
+178813	Movable Antennas Meet Intelligent Reflecting Surface: Friends or Foes?	10.1109/tcomm.2025.3588579
+180762	Throughput Maximization in RIS-Assisted NOMA-THz Communication Network	10.1109/ojcoms.2024.3454255
+181115	Capacity Optimization using Reconfigurable Intelligent Surfaces: A Large System Approach	10.1109/globecom46510.2021.9685375
+181190	Double-Sided Beamforming in OWC Systems Using Omni-Digital Reconfigurable Intelligent Surfaces	10.48550/arxiv.2203.03781
+183638	Index-Modulated Metasurface Transceiver Design Using Reconfigurable Intelligent Surfaces for 6G Wireless Networks	10.1109/jstsp.2023.3322655
+183690	Over-the-Air Emulation of Electronically Adjustable Rician MIMO Channels in a Programmable-Metasurface-Stirred Reverbera	10.1109/tap.2024.3430108
+183706	STAR-RIS-enabled simultaneous indoor and outdoor 3D localisation: Theoretical analysis and algorithmic design	10.1049/sil2.12209
+183726	RFMagus: Programming the Radio Environment With Networked Metasurfaces	10.1145/3636534.3649344
+183729	Use of a Realistic Ray-Based Model for the Evaluation of Indoor RF Coverage Solutions Using Reconfigurable Intelligent S	10.3390/electronics12051173
+183733	Direct Angle of Arrival (AOA) Estimation Using a Metasurface Antenna With Single Frequency Phaseless Measurements Obeyed	10.1109/tmtt.2023.3314063
+188028	Mutual Coupling Aware Time-Domain Characterization and Performance Analysis of Reconfigurable Intelligent Surfaces	10.1109/temc.2023.3303619
+190236	Configuring an Intelligent Reflecting Surface for Wireless Communications
+190390	Physical Layer Authentication With Simultaneous Reflecting and Sensing RIS	10.1109/vtc2023-spring57618.2023.10199455
+190417	Two-Timescale Beamforming Optimization for Downlink Multi-User Holographic MIMO Surfaces	10.1109/tvt.2023.3328634
+193093	Max-Min Fairness in IRS-Aided MISO Broadcast Channel via Joint Transmit and Reflective Beamforming	10.1109/globecom42002.2020.9348016
+193097	Evolving Intelligent Reflector Surface Toward 6G for Public Health: Application in Airborne Virus Detection	10.1109/mnet.011.2000759
+193150	RIS-Focus: On the Optimal Placement of the Focal Plane for Outdoor Beam Routing	10.1109/access.2022.3174082
+193222	Dynamic Programmable Wireless Environment with UAV-mounted Static Metasurfaces	10.1109/cscn57023.2022.10051011
+193261	Reconfigurable Holographic Surface Aided Collaborative Wireless SLAM Using Federated Learning for Autonomous Driving	10.1109/tiv.2023.3285592
+193276	Realization of Index Modulation with Intelligent Spatiotemporal Metasurfaces	10.1002/aisy.202300065
+193318	Joint Near-Field Target Tracking and Communications with full Duplex Holographic MIMO	10.1109/icassp48485.2024.10446188
+193373	Beamforming Design for Dynamic Metasurface Antennas-Based Massive Multiuser MISO Downlink Systems	10.1109/ojcoms.2024.3367984
+193380	Anti-Interference DoA Estimation for LFM Radar Signals Using Space-Time-Modulated Metasurfaces	10.1109/tmtt.2024.3460106
+193392	Doubly-Dispersive MIMO Channels With Stacked Intelligent Metasurfaces: Modeling, Parametrization, and Receiver Design	10.1109/twc.2025.3605839
+195357	Malicious mmWave reconfigurable surface	10.1145/3508396.3512879
+200353	6G's Metamaterials Solution: There's plenty of bandwidth available if we use reconfigurable intelligent surfaces	10.1109/mspec.2022.9941033
+203696	Keynote Talk #2: 6G Wireless: Wireless Networks Empowered by Reconfigurable Intelligent Surfaces	10.1109/apcc47188.2019.9026400
+203741	An Outlook on the Interplay of Artificial Intelligence and Software-Defined Metasurfaces: An Overview of Opportunities a	10.1109/mvt.2020.3023550
+203775	BIOS: An Omni RIS for Independent Reflection and Refraction Beamforming	10.1109/lwc.2022.3156394
+203776	Deep Inverse Design of Reconfigurable Metasurfaces for Future Communications
+203856	Near-Field Localization with 1-bit Quantized Hybrid A/D Reception	10.1109/icassp48485.2024.10448482
+203868	Flexible Intelligent Metasurfaces in High-Mobility MIMO Integrated Sensing and Communications	10.1109/twc.2026.3668992
+203906	MetaSWIPT: DMA-Assisted Multi-User MISO Downlink Simultaneous Wireless Information and Power Transfer	10.1109/lwc.2024.3359314
+203923	Remotely Positioned MetaSurface-Drone Attack	10.1145/3572864.3580343
+203970	Single-pixel compressive direction of arrival estimation using programmable metasurface apertures	10.1117/12.2587463
+203971	Programmable Metasurface Hybrid MIMO Beamforming: Channel Estimation, Data Transmission, and System Implementations at 2	10.1109/jsyst.2022.3169348
+204006	Enhanced-Resolution Learning-Based Direction of Arrival Estimation by Programmable Metasurface	10.1002/aelm.202400476
+204039	Near-Field Beam Focusing for Wireless Power Transfer With Dynamic Metasurface Antennas	10.1109/jiot.2025.3555113
+204042	Introducing Meta-Fiber Into Stacked Intelligent Metasurfaces for MIMO Communications: A Low-Complexity Design With Only 	10.1109/twc.2025.3600915
+206910	Wireless Communications with Reconfigurable Intelligent Surfaces	10.26686/wgtn.24286447
+212180	Next Generation Reconfigurable MetaSurfaces: When Wave Propagation Control Meets Computing	10.48550/arxiv.2208.04509
+215395	Smart Surface Radio Environments	10.53792/roe/2022.1/21012
+215402	Mobility-Aware Beam Steering in Metasurface-Based Programmable Wireless Environments	10.1109/icassp40776.2020.9053309
+215467	An Overview of Intelligent Reflecting Surfaces for Future Wireless Systems	10.1109/csndsp54353.2022.9907933
+215584	Resource Management for Programmable Metasurfaces: Concept, Prospects and Challenges	10.1109/mcom.002.2300012
+215601	Channel Estimation for Stacked Intelligent Metasurface-Aided Network Using Deep Learning	10.1109/lcomm.2025.3607027
+215657	Low-Complexity Beamforming Design for a Cooperative Reconfigurable Intelligent Surface-Aided Cell-Free Network	10.3390/s23020903
+215711	One-Bit Channel Estimation for IRS-Aided Millimeter-Wave Massive MU-MISO System	10.1109/tsp.2023.3320092
+215744	An Ultralow-Profile Folded Transmitarray Antenna With Both-Sides Beam Regulate for K-Band Circularly Polarized OAM Waves	10.1109/lawp.2024.3486931
+215747	Rate-Overhead Tradeoff for IOS-Aided Beam Training: How Large Codebook Is Enough for the IOS?	10.1109/lwc.2023.3261968
+215762	Joint Power Allocation and Discrete Phase-Shift Optimization for SIM-Aided ISAC Systems	10.1109/tvt.2025.3584064
+215774	The Interplay of DMA and RIS for Near-Field Integrated Sensing and Symbiotic Radio Systems	10.1109/jiot.2025.3570012
+215778	Stacked Intelligent Metasurfaces and STAR-RIS-Enabled Terahertz ISAC System	10.1109/tvt.2025.3584843
+215797	A Review on Intelligent Reflecting Surfaces: Challenges and Opportunities Towards Secured Communications	10.1002/dac.6024
+215809	Voice interactive information metasurface system for simultaneous wireless information transmission and power transfer	10.1038/s44310-024-00013-w
+215926	Stacked Intelligent Metasurfaces Assisted Integrated-Sensing-and-Resistance Anti Jamming	10.1109/lcomm.2024.3520510
+215933	Coherent Signal DOA Estimation Method Based on Space-Time-Coding Metasurface	10.3390/rs17020218
+215980	A smart millimeter-wave base station for 6G application based on programmable metasurface	10.1093/nsr/nwaf017
+216533	Joint Reflection and Power Splitting Optimization for RIS-assisted OAM-SWIPT	10.1109/globecom48099.2022.10001218
+220574	Sum Rate Maximization for 6G Beyond Diagonal RIS-Assisted Multi-Cell Transportation Systems	10.1109/tits.2024.3521196
+221586	A Novel Design Approach Using Zero-Pole-Based Multiport Model for Reconfigurable Intelligent Surfaces	10.1109/tap.2024.3463872
+221595	Standalone Intelligent Reflecting Surface With Automatic Update of Phase-Shift Switching Schedule for Improved Communica	10.1109/tvt.2024.3360949
+221678	A High-Efficiency and Versatile Reconfigurable Intelligent Surface Design Paradigm with Novel Topological Representation	10.1016/j.eng.2024.11.028
+224246	Near-Field Localization With Dynamic Metasurface Antennas at THz: A CRB Minimizing Approach	10.1109/lwc.2025.3553366
+224399	Multi-Band Reconfigurable Holographic Surface Based ISAC Systems: Design and Optimization	10.1109/icc45041.2023.10279416
+228460	Spectral Efficiency optimization for mmWave Wideband MIMO RIS-assisted Communication	10.1109/vtc2022-spring54318.2022.9860779
+228492	Media-Based Modulation with Reconfigurable Intelligent Metasurfaces: Design and Performance	10.1109/ieeeconf35879.2020.9330104
+228561	Generalized Polarization-Space Modulation in Reconfigurable Intelligent Surfaces	10.1109/ieeeconf51394.2020.9443333
+228627	1-Bit Programmable Metasurface-Based 2-D Direction Finding	10.1109/lawp.2023.3279234
+228729	Unlocking Metasurface Practicality for B5G Networks: AI-assisted RIS Planning	10.1109/globecom54140.2023.10437882
+228756	Sparse Channel Estimation for Stacked Intelligent Metasurface-Assisted mmWave Communications	10.1109/apwcs61586.2024.10679297
+228777	Autoregressive Attention Neural Networks for Non-Line-of-Sight User Tracking with Dynamic Metasurface Antennas	10.1109/camsap58249.2023.10403512
+228811	Simultaneous Communications and Sensing with Hybrid Reconfigurable Intelligent Surfaces	10.23919/eucap63536.2025.10999482
+228831	Blockage-Aided RIS Cooperative Joint Beamforming for mmWave MIMO Systems	10.1109/tvt.2023.3304387
+228838	A Statistical Approach for Robust Metasurfaces and Metasurface-Based RIS Engineering	10.1109/tap.2024.3391929
+228897	A wideband amplifying and filtering reconfigurable intelligent surface for wireless relay
+228902	Assessing the Potential of Space-Time-Coding Metasurfaces for Sensing and Localization	10.1109/twc.2024.3483149
+228911	A Survey on Federated Learning for Reconfigurable Intelligent Metasurfaces-Aided Wireless Networks	10.1109/ojcoms.2024.3378266
+228912	Smart Wireless Environment Enhanced Telecommunications: An Industrial Review on Network Stabilization	10.1109/mnet.2024.3484573
+231634	Intelligent Reflecting Surface (IRS)-Enabled Covert Communications in Wireless Networks	10.48550/arxiv.1911.00986
+233800	Movable Antennas Meet Intelligent Reflecting Surface: When Do We Need Movable Antennas?	10.1109/wcnc61545.2025.10978634
+235093	MIMO Multipath-based SLAM for Non-Ideal Reflective Surfaces	10.23919/fusion59988.2024.10706374
+235250	Wideband circular-polarized transmitarray for generating a high-purity vortex beam	10.1631/fitee.2200539
+238786	Unlocking the Power of Reconfigurable Intelligent Surfaces: From Wireless Communication to Energy Efficiency and Beyond	10.3390/app132111750
+238949	Performance Evaluation of RIS-Assisted Full-Duplex MIMO Bidirectional Communications with a Realistic Channel Model: (In	10.1109/iwcmc55113.2022.9824881
+239303	RIS-Assisted Massive MIMO with Multi-Specular Spatially Correlated Fading	10.1109/globecom46510.2021.9685245
+243350	System-level Simulation of RIS assisted Wireless Communications System	10.1109/globecom48099.2022.10000700
+243386	Optimal Path Selection in Cascaded Intelligent Reflecting Surfaces	10.1109/vtc2022-fall57202.2022.10012750
+243391	Super-Resolution DOA Estimation Using Dynamic Metasurface Antenna	10.23919/eucap48036.2020.9135485
+243407	On the Use of Programmable Metasurfaces in Vehicular Networks	10.1109/spawc51858.2021.9593176
+243516	Numerical Modeling and Experimental Validation of Path Loss in Realistic RIS-Enabled Links	10.1109/usnc-ursi52151.2023.10237473
+243572	Downlink Multiuser Communications Relying on Flexible Intelligent Metasurfaces	10.1109/globecom52923.2024.10901792
+243583	Performance Analysis of Spatial and Frequency Domain Index-Modulated Reconfigurable Intelligent Metasurfaces	10.1109/icassp39728.2021.9413387
+243626	Wavefront Manipulation Attack via Programmable mmWave Metasurfaces: from Theory to Experiments	10.1145/3558482.3590182
+243638	Asymptotically Optimal Closed-Form Phase Configuration of 1-bit RISs via Sign Alignment	10.1109/spawc60668.2024.10694052
+243661	Workload Characterization and Traffic Analysis for Reconfigurable Intelligent Surfaces Within 6G Wireless Systems	10.1109/tmc.2021.3124638
+243688	Holographic Metasurfaces for Extremely Large-Scale MIMO Communications: Design, Implementation, and Experiment Results	10.1109/mwc.2025.3625029
+243715	Rapidly Time-Varying Reconfigurable Intelligent Surfaces for Downlink Multiuser Transmissions	10.1109/tcomm.2024.3358954
+243741	T-Parameters-Based Modeling for Stacked Intelligent Metasurfaces: Tractable and Physically Consistent Model	10.1109/lwc.2025.3564486
+243745	Radiator Enablers for Wireless Communication Evolution	10.3390/electronics14061081
+243760	Uplink Wave-Domain Combiner for Stacked Intelligent Metasurfaces Accounting for Hardware Limitations	10.1109/icc52391.2025.11160768
+243809	Flexible Intelligent Metasurface-Aided Wireless Communications: Architecture and Performance	10.1109/twc.2025.3627095
+243836	Lightweight Security for Ambient-Powered Programmable Reflections With Reconfigurable Intelligent Surfaces	10.1109/mcomstd.2025.3573490
+243905	Parametrized Stacked Intelligent Metasurfaces for Bistatic Integrated Sensing and Communications	10.1109/ieeeconf67917.2025.11443791
+244017	Signal Detection in Intelligent Reflecting Surface-Assisted NOMA Network Using LSTM Model: A ML Approach	10.1109/ojcoms.2024.3521008
+251055	Localized and Distributed Beyond Diagonal Reconfigurable Intelligent Surfaces With Lossy Interconnections: Modeling and 	10.1109/tcomm.2025.3545588
+254674	Joint Optimization of IRS Location and Passive Beamforming for Enhanced Received Power	10.1109/tgcn.2024.3403527
+254981	Configuring an Intelligent Reflecting Surface for Wireless Communications: Highlights from the 2021 IEEE Signal Processi	10.1109/msp.2021.3123593
+255750	Active Reconfigurable Intelligent Surfaces: Circuit Modeling and Reflection Amplification Optimization	10.1109/ojcoms.2025.3581735
+260825	Direction-of-Arrival Estimation With Planar Luneburg Lens and Waveguide Metasurface Absorber	10.1109/access.2023.3252092
+260887	Reflective Intelligent Surfaces and metasurface antennas	10.1109/radio58424.2023.10146076
+260941	Model-Free Learning of Two-Stage Beamformers for Passive IRS-Aided Network Design	10.1109/tsp.2023.3346182
+260949	Machine Learning for Metasurfaces Design and Their Applications	10.1002/9781119853923.ch9
+260998	Passive Transmissive Reconfigurable Intelligent Surface	10.1002/elt2.70003
+261053	SWIPT in Cell-Free Massive MIMO Using Stacked Intelligent Metasurfaces	10.1109/iccworkshops67674.2025.11162266
+261061	Practical Challenges for Reliable RIS Deployment in Heterogeneous Multi-Operator Multi-Band Networks	10.1109/mcom.002.2400441
+261089	Joint Symbol-Level Precoding and Radiation Pattern Design for Downlink Reconfigurable MIMO	10.1109/twc.2024.3368704
+261271	Stacked Intelligent Metasurface-Enhanced MIMO OFDM Wideband Communication Systems	10.1109/twc.2025.3636393
+261284	Digital Twin-based SIM Communication and Flight Control for Advanced Air Mobility	10.48550/arxiv.2501.01837
+264093	Sharing strategy development of a cloud energy storage system in energy management of a microgrid considering sustainabl	10.1049/gtd2.12459
+265761	SRAR-RISs: Simultaneous Reflecting and Refracting Reconfigurable Intelligent Surfaces
+265897	Realization and MIMO-link measurements of a transmit module for spatial modulation
+265973	Special Issue on Next Generation Multiple Access-Part I	10.1109/jsac.2021.3139485
+267610	Symbol-independent weight magnitude design for antenna array based directional modulation	10.1016/j.adhoc.2020.102097
+269554	PhysFad: Physics-Based End-to-End Channel Modeling of RIS-Parametrized Environments with Adjustable Fading	10.48550/arxiv.2202.02673
+269597	Beyond Diagonal Reconfigurable Intelligent Surfaces in Wideband OFDM Communications: Circuit-Based Modeling and Optimiza	10.1109/twc.2025.3532616
+269602	Optimum Beamforming and Grating-Lobe Mitigation for Intelligent Reflecting Surfaces	10.1109/tap.2024.3463805
+270159	Reconfigurable Intelligent Surface-Aided Secure Integrated Radar and Communication Systems	10.1109/twc.2024.3514663
+271380	Nonlocal Reconfigurable Intelligent Surfaces for Wireless Communication: Modeling and Physical Layer Aspects	10.48550/arxiv.2210.05928
+274681	RIS-Assisted Coded Relay Cooperation Based on LDPC Product Codes with Finite Code Length	10.1109/wcsp58612.2023.10405032
+274753	Holographic Beamforming with Leakage Power Constraints	10.1109/mwc.001.2500003
+275003	Catching the 6G Wave by Using Metamaterials	10.1002/9781119765554.ch6
+275231	Circuit-Compliant Optimization of Dynamic Metasurface Antennas for Near-Field Localization	10.1109/icc52391.2025.11161718
+279143	Fluid-Infiltrated Metalens-Driven Reconfigurable Intelligent Surfaces for Optical Wireless Communications	10.1002/advs.202406690
+280685	Active Reconfigurable MIMO Communications: Capacity Maximization Pattern Design	10.1109/sam53842.2022.9827894
+280718	Conformal Metasurfaces for Recovering Dynamic Blockage in Vehicular Systems	10.1109/globecom48099.2022.10001090
+280877	Active and Passive Reconfigurable Intelligent Surfaces at mm-Wave and THz bands enabled by CMOS Integrated Chips	10.1109/wamicon57636.2023.10124895
+280942	Near-Far Field Codebook Design for IOS-Aided Multi-User Communications	10.1109/globecom54140.2023.10436845
+280948	Multi-user Holographic MIMO Systems: Reconfigurable Refractive Surface or Phased Array?	10.1109/globecom48099.2022.10000596
+281005	Mixed Static and Reconfigurable Metasurface Deployment in Indoor Dense Spaces: How Much Reconfigurability is Needed?	10.1109/wcnc57260.2024.10570594
+281098	A Review of Reconfigurable Intelligent Surfaces in Underwater Wireless Communication: Challenges and Future Directions	10.3390/jsan14050097
+281155	Fully Autonomous Reconfigurable Metasurfaces with Integrated Sensing and Communication	10.23919/eucap60739.2024.10501539
+281176	STAR-RIS for Simultaneous Communications and Fourier-Based AoA Sensing: Design and Experimentation	10.1109/lawp.2025.3576321
+281179	Holographic mmWave Metasurface Integrating THz Sensing for 6G Wireless Networks	10.1109/mwc.001.2400495
+281187	Dual-Polarization Stacked Intelligent Metasurfaces for Holographic MIMO	10.1109/tvt.2025.3591903
+281191	Beamspace Spatial Smoothing MUSIC DOA Estimation Method Using Dynamic Metasurface Antenna	10.3390/e27040335
+281204	Impact of different receiver geometries on a reconfigurable intelligent surface assisted multi-cell VLC system in the pr	10.1364/ao.516475
+281213	Element Coefficient and Position Optimization for Flexible Intelligent Metasurface-Aided Movable Antenna Communications	10.1109/lwc.2025.3590250
+281225	A Design Framework for Reconfigurable Intelligent Metasurfaces Enabling Full-Space Beamforming Using Auxiliary Surface W	10.1109/access.2025.3552755
+281247	RISiren: Wireless Sensing System Attacks via Metasurface	10.1145/3658644.3690186
+281289	Wireless Sensing with Movable Intelligent Surface	10.1109/jstsp.2026.3681476
+281292	RIS-Assisted Hybrid Beamforming and Connected User Vehicle Localization for Millimeter Wave MIMO Systems	10.3390/s23073713
+281294	Deep Unfolding Beamforming and Power Control Designs for Multi-Port Matching Networks	10.1109/twc.2024.3509276
+281302	Receiving RISs: Enabling Channel Estimation and Autonomous Configuration	10.48550/arxiv.2506.10662
+281303	Direction Finding by Space-Time-Modulated Digital Metasurface With Harmonics’ Amplitude Correlation	10.1109/tap.2025.3581708
+281530	Codebook Design and Beam Alignment for IOS-Aided Communications: From the Near-Field and Far-Field Boundary Perspective	10.1109/twc.2025.3575427
+281766	Non-Reciprocal RIS-Assisted Wireless Communications: Channel Modeling	10.1109/bsc57238.2023.10201815
+285469	Outage Prediction and Improvement in 6G for UAV Swarm Relays Using Machine Learning	10.2528/pierb24031701
+285845	Wireless 2.0: Towards an Intelligent Radio Environment Empowered by Reconfigurable Meta-Surfaces and Artificial Intellig	10.48550/arxiv.2002.11040
+286185	Intelligent Reflecting Surface vs. Decode-and-Forward: How Large Surfaces Are Needed to Beat Relaying?
+289724	Initial Assessment of THz Indoor Channel with Passive Reflective Intelligent Surfaces	10.1109/isap62502.2024.10846784
+289994	Joint Compressed Sensing and Manipulation of Wireless Emissions with Intelligent Surfaces	10.1109/dcoss.2019.00072
+290428	Toward THz RIS-Parametrized Wireless Networks-on-Chip	10.1145/3576781.3608739
+291510	Benchmarking Framework for Reconfigurable Intelligent Surfaces	10.1109/globecom46510.2021.9685778
+291538	Beyond Diagonal Intelligent Reflecting Surface Aided Integrated Sensing and Communication	10.1109/tccn.2025.3583699
+292737	Multi-User Wireless Communications with Holographic MIMO Surfaces: A Convenient Channel Model and Spectral Efficiency An	10.48550/arxiv.2204.04928
+296635	Holographic Radar: Optimal Beamformer Design for Detection Accuracy Maximization	10.1109/radarconf2351548.2023.10149724
+296644	Multi-verse Optimizer for Multiple Reconfigurable Intelligent Surfaces Aided Indoor Wireless Network	10.1109/globecom48099.2022.10000598
+296691	LLM-RIMSA: Large Language Models Driven Reconfigurable Intelligent Metasurface Antenna Systems	10.1109/jsac.2025.3642841
+296736	Reconfigurable Intelligence Surface with Potential Tunable Meta-Devices for 6G: Design and System-Level Evaluation	10.1109/mcomstd.0001.2400031
+297566	An Overview on Over-the-air Electromagnetic Signal Processing	10.48550/arxiv.2412.14968
+297613	Parameter Estimation for Reconfigurable Holographic Surfaces enabled Radars	10.1109/iswcs56560.2022.9940411
+297926	A Review on Deep Learning Algorithms for Large Intelligent Surfaces in Next Generation Wireless Systems	10.1109/tensymp54529.2022.9864340
+301531	Arbitrary Near-Field Spatial Signal Processing	10.1109/tap.2020.3026871
+302116	Performance Analysis of Indoor THz Networks with Intelligent Reflective Surfaces	10.1109/icc45041.2023.10279507
+304864	Reconfigurable intelligent surfaces assisted wireless communication networks: ergodic capacity and symbol error rate	10.11591/ijeecs.v25.i1.pp358-364
+304918	Advanced Physical-layer Security as an App in Programmable Wireless Environments	10.1109/spawc48557.2020.9154295
+304923	Codebook Design and Beam Training for Intelligent Omni-Surface Aided Communications	10.1109/wcnc51071.2022.9771978
+305119	Polarization and direction-of-arrival estimations based on orthogonally polarized digital programmable metasurfaces	10.1088/1361-6463/acee91
+305203	Boosting NOMA systems through smart metasurfaces	10.3389/frcmn.2022.995135
+305215	Multitarget 3-D Location Estimation Based on Phaseless Measurements by Double Metasurface Antennas	10.1109/jiot.2024.3414118
+305229	Metasurface-Based Modulation With Enhanced Interference Resilience	10.1109/lcomm.2023.3255410
+305237	NeuroRIS: Neuromorphic-Inspired Metasurfaces	10.1109/lwc.2024.3394318
+305305	Robust Anti-jamming Communications with DMA-Based Reconfigurable Heterogeneous Array	10.48550/arxiv.2310.09466
+305327	Stacked Intelligent Metasurface-Enhanced Uplink Finite Blocklength Transmissions	10.1109/tcomm.2025.3588598
+305384	Multi-User Downlink With Reconfigurable Intelligent Metasurface Antennas (RIMSA) Array	10.1109/tvt.2025.3583040
+305404	Channel Estimation with Dynamic Metasurface Antennas via Model-Based Learning	10.48550/arxiv.2311.08158
+305471	A Block Quantum Genetic Interference Mitigation Algorithm for Dynamic Metasurface Antennas and Field Trials	10.1109/lwc.2024.3486192
+305480	Stacked Intelligent Metasurface-Enabled Satellite Integrated Sensing and Communications Systems	10.1109/lwc.2025.3639287
+305493	Impact of the Unit Cell Distribution of 1-D Dynamic Metasurface Antennas on the Performance of a Computational Imaging S	10.23919/eucap60739.2024.10501092
+305511	On the Orchestration of SIM and UAV	10.1109/icc52391.2025.11161971
+305517	Visually Steered Reconfigurable Intelligent Surface-Assisted Mobile Communications	10.1109/lawp.2025.3584790
+305534	Integrating Sensing and Communications: Simultaneously Transmitting and Reflecting Digital Coding Metasurfaces: A succes	10.1109/msp.2024.3471069
+305540	Direction of Arrival (DOA) Estimation Using a Deep Unfolded Learned Iterative Shrinkage Thresholding Algorithm (LISTA) N	10.3390/rs17071253
+305586	Deep Learning-Based Channel Estimation for Stacked Intelligent Metasurface-Enhanced Multi-User Communications	10.1109/tvt.2026.3653980
+305608	Intelligent Metasurface-Enabled Integrated Sensing and Communication: Unified Framework and Key Technologies	10.1109/mwc.2025.3627576
+305627	Experimental Demonstration of Sensing Using Hybrid Reconfigurable Intelligent Surfaces	10.3390/s25061811
+305650	Concept-Drift Aware RIS Tile Management in Dynamic VLC Networks	10.1109/tcomm.2024.3471745
+305676	Channel Estimation for Flexible Intelligent Metasurfaces: From Model-Based Approaches to Neural Operators	10.1109/twc.2026.3654581
+305679	Coverage Analysis and Optimization of FIRES-Assisted NOMA and OMA Systems	10.48550/arxiv.2511.01111
+305690	SIM-IPS: Stacked Intelligent Metasurface-Based Indoor Positioning System	10.1109/ojcoms.2025.3559946
+305846	Statistical CSI-Enabled Optimization for Beyond Diagonal SIM	10.1109/lwc.2025.3584817
+305895	Nested Tensor-Based Channel Estimation for Stacked Intelligent Metasurface-Assisted Wireless Networks	10.1109/lcomm.2025.3611163
+305899	Simplified Capacity Formulation and Phase Optimization in Large RIS-Aided MIMO Systems	10.1109/twc.2025.3530322
+305939	Reconfigurable Intelligent Surfaces: A Hardware-Centric Review of Structures, Implementation, Evaluation, and Integratio	10.1109/access.2025.3575583
+305950	Green Integration of Sensing, Communication, and Power Transfer via STAR-RIS	10.1109/icc52391.2025.11161193
+305952	Flexible Intelligent Metasurface for Reconfiguring Radio Environments	10.1109/tvt.2025.3618102
+310266	Intelligent Reflective Surfaces - State of the Art	10.1002/9781119695721.ch1
+311979	Holographic Beamforming	10.5772/intechopen.112467
+311999	Wireless 2.0: Towards an Intelligent Radio Environment Empowered by\n Reconfigurable Meta-Surfaces and Artificial Intell	10.48550/arxiv.2002.11040
+312477	Review on Channel Estimation of Reconfigurable Intelligent Surface Assisted Wireless Communication System	10.20944/preprints202306.1140.v1
+313057	On scalable, reconfigurable, and intelligent metasurfaces	10.5821/dissertation-2117-351118
+313537	Time-Modulated EM Skins for Integrated Sensing and Communications	10.1109/jsteap.2025.3605882
+318736	Reconfigurable Intelligent Computational Surfaces for MEC-Assisted Autonomous Driving Networks	10.1109/wcnc57260.2024.10570740
+318740	Codebook Design for Large Reconfigurable Refractive Surface Enabled Holographic MIMO Systems	10.1109/globecom48099.2022.10001733
+319334	Codebook Design for Dual-Polarized Ultra-Massive Mimo Communications at Millimeter Wave and Terahertz Bands	10.1109/icassp39728.2021.9413660
+319411	Reconfigurable Intelligent Surfaces With Suppressed Quantization Lobe for Arbitrary Reflection Angles	10.1109/mapcon58678.2023.10463970
+319435	Joint Optimization of IRS Location and its Phase Shift for Received Power Maximization	10.1109/vtc2021-fall52928.2021.9625301
+319782	Over-the-Air Electromagnetic Signal Processing: From fundamentals to emerging paradigms	10.1109/msp.2025.3622001
+319834	DMA Reception for Simultaneous Area-Wide Sensing and Multi-User Uplink Communications	10.1109/spawc66079.2025.11143306
+320660	Physics-Informed Machine Learning Optimization Design of Reconfigurable Intelligent Surfaces for IoT Applications	10.1109/jiot.2025.3611536
+321082	Holographic MIMO Multi-Cell Communications
+329372	Channel and Phase Shift Estimation for TM-aided OTFS Railway Communications	10.1109/icccworkshops52231.2021.9538932
+329416	Wideband Localization with Reconfigurable Intelligent Surfaces	10.1109/vtc2022-spring54318.2022.9860384
+329421	System-level Simulation of Reconfigurable Intelligent Surface assisted Wireless Communications System	10.48550/arxiv.2206.14777
+329446	Tunable Graphene-based Metasurfaces for Multi-Wideband 6G Communications	10.1109/metamaterials54993.2022.9920752
+329455	Coherent DOA Estimation Using Dynamic Metasurface Antenna Working in Space Isomeric Mode	10.1109/cei57409.2022.9950197
+329483	Spectral Efficiency vs Complexity in Downlink Algorithms for Reconfigurable Intelligent Surfaces	10.1109/iccworkshops50388.2021.9473848
+329484	Securing Aerial Offloading via Intelligent Omni-Surface	10.1109/gcwkshps52748.2021.9682087
+329515	Indoor Enhancement of mmWave Based on Reconfigurable Intelligent Surface: IRS or DF Relay Connection?	10.1109/vtc2022-fall57202.2022.10012916
+329658	Low-Complexity Direction Finding Method Based on Space-Time Modulated Metasurface	10.1109/aces-china56081.2022.10064854
+329735	Low Complexity Optimization for Line-of-Sight RIS-Aided Holographic Communications	10.23919/eusipco58844.2023.10289802
+329789	Physical Layer Key Generation for IOS-Assisted Communication Systems	10.1109/tvt.2024.3430289
+329812	RIS-BASED Over-the-air Diffractional Channel Coding	10.1109/mwc.005.2400116
+329837	RMDM: Using Random Meta-Atoms to Send Directional Misinformation to Eavesdroppers	10.1109/cns59707.2023.10288796
+329869	Near-Field Full-Duplex Integrated Sensing and Communication with Dynamic Metasurface Antennas	10.1109/ieeeconf60004.2024.10942649
+329896	Integer-Based Pattern Synthesis for Asymmetric Multi- Reflection RIS	10.1109/wcnc57260.2024.10571319
+329928	Energy-Efficient RF-Optics Multi-Beam Systems Using Correlation Technologies: Toward Hybrid GaN-FDSOI Front-End-Modules	10.1109/wmcs55582.2022.9866246
+329942	Holography inspired self-controlled reconfigurable intelligent surface
+329971	Capacity Characterization for Binary RIS Aided MIMO Communication System Based on An Electromagnetic Scattering Model	10.23919/aces-china60289.2023.10250022
+329972	Liquid Intelligent Metasurface for Fluid Antennas-Assisted Networks	10.1109/lwc.2025.3616768
+329982	6D Movable Metasurface (6DMM) in Downlink NOMA Transmissions	10.1109/lcomm.2025.3642810
+329995	Flexible Intelligent Layered Metasurfaces for Downlink Multi-user MISO Communications	10.48550/arxiv.2510.24190
+330020	Energy Efficient Wireless Communications by Harnessing Huygens’ Metasurfaces	10.1109/jsait.2025.3566321
+330021	Paving the way for economically accepted and technically pronounced smart radio environment	10.23919/jcc.2022.08.018
+330030	A Reinforcement Learning-Based Configuring Approach in Next-Generation Wireless Networks Using Software-Defined Metasurf	10.1155/2021/5587656
+330098	Tunable Optimal Anomalous Reflection Using Discrete Impedance Metasurfaces	10.23919/eucap60739.2024.10501638
+330132	SurfOS: Towards an Operating System for Programmable Radio Environments	10.1145/3696348.3696861
+330142	Fast Numerical Analysis of Metasurfaces by Characteristic Basis Functions in EFIE Framework	10.1109/tmag.2023.3333961
+330193	Statistical CSI-Based Transmission Design for RIS and DMA Assisted MIMO Communication System	10.1109/iccc57788.2023.10233580
+330197	Reconfigurable Coding Design for Programmable Metasurface-Based DOA Estimation via Riemannian Manifold Optimization	10.1109/lwc.2025.3598026
+330208	Hydra: Attacking OFDM-base Communication System via Metasurfaces Generated Frequency Harmonics	10.1145/3636534.3690670
+330209	Secure Multiuser Communications with Stacked Intelligent Metasurfaces using Quantum Reinforcement Learning	10.1109/atc67618.2025.11268562
+330222	Experimental Demonstration of Computational AoA Detection Using Conformal Frequency-Diverse Metasurface Antennas	10.1109/lawp.2025.3596827
+330234	Towards Energy-Efficient Holographic MIMO Communications via Stacked Metasurface-Assisted Semantic Beamforming	10.1109/icc52391.2025.11161925
+330243	Holographic Localization With Synthetic Reconfigurable Intelligent Surfaces	10.1109/jstsp.2024.3435465
+330262	Communications-Centric Secure ISAC with Hybrid Reconfigurable Intelligent Surfaces	10.1109/radarconf2559087.2025.11205098
+330264	Stacked Intelligent Metasurfaces-Assisted Satellite-to-Ground Communication: A Path Loss Perspective	10.1109/icmac64768.2025.11003236
+330272	Physical Optics and Reflection Locality in Designing Reconfigurable Intelligent Surfaces	10.1109/ojap.2024.3422681
+330274	Sub-THz Spatially Modulated Beam Splitting Reflectors for Potential RIS Implementations	10.23919/eucap60739.2024.10501537
+330313	Deep Complex-Valued Neural-Network Modeling and Optimization of Stacked Intelligent Surfaces	10.1109/meditcom64437.2025.11104397
+330352	Numerically Optimized Fourier Transform-Based Beamforming Accelerated by Neural Networks	10.3390/app14072866
+330370	Over-The-Air Extreme Learning Machines with XL Reception via Nonlinear Cascaded Metasurfaces	10.48550/arxiv.2601.17749
+330430	Electromagnetic Bounds on Realizing Targeted MIMO Transfer Functions in Real-World Systems with Wave-Domain Programmabil
+330596	Leveraging Stacked Intelligent Surfaces for Near-Field Localization by Using a Multi-Port Network Model	10.23919/eusipco63237.2025.11226149
+330689	Sum-Rate Maximization in Holographic MIMO Communications with Stacked Intelligent Metasurfaces	10.1109/icc52391.2025.11161367
+330789	Stacked Intelligent Metasurfaces for 6G Wireless Networks: Principles, Applications, and Research Directions	10.48550/arxiv.2510.20572
+335925	Evolving Intelligent Reflector Surface towards 6G for Public Health: Application in Airborne Virus Detection	10.48550/arxiv.2009.02224
+336442	RIS-assisted Wireless Channel Characteristic in Coal Mine Tunnel Based on 6G Mobile Communication System	10.2528/pierc23120801
+336698	Editorial Special Article Collection on Antennas and Propagation for Emerging 5G/6G Communications	10.1109/tap.2024.3428288
+337252	STAR-RIS-Enabled Simultaneous Indoor and Outdoor 3D Localization: Theoretical Analysis and Algorithmic Design	10.48550/arxiv.2302.03342
+337312	Free Space Spot-Beamforming for IoT Multi-User Near-Orthogonal Overlay Communications Enhanced by OAM Waves and Reconfig	10.23919/emsci.2025.0002
+338848	Physically-consistent EM models-aware RIS-aided communication - A survey	10.1016/j.comnet.2024.110963
+340738	A physics-compliant diagonal representation for wireless channels parametrized by beyond-diagonal reconfigurable intelli	10.48550/arxiv.2409.20509
+345914	Diffractive RSS Based Multinetwork Aided 3D Positioning for Distributed Massive MIMO Systems	10.1109/tcomm.2022.3173003
+347537	Joint Active/Passive Beamforming Optimization via RWMMSE and Gradient Projection for Downlink IRS-Aided MU-MISO Systems	10.1109/access.2025.3527579
+348026	Filtering Reconfigurable Intelligent Computational Surface for RF Spectrum Purification	10.1109/mnet.2024.3481456
+348100	Controlled Wireless Channel using Multi-Antenna Multi-IRS Assisted Communication System: A Comprehensive Performance Ana	10.1109/tla.2025.10851399
+348355	Performance Characterization of Continuous Reconfigurable Intelligent Surfaces	10.1109/icc52391.2025.11161619
+348479	Stacked Flexible Intelligent Metasurface Design for Multi-User Wireless Communications
+350072	Multipath Separation and Parameter Estimation by Single RIS Antenna in Fading Channel	10.36227/techrxiv.15169701.v1
+361648	Realization of Efficient Channel Estimation using Programmable Metasurface	10.23919/usnc-ursi51813.2021.9703542
+361692	Programmable Metasurface-Based DOA Estimation Using Atomic Norm Minimization	10.1109/aps/ursi47566.2021.9704810
+361703	DOA Estimation with Programmable Metasurface	10.1109/apcap50217.2020.9246039
+361714	Programmable Metasurface Intelligent Beamforming	10.23919/eucap53622.2022.9769249
+361859	Learning Optimal Phase-Shifts of Holographic Metasurface Transceivers	10.1109/twc.2023.3328255
+361867	Low-complexity DoA Estimation method based on Space-Time modulated Metasurfaces	10.1109/ap-s/usnc-ursi47032.2022.9886777
+361941	Complex-valued Reinforcement Learning Based Dynamic Beamforming Design for IRS Aided Time-Varying Downlink Channel	10.1109/vtc2022-spring54318.2022.9860446
+361994	Dynamic Metasurface Antennas for Bit-Constrained MIMO-OFDM Receivers	10.1109/icassp40776.2020.9054184
+362020	A programmable digital metasurface structure designed using ANN technique	10.1080/00207217.2022.2118844
+362168	Space-Time-Coding Metasurface for Direction-of-Arrival Estimation	10.1109/usnc-ursi52151.2023.10237812
+362201	Two-Dimensional DOA Estimation Based on Programmable Sparse Metasurface	10.1109/icicsp59554.2023.10390697
+362227	Power-Saving Design for Holographic Metasurface Enabled NOMA Communications	10.1109/camsap58249.2023.10403524
+362248	Metasurfaces as 6G Enabling Technology: A discussion on RIS applicability to Industrial IoT scenarios	10.1109/metroind4.0iot61288.2024.10584164
+362303	Joint Beamforming and Metasurface Reflection: A Lightweight Design for Energy Efficiency via Deep Reinforcement Learning	10.1109/vtc2023-spring57618.2023.10200694
+362319	Dynamic Metasurface Antenna-Enabled Near-Field NOMA Communications	10.1109/globecom52923.2024.10901468
+362382	Establishing MIMO Communications Automatically Using Self-Conjugating Metasurfaces	10.1109/icc45041.2023.10279475
+362385	A Macroscopic Ray-based Model for Reflective Metasurfaces	10.1109/iceaa57318.2023.10297648
+362442	Meta-atom design and communication prototype for wideband reconfigurable intelligent surface	10.1002/mop.34109
+362467	Impact of Residual Hardware Impairments on RIS-Aided Authentication	10.1109/vcc63113.2024.10914407
+362470	Tracking-Aided Multi-User MIMO Communications with Hybrid Reconfigurable Intelligent Surfaces	10.1109/radarconf2559087.2025.11205039
+362493	Computational Angle of Arrival Detection Using Dynamic Metasurfaces	10.1109/ieeeconf60004.2024.10942904
+362562	Joint radio frequency front-end and digital back-end antijamming scheme based on a metasurface antenna array	10.1631/fitee.2300113
+362565	Predictive tracking implementation for mobile communication using programmable metasurface	10.23919/jcc.fa.2021-0843.202308
+362608	In-situ manipulation of wireless link with reinforcement-learning-driven programmable metasurface in indoor environment	10.1016/j.jiixd.2023.06.007
+362614	Proximal Policy Optimization Algorithm for Enhancing Energy Harvesting in UAV-Assisted Communications with RIS	10.1109/wcnc57260.2024.10570743
+362617	Weighted Sum Rate Enhancement by Using Dual-Side IOS-Assisted Full-Duplex for Multiuser MIMO Systems	10.1109/jiot.2025.3544804
+362647	MetaDetection: wireless intelligent detection of multiliquids by using space-time-coding metasurface	10.1093/nsr/nwaf245
+362787	Secrecy Energy Efficiency Maximization in RIS-Aided Wireless Networks with Statistical CSI	10.1109/spawc60668.2024.10694589
+362825	Efficient analysis of two-dimensional reconfigurable intelligent surfaces by characteristic basis functions	10.1177/13835416251329303
+362837	Dynamic Metasurface Antenna Based Anti-Jamming With Bit-Limited ADC	10.1109/tvt.2025.3590206
+362848	Flexible Intelligent Metasurface for Mitigating Beam Squint in Wideband Communications	10.1109/tvt.2025.3614693
+362868	Multi-View Integrated Imaging and Communication	10.1109/jcs64661.2025.10880650
+362940	Securing Near-Field MIMO Communications via Dynamic Metasurface Antennas	10.1109/iceict61637.2024.10671060
+362951	Random Ising Hamiltonian Model of Metasurfaces in Complex Environments	10.23919/eucap57121.2023.10132939
+362952	Energy efficiency maximization in MIMO links aided by metasurfaces with global reflection constraints	10.1186/s13634-025-01233-8
+362969	Joint Constellation and Reflectance Optimization for Tunable Intelligent Reflecting Surface-Aided VLC Systems	10.3390/photonics11090840
+362998	A Simplified Method for Designing Highly Efficient Reflective Metasurfaces With Wide Steering Angles	10.1109/lawp.2024.3439328
+363026	Intelligent Omni-Surfaces (IOSs) For Full-dimensional Wireless Coverage Extension: IOS Orientation and Location Optimiza	10.1109/iccc62479.2024.10681849
+363032	Low-Complexity Phase Shift and Power Optimization for Stacked Intelligent Metasurface Communications With Meta-Learning	10.1109/tvt.2025.3629583
+363042	Realization of Reconfigurable Intelligent Surfaces With Space-Time-Coded Metasurfaces	10.1109/tap.2026.3660044
+363073	Enhanced Channel Estimation for Flexible Intelligent Metasurface-Aided Communication Systems	10.1109/tvt.2025.3638020
+363080	Time-Modulated 1-Bit Metasurface-Based Secure Directional Transmission	10.1109/lwc.2024.3435938
+363091	Digital Twin-Based SIM Communication and Flight Control for Advanced Air Mobility	10.1109/tnse.2025.3586998
+363114	Investigation of Holographic Beamforming via Dynamic Metasurface Antennas in QoS Guaranteed Power Efficient Networks	10.1109/eucnc/6gsummit63408.2025.11036928
+363117	Sense with Polyface Mirror: Enhancing Wi-Fi Sensing Diversity via Programmable Metasurfaces	10.1145/3774906.3800469
+363118	Flexible Intelligent Metasurfaces for Enhanced MIMO Communications	10.1109/icc52391.2025.11160822
+363141	Energy Efficient Design for SIM-NOMA-Enabled Satellite Beam-Hopping System	10.1109/taes.2025.3626484
+363145	Stacked Intelligent Metasurface Enhanced Integrated Communication and Computation	10.1109/jiot.2025.3649324
+363208	Hybrid FIM and STAR-BD-RIS-Aided Wireless Communications With Short Packet Length: A Meta-TD3 Approach	10.1109/lwc.2026.3661640
+363228	Lorentzian-Constrained Holographic Beamforming Optimization in Multi-User Networks With Dynamic Metasurface Antennas	10.1109/twc.2026.3651852
+363234	Extremely Large-Scale Dynamic Metasurface Antennas (XL-DMAs): Near-Field Modeling and Channel Estimation
+363247	Multi-Functional Programmable Metasurfaces for 6G and Beyond
+363271	Joint Optimal Design for Hybrid RIS and DMA Assisted MIMO Interfering Broadcast Channel	10.1109/tvt.2024.3390248
+363279	Stacked Intelligent Metasurface for Satellite Communication Networks: Architectures, Key Technologies, and Challenges	10.1109/mwc.2026.3670078
+363283	Generative AI-Enhanced Low-Altitude UAV-Mounted Stacked Intelligent Metasurfaces	10.1109/tccn.2026.3656419
+363290	Metasurface-Based Index Modulation for Multi-User MIMO	10.1109/icc45041.2023.10279118
+363294	Compatible Deployment in Multiple Metasurfaces Aided Indoor Networks With Irregular Blockage	10.1109/twc.2025.3541203
+363308	Channel Estimation via Tensor Decomposition for Dynamic Metasurface Antennas with Known Mutual Coupling: Algorithms and 
+363309	A Survey on Stacked Intelligent Metasurfaces: Fundamentals, Recent Advances, and Challenges
+363311	Dynamic Agile Reconfigurable Intelligent Surface Antenna (DARISA) MIMO: DoF Analysis and Effective DoF Optimization	10.1109/twc.2025.3595260
+363323	Over-the-Air OFDM-IM Through Frequency Mixing and Modulating Reconfigurable Intelligent Surfaces	10.1109/ojcoms.2024.3427639
+363612	MetaFly: Aerial "MetaSurface-in- The-Middle" Attacks on Wireless Backhaul Links	10.1145/3714983.3714985
+364198	Performance Analysis and Power Control of Cell-Free Massive MIMO over Non-Reciprocal Channels	10.1109/iccc52777.2021.9580402
+364273	Cell-Free Massive MIMO-NOMA Systems With Nonreciprocal Channels: Performance Analysis and Calibration Method Design	10.1109/jsyst.2024.3437769
+370990	Metamaterial-Based Reconfigurable Intelligent Surface: 3-D Meta-Atoms Controlled by Graphene Structures	10.36227/techrxiv.14479290.v1
+375077	Learning to shape beams: Using a neural network to control a beamforming antenna	10.1016/j.comnet.2025.111544
+375376	Reconfigurable Intelligent Surfaces for 6G Wireless Communications: Principles, Selected use Cases, and Challenges	10.1109/icspcs58109.2023.10261137
+377561	Frequency Shifter-RIS Assisted Standalone mmWave Cellular Networks	10.1109/twc.2024.3385023
+378782	Integration of Reconfigurable Intelligent Surfaces in Dynamical Energy Analysis	10.23919/at-ap-rasc54737.2022.9814360
+386978	Small Signal Anti-Jamming Scheme Based on a DMA Linear Array under Strong Jamming	10.3390/electronics12061389
+388439	Near-field Channel Estimation for Dynamic Metamaterial Antenna Systems	10.1109/iccc59590.2023.10507516
+388710	Channel Estimation for Dynamic Metasurface Antennas-Based Millimeter Wave Massive MIMO	10.1109/tvt.2025.3586849
+388722	Extended Interrupted Sampling Repeater Jamming Against Nonlinear Frequency Modulation Waveforms	10.1109/taes.2025.3627168
+389335	Programmable Metasurfaces for Computational DoA Estimation: Experimental Validation	10.23919/isap63122.2025.11362106
+389609	SORIS: A Self-Organized Reconfigurable Intelligent Surface Architecture for Wireless Communications	10.1109/tgcn.2026.3652239
+390154	Continuous Aperture Array-Based ISAC Systems: How to Achieve Pareto Optimality?	10.1109/icc52391.2025.11161761
+390308	Hybrid Reconfigurable Intelligent Surface Enabled Over-the-Air Index-Modulation	10.1109/iccspa61559.2024.10794231
+390477	Review of UAV based on Reconfigurable Intelligent Surface and ISAC	10.54691/75483137
+409509	Reconfigurable Intelligent Surface for Regional Signal Enhancement	10.1109/iwem53379.2021.9790457
+409551	Capacity Optimization in Coding Metasurface-Based Reconfigurable Intelligent Surface-Aided MIMO	10.1109/mapcon56011.2022.10047502
+409643	On the performance of IRS-assisted OFDM system with non-ideal oscillator and amplifier	10.1002/itl2.380
+409866	EM Exposure Aware Transmission Design for Hybrid RIS and DMA Assisted Multiuser MIMO Uplink	10.1109/globecom48099.2022.10001589
+409875	Ant Colony Optimization for Programmable Wireless Environments: Enabling Model and Initial Results	10.1109/iscc55528.2022.9912863
+409909	Programmable Metasurface Transmitter Aided Multicast Systems	10.1109/wcnc45663.2020.9120515
+410072	Digest of Beyond 5G White Paper on Repeater, Metasurface and RIS/IRS	10.23919/isap63122.2025.11362137
+410393	RIS-aided Systems under Faulty Configuration	10.1109/cscn60443.2023.10453174
+410439	Optimal Power Allocation in STAR-RIS for CoMP Transmission	10.1587/comex.2021xbl0191
+410469	Low Cost Intelligent Reflective Surfaces Using Mechatronic Metasurfaces	10.1109/emts57498.2023.10925324
+410526	Metasurface Sensing Approach to DOA Estimation of Coherent Signals
+410558	Direction of Arrival Estimation Using Compressive Sensing and Green's Function Interpretation for a Frequency-Diverse Me	10.1109/mocast65744.2025.11083936
+410658	A phase-space Ray Tracing method for smart electromagnetic environments	10.23919/eucap57121.2023.10133386
+410700	AirJSCC: Reconfigurable Intelligent Surfaces Based Over-the-Air Joint Source-Channel Coding	10.1109/globecom54140.2023.10437941
+410708	A Near-Field Channel Model for Metasurface-Based STAR-RISs	10.1109/icct59356.2023.10419513
+410770	PHY0 network: Metasurface as PHY-beam router, is it possible? Challenges and open problems	10.52953/dffj2779
+410802	Sparse Bayesian Learning Based Channel Estimation for SIM-Assisted Near-Field Communications	10.1109/icc52391.2025.11161340
+410832	Randomized Space-Time Stacked Intelligent Metasurfaces for Massive Multiuser Downlink Connectivity	10.1109/tcomm.2026.3686695
+410842	Active RIS-Assisted mmWave Indoor Signal Enhancement Based on Transparent RIS	10.1109/tgcn.2024.3401192
+410866	HoloBeam: Learning Optimal Beamforming in Far-Field Holographic Metasurface Transceivers	10.1109/infocom52122.2024.10621175
+410915	On the use of intelligent metasurfaces in data centers	10.52953/waxe8722
+410933	Self-Sustainable Metasurface-Assisted mmWave Indoor Communication System	10.48550/arxiv.2407.15729
+410945	Movable Intelligent Surface-Enabled Wireless Communications: Static Phase Shifts with Mechanical Reconfigurability
+411065	Architecting 6G: From Holographic Metasurfaces to AI-Driven Wireless Systems	10.1109/mwc.2025.11095392
+411120	Direction-of-Arrival Estimation by a Programmable Metasurface	10.23919/eucap60739.2024.10501510
+411124	On the Ergodic Capacity for SIM-Aided Holographic MIMO Communications	10.1109/lwc.2025.3649381
+411193	Accelerated 3-D Analysis of Metasurfaces for RIS Applications by Characteristic Cell Functions	10.1109/tmag.2024.3480354
+411249	A Macroscopic Bilateral Modeling Approach for Reflective and Transmissive Metasurfaces	10.23919/eucap60739.2024.10500949
+411315	A Low-Power Smart Millimeter-Wave Beamforming System for Base Station Application Based on Programmable Metasurfaces	10.1109/metamaterials65622.2025.11174143
+411327	Semantic Encoding Metasurface for Traffic Signage	10.1109/icmmt65948.2025.11188494
+411363	HERA: A Novel Heuristic Resource Allocator for Multi-SDM Multi-User Settings	10.1109/cscn63874.2024.10849701
+411365	Optimization of Active RIS Configurations in SIM Architectures With Mutual Coupling	10.1109/lwc.2026.3677379
+411376	5G Commercial Signal Based Positioning Method For High-speed Railway Beam Tracking	10.1109/fcn64323.2024.10984817
+411398	Low-Resolution Dynamic Metasurface Antenna Signaling in Multiuser Communications	10.1109/tcomm.2025.3631728
+411406	Bat Algorithm-Based Energy Beamforming for Wireless Power Transfer With Dynamic Metasurface Antennas	10.1109/tcomm.2026.3659026
+411474	In-Wave Computation Aided Stacked Intelligent Metasurfaces in Next-Generation Networks: Challenges and Opportunities	10.1109/mwc.2026.3672362
+411501	Flexible Intelligent Metasurface for Downlink Communications Under Statistical CSI	10.1109/lwc.2025.3649732
+411515	Smart Metasurface-Enabled Adaptive Beamforming for Satellite-Assisted Maritime Communications	10.1109/icc52391.2025.11160993
+411521	Dynamical ON-OFF Control with Trajectory Prediction for Multi-RIS Wireless Networks	10.1109/globecom59602.2025.11432189
+411530	Channel-Aware Holographic Decision Fusion	10.1109/jiot.2025.3574794
+411543	SIM-Assisted End-to-End Co-Frequency Co-Time Full-Duplex System
+411549	Stacked Intelligent Metasurfaces: Key Technologies, Scenario Adaptation, and Future Directions	10.3390/electronics15020274
+411584	Modeling, Optimization and Electromagnetic Validation of Stacked Intelligent Metasurfaces by Using a Multiport Network M
+411593	Channel Estimation for Downlink Communications Based on Dynamic Metasurface Antennas	10.1109/ieeeconf67917.2025.11443809
+411601	Reconfigurable Intelligent Surfaces for industrial applications: Challenges and Opportunities	10.1109/iecon55916.2024.10905457
+411603	QoS-Guaranteed MIMO SWIPT Assisted by Dynamic Metasurface Antenna	10.1109/tvt.2025.3592626
+411627	Performance analysis of metasurface-based spatial multimode transmission for 6G wireless communications	10.48550/arxiv.2504.00137
+411646	Metasurfaces-Integrated Doubly-Dispersive MIMO: Channel Modeling and Optimization
+411659	Design of a Metasurface Based High Gain Dual Mode Orbital Angular Momentum Transmit-Reflect Array (TRA) Antenna	10.1109/wams64402.2025.11158348
+411675	The Creation of Intelligent Surfaces for the Purpose of Next-Gen Wireless Networks	10.1109/icacite60783.2024.10616689
+411714	Surface-Wave Coupling and Penetration in Shadow Region by a Corner RIS	10.1109/tap.2025.3642252
+411789	RIS-Aided Localization and Sensing
+411793	STAR-RIS-Assisted Full-Space Angle Estimation via Finite Rate of Innovation
+411809	Deep Unfolding for SIM-Assisted Multiband MU-MISO Downlink Systems	10.1109/lwc.2026.3701564
+411834	STAR-RIS-enabled UAV Wireless Systems: A Stochastic Geometry Approach	10.1109/atc63255.2024.10908134
+411849	Enhancing Energy and Spectral Efficiency in IoT-Cellular Networks via Active SIM-Equipped LEO Satellites	10.48550/arxiv.2508.17149
+411867	Cramér-Rao Bound Minimization for Flexible Intelligent Metasurface-Enabled ISAC Systems	10.48550/arxiv.2601.16455
+411871	Recent Advances in Machine Learning for Reconfigurable Intelligent Surfaces: Methods, Applications, and Open Challenges	10.1109/ismsit67332.2025.11268202
+411895	Electronic Reliability and Error Performance Analysis of RIS-Aided Communication Networks	10.1109/tr.2024.3481231
+411902	Exploiting Structural Flexibility in SIM-Enabled Communications: From Adaptive Inter-Layer Spacing to Fully Morphable La
+411905	RIS-Assisted MIMO Wiretap Channel: Theoretical SDoF Bounds and Practical Optimization	10.1109/tgcn.2025.3648868
+411918	QoE-Driven Resource Allocation for Stacked Intelligent Metasurface Systems	10.1109/pimrc62392.2025.11275274
+411944	On the Performance Enhancement Potential of Fluid Reconfigurable Intelligent Surfaces	10.1109/twc.2026.3674755
+411950	Are Stacked Intelligent Metasurfaces (SIMs) Better than Single-layer Reconfigurable Intelligent Surfaces (RISs) for Wide	10.48550/arxiv.2602.23534
+411966	Stacked Intelligent Metasurfaces-Based Electromagnetic Wave Domain Interference-Free Precoding	10.1109/twc.2026.3656012
+411967	Physically-Consistent Modeling and Optimization of Non-Local RIS-Assisted Multi-User MISO Systems	10.1109/twc.2025.3644918
+411973	Trends in Wireless Relay and Reflector Technology	10.1109/apwcs67981.2025.11151909
+411976	Self-Sustainable Active Metasurface (SAM): Reliable and Secure Communications	10.1109/twc.2026.3663622
+411977	Innovative RIS Prototyping Enhancing Wireless Communication with Real-Time Spot Beam Tracking and OAM Wavefront Manipula
+411993	Enormous Fluid Antenna Systems (E-FAS)-Part II: Channel Estimation	10.48550/arxiv.2602.20127
+411994	Metasurfaces for Wireless Communications	10.1201/9781003381259
+412003	Reliability-Aware Soft-Decision Beam Training for RIS-Assisted mmWave Systems	10.1109/ojcoms.2026.3683760
+412014	MetAegis: Defend Against Physical-layer Wireless Sensing Leakage via Metasurface Obfuscation	10.1145/3790113
+412326	Analysis and Optimization of Unilateral Stacked Intelligent Metasurfaces by Using a Multi-Port Network Model	10.1109/apwc65665.2025.11190469
+412372	Spatial Multimode Holographic MIMO Communications Based on Metalens	10.1109/mwc.001.2400496
+412706	Digital Twin Enabled 6G Cell-Free Multi-Function Reconfigurable Metasurfaces Communications: Concepts, Challenges, and F	10.1109/mnet.2024.3520242
+412790	Conformal Time-Modulated Metasurface With Customized Optical Transparency for Direction of Arrival Estimation	10.1109/tap.2025.3560124
+412817	Anti-Jamming Sensing With Distributed Reconfigurable Intelligent Metasurface Antennas	10.1109/twc.2025.3626208
+412823	Joint User Association and Beamforming for Dynamic Metasurface Antenna Based Cell-Free mmWave MIMO Systems	10.1109/tvt.2025.3584846
+412832	Embedded Intelligent Reconfigurable Metasurface Architectures for Adaptive Full-Duplex RF Front-End Systems	10.66054/jaarfe/01.01.02
+424143	Applications of the Internet of Materials: Programmable Wireless Environments	10.1201/9781003043805-9
+425604	MassiveMIMOChannel Estimation Schemes	10.1002/9781119525547.ch10
+430455	Weighted Sum Rate Enhancement by Using Dual-Side IOS-Assisted Full-Duplex for Multi-User MIMO Systems	10.48550/arxiv.2306.17561
+431415	Demystifying the Power Scaling Law of Intelligent Reflecting Surfaces\n and Metasurfaces	10.48550/arxiv.1908.03133
+431565	Using Intelligent Reflecting Surfaces for Rank Improvement in MIMO\n Communications	10.48550/arxiv.2002.02182
+431597	Simultaneous Direction of Arrival Estimation and Radar Cross-section Reduction Based on Space-time-coding Digital Metasu
+431601	IRS Architecture and Hardware Design	10.1002/9781119913122.ch2
+431935	Key technologies of satellite communications aided by reconfigurable holographic surfaces
+431967	Robust direction-of-arrival estimation and signal separation method for integrated sensing and communication	10.23919/jcn.2024.000068
+432384	Reconfigurable Intelligent Surface-Assisted Cross-Layer Authentication for Secure and Efficient Vehicular Communications	10.1109/jiot.2025.3623733
+432905	On the integration of reconfigurable intelligent surfaces in real-world environments	10.36227/techrxiv.16628260
+433065	A Deep Neural Network for Physical Layer Security Analysis in NOMA Reconfigurable Intelligent Surfaces-Aided IoT Systems	10.36227/techrxiv.20063285
+433223	Improving Channel Gain of 6G Communications Systems Supported by Intelligent Reflective Surface	10.52549/ijeei.v13i1.6169
+433680	Guest Editorial Special Issue on Next Generation Multiple Access-Part II	10.1109/jsac.2021.3139737
+433730	Ultra-Massive MIMO Communications in the Millimeter Wave and Terahertz Bands for Terrestrial and Space Wireless Systems
+435931	Extra DoF of Near-Field Holographic MIMOCommunications Leveraging Evanescent Waves	10.48550/arxiv.2208.13008
+436071	Hardware-friendly Unsupervised Coding Scheme for Reconfigurable Intelligent Surface Based on Binary Neural Networks	10.1109/ap-s/usnc-ursi47032.2022.9887254
+436373	Near Field Computational Imaging with RIS Generated Virtual Masks	10.48550/arxiv.2304.11510
+437386	Perceptive, Resilient, and Efficient Networks assisted by Reconfigurable Intelligent Surfaces	10.48550/arxiv.2312.01009
+440922	Cram\'er-Rao Bound Minimization for Flexible Intelligent Metasurface-Enabled ISAC Systems	10.48550/arxiv.2601.16455
+450353	DRL Enhanced Reconfigurable Intelligent Surface for Efficient Air-Ground Vehicle Communications	10.1109/mwc.018.2300543
+451039	Parametric Channel Model Estimation for Large Intelligent Surface-Based Transceiver-assisted Communication System
+452907	A Channel Capacity Calculation Method for Two-Dimensional Antenna Arrays Without Receivers	10.1109/iws65943.2025.11178043
+453275	A DOA Estimation Algorithm for RIS Phase Mismatch	10.23919/piers-fall62445.2025.11394485
+455306	Direction-of-Arrival Estimation from Scattering Patterns in a Subwavelength Periodic Structure of a Conductive Scatterer	10.23919/ursi-emts.2019.8931530
+455843	Joint Transmit and Receive Beamforming for Holographic ISAC with Leakage Power Constraint	10.1109/vtc2025-fall65116.2025.11310711
+455932	Frequency Shifting-RIS and Superimposed Training for Wireless Communication and Localization	10.1109/tcomm.2026.3669485
+456023	Machine Learning-Driven Meta Surfaces for Adaptive 6G Beamforming in Dynamic Terahertz Channels	10.55549/epstem.1317
+458021	Transmit MIMO-SSK Aided by Metamaterials-Based Reflecting Surfaces	10.1109/twc.2026.3688910
+458618	Preface to special topic on information and intelligent metasurfaces	10.1093/nsr/nwad197
+460028	Multi-Cell Holographic MIMO with Per-RF Chain Power Constraints	10.1109/iccworkshops67674.2025.11162320
+460549	Leveraging Holographic Antennas and Reconfigurable Intelligent Surface for Integrated Sensing and Communication	10.1109/lcomm.2025.3617322
+460574	Multi-User Symbol Detection with XL Reception: Dynamic Metasurface Antennas with Low Resolution ADCs
+462862	Passive Binary Coding Metamaterial Reconfigurable Intelligent Surfaces (RIS) with Steerable Reflection Beam for Next Gen	10.1109/rfm67034.2025.11284439
+463236	NOMA-Based MAC Protocol with Group-Partitioned IRS for High-Density Uplink Access	10.1109/imcom69009.2026.11360792
+463248	Investigation of Deep Learning Based Beam Steering for Metamaterial Antennas Integrated in UAVs for Enhanced Inter-Drone	10.1109/aicaps68631.2026.11452649
+465290	A Novel Reconfigurable Intelligent Surfaces-Assisted Communication-Positioning Strategy	10.1109/ccpqt64497.2024.00033
+465689	Next-Gen Channel Estimation: Unifying RIS, Photonic Processing, and Metaheuristic Intelligence for 5G and Beyond	10.1109/acroset66531.2025.11280659
+465784	Outage Analysis and Realization Challenges of RIS-enabled Underlay CR Networks over Nakagami $-m$ Fading	10.1109/ictc55196.2022.9952384
+466019	Practical Exploration of Reconfigurable Intelligent Surface Deployed in 5G Wireless Environment	10.1109/apcap59480.2023.10470346
+466081	Joint Optimization of IRS Deployment and Passive Beamforming to Enhance the Received Power	10.48550/arxiv.2308.09788
+468688	A Holistic Review of Holographic MIMO for 6G: Hardware Design and Implementation Perspectives	10.1109/ojcoms.2026.3686376
+512846	Capsulization of Channel Estimation Techniques for 5G and Beyond Wireless Communication Systems	10.1109/icetetsip64213.2025.11156388
+519766	Reconfigurable Holographic Surface-aided Distributed MIMO Radar Systems	10.1109/lcomm.2025.3559500
+519901	Two-timescale Beamforming Optimization for Downlink Multi-user Holographic MIMO Surfaces	10.1109/tvt.2023.3328634
+522001	Fast Phase Distribution Calculation for Space-Time Coding Intelligent Reflecting Surfaces	10.1109/cama49227.2021.9703387
+522002	Analytical Models of Link Budget in the Presence of Reflection-shaping Metasurface Panels	10.23919/eucap53622.2022.9769445
+522159	The Future of Intelligent Wavefront Shaping for Smart Radio Environments
+522521	Robust SWIPT Network Design With Transmissive RMS Transceiver	10.1109/cama56352.2022.10002524
+522606	An Outlook on the Interplay of Machine Learning and Reconfigurable Intelligent Surfaces: An Overview of Opportunities an	10.36227/techrxiv.16606718
+522744	Wave Control for Wireless Communications: From Time-Reversal to Reconfigurable Intelligent Metasurfaces	10.52843/meta-mat.6n26ym
+523249	Artificial Intelligence Metasurface Communications for Massive Connectivity	10.7840/kics.2021.46.1.18
+523412	FDTD Full Wave Simulations of Reconfigurable Intelligent Surfaces	10.1109/emceurope57790.2023.10274286
+523453	Wave-Controlled RIS as Reconfigurable Reflective Lens for Focusing in the Fresnel Zone	10.1109/ap-s/inc-usnc-ursi52054.2024.10686629
+523544	Intelligent Reflecting Surfaces for the Enhancement of 6G Internet of Things	10.48550/arxiv.2207.07999
+523562	Accelerated 3D Analysis of Metasurfaces for RIS Applications by Characteristic Basis Functions	10.1109/cefc61729.2024.10585988
+523578	Terahertz Independently Encoded 1-Bit HEMT-Embedded RIS	10.1109/csrswtc60855.2023.10427087
+523623	Man-in-the-Middle Proof-of-Concept via Krontiris' Ephemeral Diffie-Hellman Over COSE (EDHOC) in C	10.48550/arxiv.2510.10574
+523645	Direction-Of-Arrival Estimation for Multiple Sources Via Space-Time-Coding Digital Metasurfaces	10.1109/icmmt65948.2025.11187607
+523875	Recent Activities on New Radio Network Topology for 5G Evolution and 6G	10.1109/apwcs61586.2024.10679308
+523913	Metasurfaces Based Reflector Design	10.1109/conit51480.2021.9498362
+523974	Surface Wave Technique for RIS Applications: Invited Paper	10.1109/apwc57320.2023.10297464
+524176	Machine vision assisted online array state code optimization Method for 1-bit Programmable Metasurface	10.1109/imws-amp53428.2021.9643896
+524230	Pattern-Diversity Receiving Antenna for a Channel Modulation Scheme	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266046
+524239	Two-Dimensional Direction Finding by Programmable Metasurface with Time Modulation	10.1109/apcap59480.2023.10470250
+524292	A Reconfigurable Intelligent Surface for Broadband Achromatic Beam Deflection	10.23919/aces-china60289.2023.10250007
+524348	An Optically Transparent Beam-Steerable Ris Using Mechanical Rotation	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266288
+524383	STAR-RIS for Integrated Communication, Computing, and Sensing	10.23919/eucap63536.2025.10999942
+524469	An angle of arrival estimation method for intelligent metasurface using machine learning	10.54254/2755-2721/36/20230420
+524570	Space-Time Metasurface for Low-complexity Direction-of-Arrival Estimation	10.1109/metamaterials54993.2022.9920905
+524587	DOA Estimation Based on Asynchronous Space-Time-Coding Digital Metasurface	10.1109/imws-amp54652.2022.10106876
+524628	Reverberation-Induced Non-Locality: Implications for RIS-Based Communications and Opportunities for Scattering Singulari	10.1109/metamaterials58257.2023.10289526
+524820	Reconfigurable Intelligent Surface&Edge -- An Introduction of an EM manipulation structure on obstacles' edge
+524839	Realizing RF-Video Generation with Programmable Wireless Environments	10.1109/balkancom65827.2025.11185980
+524842	On Models With Power Conservation in Reflective Intelligent Surfaces and Their Design Implications	10.1109/twc.2025.3649019
+524886	Study of a dual RIS-assisted beam assignment algorithm in a high-speed moving scenario	10.1051/e3sconf/202451204026
+524899	Efficient Ray Description of the Field Scattered by Reflective Intelligent Surfaces	10.23919/inc-usnc-ursi61303.2024.10632351
+524951	Intelligent Metasurface based Human Sensing System in Programmable EM Environment	10.1109/imws-amp66175.2025.11136364
+524969	Wireless Power Transfer Empowered by Reconfigurable Intelligent Surfaces	10.1109/gcce59613.2023.10315326
+525085	FPGA Based Adaptive Beamforming for RIS using Deep Learning	10.1109/mapcon65020.2025.11426534
+525096	Joint Detections of Frequency and Direction of Arrival in Wideband Based on Programmable Metasurface	10.1109/tap.2023.3304386
+525134	Passive Reconfigurable Intelligent Surfaces with Varying Electromagnetic Response in Accordance with the Pulse Width at 	10.1109/metamaterials58257.2023.10289391
+525170	Direction-of-Arrival Estimation Against Direct Wave Interference Based on Space-Time Modulated Metasurface in Code Domai	10.1109/jiot.2025.3571764
+525201	Corresponding Author Reconfigurable Intelligent Surfaces (RIS) for Energy-Efficient 6G Networks: Design, Optimization, a	10.62051/7x57v721
+525235	Survey of HMIMO Transmission Schemes: System Modeling, Beamforming and Performance Analysis	10.1109/wcsp68525.2025.1010489
+525278	The Battle of Metasurfaces: Understanding Security in Smart Radio Environments	10.48550/arxiv.2511.13939
+525288	Reflective metasurface for simultaneous generation of Fronthaul and Backhaul Linken mm-Wave FR2 communications	10.1109/iceaa57318.2023.10297668
+525308	Reconfigurable Electromagnetic Environments: A Signal Processing Approach	10.1109/iceaa57318.2023.10297738
+525321	Embedded Reconfigurable Metasurface Control Architectures for Optically Transparent Millimeter-Wave Adaptive Transmissio	10.66054/jaarfe/01.01.01
+525337	Hybrid Spatial Field Modulation with RIS-OAM Routing: A Non-Cooperative Dual-Link Wireless Covert Transmission Architect	10.23919/piers-fall62445.2025.11393929
+525361	New wireless architectures based on information metasurfaces	10.1093/nsr/nwad013
+525999	Physics-compliant modeling and estimation of RIS-parametrized wireless channels	10.1109/iceaa61917.2024.10701712
+526015	Multiport Network Theory for Modeling and Optimizing Reconfigurable Metasurfaces	10.23919/eucap63536.2025.10999590
+526098	Intelligent Metasurface for Direction Finding	10.1109/cama65664.2025.11335197
+526210	Reconfigurable Intelligent Surface Implemented by Passive Metasurfaces	10.1109/iceict66683.2025.11159956
+526241	Transmissive Programmable Metasurface Radome for 6G Base Station	10.1109/imws-amp66175.2025.11136283
+526245	Performance Enhancement of Direction of Arrival Estimation Using a Single Port Metasurface Reflector Antenna	10.1109/ap-s/inc-usnc-ursi52054.2024.10686082
+526274	Stacked Intelligent Metasurfaces (SIM) in the Nonlinear Regime: A Multiport Network Model Approach
+526292	Multimodal sensing-based dual-band co-aperture reconfigurable Intelligent metasurface communication system	10.1360/csb-2025-5838
+526296	Coding Optimization of programmable metasurface based on BP neural network	10.1109/apcap62011.2024.10881206
+526300	Stacked Intelligent Metasurface-Assisted Fluid Antenna Systems: Outage Probability	10.1109/lsp.2026.3696913
+526305	Integrated Sensing and Communication via Space-Time-Coding Metasurfaces	10.1109/metamaterials65622.2025.11174246
+526316	Mobile Target Tracking with a Reconfigurable Metasurface in the X-Band	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266235
+526324	Direction-of-Arrival Estimation by Metasurface Assisted by Deep Learning for IoT Systems	10.23919/eucap63536.2025.11000071
+526377	Indoor Wireless Communication Enhancement with Multiple RISs Deployment	10.1109/apcap62011.2024.10880954
+526415	Stacked Intelligent Metasurface-Assisted Holographic MIMO Communications via Unfolded Algorithm	10.1109/lwc.2026.3688664
+526452	3D Direction of Arrival Estimation in Ultra-Low SNR of Frequency Modulated Signal Using Space-Time Modulated Metasurface	10.1109/space65882.2025.11170629
+526523	Researches on Dynamic Metasurface Antenna Based Wireless Communication System	10.1109/icaiic68212.2026.11454310
+526586	Advances in Reconfigurable Intelligent Surface-Empowered Human Respiration Monitoring	10.1109/icse68658.2025.11407741
+526587	A Self-Adaptive Metasurface for DoA Detection and Normal Reflection	10.1109/iwem65640.2025.11168014
+526605	Enhanced Urban Radio Coverage Using Reconfigurable Intelligent Surfaces	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266112
+526748	Distributed Architecture for XL-Metasurface Beamforming	10.1109/ictc66702.2025.11388079
+526752	Reconfigurable Intelligent Surface-Aided Semantic Communications: Research Trends and Open Issues	10.1109/ictc62082.2024.10826715
+526807	Directional of Arrival (DOA) Estimation Using Reconfigurable Metasurface for RIS Communication	10.1109/rfm67034.2025.11284337
+526863	DOA Estimation Algorithm Based on Orthogonal Coded Metasurface	10.1109/cisce69494.2026.11504625
+526893	From Multi-Port Models to Cascade Structures: Optimization of Active Unilateral Stacked Intelligent Metasurfaces
+526924	Channel Estimation for Flexible Intelligent Metasurface Aided MIMO Communications
+526971	Near-field NOMA-SWIPT Assisted with Dynamic Metasurface Antennas	10.1109/vtc2025-fall65116.2025.11309846
+526974	Tri-hybrid combining for interference mitigation in mobile ad hoc networks	10.1109/ieeeconf67917.2025.11443648
+526977	A Joint Frame-Frequency Smoothing DOA Estimation Method for Wideband Coherent Signals Assisted by Dynamic Metasurface An	10.1109/icsps66615.2025.11347792
+527009	Wave Manipulating RIS for Enhanced Tomographic Imaging: Concept and Recent Advances	10.23919/usnc-ursinrsm60317.2024.10464940
+527093	Quantization Effects in Intelligent Reflecting Surfaces: Fundamental Limits and Compensation Strategies	10.1109/scc66964.2025.11424788
+527095	Dynamic Metasurface Antennas-Based Beamforming for Holographic MIMO Systems	10.1109/icct67417.2025.11374215
+527112	Channel Estimation for Movable Intelligent Surface
+527134	RIS with Nanomaterials for FutureG Applications	10.1109/nmdc57951.2023.10343722
+527140	Eliminating Blind Spots from Wireless Network by Metasurface: A Blind Approach	10.1109/mcom.001.2500750
+527141	Dual-Polarization Programmable Metasurface for Direction of Arrival Estimation	10.1109/ucmmt67044.2025.11287971
+527167	Energy Efficiency Maximization of MIMO Systems Through Reconfigurable Holographic Beamforming	10.1109/tcomm.2026.3681638
+527174	Analysis and Design of Robust Reconfigurable Intelligent Surfaces using a statistical approach	10.23919/eucap60739.2024.10500913
+527180	Secure Wireless Communication with Movable Time-Modulated Metasurfaces	10.1109/imws-amp66175.2025.11136317
+527215	Accurate DoA Estimation Based on 1-Bit Amplitude-Adjustable Metasurface With Spatio-Temporal Modulation	10.1109/lawp.2025.3628338
+527228	Design Method for Pixel Reconfigurable Intelligent Surfaces Using Internal Multi-Port Theory	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266342
+527249	Remote Signal DOA Estimation Using Active Stacked-Intelligent-Metasurface	10.1109/lcomm.2026.3677209
+527275	Constellation Prediction for Reconfigurable Metasurface-Inspired Media-Based Modulation Using Residual Neural Networks	10.1109/mapcon65020.2025.11425944
+527281	Efficient Full-Space DOA Estimation for STAR-RIS via ADMM	10.1109/lsp.2026.3678166
+527298	DOA Estimation via Space-Time-Coding Metasurface with Nonuniform Arrangement	10.1109/icsp65755.2025.11086780
+527362	Enhancing Wireless Connectivity in Skip Zones via Energy-Efficient Reconfigurable Intelligent Surface	10.1145/3674829.3675084
+527363	Frequency-Tunable Meta-Atom Design with Angular Stability for Reconfigurable Intelligent Surface	10.23919/eucap63536.2025.11000036
+527372	Direction-of-Arrival Estimation Based on Radiative Space-Time-Coding Digital Metasurface	10.1109/metamaterials65622.2025.11174184
+527391	Orthogonal Coding for Millimeter-Wave Imaging Using MIMO Dynamic Metasurface Apertures	10.23919/eucap60739.2024.10500915
+527407	Reflecting Metasurface Design based on Statistical Local Approach	10.1109/ap-s/inc-usnc-ursi52054.2024.10687131
+527412	Software Defined Metasurface with Wireless Controlled Unit-cells for Space Applications	10.1109/ap-s/inc-usnc-ursi52054.2024.10685906
+527420	A Learnable SIM Paradigm: Fundamentals, Training Techniques, and Applications	10.1109/mwc.2026.3674883
+527421	LC-OSTAR-IRS: Tunable Liquid Crystal Surfaces for High-Performance UWOC	10.1109/lwc.2026.3651802
+527428	Two Birds One Stone: Blind Beamforming for Integrated Communications and Localization	10.1109/spawc66079.2025.11143403
+527446	Tri-Hybrid Beamforming Design for integrated Sensing and Communications	10.48550/arxiv.2601.16036
+527476	A Sparse Active Gain Metasurface Architecture Based on an Ultra-low Power Reflection Amplifier	10.1109/apmc60911.2024.10867305
+527479	Quantum-Inspired Joint Discrete Beamforming and Power Allocation for Efficient Holographic MIMO via Stacked Intelligent 	10.1109/lcomm.2026.3680950
+527521	Space-Time Modulated Metasurface System for Anti-Interference DoA Estimation	10.23919/eucap63536.2025.10999205
+527662	Simultaneously Transmitting and Reflecting Reconfigurable Intelligent Surfaces (STAR-RIS) for Terahertz Wireless Communi	10.23919/piers-fall62445.2025.11394375
+527765	Low Probability of Intercept DoA Estimation Using Space-Time-Modulated Metasurfaces	10.1109/tmtt.2025.3645864
+527769	On Group Connected Transmissive Beyond Diagonal RIS for MIMO Systems	10.1109/lcomm.2026.3655827
+527781	Direction Finding Method for Wideband Signals Based on Sparse Bayesian Learning with Non-Uniform Metasurfaces	10.1109/eeice65049.2025.11034035
+527847	Interlayer Error Calibration for Stacked Intelligent Metasurfaces: Modeling, Algorithms, and Future Perspectives	10.1109/mwc.2026.3670305
+527864	Computer-Vision-Assisted Intelligent Wireless Communication with Programmable Metasurface for Self-Adaptive Moving-Targe	10.1002/sstr.202500360
+527878	Enhancing Ergodic Secrecy Capacity of $\kappa-\mu$ Shadowed Fading Channels with Reconfigurable Intelligent Surface Unde	10.1109/iccit68739.2025.11491603
+527948	Achievable Rate Optimization for Large Flexible Intelligent Metasurface Assisted Downlink MISO under Statistical CSI
+527998	Distributed Continuous Aperture Arrays for Multiuser SWIPT
+528005	RISs as Enablers for Adaptive and Modular Space Communication Architectures	10.1109/aero66936.2026.11519985
+528013	Near-Field Beam Training Design for Stacked Intelligent Metasurface Assisted Communication Systems	10.1109/tvt.2026.3696664
+528079	Wideband Sensing with Dynamic Metasurface Antennas under Realistic Phase Response Modeling
+528165	Accurate Beam Tracking for Robust USV-to-Satellite Transmission Under Wave Fluctuation	10.1109/twc.2026.3689626
+528259	Efficient Space-Time Coding Sequence Prediction for Digital Metasurfaces Using ANNs: A Simulated Dataset Approach	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266601
+528287	Implementing Fluid Antennas in the Beamspace: Performance Evaluation and Codebook Design
+528290	Discrete-Phase Metasurfaces-Aided Index Modulation for Practical RIS Deployments	10.1109/ncc68160.2026.11478977
+528294	Channel Model for Estimating Received Power Variations at a Mobile Terminal in a Cellular Network	10.3390/electronics14153077
+528300	Reconfigurable Intelligent Surfaces for Beamforming in Upcoming Wireless Communications	10.62796/pijst.2024v1i501
+528317	Reconfigurable Intelligent Surface with 2 State Reconfigurable Element for Wireless Communication Applications	10.1109/iccteie66144.2025.11341773
+528337	Secrecy Performance of WET-Enabled Vehicular Networks With Simple Non-Reconfigurable Metasurface-Coated Antennas	10.1109/tits.2025.3596369
+528390	Sensing-enabled Secure Rotatable Array System Enhanced by Multi-Layer Transmitting RIS
+528391	Dynamic Metasurface Antennas Assisted Integrated Sensing and Communication	10.1109/tcomm.2025.3650382
+528395	AI-Driven Design of Stacked Intelligent Metasurfaces for Software-Defined Radio Applications	10.1109/aero66936.2026.11519851
+528410	Novel time-varying metasurface design for enhanced DOA estimation based on sparse signal recovery	10.3389/fphy.2025.1602304
+528473	Two-Dimensional DOA Estimation Method of Multipath Signals Using Dynamic Metasurface Antennas	10.1587/transfun.2025eal2021
+528475	Self-Correcting Beam Training Scheme for Metasurface Enabled XL-MIMO with Hardware Limitations	10.1109/wcnc61545.2025.10978300
+528484	SIM-Aided Near-Field Channel and Localization Estimation With Dimensionality Reduction: A Multiport Network Theory Appro
+528496	Initial Excitation Estimation for DMAs via Amplitude-Only Measurements	10.1109/tap.2026.3658552
+528497	Polarforming for IRS-Assisted Flexible Intelligent Metasurfaces Enabled Wireless Communications	10.1109/lwc.2026.3699597
+528545	FollowSpot: Enhancing Wireless Communications via Movable Ceiling-Mounted Metasurfaces	10.1109/tcomm.2026.3672168
+528563	Beamforming for Fully Connected Dynamic Metasurface Antennas	10.1109/access.2025.3638994
+528625	Reconfigurable Wireless Channel Optimization and Low-Complexity Control Methods Driven by Intelligent Metasurfaces 2.0	10.3390/telecom7010015
+528643	Weighted Sum-Rate Maximization for Flexible Intelligent Metasurface Aided Multicell Systems	10.1109/globecom59602.2025.11431856
+528645	Cross-Domain Collaborative Stacked Intelligent Metasurface for 6G Wireless Communications	10.1109/mwc.2026.3669592
+528646	Cooperative Dual Reconfigurable Intelligent Surfaces: Indoor Field Trials of Wireless Coverage Enhancement	10.1109/jmw.2025.3632517
+528651	Two-Layer Stacked Intelligent Metasurfaces: Balancing Performance and Complexity	10.1109/mwc.2026.3674018
+528654	RSMA-Based Coexistence of Near-Field and Far-Field Communications with Dynamic Metasurface Antennas	10.1109/wcsp68525.2025.1010531
+528655	Robust Beamforming for Cell-Free Systems with Parallel-Plate-Waveguided Dynamic Metasurfaces
+528666	PF-RIS: a Dual-Functional Photo Frame-Based Reconfigurable Intelligent Surface for Indoor Wireless Optimization	10.1109/mapcon65020.2025.11426483
+528732	Analysis and Optimization of Reconfigurable Intelligent Surfaces for 6G Coverage Enhancement	10.1109/i5cps67958.2026.11452591
+528744	Enabling ISAC with Simultaneous Transmission and Reflection-Stacked Intelligent Metasurfaces	10.1109/tvt.2026.3694679
+528759	Secure High-Resolution ISAC via Multi-Layer Intelligent Metasurfaces: A Layered Optimization Framework	10.48550/arxiv.2602.15209
+528770	Dynamic Metasurface Antenna-Enabled Multicast Transmission With Finite-Alphabet Inputs	10.1109/jiot.2026.3679592
+528783	Signal transmission optimization of intelligent metasurface-assisted communication system based on improved DQNN	10.1038/s41598-025-34113-0
+528808	Spherical Stacked Intelligent Metasurfaces: A Paradigm for Full-Space Wave-Domain Processing	10.1109/mcom.001.2600020
+528836	Simultaneous Unicast and Multicast Transmissions in Stacked Intelligent Metasurfaces-Assisted HAPS Wireless Networks: Pe	10.1109/taes.2026.3677851
+528875	Programmable Electromagnetic Space via Metasurface Clusters
+528899	A Null-Scanning Space-Time-Coding Metasurface Antenna for Power-Based Direction Finding	10.1109/tap.2026.3664508
+528926	ADSIM: Novel Adaptive Deep-Stacked Intelligent Metasurfaces for AAV-Assisted Covert Communications	10.1109/lwc.2026.3676278
+529037	Stacked Intelligent Metasurfaces for 6G: Element-Level Modeling, Reliability Analysis, and Unit Design	10.1109/mwc.2026.3679500
+529107	Terahertz Channel Modeling, Estimation and Localization in RIS-Assisted Systems	10.1002/aelm.202500590
+529116	Design of Terahertz Band 1-Bit Reconfigurable Intelligent Surface: applications and coding methodologies	10.24425/ijet.2025.156532
+529120	Securing SIM-Assisted Wireless Networks via Quantum Reinforcement Learning	10.48550/arxiv.2602.13238
+529197	SIM-Assisted Secure Mobile Communications via Enhanced Proximal Policy Optimization Algorithm	10.1109/twc.2026.3658332
+529210	Hybrid RISs for Simultaneous Tunable Reflections and Sensing
+529238	RIS for 6G THz Networks: Advances in Modeling, Hardware, Signal Processing, and Standardization	10.1109/comst.2026.3687119
+529251	AoI Analysis of RIS-Assisted Vehicular Networks and the Impact on Cooperative Maneuvers	10.1109/vtc2025-spring65109.2025.11174711
+529252	Beyond the Limits of Rigid Arrays: Flexible Intelligent Metasurfaces for Next-Generation Wireless Networks
+529260	Programmable Metasurface Router for OAM Enhanced Near-Field Multi-User Access: An Experimental Study with Prototyping	10.1109/pimrc62392.2025.11275358
+529280	Millimeter-Wave Communication Testbed Using Digital Coding Dynamic Metasurface Antenna: Practical Design and Implementat
+529299	Self-Sustainable Reconfigurable Intelligent Surface-Assisted mmWave Indoor Communication System	10.1109/twc.2026.3690674
+529330	A Simulation-Based AI-Assisted Framework for Beam Steering in Reconfigurable Metasurface Antennas	10.1109/access.2026.3690247
+529332	A Framework for Energy Efficiency Optimization in HMA-Assisted MU-MIMO Systems	10.1109/tcomm.2025.3606661
+529333	A Global and Efficient Encoding Strategy for Beamforming Based on Branch-and-Bound Algorithm	10.1109/tap.2025.3650642
+529347	Optical Reconfigurable Distributed Sources and Reflecting Surfaces for Distributed Optical Wireless Communications	10.1109/twc.2026.3693310
+529380	Arbitrary Waveform Generated Metasurface: A New Paradigm for Direct Modulation and Beamforming Decoupling	10.48550/arxiv.2407.04544
+529381	Optimizing Dynamic Metasurface Antenna Configurations for Direction-of-Arrival and Polarization Estimation Using an Expe	10.1364/ome.604409
+529415	Stacked Intelligent Metasurfaces for Resolution-Constrained Near-Field Range Extension in 6G Systems	10.32388/9tsse9
+529417	Metaprism Design for Wireless Communications: Angle-Frequency Analysis, Physical Realizability Constraints, and Performa	10.1109/tcomm.2025.3597649
+529453	Stacked Intelligent Metasurfaces for Near-Field Multi-User Covert Communications
+529467	Joint beamforming and mode optimization for multi-functional STAR-RIS-aided integrated sensing and communication network
+529470	RIS-Enabled Smart Wireless Environments: Fundamentals and Distributed Optimization	10.48550/arxiv.2512.18788
+529478	TenSIM: Tensor-Based Channel Estimation for MIMO Systems with Stacked Intelligent Metasurfaces
+529485	Coverage Analysis of 5G Wireless Communication System	10.55041/ijsrem46144
+529521	A Spatio-Temporal Liquid Learning Network for Robust Electromagnetic Signal Identification in 6G RIS-Aided UAV Cognitive	10.1109/tccn.2026.3656280
+529574	Performance Enhancement of Low-Altitude Intelligent Network Communications Using Spherical-Cap Reflective Intelligent Su	10.3390/electronics14244848
+530603	Programmable Metasurface for DOA Estimation from Mobile Objects and Wave Redirection	10.23919/eucap63536.2025.10999863
+530612	Space-Time Modulated Metasurface with 1 Bit Controllable Unit Cell for 3D DOA Estimation	10.1109/wams64402.2025.11158519
+530873	Two-Dimensional DOA Estimation Method Using Dynamic Metasurface Antenna Based on Asynchronous Time Regulation	10.1587/transele.2025ecs6018
+530937	Self-Adaptive Wireless Communication System Assisted by Reconfigurable Metasurface and Computer Vision	10.1109/icmmt65948.2025.11188913
+531055	Energy-Efficient MIMO Communication Assisted by Metasurfaces with Global Reflection Constraints	10.1109/apwc65665.2025.11190431
+531066	Direction of Arrival Estimation Using a Single Dipole Antenna and a Rotating Metasurface Reflector	10.23919/transcom.2024ebp3086
+531173	Aerial Reconfigurable Intelligent Surface-Assisted Secrecy Communication Based on SWIPT	10.1109/icccs65393.2025.11069828
+531223	Interference Modulation: A Novel Technique for Low-Rate and Power Efficient Multiple Access
+531245	Reconfigurable Transmissive Metasurfaces for High Efficiency Dynamic Beamforming	10.1109/apcap65837.2025.11210806
+531301	Secrecy energy efficiency maximization in dual-metasurface-aided wireless networks	10.1186/s13634-025-01231-w
+531302	Design of A Transmission-Reflection Metasurface Element for Near-Field ISAC	10.1109/icmmt65948.2025.11187934
+531306	Holographic Communication via Recordable and Reconfigurable Metasurface	10.1109/twc.2026.3688285
+531321	Toward UAV-Aided RIS Communications	10.1109/icton67126.2025.11125194
+531380	Weighted Sum Rate Maximization for RIS and DMA Assisted Satellite IoT Networks	10.1109/spawc66079.2025.11143501
+531390	Mutual Coupling in Reconfigurable Wave Systems	10.1109/metamaterials65622.2025.11174197
+531449	DMA-aided MU-MISO Systems for Power Splitting SWIPT via Lorentzian-Constrained Holography	10.48550/arxiv.2511.08125
+531464	Free-Space Characterization of Modulation Effects on Reflective Reconfigurable Metasurfaces	10.23919/amta66658.2025.11317854
+531466	Extremely Large-Scale Dynamic Metasurface Antennas for 6G Near-Field Networks: Opportunities and Challenges
+531489	Research on Active Intelligent Metasurface Technology for Signal Enhancement in Power Grid 5G Networks	10.1109/iciccs67942.2025.11382299
+531625	Optimization of Stacked Intelligent Metasurfaces Assisted Multi-Device Symbiotic Radio Network	10.1109/iccc65529.2025.11149039
+531728	In-Flight Pose and Electromagnetic Experimental Characterization of UAV-Mounted Metasurfaces for Next-Generation Indoor 	10.1109/jiot.2025.3595391
+531755	On the Compromise Between Performance and Efficiency in RIS-Aided Communication Systems	10.1109/piers-spring66516.2025.11276192
+531769	Spectral Efficiency Maximization for DMA-Enabled Multiuser MISO With Statistical CSI	10.1109/jiot.2025.3588060
+533623	Performance Analysis of Channel Mismatch in Cell-Free Massive MIMO IoT Networks With Ricean Fading	10.1109/jsen.2024.3439356
+533788	Downlink Performance Analysis of CF-MMIMO With RCEs and LO Phase Drift: A Stochastic Geometry Approach	10.1109/jsyst.2024.3478229
+535475	Electromagnetic Degree of Freedom of Holographic MIMO in Transformation Optics	10.1109/mape62875.2024.10813882
+568954	Connected Autonomous Driving Using Reconfigurable Intelligent Metasurfaces	10.1007/978-3-031-64769-7_10
+569559	Mobility-aware Beam Steering in Metasurface-based Programmable Wireless\n Environments	10.48550/arxiv.2003.10270
+569943	The 2024 Roadmap on Wireless and Microwave Metasurfaces	10.20944/preprints202510.1152.v1
+570063	D3.3 Report on the baseband design, D-band antenna designs and metasurfaces	10.5281/zenodo.6598769
+570780	Exploration of Intercell Wireless Millimeter-Wave Communication in the\n Landscape of Intelligent Metasurfaces	10.48550/arxiv.1907.02395
+572275	Smart Radio Environments	10.48550/arxiv.2111.08676
+572301	Binary Reconfigurable Intelligent Surfaces with Angle-Independent Reflection Phase	10.1109/metamaterials58257.2023.10289513
+572483	Measurements of Reconfigurable Intelligent Surface in 5G System Within a Reverberation Chamber at mmWave	10.48550/arxiv.2312.13998
+572634	IRS Hardware Architectures	10.1002/9781119875284.ch5
+572681	Shaping the Scattering Pattern of a Reconfigurable Intelligent Surface Through the Manipulation of Composite Vortices	10.1109/usnc-ursi52151.2023.10237949
+572858	Reconfigurable Intelligent Surfaces for Advanced Wireless Networks and Wave Computing	10.1109/apace62360.2024.10877313
+573164	Reconfigurable Coded Holographic Surfaces for Compressive Channel Characterization	10.1109/ap-s/inc-usnc-ursi52054.2024.10686793
+573506	Joint Compressed Sensing and Manipulation of Wireless Emissions with\n Intelligent Surfaces	10.48550/arxiv.1904.10670
+573640	A General and Efficient Framework for the Rapid Design of Miniaturized, Wideband, and High-Bit RIS	10.1002/aelm.202500446
+573702	Realizing Wireless Communication through Software-defined HyperSurface\n Environments	10.48550/arxiv.1805.06677
+573753	Intelligent Reflecting Surfaces with Spatial Modulation: An\n Electromagnetic Perspective	10.48550/arxiv.2006.12643
+583391	Using any Surface to Realize a New Paradigm for Wireless Communications	10.1145/3192336
+585020	Electromagnetically Consistent Modeling and Optimization for Reconfigurable Intelligent Surfaces	10.70675/54b69bcbze6b3z40e0z8348zbbbbd0ac841d
+585878	Métasurface pour l’estimation de la direction d’arrivée
+586195	AIRISC -A mmWave Angle-Insensitive Reconfigurable Intelligent Surface Communication System
+587031	Holographic MIMO Surfaces for 6G Wireless Networks: Opportunities, Challenges, and Trends	10.1109/mwc.001.1900534.
+587274	Toward Beamfocusing-Aided Near-Field Communications: Research Advances, Potential, and Challenges
+589040	Wireless communications assisted by reconfigurable intelligent surfaces : an electromagnetic model	10.70675/fb6c15e7zdddfz4a0ez89ffzd4f7c075658a
+591417	Energy Efficient Multi-User MISO Communication using Low Resolution Large Intelligent Surfaces	10.1109/glocomw.2018.8644519
+591511	Reconfigurable Intelligent Surface-Assisted Ambient Backscatter Communications -Experimental Assessment	10.1109/iccworkshops50388.2021.9473842
+591759	Enhancing Communications and Sensing Simultaneously by Zero-Order Optimization of MTS
+591762	Reconfigurable Intelligent Surfaces with Reflection Pattern Modulation: Beamforming Design and Performance Analysis	10.1109/twc.2020.3028198
+591793	A Prototype of Reconfigurable Intelligent Surface with Continuous Control of the Reflection Phase.	10.1109/mwc.007.00345
+591818	Differential Modulation in Massive MIMO With Low-Resolution ADCs	10.1109/twc.2021.3130499
+591844	Multi-RIS-Empowered Communication Systems: Capacity Analysis and Optimization
+604932	Downlink Multiuser Communications Relying on Flexible Intelligent Metasurfaces	10.1109/globecom52923.2024.10901792
+605470	Enhancing Communications and Sensing Simultaneously by Zero-Order Optimization of MTS
+605531	Multi-RIS-Empowered Communication Systems: Capacity Analysis and Optimization
+613594	Energy-Efficient Maritime Communications via SIM-Equipped UAV: A Joint Optimization Approach	10.1109/icct67417.2025.11374158

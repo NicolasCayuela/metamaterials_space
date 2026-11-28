@@ -1,0 +1,1611 @@
+1535	Linear-to-Circular Polarization Conversion Using Metasurface	10.1109/tap.2013.2267712
+4096	Design of Polarization Reconfigurable Antenna Using Metasurface	10.1109/tap.2014.2310209
+6384	Reconfigurable Folded Reflectarray Antenna Based Upon Liquid Crystal Technology	10.1109/tap.2014.2367491
+6570	Broadband Polarization Rotation Reflective Surfaces and Their Applications to RCS Reduction	10.1109/tap.2015.2502981
+7807	A Dual-Band Metasurface Antenna Using Characteristic Mode Analysis	10.1109/tap.2018.2860121
+8175	Single-Layer Dual-Band Linear-to-Circular Polarization Converter With Wide Axial Ratio Bandwidth and Different Polarizat	10.1109/tap.2019.2905962
+8445	Wideband radar cross section reduction using two-dimensional phase gradient metasurfaces	10.1063/1.4881935
+8837	Design and Demonstration of an Electronically Scanned Reflectarray Antenna at 100 GHz Using Multiresonant Cells Based on	10.1109/tap.2015.2434421
+9115	Design and Measurement of Reconfigurable Millimeter Wave Reflectarray Cells With Nematic Liquid Crystal	10.1109/tap.2008.929460
+9911	An Ultra-wideband and Polarization-independent Metasurface for RCS Reduction	10.1038/srep20387
+10806	Design and Experimental Validation of Liquid Crystal-Based Reconfigurable Reflectarray Elements With Improved Bandwidth 	10.1109/tap.2013.2242833
+11430	A Dual-Patch Polarization Rotation Reflective Surface and Its Application to Ultra-Wideband RCS Reduction	10.1109/tap.2017.2694879
+12045	Anisotropic Impedance Surfaces for Linear to Circular Polarization Conversion	10.1109/tap.2011.2167920
+12145	Using Rotatable Planar Phase Shifting Surfaces to Steer a High-Gain Beam	10.1109/tap.2013.2253298
+12538	A Method of Suppressing Higher Order Modes for Improving Radiation Performance of Metasurface Multiport Antennas Using C	10.1109/tap.2018.2806401
+13066	A tunable impedance surface performing as a reconfigurable beam steering reflector	10.1109/8.999631
+13112	A Coding Diffuse Metasurface for RCS Reduction	10.1109/lawp.2016.2601108
+13149	Broadband and Broad-angle Polarization-independent Metasurface for Radar Cross Section Reduction	10.1038/srep40782
+13208	Lenses for Circular Polarization Using Planar Arrays of Rotated Passive Elements	10.1109/tap.2011.2109694
+13498	Microwave Liquid Crystal Enabling Technology for Electronically Steerable Antennas in SATCOM and 5G Millimeter-Wave Syst	10.3390/cryst10060514
+15835	Polarization conversion of metasurface for the application of wide band low-profile circular polarization slot antenna	10.1063/1.4960198
+16059	A 2-D Electronically Steered Phased-Array Antenna With 2$\,\times\,$2 Elements in LC Display Technology	10.1109/tmtt.2012.2187919
+16584	Electronically reconfigurable reflectarrays with nematic liquid crystals	10.1049/el:20061541
+17036	Design of Frequency-and Polarization-Reconfigurable Antenna Based on the Polarization Conversion Metasurface	10.1109/lawp.2017.2775444
+17037	Analysis and Characterization of a Wide-Angle Impedance Matching Metasurface for Dipole Phased Arrays	10.1109/tap.2015.2448231
+18598	Optimized Ensemble Algorithm for Predicting Metamaterial Antenna Parameters	10.32604/cmc.2022.023884
+19312	A Novel Checkerboard Metasurface Based on Optimized Multielement Phase Cancellation for Superwideband RCS Reduction	10.1109/tap.2018.2870372
+21410	A Single-Layer Circular Polarizer Based on Hybrid Meander Line and Loop Configuration	10.1109/tap.2015.2462128
+21615	Phase-varying metamaterial for compact steerable directive antenna	10.1049/el:20070298
+21930	Phase-varying metamaterial for compact steerable directive antennas	10.1049/el:20070298
+22472	A True Metasurface Antenna	10.1038/srep19268
+24391	Electronically Steerable Antennas for Future Heterogeneous Communication Networks: Review and Perspectives	10.1109/jmw.2022.3202626
+24849	Broadband Electronically Scanned Reflectarray Antenna With Liquid Crystals	10.1109/lawp.2021.3051797
+25384	Dielectric Resonator Reflectarray as High-Efficiency Nonuniform Terahertz Metasurface	10.1021/acsphotonics.6b00102
+25684	Absorptive coding metasurface for further radar cross section reduction	10.1088/1361-6463/aaa3be
+25912	Liquid-crystal-based reflectarray antenna with electronically switchable monopulse patterns	10.1049/el:20071098
+26127	New Class of RCS-Reduction Metasurfaces Based on Scattering Cancellation Using Array Theory	10.1109/tap.2018.2878641
+26309	A Multibeam Folded Reflectarray Antenna With Wide Coverage and Integrated Primary Sources for Millimeter-Wave Massive MI	10.1109/tap.2018.2871747
+26536	Pixelated Checkerboard Metasurface for Ultra-Wideband Radar Cross Section Reduction	10.1038/s41598-017-11714-y
+26544	Perfectly Reflecting Metasurface Reflectarrays: Mutual Coupling Modeling Between Unique Elements Through Homogenization	10.1109/tap.2020.3001450
+27730	Low-RCS and Polarization-Reconfigurable Antenna Using Cross-Slot-Based Metasurface	10.1109/lawp.2015.2415585
+27737	A Wideband Quad-Polarization Reconfigurable Metasurface Antenna	10.1109/access.2017.2766231
+27741	A Compact Low-Profile Reconfigurable Metasurface Antenna With Polarization and Pattern Diversities	10.1109/lawp.2021.3074639
+27932	Frequency-Selective Surface-Based Compact Single Substrate Layer Dual-Band Transmission-Type Linear-to-Circular Polariza	10.1109/tmtt.2020.3002248
+28051	Hybrid Metasurface, Dielectric Resonator, Low-Cost, Wide-Angle Beam-Scanning Antenna for 5G Base Station Application	10.1109/tap.2022.3169067
+28505	Butler Matrix Based Beamforming Networks for Phased Array Antenna Systems: A Comprehensive Review and Future Directions 	10.1109/access.2020.3047696
+28572	Wideband RCS Reduction of a Slot Array Antenna Using Phase Gradient Metasurface	10.1109/lawp.2018.2870863
+28575	A Novel Metasurface for Dual-Mode and Dual-Band Flat High-Gain Antenna Application	10.1109/tap.2018.2835526
+28576	Truncated Impedance Sheet Model for Low-Profile Broadband Nonresonant-Cell Metasurface Antennas Using Characteristic Mod	10.1109/tap.2018.2854366
+28813	Design of Wideband, FSS-Based MultiBeam Antennas Using the Effective Medium Approach	10.1109/tap.2014.2355192
+29059	Dual-Band Polarization Conversion Metasurface for RCS Reduction	10.1109/tap.2020.3028148
+29945	Ultra Wideband Radar Cross Section Reduction by Using Polarization Conversion Metasurfaces	10.1038/s41598-018-36542-6
+29961	A Beam-Steering Solution With Highly Transmitting Hybrid Metasurfaces and Circularly Polarized High-Gain Radial-Line Slo	10.1109/tap.2021.3111522
+29962	Broadband Spin-Decoupled Metasurface for Dual-Circularly Polarized Reflector Antenna Design	10.1109/tap.2020.2963945
+29967	A Broadband Low-RCS Metasurface for CP Patch Antennas	10.1109/tap.2020.3030547
+30505	A Broadband Circular Polarizer Based on Cross-Shaped Composite Frequency Selective Surfaces	10.1109/tap.2017.2735459
+30663	Accurate and Efficient Modeling to Calculate the Voltage Dependence of Liquid Crystal-Based Reflectarray Cells	10.1109/tap.2014.2308521
+31127	A Frequency and Pattern Reconfigurable Antenna Array Based on Liquid Crystal Technology	10.1109/jphot.2017.2700042
+31475	High-Efficient Circularly Polarized Magnetoelectric Dipole Antenna for 5G Applications Using Dual-Polarized Split-Ring R	10.1109/tap.2017.2708091
+31984	Low-RCS Beam-Steering Antenna Based on Reconfigurable Phase Gradient Metasurface	10.1109/lawp.2019.2936300
+32693	Ka-Band Linear to Circular Polarization Converter Based on Multilayer Slab With Broadband Performance	10.1109/access.2017.2746800
+32752	Liquid Crystal-Reconfigurable Antenna Concepts for Space Applications at Microwave and Millimeter Waves	10.1155/2009/876989
+33020	Wideband Radar Cross-Section Reduction of a Stacked Patch Array Antenna Using Metasurface	10.1109/lawp.2015.2407375
+33178	Wideband RCS Reduction of Microstrip Antenna Array Using Coding Metasurface With LowQResonators and Fast Optimization Me	10.1109/lawp.2021.3138241
+33273	Continuously Polarization Agile Antenna by Using Liquid Crystal-Based Tunable Variable Delay Lines	10.1109/tap.2012.2213232
+34380	A Circuit-Driven Design Methodology for a Circular Polarizer Based on Modified Jerusalem Cross Grids	10.1109/tap.2017.2740972
+35068	A Reconfigurable Reflectarray Antenna With an 8 μm-Thick Layer of Liquid Crystal	10.1109/tap.2021.3125378
+35232	Improved Prediction of Metamaterial Antenna Bandwidth Using Adaptive Optimization of LSTM	10.32604/cmc.2022.028550
+36269	A Low-Profile Design of Polarization Rotation Reflective Surface for Wideband RCS Reduction	10.1109/lawp.2019.2930130
+36462	Reduction of Radar Cross Section Based on a Metasurface	10.2528/pier14022606
+36623	Design of Phase-Modulated Metasurfaces for Beam Steering in Fabry-Perot Cavity Antennas	10.1109/lawp.2016.2639463
+36625	Ultra-Broadband Backscatter Radar Cross Section Reduction Based on Polarization-Insensitive Metasurface	10.1109/lawp.2015.2443853
+36626	Mechanically pattern reconfigurable antenna using metasurface	10.1049/iet-map.2014.0676
+36630	Dual Circularly Polarized Broadside Beam Metasurface Antenna	10.1109/tap.2016.2562662
+36634	Circularly Polarized Horns Based on Standard Horns and a Metasurface Polarizer	10.1109/lawp.2018.2796641
+36640	Wideband RCS Reduction of Microstrip Antenna Array Using Coding Metasurface With Low Q Resonators and Fast Optimization 	10.1109/lawp.2021.3138241
+37300	Design and Experimental Verification of a Passive Huygens’ Metasurface Lens for Gain Enhancement of Frequency-Scanning S	10.1109/tap.2019.2911591
+37329	Dual-Band, Orthogonally-Polarized LP-to-CP Converter for SatCom Applications	10.1109/tap.2020.2989868
+37979	Realization and Measurement of Broadside Beam Modulated Metasurface Antennas	10.1109/lawp.2015.2463108
+37997	Polarization-Selective Bifunctional Metasurface for High-Efficiency Millimeter-wave Folded Transmitarray Antenna with Ci	10.1109/tap.2022.3168746
+38660	Broadband RCS Reduction Based on Spiral-Coded Metasurface	10.1109/lawp.2017.2768129
+38686	Wideband RCS Reduction Metasurface With a Transmission Window	10.1109/tap.2020.2995429
+39397	Ultrawideband Monostatic and Bistatic RCS Reductions for Both Copolarization and Cross Polarization Based on Polarizatio	10.1109/tap.2019.2911185
+40230	A Design Technique Based on Equivalent Circuit and Coupler Theory for Broadband Linear to Circular Polarization Converte	10.1109/tap.2018.2809664
+40944	Two-dimensional coding phase gradient metasurface for RCS reduction	10.1088/1361-6463/aad5ad
+41168	On the polarimetric contrast optimization	10.1109/tap.1987.1144209
+41184	Ultrawideband RCS Reduction Metasurface Based on Hybrid Mechanism of Absorption and Phase Cancellation	10.1109/tap.2022.3184538
+41527	Phased Array Metantennas for Satellite Communications	10.1109/mcom.001.2100538
+42225	A circular polarizer designed with a dielectric septum loading	10.1109/tmtt.2004.830487
+42833	High-Performance Electrically Thin Dual-Band Polarizing Reflective Surface for Broadband Satellite Applications	10.1109/tap.2015.2509011
+42839	Design and evaluation of multi-resonant unit cells based on liquid crystals for reconfigurable reflectarrays	10.1049/iet-map.2011.0234
+43317	RCS Reduction Based on Concave/Convex-Chessboard Random Parabolic-Phased Metasurface	10.1109/tap.2019.2940503
+44504	A Dielectric Dome Antenna With Reduced Profile and Wide Scanning Capability	10.1109/tap.2020.3022960
+44547	Tunable liquid crystal reflectarray patch element	10.1049/el:20060571
+44584	Beam-Scanning Antenna Based on Near-Electric Field Phase Transformation and Refraction of Electromagnetic Wave Through D	10.1109/access.2020.3033284
+45383	A 2-D Multibeam Half Maxwell Fish-Eye Lens Antenna Using High Impedance Surfaces	10.1109/lawp.2014.2306207
+46219	Analysis and Synthesis of Rotman Lenses	10.2514/6.2004-3196
+46230	Foreign Objects Debris Detection (FOD) on Airport Runways Using a Broadband 78 GHz Sensor	10.1109/eumc.2008.4751779
+46253	A C-Band Flat Lens Antenna With Double-Ring Slot Elements	10.1109/lawp.2013.2247973
+46803	Wideband Radar Cross-Section Reduction on Checkerboard Metasurfaces With Surface Wave Suppression	10.1109/lawp.2019.2905012
+46821	Compact Wideband Pattern Reconfigurable Antennas Inspired by End-Fire Structure for 5G Vehicular Communication	10.1109/tvt.2022.3152354
+46823	Wideband Dual-Layer Huygens’ Metasurface for High-Gain Multibeam Array Antennas	10.1109/tap.2021.3076669
+47540	Solving Optimization Problems of Metamaterial and Double T-Shape Antennas Using Advanced Meta-Heuristics Algorithms	10.1109/access.2022.3190508
+47826	A linear-to-circular polarization converter based on a second-order band-pass frequency selective surface	10.1007/s00339-016-0673-8
+48143	Communication A Novel Systematic Design of High-Aperture-Efficiency 2D Beam-Scanning Liquid-Crystal Embedded Reflectarra	10.1109/tap.2022.3209178
+48249	Low-Profile Compact Dual-Band Unit Cell for Polarizing Surfaces Operating in Orthogonal Polarizations	10.1109/tap.2016.2647691
+49082	Ultrabroadband RCS Reduction Design by Exploiting Characteristic Complementary Polarization Conversion Metasurfaces	10.1109/tap.2021.3137228
+49869	From Metasurface to Low-RCS Array Antenna: A Fast and Efficient Route to Design Stealthy Array Antennas	10.1109/tap.2023.3248441
+50232	Wideband Pattern-Reconfigurable Cone Antenna Employing Liquid-Metal Reflectors	10.1109/lawp.2018.2823301
+50339	Liquid Crystal Based Dielectric Waveguide Phase Shifters for Phased Arrays at W-Band	10.1109/access.2019.2939648
+50927	Ultrawideband High-Efficiency 2.5-Dimensional Polarization Conversion Metasurface and Its Application in RCS Reduction o	10.1109/lawp.2019.2904655
+50930	Novel Wideband Polarization Rotating Metasurface Element and Its Application for Wideband Folded Reflectarray	10.1109/tap.2019.2948525
+52056	Pattern Reconfigurable, Low-Profile, Vertically Polarized, ZOR-Metasurface Antenna for 5G Application	10.1109/tap.2022.3162332
+52549	Wideband Linear-to-Circular Polarizer Based on Orthogonally Inserted Slot-Line Structures	10.1109/lawp.2019.2911550
+53186	CP metasurfaced antennas excited by LP sources	10.1109/aps.2012.6349388
+53193	Combining the absorptive and radiative loss in metasurfaces for multi-spectral shaping of the electromagnetic scattering	10.1038/srep21462
+53214	Broadband Polarization Conversion Metasurface Based on Metal Cut-Wire Structure for Radar Cross Section Reduction	10.3390/ma11040626
+53650	Dual-Band Reflection-Type Circular Polarizers Based on Anisotropic Impedance Surfaces	10.1109/tap.2015.2511152
+53788	Hexagonal Waveguide Based Circularly Polarized Horn Antennas for Sub-mm-Wave/Terahertz Band	10.1109/tap.2018.2829842
+54416	Realization of Single-Layer Fourier Phased Metasurfaces for Wideband RCS Reduction	10.1109/lawp.2023.3235970
+54948	Two-Dimensional Beam-Steering Phased-Array Antenna With Compact Tunable Phase Shifter Based on BST Thick Films	10.1109/lawp.2016.2591078
+54976	Passive Beam-Steering Gravitational Liquid Antennas	10.1109/tap.2019.2937362
+55686	Ultra-Wideband RCS Reduction Metasurface Based on Hybrid Mechanism of Absorption and Phase Cancellation	10.1109/tap.2022.3184538
+55687	Ultrawideband RCS Reduction of Planar and Conformal Surfaces Using Ultrathin Polarization Conversion Metasurface	10.1109/access.2022.3163850
+56026	Beam steering microwave reflector based on electrically tunable impedance surface	10.1049/el:20020863
+56902	Control of Beam Direction for Substrate-Integrated Waveguide Slot Array Antenna Using Metasurface	10.1109/tap.2018.2823755
+56917	Wideband Phase-Gradient Metasurface Antenna With Focused Beams	10.1109/access.2019.2898550
+56920	Low-Cost, Wideband Checkerboard Metasurfaces for Monostatic RCS Reduction	10.1109/lawp.2021.3054863
+56942	Ultrabroadband RCS Reduction and Gain Enhancement of Patch Antennas by Phase Gradient Metasurfaces	10.1109/lawp.2022.3222410
+57828	Wideband circular polarizer based on dielectric gratings with periodic parallel strips.	10.1364/oe.23.012533
+57830	Dual-Band Reflection-Type Circular Polarizers Based on Anisotropic Impedance Surfaces	10.1109/tap.2015.2511152
+58327	Ultrabroadband Monostatic/Bistatic RCS Reduction via High-Entropy Phase-Encoded Polarization Conversion Metasurfaces	10.1109/lawp.2019.2913465
+58342	Characteristic Mode-Inspired Advanced Multiple Antennas: Intuitive insight into element-, interelement-, and array level	10.1109/map.2022.3145714
+58857	Realization of Multiple Concurrent Beams With Independent Circular Polarizations by Holographic Reflectarray	10.1109/tap.2018.2846792
+59304	Transmission-Reflection-Selective Metasurface and Its Application to RCS Reduction of High-Gain Reflector Antenna	10.1109/tap.2019.2948742
+59771	Wideband and high-gain patch antenna with reflective focusing metasurface	10.1016/j.aeue.2021.153709
+59789	Broadband RCS Reduction Metasurface With a Reconfigurable High-Selectivity Transmission Band	10.1109/tmtt.2023.3305056
+60782	Broadband and Low-Profile Penta-Polarization Reconfigurable Metamaterial Antenna	10.1109/access.2020.2969488
+61210	Continuous Beam-Steering Low-Loss Millimetre-Wave Antenna Based on a Piezo-Electrically Actuated Metasurface	10.1109/tap.2021.3137248
+61226	Millimeter-Wave Wideband Dual-Polarized LTCC Antenna Array Based on Metasurfaces for Beam-scanning Applications	10.1109/tap.2022.3177448
+62685	Low-Scattering Tri-Band Metasurface Using Combination of Diffusion, Absorption and Cancellation	10.1109/access.2018.2810262
+62717	Multiple Diffuse Coding Metasurface of Independent Polarization for RCS Reduction	10.1109/access.2020.3021650
+62776	Dual-band transmission-type circular polariser based on frequency selective surfaces	10.1049/iet-map.2018.5613
+62958	Continuous Beam-Steering Low-Loss Millimeter-Wave Antenna Based on a Piezo-Electrically Actuated Metasurface	10.1109/tap.2021.3137248
+63190	Switched and Steered Beam End-Fire Antenna Array Fed by Wideband Via-Less Butler Matrix and Tunable Phase Shifters Based	10.1109/tap.2022.3142334
+63801	Uneven-Layered Coding Metamaterial Tile for Ultra-wideband RCS Reduction and Diffuse Scattering	10.1038/s41598-018-26386-5
+64198	BPSO and Staggered Triangle Layout Optimization for Wideband RCS Reduction of Pixelate Checkerboard Metasurface	10.1109/tmtt.2022.3171519
+64200	Design of Diffusive Modified Chessboard Metasurface	10.1109/lawp.2019.2925378
+64201	Circular-Polarization-Selective Metasurface and Its Applications to Transmit-Reflect-Array Antenna and Bidirectional Ant	10.1109/tap.2022.3191213
+66355	Electronic beam steering using a varactor-tuned impedance surface	10.1109/aps.2001.958820
+67553	Ultra-wideband, Wide Angle and Polarization-insensitive Specular Reflection Reduction by Metasurface based on Parameter-	10.1038/srep42283
+67563	Wideband RCS Reduction Using Coding Diffusion Metasurface	10.3390/ma12172708
+67596	Wideband Wide-Angle Scanning Phased Array Based on Miniaturized Metasurface Antenna	10.1109/tap.2021.3111301
+68158	A high-temperature superconducting butler matrix	10.1109/tasc.2003.820507
+68230	Offset cylindrical reflector antenna fed by a parallel-plate luneburg lens for automotive radar applications in millimet	10.1109/tap.2003.816387
+68363	Design and Analysis of Broadband Ultrathin Reflective Linear-to-Circular Polarization Converter Using Polygon-Based Anis	10.1109/tap.2021.3060130
+68365	Coding Engineered Reflector for Wide-Band RCS Reduction Under Wide Angle of Incidence	10.1109/tap.2022.3179599
+69243	Characteristic Mode Analysis and Metasurface- Based Suppression of Higher Order Modes of a $2\times2$ Closely Spaced Pha	10.1109/tap.2016.2647683
+69253	Dual-band polarization and frequency reconfigurable antenna using double layer metasurface	10.1016/j.aeue.2018.08.001
+69259	A New High Aperture Efficiency Transmitarray Antenna Based on Huygens Metasurfaces	10.1109/tap.2022.3161480
+69295	Ultra-broadband RCS Reduction Design by Exploiting Characteristic Complementary Polarization Conversion Metasurfaces	10.1109/tap.2021.3137228
+71080	Wide-Angle Scanning Antennas for Millimeter-Wave 5G Applications	10.1016/j.eng.2021.10.017
+71678	Conformal Transmitarrays for Unmanned Aerial Vehicles Aided 6G Networks	10.1109/mcom.001.2100574
+73550	Phase agile reflectarray cells based on liquid crystals	10.1049/iet-map:20070061
+73608	Scatterer Surface Design for Wave Scattering Application	10.1109/tap.2018.2883569
+73807	Reconfigurable liquid crystal reflectarray with extended tunable phase range	10.23919/eumc.2011.6101792
+76412	Reconfigurable Reflectarray Using Addressable Metamaterials	10.1109/lawp.2010.2043211
+76996	Coding diffusion metasurface for ultra-wideband RCS reduction	10.1049/el.2016.3956
+77016	Design of Nonresonant Metasurfaces for Broadband RCS Reduction	10.1109/lawp.2021.3049882
+77036	Active metasurface for broadband radiation and integrated low radar cross section	10.1364/ome.9.001161
+77662	Tunable Liquid Crystal Based Phase Shifter with a Slot Unit Cell for Reconfigurable Reflectarrays in F-Band	10.3390/app8122528
+77820	Wideband Cross Polarization Rotation Based on Reflective Anisotropic Surfaces	10.1109/access.2018.2802778
+79138	Random Combinatorial Gradient Metasurface for Broadband, Wide-Angle and Polarization-Independent Diffusion Scattering	10.1038/s41598-017-16910-4
+79171	Polarization conversion metasurface design based on characteristic mode rotation and its application into wideband and m	10.1364/oe.416976
+79189	Beam Scanning for Dual-Polarized Antenna With Active Reflection Metasurface	10.1109/lawp.2022.3176427
+79213	Design of Ultrawideband RCS Reduction Metasurface Using Space Mapping and Phase Cancellation	10.1109/lawp.2023.3242659
+79827	Design and Characterization of Circularly Polarized Discrete Lens Antennas in 60-GHz Band	10.1109/lawp.2015.2499703
+79885	77 GHz reconfigurable reflectarray with nematic liquid crystal	10.1049/ic.2007.0940
+80745	Evolution and innovation of antenna systems for beyond 5G and 6G	10.1631/fitee.2010000
+81360	Beam-Scanning Lens Antenna Based on Elliptical Paraboloid Phase Distribution Metasurfaces	10.1109/lawp.2019.2922695
+81372	Real-Time Controllable and Multifunctional Metasurfaces Utilizing Indium Tin Oxide Materials: A Phased Array Perspective	10.1109/tnano.2017.2662638
+81379	Experimental Validation of a Ku-Band Dual-Circularly Polarized Metasurface Antenna	10.1109/tap.2018.2794395
+81383	Low radar cross section checkerboard metasurface with a transmission window	10.1063/1.5037495
+81410	A High-Performance Transmitarray Antenna with Thin Metasurface for 5G Communication Based on PSO (Particle Swarm Optimiz	10.3390/s20164460
+81435	High-Gain Dual-Polarization Microstrip Antenna Based on Transmission Focusing Metasurface	10.3390/ma17153730
+82360	Liquid crystal based phased array antenna with improved beam scanning capability	10.1049/el.2014.0269
+84757	A Compact and Fast $1 \times 4$ Continuously Steerable Endfire Phased-Array Antenna Based on Liquid Crystal	10.1109/lawp.2021.3096035
+84964	Linear-to-Circular Polarization Converter With Wide Angular Stability and Near Unity Ellipticity-Application to Linearly	10.1109/tcsii.2022.3196385
+86413	Modeling and Analysis of Wideband Multilayer Metasurface Antenna Array Using Characteristic-Mode Analysis	10.1109/tap.2023.3234201
+86463	Microstrip antenna loaded with focusing metasurface for high-gain dual-polarization and bidirectional radiation	10.1063/5.0243559
+87439	Beam-steering Vivaldi antenna based on partial Luneburg lens constructed with composite materials	10.1063/1.3651376
+87442	A Ka-Band Multilayer Beaming-Scanning Antenna Using Liquid Crystals	10.1109/lawp.2021.3116661
+88024	Design of a Compact 3-D Metal Printed Ka-band Waveguide Polarizer	10.1109/lawp.2019.2950312
+88278	Reconfigurable Antennas and Their Applications	10.13189/ujeee.2019.060406
+88948	Broadband radar cross-section reduction using polarization conversion metasurface	10.1017/s1759078717001477
+88989	Multiple Tri-Beam Low Scanning Loss Metasurface Antenna for Wide-Angle Coverage by Superposing Focusing and Periodic Pha	10.1109/tmtt.2023.3260956
+88990	Active Cylindrical Metasurface With Spatial Reconfigurability for Tunable Backward Scattering Reduction	10.1109/tap.2020.3037728
+89005	Wideband and wide-angle radar cross section reduction using a hybrid mechanism metasurface.	10.1364/oe.429972
+90189	A Low-Profile, Risley-Prism-Based, Beam-Steerable Antenna Employing a Single Flat Prism	10.1109/tap.2022.3161562
+90719	The 1.3mm Full-Stokes Polarization System at CARMA	10.1142/s2251171715500051
+91708	In-Plane Feed Antennas Based on Phase Gradient Metasurface	10.1109/tap.2016.2583472
+91728	Metasurface-Inspired Low Profile Polarization Reconfigurable Antenna With Simple DC Controlling Circuit	10.1109/access.2019.2908928
+91745	Low-RCS Metasurface Antenna Array Design With Improved Radiation Performance Using Odd- and Even-Mode Analysis	10.1109/lawp.2021.3134706
+91748	Design of High-Gain Metasurface Antenna Based on Characteristic Mode Analysis	10.1109/lawp.2022.3140326
+91750	Multifunctional polarization converting metasurface and its application to reduce the radar cross-section of an isolated	10.1088/1361-6463/ab85e7
+91780	Magnetoelectric Dipole-Fed Fabry-Perot Antenna With Wideband RCS Reduction Based on Multilayer Metasurface	10.1109/lawp.2021.3080930
+92696	An ultra-wideband coding polarizer for beam control and RCS reduction	10.1007/s11467-022-1252-4
+92705	W-Band Fresnel Zone Plate Reflector for Helicopter Collision Avoidance Radar	10.1109/tap.2007.895637
+92855	Antenna-in-Package Technology: Its Early Development [Historical Corner]	10.1109/map.2019.2907916
+94686	Metasurface-Based Method for Broadband RCS Reduction of Dihedral Corner Reflectors With Multiple Bounces	10.1109/tap.2019.2940494
+95894	Bias Tees Integrated Liquid Crystals Inverted Microstrip Phase Shifter for Phased Array Feeds	10.1109/icept50128.2020.9202604
+96077	Equivalent Circuit Modeling to Design a Dual-Band Dual Linear-to-Circular Polarizer Surface	10.1109/tap.2020.2963949
+96097	Scattered EM-Wave Shaping Using Combination of Cross-Polarization Conversion and Reflection Phase Cancellation	10.1109/lawp.2018.2889900
+96657	Theory and Experiment of a Compact Waveguide Dual Circular Polarizer	10.2528/pier12072601
+97724	Low profile quad-beam circularly polarised antenna using transmissive metasurface	10.1049/iet-map.2018.6056
+97726	Metasurface Dome for Above-the-Horizon Grating Lobes Reduction in 5G-NR Systems	10.1109/lawp.2022.3196324
+97766	Wideband Radar-Cross-Section Reduction Using Parabolic Phased Metasurfaces	10.1109/lawp.2023.3250453
+97775	Low RCS, Broadband Polarization Conversion Metasurface Antenna Based on Reactance Loading	10.1109/tap.2022.3209230
+97784	Design of Polarization-Insensitive and Angularly Stable Metasurfaces With Symmetric Cubic Phase Distribution for Broadba	10.1109/tap.2023.3328451
+97895	Ultralow Scattering and Broadband Metasurface Using Phase Adjustable FSS Elements Embedded With Lumped Resistors	10.1109/lawp.2021.3063534
+98610	Dual Circularly Polarized Split Beam Generation by a Metasurface Sandwich-Based Fabry-Pérot Resonator Antenna in Ku-Band	10.1109/lawp.2021.3067387
+98665	Microstrip EHF Butler Matrix Design and Realization	10.4218/etrij.05.1005.0012
+98936	Microfluidically Reconfigurable Reflection Phase Shifter	10.1109/lmwc.2018.2847046
+98948	Fully Metallic Dual-Band Linear-to-Circular Polarizer for K/Ka-band	10.1109/lawp.2021.3081655
+99011	Investigations on 77 GHz tunable reflectarray unit cells with liquid crystal	10.1109/eucap.2006.4584492
+99826	Miniaturized-Element Offset-Feed Planar Reflector Antennas Based on Metasurfaces	10.1109/lawp.2016.2572878
+101891	Dual-Band Single-Layered Linear-to-Dual-Circular Polarization Converter With High Angle Stability for Satellite Communic	10.1109/lawp.2023.3271775
+102361	Switched-Beam Endfire Planar Array With Integrated 2-D Butler Matrix for 60 GHz Chip-to-Chip Space-Surface Wave Communic	10.1109/lawp.2018.2887259
+102413	Backscattered EM-wave manipulation using low cost 1-bit reflective surface at W-band	10.1088/1361-6463/aab0d2
+102431	Electronically Reconfigurable Reflectarray Antenna Based on Single-Layer Liquid Crystal With Independent Dual-Polarizati	10.1109/tap.2024.3406034
+103427	Broadband, wide-angle, polarization-independent and lightweight low-scattering coding metamaterial based on stereo meta-	10.1016/j.rinp.2020.103687
+104220	Wideband Reconfigurable Antenna With Simple Biasing Circuit and Tri-Polarization Diversity	10.1109/lawp.2019.2936211
+104264	Ultra-Wideband RCS Reduction Based on Non-Planar Coding Diffusive Metasurface	10.3390/ma13214773
+104268	Broadband Radar Cross Section Reduction Binary Metasurface With a High-Efficiency Intraband Transmission Window	10.1109/lawp.2022.3149930
+104270	Characteristic Modes Analysis of a Near-Field Polarization-Conversion Metasurface for the Design of a Wideband Circularl	10.1109/access.2022.3200303
+105761	Free-form V-groove reflector design with the SMS method in three dimensions	10.1364/oe.19.00a747
+107785	Phase random metasurfaces for broadband wide-angle radar cross section reduction	10.1002/mop.29444
+107899	Ultra-Broadband RCS Reduction Based on Optimized Coding “Whale-Shaped” Polarization Conversion Metasurface With Angular 	10.1109/access.2022.3168826
+108059	A linear to circular polarization reconfigurable converter based on frequency selective surface	10.1002/mop.32779
+108945	30 GHz liquid crystal phased array	10.1109/lapc.2009.5352427
+109407	High Power, Thermally Efficient, X-band 3D T/R Module With Calibration Capability for Space Radar	10.1109/access.2018.2876011
+109480	Development of Beam Steerable Reflectarray With Liquid Crystal for Both E-Plane and H-Plane	10.1109/access.2022.3155544
+109577	The Use of a Pair of 3D-Printed Near Field Superstructures to Steer an Antenna Beam in Elevation and Azimuth	10.1109/access.2021.3126700
+110439	SMALL-SIZE BROADBAND CODING METASURFACE FOR RCS REDUCTION BASED ON PARTICLE SWARM OPTIMIZATION ALGORITHM	10.2528/pierm19040905
+111576	Transmission and radar cross-section reduction by combining binary coding metasurface and frequency selective surface.	10.1364/oe.26.033878
+111624	X-band Γ-shaped anisotropic metasurface-based perfect cross-polarizer for RCS reduction	10.1080/09205071.2020.1759462
+111638	A Dual-Band Steerable Dual-Beam Metasurface Antenna Based on Common Feeding Network	10.1109/tap.2021.3069482
+111656	Programmable Metasurface Antenna for Electromagnetic Torso Scanning	10.1109/access.2020.3022870
+111695	RCS reduction effect based on transparent and flexible polarization conversion metasurface arrays	10.1016/j.rinp.2023.106886
+111704	Design of Alvarez Beam Scanning Reflectarray With Inversely Proportional Focal Length	10.1109/lawp.2023.3243868
+111733	Design and implementation of multi-band reflectarray metasurface for 5G millimeter wave coverage enhancement	10.1038/s41598-024-66330-4
+112839	Monostatic RCS reduction at mmWaves	10.1109/apmc.2015.7413385
+112869	Wideband Transmit-Array Antenna Design With Dual-Layer Ultrathin Huygens’ Meta-Surface for Vehicular Sensing and Communi	10.1109/tvt.2023.3239326
+113106	Reconfigurable holographic antenna with low sidelobe level based on liquid crystals	10.1088/1361-6463/ab8515
+113472	Wideband High-Gain Omnidirectional Biconical Antenna for Millimeter-Wave Applications	10.1109/tap.2022.3216104
+115597	Polarization Conversion Metasurface for Broadband Radar Cross Section Reduction	10.2528/pierl16060504
+115614	Study of Energy Scattering Relation and RCS Reduction Characteristic of Matrix-Type Coding Metasurface	10.3390/app8081231
+115631	A pattern and polarization reconfigurable antenna with metasurface	10.1002/mmce.22312
+115637	Circularly Polarized Spin-Selectivity Absorbing Coding Phase Gradient Metasurface for RCS Reduction	10.1002/adts.201900217
+115666	Wideband Active Region Metasurface Antennas	10.1109/tap.2019.2940365
+117286	Rethinking Liquid Crystal Tunable Phase Shifter Design with Inverted Microstrip Lines at 1-67 GHz by Dissipative Loss An	10.3390/electronics12020421
+117455	Pencil-beam pattern synthesis with a uniformly excited multi-ring planar antenna	10.1109/74.894183
+117596	Synthesis and Analysis of Low Profile, Metal-Only Stepped Parabolic Reflector Antenna	10.1109/tap.2018.2821694
+117648	Compact Posts-Based Waveguide Polarizer for Satellite Communications and Radar Systems	10.1109/ukrcon53503.2021.9575462
+119900	A Prismatic Conformal Metasurface for Radar Cross-Sectional Reduction	10.1109/lawp.2020.2974018
+119904	AN ULTRA-THIN WIDEBAND REFLECTION REDUCTION METASURFACE BASED ON POLARIZATION CONVERSION	10.2528/pier21121405
+119910	Towards dual-band reconfigurable metasurfaces for satellite networking	10.1145/3563766.3564086
+119970	A 180-GHz to 220-GHz Wideband Transmitarray With Wide-Angle Beam Steering for Intersatellite Communications	10.1109/tap.2023.3324421
+119993	Polarization-Independent Ultra Wideband RCS Reduction Conformal Coding Metasurface Based on Integrated Polarization Conv	10.3390/photonics10030281
+121253	Compact planar array antenna with electrically beam steering from backfire to endfire based on liquid crystal	10.1049/iet-map.2017.1070
+121570	Sub-6 GHz High FOM Liquid Crystal Phase Shifter for Phased Array Antenna	10.1109/jmw.2022.3152208
+121625	W-band high gain lens antenna for metrology and radar applications	10.1049/el:20046507
+122035	Extremely Wideband and Omnidirectional RCS Reduction for Wide-Angle Oblique Incidence	10.1109/tap.2022.3161309
+122798	A New Comb Circular Polarizer Suitable for Millimeter-Band Application	10.4218/etrij.06.0206.0110
+123251	RCS reduction for grazing incidence based on coding metasurface	10.1049/el.2017.2414
+124539	Dual-band frequency reconfigurable metasurface antenna for millimeter wave joint communication and radar sensing systems	10.1364/oe.522684
+124550	Flat Gain Broadband Metasurface Antennas	10.1109/tap.2020.3026476
+125971	Ultrawideband and Omnidirectional RCS Reduction by Using Symmetrical Coded Structures	10.1109/lawp.2020.2996297
+125976	Broadband and Wide Angular Stable Inductive Grid-Based Linear to Circular Transmission Type Polarizer for Satellite Comm	10.1109/aps/ursi47566.2021.9703765
+126138	One-Sixteenth Spherical Homogeneous Dielectric Lens Antenna Using Partially Reflective Surface for Size Reduction and Hi	10.1109/lawp.2020.3043629
+126336	A Fluidic Loading Mechanism for Phase Reconfigurable Reflectarray Elements	10.1109/lawp.2011.2165930
+126433	An FDTD optimization of a circularly polarized reflectarray unit cell	10.1109/aps.2002.1018174
+126617	Aspheric V-groove reflector design with the SMS method in two dimensions	10.1364/oe.18.002515
+127879	Planar antenna beam deflection using low-loss metamaterial for future 5G applications	10.1002/mmce.21867
+128015	Robust Prediction of the Bandwidth of Metamaterial Antenna Using Deep Learning	10.32604/cmc.2022.025739
+129230	Design of a High-Gain and Low-Profile Quasi-Cassegrain Antenna Based on Metasurfaces	10.1109/lawp.2018.2848920
+129235	Metasurface-Based Tapered Waveguide Slot Array Antennas for Wide Angular Scanning in a Narrow Frequency Band	10.1109/tap.2018.2839902
+129243	Metasurface base on uneven layered fractal elements for ultra-wideband RCS reduction	10.1063/1.5013106
+129281	In-Band RCS Reduction and Gain Enhancement for a Patch Antenna Array by Using a 1-D Periodic Metasurface Reflector	10.1109/tap.2019.2905989
+129287	Ultra Wideband Radar Cross Section Reduction by using non-Resonant Unit Cells	10.1038/s41598-020-64362-0
+129291	Using metasurface structures as signal polarisers in microstrip antennas	10.1049/iet-map.2018.5112
+129329	Design of QR-Coded Metasurfaces for RCS Reduction at mmWave	10.1109/access.2022.3182103
+129414	Millimeter-Wave Three-Layer Substrate-Integrated 9 × 9 Butler Matrix and Its Application to Wide-Angle Endfire Multibeam	10.1109/tmtt.2024.3369040
+130944	Simple Tri-Layer Linearly Polarized Discrete Lens Antenna With High-Efficiency for mmWave Applications	10.1109/lawp.2015.2440321
+131157	Dual-Band Circular Polarizers With Versatile Polarization Conversions Based on Aperture-Coupled Patch Resonators	10.1109/tap.2022.3145432
+131290	Deployable Linear-to-Circular Polarizer Using PDMS Based on Unloaded and Loaded Circular FSS Arrays for Pico-Satellites	10.1109/access.2018.2885381
+131414	All 3-D Printed Antennas Based on Phase Velocity Control for Beam Steering and Size Reduction With Low Cost	10.1109/tap.2021.3118777
+131615	An Electrically Steerable Parasitic Array Radiator in Package Based on Liquid Crystal	10.1109/lawp.2019.2933458
+131630	Liquid-Crystal-Based Fully Dielectric Lateral Wave Beam-Steering Antenna	10.1109/lawp.2019.2943722
+131638	An Efficient Calculation of the Far Field Radiated by Non-Uniformly Sampled Planar Fields Complying Nyquist Theorem	10.1109/tap.2014.2384033
+134333	Design of Dual-Band Metasurface Antenna Array Using Characteristic Mode Analysis (CMA) for 5G Millimeter-Wave Applicatio	10.1109/apwc.2018.8503769
+134405	Design of a Metasurface Antenna With Pattern Diversity	10.1109/lawp.2020.3035656
+134478	A Wideband Circularly Polarized and Beam Deflection Antenna Based on Two Metasurfaces	10.1109/lawp.2023.3302418
+134482	Wideband and Low-Profile Multi-Polarization Reconfigurable Filtering Antenna Based on Nonuniform Metasurface	10.1109/tcpmt.2023.3287185
+134531	RFI Mitigation of Radio Astronomical Receiver Using a Low-Profile Metasurface-Loaded Antenna	10.1109/temc.2023.3331181
+136259	Steerable phased array antennas using single-crystal YIG phase shifters-theory and experiments	10.1109/22.869006
+136295	Millimeter-Wave Radar for Rescue Helicopters	10.1109/icarcv.2006.345237
+136440	Inductive-varying grid for highly beam-steerable cavity antennas	10.1049/el.2012.4351
+136759	Steerable Ka-Band leaky wave antenna based on liquid crystal material	10.1109/metamaterials.2013.6809112
+136807	Dual-Frequency Linear-to-Circular Polarization Converter for Ka-Band Applications	10.3390/s22062187
+136939	Optically Transparent Beam-Steering Reflectarray Antennas Based on a Liquid Crystal for Millimeter-Wave Applications	10.1109/tap.2023.3332473
+137811	NOVEL COMPACT WAVEGUIDE DUAL CIRCULAR POLARIZER	10.2528/pier12121003
+137814	Compact reconfigurable waveguide circular polarizer	10.1109/mwsym.2011.5972872
+138025	Metamaterials Could Solve One of 6G's Big Problems [Industry View]	10.1109/jproc.2022.3196696
+138489	Optimized Weighted Ensemble Using Dipper Throated Optimization Algorithm in Metamaterial Antenna	10.32604/cmc.2022.032229
+139794	BWDO algorithm and its application in antenna array and pixelated metasurface synthesis	10.1049/iet-map.2018.5051
+139828	A Multi-Elements Chessboard Random Coded Metasurface Structure for Ultra-Wideband Radar Cross Section Reduction	10.1109/access.2020.2977630
+139835	Hybrid-phase approach to achieve broadband monostatic/bistatic RCS reduction based on metasurfaces	10.1088/1361-6463/ab9266
+139848	A metasurface based low-profile reconfigurable antenna with pattern diversity	10.1016/j.aeue.2019.153037
+139871	A novel composite transmission metasurface with dual functions and its application in microstrip antenna	10.1063/1.5143147
+139893	A Passive Metasurface for Gain Enhancement of Wide-Angle Millimeter-Wave Multibeam Array Antenna	10.1109/lawp.2023.3241284
+139897	Wide-Angle Scanning Phased Array Antennas Using Metasurface Slabs	10.1109/tap.2021.3098569
+141552	A Brief Overview of Antenna Technologies for Communications-On- The-Move Satellite Communication Mobile Terminals	10.1109/ieeeconf35879.2020.9330396
+141557	Realization of 35 GHz Steerable Reflectarray using Highly Anisotropic Liquid Crystal	10.1109/aps.2006.1711584
+141651	An Equivalent Circuit/System by Design Approach to the Design of Reflection-Type Dual-Band Circular Polarizers	10.1109/tap.2021.3111511
+142002	Radiofrequency MEMS-enabled polarisation-reconfigurable antenna arrays on multilayer liquid crystal polymer	10.1049/iet-map.2011.0029
+142327	A LOW-COST PHASED ARRAY ANTENNA INTEGRATED WITH PHASE SHIFTERS COFABRICATED ON THE LAMINATE	10.2528/pierb11041105
+145751	Planar Phase Gradient Metasurface Antenna With Low RCS	10.1109/access.2018.2885356
+145773	Double-layer miniaturised-element metasurface for RCS reduction	10.1049/iet-map.2016.0524
+145812	Broadband radar cross-section reduction using random chessboard coding metasurface	10.1002/mmce.23306
+145849	Design of Ultra-wideband Low RCS Reflecting Screen Based on Phase Gradient Metasurface	10.13164/re.2021.0314
+145853	A ±45° Dual-Polarized Dual-Beam Series-Fed Metasurface Antenna Array With Stable Beam Angle	10.1109/tap.2021.3083833
+145855	Broadband metasurface superstrate for polarization-independent wave focusing and gain enhancement at Ka-band	10.1038/s41598-022-16037-1
+145910	Decoupling and Wide-Angle Scanning Design of a Millimeter-Wave Phased Array Using Square-Ring Metasurface	10.1109/lawp.2023.3266266
+146221	A Broadband Linear-to-Circular Transmission Polarizer Based on Right-Angled Frequency Selective Surfaces	10.1155/2017/8067574
+148194	Beam steering reflectarrays using liquid crystal substrate	10.1109/hfpsc.2005.1566363
+148660	Dynamic beam steering properties of an electrically tuned liquid crystal based CRLH leaky wave antenna	10.1109/metamaterials.2014.6948665
+150368	Polarization Conversion Metamaterial Surface With Staggered-Arrangement Structure for Broadband Radar Cross Section Redu	10.1109/lawp.2019.2904547
+152220	Ultra-wideband radar cross-section reduction using polarization conversion metasurface	10.1002/mmce.22085
+152332	Beam-Deflection Short Backfire Antenna Using Phase-Modulated Metasurface	10.1109/tap.2019.2934832
+152432	Surrogate-Assisted Design of Checkerboard Metasurface for Broadband Radar Cross-Section Reduction	10.1109/access.2021.3068011
+152462	A Hybrid Mechanism Water-Based Metasurface for Antenna RCS Reduction	10.1109/tap.2024.3420079
+152463	A Low-Profile Metasurface-Inspired Antenna With Tilted Beam Radiation	10.1109/lawp.2023.3266001
+152484	Miniaturized Quad-Polarized Pattern Reconfigurable Antenna for Intelligent IoT Applications	10.1109/jiot.2024.3436936
+152495	A coding based metasurface absorber with triple circular ring resonator for broadband RCS reduction and high EMI shieldi	10.1016/j.rineng.2024.101791
+153574	A Systematic Circuit-based Approach to Efficiently Realize Singleand Dual-band Circular Polarizers	10.1049/cp.2018.0734
+154151	Passive microstrip transmitarray lens for Ku band
+154497	Preliminary design of a liquid crystal-based reflectarray antenna for beam-scanning in THz	10.1109/aps.2013.6711797
+154513	76.5 GHz millimeter-wave radar for foreign objects debris detection on airport runways	10.1017/s1759078712000451
+154572	Two-dimensional dielectric collimator design and its experimental verification for microwave beam focusing	10.1063/1.4964604
+154917	Wideband Dual-Cut Circular Ring based Linear-Cross and Linear-Circular Polarizing Reflector	10.1109/iemtronics51293.2020.9216411
+155236	Design and radar cross section reduction experimental verification of phase gradient meta-surface based on cruciform str	10.7498/aps.64.164102
+155362	Reconfigurable Millimeter-Wave Reflectarray Based on Low-Loss Liquid Crystals	10.1109/tap.2023.3329666
+156560	Deployable Linear-to-Circular Polarizer Using PDMS Based on Unloaded and Loaded Circular FSS Arrays for Pico-Satellites	10.1109/access.2018.2885381
+158959	Suppression of Specular Reflections by Metasurface with Engineered Nonuniform Distribution of Reflection Phase	10.1155/2015/560403
+159012	Broadband RCS Reduction by a Quaternionic Metasurface	10.3390/ma14112787
+159074	Ultra-wideband radar cross section reduction using amplitude and phase gradient modulated surface	10.1063/5.0009651
+159120	Dual-Mechanism Absorptive Metasurface with Wideband 20 dB RCS Reduction	10.3390/cryst12040493
+159126	Meta Surface-Based Multiband MIMO Antenna for UAV Communications at mm-Wave and Sub-THz Bands	10.3390/drones8080403
+159140	Holographic Transmitarray Antenna with linear Polarization in X band	10.21203/rs.3.rs-468556/v1
+159194	Beam steerable MIMO antenna based on conformal passive reflective metasurface for 5G millimeter wave applications	10.1038/s41598-024-75481-3
+159208	Efficient polarization conversion metasurface for scattered beam control and RCS reduction	10.1038/s41598-024-77961-y
+159224	Metasurface absorber for millimeter waves: a deep learning-optimized approach for enhancing the isolation of wideband du	10.1038/s41598-024-81854-5
+159517	Novel broadband angular stable linear-circular and linear-cross polarizer based on inductive grid loaded H-dipole in bot	10.1002/mmce.23318
+160520	Dual-Band Ultrathin Polarization Converter for S-Band Microwave Transmission	10.1109/lmwc.2022.3180677
+160907	High-throughput SatCom-on-the-move antennas: Technical overview and state-of-the-art	10.1016/j.dcan.2023.11.005
+161201	Continuously polarisation reconfigurable antenna element by using liquid crystal based tunable coupled line	10.1049/el.2011.3526
+161490	A Low-Loss Defected-Ground-Structure Based Phase Shifter and Antenna on a 4-μm Thin Liquid Crystal Layer	10.1109/access.2023.3264639
+161629	A 77 GHz FM/CW radar frontend with a low-profile, low-loss printed antenna	10.1109/mwsym.1999.780233
+161822	Reconfigurable Antenna Based on Liquid Crystals for Continuous Beam Scanning with a Single Control	10.1109/apusncursinrsm.2019.8889044
+162122	Multifunctional radar sensor for automotive application	10.1109/22.668685
+162130	Millimeter-wave beam former using liquid crystal	10.1002/ecjb.20173
+162353	Multifunctional Polarization Converters Based on Linear-to-Circular Polarization Decomposition Reflective Surfaces	10.1109/tap.2024.3463972
+162504	Reconfigurable Liquid Crystal Dielectric Image Line Leaky Wave Antenna at W-Band	10.1109/jmw.2022.3175625
+164405	A Coding Metasurface with Properties of Absorption and Diffusion for RCS Reduction	10.2528/pierc17041201
+166299	Radar cross section reduction metasurfaces based on phase gradient and chessboard structure	10.1002/mmce.21457
+166314	Wideband beam-steerable configuration of metasurface loaded slot antenna	10.1002/mmce.21408
+166335	Design of a Dielectric Dartboard Surface for RCS Reduction	10.1109/lawp.2021.3133590
+166430	Wideband radar cross section reduction based on absorptive coding metasurface with compound stealth mechanism	10.1088/1674-1056/abf110
+166451	An Ultra-Wideband Circular Polarization-Maintaining Metasurface and Its Application in RCS Reduction	10.1109/access.2021.3099216
+166522	A Super Diffuse Broadband RCS Reduction Surface Design Based on Rotated Phase Coding Polarization Conversion Metasurface	10.1109/tap.2023.3298136
+166565	An absorptive coding metasurface for ultra-wideband radar cross-section reduction	10.1038/s41598-024-63260-z
+166793	Broadband Circular Polarizer Based on Multilayer Gradual Frequency Selective Surfaces	10.1155/2016/4928109
+168201	Antenna Design and Optimization for 5G, 6G, and IoT	10.3390/books978-3-7258-3642-0
+168515	A light-weight tunable liquid crystal phase shifter for an efficient phased array antenna
+169163	Realization and characterization of a 77 GHz reconfigurable liquid crystal reflectarray	10.1109/antemursi.2009.4805092
+169430	Beam-Reconfigurable Aperture Antenna by Stretching or Reshaping of a Flexible Surface	10.1109/lawp.2016.2633964
+169595	Liquid crystal based beam scanning reflectarrays and their potential in SATCOM antennas	10.23919/eucap.2017.7928474
+169991	Eight-element liquid crystal based 32 GHz phased array antenna with improved time response	10.1088/2631-8695/ac3848
+170148	3-D-Printed Dielectric Lens With Cone-Shaped Cavity for Axial Ratio Beamwidth Enhancement of Circularly Polarized Patch 	10.1109/access.2019.2931938
+172404	Reconfigurable Coding Metamaterial for Enhancing RCS Reduction	10.1109/tap.2023.3294752
+174412	A broadband radar cross section reduction metasurface based on integrated polarization conversion and scattering cancela	10.1002/mmce.22069
+174424	A design of radiation pattern and polarization reconfigurable antenna using metasurface	10.1109/apmc.2017.8251389
+174426	An Ultra-Wide Band Polarization-Independent Random Coding Metasurface for RCS Reduction	10.3390/electronics8101104
+174482	Metasurface Superstrate Beam Steering Antenna with AMC for 5G/WiMAX/WLAN Applications	10.1007/s11277-022-09993-4
+174495	A Dynamically Phase Tunable Metasurface for a Broad Bandwidth Ultra-Low Radar Cross Section	10.1109/access.2020.2981163
+174544	Ultra-broadband low scattering metasurface utilizing mixed-elements based on phase cancellation	10.1088/1361-6463/ab4b2e
+174617	Shared-Metasurface Antenna With Diverse Reflection, Radiation and Polarization Characteristics for Vehicular Communicati	10.1109/tvt.2023.3242341
+174697	Wideband RCS Reduction Metasurface Based on Printing Resistive Graphene Ink	10.1109/lawp.2024.3378304
+174726	Heterogeneous Metasurface Empowering Proximate High-Permittivity Ceramic Cover for a 5G Dual-Band Millimeter-Wave Smartp	10.1109/tap.2024.3383725
+177131	Evaluation of polarisation characteristics of power-line RCS at 76 GHz for helicopter obstacle detection	10.1049/el.2015.1266
+177436	Design of broadband transpolarizing surfaces	10.1002/mop.21989
+177505	An Ultrawideband Linear-to-Circular Polarizer Based on a Phase Difference Complementary Scheme	10.1109/tap.2024.3399926
+177635	Design and Analysis of Terahertz Transmitarray Using 1-bit Liquid Crystal Phase Shifter	10.1109/apcap50217.2020.9246116
+177678	A Simple Coaxial to Circular Waveguide OMT for Low-Power Dual-Polarized Antenna Applications	10.1109/tmtt.2017.2734089
+177792	Broadband Single-Layered, Single-Sided Flexible Linear-to-Circular Polarizer Using Square Loop Array for S-Band Pico-Sat	10.1109/access.2019.2944901
+177884	A modified Butler matrix for tapered excitation of scanned arrays	10.1109/aps.2001.959582
+178238	Application of digital PGA technology to K-band microcircuit and microwave subsystem packages	10.1109/22.899025
+178527	Circularly Polarized High-Gain K-Band Liquid Crystal Phased Array Antenna	10.1109/tap.2024.3431193
+180154	Broadband Resonance-Free Septum Circular Polarizer Operating Above 200 GHz	10.1109/tap.2023.3243847
+180650	Multi-octave radar cross section reduction via integrated dispersion engineering of polarization-conversion metasurface 	10.1088/1361-6463/ab50e4
+181005	Enhanced Prediction of Metamaterial Antenna Parameters Using Advanced Machine Learning Regression Models	10.2528/pierc24060901
+183405	Reconfigurable Liquid Crystal Reflectarray Metasurface for THz Communications	10.1049/cp.2019.0733
+183417	Wideband Polarization Conversion Metasurface for RCS Reduction of Antennas	10.1155/2018/2308643
+183510	Metasurface based pattern reconfigurable antenna for 2.45 GHz ISM band applications	10.1002/mmce.22007
+183521	An ultra-wideband polarization conversion metasurface for RCS reduction	10.1080/09205071.2021.1977185
+183524	Bidirectional radiation high-gain antenna based on phase gradient metasurface	10.1007/s00340-021-07684-9
+183546	Ultra-wideband Low-Detectable Coding Metasurface	10.1049/cje.2019.07.002
+183550	Lightweight ultra-wideband radar cross section reduction structure using double-layer metasurfaces	10.1088/1361-6463/aafbfe
+183692	Dual-Band Passive Beam Steering Antenna Technologies for Satellite Communication and Modern Wireless Systems: A Review	10.3390/s24186144
+183720	Wideband RCS reduction based on a simple chessboard metasurface	10.1063/5.0143001
+183750	Enhancing CubeSat Communication Through Beam-Steering Antennas: A Review of Technologies and Challenges	10.3390/electronics14040754
+185678	Forward-looking radar navigation system for 1997 AHS demonstration	10.1109/itsc.1997.660554
+186128	Accurate electromagnetic modeling of liquid crystal cells for reconfigurable reflectarrays
+186306	An innovative multibeam antenna based on an active aperiodic lens
+186480	Ultrathin Single Layer Transmissive Dual-Band Linear to Circular Converter for Non-Adjacent Dual Orthogonal Circularly P	10.1109/access.2024.3398144
+186586	Liquid crystal based patch antenna array for 60 GHz applications	10.1109/rws.2013.6486663
+186714	Gradient phase partially reflecting surfaces for beam steering in microwave antennas	10.1364/oe.26.006724
+187177	Electrically tunable liquid crystal based composite right/left-handed leaky-wave antenna at 26.7 GHz	10.1109/eumc.2014.6986437
+187348	Beam-Forming Feeds	10.1007/978-1-4615-6459-1_19
+187379	High-efficiency wideband transmit-array antenna with linear polarization in Q-band	10.1016/j.aeue.2016.06.013
+187511	A Wideband Subwavelength-Thick Circularly Polarized Discrete Lens Using Dielectric-Coated Polarization-Twisting ME-Dipol	10.1109/lawp.2021.3094535
+187513	1D and 2D phase gradient perforated dielectric reflective surfaces atmmWave	10.1017/s1759078717001337
+187837	Very compact ortho-mode transducers with double septum configuration	10.1002/mop.21468
+188020	Reconfigurable Reflectarray Antenna: A Comparison between Design Using PIN Diodes and Liquid Crystals	10.1155/2021/2835638
+188060	Ultralow Scattering Design of Wideband Conformal Arrays Based on Optimally Loaded Resistors	10.1109/tap.2022.3161346
+188363	Multi-band Dual-Polarized Linear-Circular and Linear-Cross Obliquely Stable Reflective Type Polarizer with Mechanically 	10.1007/978-981-99-1983-3_21
+189526	Revisiting stepped septum circular polarizer using full-wave simulations	10.1109/aps.2011.5996426
+190549	Making Antennas for 6G	10.63995/llln1212
+190556	Analysis of Ku-Band steerable metamaterials reflectarray with tunable varactor diodes	10.1109/piers.2016.7734429
+192983	Phase Quantized Metasurface Supercells for Wave Manipulation and RCS Reduction	10.2528/pierm18081606
+193069	Metasurface: Changing polarization from linear to circular for airborne antenna	10.1016/j.aeue.2020.153086
+193076	Peripherally Excited Phased Array Architecture for Beam Steering with Reduced Number of Active Elements	10.1109/tap.2019.2955254
+193078	Metasurface Concept for mm-Wave Wideband Circularly Polarized Horns Design	10.1109/tap.2020.3045607
+193088	A compact transparent polarization-insensitive metasurface with broadband monostatic and bistatic radar cross-section re	10.1088/1361-6463/ac76f3
+193095	Broadband RCS reduction for electrically-large open-ended cavity using random coding metasurfaces	10.1088/1361-6463/ab1e2a
+193193	Diffusive-Reflective Metasurface With Dual Independent Reflection Bands for RCS Reduction	10.1109/lawp.2022.3140930
+193196	Mechanically Reconfigurable Folded Reflectarray Antenna for Variable Near-Field Focusing	10.1109/tap.2023.3323092
+193277	Dual-Band Printed Near-Field Metasurface With Independent Phase Transformation for Enhanced Antenna Gain	10.1109/lawp.2024.3393239
+193303	Ultra-wideband hybrid polarization conversion-absorption metasurface with a transmission window and narrow transition ba	10.1088/1361-6463/acbaa9
+193329	Wideband Dual-Polarized Metasurface Antenna With Polarization Reconfigurable Controlled by Diode and Resistor, Featuring	10.1109/lawp.2025.3530170
+193333	A C-Band Polarization Conversion Metasurface Antenna With Broadband RCS Reduction	10.1109/lawp.2025.3565804
+193374	Phase Cancellation-Assisted BGWO Method for Advanced Design of Ultrawideband RCS Reduction Metasurface	10.1109/tmtt.2025.3576616
+195361	Concurrent Dual -Band T/R/Calibration Switch Module With Quasi-Elliptic Dual-Bandpass Frequency Response Implementing Me	10.1109/tmtt.2015.2512578
+196217	Fabry-Pérot-Based Compound All-Dielectric Huygens’ Structure for Circularly Polarized Millimeter-Wave Beamforming	10.1109/lawp.2020.3018076
+196468	Radiation Pattern Reconfigurable Waveguide Slot Array Antenna Using Liquid Crystal	10.1155/2018/2164065
+196785	Design and application of a liquid crystal varactor based tunable coupled line for polarization agile antennas	10.23919/eumc.2012.6459335
+197387	Multibeam antenna array with Butler Matrix for Wlan applications	10.1049/ic.2007.1608
+197416	60 GHz beam-steering slotted patch antenna array using liquid crystal phase-shifters	10.1109/aps.2012.6348810
+197824	Generation of Beam Tilt through Three-Dimensional Printed Surface	10.3390/electronics10243174
+197872	Electronically-steerable transmitarray antennas for Ka-band
+197885	Design and characterization of 2-bit passive unit-cells and transmit-arrays in X-band
+197958	Interferometric Phase Transmitarray for Spatial Power Combining to Enhance EIRP of Millimeter-Wave Transmitters	10.1109/tap.2022.3209219
+200449	High Power Metasurface Reflectarray Antennas Using Switched Shorted Circular Elements	10.1109/apusncursinrsm.2017.8072561
+200581	Millimeter-wave beam-steering high gain array antenna by utilizing metamaterial zeroth-order resonance elements and Fabr	10.1017/s1759078717001301
+200912	Concurrent Dual $K/Ka$-Band T/R/Calibration Switch Module With Quasi-Elliptic Dual-Bandpass Frequency Response Implement	10.1109/tmtt.2015.2512578
+203625	Binary structures similar to checkerboard, with anisotropic impedance metasurface for RCS reduction	10.1109/iceaa.2016.7731382
+203634	Characterization of a dual band metasurface antenna with broadside and isoflux circularly polarized radiation patterns	10.23919/eucap.2017.7928504
+203639	An X-band parabolic antenna based on gradient metasurface	10.1063/1.4959579
+203670	Design and experimental verification of a two-dimensional phase gradient metasurface used for radar cross section reduct	10.7498/aps.63.084103
+203681	A Wideband and Polarization-Independent Metasurface Based on Phase Optimization for Monostatic and Bistatic Radar Cross 	10.1155/2016/7595921
+203750	Low-loss ultra-wideband beam switching metasurface antenna in X-band	10.1049/iet-map.2019.0994
+203811	Wideband radar cross-section reduction using plasma-based checkerboard metasurface	10.1088/2058-6272/ac6795
+203912	A low profile wideband pattern reconfigurable metasurface antenna	10.1002/mmce.23026
+203920	Complementary Multi-Band Dual Polarization Conversion Metasurface and Its RCS Reduction Application	10.3390/electronics11101645
+203949	Anisotropic Metasurface With Asymmetric Propagation of Electromagnetic Waves and Enhancements of Antenna Gain	10.1109/access.2021.3091464
+203959	A Wideband Beam Steering and Beamwidth Reconfigurable Antenna Using Coding Metasurface	10.1109/access.2024.3427707
+203967	Ultra-wideband and wide-angle RCS reduction of a concave structure based on a chessboard polarization conversion metasur	10.1088/1361-6463/ad005e
+203996	Ultralow RCS and Wideband Metasurface Using a Hybrid Absorption and Phase Cancellation Mechanism	10.1109/lawp.2024.3466526
+203999	W-Band Wideband Transmit-Array Antenna Based on Multiresonance Multimode Huygens Metasurface	10.1109/tap.2024.3418196
+204020	General Overview of Antennas for Unmanned Aerial Vehicles: A Review	10.3390/electronics14163205
+204403	A linear-to-circular polarization converter based on a bi-layer frequency selective surface	10.1002/mmce.21750
+205237	A PBG-photonic band gap-static phase-shifter for steerable antenna array	10.1109/imoc.2003.1244859
+206832	Design of Beam-Steerable Array for 5G Applications Using Tunable Liquid-Crystal Phase Shifters
+206901	A beam steering technique using dielectric wedges
+207016	Large multibeam lens antennas for EHF SATCOM	10.1109/milcom.1988.13418
+207183	Wideband RCS Reduction by Single-Layer Phase Gradient Modulated Surface	10.3390/s22197108
+207459	Design characterization of an electronic steerable Ka-band antenna using liquid crystal phase shifters	10.1109/aero.2013.6496965
+207520	A Dual-Band Polarization Converter With Independent Frequency Response Control Using Back-Loaded Radio Frequency Circuit	10.1109/lawp.2022.3233021
+208123	94 GHz zonal ring reflector for helicopter collision avoidance	10.1049/el:20046465
+208163	An aperiodic active lens for multibeam satellite applications: From the design to the breadboard manufacturing and testi
+208200	Beam steering in antenna	10.1109/iciiecs.2017.8275895
+208311	Phase control of reflectarray patches using liquid crystal substrate	10.1109/eucap.2006.4584718
+208547	Flexible 6G antenna systems based on innovative lenses combined with array antennas	10.23919/eucap57121.2023.10133680
+208649	X-band, mechanically-beam-steerable lens antenna exploiting the Risley prism concept	10.1049/iet-map.2020.0249
+209038	MEMS Breakdown Effects on the Radiation of a MEMS Based Reconfigurable Reflectarray
+209234	Reconfigurable transmitarray antennas at millimeter-wave frequencies	10.70675/69072676z1bf3z48d4zbe9ez6f66d822a5df
+209412	Adjustable Iris-Post Waveguide Polarizer for Ku-band Satellite Uplink Systems	10.1109/ukrcon53503.2021.9575331
+211082	Novel 500-GHz Band Waveguide Stepped Septum-Type Circular Polarizer with a New High-Accuracy and Very Small Waveguide Fl	10.1007/s10762-020-00752-9
+212032	Optimized Two-Level Ensemble Model for Predicting the Parameters of Metamaterial Antenna	10.32604/cmc.2022.027653
+215328	Radiation-efficient 60 GHz on-chip dipole antenna realised by reactive impedance metasurface	10.1049/iet-map.2011.0622
+215419	Multifunctional Metasurface for Broadband Reflect-Transmit-Array Antenna at 5G Millimeter-Wave Band	10.23919/eucap53622.2022.9769628
+215429	Wide-Angle Impedance Matching Layer-Enhanced Dual-Polarization Sub-6 GHz Wide-Scan Array for Next Generation Base Statio	10.1109/tap.2022.3161555
+215518	A Wide-Scanning Metasurface Antenna Array for 5G Millimeter-Wave Communication Devices	10.1109/access.2022.3208597
+215579	Bandwidth Enhancement in Arrow-Shaped Polarization Conversion Metasurface Under Seven Plasmonic Resonances	10.1109/lawp.2024.3387692
+215586	Stealth design of polarization conversion metasurface antenna array	10.1002/mop.32967
+215596	1-Bit Metasurface-Based Beam-Scanning Circularly Polarized Folded Reflector Antenna	10.1109/lawp.2023.3331514
+215628	Full Duplex SATCOM ESA With Switchable Polarization and Wide Tunable Bandwidth Using a Tripleband Metasurface Aperture	10.1109/ap-s/usnc-ursi47032.2022.9886906
+215648	Transparent and Flexible Chessboard Metasurface Based on Optimized Multielement Phase Cancellation for Wideband RCS Redu	10.1109/access.2024.3367998
+215681	Low-Profile Polarization-Twisting Cassegrain Antenna for Generating Dual Circularly Polarized Multibeam Radiation in Ku-	10.1109/tap.2023.3255009
+215700	Absorption and cancellation radar cross- section reduction metasurface design based on phase- and amplitude-control	10.7498/aps.71.20212174
+215737	A Broadband RCS Reduction Metasurface With Dual Transmission Windows	10.1109/lawp.2024.3425170
+215802	Wide-Angle Impedance Matching of a Patch Antenna Phased Array Using Artificial Dielectric Sheets	10.1109/tap.2024.3381343
+216190	A Dual Band Linear to Circular Polarization Converter for Satellite Communication	10.1109/apmc46564.2019.9038380
+216211	Implementation of a 2-D Reconfigurable Fresnel-Zone-Plate Antenna	10.1109/tap.2020.3008066
+216301	Transmitarrays for Wireless Power Transfer on Earth and in Space	10.1109/jmw.2024.3459859
+218780	Tunable liquid crystal reflectarray with rectangular elements
+219126	Liquid crystal based Rotman lens antenna with switchable monopulse patterns	10.1002/mop.27919
+219451	Beam shaping of X-band stepped choke ring antenna for LED satellite applications	10.1109/maes.2018.160160
+219470	Beam steering 60 GHz slot antenna array using liquid crystal phase shifter	10.1109/eucap.2014.6901935
+219526	Evaluation of Reconfigurable Reflectarray Antenna Element at 19 GHz Based on Highly Anisotropic Liquid Crystal Material	10.1109/compem.2019.8778849
+219634	Frequency-agile Butler matrix with good interference suppression for multiple radio wireless platforms	10.1049/iet-map.2012.0691
+219668	Design of a linear to circular polarization converter integrated into a concrete construction for radome applications	10.1017/s175907872100101x
+219709	A Novel Beam Steerable Antenna Employing Tunable High Impedance Surface With Liquid Crystal	10.1109/access.2020.3005395
+219739	Manufacturing and testing of liquid crystal phase shifters for an electronically steerable array	10.1109/aero.2017.7943661
+219822	Optimization-based design of a single-layer wideband reflectarray antenna in the terahertz regime	10.1007/s10825-019-01435-y
+219945	Theoretical and experimental demonstration of beam steering of patch antenna with superstrate	10.1109/aps.2012.6348772
+219946	Liquid crystal technology for reconfigurable satcom applications	10.1109/twios.2017.7869765
+219989	Beam scanning antenna based on parabolic phase distribution lenses	10.1049/iet-map.2019.0721
+220002	Analysis and Design of $E$-Plane Scanning Grid Arrays	10.1109/tap.2010.2048846
+220035	Inverse Design of a Dual-Band Reflective Polarizing Surface Using Generative Machine Learning	10.23919/eucap53622.2022.9769267
+220114	Integrated optical Butler matrix for beam forming in phased-array antennas	10.1117/12.18158
+220302	Positions and magnitudes of fixed phase shifters in butler matrices incorporating 90° hybrids	10.1049/ip-h-2.1988.0075
+220423	Reflectarray Feeds Augmented With Size-Reducing GRIN Lenses for Improved Power Handling and Aperture Efficiency	10.1109/ojap.2023.3278169
+220470	Electronically reconfigurable monopulse reflectarray antenna with liquid crystal substrate	10.1049/ic.2007.1624
+220587	Phased array antenna-based system degradation at wide scan angles	10.1109/past.2003.1257023
+220728	Characterization of Reconfigurable LC-Reflectarrays Using Near-Field Measurements	10.1109/gemic.2009.4815846
+220782	Band-Pass Filtering Cross-Polarization Converter Using Transmitarrays	10.3390/ma14092109
+220830	Fully Dielectric Phased Array for Beamsteering Using Liquid Crystal Technology at W-Band	10.23919/eucap48036.2020.9135584
+220843	Dielectric resonator antenna phased array with liquid crystal based phase shifters	10.1109/eucap.2014.6902310
+220974	Simulation of an electronically steerable horn antenna array with liquid crystal phase shifters	10.1109/aero.2016.7500660
+221616	Novel Dual-Band Phase-Gradient Metascreen and Dual-Band Near-Field Meta-Steering Antennas	10.1109/tap.2024.3354339
+221667	Applying Massively Parallel Computing to Multiscale Ka Dual-Band Transmit-Array Analysis Using FETI-2LM	10.1109/jmmct.2020.3033846
+223600	Direct Synthesis and Design of Wideband Linear-to-Circular Polarizers on 3-D Frequency Selective Structures	10.1109/tap.2022.3177491
+224200	94 GHz Butler Matrix-Integrated MTM SIW Beamforming Array in Glass IPD	10.1109/lawp.2023.3304138
+224251	Countering Single-Polarization Radar Based on Polarization Conversion Metamaterial	10.1109/access.2020.3034927
+224621	An Optimized Ensemble Model for Prediction the Bandwidth of Metamaterial Antenna	10.32604/cmc.2022.021886
+224782	Gain enhancement of mm-wave antenna using graded index lens integrated frequency selective surface for 5G NR FR2 applica	10.1088/1402-4896/ad6fdb
+228324	A wide-angle impedance matching metasurface	10.1109/aps.2014.6904342
+228331	Multifrequency Radiator With Spatial Diversity Based on Metasurfaces	10.1109/lawp.2012.2198549
+228336	A broadband random metasurface for Radar Cross Section reduction	10.1109/apmc.2015.7413013
+228393	An Improvement Approach for Wide-Angle Impedance Matching Using ELC Metasurface Slabs for SIW Slot Array Antennas	10.1155/2018/3164147
+228456	Control and improvement of antenna gain by using multilayer non-uniform metasurfaces	10.1051/epjam/2019003
+228486	A Polarization-Reconfigurable Antenna with Tunable Axial-ratio Bandwidth Using Metasurface	10.1109/apmc46564.2019.9038651
+228527	Synergy of absorbing and diffusing for RCS reduction using spin-selective coding metasurfaces	10.1007/s00339-021-05027-1
+228558	On further enhancing the bandwidth of wideband RCS reduction checkerboard metasurfaces using an optimization algorithm	10.1002/mmce.22686
+228581	Ultra-Wideband and Polarization-Independent RCS Reduction Based on Polarization Conversion Metasurface	10.1029/2021rs007383
+228592	Centrosymmetric topology optimization design achieves ultra-broadband polarization conversion and its further applicatio	10.1088/1361-6463/ab8c01
+228667	Method to Enhance Directional Propagation of Circularly Polarized Antennas by Making Near-Electric Field Phase More Unif	10.1109/tap.2021.3060057
+228721	A High-Gain Dual-Band Multibeam Antenna System for MIMO Wi-Fi Application	10.1109/tap.2023.3278870
+228736	Wideband RCS Reduction Based on Hybrid Checkerboard Metasurface	10.3390/s23084054
+228770	Exploring the EM-wave diffusion capabilities of axicon coding metasurfaces for stealth applications.	10.1364/oe.502528
+228829	W-band frequency selective digital metasurface using active learning-based binary optimization	10.1515/nanoph-2024-0628
+228855	Dual Circularly Polarized Metasurface Antenna Based on Inward and Outward Surface Wave Duplexing	10.1109/tap.2025.3529257
+231547	Low-Cost Beam-Reconfigurable Directional Antennas for Advanced Communications	10.1002/9781119813910.ch3
+231827	On further enhancing the bandwidth of widebandRCSreduction checkerboard metasurfaces using an optimization algorithm	10.1002/mmce.22686
+232627	Spiraphase-type element with optimal transformation of switch impedances	10.1049/el.2010.3265
+232830	Liquid crystal based electronically steerable 4×4 antenna array with single horn feed at Ka-Band	10.1109/aps.2008.4619410
+232906	Application of Liquid Crystal Technology for Electronically Scanned Reflectarrays	10.1109/apace.2005.1607780
+233105	A Novel Linear-Circular Polarization Converter	10.1109/euma.1998.338118
+233178	Microstrip Array Antenna with Liquid Crystals Loaded Phase Shifter	10.1080/15421406.2011.570555
+233189	Poynting Vector Method for Reflector Beam Shaping	10.1109/lawp.2019.2900718
+233562	A versatile reflector antenna pattern computation method: Shooting and bouncing rays	10.1002/mop.4650010302
+233756	Compact 28 GHz Folded Butler Matrix Using Low-Temperature Co-fired Ceramics	10.26866/jees.2022.4.r.109
+233796	Advances in Phased Array Technology	10.1109/eurad.2006.280280
+233990	Folded single-layer 8 × 8 Butler matrix	10.1080/09205071.2017.1348997
+234008	Wideband unit-cell based on liquid crystals for reconfigurable reflectarray antennas in f-band	10.1109/aps.2012.6347987
+234024	A folded lens antenna with triple use of the lens	10.1109/euma.1996.337695
+234029	Electrically tunable array antenna with beam steering from backfire to endfire based on liquid crystal miniaturized phas	10.1109/cefc.2016.7816078
+234650	Low-Profile Reflective Surface for Multi-Band Linear-to-Linear and Linear-to-Circular Polarization Conversion	10.1109/access.2023.3337886
+234695	An efficient reflective polarization rotation meta surface for broadband RCS reduction	10.1002/mmce.21474
+234945	Quad-Band Linear-to-Circular Polarization Reflecting Surface With Dual Orthogonal Rotation for C/X-Band Uplink/Downlink 	10.1109/lmwt.2024.3406925
+235017	Beam-steering Lens Antenna Using Two Transmit Arrays at X-band	10.1109/apmc46564.2019.9038766
+235065	A Novel Logarithmic-Spiral-Shaped 3-D-Printed Dielectric Polarizer for Dual-Circularly Polarized Conical-Beam Radiation 	10.1109/tap.2024.3415423
+237698	Antenna-filter-antenna-based cell for linear-to-circular polarizer transmit-array	10.1109/apusncursinrsm.2017.8072578
+237706	Systematic design of a class of wideband circular polarizers using dispersion engineering	10.23919/eucap.2017.7928463
+237736	A high-power microwave circular polarizer and its application on phase shifter.	10.1063/1.4944858
+237759	3.5 GHz Reflective Electromagnetic Surfaces for Linear-to-Circular Polarizer	10.1109/tensymp61132.2024.10751814
+237806	Multiband Circular Polarizer Based on Fission Transmission of Linearly Polarized Wave for X-Band Applications	10.1155/2016/4293089
+238376	Triangle and Aperiodic Metasurfaces for Bistatic Backscattering Engineering	10.1002/pssb.201900059
+239126	Towards Dual-band Reconfigurable Metamaterial Surfaces for Satellite Networking	10.48550/arxiv.2206.14939
+239182	3D evolutionarily designed metamaterials for scattering maximization	10.1038/s44172-025-00349-x
+243194	Fluidically Beam-Steering Metasurfaced Antenna	10.1109/apusncursinrsm.2019.8889301
+243378	Suppressing Edge Back-Scattering of Electromagnetic Waves Using Coding Metasurface Purfle	10.3389/fphy.2020.578295
+243419	Design of a new metasurface and its application for linear to circular polarisation conversion	10.1080/00207217.2020.1794050
+243450	A low-cost digital coding metasurface applying modified ‘crusades-like’ cell topologies for broadband RCS reduction	10.1088/1361-6463/ac9539
+243518	Simplistic metasurface design approach for incident angle and polarization insensitive rcs reduction	10.1038/s41598-024-72509-6
+243547	A two-dimensional beam steering Fabry-Pérot antenna employing a liquid-based reconfigurable metasurface	10.1049/mia2.12420
+243559	High gain metasurface integrated millimeter-wave planar antenna	10.1017/s1759078723000934
+243590	Series-Fed Printed Dipole Array Incorporated with Linear to Circular Polarization Metasurface Converter	10.1109/gsmm53818.2022.9792341
+243622	Conceptual radar trap model realized via polarization conversion metasurface.	10.1364/oe.438851
+243713	Absorption-transmission-diffusion-type radar cross section reduction metasurfaces based on frequency selective absorber 	10.1088/1361-6463/ad2dbb
+243757	Wideband Radar Cross Section Reduction of a Coding Metasurface Combined With an Inhomogeneous Plasma	10.1109/tps.2024.3392425
+243817	Spin-Decoupled Anisotropic Metasurfaces With Chirality-Assisted Amplitude Modulation for a Low-Sidelobe Dual-Circularly 	10.1109/tap.2025.3570482
+243838	Ultra-wide band and high efficient Polarization converting metasurface employing Bell-shaped unit cell for RCS reduction	10.1016/j.rineng.2024.103342
+243841	Low In-Band RCS Reconfigurable Metasurface With LP Feed for CP Transmission, LP Reflection, and Simultaneous Transmissio	10.1109/tap.2024.3444321
+243970	Metasurface Effect on the Performance of Planar Antennas for Wireless Communications	10.1029/2024rs008156
+244480	A novel polarization converter based on the band-stop frequency selective surface	10.1088/1674-1056/ac1fdd
+247751	Ultra-thin broadband flat metasurface to focus electromagnetic waves and its application in high-gain antenna	10.7498/aps.65.027701
+248559	K/Ka-Band Transmitarray Antennas Based on Polarization Twisted Unit-Cells	10.1049/cp.2018.0995
+248834	Design and Fabrication of Engineered Reflector for Wideband Linear-to-Circular Polarization Converter	10.1109/apusncursinrsm.2019.8888310
+249115	Characterisation of 35 GHz Tunable Reflectarray Unit Cells Using Highly Anisotropic Liquid Crystal
+249139	A millimeter wave transparent transmitarray antenna using meshed double circle rings elements	10.1049/cp.2018.0365
+249360	HIGH-POWER WIDEBAND ELLIPTICAL-GROOVED OVER-MODE CIRCULAR WAVEGUIDE POLARIZER	10.2528/pierl20030101
+249829	Agile radiating matrix antenna system for radar applications	10.1109/radar.2014.7060438
+249973	A Linear-to-Circular Polarization Converter with Wide Angular Stability and High Ellipticity for Ka-Band Applications	10.23919/eumc50147.2022.9784394
+250309	MACKEY II model with reduced thickness	10.23919/eucap51087.2021.9411498
+250349	Improvement on RCS reduction using flat lossy focusing reflectors	10.1364/oe.21.032534
+250538	Liquid-Crystal-Tuned Resonant Series Patch Array With Unique Element Spacing Emulating Simplified Operating Construe of 	10.1109/lawp.2023.3310496
+250576	Meander line-based low profile RIS with defected ground and its use in patch antenna miniaturization for wireless applic	10.1002/mop.30384
+250968	Low-Profile Highly Directive 2D-Beam-Steering Antenna in Ka-band with 3D-printed All-dielectric Sub-wavelength Deflector	10.23919/eumc54642.2022.9924439
+250995	Reconfigurable Binary-Amplitude Fresnel Zone Plate for Millimeter-Wave Beamforming	10.1109/tap.2021.3070072
+251092	Toward 5G/mm-Wave Shape-Changing Origami-Inspired Phased Arrays for Near-Limitless Arbitrarily Reconfigurable Radiation 	10.1109/tmtt.2024.3463484
+253858	Conceptual design of X band waveguide dual circular polarizer	10.1103/physrevaccelbeams.19.062003
+253902	Dual-band/Broadband Circular Polarizers Designed with Cascaded Dielectric Septum Loadings	10.2529/piers051007121811
+253928	All-Metal Dual-Band Miniaturized Linear-to-Circular Polarizer With Low Profile and Angle Stability	10.1109/lawp.2024.3486292
+254600	Metamaterial-based linear phased array antenna with improved wide-angle scanning bandwidth by parasitic metal strips	10.1049/mia2.12187
+255197	A metasurface for RCS reduction	10.1109/eucap.2014.6901745
+255630	Metamaterial-based transmitarray for orthogonal-beam-space massive-MIMO	10.1109/eucap.2016.7481180
+255678	Metamaterial-inspired Flat-Antenna Design for 5G Small-cell Base-Stations Operating at 3.6 GHz	10.1109/csndsp49049.2020.9249497
+255828	Beam scannable patch array antenna employing tunable metamaterial phase shifter	10.1109/aps.2012.6349278
+260370	A 2.4 GHz Polarization Reconfigurable Metasurface Antenna	10.1109/icacc.2015.69
+260385	Frequency reconfigurable slot antenna using metasurface for cognitive radio applications	10.1049/iet-map.2019.0517
+260498	Broadband WAIM Metasurface Structure for Electronically Beam Scanning Holographic Antenna for Ku-Band Satellite Communic	10.1109/apusncursinrsm.2019.8888376
+260515	Millimeter wave beam-tilted antenna using 1D-phase gradient metasurface	10.1002/mmce.23147
+260520	Low cost, simple and broad band radar cross section reduction by modulated and holography metasurfaces	10.1088/1361-6463/ab31f0
+260549	A 1-bit reconfigurable metasurface antenna for ground penetrating radar application	10.1002/mmce.23189
+260565	Radar Cross Section Enhancement using Metasurfaces for Road Safety Applications	10.23919/eucap53622.2022.9769542
+260598	High-temperature metasurface for polarization conversion and RCS reduction	10.3389/fphy.2022.1061807
+260732	Research on in-band stealth of antenna based on phase gradient metasurface	10.1002/mop.33200
+260755	A reconfigurable phase gradient metasurface antenna for beam steering	10.1002/mop.33676
+260782	High-gain wideband all-dielectric digital metasurface reflectarray antenna for millimeter-wave applications	10.1002/mop.33964
+260838	A Compact Circularly Polarized Multibeam Antenna Using Defected Polarization Conversion Metasurface	10.1109/lawp.2023.3269049
+260884	Ultra-wideband radar cross section reduction achieved by an absorptive coding metasurface	10.1063/5.0196280
+260921	Wideband radar cross-section reduction by a double-layer-plasma-based metasurface	10.1088/2058-6272/ad2c3e
+260924	Ultra-wideband RCS reduction based on coupling effects between beam diffuse and absorptive structures.	10.1364/oe.448657
+260944	Broadbanding of low-scattering coding metasurface by combining wave absorption and anti-phase cancellation mechanisms	10.1016/j.aeue.2021.153782
+260983	Optimization of wideband RCS reduction via controlled phase and amplitude in metasurface design	10.1007/s00339-024-07298-w
+261018	Plasma-Assisted Checkerboard Metasurface With 55.4 dB Monostatic Radar Cross-Section (RCS) Reduction	10.1109/tap.2025.3537676
+261211	Nonlinearly Modulated Scalar Metasurface with Circularly Polarized Butterfly-Shaped Beamforming	10.1109/lawp.2024.3516213
+261257	Simplified Theoretical Characterization on Polarized Beam Using Axially Quad-Sectored Impedance-Modulated Metasurface An	10.1109/lawp.2025.3545543
+262015	Wideband Via-Less Reconfigurable Reflection and Transmission Linear-Circular / Linear-Cross Polarizer for Vehicular Sate	10.1109/tvt.2023.3344803
+263446	A POLARIZATION COMPENSATION APPROACH UTILIZING A PARABOLOID PHOTONIC-CRYSTAL STRUCTURE FOR CROSSED-DIPOLE EXCITED REFLEC	10.2528/pier08081703
+264043	Two-Dimensional Millimeter-Wave Beam-Switching Antenna Using an ELC Meta-Lens	10.1109/tap.2021.3111178
+264733	New Methods of Reflector Design	10.1364/opn.12.8.000046
+265687	Reflectarray based on three-bit spatial phase shifters: Mathematical model and technology of fabrication
+265723	A Review of Lens-Based Antenna Developments Supported by ESA for Future Satellite Missions
+265726	Reconfigurable LC-reflectarray setup and characterisation
+265919	Planar two-bit phase encoded transpolarising reflector using textured surface technology
+266814	A discrete aperiodic active lens for multibeam satellite applications	10.1109/array.2010.5613318
+267413	Rotational Dielectric-Dome Design for Wide-Angle Scanning Applications	10.1109/aps.2005.1552334
+267699	Performance Analysis of Reflectarray Resonant Elements based on Dielectric Anisotropic Materials	10.1016/j.proeng.2013.02.027
+267975	Dual frequency polarizing surfaces: For Ka-band applications	10.1109/eucap.2012.6206333
+268047	Integrated beam steerable antennas in LTCC-technology	10.1109/iwat.2010.5464860
+268126	DESIGN OF WIDEBAND PLANAR LINEAR-CIRCULAR POLARIZATION CONVERTER WITH CENTROSYMMETRIC DUAL-LOOP ELEMENTS	10.2528/pierm18062207
+268417	Frequency Reconfigurable Beam Scanning Squarely Modulated Reactance Surface Antenna With Period and Surface Reactance Co	10.1109/access.2023.3293889
+268724	Integrated Planar Array with Butler Matrix for Beam-Steering Applications	10.1109/isap62502.2024.10846742
+268857	Bessel beam generation with a RLSA antenna for non-contact detection of buried objects	10.1109/eucap.2014.6901872
+269472	Multibeam 5G Conical Leaky-Wave Antenna Based on Holographic Technique	10.1109/mmwatt58022.2022.10172124
+269480	Beam-Scanning Reflectarray With Switchable Polarization Based on Liquid Crystal at Millimeter Wave	10.1109/tap.2024.3518696
+269561	A Circularly Polarized Dielectric Discrete Lens Antenna With Wide Axial Ratio and Gain Bandwidths	10.1109/lawp.2023.3273735
+270108	Active Gain-Controlled Beam-Steering Transmissive Surface	10.1109/ojap.2024.3462810
+270397	ORBITAL ANGULAR MOMENTUM-BASED SLOT ARRAY ANTENNA FOR MODERN APPLICATIONS	10.31272/jeasd.28.3.7
+274102	Wideband multi-beam antenna apertures using metamaterial-based superstrates	10.1109/aps.2014.6904791
+274370	A Low-Profile Wideband Pattern-Reconfigurable Metamaterial Antenna Based on Higher-Order Modes	10.1109/lawp.2024.3453939
+274555	Radar cross section reduction of a plate with textile-based single negative metamaterial	10.1109/eucap.2016.7481935
+274673	Design of Cost-Effective Beam Steered Phased Array Antenna with Enhanced Gain using Metamaterial Lens	10.1109/icesc48915.2020.9155894
+280341	Monostatic and bistatic RCS measurements for thin metasurfaces	10.1109/cama.2017.8273448
+280370	Tai-Chi-Inspired pancharatnam-berry phase metasurface for dual-band RCS reduction	10.1109/apusncursinrsm.2017.8072084
+280377	Broadband and wide-angle RCS reduction based on an optimal-arranged metasurface	10.1109/apcap.2017.8420764
+280378	Polarization reconfigurable metasurface superstrate antenna with low profile	10.1109/eucap.2016.7481413
+280390	A Dual-Steerable-Beam Multi-Slot Coupled Metasurface Antenna	10.1109/compem.2018.8496675
+280412	Two-dimensional frequency scanning from a metasurface-based Fabry-Pérot resonant cavity	10.1088/1361-6463/aac045
+280413	Cylinder scattering pattern manipulation for dual-polarized radar cross-section reduction using inhomogeneous metasurfac	10.1109/iraniancee.2017.7985322
+280548	Characteristic mode analysis of linear to circular polarization conversion metasurface	10.1080/02726343.2020.1838058
+280625	Out-of-band RCS Reduction of a Dipole Antenna Based on Frequency-Selective Metasurface	10.1109/imws-amp49156.2020.9199687
+280639	A Low-Profile Wideband Metasurface Antenna With Fan-Beam Radiation	10.1109/ojap.2022.3187378
+280657	Optically Transparent Low Scattering Metasurface Based on Polarization Conversion-Diffusion-Absorption Integration Mecha	10.1002/adts.202100531
+280660	A circularly polarized quad-beam radiator based on bounded metasurfaces with planar feed	10.1016/j.mee.2019.111108
+280789	A coding metasurface antenna array with low radar cross section	10.7498/aps.69.20200978
+280813	Reflecting Phase-Gradient Metasurface for Radar Cross Section Reduction	10.1109/apmc52720.2021.9661928
+280874	Wideband and low profile multipolarization reconfigurable antenna based on metasurface	10.1002/mop.33770
+280909	Dual-Band Multibeam Antenna Based on Metasurface With Independent Phase Control	10.1109/lawp.2024.3464571
+280925	High Gain Millimeter-Wave Transmitarray Antenna Based on Asymmetric U-Shaped Metasurface Using Characteristic Mode Analy	10.1155/2023/6513623
+280951	Low-profile multi-polarization and pattern reconfigurable antenna based on metasurface	10.1049/ell2.12919
+281013	Antenna array-based metasurface for multi-scenario wide-angle polarization-insensitive radar cross section reduction.	10.1364/oe.514750
+281024	Novel Dual-Band Metascreen for Dual-Band Near-Field Phase Correction	10.1109/tap.2023.3267509
+281087	Hybrid cubic-chessboard metasurfaces for wideband angle-independent diffusive scattering and enhanced stealth.	10.1364/oe.504200
+281135	Innovative UWB Phase Shifters Using Groove Gap-Waveguide Technology Inspired by Metasurfaces for Beamforming Networks Op	10.1109/apmc60911.2024.10867275
+281147	Wideband monostatic and bistatic radar cross-section reductions using polarization conversion metasurface	10.1002/mop.34231
+281157	Ultra-wideband RCS reduction realized by a coding diffusion metasurface	10.1080/09205071.2024.2333989
+281239	Simultaneous Optimization of 1-bit 3-D Coding Meta-Volumes for Both Broadband and Wide Field-of-View Radar Cross-Section	10.1109/tap.2023.3243949
+281258	Reducing radar cross section of flat metallic targets using checkerboard metasurface: Design, analysis, and realization	10.1063/5.0154916
+281422	A Novel Grating Lobe Suppression Method for Large-Spacing Phased Arrays Using Prephased Metalens and Limited Random Phas	10.1109/lawp.2024.3502788
+282246	Suppressing Grating Lobes in Antenna Arrays Using Metagratings	10.1109/iceaa.2019.8879103
+282446	An X-/Ka-Band Shared-Aperture Linear-to-Circular Polarization Converter	10.1109/tap.2025.3531137
+285847	A 28 GHz Fully 2D Electronic Beamsteering Transmitarray for 5G and future RADAR applications	10.1049/cp.2018.1933
+286889	Dual band isoflux ultraflat meta antennas
+286927	A Dual Polarized Pattern Reconfigurable Antenna Array Using Liquid Crystal Phase Shifter
+286938	60 GHz liquid crystal phased array using reflection-type phase shifter
+287122	Recent progress in electronically tunable reflectarray technology using liquid crystals
+287539	Broadband compact smooth horn with flat-top radiation pattern	10.1049/el.2018.7541
+287611	Perfect Control of Reflection Using Aperiodic Arrays	10.23919/eucap57121.2023.10133273
+287749	Wide Angular Coverage Deflector: 60-GHz three-dimensional passive electromagnetic deflector achieves wide angular covera	10.1109/map.2016.2520310
+287789	Polarization-Tracking Phased Array Antenna Based on Liquid Crystal Material	10.1109/eiecs53707.2021.9587988
+288120	Computer aided design of holographic antennas	10.1109/aps.1999.789420
+288182	Reconfigurable Phased Array Antenna Based on Liquid Crystal With Miniaturized Bandpass Filter	10.1109/isap53582.2022.9998726
+288382	Phase Range Analysis of Patch Antenna Reflectarray Based on Nematic Liquid Crystal Substrate With Dynamic RCS Variation	10.1109/apmc.2007.4554761
+288385	Antennas in package with stacked metallization
+288396	Experiments on a fluidic loading mechanism for beam-steering reflectarrays	10.1109/icwits.2010.5611852
+288453	Design of a liquid crystal beam-steerable antenna with characteristic mode analysis	10.1049/mia2.12217
+288574	A Novel Reduced-Complexity Low-Profile mm-Wave Beam Steerable Risley Prism Antenna	10.23919/amta55213.2022.9954949
+288591	Element Thinning Using Discrete Cat Swarm Optimization for 5G/6G Applications	10.2528/pierb23051702
+288864	Highly Integrable High Gain Substrate-integrated Planar Lens for Wide D-band Applications	10.23919/eucap48036.2020.9135477
+288879	Design of cylindrical conformal liquid crystal phased array antenna	10.1109/ucmmt53364.2021.9569909
+288901	Assessment of Sochacki lenses for autonomous maritime patrol FLAR	10.1109/radar.2014.7060439
+288902	W-Band Confocal Antenna System Based on Liquid Crystal Reflectarray for Beam Scanning Applications	10.23919/eucap51087.2021.9410896
+288988	Block Principle of Constructing and Estimating of the RCS Reduction of Nonabsorbing Broadband 2 Bit Anisotropic Digital 	10.1109/rmc50626.2020.9312245
+289172	Design and Fabrication of Reflective Phase Shifter for Two-Dimensional Terahertz Beam-Scanning Reflectarray	10.1049/cje.2021.00.201
+289455	Broadband High Efficiency Single-Layer Reflectarray Antenna Based on Spiral Crosses
+289863	Spiral antenna with reconfigurable HIS using liquid crystals for monopulse radar application	10.1109/cama.2017.8273476
+290110	Investigations on Liquid Crystal Reconfigurable Unit Cells for mm-Wave Reflectarrays	10.26083/tuprints-00001089
+290810	An Aperture Synthesis Technique for Cylindrical Printed Lens/Transmitarray Antennas with Shaped Beams	10.20381/ruor-3058
+291201	Phase tunability of reflectarray patch elements using tunable dielectric substrate of nematic liquid crystal	10.1109/iwat.2009.4906880
+291271	Characterization of A Compact Flexible Phase-Difference 4×4 Butler Matrix Realized on Ultra-Thin Substrate	10.1109/isap57493.2023.10389143
+291476	Design of a Compact and Minimalistic Intermediate Phase Shifting Feed Network for Ka-Band Electrical Beam Steering	10.3390/s24041235
+291865	Electrically tuned microwave CP cross slot patch antenna using liquid crystal technology	10.1080/02726343.2018.1558588
+291952	Enhancing 2-D Beam Scanning Capability through Extended Transmission Paths in a Liquid Crystal-Based Transmitarray Anten	10.26866/jees.2025.1.r.281
+295367	Double-layer broadband circular polarizer based on fission transmission of linear polarization for ku-band applications	10.1002/mop.30793
+295390	A circuit-driven design methodology for a linear-to-circular polarizer	10.23919/eucap.2017.7928102
+297879	Reconfigurable Compliant-Mechanism-Based Flexure Metasurface for Ruggedized Reflectarray Antennas	10.1109/lawp.2024.3442081
+304490	A Ultra-Wideband Polarization Conversion Metasurfaces Used for RCS Reduction	10.1109/imbioc.2019.8777802
+304496	A low RCS metasurface for THz applications	10.1109/apcap.2014.6992752
+304498	RCS reduction using nonabsorptive binary structures with anisotropic impedance metasurface	10.1109/antem.2016.7550124
+304500	Boresight gain enhancement of a dielectric resonator antenna using a metasurface lens	10.1109/iaim.2017.8402573
+304519	RCS reduction by metasurface with random distribution of reflection phases	10.1109/imws-amp.2015.7324988
+304532	Wideband RCS reduction based on polarization conversion metasurface	10.1109/isape.2016.7834051
+304558	A Dual-Band Dual-Beam Metasurface Antenna	10.1109/apmc46564.2019.9038648
+304569	A metasurfaced surface-wave antenna with performance enhancement	10.1080/09205071.2017.1338623
+304589	Digital 2-bit anisotropic impedance metasurfaces for UWB RCS reduction	10.1109/piers.2017.8262337
+304602	Metasurface based Circularly Polarized Reconfigurable Antenna	10.17485/ijst/2016/v9i44/101959
+304696	Broadband circularly polarized high-gain antenna design based on linear-to-circular polarization conversion focusing met	10.7498/aps.66.064102
+304738	Low RCS Reflective Polarization Conversion Metasurface	10.1109/icmmt52847.2021.9618050
+304751	An ultra-wideband metasurface for RCS reduction	10.23919/acess.2018.8669341
+304772	Metasurface Lens-Integrated Rectangular Dielectric Resonator Antenna with Enhanced Gain	10.1007/s11664-022-09544-4
+304775	A Circularly-Polarized Mechanically Beam-Steerable Antenna	10.1109/aps/ursi47566.2021.9704292
+304787	Compact Stacked Impedance-Sheet Resonator Antenna using Characteristic Mode Analysis for 5G and 6G Networks	10.23919/eucap51087.2021.9411026
+304789	Wideband Radial-Line Slot Array Antenna Technology for Near-Field Meta-Steering Systems	10.1109/aps/ursi47566.2021.9703749
+304817	Wideband Vertically Polarized Dual-Beam Antenna Using Modulated Metasurfaces	10.23919/eucap48036.2020.9135397
+304818	Nature-Inspired Optimization of Aperiodic Metasurfaces for Antenna Beam-shaping	10.1109/apusncursinrsm.2019.8888865
+304834	Design of a Low Profile and Low Sidelobe Metasurface Antenna Array for Millimeter-Wave Application	10.23919/apmc55665.2022.9999761
+304838	Double E-Shaped Reflection Type Polarization Converter For Radar Cross Section Reduction	10.1109/incap52216.2021.9726418
+304844	Wideband Coding metasurfaces based on low Q resonators	10.1016/j.optcom.2018.08.040
+304847	Research on an Absoption-phase Cancellation Checkerboard Metasurface for RCS reduction	10.1109/iceict55736.2022.9909421
+304855	Ultra-wideband and large-range incident angles radar cross-section reduction by quasi-fractal polarisation conversion me	10.1049/ell2.12094
+304882	Design of a New Wideband Single-Layer Reflective Metasurface Unit Cell for 5G-Communication	10.47037/2020.aces.j.350818
+304895	Conformal Metasurface for Wideband RCS Reduction	10.1109/imws-amp49156.2020.9199688
+304929	Metasurface-Enabled Advanced Short Backfire Antenna	10.1109/tap.2020.2967284
+304933	Phase Random Metasurface With Diffuse Scattering Based on Subwavelength Unit’s Design of Shunt Resonance Circuit	10.1109/access.2020.3042531
+305148	High-efficiency Millimeter-wave Wide-Angle Scanning Phased Array Using Metasurface	10.1109/iws52775.2021.9499440
+305150	A Compact Metasurface Antenna Array With Diverse Polarizations	10.1109/lawp.2022.3218697
+305198	Design and analysis of a metasurface-based wideband wide-angle scanning phased array	10.1088/1361-6463/acd8c6
+305248	An ultrawideband stacked metasurface with collaborative polarization conversion and absorption characteristic for applic	10.1080/17455030.2022.2143927
+305295	Integrated metasurface for efficient polarization conversion and high-gain, low-RCS EM radiation.	10.1364/oe.492751
+305363	Cusp Phased Metasurfaces for Wideband RCS Reduction Under Broad Angles of Incidence	10.1109/ojap.2023.3342712
+305376	Wideband single-feed dual circularly polarized multi-beam transmitarray antenna based on receiver-transmitter metasurfac	10.1088/1361-6463/acf141
+305380	Combinatorial Phase Modulation of Dual-Metasurface Plates for Designing Low Sidelobe Transmitarray Antennas With High Ap	10.1109/tap.2024.3495231
+305478	RCS reduction using grounded multi-height multi-dielectrics metasurfaces	10.1038/s41598-023-27853-4
+305482	Dual Circularly Polarized Metasurface Antenna	10.1109/usnc-ursi52151.2023.10237383
+305490	Metasurface Source Antenna Gain Improvement Using Simple Side Metal Structure	10.3390/s24206695
+305519	RCS reduction based on double parabolic phased metasurface	10.1088/1361-6463/ace837
+305545	Reconfigurable Antenna With Uni- and Bidirectional Radiation Patterns Based on Metasurface and Fresnel Zone Plate Lens	10.1109/lawp.2024.3387922
+305572	A Low-Profile Reconfigurable Radiation-Type Metasurface for Wide-Angle Beam Scanning Based on True-Time-Delay Line Feed 	10.1109/lawp.2023.3336075
+305644	Multifeed Metasurface-Inspired Antenna for D-Band Chip Integration	10.1109/tap.2024.3491360
+305686	A Low-profile Self-Stealth Programmable Metasurface with In-band and Out-of-band RCS Reduction	10.34133/research.1017
+305905	Wide-Angle Beam-Scanning Millimeter-Wave Linear Antenna Arrays Facilitated by a Slim High Dielectric-Constant Superstrat	10.1109/tap.2025.3567178
+305918	Ultra-Wideband Passive Polarization Conversion Metasurface for Radar Cross-Section Reduction Across C-, X-, Ku-, and K-B	10.3390/mi16030292
+306544	A Wideband Circularly Polarized Horn Antenna using Transmission Type Linear to Circular Polarization converter for Ka-ba	10.23919/eumc50147.2022.9784358
+306961	A dual-band reflective polarizer based meta-surface with higher angular stability for C and X-band applications	10.1038/s41598-024-80734-2
+309171	Reconfigurable Two-Arm Spiral Antenna Microwave Photonic Polarization Diversity Technique	10.1109/lpt.2009.2031248
+311587	Three-layered circular patch antennas array with UC-PBG for wider bandwidth and surface wave propagation mode attenuatio	10.1002/mop.31467
+312294	Broadband circularly polarized high-gain antenna design based on single-layer reflecting metasurface	10.7498/aps.65.104101
+312506	Dual-band Passive Beam-Steering Antenna Technologies for Low Power Satellite Communication and Modern Wireless Systems: 	10.20944/preprints202408.0189.v1
+313006	Experimental Characterization of 2 × 2 Electronically Reconfigurable Polarization Converter Unit Cells at X-Band	10.1155/2021/5536864
+313297	Impact of Addressing Techniques on Liquid Crystal-Based mm-Wave Reflectarrays	10.1109/isap53582.2022.9998666
+313419	Reconfigurable diffractive antenna with three degrees of freedom	10.1049/el.2017.2817
+313584	Printed Reflectarray Antennas for Space Applications	10.1002/9781119945147.ch10
+313585	Bifocal Technique Applied to Dual Transmitarray Antennas	10.1049/cp.2018.0869
+313721	Millimeter-wave Beam Scanning Antennas using Liquid Crystals
+313945	Steering of Beam Using Cylindrical Arrangements in a Metallic Parallel Plates Structure Operating over Ku-Band	10.3390/app12126074
+317488	Simulation of A 90° Differential Phase Shifter for Korean VLBI Network 129 GHz Band Polarizer	10.5140/jass.2010.27.3.239
+318516	An Electronically Beam Steering Array Based on Liquid Crystals Operating in W-Band	10.1109/iwmts54901.2022.9832446
+319004	Metamaterial-Based, Wide-Angle Beam-Scanning Array with Pattern Reconfigurable Element for 5G Base Station Applications	10.1109/iwem53379.2021.9790679
+319498	High-gain multiband metasurface antenna with frequency and polarization reconfigurability for millimeter-wave applicatio	10.1364/oe.558906
+319625	Metamaterial-enabled Reflectarray Antennas for High-power Microwave Applications	10.1109/ieeeconf35879.2020.9329645
+319830	A Modified Regression Model for Analysing the Performance of Metamaterial Antenna Using Machine Learning and Deep Learni	10.1007/s11277-024-11359-x
+320217	Low-Profile Multi-Functional Pattern Reconfigurable Antenna Using Periodic Capacitor-Loaded Surface for 5G and Beyond	10.1109/tap.2021.3137445
+322055	Extremely wideband low-RCS polarization conversion metasurface based on multivariate phase destructive interference.	10.1364/oe.500166
+324264	Second Harmonic Beam Shaping and Sensing in Dielectric Bow-Tie Antenna via Convex Optimization Array Synthesis Approach	10.3390/electronics8080901
+329001	An optimal-arranged metasurface for wideband RCS reduction	10.1109/mape.2015.7510373
+329006	A Broadband Linear Polarization Converter and Its Application in RCS Reduction	10.1109/isape.2018.8634354
+329031	Digital 2-bit metasurfaces with coding orientation of anisotropy for RCS reduction	10.1109/iceaa.2017.8065250
+329037	Broadband Polarization Conversion Metasurface for Radar Cross Section Reduction	10.1109/icmmt.2018.8563649
+329045	Metasurface antenna with switchable polarization	10.1109/iccsp.2015.7322850
+329076	A checkerboard metasurface for ultra-wideband radar cross section reduction	10.1109/icct.2017.8359670
+329110	Realization of an Ultra-thin Metasurface to Facilitate Wide Bandwidth, Wide Angle Beam Scanning	10.1038/s41598-018-23288-4
+329111	Synthesis of 1-bit Digital Anisotropic Impedance Cylindrical Metasurface for Monostatic RCS Reduction	10.1109/iceaa.2018.8519811
+329273	Characteristic Mode Analysis for the Design of Metasurface-Based Space Antennas	10.23919/eucap51087.2021.9411292
+329281	Transmitarray based Metasurface Lens Antenna	10.1109/apusncursinrsm.2019.8888606
+329291	Feedless Mode Tracking Optimization of Metasurface Antenna Using Characteristic Mode Analysis	10.1109/aps/ursi47566.2021.9703814
+329309	3-bit Polarization Insensitive Reflective Metasurface for RCS Reduction	10.1109/isape.2018.8634025
+329329	Quasi-Optical Excitation of a Circularly-Polarized Metasurface Antenna at K-band	10.23919/eucap48036.2020.9135303
+329340	Design of Compact Beam-Steering Active Slot Antennas with a Metasurface Reflector	10.23919/usnc-ursi-nrsm.2019.8712996
+329341	A Microstrip Patch Antenna with a Star Shaped Slot and a Phase Gradient Metasurface	10.1109/iconat53423.2022.9726033
+329362	Dual-polarized Broadband Wide-angle Scanning Array Antenna Based on Metasurface	10.1109/csrswtc52801.2021.9631757
+329459	Design of transmittarray feed by filtering dielectric antenna for 5G	10.1002/mmce.22234
+329471	Dynamic RCS Reduction Performances of Antenna Array with Coding Metasurface	10.1155/2022/4644566
+329501	A multifunctional metasurface with broadband absorption and high-efficiency transmission polarization conversion	10.1088/1402-4896/ac980a
+329535	Design of polarization reconfigurable antenna loaded metasurface	10.1109/iceaa.2019.8878985
+329554	Multi-polarization, polarization-independent, wide-angle RCS reduction metasurface based on random phase gradients.	10.1364/ao.58.000764
+329684	Compact Wearable Antenna with Metasurface for Millimeter-Wave Radar Applications	10.3390/ma16072553
+329691	A Low Profile Wide Beam Metasurface Antenna via Complementary Sources Concept	10.1109/access.2025.3545664
+329709	Directional Metasurface Using Transistor-Loaded Circularly Polarized Antenna Elements	10.1109/usnc-ursi52151.2023.10237494
+329713	Single Layer Metasurface Design for Wideband RCS Reduction Using Polarization Conversion	10.1109/icmmt58241.2023.10277102
+329714	Performance prediction of metasurface-loaded ceramic-based MIMO antenna for B41/n41 bands using ML algorithms	10.1080/02726343.2023.2265292
+329736	Design of High Gain Metasurface Antennas using Hybrid Atomic Orbital Search and Human Mental Search Algorithm for IoT Ap	10.1109/spin57001.2023.10116841
+329777	Ultra-low radar cross-section realized by metasurface with nonuniform elements	10.1080/17455030.2023.2280848
+329815	Wideband Radar Cross Section Reduction Using Cubic Phased Metasurface at Microwave Regime	10.23919/eucap57121.2023.10133654
+329835	An Ultrawideband Polarization-Insensitive Diffusion Metasurface Using Period Changed Unit Cell for RCS Reduction	10.3390/ma14175053
+329873	Ultra-Wideband RCS Reduction Achieved by a Coding Phase Gradient Metasurface	10.1007/s11468-023-01876-z
+329917	An ultra-wideband coding phase gradient metasurface for RCS reduction	10.1080/02726343.2023.2265290
+329925	Ultra-wideband radar cross-section reduction based on phase cancellation	10.1080/02726343.2023.2206263
+329980	Polarization-Reconfigurable Enhanced Ellipse-Shaped Metasurfaces Antenna With Integrated Filtering Functions	10.1109/lawp.2024.3502256
+329981	Metasurface-based, Pattern-reconfigurable, Wide-angle Scanning Antenna Array for UAV-borne Radar	10.1109/radarconf2351548.2023.10149666
+330039	A wave physics approach to electronically steerable antennas	10.1109/iwat57058.2023.10171788
+330129	A Broadband Reconfigurable Tri-Polarized Metasurface Antenna Based on Characteristic Mode Analysis	10.1109/lawp.2025.3534420
+330130	Dual-Band High-Gain Metasurface Antenna Based on Symmetry Breaking Effect for Radar Imaging	10.1109/lawp.2025.3576136
+330139	A Chessboard Metasurface With Multimode RCSR Based on Reconfigurable Polarization Converter	10.1109/lmwt.2023.3333194
+330156	Beam Steering 2D Leaky Wave Resonant Cavity Antenna for Ka-Band Satellite Communication	10.23919/eucap60739.2024.10501578
+330238	Beam-Switching Digital Metasurface Reflectarray Antenna With Extreme Offset Illumination for Satellite Communications	10.1109/jmass.2024.3447457
+330240	A low-profile coding metasurface for broadband radar cross section reduction via beam diffusion and absorption	10.1088/1402-4896/ad32f9
+330300	A Low-Scattering Reconfigurable Metasurface-Based Reflectarray With High Polarization Isolation	10.1109/lawp.2025.3570445
+330377	Compact 2-D Passive Beam-Scanning Multibeam Antenna Based on Rotman Lens and Mechanical Sweeping Phase Gradient Metasurf	10.1109/tap.2025.3553748
+330403	Single-Feed Multipolarized Dual Planar High-Gain mm-Wave Modulated Metasurface Antenna	10.1109/lawp.2025.3590298
+330445	Low-RCS electromagnetic metasurface antenna based on shared-aperture technique	10.7498/aps.73.20240142
+330935	Design of a Non-Reciprocal Reconfigurable Phase Shifter for Phased Array Applications	10.23919/usnc-ursinrsm51531.2021.9336505
+335995	Smart Antenna Designs	10.1002/9781119471509.w5gref056
+336318	Rectangular-cavity-like feed for radiation of phase gradient metasurface	10.1002/mop.32990
+337111	Liquid-Crystal Reconfigurable, Lens-Enhanced, Millimeter-wave Phased Array	10.1049/cp.2018.0677
+337936	Smart Antennas for 5G+	10.1002/9781394210510
+340043	A Simple Wideband Angular Stable Linear-Circular and Linear-Cross Reflective Type Polarizer for Satellite Communication 	10.1109/wams54719.2022.9848323
+340348	2-bit Reconfigurable Circularly-Polarized Unit-Cell at Ka-band	10.1049/cp.2018.0429
+340535	The use of near-field phase transformation to design a low-profile azimuthal beam scanning antenna system	10.1109/iceaa.2017.8065357
+340559	A Low-Profile, Planar, Power-Efficient 2D Beam-Steering Antenna Technology	10.1109/iceaa.2018.8520383
+340736	Multibeam Antennas Based on 3-D Discrete Lenses With Magnified Field-of-View	10.1109/ojap.2024.3469271
+340751	Low cross-polarization wideband circularly polarized reflectarray antenna	10.1016/j.aeue.2025.155694
+340756	Liquid Crystal Based Reflectarray Antenna with Switchable Sum and Difference Patterns
+341163	A Wideband Flat Gain Circularly Polarized Transmitarray Utilizing LP-to-CP Converter for Ka-Band CubeSat Applications	10.1109/jmass.2024.3521979
+341173	2D Double Semi Circular Goblet Shaped Angular Stable Dual Band Reflection Type Polarization Converter And Its Applicatio	10.1109/wams54719.2022.9847890
+345433	Novel mixed grid-plate circular polarizers	10.1109/icmmt.2004.1411461
+345439	Novel X band Compact Waveguide Dual Circular Polarizer
+345447	A wideband single-layered circular polarizer with centrosymmetric dual-loop elements	10.1109/eumc.2016.7824582
+345543	210-365 GHz 90° Differential Phase Shifter for Wideband Circular Polarizer	10.1109/tthz.2022.3191851
+346952	Transmission-reflection phase modulation for antenna gain enhancement and RCS reduction based on polarization-selective 	10.1364/oe.562932
+347453	An Overview and State of The Art in Reconfigurable Antennas with Their Applications	10.1051/itmconf/20246904014
+347812	Digital Metasurface Reflectarray Antenna for 5G Millimeter Wave Applications	10.1109/ap-s/usnc-ursi47032.2022.9886491
+347839	Radar-Cross-Section Reduction Using Polarization Conversion Metasurface	10.1109/nrsc49500.2020.9235105
+347896	Linearly Polarized SIW Horn Antenna Integrated with MM for Gain Enhancement and Polarization Conversion	10.1109/nrsc.2019.8734654
+348314	Wideband Radar Cross Section Reduction Using Polarization Conversion Metasurface	10.1109/icmmt.2018.8563568
+348573	Machine Learning-Based Printed Lens Antenna With Graded-Index Metasurface for mmWave 5G NR N261 Mobile Communication App	10.1002/dac.70176
+348956	Paper-based Metasurface with Broadband RCS Reduction Based on Diffusion and Absorption	10.1109/icmmt52847.2021.9618298
+349294	Design of 3D Metamaterial Unit Cells for Broadband and Wide Field of View RCS Reduction	10.1109/ieeeconf35879.2020.9330272
+349439	Four-bit Phase-Coded Metamaterial Based on Honeycomb Electromagnetic Structure for Ultra-Wideband Scattering Manipulatio	10.23919/eumc61614.2024.10732779
+350191	A Compact Reconfigurable Millimeter-Wave Antenna Measurement System Based Upon an Industrial Robot	10.23919/amtap.2019.8906384
+361073	Radar Cross Section Reduction Based on Metasurface	10.1007/978-3-319-78130-3_3
+361102	Refinement and Unification of Checkerboard and Gradient Index RCS-Reduction Metasurfaces	10.1109/apusncursinrsm.2018.8608670
+361105	Phasor Representation Method for Synthesizing RCS-Reduction Metasurfaces	10.1109/apusncursinrsm.2018.8609064
+361108	Binary anisotropic coatings on a base of impedance metasurface for RCS reduction	10.1109/elmar.2016.7731795
+361119	Wideband RCS reduction using two dimensional phase gradient metasurface	10.1109/apcap.2017.8420342
+361141	Circularly-Polarized Broadband Planar Parabolic Reflector Antenna	10.1109/apmc46564.2019.9038847
+361179	Integrated Radiation and Scattering Performance of Metasurface Antenna Array	10.1109/icmmt.2018.8563271
+361183	Metal-only modulated metasurface antenna for Cubesat platforms	10.1109/apusncursinrsm.2019.8889163
+361202	Ultrathin broadband focusing metasurface for high-gain antenna application with high efficiency	10.1109/icmmt.2016.7762520
+361222	A Broadband Radar Cross Section Reduction Metasurface Based on Polarization Conversion and Scattering Cancellation	10.1109/csqrwc.2019.8799173
+361226	STUDY ON PERFORMANCE ANALYSIS OF POLARIZATION RECONFIGURABLE ANTENNA USING METASURFACE	10.34218/ijecet.10.1.2019.003
+361227	Broadband RCS Reduction Based on Parabolic-Phased Diffused Metasurface	10.1109/icmmt.2018.8563461
+361238	Linear-to-linear high directional antenna using transmission polarization metasurface	10.1109/piers.2016.7735131
+361244	Dual-band frequency-reconfigurable antenna with meandered-line-based metasurfaces	10.1109/apcap.2017.8420864
+361299	A microwave RCS reduction structure by antarafacial reflection design of gradient metasurface	10.1109/piers.2016.7735551
+361302	Focusing MSs for High-Gain Antenna Applications	10.5772/intechopen.79351
+361314	The diffusion conformal metasurface for wide-band RCS reduction of cylindrical target	10.1109/apcap.2017.8420767
+361390	A novel combination-type electromagnetic gradient metasurface for specular RCS reduction	10.1109/piers.2016.7735152
+361688	A Circularly-Polarized Frequency-Reconfigurable Antenna with Self-Complementary Metasurface	10.1109/nemo49486.2020.9343510
+361717	Broadband RCS Reduction Using Single Layer Random Coding Polarization Conversion Metasurface	10.1109/aces-china56081.2022.10065147
+361733	Ultra-Thin Conformal Metasurface for Backward RCS Reduction of Large Cylindrical Object	10.1109/icmmt45702.2019.8992058
+361749	A pattern reconfigurable antenna with metasurface based on UAV platform	10.1109/imws-amp54652.2022.10107118
+361774	Pixelated Checkerboard Metasurface with a Simplified Design Method	10.1109/apmc47863.2020.9331448
+361797	A Single-Layer Metasurface Antenna fed by Half Square Loop	10.1109/icmmt52847.2021.9618383
+361799	A 1-Bit Wideband Circularly Polarized Reflective Reconfigurable Metasurface with Sequentially Rotated Elements in Ku-ban	10.1109/imws-amp54652.2022.10106930
+361810	2-bit Digital Anisotropic Low-RCS Metasurfaces with Puzzles'-type Modules with Improved Diffusion Scattering	10.23919/eucap53622.2022.9769355
+361843	Toward improved prediction of RCS reduction bandwidth of checkerboard metasurfaces	10.1109/aps/ursi47566.2021.9704352
+361905	An integrated 2-bit metasurface array antenna with broadband low radar cross-section covering large incident angle space	10.1049/mia2.12251
+361932	AN ULTRA-WIDEBAND POLARIZATION CONVERSION META-SURFACE AND ITS APPLICATION IN RCS REDUCTION	10.2528/pierl19091003
+361935	Low-Cost, Low-Profile Wide-Band Radar Cross Section Reduction Using Dual-Concentric Phase Gradient Modulated Surface	10.3390/electronics10131552
+362012	Broadband Reduction of Monostatic and Bistatic RCS Using Blocks of 2-bit Anisotropic Meta-Coatings	10.1109/rsemw52378.2021.9494022
+362023	In-band Radar Cross Section reduction for electromagnetic window by simultaneously enhancing transmission and coding ref	10.1088/1361-6463/ac94dc
+362052	Novel Polarization Conversion Metasurface for Circularly Polarized Fabry-Perot Cavity Antenna	10.1109/iceict51264.2020.9334189
+362080	Composite polarization conversion metasurface and its application in integrated regulation radiation and scattering of a	10.7498/aps.69.20200797
+362183	Ku-Band Metal-Only Flat Metasurface Radar Antenna for Small Platforms	10.1109/usnc-ursi52151.2023.10237476
+362187	Bandwidth Enhancement of RCS Reduction Checkerboard Metasurfaces by Mutual Coupling Mitigation	10.1109/aces53325.2021.00156
+362191	Risley Prism-Inspired Beam Steering Reflectarray Antenna	10.23919/eucap57121.2023.10133697
+362216	Obtuse Dihedral Corner RCS Enhancement Technique Using Curved Active Phase Gradient Metasurface	10.1109/icmmt55580.2022.10022664
+362250	Design of Metasurface-loaded Filtenna for Applications in Radio Astronomy	10.1109/incap52216.2021.9726195
+362284	Pattern Reconfigurable Antenna using Programmable Metasurface	10.1109/aisp57993.2023.10134935
+362352	Wideband radar cross section reduction for a dual-band antenna based on a polarization conversion metasurface	10.1088/2040-8986/adc821
+362364	Phase Gradient Metasurface Rasorber for Combined Beam Steering and Absorption Capability	10.1109/usnc-ursi52151.2023.10237411
+362367	A single layered high-gain digital metasurface reflectarray antenna for millimeter wave applications	10.1002/mop.33898
+362388	Gain enhancement and side-lobe suppression of an X-band dual-polarized deployable mesh reflector antenna using a symmetr	10.23919/comex.2024xbl0170
+362389	Programmable Metasurface-Based Wideband Antenna for High-Gain Beam-Steering and Pattern-Reconfigurability Applications	10.23919/ursigass57860.2023.10265553
+362443	A low-profile and broadband multibeam antenna based on modulated impedance metasurface	10.1002/mop.33884
+362548	Novel Reconfigurable Fractal Antenna Design based Metasurface Layer for Modem Wireless Systems	10.1109/icracos53680.2021.9702037
+362556	Angle and Polarization Insensitive RCS Reduction Metasurface Based on Hybrid Mechanism of Polarization Conversion and Ab	10.1029/2024rs008052
+362586	Development of a compact metasurface antenna with reconfigurable pattern through mode combination technique for 5G mm-wa	10.1049/mia2.12515
+362613	Gaussian to flat-top beam shaping in an off-axis reflective scenario by a millimeter-wave metasurface.	10.1364/ao.511269
+362621	Graphene-Based Tunable Polarization Conversion Metasurface for Array Antenna Radar Cross-Section Reduction	10.3390/s24155044
+362629	An Efficient Design Method for Metasurface Antenna With Low In-Band RCS and Reconfigurable Scattering Fields	10.1109/tap.2025.3589737
+362644	Broadband RCS Reduction Using Circular Sector Structure	10.1155/2023/9669195
+362780	Design of Millimeter-wave Holographic Metasurface Antenna-in-package Based on LTCC	10.1109/irmmw-thz60956.2024.10697557
+362851	Meta-Wall Integrted Substrate Antenna for Millimeter-Wave Application	10.1109/ap-s/inc-usnc-ursi52054.2024.10686151
+362863	Design and Fabrication of a Metasurface for Bandwidth Enhancement of RCS Reduction Based on Scattering Cancellation	10.1587/transele.2023rep0002
+362866	Dual-band wide-angle beam steering thin film metasurface for satellite communication.	10.1364/oe.572058
+362885	Compact Integrated On-Chip MIMO Antenna with Reconfigurability for mmWave Frequencies	10.3390/s25041062
+362891	Amplitude-Reconfigurable Unit Cell in CLAF-SIW for Beamforming Applications at mmWaves	10.23919/eucap63536.2025.10999310
+362895	Single-substrate active metasurface for polarization reconfigurable omnidirectional antenna application	10.1063/5.0179057
+362909	A Lightweight 3D Printed Metasurface for Wideband RCS Reduction	10.1109/mapcon61407.2024.10923093
+362931	Low-Profile Dipole Antenna Integrated with Wideband Polarization Converter	10.1109/iwat64079.2025.10931158
+362942	Active and Passive Lenses From Coupled Square Ring Slots	10.1109/jmw.2024.3397552
+362944	A Near Field Polarization Reconfigurable Fully Metallic Metasurface With 3D Printed Pyramidal Horn Antenna for Millimete	10.1002/mop.70203
+363027	A Hybrid Mechanism Metasurface Based on Absorption and Phase Cancellation for Ultra-Wideband RCS Reduction	10.1002/adts.202400643
+363030	A High-Gain Terahertz Metallic Modulated Metasurface Antenna With a Wide Gain Bandwidth	10.1109/tthz.2025.3565204
+363049	Wideband Circularly Polarized Metasurface-Integrated Dipole Antenna for Bidirectional Applications	10.1155/ijap/2169177
+363054	Frequency selective binary metasurface with two high-selectivity transmission passbands and wideband RCS reduction.	10.1364/oe.575539
+363108	A Wideband Polarization-Insensitive Bistatic Radar Cross-Section Reduction Design Based on Hybrid Spherical Phase-Chessb	10.3390/coatings14091130
+363129	An ultra-wideband reflective polarization conversion metasurface and its application in RCS reduction	10.1080/02726343.2024.2370273
+363213	Design Process for a Dual Pattern Reconfigurable Antenna based on flip-chip Aluminum Gallium Arsenide (AlGaAs) PIN diode	10.1109/wpmc67460.2025.11351125
+363240	A Novel Frequency-Selective Polarization Converter and Application in RCS Reduction	10.3390/electronics14071280
+363477	The coding metasurface combined absorption and phase cancellation for 20 dB broadband RCS reduction	10.1007/s00339-025-08759-6
+363664	Implementation of ENG Metasurfaces for 5G Antenna Systems	10.1109/tmag.2025.3556991
+363718	Characterization of Confined Forward and Backward Surface Wave to Design Single-Feed Dual-Polarized Modulated Metasurfac	10.1109/lawp.2025.3565536
+363769	Optically Transparent Coding Metasurface With Dual-Polarization Conversion and RCS Reduction Characteristics	10.1109/access.2024.3498955
+364611	C-Band Multi-Beam Planar Lens Antenna Based on Frequency Selective Surface	10.1109/apusncursinrsm.2019.8888667
+364942	Ultra-wideband and low-loss linear-to-circular polarizer based on multilayer frequency selective surface	10.1007/s00339-020-04263-1
+364967	Ultra Miniaturised Wideband Linear-to-Circular and Linear-to-Cross Polarization Conversion Reflector with H-Dipole Loade	10.1109/wams57261.2023.10242914
+365361	A Near-Field Focused Lens Based on Multilayer Transmitarray	10.1109/access.2025.3567426
+371942	Common-Aperture Dual-Polarized Transceiver Antenna Systems for Millimeter-Wave Polarimetric Radar	10.7302/6125
+372358	Performance analysis of polarization reconfigurable Antenna using Metasurface	10.1109/iccc.2015.7432932
+374204	A low-profile frequency- and pattern-reconfigurable metantenna for UAV joint RadCom systems	10.1016/j.aeue.2024.155462
+375492	Advancements in Antenna Systems for B5G and 6G Applications	10.5772/intechopen.1005483
+376638	Wideband Reconfigurable Linear-Linear and Linear-Circular Polarizer/Reflector Integrated With RF PIN Diodes for X/Ku/Ka-	10.1109/wams57261.2023.10242908
+377278	26 GHz Band Beam-Steered Antenna for Mm-Wave 5G Systems	10.23919/eumc50147.2022.9784176
+377450	A planar feed for SOTM Ka-band lens antennas	10.1109/aps.2015.7304499
+377648	on Machine learning assisted k-means++ clustering based phase quantization method for enhanced gain reflectarray design	10.1016/j.aeue.2025.156110
+377801	A Low RCS Meta-reflector	10.1109/incap47789.2019.9134465
+377804	Performance evaluation of novel technologies for terahertz reflectarrays	10.1109/eumic.2015.7345152
+377879	Low-Profile True-Time Delay Based Electronically Reconfigurable Leaky-wave Antennas	10.1109/ieeeconf35879.2020.9330384
+377902	Liquid Crystal-Based Reconfigurable Reflectarray Cells for 5G Systems	10.1109/icecom48045.2019.9163615
+377922	Ku band transmitarray lens for microwave applications	10.1016/j.aeue.2010.01.002
+378093	An Angularly Stable Wideband Low Profile Single-Layer Linear to Circular Polarization Converter for Millimeter Wave Sate	10.23919/eucap60739.2024.10501212
+383945	Novel X-Band Waveguide Dual Circular Polarizer	10.2528/pierc16040713
+383958	An Improved Dovetail Shape Circular Polarizer	10.1109/csrswtc56224.2022.10098327
+383982	A Low-Insertion-Loss Circular Polarizer Based on Frequency Selection Surface	10.1109/icmmt.2018.8563860
+384009	An improved type of TEn mode circular polarizer	10.1109/isape.2016.7834085
+384178	Design of Wideband Quad-Ridge Waveguide Polarizer	10.1109/ciss60136.2023.10379971
+384318	Performance Analysis of Switchable Linear-to-Circular Polarizer in Finite Array and Conformal Configurations	10.1109/piers-spring66516.2025.11276522
+385828	Fully Metallic Metamaterial Polarizer with 3D Printed Circular Polarised Pyramidal Horn Antenna for Millimetre Wave Appl	10.1109/mapcon58678.2023.10463897
+385832	Advanced Satellite Communications	10.31031/aes.2020.01.000505
+385906	Metamaterial Phase-Shifter Utilizing a Compliant Mechanism Approach	10.1109/usnc-ursi52151.2023.10237865
+386060	Beamwidth Enhancement Resonator Antenna for Wide-Angle Scanning Phased Array	10.1109/imws-amp57814.2023.10381404
+386753	Ultra-Light Broadband RCS Reduction Stereo Metamaterial Based on Scattering Cancellation	10.23919/aces48530.2019.9060624
+386793	Single Feed Dual Beam Antenna using Metamaterial Surfaces for Near-Field Phase Manipulation	10.1109/aps/ursi47566.2021.9704494
+387589	Metamaterial-Inspired Phased Array with High-Gain Beam-Steering for Future Cellular Networks	10.1109/array58370.2024.10880398
+387955	Improving inteligent reflective surface efficiency using ENG-metamaterials and L-shaped patch antennas in a dynamic radi	10.21303/2461-4262.2025.003914
+388204	Circularly polarised lenses reduce gate flaps in sparse arrays	10.1109/apcap56600.2022.10069408
+388346	Steerable and compact antenna using a cavity-based metamaterial	10.1109/mms.2011.6068569
+388695	Design and Analysis of a Miniaturized-Metamaterial-Based Monopole Antenna for Ultra-Wide Band Wireless Communication Sys	10.48084/etasr.10710
+389109	Broadband polarization conversion metasurface for RCS reduction	10.1049/cp.2018.1176
+389241	Machine Learning-Enhanced Asymmetric CPW-Fed Dual Band Antenna for Wireless Applications	10.1109/dicct64131.2025.10986529
+389344	Predicting Parameters of the Metamaterial Antennas based on Machine Learning Model	10.1109/apcap62011.2024.10881606
+389616	Design of a Multiband Antenna Using Auxiliary Classifier Wasserstein Generative Adversarial Network for IoT Applications	10.1002/dac.6041
+390194	Regression Analysis of Metamaterial Antenna using Decision and Extra Tree Regressors	10.1109/mosicom59118.2023.10458829
+391225	A Survey on Beam Steering Techniques in Printed Antennas	10.3991/ijes.v9i2.21691
+397700	Offset semi-parabolic nanoantenna made of a photonic crystal parabolic mirror and a plasmonic bow-tie antenna.	10.1364/ao.53.006771
+408544	A Polarization-Reconfigurable Metasurface Antenna	10.1109/iwem.2019.8887909
+408548	A compact dual-band dual-mode metasurface-enabled antenna	10.1109/apusncursinrsm.2017.8073279
+408556	Circularly polarized metasurface antennas	10.1109/aps.2012.6349389
+408567	A cylindrical metasurface antenna	10.1109/apusncursinrsm.2017.8073015
+408611	Millimeter-Wave High-Gain Ridge Gap Beam Steerable Antenna for 5G wireless Networks	10.1109/antem.2018.8572923
+408669	Metasurfaced waveguide antenna with polarization rotation	10.1002/mop.30472
+408713	Wideband Radar Cross Section Reduction Using 1-bit Coding Metasurface	10.1109/apmc46564.2019.9038771
+408726	Metasurface based on square-ring for ultrawideband RCS reduction	10.1109/apcap.2017.8420770
+408729	Dual Beam High Gain Antenna for 5th Generation Communication System using Metasurface Lens	10.1109/apcap47827.2019.9472134
+408747	Generic antenna design using metasurfaces	10.1109/antem.2016.7550207
+408750	FURTHER WIDEBAND RCS REDUCTION ON METASURFACE BY INTRODUCING A PHASOR INTERFERENCE ELEMENT	10.2528/pierc17061305
+408768	A Metasurfaced Pyramidal Horn Antenna for Circularly-Polarized Applications	10.1109/apcap.2018.8538036
+408831	Radar Cross Section reduction based on Gravitational Search Algorithm optimized metasurface	10.1109/icmmt.2016.7761759
+408884	Low-RCS frequency reconfigurable antenna with polarization conversion metasurface and phase tunable reflector	10.1109/apusncursinrsm.2017.8073003
+409348	Consideration of a One-Dimensional MACKEY Array	10.1109/iwem52897.2022.9992296
+409397	Frequency Independent Method for RCS Reduction of Dihedral Corners Using Metasurfaces	10.1109/apusncursinrsm.2019.8889101
+409422	Radar Cross Section Reduction of Coding Metasurfaces	10.1109/icmmt52847.2021.9618336
+409475	Scanning Enhanced Low-profile Broadband Phased Array Using Metasurface	10.1109/icmmt49418.2020.9387003
+409476	Ultra-Wideband RCS Reduction Using Polarization Conversion Metasurfaces	10.1109/icee50131.2020.9261054
+409493	Broadband Metasurface Antenna with Low Cross-polarization Based on Characteristic Theory	10.1109/iws52775.2021.9499483
+409538	Non-resonant broadband RCS reduction based on the patch distribution of a phase gradient metasurface.	10.1364/ao.478353
+409547	Large-angle Beam-scanning Phased Array Designs Based on the Metasurface	10.1109/iceict53123.2021.9531318
+409553	Dual-Wideband Metasurface for Radar Cross Section Reduction	10.1109/aces-china56081.2022.10064759
+409557	Random Phase Gradient Metasurface for Broadband RCS Reduction	10.1109/tencon.2019.8929656
+409570	A high gain parabolic antenna based on gradient metasurface	10.1109/apcap47827.2019.9472114
+409576	A Dual-frequency Dual-beam Antenna Based on Metasurface	10.1109/ucmmt53364.2021.9569937
+409582	Polarization Conversion Metasurface Antenna Based on Characteristic Mode Analysis	10.1109/iws55252.2022.9977579
+409593	A 1-bit High-Gain Flexible Metasurface Reflectarray for Terahertz Application	10.1109/iwmts49292.2020.9166152
+409609	A Low-RCS Metasurface Antenna with Wide Reconfigurable Frequency Band	10.1109/icmmt55580.2022.10023383
+409612	Wide-angle Scanning Magneto-electric Dipole Antenna Array Based on Metasurface	10.1109/imws-amp54652.2022.10107166
+409639	A Hybrid Chessboard Polarization Conversion Metasurface for Wideband RCS Reduction	10.1109/csrswtc50769.2020.9372731
+409652	Coding Metasurface for Radar Cross Section Reduction	10.1109/iicspi51290.2020.9332391
+409678	A Broadband, Dual-Linear Polarization- Reconfigurable Metasurface Antenna with Characteristic Mode Analysis	10.23919/eucap51087.2021.9411093
+409707	Pattern Reconfigurable Metasurface Antenna with Five States	10.1109/ieee-iws.2019.8803910
+409756	Electro-Mechanically Tunable Meta-Surfaces for Beam-Steered Antennas from mm-Wave to THz	10.23919/eumc48046.2021.9338142
+409766	Bidirectional Multi-Beam Transmit-Folded-Transmit Antenna Based on Polarization Rotating Metasurface	10.1109/apcap56600.2022.10069233
+409790	Design and Optimization of 3D Meta-Volumes for Complementary Phases Enabling Wide Field of View RCS Reduction	10.1109/ap-s/usnc-ursi47032.2022.9886476
+409823	Metasurface Inspired Pattern Reconfigurable Antenna	10.1109/ieee-iws.2019.8804018
+409842	Broadband Adjustable Gain Bidirectional Radiation Antenna Based on Polarization Rotating Metasurface	10.1109/icmmt55580.2022.10023419
+409858	Design of Polarization Reconfigurable Antenna Based on Metasurface	10.1109/icct52962.2021.9657855
+409882	Tutorial: Reconfigurable Transmitarray Antenna Using Metasurface	10.5515/kjkiees.2020.31.8.002
+409883	On the effect of array size on the radar cross section reduction bandwidth of checkerboard metasurfaces	10.1515/freq-2022-0021
+409884	1-bit and 2-bit Aperiodic Metasurfaces for RCS Reduction and EM Wave Diffusion	10.1109/icmmt55580.2022.10023255
+409886	A Metasurface for Boardband RCS Reduction	10.1109/ieeeconf35879.2020.9329663
+409888	Wideband and Wide-Angle Millimeter-Wave Scanning Phased Array Based on Metasurface for 5G Applications	10.1109/iceict53123.2021.9531135
+409916	Beam-Steerable Antenna Array with Metasurface at Millimeter Wave Frequency Range	10.1109/inmic48123.2019.9022785
+409920	Ultra-broadband function-integrated stealth antenna based on asymmetric transmission metasurface	10.1002/mmce.23332
+409945	A Single User Millimeter Wave Massive MIMO System using Defected Ground Structure and Metasurface Antenna Arrays	10.1109/siu53274.2021.9477798
+409994	A Metasurface-Enabled Lens Antenna Demonstrating Electromechanical Beam-Tilting for 5G Applications	10.1109/ncc55593.2022.9806743
+409996	Radiation-Scattering-Integrated Design of Multi-Functional Metasurfaces Based on Antenna-Embedded Substrates	10.3389/fmats.2021.806597
+410143	Design of a Metasurface for a Circularly Polarized Antenna by Using Characteristic Mode Theory	10.1109/aps/ursi47566.2021.9704430
+410162	Multi-Beam Reflectarray for Future High Throughput Satellites	10.1109/usnc-ursi52151.2023.10237405
+410172	Design of Low Scattering Microstrip Antenna Based on Phase Gradient Metasurface	10.1109/icmmt52847.2021.9618555
+410196	A Wideband High Gain Circularly Polarized Metasurface Horn Antenna	10.1109/csrswtc56224.2022.10098295
+410197	Pattern Reconfigurable Metasurface Antenna Based on Characteristic Mode Analysis	10.1109/apemc53576.2022.9888297
+410198	Design of Single Layer Optically Transparent Reflectarray for 5G Outdoor and Indoor Coverage Enhancement	10.1109/csrswtc60855.2023.10427493
+410222	RCS Reduction of Slot Antenna Array Using Coding Metasurfaces	10.1109/aps/ursi47566.2021.9704454
+410234	Metasurfaces Meet Characteristic Modes	10.23919/eucap60739.2024.10501050
+410240	Low profile Ultra Wide Band RCS reduction for Ku, K & Ka band using Polarization Rotation Reflective Surface	10.1109/wiecon-ece60392.2023.10456474
+410272	A Compact Beamsteering Metalens Array Antenna with Circularly Polarized Phased Array	10.1109/aps/ursi47566.2021.9704293
+410288	A Metasurface Based on Absorption and Phase Cancellation for RCS Reduction	10.1109/mape62875.2024.10813845
+410311	A Liquid-Based Reconfigurable Fabry-Perot Cavity Antenna for Beam Steering	10.1109/apcap59480.2023.10470097
+410313	Motion Recognition Usingdual-layer Passive mm-Wave Reflectarray for a Smart Toilet	10.1109/apmc57107.2023.10439887
+410319	Beam Tilting Phase Gradient Metasurface for mm-Wave Antenna	10.1109/mapcon61407.2024.10923509
+410334	Low-RCS Low-Profile Patch Antenna Using Polarization Conversion Metasurface	10.23919/aces-china60289.2023.10249613
+410355	Bandwidth Enhancement of RCS Reduction by Metasurfaces Based on Scattering Cancellation	10.1109/iceaa57318.2023.10297920
+410357	A Checkerboard Metasurface Based on Staggered Triangular Arrangement for RCS Reduction	10.1109/ap-s/usnc-ursi47032.2022.9886256
+410360	160 GHz Millimeter-wave Huygens Beam-forming Transmit Arrays for Fixed Radio Link Communication Systems	10.1109/iwem58222.2023.10234959
+410391	A Low-Scattering Microwave Antenna with Reconfigurable Frequency Band	10.1109/imws-amp57814.2023.10381336
+410404	Millimeter-wave Wide-angle Scanning Phased Array Using Metasurface Structure and Simple Decoupling Structure	10.1109/iws55252.2022.9978056
+410416	An X Band Beam-Steering Reflectarray Antenna Based on 1-Bit Reconfigurable Metasurface	10.1109/icmmt61774.2024.10671971
+410432	Wideband Dual-polarized Programmable Metasurface for Tunable RCS Reduction	10.1109/icfeict59519.2023.00075
+410442	K/Ka-Band Full-Duplex Satcom ESA Using a Varactor-Based Metasurface Aperture	10.23919/eucap57121.2023.10133476
+410446	Design of a Conformal Ultra-thin Metasurface for Broadband RCS Reduction of Radar Targets	10.1109/ap-s/usnc-ursi47032.2022.9886860
+410470	Ultrawideband and Wide-Angle RCS Reduction of Antenna Array Using Dual-Layer Miniaturized Polarization Conversion Metasu	10.1109/lawp.2025.3610126
+410476	Holographic Stealth Antenna Based on Resonant Absorbing Metasurface	10.1109/piers62282.2024.10618232
+410479	Ultrawideband low RCS metasurface based on optimized multielement phase cancellation and diffusion reflection	10.1088/1402-4896/ad9a17
+410493	A metasurface with shared perforating holes for ultra-wideband RCS reduction	10.1007/s00339-023-06855-z
+410500	Low Profile Wideband Scanning Antenna in Ka-band Based on Fully Metallic Metasurfaces	10.1109/metamaterials54993.2022.9920906
+410507	Machine-Learning-Based Optimization for Wideband Metasurface Mosaic Antenna	10.23919/eucap60739.2024.10501248
+410518	Modulated Metasurface Antennas with Enhanced Broadband Response	10.23919/eucap51087.2021.9411031
+410523	Wideband 2-D Beam-Scanning Phased Array Based on Metasurface Elements	10.23919/eumc61614.2024.10732603
+410533	Metasurface with two-dimensional gradient-index phase distribution constructed by rotation ellipse elements for backward	10.1080/02726343.2024.2408379
+410545	Coupled Resonator Configuration for Enhanced Reflectarray Magnitude and Phase Control	10.23919/eucap57121.2023.10133165
+410547	3D Conformal Metasurfaces for RCS reduction of 3D Targets at Microwave Frequencies	10.1109/icmmt58241.2023.10276719
+410548	A wideband low-radar cross section circularly polarized holographic antenna based on hybrid metasurface	10.1002/mmce.22917
+410560	Wideband Dual-Polarized Metasurface Antenna for 5G Millimeter-Wave Applications Using Characteristic Mode Analysis	10.1109/icmmt58241.2023.10277123
+410566	360° Beam-Steerable Pattern- and Frequency-Reconfigurable Antenna with 3D Printed Dielectric Lens	10.1109/apmc52720.2021.9661972
+410591	Improving Performance of Metasurfaces-based Beam-Steering 2D-Leaky Wave Resonant-Cavity Antennas	10.23919/eucap57121.2023.10133282
+410635	A 2-Bit Absorptive Pancharatnam-Berry Coding Metasurface for RCS Reduction	10.1007/s11468-024-02650-5
+410669	Anisotropic Impedance Cylindrical Metasurface for Self-Adaptive Cancellation of Scattering of TE, TM and Circular Polari	10.1109/rsemw58451.2023.10202107
+410678	Phase Gradient Metasurface Radome Offering Beam Angle Translation and Wideband Absorption	10.1109/lawp.2024.3416709
+410694	Design and Analysis of a Multiband Reflectarray Metasurface for 5G High Band IoT Networks	10.1109/honet67928.2025.11318514
+410726	Study of Additively Manufactured Channelized Ka-Band Metasurface Elements for Deployable Antennas	10.1109/wisee61249.2024.10850368
+410732	A Reconfigurable Phase Gradient Metasurface Rasorber Offering Enhanced Beam Steering Capability and a Tuneable Transmiss	10.23919/eucap60739.2024.10500966
+410740	A Microstrip Antenna Achieves Dual Polarization Conversion by Rotating Metasurface	10.1109/access.2024.3452974
+410793	Theoretical Analysis and Design of Metasurface Antennas for Wide Beamwidth and Dual Circularly Polarized High Gain	10.1109/tap.2025.3560197
+410801	Novel Wideband Single-Layered Substrate Linear-to-Circular Metasurface Enabled Transmission Type Polarizer for K-/Ka-Ban	10.23919/apmc55665.2022.9999948
+410901	A Novel Method for the Low-detectable Dihedral Corner Utilizing Phase Gradient Metasurface based on Phase Cancellation M	10.13052/2023.aces.j.380406
+410923	A restrictive design strategy of diffuse metasurfaces based on fibonacci sequences for RCS reduction	10.1016/j.rinp.2024.107652
+410932	Design of Broadband and Ultra-Wide-Angle Low-RCS Open-Ended Cavity Based on Phase Cancellation	10.1155/2023/9958074
+410955	A WIDEBAND POLARIZATION CONVERSION CODING METASURFACE FOR MONOSTATIC RADAR CROSS SECTION REDUCTION OF HIGH ALTITUDE AERO	10.2528/pierc22042704
+411136	A Novel Metasurface Antenna with Reconfigurable Radiation and Scattering Performance	10.1109/iceict61637.2024.10671045
+411217	An Ultrawideband Stacked Structure Metasurface Incorporating Rotational Slots for the Reduction of Backward RCS	10.1155/mmce/3956474
+411226	Optically Transparent Reflectarray Based on Integrated Ferroelectric Devices for Real-Time Phase Control	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266855
+411265	A single layer 1-bit ultra-wideband conformal metasurface for RCS-reduction with polarization conversion	10.1088/1361-6463/ad9bc5
+411278	Passive Dual-Band Shared-Aperture Reflective Metasurface with Large Frequency Ratio for Sub-6 GHz/mmWave Band Communicat	10.1109/ap-s/inc-usnc-ursi52054.2024.10685991
+411340	Design of Wideband Metasurface Structure with the Aid of Bottom-Up Optimization	10.1109/iceaa61917.2024.10701815
+411375	Wideband and high gain mmWave antenna with phase gradient metasurface	10.11591/eei.v14i2.7840
+411423	Effective modeling of metasurface-loaded circularly polarized dielectric resonator-based MIMO antenna for sub-6.0-GHz ba	10.1002/dac.5738
+411459	Multi-polarized Fabry-Pérot resonator cavity using multilayer partially reflective metasurface in X-Band	10.1209/0295-5075/ad0953
+411466	Empowering Future 6G Wireless Networks With Transmitarray Antennas: A Review	10.1109/tap.2025.3618756
+411483	Broadband Dual Circularly Polarized Transmit Reflect Sparse Metasurface With Independent Bidirectional Quad-Beam	10.1109/lawp.2024.3519443
+411484	Design, Realization, and Testing of an Adaptable Folded Parallel Plate Waveguide Feeding Network	10.1109/ojap.2024.3468034
+411493	Low-radar cross section wideband circularly polarized patch antennas by controlling scattering and surface wave propagat	10.1063/5.0194973
+411671	Mutual Coupling-Aware Hybrid Beamforming for Densely Packed MIMO Metasurface	10.1109/twc.2026.3663602
+411698	Broadband and Wide-Angle Radar Cross-Section Reduction of Dihedral Corner Reflectors Based on the Chessboard Metasurface	10.1002/adem.202500471
+411705	Quad-polarization multi-beam folded transmitarray in Ku-band.	10.1364/oe.568744
+411719	Shared aperture dual-mode wideband metasurface system for in-band full-duplex millimeter-wave communications	10.1063/5.0277880
+411812	Polarization converter integrated millimeter wave MIMO antenna for dual CP generation	10.1088/1402-4896/ad7541
+411819	Characteristics Mode Analysis of a Unit-Cell and A 3×3 Finite Metasurface Design for IoT Applications in the mm-wave Ban	10.1109/iotsms62296.2024.10710308
+411852	Multi-Bit Coding Polarization Conversion Metasurface for RCS Reduction	10.1002/mop.70199
+411969	Unveiling New IoT Antenna Developments: Planar Multibeam Metasurface Half-Maxwell Fish-Eye Lens with Wavelength Etching	10.3390/electronics13112035
+412005	Bi-Directional Fabry-Perot Cavity Antenna Based on Polarization-Dependent Transmit-Reflect Metasurface	10.3390/s25216642
+412019	Polarization-controlled coding metasurface with phase cancellation and diffusion for enhanced radar cross section reduct	10.1038/s41598-025-22248-z
+412233	Active transmitarray antenna based on near-zero-index metalens	10.1109/aps.2014.6904944
+412292	Wideband Radar Cross Section Reduction via Symmetrical Slotted Unit Cell Based Metasurface	10.1109/wams64402.2025.11158171
+412351	Efficient Reflectarray Analysis Using Dispersive Debye FDTD and Surface Susceptibility Model	10.1109/lawp.2025.3592279
+412394	Binary Holography Based Circularly Polarized Modulated Metasurface Antenna	10.1080/03772063.2025.2489046
+412401	Enhanced Beam Focusing in Two-Dimensional Leaky-Wave Antennas Through Phase Modulation Metasurface for Satellite Communi	10.1109/ams63679.2025.10937856
+412465	3-D Printed Dual-Band Dual-polarized Metalens Antenna	10.1109/imws-amp57814.2023.10380990
+412466	A Versatile Design Method Applied to Conformal Metasurface Array Antenna	10.1002/mop.70134
+412512	An optimized coding polarization conversion metasurface with a transmission window for RCS reduction	10.1007/s00339-025-08389-y
+412517	Wide-Angle Scanning and High-Isolation Millimeter Wave Antenna Arrays Based on Metasurfaces	10.23919/eucap63536.2025.10999672
+412527	A Novel Approach: Achieving More Than ±90° Half-Power Beam Coverage in Millimeter-Wave Antenna Arrays	10.1109/iwem65640.2025.11167980
+412699	Dual polarization scattering reconfigurable integrated coded metasurface antenna based on a rotating adjustable resistor	10.1364/oe.555509
+412762	A Wideband Pattern Reconfigurable Antenna Using Transmissive Coding Metasurface	10.1002/mop.70327
+414103	A Novel Filtering Phase Shifter with a 180-Degree Phase Shift Using Switchable Electric/Magnetic Coupling	10.1109/wamicon64429.2025.11004112
+414367	An Ultrathin Linear-to-Circular Polarization Converter with Wide Axial Ratio Bandwidth	10.1109/apmc46564.2019.9038331
+414409	Circular-to-linear polarization converter based on composite via-coupled patch frequency selective surfaces	10.1007/s00339-018-1951-4
+414681	Novel Dual-mode Reconfigurable Polarizer for Wideband Linear-Circular Transmission and Reflection Operating in Same Freq	10.1109/mapcon58678.2023.10464082
+415118	A Wideband Filtering Linear-to-Circular Polarization Converter for Ka-Band Satellite Communication	10.23919/eucap60739.2024.10501654
+417567	Passive and active reconfigurable resonant metamaterial cavity for beam deflection	10.1109/aps.2007.4396661
+423122	Compact Heterogeneous Integration for Next Generation High Frequency Scalable Array with Miniaturized and Efficient Powe
+423617	High gain flat antennas for Ka band SATCOM	10.1049/cp.2017.0249
+431685	Design and Implementation of a 2.4-GHz Fully Integrated Butler Matrix for Smart Antenna System	10.15866/irecap.v13i1.22234
+431845	Ultrawideband Polarization Conversion Metasurface with Wide Incidence Angle Suitable to Reduce RCS of Planar and Curved 	10.2528/pierm23111203
+433054	Machine Learning Assisted Optimization of Dielectric Resonator based mm-Wave MIMO Antenna for 5G Communication Systems	10.21203/rs.3.rs-2245935/v1
+433080	Inverse Design of Broadband AMC Metasurface for RCS Reduction Using Simulated Annealing	10.20944/preprints202502.0819.v1
+433167	A filtering polarization conversion electromagnetic surface for simultaneous RCS reduction and transmission	10.1016/j.rinp.2024.108064
+433481	Design of Sectional Antenna for High-Speed Data Transmission in 6G Applications	10.18280/mmep.120511
+435810	Low-Cost Liquid Crystal Based Reflectarray Antenna for Indoor Wireless Localization Applications Operating in the Ka-Ban	10.1109/usnc-ursi52151.2023.10238161
+435817	Transient Far-Field Radiation of Reconfigurable Liquid Crystal Reflectarray Antennas	10.1109/isap62502.2024.10846525
+435867	Near-Field Phase Transforming Structures for High-Performance Antenna Systems	10.1109/ap-s/usnc-ursi47032.2022.9886520
+436165	Analytic Design Of Dual-Band, Dual-Polarized Lp-to-Cp Polarization Converters	10.23919/eucap48036.2020.9135304
+436265	A Transmitted Cross-Polarization Converter Based on the Stripline Filter	10.1109/mape53743.2022.9935170
+436476	Errata to “Folded Multilayer Microstrip Reflectarray With Shaped Pattern”	10.1109/tap.2006.873931
+436941	Reconfigurable Slotted Antenna Inspired by Multidimensional Modulation	10.1109/imws-amp49156.2020.9199649
+437287	Gain Enhancement Planar Lens Antenna based on Wideband Focusing Gradient Meta-surface	10.47037/2020.aces.j.360605
+437469	Experimental Demonstration of a Dielectric Dome Antenna with Reduced Profile and Wide Scanning Capability	10.23919/eumc.2019.8910864
+444945	Low-Profile Multibeam Beam-Scanning Antenna for Vehicular Radar Systems	10.23919/eucap60739.2024.10501363
+446487	A Low Profile Meander Line Circular Polarizer for Wideband Applications	10.1109/icmmt.2018.8563496
+446492	A Broadband Q-band Dual-Circular Polarizer for Millimeter-Wave VLBI Observations	10.1109/irmmw-thz.2019.8874182
+446536	Circularly polarized wave beamforming using one-dimensional Fresnel zone plate	10.1002/mop.31731
+446547	A Wideband Linear-to-Circular Polarizer based on Hexagonal FSS on PDMS Substrate for CubeSats	10.1109/iceict53123.2021.9531328
+446625	Dual-Function Meander Line Circular Polarizer in C band	10.1109/itoec.2018.8740434
+446635	Development of Switchable Linear-to-Circular Polarizer Using Reflective Electromagnetic Surface	10.1109/isap62502.2024.10846521
+446649	Compact circular polarizer based on cross-shaped slot for high-power microwave applications.	10.1063/1.5140258
+446737	Design of millimeter wave broadband polarization reconfigurable horn antenna based on elliptical waveguide polarizer	10.1002/mop.34210
+446744	An online tunable TE11 dual-circular polarizer applied for modern high-power radar system	10.1063/5.0181461
+446805	Broadband polarization-adjustable antenna realized by waveguide circular polarizers.	10.1063/5.0209806
+446940	Development of a wideband receiver for dual-band and dual-polarization observations in 230 and 345 GHz bands	10.1117/12.3018561
+446946	Evaluation on Performance Efficiency of Switchable Reflective Electromagnetic Surface for Linear-to-Circular Polarizer	10.1109/smartnets65254.2025.11106389
+449863	Small-sized metamaterial feeding system combined polarization-reconfigurable antenna	10.1109/isanp.2017.8228849
+449903	Wideband Coding Metamaterial with Polarization Insensitivity	10.1109/comcomap46287.2019.9018799
+450927	A Novel Metamaterial- Integrated Compact Multiband Antenna with Wideband Characteristics Using Intelligent Optimization 	10.1109/iatmsi68868.2026.11466132
+451129	AI modelling-based reconfigurable dual band antenna for GPS and ISM bands with metamaterial superstrate for high gain ap	10.1007/s42452-025-07892-4
+452269	High-Gain Wide-Spatial-Coverage Multi-Beam Antenna Design	10.1109/ucmmt67044.2025.11287689
+452694	Holographic Reflectarray Using Dielectric Perforated Metamaterial	10.1109/nrsc61581.2024.10510519
+452847	Metamaterial-Loaded Pattern Reconfigurable Dielectric Resonator Antenna for 5G Multi-Beam Base Station Applications	10.1109/iws55252.2022.9977898
+452937	Low-Profile Chessboard Metasurface for Monostatic and Multistatic Radar Cross Section Reduction	10.1109/access.2026.3668119
+453239	Machine Learning Driven Design and Optimisation of a Dual-Band SRR Metamaterial Antenna for Emerging IoT Platforms	10.5755/j02.eie.44087
+453439	Comprehensive Review on Performance Analysis for Satellite Communication MIMO Over Terrestrial Communication MIMO	10.1002/sat.70035
+454888	Circularly Polarized Beam-Steering Antenna Composed of Metacurl and Metaloop Elements	10.1109/ieeeconf35879.2020.9330160
+455715	Machine Learning-Driven Inspired MTM and Parasitic Ring Optimization for Enhanced Isolation and Gain in 26 GHz MIMO Ante	10.3390/mi16101082
+455764	Characteristics of Antenna Resonant Frequency Based on Magnetic Anisotropy Axis	10.29279/jitr.k.2024.29.3.11
+457400	A Spray-on Reconfigurable Reflectarray Element Using Polymer Dispersed Liquid Crystal	10.23919/eucap63536.2025.10999874
+457428	A Beam Scanning Phased Array Element Based on Reconfigurable Broadband Metasurface	10.1109/icmmt65948.2025.11188753
+457439	A Transmitarray with Metamaterial for Beamforming in Ka-Band	10.1109/icmmt.2018.8563895
+457481	Subwavelength 8 × 8 Butler Matrix With Pixel Metamaterial for Space Limited Systems	10.1109/lmwt.2025.3552854
+457757	A Study on Enhancing Channel Estimation in Vehicular Communications: Metamaterial-Enhanced Microstrip Antennas	10.24113/ijoscience.v9i9.510
+457957	Observing a mm-Wave Metamaterial Lens from the Perspectives of Near-to-Far Field and CATR	10.23919/amta58553.2023.10293520
+458171	A Broadband 1-Bit Three-dimensional Reconfigurable Metamaterial for RCS Reduction in the C and X Bands	10.1109/imws-amp62793.2024.10966770
+458263	Printed Array Antenna with Metasurface Using Superstrate Technique for IOT Applications	10.1109/wams64402.2025.11158983
+458270	Planar Meta-Lens-Enabled High-Gain Circularly Polarized Fixed-Beam Antenna for Wideband IoT Applications at Millimeter-W	10.1109/iotsms68530.2025.11408532
+459891	Design of Twin-slot Radiator Beam-Forming Antenna Using Metasurface	10.1109/wispnet54241.2022.9767136
+460039	Dual-Band RCS Reduction Metamaterials Based on Combining Structures	10.1109/iceict.2019.8846320
+460146	A Novel Research of Coding Met surface for Ultra-Broadband RCS Reduction	10.12783/dtetr/eeec2018/26869
+460189	Concatenated Metamaterial Surfaces Making 5G Mobile Antenna Signals Strong	10.1109/antem64578.2025.11114228
+460287	A system-by-design approach for the synthesis of metamaterial printed WAIMs	10.1109/aps.2015.7304904
+462263	Enhancement of beamforming antenna array using a CSRR metasurface for satellite applications	10.1109/metamaterials.2015.7342592
+462354	Antenna technology for satellite communications	10.1049/pbcs068g_ch21
+462545	MIMO Array Decoupling with Metamaterial Structure in Joint Communication and Sensing System	10.1109/ap-s/inc-usnc-ursi52054.2024.10686339
+462765	Radar Applications of a Prototype Dual-Band Metamaterial and Metasurface Antenna	10.1109/rapid54473.2023.10264729
+462826	Low RCS patch antenna based on the metasurface composed of 3-bit coding linear polarization conversion elements
+463075	Enhanced Prediction of Gain and Bandwidth for Metamaterial Antenna Using Machine Learning and Metaheuristic Optimization	10.7212/karaelmasfen.1779178
+464826	Compact Multi-beam Antennas for Full-azimuth and Hemispherical Scan Coverage	10.1109/piers55526.2022.9792907
+464882	Uneven-layered Metamaterial Tile for Ultra-wideband RCS Reduction	10.1049/cp.2018.0559
+464973	Sector Antenna Design for Cellular Networks: Challenges and Solutions	10.1109/cama65664.2025.11335183
+465199	Active Radial Transmission Lines as Phased Arrays for Massive MIMO	10.1109/rws.2019.8714242
+501641	Design of W-band Broadband Antenna Arrays for Heterogeneous Integration	10.1109/imws-amp66175.2025.11136324
+508422	Suppression of Angular Side-Lobes in Drone-Borne SAR Tomography	10.1109/piers-spring66516.2025.11276844
+518150	Metasurfaces for Radar Cross-Section Reduction	10.1109/comcas44984.2019.8958162
+518355	Monostatic RCS Measurement of Metasurfaces Using Multi-Layer Ceramic Capacitors	10.1109/cama.2018.8530578
+518380	Modeling of anisotropic binary structures with impedance metasurfaces for RCS reduction	10.1109/apcap.2016.7843244
+518516	Theoretical design considerations for dual circularly-polarized broadside beam metasurface antenna	10.1109/eucap.2016.7481263
+518628	Novel high-efficiency high-order-mode cavity-backed array antenna using metasurfaces with complemental boundaries	10.1109/apcap.2017.8420959
+518698	Ultra-wideband and Polarization-insensitive RCS Reduction Digital Metasurface Design	10.1109/isape.2018.8634309
+518706	Wideband Polarization Reconfigurable Antenna with Metasurface	10.1109/apusncursinrsm.2018.8609252
+518759	A phase random metasurfaces based on hexagon patch with semi-circular slot	10.1109/iwem.2017.7968772
+518806	Study on the scattering property of gradient index metasurfaces with H-shaped patches	10.1109/isape.2016.7834065
+518812	Comparison of near-field transforming metasurfaces and inhomogenous and anisotropic lenses for low-profile transmitarray	10.1049/cp.2018.0691
+518814	Dual-pol metasurface antenna supporting transverse magnetic and electric surface waves	10.1109/aps.2016.7695758
+518898	Design of multi-band metasurface antenna array with low RCS performance	10.1088/1674-1056/27/10/104102
+518975	Design of Polarization-Reconfigurable Antenna Based on Hybrid Periodic Metasurface	10.1109/compem.2019.8779069
+518985	Frequency reconfigurable Fabry Perot cavity antenna using modulated metasurface for WiMAX/WLAN applications	10.1109/aemc.2017.8325648
+519059	Linear-to-Circular Polarization Conversion For Beam-Scanning Antenna Based On Self-Complementary Metasurface	10.1109/ucmmt45316.2018.9015678
+519101	Radar cross section reduction metasurface based on random phase gradients	10.1007/s00340-018-7091-x
+519138	A composite metasurface for end-fire scattering with articial magnetic conductor lattice-like arrangement	10.1109/piers.2016.7734617
+519347	Single-layer broadband planar antenna using ultrathin high-efficiency focusing metasurfaces	10.1088/1674-1056/26/5/057701
+519367	Dual circularly polarized broadside beam antenna based on metasurfaces	10.1088/1742-6596/963/1/012006
+520249	Near-field phase modulation using a semicircular radially gradient metasurface for beam steering of an RF antenna	10.1007/s10825-019-01299-2
+521150	High-Gain Antennas Using a Transmission-Type Metasurface	10.1201/9781003045885-5
+521572	Modification to Checkerboard Metasurfaces for Reducing the RCS of Complex Structures	10.1109/incap47789.2019.9134468
+521586	Broadband RCS Reduction Based on Polarization Conversion Metasurface	10.1109/icmmt55580.2022.10023081
+521595	Multi-beam Antenna Based on Uneven Metasurface	10.1109/csrswtc50769.2020.9372618
+521645	Flexible Controls of Radar Cross Section based on Coding Metasurface with Varactors	10.1109/csqrwc.2019.8799189
+521699	A Feasibility Study of Circularly Polarized MACKEY Using Sequential Array Technique	10.1109/isap53582.2022.9998706
+521756	Electronic Reconfigurable Beam-redirecting Metasurfaces for Outdoor-indoor Radio Coverage Enhancement at 5.2 GHz	10.1109/pimrc.2018.8580863
+521764	Random Checkerboard Metasurface for wideband RCS reduction	10.1109/metamaterials.2019.8900891
+521787	Circularly polarized on chip dielectric resonator antenna at 60 GHz	10.1109/iwat54881.2022.9810996
+521795	Broadband Radar Cross Section Reduction Realized by Complicated Metasurface	10.1109/aces-china56081.2022.10065336
+521814	An Ultra-Wideband Low-RCS Metasurface with Concave Cells	10.1109/icmmt52847.2021.9617919
+521850	Two Dimension Frequency Scanning Antenna	10.1109/imws-amp49156.2020.9199707
+521861	Broadband Coding Metasurface with Cross-Polarization Conversion	10.1109/iceict.2019.8846267
+521889	Low Scattering Antenna with Resistive and Coding Metasurface	10.1109/iws49314.2020.9360094
+521935	Wideband RCS reduction based on reflective phase gradient metasurface	10.1117/12.2639249
+521971	Pattern reconfigurable, perforated patch metasurface antenna for wide-angle phased array scanning	10.1109/mapcon56011.2022.10047044
+521984	Conjugate Match Algorithm-Based Synthesis of RCS Reduction Metasurfaces	10.1109/ap-s/usnc-ursi47032.2022.9886775
+521985	Flat Meta-Reflector for Broadband Circularly Polarized Parabolic Antenna	10.23919/eucap48036.2020.9136097
+522012	A Multi-Layer Cross-Shaped Unit Cells Antenna Based on CMA	10.1109/aces-china56081.2022.10091953
+522023	Metasurface Using Multi-Layer Ceramic Capacitors for Monostatic Radar Cross Section Reduction with Broader Bandwidth	10.1587/comex.2021xbl0104
+522026	Reconfigurable Antenna Design Based on Fresnel Zone Plate	10.1109/icet51757.2021.9451083
+522031	Design of Phase Gradient Metasurface for Broadband RCS Reduction	10.1109/apcap56600.2022.10069831
+522047	Advanced antenna design using radio frequency liquid crystals and LCD manufacturing	10.1117/12.2551380
+522067	Angular Response Analysis of Broadband RCS Reduction Checkerboard Metasurfaces	10.1109/ap-s/usnc-ursi47032.2022.9887314
+522071	Broadband Circularly Polarized Reconfigurable Single Layer Metasurface Antenna	10.23919/eucap53622.2022.9768985
+522097	Low-Scattering Artificial Electromagnetic Surface with Diffuse and Absorptive Elements	10.1109/compem.2019.8779235
+522105	Low-profile Beam-control Antenna Based on Reconfigurable Transmissive Metasurface	10.1109/imws-amp54652.2022.10107206
+522130	Design of a Transparent Chessboard Glass for RCS Reduction and Microwave Shielding	10.1109/isape54070.2021.9753306
+522163	Polarization Reconfigurable Wideband Metasurface Antenna With Low Profile	10.1109/iwat54881.2022.9811073
+522168	A Low-Scattering Conformal Phased Array Based on Resistor-Loaded Metasurface	10.1109/aps/ursi47566.2021.9704686
+522213	Design and Analysis of a Wide Angle Impedance Matching Metasurface for Wideband Antenna Arrays	10.1049/cp.2018.0662
+522306	A Dual-Band Miniaturized Metasurface Antenna Using Characteristic Mode Analysis	10.1109/mape53743.2022.9935150
+522314	Aperiodic Metasurface for Broadband RCS Reduction	10.23919/ursircrs49211.2020.9113635
+522326	Anomalous Reflection and RCS Reduction Based Ultra-wideband Polarization Conversion Metasurface	10.1109/radar53847.2021.10028198
+522334	An offset surface to reduce radar cross section for airborne antenna out-band	10.1002/mmce.21924
+522391	Novel AESA Architecture for Earth Observation and Planetary Sciences	10.1109/aero50100.2021.9438227
+522393	A True Polarization-Independence Metasurface for Wideband RCS Reduction	10.1109/csrswtc50769.2020.9372446
+522412	A Circularly Polarized Metasurface Antenna Based on Holographic Method	10.1109/icmmt45702.2019.8992185
+522492	A Shared Aperture Microstrip Antenna Array with Multiple Polarisations and Near-Field Beam Steering	10.36227/techrxiv.17712335.v1
+522525	A Reconfigurable Dual-Band Low-RCS Metasurface Enabled by Graphene	10.1109/icmmt52847.2021.9618356
+522570	Fluidically Scanned Two-Dimensional (2-D) Meta-Fluidic Antenna	10.1109/ieeeconf35879.2020.9330149
+522583	Design of a wideband random phase gradient metasurface by using line-shaped element	10.1142/s2010135x20500307
+522590	High-isolation Millimeter-wave Wide-angle Scanning Phased Array U sing Overlapped Metasurface Structure	10.1109/iws55252.2022.9977636
+522591	Recent Progress on Development of Near-Field Structures for Radio-Frequency Front-End Antennas	10.1109/icecom48045.2019.9163610
+522615	RCS Reduction of a UHF Blade Antenna Using Phase Gradient Metasurface	10.1109/icmmt55580.2022.10022688
+522618	Planar Tapered Metasurface Unit Cell Shaped Array for Augmenting Multipart Radiating Systems for 5G mm-Wave Beam Forming	10.1109/mapcon56011.2022.10046842
+522631	Wide-Angle Polarization Conversion Metasurface and Its Application to RCS Reduction	10.1109/aces-china56081.2022.10065062
+522699	Design and optimization of a wideband metasurface for utilization in a highly efficient terahertz reflectarray antenna	10.21203/rs.3.rs-358671/v1
+522750	Dual-Polarized Metasurface Using Multi-Layer Ceramic Capacitors for Radar Cross Section Reduction	10.1587/transcom.2019ebp3196
+522760	Reduction of the RCS of Metal Cylinder Using Conformal Anisotropic Metasurface and Linear Tightly Coupled Dipole Array	10.1109/piers-spring46901.2019.9017513
+522843	Experimental and Numerical Investigations of Backscatter Patterns of the Blocks of Masking Digital Two-Bit Meta-covers	10.32603/1993-8985-2021-24-4-57-67
+523292	Millimeter-Wave Metasurface Antenna Array With Reduced Sidelobe Level	10.23919/aces-china66523.2025.11332645
+523315	Circularly Polarized MACKEY with Broader Bandwidth by Changing Antenna Plate Angle	10.1109/iwat57102.2024.10535848
+523318	Broadband RCS Reduction Based on Simple Chessboard Metasurface	10.23919/aces-china60289.2023.10249684
+523342	A Broadband RCS Reduced Polarization Conversion Metasurface Design	10.1109/apcap62011.2024.10881460
+523347	An Ultrathin, Low Profile and Dual-Polarized Meta-Lens Antenna	10.1109/apcap59480.2023.10470312
+523384	Development of Multi-Port Near-Field Metasurface Antennas using Characteristic Mode Analysis	10.1109/apcap59480.2023.10470266
+523387	Broadband Polarization Conversion Metasurface for Circularly Polarized Antenna RCS Reduction	10.1109/iccem60619.2024.10559099
+523422	A Switchable Scatterer/Reflector Metasurface for Antenna RCS Reduction	10.23919/aces-china60289.2023.10249321
+523432	Low-RCS Surface Design Based on Lossy Metagratings	10.13052/2022.aces.j.370309
+523483	Design of Metasurface Based on Scattering Cancellation for Wide-Angle RCS Reduction in Antenna	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266035
+523527	Multifunctional Microstrip array Using Metasurface and polarization grid	10.1109/icmmt58241.2023.10277305
+523531	Phase Gradient Metasurfaces for Monostatic RCS Reduction on Curved Surfaces	10.1109/icmmt65948.2025.11187488
+523534	Realization of Beam Steering Fabry-Perot Antenna based on GSW Algorithm	10.1109/icmmt61774.2024.10672430
+523553	Low Radar Cross Section Metasurface Based on Polarization Converter	10.1109/ap-s/inc-usnc-ursi52054.2024.10686477
+523554	A Four-beam Antenna Based on Square Patch Metasurface1	10.1109/icmmt52847.2021.9618391
+523612	A Metasurface Enabled Compact Circularly Polarized Conical Horn Antenna	10.1109/imws-amp57814.2023.10381111
+523617	Multi-beam Antenna Based on Square Ring Slot and Metasurface	10.1109/csrswtc52801.2021.9631617
+523628	A High Gain Wideband Amplifying Metasurface	10.1109/rfit60557.2024.10812415
+523665	A Broadband Low RCS Antenna Based on Polarization Conversion Metasurface	10.1109/isap57493.2023.10389152
+523670	Transmit-Reflect-Array Antenna with Asymmetric Beams Utilizing Non-interleaved Metasurface	10.1109/apcap59480.2023.10470171
+523680	A Broadband Dual-Polarized Antenna Based on Reconfigurable Metasurface	10.1109/apcap59480.2023.10470327
+523686	Birefringent Metasurface and Its Application to Dual-polarized Reflectarray Antenna	10.1109/icmmt52847.2021.9618541
+523709	Metasurface-Based Circular Polarization Conversion for a Patch Antenna at 5.8 GHz	10.1109/iceaa65662.2025.11305704
+523720	Wideband OAM Reflectarray Antenna Design Using Particle Swarm Optimization	10.1109/imws-amp62793.2024.10966613
+523733	A Polarization-Reconfigurable UWB Antenna Design	10.1109/icmmt65948.2025.11188760
+523764	Metasurface Based Compact Dual Band Antenna with Wide Bandwidths	10.1109/comcas52219.2021.9629104
+523790	A Metasurface-based Circularly Polarized Frequency-operated Beam Scanning Antenna	10.1109/imws-amp54652.2022.10106983
+523795	Beam Scanning Antenna of Transmitting Metasurface and Radial Line Slot Antenna with Beam-Tilted	10.1109/usnc-ursi52151.2023.10238298
+523797	Multi-Angle Monostatic RCS Regulation Based on Conformal Metasurface	10.23919/aces-china60289.2023.10249439
+523815	A Low-scattering Water-based Metasurface Array Antenna	10.1109/piers62282.2024.10618726
+523825	Design of Terahertz PCM and its Application in Polarisation Conversion and RCS Reduction	10.1109/incap52216.2021.9726453
+523850	Realization of non-uniform metasurface antennas based on the characteristic mode theory	10.1109/iws61525.2024.10713758
+523889	All-Metal Dual-Beam Metasurface Antenna for Spaceborne Systems	10.23919/inc-usnc-ursi61303.2024.10632322
+523895	The simulation of ultra-broadband radar cross section reduction metasurface	10.1117/12.2668413
+523935	A Single Metasurface Plate Excited by a Patch Antenna for Large Tilt Angle Formation	10.23919/eucap53622.2022.9769383
+523936	Metasurface with Strip-Shaped Phase Distribution Constructed by Rotation Slots for Backward RCS Reduction	10.1109/imws-amp57814.2023.10381338
+523965	Wide-Angle Impedance Matching of a Planar Patch Antenna Phased Array Using Split-Ring Based Metasurfaces	10.1109/emts57498.2023.10925255
+523988	Compact Bistatic Radar Cross Section Measurement System Using a New Plane-Wave Synthesis	10.23919/amta58553.2023.10293324
+524024	A Reconfigurable Antenna Array with Radiation and Scattering Modulation based on GSO Algorithm	10.1109/ap-s/inc-usnc-ursi52054.2024.10686980
+524058	Ultra-broadband Polarization Conversion Metasurface and Its Application in RCS Reduction	10.1109/icmmt58241.2023.10277185
+524075	Performance Tradeoffs Between 2D and 3D Coding Metasurface Unit Cells for Broadband and Wide Field of View RCS Reduction	10.1109/metamaterials58257.2023.10289374
+524106	Wide-Angle TM-Wave Polarization Passive Huygens' Metasurface for Gain Enhancement of Millimeter-Wave Multibeam Array Ant	10.1109/apcap56600.2022.10069812
+524132	A metasurface-based Circularly Polarized Transmitarray Antenna Element Used in Satellite Communication Applications	10.1109/eiecc64539.2024.10929340
+524141	Dual-band Metasurface Antenna Based on Characteristic Mode Analysis	10.2528/pierm23041403
+524191	A Single-Layer Reflector Design Based on Artificial Electromagnetic Metasurface	10.1109/icmmt61774.2024.10672086
+524193	3-D Printed Wideband Circularly Polarized Metasurface Antenna at W-band	10.23919/apmc55665.2022.10000020
+524202	Design of a Non-planar Beam-scanning Metasurfaces Antenna	10.1109/icmmt55580.2022.10023237
+524206	Design and Analysis of High Gain Linear to Circular Polarization Conversion Metasurface Based Patch Antenna	10.1109/icsses62373.2024.10561450
+524209	Ultra-Broadband RCS Reduction Using "Bow-Shaped" Polarization Conversion Metasurface	10.1145/3573428.3573481
+524226	Design and Analysis of a Metasurface-Enhanced Wideband Antenna for Polarization Conversion and RCS Reduction	10.1109/apwc65665.2025.11190452
+524240	Dual-Band 2-Bit Reflective Metasurface-Based Reflectarrays in Quartz at D- and H-Bands	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266600
+524272	Design of a Reflective Metasurface with Broadband Low Detectability on 3-D Targets	10.1109/usnc-ursi52151.2023.10238323
+524282	AI-enhanced performance prediction for polarization converter-integrated dielectric resonator based filtering antenna	10.1080/02726343.2025.2557906
+524318	A metasurface-based metal antenna for wireless ad hoc networks	10.1117/12.3088453
+524325	Wideband RCS Reduction on Patterned Graphene-Based coding metasurface	10.1109/apcap59480.2023.10470242
+524340	An ultra-low profile reconfigurable multi-beam antenna based on impedance modulated metasurface	10.1080/02726343.2023.2249293
+524352	Novel Low-Profile Folded Transmitarray Antenna Based on Metasurface for Millimeter-Wave Communications	10.1109/iws61525.2024.10713599
+524354	3D Printed High-Gain W-Band Circularly Polarized Lens-Corrected Horn Antenna With Improved Bandwidths	10.1002/mop.70220
+524377	Metasurface-Loaded Polarization Reconfigurable Dielectric Resonator Antenna	10.1109/icmmt58241.2023.10276812
+524386	Lens loaded Metasurface Phased Array Antenna with One-wavelength Channel Spacing	10.1109/apcap59480.2023.10470185
+524393	Wideband Radar Cross Section Reduction and Polarization Conversion using Metasurfaces	10.1109/igarss55030.2025.11242783
+524401	Wideband reconfigurable reflectarray antenna based on polarization-converting metasurface	10.1109/apcap59480.2023.10470304
+524408	Circularly Polarized Pattern Reconfigurable Antenna using Coding Metasurface	10.1109/mapcon58678.2023.10464104
+524422	A Wideband Dual-Polarized Radar Absorber Based on Hybrid RCS Reduction Mechanisms	10.1109/icmmt65948.2025.11189036
+524424	Wideband 3D Printed Dual Polarized Digital Metasurface Reflectarray Antenna for Millimeter Wave Applications	10.1109/mapcon58678.2023.10463880
+524500	Ultra-Broadband Reflectarray Antenna Using Multi-Layer Metasurface	10.1109/icmmt55580.2022.10023116
+524535	Ultra-wideband Dual-Polarized Frequency Independent Reflective Metasurface for RCS Reduction	10.1109/mapcon61407.2024.10923059
+524584	A Wideband High-Isolation Dual-Polarized Antenna Enabled by an AI-Optimized Metasurface	10.1109/icse68658.2025.11407777
+524609	Monostatic RCS Reduction of Patch Antenna Using 1-bit Checkerboard Metasurface	10.1109/apcap59480.2023.10469898
+524626	Ultra-Thin Metasurface for High Gain and Beam Steering at 5G Millimeter Wave Applications	10.1109/icton62926.2024.10648279
+524639	A Low-profile Wideband Pattern Reconfigurable Antenna with Metasurface	10.13052/2024.aces.j.391004
+524650	Impact of Realistic Design on the Performance of Binary Holographic Metasurface Antennas	10.1109/mapcon65020.2025.11426565
+524673	Design of a Dual Polarized Metasurface Antenna in Ka-Band	10.1109/metamaterials58257.2023.10289308
+524685	Coupled Resonator Metasurface Supercell for Independent Control of Orthogonal Polarizations with Enhanced Complex Reflec	10.46620/ursigass.2023.1450.otvg5563
+524686	Design and Implementation of a Novel Radar Cross Section Reduction Metasurface Covering 12.5-17.4 GHz and 20.5-36.2 GHz	10.1155/2023/4859324
+524689	Orthogonal Linear Polarization Dependent Bifunctional Meta-Mirror / Meta-Lens Antenna for Millimeter-Wave Applications	10.23919/eumc58039.2023.10290571
+524701	Gain Boosting Technique for Flapping Wing Surface Integrated Antenna based on Metasurface	10.1109/isemc58300.2023.10370507
+524714	Design of Phased Array Antenna Based on Electronically Reconfigurable Metasurface and Cylindrical Reflector	10.1109/ap-s/inc-usnc-ursi52054.2024.10686207
+524723	A Carbon Fiber Coded Metasurface for Radar Cross Section Reduction	10.1109/iccem60619.2024.10559205
+524726	A metasurface design method for dual wide band radar cross section reduction	10.12265/j.cjors.2021073
+524757	Compact Wide-Beamwidth Polarization Converter Metasurface Integrated with 3D-Printed Horn Antenna for Millimeter-Wave Ap	10.1109/mapcon65020.2025.11426322
+524768	Radiation Pattern Reshaping of Aperture-Sharing Metasurface-Based Wide-Beam Rectenna	10.1109/iws61525.2024.10713696
+524831	A Wideband Widebeam Low-Profile Patch Antenna Based on Non-Uniform Metasurface Structure	10.1109/iwrfat65352.2025.11103244
+524834	Characteristic Mode Analysis of Polarization Reconfigurable Compact Metasurface Antenna for sub-6GHz 5G Application	10.1109/icmnwc60182.2023.10435870
+524901	A Compact $4 \times 4$ Millimeter-Wave Phased Array with Wide-Angle 2D Scanning for Future Millimeter-wave Communication	10.1109/ucmmt67044.2025.11286653
+524914	A Polarization-Reconfigurable Metasurface Antenna for 3.4 GHz Bluetooth Applications	10.1109/ucmmt67044.2025.11287064
+524915	Dual Band Low RCS Metasurface Sheet Using Nested Rings	10.1109/ap-s/inc-usnc-ursi52054.2024.10686192
+524919	A Novel Absorption Metasurface with Wide Angular Stability for Ultrawideband RCS Reduction	10.1007/s10762-025-01083-3
+524949	Monostatic RCS Reduction Using Broadband Reflective Metasurface in C-, X-, and Ku-Bands	10.1109/maes.2024.3461631
+525061	Design of High-Gain Lens Antenna Using Pixelated Phase Gradient Metasurface	10.1109/iceaa49419.2022.9899936
+525074	Wideband and High-Efficiency Backscattering Enhancement Based on Origami Metasurface Retroreflector	10.1109/tmtt.2025.3556886
+525092	Reconfigurable metasurface with in-band transmission-reflection dynamic switching and wideband RCS reduction	10.1088/2040-8986/ade604
+525093	Design and optimization of a wideband metasurface for utilization in a highly e cient terahertz re ectarray antenna	10.21203/rs.3.rs-358671/v1
+525095	Optimization based design of a wideband metasurface for utilization in a terahertz reflectarray antenna with high effici	10.1002/mmce.23056
+525142	Broadband RCS reduction metasurfaces based on hybrid absorptive- diffusive mechanism	10.1109/icmmt58241.2023.10276449
+525152	Ultra-wideband RCS reduction of patch antenna using phase gradient metasurface	10.1088/2631-8695/adfdae
+525332	Analysis, Design, and Fabrication of a High-Gain Low-Profile Metasurface Antenna Using Direct Feeding of Sievenpiper s H	10.48550/arxiv.2412.02502
+525360	Reconfigurable Metasurface for Electronic Beam Scanning Antennas	10.23919/inc-usnc-ursi61303.2024.10632522
+526005	A Slim Biconical Antenna with Metasurface for Manned Lunar Rover	10.1109/aces-china62474.2024.10699528
+526023	Designing Rotated-Cell Type Near-Field Metasurfaces for Circularly Polarised Antenna Beam Steering	10.1109/cama65664.2025.11335194
+526028	Design of 200 GHz Reconfigurable Metasurface Reflect Array Antenna Based on Piezoelectric Crystal	10.23919/inc-usnc-ursi61303.2024.10632378
+526030	3D Printing-based 1-bit Reconfigurable Metasurface Achieves RCS Reduction	10.1109/apcap62011.2024.10881429
+526042	A Small Single-Layer Phase Gradient Metasurface for Gain Enhancement	10.23919/isap63122.2025.11362164
+526095	A Bifunctional 2.5-Dimensional Metasurface for Ultra-Wideband RCS Reduction	10.1109/icmmt61774.2024.10671817
+526119	Dual-Beam Antenna Based on Metasurface	10.1109/icmmt61774.2024.10671802
+526163	A Short Backfire Antenna Covered with Metasurfaces for Gain Enhancement	10.1109/antem64578.2025.11114270
+526168	A Linear Polarized Huygens Metasurface for Millimeter Wave Antennas	10.1109/mape62875.2024.10813878
+526212	Anisotropic Metasurface Antenna Using Electromagnetic Dipoles	10.1109/apcap59480.2023.10469734
+526242	A compact low-RCS antenna based on polarization conversion metasurface	10.23919/aces-china66523.2025.11333130
+526248	A Low RCS and Broadband Radiation-Scattering Integrated Antenna with 1-bit Reconfigurable Metasurface	10.1109/icmmt65948.2025.11188756
+526346	Conformal Chessboard Metasurface for Ultrawideband RCS Reduction	10.1109/nemo62710.2025.11215327
+526364	Folded Parallel Plate Waveguide Launcher For Surface Wave Antennas Transformable to Different Widths and Heights	10.1109/ap-s/inc-usnc-ursi52054.2024.10687069
+526368	A Design of Dual-polarized Metasurface Antenna Array Integrated with ITO Glass for 5G mmWave Applications	10.1109/apcap59480.2023.10470276
+526390	A New Dual-Band Phase Shift Metasurface for Wide-Angle Scanning of a Dual-Band Antenna Array	10.1109/isape62431.2024.10841031
+526409	Passive Metasurface Based Cavity Antenna for WideAngle Beam Steering	10.1109/apcap62011.2024.10881144
+526411	Design of a Metasurface Reflector to Enhance the Axial Ratio Magnitude of a Compact Crossed-Dipole Antenna	10.23919/isap63122.2025.11361737
+526421	Design of a Dartboard Metasurface for Broadband RCS Reduction	10.1109/apcap59480.2023.10469698
+526470	Metasurface with Diamond-Structured Phase Distribution for Backward RCS Reduction	10.1109/icmmt61774.2024.10672406
+526475	Distorted Circular Shaped Scalar Impedance Modulated Circularly Polarized Holographic Metasurface Antenna	10.1109/ap-s/inc-usnc-ursi52054.2024.10687095
+526514	Pattern reconfigurable antenna with Sum and difference pattern	10.1109/apcap62011.2024.10881100
+526516	A Conformal Metasurface Inspired Dual Band Planar Antenna for UAV and HAPS Applications	10.1109/mapcon65020.2025.11425921
+526543	Design of broadband and low-profile polarization artificial structure for the application of low scattering control	10.1109/icmmt58241.2023.10276988
+526545	Cylindrical Conformal Polarization Transformation Metasurface with Wavefront Control	10.1109/icmmt61774.2024.10672141
+526560	Wideband Massive Characteristic-Mode Tracking of Metasurfaces Using Single-Layer Near-Field Global-Correlation (NFGC) Me	10.1109/iwat66946.2026.11501863
+526585	Wideband RCS Reduction of the Dipole Array Based on Neural Network Modeling	10.1109/icmmt61774.2024.10671781
+526613	Amplitude-Tailorable Spin-Decoupled Metasurface for Wideband Dual-Circularly Polarized Low-Sidelobe Transmitarray	10.23919/isap63122.2025.11361802
+526643	Dual-slit metasurface antenna based on characteristic mode analysis	10.1080/09205071.2026.2619196
+526654	A Double-layer Reflective Bifacial Metasurface and Its Bi-functional Reflectarray Antenna Application	10.1109/piers62282.2024.10618251
+526660	Bandwidth-Enhanced Compact Beamsteering Antenna for IoT Platforms	10.23919/eucap60739.2024.10501049
+526680	Efficient Metasurface Antenna Design for Compact 5G Wireless Applications	10.1109/mac61551.2024.10837552
+526695	A Reconfigurable Patch Antenna Capable of Generating Arbitrary Linearly Polarized Radiation	10.1109/apmc60911.2024.10867457
+526710	A Double-Layer Metasurface-Based Dual-Band Dual-Polarized Transmit-Reflect-Array Antenna	10.1109/lawp.2026.3659500
+526732	1-Bit and 2-Bit Diffusive Metasurfaces for Scattering and RCS Reduction Using Cusp Phase Distribution	10.1109/icmmt61774.2024.10671990
+526741	Dual-Polarized Reconfigurable Folded Reflectarray Antenna for Beam-Scanning Based on Metasurface	10.1109/csrswtc67757.2025.11384658
+526745	Equal-Height Unit Cells with Hybrid Mechanism for RCS Reduction Metasurface Array Design	10.1109/icmmt65948.2025.11188936
+526798	Design of Conformal High Efficient Polarization Conversion Metasurface for RCS Reduction	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266090
+526824	Ultrawideband RCS Reduction and Performance Analysis Using Phase Gradient Metasurface	10.1109/ap-s/inc-usnc-ursi52054.2024.10686315
+526838	Design of Metasurface Antenna Based on Characteristic Mode Analysis by Reducing High Order Mode	10.1109/icmmt61774.2024.10671612
+526855	A Pattern Reconfigurable Antenna Loaded with Multi-Circle Sectored Metasurface	10.1109/csrswtc64338.2024.10811589
+526857	An Ultra-wideband RCS Reduction Panel with Polarization Rotation Absorptive Metasurface Based on Water Cycle Algorithm	10.1109/icmmt65948.2025.11188486
+526873	Terahertz Broadband RCS Reduction Based on Polarization Conversion Metasurfaces	10.1109/icwoc65853.2025.11151156
+526877	Efficient modeling of a two-terminal polarization convertor-loaded dielectric-built filtenna using ML algorithms	10.1017/s1759078725102493
+526886	Designing of U-Slotted Oval Shaped Metasurface for Gain Enhancement in 5G Band	10.1109/icears64219.2025.10941006
+526899	Ka-Band Circularly Polarized Flat-Top Beam Producing Modulated Metasurface Antenna for ISL of Space-Based ADS-B	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266479
+526921	Radar Cross-Section Reduction of a Cylindrical Conformal Patch Antenna Structure	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266612
+526923	High isolation MIMO antenna based on metasurface for linear-circular polarization conversion and decoupling	10.1038/s41598-026-36016-0
+526949	A Novel Broadband Wide Angle-insensitive Phase Gradient Metasurface for Both Monostatic and Bistatic RCS Reduction	10.1109/isap62502.2024.10846724
+526953	Metasurface Design for RCS Reduction Applications	10.1109/ims40360.2025.11103893
+527023	A Metasurface-based Cross-slot Aperture Coupled Antenna Array for Ku-band Satellites in Reception	10.23919/eucap63536.2025.10999654
+527068	A Multifunctional Dual-Polarized Reconfigurable Metasurface With Tunable RCS Reduction and a Transmission Window for Con	10.1109/lawp.2025.3627518
+527084	An ultra-wideband low-scattering coding metasurface with absorption and randomized phase distribution	10.1080/09205071.2025.2546100
+527110	Broadband RCS Reduction Using X-shaped Polarization Conversion Metasurface	10.1109/iws65943.2025.11178036
+527138	Tunable Metasurface Unit for Retroreflection and Radar Cross-Section Control	10.1109/pgc68487.2025.11319491
+527151	Phase Gradient Metasurface RCS Reduction Technique Based on Metal Mesh Microstructure	10.1109/spic62469.2024.10691553
+527163	Design and optimization of MIMO dielectric resonator antenna with high gain and circular polarization features using mac	10.1017/s1759078725101694
+527171	Broadband RCS Reduction Based on Low Profile Polarization Reflective Metasurface	10.1109/apcap62011.2024.10881882
+527181	A 3D Metasurface for Polarization Conversion and Radar Cross-Section Reduction	10.1109/icecet63943.2025.11472167
+527226	Beam steering of Fabry Pérot antenna by using hybrid metasurfaces	10.1080/09205071.2025.2450527
+527239	Wide-Angular Scanning Performance Enhancement Phased Aarray Using Phase Gradient Metasurface	10.23919/eucap63536.2025.10999315
+527243	mm-Wave Gain Enhanced Antenna with Phase Gradient Metasurface for Beam Deflection	10.1109/mapcon65020.2025.11426227
+527282	2D leaky-wave antenna with controlled direction of radiation in the azimuthal plane	10.1017/s1759078724000448
+527296	Ultrathin Dual Circularly Polarized Transmitarray Antennas Based on Polarization Conversion Huygens’ Metasurface	10.1109/lawp.2026.3685407
+527304	On Streamline Measurements Using Transmitarray based Compact Antenna Test Range	10.1109/apcap62011.2024.10880708
+527307	3 dB Coupler With Defected Ground Structure for Feeds Applied to High-Power Intelligent Metasurface	10.13052/2026.aces.j.410206
+527315	Wide-Angle Beam Steering Pattern Reconfigurable Antenna with Ground Plane Truncation	10.1109/aisp68263.2025.11396115
+527387	Design Strategy for RCS Reduction of Metasurfaces Considering Inter-Coupling	10.1109/mape62875.2024.10813936
+527393	Gradient metasurface covered with water-based channels for reconfigurable RCS reduction	10.1088/1402-4896/ad8323
+527398	Realization of Tunable Broadband RCS Reduction With a Mechanically Reconfigurable Metasurface	10.1109/lawp.2025.3603258
+527429	A Broadband Dual-Circularly Polarized Transmitarray Antenna Based on Metasurface	10.1109/imws-amp62793.2024.10966676
+527430	Stable Dual-Beam Metasurface Antenna Array Based on Wideband Positive Phase Response Method	10.1002/mop.70619
+527469	Antenna Stealth Design Based on Polarization Reconfigurable Metasurfaces	10.1109/iceict61637.2024.10670835
+527502	Design and Performance Evaluation of a Compact Multi-Port Metasurface Antenna for Sub-Terahertz Applications	10.1109/iciccs67901.2026.11502646
+527512	A Wideband Polarization Conversion Metasurface with Absorbing Property	10.23919/aces-china66523.2025.11332783
+527517	A Dual Frequency sub-6 GHz Leaky Dynamic Metasurface Antenna	10.1109/mapcon65020.2025.11426233
+527518	An ultra-wideband low scattering antenna based on polarization conversion metasurface	10.1088/2040-8986/ae7610
+527520	Design of Non-Uniform Metasurface-Based Phased-Array Antenna for Grating Lobes Mitigation	10.48084/etasr.13471
+527541	Design of wide-scanning array with reactive splitter network and metasurface	10.23919/jsee.2024.000005
+527558	Modulated Metasurface Loaded Series-Fed Microstrip Patch Antenna Array for Near-Field Focusing and Biomedical Applicatio	10.1109/mapcon65020.2025.11426281
+527607	A Dual-Polarized Reconfigurable Antenna With Enhanced Gain and Bandwidth Enabled by Integrating Metasurface and Metal Si	10.1109/lawp.2026.3667570
+527636	Compact, Low-Profile, Dual-Polarized Metasurface Antenna with Enhanced Bandwidth Using MLP-Assisted Bayesian Optimizatio	10.1109/lawp.2026.3692773
+527665	An ultra-wideband metasurface with low radar cross section based on combined diffusion and absorption mechanisms	10.1007/s00339-026-09370-z
+527673	A Broadband Metasurface Integrating Frequency Selective Surface and Polarization Converter for Low-RCS and High-Transmis	10.1109/lawp.2026.3681840
+527676	A Low-Cost Scalable Stepper-Motor-Driven Metasurface With Programmable Height Control for Dynamic RCS Modulation	10.1109/lmwt.2025.3635267
+527699	Metasurface-Loaded ±45° Dual-Polarized Phased Array Antenna for Millimeter-Wave Cellphone Communication Applications	10.1109/lawp.2026.3675159
+527706	Chessboard Metasurface Design for Wideband RCS Reduction Based on Polarization Conversion	10.1109/cei66465.2025.11398604
+527744	Design of an Ultra-Wideband RCS Reduction Metasurface with Pure Metal-Pattern Layer	10.23919/eucap60739.2024.10501438
+527763	Design of an Antenna with Enhanced Radar Cross Section (RCS) and Polarization Conversion Properties	10.23919/cnc-usnc-ursi64444.2025.11420128
+527776	Single-substrate dual-band transmissive metasurface and its applications in dual-beam transmitarray antenna	10.1080/02726343.2025.2562089
+527801	A Single Layer 3-D-Printed Transmitarray With Small F/D for Compact Antenna Test Range	10.1109/tim.2026.3667278
+527803	Inverse Design of Broadband Artificial Magnetic Conductor Metasurface for Radar Cross Section Reduction Using Simulated 	10.3390/app15062883
+527818	A Hybrid Mechanism Metasurface for the Significant RCS Reduction Over an Ultra-Wideband	10.1109/icmmt61774.2024.10672356
+527874	HMSIW Antenna Design with Metasurface Structure for Reducing Antenna Length by Controlling EMF Leakage	10.1109/apemc62958.2025.11051818
+527924	Broadband Polarization Reconfigurable Metasurface Antenna Using Characteristic Mode Analysis	10.1109/piers62282.2024.10618288
+527946	Conformal Metasurface Radomes for Beamshaping	10.1109/tap.2026.3668318
+527958	Genetic Algorithm-Based Hybrid Printed Metasurface for Wideband RCS Reduction	10.1109/mapcon65020.2025.11426502
+528000	Multi-Polarization Array Antenna with Adjustable Beam Based on Catenary Metasurface	10.1109/tap.2026.3675330
+528027	A Layered Hybrid Multifunctional FSS-Metasurface Antenna: Tri-Band and Quad-Beam Wavefront Control	10.1002/mop.70557
+528036	A Broadband RCS Reduction Coating Using a Novel Arrangement of Metasurface Unit Cells Based on Two Substrates	10.1155/mmce/9397253
+528096	Wideband 1-Bit Reconfigurable Metasurface Based on Active Polarization Rotation Reflective Surface	10.1109/lawp.2025.3556429
+528116	Design of Polarization Conversion Metasurfaces with Low-Scattering Multi-Beam and Multi-Polarization	10.1109/lawp.2026.3697208
+528162	Characterization of Modulated Metasurface Using Multibit, Uniform and Non-uniform Quantization	10.1109/mapcon65020.2025.11426716
+528193	Broadband Radar Cross-Section Reduction Based on Polarization Conversion Metasurface	10.1109/piers62282.2024.10618035
+528214	Millimeter-Wave Dual Polarized Wide-Angle Scanning Antenna Array Using Dual-Functional Metasurfaces	10.1109/lawp.2026.3692301
+528243	AI-Driven Performance Forecasting of Metasurface-Enhanced Two-Port DRA for mm-Wave Applications	10.1002/dac.70528
+528336	Reconfigurable Bidirectional Metasurface Antenna Based on Anisotropic Meta-Element for Millimeter-Wave UAV-Assisted Two-	10.1109/lawp.2026.3654064
+528349	Millimeter-Wave Wide-Angle Scanning and Low-Cross-Polarization Magnetoelectric Monopole Antenna Array	10.1109/lawp.2026.3665607
+528360	Polarization-Reconfigurable Metasurface Antenna Design for Drone Terminals Based on Characteristic Mode Analysis	10.3390/mi17030311
+528416	Design of Low-RCS Radiation-Scattering Integrated Antenna Based on Spatiotemporal Coding	10.1109/ojap.2026.3663123
+528435	A low-RCS coding metasurface utilizing 3-D printed ABS shells and carbonyl iron powder/polyimide composite patches via h	10.1039/d6mh00199h
+528447	A Low-Profile Printed Near-Field Metasurface for Enhanced Far-Field Radiation in Aperture-Type Antennas	10.1109/access.2025.3633806
+528448	Dual-Polarized Reconfigurable Metasurface for Wideband RCS Reduction at Extremely Oblique Incidence	10.1109/lawp.2025.3649869
+528464	Dual-Band Low-RCS Linear Polarized Array Based on II-Shaped Polarization Conversion Metasurface	10.1002/mop.70598
+528469	Additively Manufactured Wideband High-Gain Circularly Polarized Horn Antenna With Integrated PGM Lens and Dielectric Pol	10.1002/mop.70448
+528472	A Gain-Improvement Method using Mixed Metasurface Superstrate with Channel Capacity Enhancement	10.1109/tap.2026.3693802
+528530	Dihedral Corner Region Camouflage in Radar Vision by Super-Dispersion Encoded Surfaces	10.3390/computation13120274
+528544	Hybrid-mechanism metasurface-based wideband low-scattering antenna array.	10.1364/oe.566451
+528547	3D-Printed Dielectric Bifunctional Metasurface Antenna for Millimeter-Wave 5G Communication	10.1109/ap-s/inc-usnc-ursi52054.2024.10686579
+528555	Fabrication and testing of a millimeter-wave modulated metasurface antenna	10.1109/cama65664.2025.11335237
+528587	A D -Band Planar 2-D Multibeam Modulated Metasurface Antenna Based on Gaussian Non-uniform Modulation	10.1109/tap.2026.3691930
+528736	Design of a Quantum Metasurface Antenna for Intelligent Electromagnetic Stealth System Solution	10.1109/lawp.2025.3629738
+528738	ML assisted optimization of DR based MIMO antenna for 5G communication systems	10.1038/s41598-026-45334-2
+528747	A Low-Cost Bidirectional Dual-Circularly Polarized Beam-Scanning Reflect-Transmit Antenna Based on Multifunctional Metas	10.1109/tap.2026.3671345
+528897	Broadband receiver-transmitter metasurface with asymmetric transmission for simultaneous wideband circularly polarized r	10.1088/1361-6463/ae4364
+528982	A Dual-Polarized Wideband RCS-Reconfigurable Antenna Using a Chessboard Metasurface Based on BLRFC Scheme	10.1109/lawp.2026.3685724
+528986	Broadband 15-dB RCS Reduction Optimized Coding Metasurface Based on Flexible Polarization Converter	10.1109/lpt.2026.3658450
+529015	Design of a Multi-Band Antireflector and RCS Reduction Metasurface Based on the Polarization Conversion Method	10.1109/access.2025.3602800
+529114	A High-Gain Broadband Dual-Polarized Antenna Based on Phase-Gradient Metasurfaces	10.1002/mop.70633
+529135	Flexible Antennas for 6G Communication and Harsh Environments: Design, Materials, Fabrication, Testing, and AI/ML Integr	10.1109/access.2026.3667649
+529136	A Low-RCS Reconfigurable Metasurface Antenna With Independent Beam-Switching Capability	10.1109/tap.2026.3666228
+529204	A wideband biconic shape metasurface for polarization conversion and radar cross-section reduction	10.1017/s175907872400059x
+529233	A Wideband Polarization Conversion Absorber for Electromagnetic Cloaking Applications	10.1109/access.2026.3665932
+529273	Decoupling in a joint communication and sensing system with metasurface	10.1038/s41598-026-44469-6
+529284	Wideband LP to CP Converter Using a Reflectarray Based on Modulated Admittance Surfaces Capable of Wide-Range Beam-Scann	10.1029/2023rs007881
+529286	Metasurface Inspired E Shaped Patch Antenna for 6G Applications	10.1109/icfact66887.2026.11518112
+529288	Millimeter-Wave Wide-Angle Scanning Phased Array Using Compact Beam-Tilted Metasurface-Based Antenna With Series-Fed Net	10.1109/tap.2025.3590053
+529321	Design and Development of a Multi-Functional Antenna With Reactive Impedance Surface for Smart Helmets/Caps	10.1002/dac.70448
+529362	A Wideband Angularly Stable Cross-Polarization Converter With High Efficiency and RCS Reduction	10.1002/mop.70662
+529394	Sub-THz Polarization-Dependent Beam-Steerable Metasurface Antenna-in-Package for 6G Communication Constructed Using an L	10.26866/jees.2026.1.r.342
+529401	ERRATUM: Wideband radar cross section reduction for dual-band antenna based on polarization conversion metasurface (2025	10.1088/2040-8986/ae2930
+529406	A near zero refractive indexed non-uniform metasurface for broadband RCS reduction of an antipodal Vivaldi antenna	10.1038/s41598-026-37848-6
+529500	CHESSBOARD-CODING METASURFACE FOR WIDEBAND RCS REDUCTION UNDER WIDE ANGLE OF INCIDENCE	10.1016/j.rineng.2026.110531
+529567	Design of the U-slotted oval-shaped phase gradient metasurface and antenna for 5G wireless communication	10.1016/j.rineng.2025.105880
+530394	Considerations and Methodology in Folded Array Architecture Based on Metasurface	10.1109/ucmmt67044.2025.11287816
+530570	Metasurface Antenna for Anomalous Reflection and Circularly Polarized Radiation	10.1109/imws-amp66175.2025.11183608
+530597	A Low-Profile Wideband Endfire-Broadside Integrated mmWave Phased Array Antenna for B5G IoT Smartphones	10.23919/isap63122.2025.11362097
+530672	ENG Metasurface for Beam Steering, RCS and Polarization Conversion	10.1109/igarss55030.2025.11243377
+530705	Design of a Beam Reconfigurable Metasurface Antenna based on the CMA	10.23919/aces-china66523.2025.11332810
+530769	Broadband and Tunable RCS Reduction Using Reconfigurable Liquid Metal Metasurfaces	10.23919/aces-china66523.2025.11332903
+530790	AI-Augmented Optimization of High-Gain Circularly Polarized MIMO Dielectric Resonator Antennas	10.1109/rcsm67767.2025.11506807
+530849	A Passive Polarization Sensitive Metasurface for Folded Reflectarray Antennas	10.1109/mapcon65020.2025.11426257
+530850	A Compact Low-RCS Antenna Based on Phase Gradient Metasurface	10.1109/icmmt65948.2025.11188674
+530874	High-Efficiency Polarization Conversion Metasurface for X-Band Applications	10.1109/itc-egypt66095.2025.11186663
+530914	Conformal Phase-Cancellation Metasurfaces for Broadband Naval ISAR Image Degradation	10.1109/csrswtc67757.2025.11383875
+530948	Dual-Wideband Metasurface for Polarization Conversion Targetting Integrated 5G and 6G MIMO Communication	10.1109/apmc65046.2025.11377789
+530996	W-Band Horn Beam-Forming Network Fed Wideangle Multibeam Metasurface Antenna Based on Through Glass via Technology	10.23919/eumc65286.2025.11235192
+531006	A Low-Profile Circularly Polarized and Pattern Transformed Metasurface Antenna Fed by Monopole	10.23919/aces-china66523.2025.11332945
+531037	A Linearly Polarized Holographic Metasurface Antenna Loaded with SIW and Its Gain Enhancement Analysis	10.1109/wccct65447.2025.11027934
+531198	Exploration of Metalens Towards The Enhancement of Antenna Performances	10.1109/icdcece57866.2023.10150754
+531214	A Metasurface- Loaded $\pm 80^{\circ}$-Scanning Phased Array Antenna with Active VSWR $\leq 2$ for SATCOM Applications	10.23919/eucap63536.2025.10999274
+531232	A Wideband and Angularly Stable Polarization Converter Integrated with Antenna for Low RCS Applications	10.1109/mapcon65020.2025.11425910
+531279	Ultra-Wide Angle Scanning Millimeter Wave Antenna Arrays with More Than $\pm 90^{\circ}$ Half-Power Beam Coverage	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266679
+531282	Research on Electromagnetic Scattering of a Ship Hull Loaded with Metasurfaces on the Sea	10.1109/icmmt65948.2025.11187507
+531300	An Ultra-Wideband Lossy Polarization Conversion Metasurface for RCS Reduction	10.26866/jees.2025.3.r.295
+531330	A Multi-Beam Antenna Using a Partially Reflective Surface for 5G Applications	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266607
+531551	2-D Beam Scanning Multi-Beam Antenna Based on Rotman Lens and Mechanical Sweeping Metasurface	10.1109/icmmt65948.2025.11188558
+531562	Design and Analysis of Frequency Agile Multidielectric Stacked Circularly Polarized Holographic Metasurface Antenna	10.1109/mapcon65020.2025.11426310
+531666	A Metalens-based Bicycle Safety Reflector for Autonomous Vehicle Radars
+531913	Design and optimization of a metasurface-based 4-element high-gain UWB MIMO antenna with band-notch characteristics usin	10.1088/1402-4896/ae1f51
+534713	True-time-delay reflectarray and transmitarrays based on miniaturized element frequency selective surfaces
+535687	Millimeter-Wave Miniaturized Planar Dual-Reflector Antenna via Transformation Optics	10.1109/csrswtc60855.2023.10427398
+535795	Magneto-Electric Dipole Antenna Loaded with Meta-Lens for Beamforming and Dual-Beam Radiation Applications	10.1109/ieeeconf35879.2020.9329892
+536081	Compact 2-D Beam-Scanning Multibeam Antenna Based on Modified Partial Maxwell Fish-Eye	10.1109/lawp.2026.3669542
+536099	Design and Performance of Broadband Dual Layer Circular Polarizer Based on Frequency Selective Surface for X-Band Applic	10.22581/muet1982.1703.14
+536101	Dual-band and dual-polarized reflective Fresnel zone plate design based on Fractal shape	10.1038/s41598-023-33446-y
+536335	Design and Development of CNN-based Dimension Optimized Dual-Band Antenna	10.1109/icoeca66273.2025.00157
+537556	Practical Sparse Antenna Arrays with Metagratings for Wide-Angle Beam Scanning	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266609
+537561	Multi-Band Transmission-Reflection Composite Polarization Converter Based on Frequency Selective Surface	10.1109/lawp.2026.3692167
+538716	Design and characterization of anisotropic frequency selective surface-based polarization converter for mono static RCS 	10.1080/09205071.2025.2458580
+565931	Single and Dual Helical Polarizers for Millimeter-Wave Horn Antennas	10.1109/ojap.2025.3628165
+566200	Multiple Wideband Reflective Polarizer With Simultaneous Linear-Circular and Linear-Linear Conversion Ability for X to K	10.1109/mapcon61407.2024.10922989
+571325	Ka-band metal-only transmitarrays for low-cost satcom terminals
+571367	Study and Experiment of Reconfigurable Transmitarray Antenna Using 1-Bit Miniaturized Elements	10.2139/ssrn.4472234
+571435	Electronically-steerable transmitarray at Ka-band with 2 bits of phase quantization
+571451	Analyse de l'effet de la réflexion spéculaire dans le fonctionnement d'un réseau réflecteur
+571489	Electronically Reconfigurable Unit-Cell and Transmitarray in Dual-Linear Polarization at Ka-Band
+571508	Wideband beam-steering continuous transverse stub array enabled by a reflecting Luneburg lens at Ka-band
+571518	Radiation Pattern Synthesis for Monopuise Radar Applications using a Reconfigurable Transmitarray in X-Band
+572393	Circulary- Polarizated Substrate-Integrated Discrete Lens Using Sequential Rotation Schemes and Linearly Polarized Unit-	10.1109/apusncursinrsm.2018.8609049
+573010	Satcom Terminal Based on Rotating Metascreens with Extreme Control of Grating Lobes	10.23919/eumc65286.2025.11235176
+573399	Full-band Electromagnetic Stealth	10.21203/rs.3.rs-3131997/v1
+573441	Use of 3D Packaging Technology for Satellite Active Antennas Front-ends	10.4071/isom-2012-wa14
+574995	Design of reflectarray antenna based on Fresnel zone plates with AMC structure	10.1109/icsee.2016.7806032
+575193	A microwave gradient surface for beam-steering purposes based on generalized Snell's law	10.1109/usnc-ursi.2014.6955389
+575385	Emerging Technologies for Steering Narrow Antenna Beams in Modern Radio Systems	10.1109/radio58424.2023.10146059
+575682	A Wideband Wide-Angle Beam-Steering System for Millimeter-wave Applications	10.1109/ieeeconf35879.2020.9330201
+575717	Three Dimensional Printable Prototype to Realize Uniformity in Aperture Phase Distribution	10.1109/usnc-ursi52151.2023.10237587
+575920	A Transmitted Cross-Polarization Converter With High Frequency Selectivity	10.1109/aces-china56081.2022.10065374
+575965	Design of a High Performance Reflective Linear to Circular Polarization Converter with Wide Axial Ratio Bandwidth	10.23919/ursircrs49211.2020.9113622
+576014	RCS reduction and wave manipulation using planar phased surface	10.1109/iaim.2017.8402581
+576046	Simple Wideband RCS Reduction by Phase Gradient Modulated Surface	10.48550/arxiv.2106.14202
+576099	Hybrid 3D-Printed Lens with $360^{\circ}$ Beam-Steering for UAV Search and Rescue and Advanced 5G Communication	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266384
+576130	Liquid Crystals in Reconfigurable Reflectarray Antennas for Sub-Millimeter Waves	10.23919/inc-usnc-ursi61303.2024.10632342
+576177	Conical Rotation of Beam using Three Dimensional Printable Prototype	10.1109/iwat54881.2022.9811066
+576402	Miniaturized design of wideband mm-wave circularly polarized transmitarray for CubeSat applications	10.1201/9781003742098-10
+576482	Diseño y evaluación de celdas desfasadoras para reflectarrays reconfigurables basadas en cristal líquido
+576499	Design of Tensor Impedance Transmitarrays For Polarization Control	10.48550/arxiv.1404.1540
+576550	Miniaturized Single-Layered Multi-Band Linear-Circular and Linear-Cross Reflective Polarization Converter for X to Ka-Ba	10.1109/mapcon65020.2025.11426615
+576682	Antennes aux ondes millimétriques avec faisceau incliné en utilisant des structures métamatériaux.
+591421	X-band Substarte Integrated Waveguide Rotman Lens	10.1109/usnc-ursi.2015.7303472
+609318	3D Printed Anisotropic Dielectric Polarizer for 38 GHz Low Profile Horn Antenna Array	10.1109/isap53582.2022.9998625
+609356	Recent progress of developing Ka-Band Circular Polarizers	10.23919/ursigass49373.2020.9232224
+609496	A HPM Dual Transmission Array Lens for Arbitrary Polarization Rotation	10.1109/ivec56627.2023.10157958
+609503	A K-Band Waveguide With Integrated Reconfigurable Circular Polarizer	10.1109/ivec56627.2023.10157145
+609522	Oversized Waveguide Circular Polarizer for High Power Transmission System	10.1109/ivec51707.2021.9722527
+609562	A Broadband Square Waveguide Septum Polarizer With Notched Septum	10.1109/lmwt.2025.3615174
+609597	Orthomode Transducer and Polarizer for the Practical Application of Circular Dielectric Waveguides in W Band and D Band	10.1109/iceaa65662.2025.11305976
+609611	Research on High-Power Arbitrary Polarization Twist Technology	10.1109/icccs65393.2025.11069752
+609644	A Thin and Broadband Linear-to-Circular Polarizer Based on Grid-Patch Structure for Ku-Band	10.1155/2018/5695987
+609663	Design of Meander Line Dual-Circular Polarizers with Finite Aperture	10.1109/itoec.2018.8740692
+609669	NOVEL BROADBAND FSS DUAL-LAYER CIRCULAR POLARIZER BASED ON QUARTER WAVE PLATE	10.18178/ijiee.2016.6.1.591
+609729	An All-metal Cross-slot Multilayer Circular Polarizer Conversion Unit for High-power Microwave Applications	10.1109/piers62282.2024.10618682
+609775	A Ka-Band Isoflux Radiation Antenna by Using Thin Dielectric Ring Structure	10.1109/rfit60557.2024.10812561
+609825	Dual-Band Linear-to-Circular Polarizer Based on Aperture-Coupled Resonators	10.1109/apmc46564.2019.9038478
+610201	Design and cold test of an S-band waveguide dual circular polarizer	10.1007/s41605-017-0028-9
+610269	Design and Characterization of a Novel Multistage 3-D-Printed Millimeter-Wave Circular Polarizer in Direct Antenna Measu	10.1109/tim.2026.3670576
+610307	A 330-GHz Radial Power Division/Combination Network Based on Circularly Polarized TE11 Mode	10.1088/1742-6596/2670/1/012018

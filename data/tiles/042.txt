@@ -1,0 +1,484 @@
+14047	Optical UWB pulse generator using an N tap microwave photonic filter and phase inversion adaptable to different pulse mo	10.1364/oe.17.005023
+22813	Switchable optical UWB monocycle and doublet generation using a reconfigurable photonic microwave delay-line filter.	10.1364/oe.15.014667
+31918	A Reconfigurable Photonic Microwave Mixer Using a 90° Optical Hybrid	10.1109/tmtt.2016.2594278
+35918	Photonic approach to the measurement of time-difference-of-arrival and angle-of-arrival of a microwave signal.	10.1364/ol.37.000755
+37222	Image-Reject Mixer With Large Suppression of Mixing Spurs Based on a Photonic Microwave Phase Shifter	10.1109/jlt.2016.2550180
+44874	Photonic Approach to Wide-Frequency-Range High-Resolution Microwave/Millimeter-Wave Doppler Frequency Shift Estimation	10.1109/tmtt.2015.2408329
+44928	Performance Analysis of a Photonic-Assisted Periodic Triangular-Shaped Pulses Generator	10.1109/jlt.2012.2187880
+46686	Photonic generation of arbitrarily phase-modulated microwave signals based on a single DDMZM.	10.1364/oe.22.007446
+48702	Photonic Generation of Linear-Frequency-Modulated Waveforms With Improved Time-Bandwidth Product Based on Polarization M	10.1109/jlt.2017.2651902
+50019	Photonic ultra-wideband monocycle pulse generation using a single electro-optic modulator	10.1145/1509315.1509318
+51234	Photonic ultrawideband monocycle pulse generation using a single electro-optic modulator	10.1364/ol.33.000288
+51839	Distribution of photonically generated 5 Gbits/s impulse radio ultrawideband signals over fiber.	10.1364/ol.36.000810
+54216	A Power-Efficient Ultra-Wideband Pulse Generator Based on Multiple PM-IM Conversions	10.1109/lpt.2010.2050469
+56725	Gigabit/s Photonic Generation, Modulation, and Transmission for a Reconfigurable Impulse Radio UWB Over Fiber System	10.1109/jphot.2012.2198804
+59968	A photonic ultra-wideband pulse generator based on relaxation oscillations of a semiconductor laser.	10.1364/oe.17.009680
+61404	A 24-GHz Ultra-Wideband Over Fiber System Using Photonic Generation and Frequency Up-Conversion	10.1109/lpt.2008.2002746
+62580	Photonic approach to dual-band dual-chirp microwave waveform generation with multiplying central frequency and bandwidth	10.1016/j.optcom.2018.12.026
+62586	Simple Approach to Measure Angle of Arrival of a Microwave Signal	10.1109/lpt.2019.2947680
+62587	Photonic approach for simultaneous measurements of Doppler-frequency-shift and angle-of-arrival of microwave signals.	10.1364/oe.27.008709
+63054	Photonic microwave waveforms generation based on two cascaded single-drive Mach-Zehnder modulators	10.1364/oe.26.007829
+63935	Photonic generation of phase-coded microwave signals with tunable carrier frequency.	10.1364/ol.38.001361
+65425	High-Speed and Wideband Frequency-Hopping Microwave Signal Generation via Switching the Bias Point of an Optical Modulat	10.1109/jphot.2018.2797273
+65449	Photonic generation of triangular waveform signals by using a dual-parallel Mach-Zehnder modulator.	10.1364/ol.36.003828
+65547	Photonic generation of a phase-coded microwave signal based on a single dual-drive Mach-Zehnder modulator.	10.1364/ol.38.005365
+65550	Photonic generation of widely tunable phase-coded microwave signals based on a dual-parallel polarization modulator.	10.1364/ol.39.003958
+65606	Photonic generation of binary and quaternary phase-coded microwave waveforms with an ultra-wide frequency tunable range.	10.1364/oe.22.015618
+66147	A Simplified Photonic Approach to Measuring the Microwave Doppler Frequency Shift	10.1109/lpt.2017.2783925
+67991	Photonics-enabled balanced Hartley architecture for broadband image-reject microwave mixing	10.1364/oe.26.028022
+69027	High Conversion Efficiency Photonic Microwave Mixer With Image Rejection Capability	10.1109/jphot.2016.2592327
+69453	Photonic mixers and image-rejection mixers for optical SCM systems	10.1109/22.618458
+70749	Photonic Generation of Phase Coded Microwave Pulses Using Cascaded Polarization Modulators	10.1109/lpt.2013.2249060
+70772	Photonic Generation of Radio-Frequency Waveforms Based on Dual-Parallel Mach-Zehnder Modulator	10.1109/jphot.2014.2325863
+70867	Simple photonics-based system for Doppler frequency shift and angle of arrival measurement.	10.1364/oe.389439
+72658	Impulse radio ultrawideband pulse shaper based on a programmable photonic chip frequency discriminator.	10.1364/oe.19.024838
+72661	Photonic Generation of Binary Phase-Coded Microwave Signals With Large Frequency Tunability Using a Dual-Parallel Mach-Z	10.1109/jphot.2013.2274771
+72770	Photonic Generation of Frequency and Bandwidth Multiplying Dual-Chirp Microwave Waveform	10.1109/jphot.2017.2705042
+78885	Angle-of-Arrival Estimation of Broadband Microwave Signals Based on Microwave Photonic Filtering	10.1109/jphot.2017.2757960
+81033	Integrable high order UWB pulse photonic generator based on cross phase modulation in a SOA-MZI.	10.1364/oe.21.022911
+81196	Angle-of-Arrival Measurement System Using Double RF Modulation Technique	10.1109/jphot.2018.2884726
+81796	A Photonic UWB Generator Reconfigurable for Multiple Modulation Formats	10.1109/lpt.2009.2027218
+83347	Photonic generation of microwave frequency shift keying signal using a single-drive Mach-Zehnder modulator.	10.1364/oe.22.014433
+86103	Photonic angle-of-arrival measurement without direction ambiguity based on a dual-parallel Mach-Zehnder modulator	10.1016/j.optcom.2019.06.074
+86153	Photonics-Based CW/Pulsed Microwave Signal AOA Measurement System	10.1109/jlt.2020.2975229
+88516	High-speed microwave photonic switch for millimeter-wave ultra-wideband signal generation.	10.1364/ol.38.000579
+88578	Wideband Microwave Doppler Frequency Shift Measurement and Direction Discrimination Using Photonic I/Q Detection	10.1109/jlt.2016.2580639
+89338	Photonic Monocycle Pulse Frequency Up-Conversion for Ultrawideband-Over-Fiber Applications	10.1109/lpt.2008.923776
+89365	On-chip photonic generation of ultra-wideband monocycle pulses	10.1049/el.2009.1529
+94194	Photonic Generation of a Phase-Coded Microwave Waveform With Ultrawide Frequency Tunable Range	10.1109/lpt.2013.2253455
+94467	Photonic System for Simultaneous and Unambiguous Measurement of Angle-of-Arrival and Doppler-Frequency-Shift	10.1109/jlt.2022.3142386
+95283	Photonic Generation of Microwave Frequency Shift Keying Signal Using a Polarization Maintaining FBG	10.1109/jphot.2017.2772778
+96008	A dual frequency OMT in the Ku band for TT&C applications	10.1109/aps.1998.701748
+97023	Photonic Generation of Precisely $\pi$ Phase-Shifted Binary Phase-Coded Microwave Signal	10.1109/lpt.2012.2217486
+97417	Photonic Generation and Transmission of Linearly Chirped Microwave Waveform With Increased Time-Bandwidth Product	10.1109/access.2019.2909738
+100105	A photonic scheme for the generation of dual linear chirp microwave waveform based on the external modulation technique 	10.1007/s11082-017-1206-1
+100420	Photonic generation of multi-frequency phase-coded microwave signal based on a dual-output Mach-Zehnder modulator and ba	10.1364/oe.25.014516
+100470	Photonics-based multi-band linearly frequency modulated signal generation and anti-chromatic dispersion transmission.	10.1364/oe.388200
+100556	Photonic generation of multi-frequency dual-chirp microwave waveform with multiplying bandwidth	10.1016/j.rinp.2019.102226
+101346	Photonic Polarity-Switchable Ultra-Wideband Pulse Generation Using a Tunable Sagnac Interferometer Comb Filter	10.1109/lpt.2008.926944
+103800	Phase-coded microwave signal generation based on a single electro-optical modulator and its application in accurate dist	10.1364/oe.23.021867
+103870	Photonics-based simultaneous measurement of distance and velocity using multi-band LFM microwave signals with opposite c	10.1364/oe.27.027580
+105769	Platelet Orthomode Transducer for $Q$-Band Correlation Polarimeter Clusters	10.1109/tmtt.2014.2325793
+107393	Photonic approach for the generation of switchable down-, up-, and dual-chirped linear frequency-modulated microwave sig	10.1364/ol.389694
+107418	Photonic-based dual-chirp microwave waveforms generation with multi-carrier frequency and large time-bandwidth product	10.1016/j.optcom.2020.126076
+111122	Photonic Generation and Transmission of Frequency-Doubled Triangular and Square Waveforms Based on Two Mach-Zehnder Modu	10.1109/jlt.2019.2895844
+111365	Simultaneous Angle-of-Arrival and Frequency Measurement System Based on Microwave Photonics	10.1109/jlt.2023.3236696
+112353	Photonic Generation of Tunable Frequency-Multiplied Phase-Coded Microwave Waveforms	10.1109/lpt.2018.2840479
+114674	Photonic arbitrary waveform generation applicable to multiband UWB communications.	10.1364/oe.18.026259
+114746	Photonic Microwave and mm-Wave Mixer for Multichannel Fiber Transmission	10.1109/jlt.2017.2652122
+114957	Simultaneous multi-channel CMW-band and MMW-band UWB monocycle pulse generation using FWM effect in a highly nonlinear p	10.1364/oe.18.015870
+114962	Ultrawideband doublet pulse generation based on nonlinear polarization rotation of an elliptically polarized beam and it	10.1364/oe.18.020072
+114970	Novel ultra-wideband (UWB) photonic generation through photodetection and cross-absorption modulation in a single electr	10.1364/oe.18.003379
+115321	Photonic generation of multiband and multi-format microwave signals based on a single modulator.	10.1364/ol.411563
+115343	Photonics-Based Simultaneous Angle of Arrival and Frequency Measurement System With Multiple-Target Detection Capability	10.1109/jlt.2021.3087526
+119150	Photonic-chip-based all-optical ultra-wideband pulse generation via XPM and birefringence in a chalcogenide waveguide.	10.1364/oe.21.002003
+119374	Angle-of-Arrival Estimation of Microwave Signals Based on Optical Phase Scanning	10.1109/jlt.2019.2945702
+123686	Photonic Generation and Transmission of 2-Gbit/s Power-Efficient IR-UWB Signals Employing an Electro-Optic Phase Modulat	10.1109/lpt.2012.2230158
+123717	Photonic Generation of Frequency Tunable Binary Phase-Coded Microwave Waveforms	10.1109/lpt.2013.2286131
+123806	Standalone Microwave Photonics Doppler Shift Estimation System	10.1109/jlt.2016.2579998
+128436	Photonic MMW-UWB Signal Generation via DPMZM-Based Frequency Up-Conversion	10.1109/lpt.2013.2278867
+128639	Anti-chromatic dispersion transmission of frequency and bandwidth-doubling dual-chirp microwave waveform.	10.1364/ol.44.004004
+133662	Dual-chirp Arbitrary Microwave Waveform Generation by Using a Dual Parallel Mach-Zehnder Modulator Feeding with RF Chirp	10.2528/pierc16043004
+133708	Photonic Doppler frequency shift measurement based on a dual-polarization modulator.	10.1364/ao.56.002084
+138523	6-40 GHz photonic microwave Doppler frequency shift measurement based on polarization multiplexing modulation and I/Q ba	10.1016/j.optcom.2019.124579
+138548	Photonics-Assisted Ultrawideband RF Self-Interference Cancellation With Signal of Interest Recovery and Fiber Transmissi	10.1109/jlt.2021.3124084
+138829	Background-free millimeter-wave ultra-wideband signal generation based on a dual-parallel Mach-Zehnder modulator.	10.1364/oe.21.027017
+138878	Photonic generation of background-free millimeter-wave ultra-wideband pulses based on a single dual-drive Mach-Zehnder m	10.1364/ol.39.001201
+139040	Simultaneous Echo Power and Doppler Frequency Measurement System Based on Microwave Photonics Technology	10.1109/tim.2016.2639758
+139065	Simultaneous Measurement of Doppler-Frequency-Shift and Angle-of-Arrival of Microwave Signals for Automotive Radars	10.1109/mwp.2019.8892211
+139153	Photonic Approach for Measuring AOA of Multiple Signals With Improved Measurement Accuracy	10.1109/jphot.2020.2993261
+139402	Photonic-Assisted Approach to Simultaneous Measurement of Frequency and Angle-of-Arrival	10.1109/jlt.2023.3300078
+140705	An IR-UWB Photonic Distribution System	10.1109/lpt.2008.2004989
+141012	A simple photonic method to generate square and triangular microwave waveforms	10.1016/j.optcom.2018.06.013
+144967	Photonic generation of a parabolic-shaped microwave signal and dual-linear-chirp microwave waveform.	10.1364/ao.394499
+145164	Photonic Generation and Transmission of Dual-Band Dual-Chirp Microwave Waveforms at C-Band and X-Band With Elimination o	10.1109/jphot.2021.3050254
+145335	Photonic generation of quadruple bandwidth dual-band dual-chirp microwave waveforms with immunity to power fading.	10.1364/ol.416984
+146874	Photonic generation of ultrawideband monocycle and doublet pulses by using a semiconductor-optical-amplifier-based wavel	10.1364/ol.34.001336
+147951	Enabling antenna design with nano-magnetic materials using machine learning	10.1109/nmdc.2015.7439256
+151137	Photonic generation of ultra-wideband signals by direct current modulation on SOA section of an SOA-integrated SGDBR las	10.1364/oe.18.007219
+151431	Photonic Generation of Binary and Quaternary Phase-Coded Microwave Waveforms With Frequency Quadrupling	10.1109/jphot.2016.2548473
+151474	Simultaneous photonic generation of multiple chirp and unchirp microwave waveform with frequency multiplying capability 	10.1007/s11082-019-2059-6
+151591	Photonic approach for simultaneous measurement of microwave DFS and AOA.	10.1364/ao.422946
+151605	Photonic generation of microwave frequency shift keying signals using a dual-polarization quadrature phase shift keying 	10.1007/s10043-019-00497-4
+151690	Photonic approach to flexible multi-band linearly frequency modulated microwave signals generation.	10.1364/ol.421930
+151713	A PM-based approach for Doppler frequency shift measurement and direction discrimination	10.1016/j.optcom.2019.124796
+157355	A Comparison of Electrical and Photonic Pulse Generation for IR-UWB on Fiber Links	10.1109/lpt.2009.2037826
+157436	Photonics-based wideband Doppler frequency shift measurement by in-phase and quadrature detection	10.1049/el.2018.0873
+158169	Photonic Generation of a Dual-Band Polyphase-Coded Microwave Signal With a Tunable Frequency Multiplication Factor	10.1109/jlt.2019.2925818
+158342	Photonic approach for generating bandwidth-doubled and switchable multi-format chirp waveforms.	10.1364/ol.420988
+158372	A Photonic Approach for Doppler-Frequency-Shift and Angle-of-Arrival Measurement Without Direction Ambiguity	10.1109/jlt.2020.3042272
+158465	Photonic Frequency Down Conversion Approach to Measure Microwave Signal Angle of Arrival	10.1109/jphot.2022.3167987
+158505	Photonic Generation of Phase-Coded Microwave Signals Based on Fourier Domain Mode Locking	10.1109/lpt.2021.3068013
+164518	Photonic generation of binary and quaternary phase-coded microwave signals by utilizing a dual-polarization dual-paralle	10.1364/oe.26.028013
+164917	High-Speed Photonic Power-Efficient Ultra-Wideband Transceiver Based on Multiple PM-IM Conversions	10.1109/tmtt.2010.2074550
+165002	Experimental Analysis of 60-GHz VCSEL and ECL Photonic Generation and Transmission of Impulse-Radio Ultra-Wideband Signa	10.1109/lpt.2011.2153841
+165062	Photonic ultrawideband impulse radio shape modulation based on dual-filter tuning.	10.1364/ol.38.000232
+165064	Photonic Generation of Ultrawideband Signals With Large Carrier Frequency Tunability Based on an Optical Carrier Phase-S	10.1109/jphot.2013.2284260
+165080	Photonic Generation of Ultrawideband (UWB) Pulse With Tunable Notch-Band Behavior	10.1109/jphot.2012.2193562
+165404	Filter-free image-reject microwave photonic downconverter based on cascaded modulators.	10.1364/ao.58.003432
+165522	Photonic-Assisted Filter-Free Microwave Doppler Frequency Shift Measurement Using a Fixed Low-Frequency Reference Signal	10.1109/jlt.2020.2991419
+165778	Photonic Generation of Multi-Band Linearly Frequency-Modulated Signal Based on a Dual-Parallel MZM	10.1109/lpt.2021.3057096
+168392	Photonic Generation of Triangular-shaped Waveform Based on External Modulation	10.1038/s41598-018-21613-5
+168482	New compact OMT based on a septum solution
+173431	Equivalent photonic switch for microwave frequency shift keying signal generation.	10.1364/ol.44.003138
+173694	Multichannel microwave photonic based direction finding system.	10.1364/oe.397968
+173801	A Simple Photonics-Based Measurement Method for Microwave DFS and AOA	10.1109/jphot.2022.3177194
+173890	Photonic Generation of Multiple Shapes and Sextupled Microwave Signal Based on Polarization Modulator	10.1109/tmtt.2021.3076996
+174144	Wideband Anti-Interference Microwave Photonic Measurement for Doppler Frequency Shift and Angle of Arrival	10.1109/tim.2024.3353871
+175918	Novel ultra-wideband photonic signal generation and transmission featuring digital signal processing bit error rate meas	10.1364/ofc.2009.otub8
+181205	Photonic angle-of-arrival measurement of microwave signals using a triangular wave.	10.1364/ol.499695
+181802	Photonic Generation of UWB Pulses Using a Nonlinear Optical Loop Mirror and Its Distribution Over a Fiber Link	10.1109/lpt.2011.2158995
+182002	Multiband-UWB Signals Generation Based on Incoherent Microwave Photonic Filters	10.1109/lpt.2013.2290315
+182068	Photonic Generation of Microwave Frequency Shift Keying Signals	10.1109/lpt.2016.2576639
+182346	Photonic generation of background-free binary and quaternary phase-coded microwave pulses based on vector sum.	10.1364/oe.27.020774
+182945	Multiband Chirp Microwave Signals Generator With Multiple Chirp Rates Based on Photonic Approach	10.1109/jlt.2023.3296777
+183069	A Simple Approach for Simultaneous Measurement of Instantaneous Frequency and Angle of Arrival	10.1109/tim.2024.3449963
+190707	UWB Pulses Generation and Modulation Through a Customized FBG-Based Photonic Device	10.1109/lpt.2016.2592920
+191093	Photonic generation of UWB pulses with pulse position modulation	10.1049/el.2010.3154
+191228	Photonic Ultrawideband Pulse Generation With HNL-DSF-Based Phase and Intensity Modulator	10.1109/lpt.2011.2106770
+191359	Photonic Generation of Precisely $\pi$ Phase-Coded Microwave Signal With Broadband Tunability	10.1109/lpt.2013.2285262
+191365	Photonic ultra-wideband pulse generation, hybrid modulation and dispersion-compensation-free transmission in multi-acces	10.1364/oe.20.001184
+191724	An Interleaved Broadband Photonic ADC Immune to Channel Mismatches Capable for High-Speed Radar Imaging	10.1109/jphot.2019.2926399
+191878	Photonics-Assisted Bandwidth-Doubling Dual-Chirp Microwave Signal Generation With Freely-Tunable Central Frequency	10.1109/jphot.2020.3001568
+191882	Photonic 2-D angle-of-arrival estimation based on an L-shaped antenna array for an early radar warning receiver.	10.1364/oe.412164
+195258	Photonic Generation of Multicarrier Phase-Coded Microwave Signals Utilizing Polarization Manipulation	10.1109/jphot.2018.2871179
+201242	Photonic generation of filter-free ultrawideband monocycle and doublet signal using single semiconductor optical amplifi	10.1117/1.oe.55.2.026117
+201833	Photonic generation of ultra-wideband doublet pulse using a semiconductor-optical-amplifier based polarization-diversifi	10.1364/ol.37.002217
+201897	Amplitude and Phase Modulation of UWB Monocycle Pulses on a Silicon Photonic Chip	10.1109/lpt.2015.2494000
+202121	Photonic generation of RF binary digitally modulated signals.	10.1364/oe.25.019043
+202141	Tunable microwave sawtooth waveform generation based on one single-drive Mach-Zehnder modulator.	10.1364/oe.387950
+202291	Concurrent photonic measurement of angle-of-arrival and chirp rate of microwave LFM signal	10.3788/col202018.123902
+202531	Photonic generation and transmission of dual-chirp microwave waveform with bandwidth and frequency-doubling	10.1016/j.optcom.2020.126220
+202643	Photonic-Enabled Doppler Frequency Shift Measurement for Weak Echo Signals Based on Optical Single-Sideband Mixing Using	10.1109/jlt.2021.3057429
+202663	A Filterless Photonic Approach for DFS and AOA Measurement Using a Push-Pull DPol-MZM	10.1109/lpt.2021.3132423
+203231	Simultaneous Measurement of AOA and Frequency Based on Stimulated Brillouin Scattering and Frequency-to-Time Mapping	10.1109/jlt.2024.3398720
+212510	Reconfigurable UWB Pulse Generation Based on a Dual-Drive Mach-Zehnder Modulator	10.1109/jphot.2014.2352632
+212561	A Novel Deep Learning-Assisted Microwave Photonic Direction Finding System Based on Long-Baseline Array	10.1109/jlt.2023.3252719
+213209	Photonic generation of impulse ultrawideband signals with switchable shapes and polarities based on frequency-to-time ma	10.1364/ol.37.005052
+213228	Scalable UWB photonic generator based on the combination of doublet pulses.	10.1364/oe.22.015346
+213444	Photonic mixing approach to measure the angle-of-arrival of microwave signals	10.1364/cleo_at.2016.atu4j.1
+213754	Photonic Generation of Triangular-Shaped Waveform With Tunable Symmetry Factor Based on Two Single-Drive Mach-Zehnder Mo	10.1109/jphot.2020.3030683
+213796	Dual-chirp microwave waveform transmitter with elimination of power fading for one-to-multibase station fiber transmissi	10.1364/ol.386474
+213821	Photonic approach to wideband Doppler frequency shift estimation system based on a DPMZM and a Sagnac loop	10.1016/j.ijleo.2019.01.016
+213979	Photonic generation of background-free frequency-doubled phase-coded microwave pulses with immunity to periodic power fa	10.1364/ol.386138
+214101	Photonic Generation of Rectangular and Triangular Microwave Waveforms With Tunable Duty Cycle	10.1109/lpt.2022.3159555
+214262	Photonic Generation of a Windowed Phase-Coded Microwave Waveform With Suppressed Spectrum Sidelobes	10.1109/jlt.2022.3168065
+214408	Photonic Scheme for the Generation of Background-Free Phase-Coded Microwave Pulses and Dual-Chirp Microwave Waveforms	10.1109/jphot.2021.3070970
+214525	Symmetry-Tunable Full-Duty Triangular-Shaped Waveform Generation Using a Simple Single-Drive Mach-Zehnder Modulator	10.1109/jphot.2023.3267073
+217480	Polarity- and Shape-Switchable UWB Pulse Generation Based on a Photonic Microwave Delay-Line Filter With a Negative Tap 	10.1109/lpt.2009.2024643
+218105	Research on photonic generation of quadrupling triangular-shaped waveform using external modulation	10.1016/j.yofte.2018.08.020
+225060	Photonic generation of triangular-shaped waveform signal with adjustable symmetrical coefficient	10.1080/09500340.2019.1631971
+225118	Photonic scheme for the simultaneous measurement of Doppler frequency shift and angle of arrival based on optical freque	10.1364/oe.538892
+225186	Photonic Generation of Switchable Dual-Band Dual-Chirp Microwave Waveforms	10.1109/jphot.2021.3132639
+225922	High-order UWB pulses scheme to generate multilevel modulation formats based on incoherent optical sources.	10.1364/oe.21.028914
+226047	Photonic Generation of 3-D UWB Signal Using a Dual-Drive Mach-Zehnder Modulator	10.1109/lpt.2014.2326550
+226646	Simple and Flexible Photonic Microwave Waveform Generation With Low RMSE of Square Waveform	10.1109/lpt.2019.2909692
+226679	Photonic generation of microwave binary modulation signals with high frequency multiplication factors	10.1016/j.optcom.2019.03.003
+226972	Photonic generation of frequency-quadrupled triangular waveform based on a DP-QPSK modulator with tunable modulation ind	10.1016/j.optlastec.2020.106818
+230609	A novel incoherent scheme for Photonic Generation of Biphase Modulated UWB Signals	10.1364/nfoec.2009.jwa60
+232196	A New Proposed Scheme to Generate Arbitrary Microwave Waveform by Using Four C-Bands Laser	10.1515/joc-2016-0114
+240222	Photonic generation of ultrawideband signals using a delay interferometer	10.1007/s12200-009-0069-x
+240585	Photonic-Assisted Ultrawideband Pulse Generator With Tunable Notch Filtering Based on Polarization-to-Intensity Conversi	10.1109/jphot.2013.2259584
+241175	Photonic Approach for Generation and Fast Switching of Binary Digitally Modulated RF Signals	10.1109/jphot.2020.3022659
+241218	Microwave Photonic Multifunctional Phase Coded Signal Generator	10.1109/lpt.2019.2927856
+241219	Photonic generation of frequency-doubled microwave waveform based on a PDM-MZM modulator	10.1016/j.optcom.2019.124756
+241391	Photonics Generation of Baseband-Free Arbitrary-Phase-Coded Microwave Waveform Pulse	10.1109/lpt.2021.3068384
+241433	A Simple Scheme for Photonic Generation of Microwave Waveforms Using a Dual-drive Mach-Zehnder Modulator	10.3390/app10217914
+241891	Photonic-based radar for distance and velocity measurement with multiformat waveforms.	10.1364/ao.478397
+242098	Adaptive microwave photonic angle-of-arrival estimation based on BiGRU-CNN [Invited]	10.3788/col202321.090001
+242227	Photonic Approach for Unambiguous Measurement of AOA and DFS With Self-Interference Cancellation	10.1109/lpt.2023.3292822
+246608	On the Theoretical Limits of the Power Efficiency of Photonically Generated IR-UWB Waveforms	10.1109/jlt.2018.2801760
+256082	Photonic generation of switchable multi-format linearly chirped signals	10.3788/col202220.063901
+256116	Simultaneous and unambiguous identification of DFS and AOA without dependence on echo signal power.	10.1364/ol.482996
+256720	Beyond 2.5Gb/s photonic generation and wireless transmission of different pulse modulation formats for a high speed impu	10.1364/ofc.2011.otuf3
+256997	High-order UWB pulse generation based on a microwave photonic filter using incoherent optical sources	10.1109/mwp.2011.6088771
+257047	Bismuth Nonlinear Optical Fiber for Photonic Ultrawideband Radio-Signal Processing	10.1109/jstqe.2011.2145358
+257161	Photonic generation of UWB doublet pulse based on XPM in an SOA-based NOLM	10.1109/oecc.2012.6276595
+257211	Photonic generation of ultrawideband signals based on a gain-switched semiconductor laser with optical feedback.	10.1364/ao.52.007512
+257250	Photonic generation of ultrawideband signals based on frequency-dependent gain saturation in a reflective semiconductor 	10.1364/ol.37.004251
+257567	A compact image-reject and single-sideband mixer with suppression of LO leakage based on a dual-polarization dual-drive 	10.1109/mwp.2016.7791301
+257847	Photonic Doppler frequency shift measurement without ambiguity based on cascade modulation	10.1016/j.optcom.2020.125798
+258237	An improved frequency-quadrupling triangular waveform generation based on external modulation and polarization control	10.1016/j.rinp.2021.103885
+258303	Photonic Generation of Multi-Band Phase-Coded Microwave Pulses by Polarization Manipulation of Optical Signals	10.1109/jlt.2021.3121328
+258319	Photonics generation of microwave linearly chirped signal with amplitude and phase modulation capability	10.1080/09500340.2021.1896816
+258379	Photonics-assisted Multi-band Dual Linear/Nonlinear Chirp Waveform Generation Based on Optical Phase Modulation	10.1109/access.2021.3126322
+258585	All-Optical Pulsed Signal Doppler Frequency Shift Measurement System	10.1109/jphot.2021.3118679
+258587	Photonic generation of flexible and adjustable microwave waveforms based on a dual-polarization Mach-Zehnder modulator.	10.1364/ao.433353
+258855	Photonic-assisted multi-format dual-band microwave signal generator without background noise.	10.1364/oe.488780
+259334	A Photonic-Assisted Method for Generating Duty Ratio Tunable Triangular and Square Microwave Signals	10.1109/jlt.2023.3329988
+259658	A Photonic Approach for Simultaneous Frequency and AOA Measurement of Multi-Target	10.1109/jlt.2024.3453551
+263596	Ultra-Wideband gaussian monocycle and doublet pulse generation using a reconfigurable photonic microwave delay-line filt	10.1109/rws.2008.4463445
+264249	Photonic generation of microwave waveforms based on a dual-polarization quadrature phase-shift-keying modulator	10.1364/ao.57.007398
+264920	Photonic Generation of Ultra-Wideband Signal by Truncating a Continuous Wave into a Pulse	10.1109/lpt.2018.2870076
+275377	Enhanced Doppler frequency shift measurement and direction discrimination using photonic i/Q detection	10.1109/mwp.2015.7356731
+275403	Photonics-Based Simultaneous DFS and AOA Measurement System without Direction Ambiguity	10.3390/mi14020457
+275462	Photonic Generation of Background-Free Phase-Coded Microwave Pulses with Elimination of Power Fading	10.3390/photonics10010066
+275778	Simultaneous Photonics Generation of Multiple Chirp Rate Microwave Waveform With Manifold Frequency Multiplying Capabili	10.1109/jlt.2024.3398714
+276618	UWB monocycle pulse generation based on colourless silicon photonic integrated circuit	10.1049/el.2013.2111
+277394	Reconfigurable photonic generation of background-free microwave waveforms with multi-format	10.1016/j.optcom.2019.124326
+277432	UWB quadruplet signal generation based on a DP-QPSK modulator and a delay-line filter.	10.1364/ao.390663
+277582	Reconfigurable Photonic Generation of Binary Modulated Microwave Signals	10.1109/jphot.2020.3037793
+277905	Microwave Omnidirectional Angle-of-Arrival Measurement based on an Optical Ten-Port Receiver	10.1109/jlt.2021.3115623
+277955	Photonic generation of frequency-tunable biphase and quadriphase coded pulse signals without background interference ena	10.1364/oe.448237
+278239	Photonic Generation and Antidispersion Transmission of Background-Free Multiband Arbitrarily Phase-Coded Microwave Signa	10.1109/tmtt.2022.3148144
+278435	Single-modulator Based Multi-Format Switchable Signal Generator Without Background Noise	10.1109/jlt.2022.3164413
+278690	Photonic generation of dual-mode multi-format chirp microwave signals.	10.1364/ao.502815
+279114	Microwave photonics doppler speed measurement based on sagnac loops and four-wave mixing effect in a highly nonlinear fi	10.1038/s41598-024-56470-y
+279651	Photonic Generation of Multi-Featured Chirp Microwave Signal With a Phase Tunable Mechanism for Chirp Rate Variation	10.1109/jlt.2024.3454091
+286224	Photodetected Power Maximization of Photonically Generated Impulse Radio Ultrawide Band Signals	10.1109/iscas.2018.8351270
+286728	Triangular-shaped waveform generation with variable symmetry based on dual-polarization modulation	10.7498/aps.70.20210751
+298205	Photonic Measurement for Doppler Frequency Shift and Angle of Arrival Based on Integrated Dual-Parallel Dual-Drive Modul	10.3390/photonics10111269
+298455	Simple Doppler Frequency Shift Measurement Scheme Based on Microwave Photonics	10.1109/lpt.2021.3138149
+298487	A stable photonic generation scheme of triangular waveform with double frequency and variable power	10.1080/09500340.2019.1617441
+298498	On-chip Photonic Method for Doppler Frequency Shift Measurement	10.1109/mwp.2019.8892236
+298618	A Low-Latency and High-Performance Microwave Photonic AOA and IFM System Based on Deep Learning and FPGA	10.1109/jsen.2025.3535152
+298690	Reconfigurable photonic ultrawideband pulse generation from an optically injected semiconductor laser.	10.1364/ol.38.000968
+298904	Reconfigurable photonic binary phase-coded microwave signal generator with fundamental/subharmonic carrier frequency.	10.1364/ao.398212
+299383	Photonic generation of various modulation formats in high speed UWB over fiber system	10.1109/mwp.2010.5664674
+299792	Photonic Generation of Chirp-Free Phase-Coded Microwave With Accurate $\pi$ Phase Shift and Large Continuous Operating B	10.1109/jphot.2013.2248706
+299803	Simulation analysis of a photonic ultrawideband pulse generator by using a dual-parallel Mach-Zehnder modulator	10.1117/1.3640824
+299995	Photonic angle-of-arrival and time-dif ference-of-arrival measurement based on dual drive 1 \times 2 MZM	10.3788/col201311.030605
+300085	Photonic ultrawideband impulse radio generation and modulation over a fiber link using a phase modulator and a delay int	10.1364/ol.37.003471
+300192	MICROWAVE PHOTONIC UP AND DOWN CONVERTER.	10.21474/ijar01/500
+300622	Filter-free photonic microwave upconverter with frequency quadrupling.	10.1364/ao.58.007915
+300811	Multi-Frequency Phase-Coded Microwave Signal Generation With an Increased Number of Frequencies	10.1109/lpt.2020.3006881
+300832	A simple and tunable photonic generation of frequency-doubled triangular waveform based on two cascaded modulators	10.1016/j.optcom.2019.04.010
+301028	FCC-compliant millimeter-wave ultra-wideband pulse generator based on optoelectronic oscillation.	10.1364/ol.44.003530
+301093	A Photonic Approach for Doppler Frequency Shift Measurement With Dispersion Medium	10.1109/jphot.2020.3015721
+301343	Image reject mixer with greatly improved rejection ratio based on the balanced Hartley architecture	10.1109/ieee-iws.2019.8804035
+301431	Photonics-based Simultaneous Angle of Arrival and Frequency Measurement for Multiple Targets Detection	10.23919/mwp48676.2020.9314394
+301544	Performance Evaluation of Wavelength Division Multiplexing Photonic Analogue-to-Digital Converters for High-Resolution R	10.4236/opj.2019.912018
+301547	Photonic generation of microwave frequency shift keying signals using a dual parallel structure	10.1007/s12596-020-00607-5
+301722	Photonic Generation and Switching of Multi-Format Chirp Waveforms With Anti-Dispersion Transmission	10.1109/lpt.2021.3133881
+301822	Photonic generation of tunable wideband dual-chirp microwave waveform using frequency-scanning laser and polarization di	10.1016/j.optcom.2020.126291
+302239	Photonic approach for Doppler-frequency-shift and angle-of-arrival measurement with direction unambiguity and high preci	10.1364/ao.476983
+302261	Photonic Generation of Dual-Band Microwave Waveforms with Simultaneous and Diverse Modulation Formats	10.1109/jlt.2022.3215770
+302608	Photonic generation of dual-band dual-chirp waveforms with anti-dispersion transmission.	10.1364/ao.482284
+302905	Photonic generation of multi-format chirped signals with a high switching rate.	10.1364/ol.497822
+302958	Simple photonics-based angle of arrival and Doppler frequency shift measurement system for long baseline antennas.	10.1364/oe.538403
+303652	Photonic-Based Multiformat Signal Generator With Dispersion Immunity for Multichannel Transmission	10.1109/tmtt.2023.3300188
+308868	Multiband UWB Pulse Generation Using Hybrid Photonic Microwave Filters	10.1109/ofc.2008.4528098
+308886	Photonic Pulse Generation and Modulation for Ultra-Wideband-Over-Fiber Applications	10.1109/ofc.2008.4528443
+308904	Photonic generation of UWB monocycle pulses using a cascaded semiconductor optical amplifier and electroabsorption modul	10.1364/nfoec.2009.jwa49
+310403	Reconfigurable photonic dual-frequency phase-coded signals generator by using optical carrier phase shifting and polaris	10.1049/iet-opt.2017.0035
+310695	Photonic-assisted square waveform generation using a dual-parallel Mach-Zehnder modulator	10.1117/1.oe.57.2.026104
+312406	Photonic Generation of Ultra-Wideband Signals	10.1002/9781394205318.ch6
+319305	A compact Ku-band Luneburg Lens reflector based on metamaterial structures	10.1109/apcap.2015.7374343
+321278	Photonic generation of power-efficient ultra-wideband waveforms using a single semiconductor optical amplifier	10.1117/12.887622
+321376	Photonic frequency up-conversion of baseband pulses for IR-UWB using optical beating and balanced coherent detection	10.1002/mop.30144
+321477	Generation of a Fundamental/Doubled Frequency Phase-Coded Microwave Signal Based on Polarization Multiplexed Technology	10.3390/photonics10030293
+322458	Influence of large signal modulation on photonic UWB generation based on electro-optic modulator.	10.1364/oe.19.013686
+322762	Power-efficient photonic BPSK coded ultrawideband signal generation	10.1364/ofc.2011.otuf5
+322820	A power-efficient photonic OOK and BPSK modulated Gigabit/s IR-UWB over fiber system	10.1109/mwp.2011.6088718
+322919	Photonic generation of power-efficient FCC-compliant ultra-wideband waveforms using semiconductor optical amplifier (SOA	10.1088/1674-1056/21/4/043201
+323240	Photonic Generation of Reconfigurable Orders Ultrawideband Signals by Using Cascaded RSOAs	10.1109/lpt.2014.2309934
+323341	Performance evaluation of photonic UWB generation based on silicon MZM.	10.1364/oe.20.007398
+323501	High carrier-to-noise ratio microwave photonic mixer using bidirectional phase modulation	10.1109/ipcon.2015.7323534
+324591	Photonic generation of microwave dual-band phase coded signal	10.1016/j.optcom.2020.125522
+324702	Analysis of optical arbitrary waveform generation based on time-domain synthesis in a dual-parallel Mach-Zehnder modulat	10.1016/j.ijleo.2018.09.120
+324863	Wideband and Low-Spur Doppler Simulator Based on Photonic Microwave I/Q Up-Converter	10.1364/acpc.2020.m4a.326
+325041	Switchable and filter-free photonic microwave single-sideband frequency converter	10.1002/mop.32710
+325383	A Simple Photonic Generation of a Microwave Waveforms Scheme Based on a Dual-Polarization Dual-Drive Mach-Zehnder Modula	10.3390/app12052668
+325498	Photonic generation of frequency-doubled microwave waveforms based on cascaded Mach-Zehnder modulator	10.1016/j.ijleo.2021.166933
+325601	Radiophotonic Method for Angle of Arrival Estimation of a Reflected Radar Signal Based on Tandem Amplitude-Phase Modulat	10.1109/ieeeconf53456.2022.9744313
+325649	Photonic generation of dual-band complementary linearly chirped microwave waveforms based on phase modulator	10.1117/1.oe.61.9.095107
+325661	Radiophotonic module for Doppler frequency shift measurement of a reflected signal for radar type problems solving	10.1117/12.2629393
+326161	Reconfigurable microwave photonic mixer for hybrid macro-micro cellular systems.	10.1364/oe.481373
+326336	Flexible Multi-Band Linearly Frequency Modulated Signal Generation Using a Single-Drive Mach-Zehnder Modulator	10.1109/lmwt.2023.3249800
+326376	Photonic-assisted generation of a frequency-octupled triangular waveform based on spectrum manipulation.	10.1364/ao.488021
+326389	A photonic approach to generate arbitrary chirp microwave waveforms using a direct modulated laser source	10.1117/12.2687616
+327128	Scalable Photonic-Assisted Multipath Self-Interference Cancellation Based on Optical Frequency Comb	10.1109/jphot.2024.3369669
+327345	Reconfigurable Generation of Switchable Multi-Format Linearly Frequency Modulated Signal at X-Band and K-Band With a Com	10.1109/jphot.2024.3435772
+334541	Photonic method for ultra-wideband monocycle pulse frequency upconversion	10.1049/el:20081653
+350564	Photonic Generation of Dual-band Arbitrary Phase-coded Signal Immune to Periodic Power Fading	10.23919/mwp48676.2020.9314522
+350652	Photonic Generation of Arbitrary Microwave Waveforms with Anti-Dispersion Transmission Capability	10.3390/mi15101214
+350705	Photonic generation of multi-format and reconfigurable microwave signals based on cascaded external modulation	10.1007/s11082-025-08080-9
+352682	A dispersion-insensitive UWB over fiber system based on a photonic microwave bandpass filter	10.1109/mwp.2010.5664228
+352685	Photonic ultra-wideband monocycle pulses generation using semiconductor optical amplifier and electro-absorber in parall	10.3788/col20100809.0902
+352794	Photonic generation of ultrawideband doublet pulse based on cross-absorption modulation in an electroabsorption modulato	10.1109/csqrwc.2011.6036939
+352898	Simple solutions for photonic power-efficient ultra-wideband system assisted by electrical bandpass filter	10.1007/s12200-012-0281-y
+353237	Photonic multi-shape UWB pulse generation using a semiconductor optical amplifier-based nonlinear optical loop mirror	10.1088/1674-1056/22/2/023201
+353427	Photonics-assistant spectra shaping of ultra-wideband signals for dynamic spectrum access in cognitive network	10.1117/12.2001226
+353737	Scalable High-Order UWB Pulse Generation Employing an FBG-Based Photonic Superstructure	10.1109/lpt.2015.2454952
+353745	Photonic generation of power-efficient UWB pulses adaptable to multiple modulation formats using a dual-drive Mach-Zehnd	10.1109/icocn.2016.7875709
+354694	Photonic generation of frequency-doubled triangular waveforms based on a dual parallel Mach-Zehnder modulator	10.1117/1.oe.58.9.096113
+355203	Dual-chirp waveform generation and its TBWP improvement based on polarization modulation and phase coding	10.1016/j.optcom.2020.125413
+355383	Microwave photonic frequency up-converter with LO doubling based on carrier suppression single-sideband modulation	10.7498/aps.68.20190266
+355490	Photonic Generation of Multi-Band Dual-chirp Microwave Waveform with Increased Time-Bandwidth Product	10.1364/acpc.2020.m4a.350
+355673	Ultra-Wideband Signal Generation Based on a Silicon Segmented Mach-Zehnder Modulator	10.1109/jphot.2020.3032967
+355709	Photonic generation of binary and quaternary phased-coded microwave pulses with tunable frequency multiplication factor	10.1080/09500340.2020.1714767
+356091	A Simple Photonic System for DFS and AOA Simultaneous Measurement	10.3390/photonics9120980
+356130	Photonic Generation of Dual-Band Dual-Format Phase-Coded Microwave Signals	10.1109/lpt.2022.3204347
+356181	Photonic Generation of Frequency-Doubled Triangular-Shaped Waveforms Based on a PM-MZM Modulator	10.1007/s10946-020-09905-6
+356323	Radiophotonic module for angle of arrival estimation of a reflected signal for radar type problems solving	10.1117/12.2629381
+356381	Spectrum analysis of signal triads for Doppler shift frequency determination in multi-target tracking mode	10.1117/12.2633170
+356723	Photonic Generation of Switchable Multiformat Chirp Signals With Immunity to Power Fading	10.1109/tmtt.2022.3222427
+356759	Photonic Generation of Reconfigurable Ternary Modulated Microwave Signals with a Large Frequency Range	10.3390/app12125777
+356897	Photonic Generation of Multiform Microwave Frequency Shift Keying Signal	10.1109/access.2021.3101901
+357005	Microwave photonic multiform microwave frequency shift keying signal generator.	10.1364/oe.467667
+357413	Photonic generation of triangular waveform with tunable symmetry based on channelized frequency synthesis.	10.1364/ao.493034
+357510	Photonic-Based Frequency-Doubling Dual-Band Dual-Chirp Microwave Waveforms Generation and Anti-Dispersion Transmission	10.1109/jlt.2023.3293930
+357672	Photonic-Assisted Generation of Flexible and Switchable Multi-Band Linearly Frequency Modulated Microwave Waveforms	10.1109/jphot.2022.3226741
+357703	Single-channel system for joint unambiguous measurement of DFS and AOA based on serrodyne modulation.	10.1364/ao.497574
+358856	Broadband Microwave Photonic Mixer With High Spurs Suppression and Image Rejection	10.1109/jphot.2023.3347709
+358872	Photonics-Based Reconfigurable Time-Frequency Analysis and Angle-of-Arrival Measurement System	10.1109/tmtt.2025.3592955
+358980	Photonic approach to multi-band dual-chirp microwave waveform generation with improved time-bandwidth product	10.1007/s11107-025-01029-8
+359214	A review on photonic-assisted dual-chirp microwave waveform generation methods	10.1002/mop.34266
+359600	Photonic Approach for Multiparameter Measurement of CW and Pulsed Microwave Signals	10.1109/tmtt.2025.3543830
+368386	Ultrawideband pulse generation using hybrid photonic microwave filters	10.1117/1.2902452
+368864	Ultrawideband pulse generation and bipolar coding based on optical cross-polarization modulation in highly nonlinear pho	10.1117/1.3250239
+369330	Photonic generation and transmission of UWB signals with On-Off keying and bi-phase modulation schemes	10.1109/oecc.2009.5222414
+370440	Multi-octave image-reject mixer with large suppression of mixing spurs based on balanced photodetectors	10.1364/cleo_si.2018.stu3b.3
+372956	基于并联SOA和EA的光子超宽带产生	10.3788/col20100809.0902
+373211	Frequency-doubled phase-coded microwave signal generation based on cascaded modulators	10.1109/ieee-iws.2018.8400830
+374182	Compact photonic triangular waveform generator with wideband tunability	10.1117/1.oe.57.10.106106
+374206	Photonic generation of binary phase-coded microwave waveforms and phase-coded pulses with ultrawide frequency tunable ra	10.1117/1.oe.57.10.106105
+375301	Photonic microwave waveform generation based on polarization delay interference	10.7498/aps.65.224203
+391291	Photonics-Based Frequency and Angle of Arrival Measurement System for Multi-Antenna Long-Baseline Direction Finding	10.1109/jlt.2025.3625942
+392552	Photonic generation of bandwidth-doubling dual-chirp waveform using a dual-parallel MZM	10.1117/12.2587166
+392675	Photonic generation of amplitude- and phase-modulated microwave signals with frequency and modulation bit-rate tunabilit	10.3788/col201210.120401
+395087	Photonic generation of tunable ultra-wideband signals using an SOA-integrated SGDBR laser	10.1109/ecoc.2010.5621149
+395191	Simultaneous UWB monocycle pulse generation and frequency up-conversion with multicasting capability using FWM effect in	10.1109/ecoc.2010.5621476
+396078	Photonic Ultra-wide-band doublet pulse using tapered-directional coupler integrated electroabsorption modulator	10.1109/wocc.2012.6198186
+396134	Photonic Angle-of-arrival Measurement of a Microwave Signal with Range Selectivity and SNR Enhancement
+397079	Photonic generation of binary differential phase-coded microwave signals	10.1109/icocn.2015.7203728
+397226	Microwave Photonic Architecture for Direction Finding of LPI Emitters: Post-Processing for Angle of Arrival Estimation
+397453	Polarity-reversed ultra-wideband monocycle pulse generation with dual-channel multicasting in a photonic crystal fiber	10.5277/oa150103
+398410	Design and analysis of photonic radio frequency multiband generation using transfer function approach in advanced design	10.1016/j.ijleo.2019.01.056
+398705	Reconfigurable microwave photonic frequency upconverter with local oscillator doubling or local oscillator quadrupling	10.1117/1.oe.58.6.066111
+398715	Photonic-assisted image rejection mixer based on Hilbert transform in the optical domain using a phase-shifted fiber Bra	10.1117/1.oe.59.6.063101
+398926	Photonic generation of phase-coded microwave signal with tunabilities	10.1364/acpc.2020.m4a.358
+398962	Optical Self-Heterodyne Generation of Dual-Band Linear Frequency Modulated Microwave Pulses	10.1364/ofc.2019.th3c.4
+399172	Photonic generation of linearly chirped microwave waveform with tunable frequency and bandwidth multiplication factor	10.1117/12.2518328
+399290	Microwave Photonic Sub-harmonic Downconverter with Image Rejection Capability	10.1109/ogc.2019.8925019
+400078	Generation and anti-dispersion transmission of quadrupling-bandwidth dual-chirp microwave waveform based on a polarizati	10.1117/1.oe.60.2.026105
+400190	Anti-chromatic Dispersion Transmission of Dual-chirp Waveform Based on a Single DPMZM	10.1109/piers53385.2021.9695133
+400601	A photonic-assisted transceiver for microwave Doppler frequency shift measurement	10.1117/12.2602243
+400736	Generation of Switchable Chirp Waveforms in the Photonic Domain with Immunity to Dispersion-Induced Power Fading	10.3390/photonics8110501
+400828	Photonic Measurement for Doppler Frequency Shift and Angle of Arrival Based on a Dual-Polarization Dual-Drive Mach-Zehnd	10.3390/photonics9090666
+401559	Filter-free photonic microwave waveforms generation based on polarization-sensitive Mach-Zehnder modulator	10.1007/s11107-021-00925-z
+401618	Broadband microwave photonic mixer based on a single dual-drive Mach-Zehnder modulator with high image rejection ratio	10.1117/12.3007469
+401733	Simultaneous and Unambiguous Measurement for Doppler Frequency Shift and Angle of Arrival of a Microwave Signal with Hig	10.1080/01468030.2022.2145530
+401786	Photonic generation and transmission for an X-band dual-chirp waveform with frequency multiplication and power-fading co	10.1364/ao.509975
+402624	Dual-polarization MZM-based photonic nonlinear analog self-interference cancellation for in-band full-duplex radios.	10.1364/oe.521013
+402711	Photonic generation of rectified cosinusoidal and sinusoidal shaped microwave waveforms with tunable duty cycle	10.1007/s11082-023-05852-z
+403402	A Flexible Photonic Method for Angle-of-Arrival and Frequency Measurements	10.3390/photonics12050423
+403849	A Photonics-Assisted Binary/Quaternary Phase-Coded Microwave Signal Generator Applicable to Digital I/O Interfaces	10.3390/mi14051034
+403956	Microwave Photonics Broadband Doppler Velocity Simulator with High Spurious Suppression Ratio by Using Serrodyne Modulat	10.3390/photonics11040357
+404767	Advancing microwave signal generation: frequency quadrupling using dual-drive Mach-Zehnder modulator	10.1117/12.2691277
+404873	Photonic generation and anti-dispersion transmission of the quaternary phase-coded microwave waveforms	10.1117/1.oe.63.3.038104
+405700	Filter-free microwave photonic single-sideband mixer with mixing spurs suppressed based on dual-polarization dual-drive 	10.1007/s10043-024-00884-6
+405730	Microwave Photonic Mixing Approach to Doppler Frequency Shift Measurement	10.1109/tim.2024.3462983
+405834	Photonic generation and programmable switching of variable-band chirped waveforms with immunity to power fading.	10.1364/ol.528652
+406322	Compact photonic-assisted angle-of-arrival measurement system eliminating direction ambiguity and power dependence.	10.1364/ao.566420
+406480	Photonic technique for unambiguous AOA measurement without knowing incoming RF signal power	10.1016/j.optlastec.2025.112830
+407165	Linearized Microwave Photonic Doppler Frequency Shift and Angle of Arrival Measurement System	10.1109/tmtt.2025.3575040
+426449	Photonic-Assisted Multi-Frequency Phase-Coded Microwave Signal Generation	10.1109/ipcon.2018.8527331
+428601	Photonic generation of microwave frequency shift keying signals based on dual parallel Mach-Zehnder modulator structure	10.1109/acp.2018.8595942
+431953	Desarrollo de una cama de pruebas experimental para sistemas IR-UWBoF-IM/DD basándose en el uso de la plataforma de simu
+465886	Reconfigurable Photonic generation and transmission of multi-format radar signals	10.1016/j.optcom.2021.126855
+467329	Numerical study on microwave photonic mixers based on eletro-optical modulators	10.1109/cleopr.2017.8119035
+467590	Photonic Architecture for Remote Measurement of DFS and AOA with Self-Interference Cancellation	10.1109/acp66871.2025.11350819
+467606	Photonic generation of phase-coded microwave signal with tunable frequency multiplication factor	10.1117/12.2617165
+467897	A Photonic-Assisted Generation of Triangular Waveform With Frequency Octupling	10.21203/rs.3.rs-133788/v1
+467911	Analysis of an Impulse Radio Ultra Wideband over fiber scheme based on photonic pulse generation technique	10.1109/iccitechn.2011.6164796
+468074	Spectrum analysis of signals group for Doppler shift frequency determination in single target tracking mode	10.1117/12.2632628
+470058	Photonic generation of UWB doublet pulse with semiconductor amplifier and optical delay line	10.1364/acpc.2013.af2f.35
+470510	Performance Analysis of SOA and BPF Integration for S-, C-, and L-Band Photonic UWB Pulse Generation	10.3390/photonics13050402
+470587	Photonic generation of microwave hybrid frequency/phase shift keying signals based on a parallel structure	10.1117/12.2586604
+470681	Reconfigurable photonic generation of microwave hybrid frequency/phase shift keying signals	10.1007/s10043-018-0458-8
+470769	Low-Complexity Angle-of-Arrival Estimation Using 1-bit Conversion	10.1109/tim.2026.3662891
+475215	Photonic UWB signal generation and multicasting using a nonlinear optical loop mirror	10.1109/pho.2011.6110492
+475654	Photonic generation and wireless transmission of different pulse modulation formats for high speed impulse radio ultrawi	10.1117/12.900453
+475866	6-channel photonic generation of ultra-wideband signals using multiple nonlinear characteristics in a parallel FOPA stru	10.1007/s12200-011-0189-y
+476224	Photonic generation of ultra-wideband pulses using a fiber delay interferometer	10.1117/12.918326
+478249	Photonic generation of chirp-free UWB signals with high tolerance to fiber dispersion	10.1049/cp.2011.1327
+478334	Investigation of modulation distortion in photonic UWB generation based on a phase modulator	10.1049/cp.2011.1350
+478466	Photonic generation of UWB doublet pulses using a modified Kerr switch with parametric amplification	10.1109/pho.2011.6110493
+478518	A simple photonic method of quasi-high-order ultra-wideband pulse generation with adjustable shape	10.1364/acpc.2012.as1g.4
+478777	Photonic Generation and Transmission of 2 Gbit/s Power-Efficient Impulse Radio for OOK Modulated Ultrawideband over Fibe
+479320	Photonic generation of ultra-wide-band doublet pulse through monolithic integration of tapered directional coupler and q	10.1364/oe.20.024873
+480959	A novel approach to photonic generation of high speed PPM coded UWB signals	10.1109/icmmt.2012.6230423
+481362	Ultra Wide Band Radio DWDM rings with photonic UWB pulse generation and transmission in presence of non-linearities	10.1109/ibcast.2012.6177593
+481544	Reconfigurable ultra-wideband waveform generation with simple photonic devices	10.1117/1.oe.51.8.085002
+481696	Photonic generation multiband UWB impulse radio signal	10.1134/s0030400x13050068
+481761	Study on the Generation of Ultra-wideband Doublet Pulse Based on SOA-XPM in a Nonlinear Optical Loop Mirror	10.2991/icacsei.2013.84
+483829	Photonic generation of hybrid PPM-BPSK microwave signals utilizing polarization-maintaining FBG	10.1109/icocn.2014.6987107
+483846	Photonic generation of linearly-chirped microwave waveform with tunable center frequency and time-bandwidth product	10.1364/cleo_at.2015.jth2a.81
+484094	Photonic millimeter-wave-band ultra-wideband signal generation based on a dual-drive Mach-Zehnder modulator	10.1109/chinacom.2014.7054307
+484396	Photonic processing of ultra wide band signals to mitigate interference and to improve efficiency	10.1109/cnt.2014.7062743
+484442	Photonic Generation of Higher Order UWB Signals Using Optical Amplifiers	10.17950/ijset/v4s4/403
+486463	Photonic Multi-Pulse Position Modulation UWB Pulse Generation by Pre-Coding and Optical Differentiating	10.1364/acpc.2016.af1h.7
+486976	A Novel Approach to Photonic Generation and Modulation of Ultra-Wideband Pulses	10.1515/freq-2015-0051
+487358	Photonic generation of phase-coded microwave signals based on dual parallel phase modulators	10.1109/piers.2016.7734722
+488534	Photonic Generation of Microwave Waveform with Low RMSE Based on Dual-Parallel Mach-Zehnder Modulator	10.1364/acpc.2020.m4a.356
+490593	Photonic microwave frequency shift keying signals generation based on a PM-DMZM	10.23919/ps.2019.8817685
+490642	A Photonic Microwave Frequency Quadrupler for Wideband Radar Signal Generation	10.1364/acpc.2017.su2a.9
+490916	Multiband phase-coded signal generation based on a simple photonic bi-phase modulator	10.1117/12.2518297
+491376	Filter-free photonic generation of dual-chirp microwave waveform with frequency and bandwidth multiplication	10.1117/12.2580309
+491520	Channel-Mismatch Compensation of Photonic Analog-to-Digital Converter for Wideband Radar Direct Receiving	10.3788/aos202040.1606002
+491588	Photonic approach to linearly chirped microwave waveform generation with large time-bandwidth product capability	10.1007/s10043-019-00565-9
+492615	All-optical, Broadband Microwave Photonic Image-Reject Mixer with Local Oscillator Frequency Doubling	10.1364/acpc.2020.m4a.223
+492668	Chromatic Dispersion Immune Photonic Microwave Frequency Shift Keying Pulse Generator	10.1364/acpc.2020.m4a.338
+492752	Photonics-based Reconfigurable Multi-band Dual-chirp Microwave Waveform Generation	10.1364/acpc.2020.m4a.345
+492989	SNR Evaluation of WDM Photonic ADCs in High-Resolution Radar Systems	10.1109/icton.2019.8840276
+493137	Triangular frequency modulated microwave waveform generation with large time-bandwidth product using frequency-scanning 	10.1117/12.2587366
+493563	Dual-function measurement system for Doppler-frequency-shift and angle-of-arrival of microwave signals	10.1117/1.oe.60.11.114105
+493788	Photonics Improvement of the Time-Bandwidth Product for a Linearly Chirped Waveform	10.4236/jamp.2020.812218
+494060	РАДИОФОТОННЫЙ МЕТОД ОПРЕДЕЛЕНИЯ УГЛА ПРИХОДА ОТРАЖЁННОГО РАДИОЛОКАЦИОННОГО СИГНАЛА НА ОСНОВЕ ТАНДЕМНОЙ АМПЛИТУДНО-ФАЗОВО	10.25686/2306-2819.2021.1.50
+494622	Photonic Generation of Multi-Carrier Chirped Waveform using a Dual-Drive Mach Zehnder Modulator	10.1109/cleo-pr62338.2022.10432575
+495042	Photonics Generation of Background-Free Multi-band Phase-Coded Signals	10.1109/acp55869.2022.10088871
+495386	Photonic generation of triangular and rectangular waveforms based on four-wave mixing effect	10.1007/s11801-022-1102-1
+495685	A Microwave Photonic Converter with High in-Band Spurs Suppression Based on Microwave Pre-Upconversion	10.3390/photonics9060388
+495993	РАДИОФОТОННЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ДОПЛЕРОВСКОГО ИЗМЕНЕНИЯ ЧАСТОТЫ ОТРАЖЁННОГО РАДИОЛОКАЦИОННОГО СИГНАЛА НА ОСНОВЕ ТАНДЕМНО	10.25686/2306-2819.2021.2.63
+496001	Простой модуль локационных измерений доплеровского сдвига частоты и угла прихода на основе двухканальной поляризационной	10.25686/2306-2819.2022.3.58
+496005	Программно-аппаратный анализатор спектра для радиофотонных устройств измерения доплеровского сдвига частоты и его знака	10.25686/2306-2819.2022.1.65
+496970	Digitally Encoded Arbitrary Microwave Waveform Generation Assisted by Photonics	10.1109/wrap59682.2023.10712847
+497277	Directional Modulation Signal Generation Technology Based on Microwave Photonics	10.1109/isemc58300.2023.10370653
+497425	Optimization of UWB-over-fiber system transmission performance	10.1117/12.2656441
+499228	Photonic Generation of Multiband V and Cross Chirps using a Dual-Drive Mach Zehnder Modulator	10.1109/ncc56989.2023.10067902
+499346	Microwave angle-of-arrival measurement utilizing photonic real-time Fourier transformation	10.1117/12.2620740
+499477	A microwave photonic mixer with complete suppression of LO spurious	10.1117/12.2655567
+499534	Multichannel simultaneous DFS and AOA estimation of microwave signals based on photonic approach	10.1117/12.3005321
+499812	Microwave photonic mixer with high performance based on stimulated Brillouin scattering effect	10.1117/12.3025213
+499911	A method for generating reconfigurable photonic arbitrary phase-coded microwave signals with fundamental/double/triple c	10.1117/12.2691672
+499973	Photonic generation of triangular-shaped waveform with tunable symmetry based on a single-drive Mach-Zehnder modulator a	10.1109/acp/poem59049.2023.10369591
+500165	Simple DFS and AOA simultaneous measurement scheme without directional ambiguity with co-frequency self-interference sig	10.1364/ao.519921
+500244	Radiophotonic Method for Doppler Frequency Shift Measurement of a Reflected Radar Signal Based on Tandem Amplitude-Phase	10.1109/ieeeconf53456.2022.9744338
+500499	Простой модуль локационных измерений доплеровского сдвига частоты и угла прихода на основе двухканальной поляризационной	10.25686/2306-2819.2023.2.64
+501908	Simultaneous Frequency and AOA Detection via Dual-Polarization Photonic Time Stretch	10.1109/lpt.2026.3653008
+501932	Photonic-based generation and antidispersion transmission of dual-band arbitrarily phase-coded microwave signals	10.1117/12.3074748
+501979	Photonic Arbitrary Waveform Generation Based on Delta-Sigma Modulation and Spectrum Stitching	10.1109/lpt.2025.3592222
+502057	A simple photonic approach for joint measurement of frequency and angle-of-arrival	10.1109/icocn67308.2025.11145705
+502111	Photonic generation of bandwidth-multiplying dual-chirp microwave waveforms with flexibly tunable central frequency	10.1117/12.3046409
+502183	Broadband linearly frequency-modulated signal generation based on bias switching of MZM	10.1109/mwp65272.2025.11371788
+502481	Photonic generation and transmission of dual-band double-TBWP chirped microwave waveforms with frequency multiplication 	10.1080/09500340.2024.2404243
+502805	Photonic generation of dual-band dual-chirp waveforms with a programmable duty cycle and immunity to power fading.	10.1364/ao.570768
+502976	Analysis of Photonic UWB Pulse Generation in S, C, L Wavelengths	10.1109/siu66497.2025.11112457
+503284	Photonic-assisted generation of chirp microwave waveforms with switchable bands and immunity of dispersion-induced power	10.1117/12.3023563
+505818	Photonic generation of high-accuracy triangular waveform with tunable duty cycle based on a dual-wavelength I/Q modulati	10.1117/1.oe.63.4.047103
+505885	Unambiguous DFS Measurement System Based on an Integrated Photonic Chip With Wavelength-Selective Modulation	10.1109/jlt.2026.3667707
+506261	Broadband photoelectric fusion transceiver-multiplexed conversion system with high spurious rejection.	10.1364/ao.520602
+506369	Photonics-Based Simultaneous Measurement of Frequency and Angle-of-Arrival Using Bidirectional Chirped Microwave Pulses	10.1109/jlt.2025.3627550
+506682	Deep-learning-based angle-of-arrival estimation using microwave photonic down-conversion without calibration	10.3788/col202624.053902
+506940	Advancing microwave waveform generation: photonic dual linear chirp modulation with configurable bandwidth	10.1117/12.2691457
+507578	Photonic Approach to Multi-band Dual-chirp Microwave Waveform Generation with Quadruple Bandwidth	10.56028/aetr.9.1.762.2024
+508880	Dual-band dual-chirp chaotic phase-coded signal generation system	10.1109/icocn67308.2025.11145670
+509476	Silicon Photonics Enabled Tunable Multi-Band Dual-LFM Waveform Generation	10.1109/ipc65510.2025.11282024
+509539	Microwave photonics-based Doppler frequency shift and angle of arrival measurement system with large spurious-free dynam	10.1117/12.3076551
+510511	2D direction finding method based on L-shaped array and microwave photonics correlation interferometer	10.1117/12.3073285
+510959	Photonic Generation of Flexible and Adjustable Triangular and Square Waveforms Based on a Comparator	10.1109/jphot.2025.3591879
+511000	Analytical modeling and generation of versatile optical waveforms using polarization-based modulation.	10.1364/ao.584539
+511060	High-Precision Triangular Waveform With Tunable Symmetry Photonic Generation Based on Image-Reject Down Conversion	10.1109/jqe.2025.3591043
+511425	Mitigating self-induced co-channel interference in PSAP-RoF systems with photonic-based phase-controlled ring interferom	10.1515/joc-2025-0209
+511437	Multiband phase-coded chirp microwave pulse generation for improving range-Doppler resolution.	10.1364/ao.578562
+511513	Photonic-Assisted Simultaneous Frequency and Angle of Arrival Measurement Based on Stimulated Brillouin Scattering	10.3390/photonics12121215
+512204	Photonic scheme for simultaneous Doppler frequency shift and two-dimensional angle of arrival measurement without direct	10.1364/ao.581235
+512628	Multifunctional reconfigurable microwave photonic arbitrary waveform generator based on DP-MZM and polarization control	10.1016/j.rinp.2025.108549
+514231	Unambiguous Microwave Angle-of-Arrival Estimation via Dual-Baseline Polarization-Multiplexed Coherent Photonic Receiver	10.1109/icocn67308.2025.11145701
+556334	Optical ultra-wideband pulse generation using air-guiding photonic bandgap fiber and a semiconductor optical amplifier	10.1109/aoe.2007.4410701
+556951	Photonic generation of ultra-wideband monocycle and doublet pulses using simplex semiconductor optical amplifier	10.1117/12.803788
+559699	Photonic monocycle pulse generation and modulation for ultra-wideband-over-fiber application	10.1117/12.802518
+570246	UWB Signal Generation and Modulation Based on Photonic Approaches	10.5772/intechopen.81311
+572233	Doppler effect based mixer for microwave frequency	10.1109/metamaterials.2017.8107919
+572794	mm wave low profile reflection polariser	10.1109/imws3.2011.6061870

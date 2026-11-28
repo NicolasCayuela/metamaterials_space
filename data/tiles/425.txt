@@ -1,0 +1,479 @@
+5054	Micromachined tunable metamaterials: a review	10.1088/2040-8978/14/11/114009
+5868	Mechanical computing	10.1038/s41586-021-03623-y
+8254	Data-Driven Design for Metamaterials and Multiscale Systems: A Review	10.1002/adma.202305254
+9071	Bistable metamaterial for switching and cascading elastic vibrations	10.1073/pnas.1618314114
+9497	Electroactive polymers for sensing	10.1098/rsfs.2016.0026
+9730	A mechanical metamaterial with reprogrammable logical functions	10.1038/s41467-021-27608-7
+10864	Structural tunability in metamaterials	10.1063/1.3211920
+11022	Additively manufacturable micro-mechanical logic gates	10.1038/s41467-019-08678-0
+12075	Predicting stress, strain and deformation fields in materials and structures with graph neural networks	10.1038/s41598-022-26424-3
+12992	Numerical study of a microscopic artificial swimmer.	10.1103/physreve.74.021907
+14523	Digital Mechanical Metamaterials	10.1145/3025453.3025624
+14531	Supervised Learning in Physical Networks: From Machine Learning to Learning Machines	10.1103/physrevx.11.021045
+15137	The Actin Cytoskeleton as an Active Adaptive Material	10.1146/annurev-conmatphys-031218-013231
+18350	Interactions between limb and environmental mechanics influence stretch reflex sensitivity in the human arm.	10.1152/jn.00679.2009
+20783	Mechanical neural networks: Architected materials that learn behaviors	10.1126/scirobotics.abq7278
+21485	Designing graphene structures with controlled distributions of topological defects: A case study of toughness enhancemen	10.1016/j.eml.2014.12.007
+22675	Design and Testing of a Flexure-Based Constant-Force Stage for Biological Cell Micromanipulation	10.1109/tase.2017.2733553
+26402	Interplay of structure, elasticity, and dynamics in actin-based nematic materials	10.1073/pnas.1713832115
+28920	Rational Design of Carbon-Rich Materials for Energy Storage and Conversion	10.1002/adma.201804973
+33979	Supervised learning through physical changes in a mechanical system	10.1073/pnas.2000807117
+34013	Multifunctional Meta-Tribomaterial Nanogenerators for Energy Harvesting and Active Sensing	10.1016/j.nanoen.2021.106074
+34193	Deep language models for interpretative and predictive materials science	10.1063/5.0134317
+37119	Flexible and Controllable Metadevice Using Self-Assembly MEMS Actuator.	10.1021/acs.nanolett.1c00391
+42285	PcDGAN: A Continuous Conditional Diverse Generative Adversarial Network For Inverse Design	10.1145/3447548.3467414
+43017	In-memory mechanical computing	10.1038/s41467-023-40989-1
+43983	CreativeGAN: Editing Generative Adversarial Networks for Creative Design Synthesis	10.1115/detc2021-68103
+44604	Automatic Design of Soft Dielectric Elastomer Actuators With Optimal Spatial Electric Fields	10.1109/tro.2019.2920108
+45585	A brief history of liquid computers	10.1098/rstb.2018.0372
+45628	Negative Stiffness Building Blocks for Statically Balanced Compliant Mechanisms: Design and Testing	10.1115/1.4002247
+47454	Mechanical stress driven by rigidity sensing governs epithelial stability	10.1038/s41567-022-01826-2
+48422	Charge Dynamics and Bending Actuation in Aquivion Membrane Swelled with Ionic Liquids	10.1016/j.polymer.2010.11.030
+48578	Counting and Sequential Information Processing in Mechanical Metamaterials.	10.1103/physrevlett.130.268204
+49547	An origami tunable metamaterial	10.1063/1.4704375
+52084	Tuning the graphene mechanical anisotropy via defect engineering	10.1016/j.carbon.2019.09.008
+52700	Enhanced motility of a microswimmer in rigid and elastic confinement	10.1103/physrevlett.111.138101
+53897	Suspended Monolayer Graphene under True Uniaxial Deformation	10.1039/c5nr03072b
+54004	Mechanically induced biaxial transition in a nanoconfined nematic liquid crystal with a topological defect.	10.1103/physrevlett.103.167801
+54093	Origami-inspired quasi-zero stiffness metamaterials for low-frequency multi-direction vibration isolation	10.1063/5.0164777
+55291	Mastering the art of designing mechanical metamaterials with quasi-zero stiffness for passive vibration isolation: a rev	10.1088/1361-665x/ad5bcc
+56596	Magnetically Actuated Reconfigurable Metamaterials as Conformal Electromagnetic Filters	10.1002/aisy.202200106
+57851	Topological Point Defects of Liquid Crystals in Quasi-Two-Dimensional Geometries	10.3389/fphy.2020.00112
+57853	Design of a spatial constant-force end-effector for polishing/deburring operations	10.1007/s00170-021-07579-1
+59343	Controlled pathways and sequential information processing in serially coupled mechanical hysterons	10.1073/pnas.2308414121
+60737	Silicone based dielectric elastomer strip actuators coupled with nonlinear biasing elements for large actuation strains	10.1088/1361-665x/aab7d8
+62218	Modeling, analysis, and simulation of X-shape quasi-zero-stiffness-roller vibration isolators	10.1007/s10483-022-2871-6
+65178	Control of a muscle-like soft actuator via a bioinspired approach	10.1088/1748-3190/aae1be
+65253	Mechanical control of tissue shape and morphogenetic flows during vertebrate body axis elongation	10.1038/s41598-021-87672-3
+65291	Integrated mechanical computing for autonomous soft machines	10.1038/s41467-024-47201-y
+66884	Mechanical Computing Systems Using Only Links and Rotary Joints	10.1115/1.4041209
+68767	Emergent disorder and mechanical memory in periodic metamaterials	10.1038/s41467-024-47780-w
+70364	Iron-on carbon nanotube (CNT) thin films for biosensing E-Textile applications	10.1016/j.carbon.2020.06.057
+71589	Fracture resistance of graphene origami under nanoindentation	10.1016/j.carbon.2023.02.064
+76177	Vibration-Induced Deagglomeration and Shear-Induced Alignment of Carbon Nanotubes in Air	10.1002/adfm.201402976
+76377	Impact of physicality on network structure	10.1038/s41567-023-02267-1
+78394	A Novel Two-Stage Constant Force Compliant Microgripper	10.1115/1.4048217
+78592	Origami Tribo-Metamaterials with Mechanoelectrical Multistability.	10.1021/acsami.2c16681
+82799	A Biomimetic Fish Fin-Like Robot Based on Textile Reinforced Silicone	10.3390/mi11030298
+83048	Design and reinforcement-learning optimization of re-entrant cellular metamaterials	10.1016/j.tws.2023.111071
+85313	Deep Reinforcement Learning in Soft Viscoelastic Actuator of Dielectric Elastomer	10.1109/lra.2019.2898710
+85636	Generative deep learning for designing irregular metamaterials with programmable nonlinear mechanical responses	10.1016/j.ijmecsci.2025.110123
+88250	Stimuli-responsive metamaterials with information-driven elastodynamics programming	10.1016/j.matt.2021.11.031
+90754	Prolate and oblate chiral liquid crystal spheroids	10.1126/sciadv.aba6728
+90758	Development of a highly efficient bridge-type mechanism based on negative stiffness	10.1088/1361-665x/aa8102
+93706	Topology changes of Hydra define actin orientation defects as organizers of morphogenesis	10.1126/sciadv.adr9855
+96536	Electromechanical coupling effects for data storage and synaptic devices	10.1016/j.nanoen.2020.105156
+96803	Experimental demonstration of coupled learning in elastic networks	10.1103/physrevapplied.22.024053
+99980	Mechanical Metamaterials for Handwritten Digits Recognition	10.1002/advs.202308137
+101001	Differentiable graph-structured models for inverse design of lattice materials	10.1016/j.xcrp.2023.101586
+103108	A bistable mechanism with linear negative stiffness and large in-plane lateral stiffness: design, modeling and case stud	10.5194/ms-11-75-2020
+103115	Bidirectional torsional negative stiffness mechanism for energy balancing systems	10.1016/j.mechmachtheory.2018.10.003
+106364	A Generalized Motion Control Framework of Dielectric Elastomer Actuators: Dynamic Modeling, Sliding-Mode Control and Exp	10.1109/tro.2023.3338973
+106405	Differential Evolution Based Manifold Gaussian Process Machine Learning for Microwave Filter’s Parameter Extraction	10.1109/access.2020.3015043
+106651	Deep learning modeling strategy for material science: from natural materials to metamaterials	10.1088/2515-7639/ac5914
+110283	3D constitutive modeling of electro-magneto-visco-hyperelastic elastomers: a semi-analytical solution for cylinders unde	10.1088/1361-665x/ab9236
+110509	Monolithic binary stiffness building blocks for mechanical digital machines	10.1016/j.eml.2020.101120
+114017	Control of Dielectric Elastomer Soft Actuators Using Antagonistic Pairs	10.1109/tmech.2019.2945518
+114029	A constitutive model of polyacrylate interpenetrating polymer networks for dielectric elastomers	10.1016/j.ijsolstr.2010.10.028
+114249	Filament Nucleation Tunes Mechanical Memory in Active Polymer Networks	10.1002/adfm.201905243
+118365	Design of a passive constant-force mechanism based on a five-bar mechanism	10.1016/j.mechmachtheory.2019.103662
+122827	Multi-Trigger Thermo-Electro-Mechanical Soft Actuators under Large Deformations	10.3390/polym12020489
+122873	Configuration design and experimental verification of a variable constant-force compliant mechanism	10.1017/s0263574722000340
+122946	Structural Effects of Crumpled Graphene and Recent Developments in Comprehensive Sensor Applications: A Review	10.1002/sstr.202300084
+123206	Topological Solitons Make Metamaterials Crawl	10.1103/physrevapplied.17.014004
+123280	Imaging 3D chemistry at 1 nm resolution with fused multi-modal electron tomography	10.1038/s41467-024-47558-0
+123353	Machine learning-accelerated inverse design of programmable bi-functional metamaterials	10.1016/j.compstruct.2024.118445
+127642	Design, analysis, and experimental validation of an active constant-force system based on a low-stiffness mechanism	10.1016/j.mechmachtheory.2018.07.019
+128054	Deep learning-based framework for the on-demand inverse design of metamaterials with arbitrary target band gap	10.1038/s44387-025-00001-1
+130593	Propulsion driven by self-oscillation via an electrohydrodynamic instability	10.1103/physrevfluids.4.061701
+132921	General assembly rules for metamaterials with scalable twist effects	10.1016/j.ijmecsci.2023.108579
+132976	Mechanical System with Soft Modules and Rigid Frames Realizing Logic Gates and Computation	10.1002/aisy.202200374
+133098	Dielectric Elastomer Architectures with Strain-Tunable Permittivity	10.1002/admt.202200296
+137360	Frequency-dependent higher-order Stokes singularities near a planar elastic boundary: implications for the hydrodynamics	10.1103/physreve.100.032610
+137572	Dynamic modeling of dielectric elastomer actuator with conical shape	10.1371/journal.pone.0235229
+137905	Research on zero-stiffness flexure hinge (ZSFH) based on spring four-bar linkage(4BSL)	10.1016/j.mechmachtheory.2019.103633
+137917	The strength of mechanically-exfoliated monolayer graphene deformed on a rigid polymer substrate.	10.1039/c9nr04720d
+137921	Improving Equivariant Networks with Probabilistic Symmetry Breaking	10.48550/arxiv.2503.21985
+137929	Nonlinear behaviour design using the kinematic singularity of a general type of double-slider four-bar linkage	10.1016/j.mechmachtheory.2018.07.016
+137933	Design of a flexure-based mechanism possessing low stiffness and constant force	10.1063/1.5119276
+138712	Embodying Multifunctional Mechano-Intelligence in and Through Phononic Metastructures Harnessing Physical Reservoir Comp	10.1002/advs.202305074
+143506	Training all-mechanical neural networks for task learning through in situ backpropagation	10.1038/s41467-024-54849-z
+143699	Equivalent negative stiffness mechanism using three bundled needles inspired by mosquito for achieving easy insertion	10.1109/iros.2012.6386088
+143718	Activation of Topological Defects Induces a Brittle-to-Ductile Transition in Epithelial Monolayers.	10.1103/physrevlett.128.018101
+143736	Design and Experimental Validation of Two Cam-Based Force Regulation Mechanisms	10.1115/1.4045427
+143885	Metamaterial-Based Analog Recurrent Neural Network Toward Machine Intelligence	10.1103/physrevapplied.19.064065
+144191	Neuromorphic Metamaterials for Mechanosensing and Perceptual Associative Learning	10.1002/aisy.202200158
+146093	Auxetic Wearable Sensors Based on Flexible Triboelectric Polymers for Movement Monitoring	10.1021/acsapm.2c00309
+146173	Thermal Computing with Mechanical Transistors	10.1002/adfm.202401244
+149760	The antimicrobial benefits of silver and the relevance of microlattice technology.
+150063	Applying Hip Stiffness With an Exoskeleton to Compensate Gait Kinematics	10.1109/tnsre.2021.3132621
+150082	VnSA: Variable negative stiffness actuation based on nonlinear deflection characteristics of buckling beams	10.1109/iros.2013.6697140
+150154	Hierarchical Deep Generative Models for Design Under Free-Form Geometric Uncertainty	10.1115/1.4055898
+150442	Modular bistable mechanical metamaterials: A versatile platform for piezoelectric self-charging, sensing, and logic oper	10.1016/j.mattod.2024.12.013
+150974	Mechanical intelligence via fully reconfigurable elastic neuromorphic metasurfaces	10.1063/5.0201761
+154613	Towards rational material design	10.1038/nmat987
+156208	Macro Fiber Composite-Actuated Soft Robotic Fish: A Gray Box Model-Predictive Motion Planning Strategy Under Limited Act	10.1089/soro.2022.0061
+156361	Bistable Soft Shells for Programmable Mechanical Logic	10.1002/advs.202412372
+156603	Crumpling Defective Graphene Sheets.	10.1021/acs.nanolett.2c04771
+156623	Design of a Novel Passive Polishing End-Effector With Adjustable Constant Force and Wide Operating Angle	10.1109/tmech.2024.3375516
+156839	Design and Performance Study of Metamaterial with Quasi-zero Stiffness Characteristics Based on Human Body Structure	10.1007/s42417-023-00864-1
+159364	The buckling behavior of single-layer MoS2 sheets with kirigami-inspired structures under compression	10.1016/j.commatsci.2020.110188
+163132	Amorphous Entangled Active Matter	10.1039/d2sm01573k
+163809	Design of adjustable constant force/torque mechanisms for medical applications	10.1115/1.4054638
+163829	Atomistic simulations of the tensile behavior of graphene fibers	10.1016/j.eml.2020.100699
+164221	Triboelectrically Self-Sensing Mechanical Metamaterials for Smart Mechanical Equipment	10.1016/j.nanoen.2024.109686
+164306	Controllable and scalable gradient-driven optimization design for two-dimensional metamaterials based on Deep learning	10.1016/j.compstruct.2024.118072
+164433	Predicting deformation mechanisms in architected metamaterials using GNN
+164769	Tunable Wave-Propagation Band gap via Stretching Kirigami Sheets	10.1103/physrevapplied.17.064054
+166673	Efficient Triboelectric Nanogenerators with on-demand Auxetic Structure achieving Deformation Matching in Wearable Devic	10.1016/j.nanoen.2025.110648
+166761	Kirigami	10.1145/3643502
+170801	Tunable Wave Propagation Bandgap Via Stretching kirigami Sheets	10.1103/physrevapplied.17.064054
+171555	Bidirectional Spiral Pulley Negative Stiffness Mechanism for Passive Energy Balancing	10.1115/1.4043818
+171953	Highly Accurate and Efficient 3D Implementations Empowered by Deep Neural Network for 2DLMs-based Metamaterials	10.2528/pier24012201
+172247	Intelligent mechanical metamaterials towards learning static and dynamic behaviors	10.1016/j.matdes.2024.113093
+176267	Harnessing the Quasi-Zero Stiffness From Fluidic Origami for Low Frequency Vibration Isolation	10.1115/smasis2017-3754
+179831	Simulation Analysis of Bionic Robot Fish Based on MFC Materials	10.1155/2019/2720873
+179906	Detector neural network vs connectionist ANNs	10.1016/j.neucom.2020.07.025
+180277	Passive energy balancing design for a linear actuated morphing wingtip structure	10.1016/j.ast.2020.106279
+180294	Efficiently tunable positive-negative stiffness actuator	10.1109/icra.2017.7989146
+180305	Periodic Materials Generation using Text-Guided Joint Diffusion Model	10.48550/arxiv.2503.00522
+180824	Adaptive nonequilibrium design of actin-based metamaterials: Fundamental and practical limits of control	10.1073/pnas.2310238121
+180881	Roadmap on embodying mechano-intelligence and computing in functional materials and structures	10.1088/1361-665x/adb7aa
+181128	Anomalous elasticity of a cellular tissue vertex model.	10.1103/physreve.105.064611
+185293	PcDGAN	10.1145/3447548.3467414
+189269	Analysis of Hand Intra-Finger Couplings During Flexion Movements in the Free Space	10.1109/access.2023.3307417
+189655	Static Balancing of Four-Bar Compliant Mechanisms With Torsion Springs by Exerting Negative Stiffness Using Linear Sprin	10.1115/1.4050313
+189658	Torsional negative stiffness mechanism by thin strips	10.1016/j.taml.2019.01.012
+195999	In silico actuation performance investigation of dielectric elastomers with TPMS geometries	10.1016/j.euromechsol.2024.105540
+199275	Prestrain-free electrostrictive film sandwiched by asymmetric electrodes for out-of-plane actuation	10.1016/j.cej.2018.07.094
+199904	Spiral pulley negative stiffness mechanism for passive energy balancing	10.1177/1045389x15600904
+199980	Passive nonlinear actuators for deploying mesh antennas	10.1016/j.actaastro.2018.08.011
+200473	Designing Hysteresis with Dipolar Chains.	10.1103/physrevlett.120.157202
+200603	Unsupervised physics-informed disentanglement of multimodal data for high-throughput scientific discovery
+210504	Iterative Learning Control for Motion Trajectory Tracking of a Circular Soft Crawling Robot	10.3389/frobt.2019.00113
+211242	Design of a 2-DOF Constant Force Compliant Microgripper for Optical Switch Assembly	10.1109/iecon43393.2020.9255396
+211249	Producing negative active stiffness in redundantly actuated planar rotational parallel mechanisms	10.1016/j.mechmachtheory.2018.06.002
+211273	Topological Design of Graphene	10.1002/9781119468455.ch19
+211288	Fully Polymeric Domes as High-Stroke Biasing System for Soft Dielectric Elastomer Actuators	10.3389/frobt.2021.695918
+211304	Performance Investigation of Cone Dielectric Elastomer Actuator Using Taguchi Method	10.3901/cjme.2011.04.685
+211305	X-ray linear dichroic tomography of crystallographic and topological defects	10.1038/s41586-024-08233-y
+211608	Similarity equivariant graph neural networks for homogenization of metamaterials	10.1016/j.cma.2025.117867
+211647	Geometric Control and Memory in Networks of Hysteretic Elements.	10.1103/physrevlett.134.188201
+211856	Advances in metamaterials for mechanical computing	10.1063/5.0259865
+223037	Boosting the Actuation Performance of a Dynamic Supramolecular Polyurethane-Urea Elastomer via Kinetic Control.	10.1021/acsami.4c19128
+223777	Passive Ankle Joint Stiffness Compensation by a Novel Ankle-Foot-Orthosis	10.1109/biorob.2018.8487784
+224136	Optical addressing of nanomechanical metamaterials with subwavelength resolution	10.1063/1.5036966
+224493	Programming active metamaterials using topological defects.
+224650	Diffusion model-based inverse design for thermal transparency	10.1063/5.0197999
+224671	Self-sensing metamaterials with odd micropolarity
+224713	Topological pumping in origami metamaterials	10.1103/physrevb.110.075123
+229791	A bio-inspired novel active elastic component based on negative Poisson’s ratio structure and dielectric elastomer	10.1088/1361-665x/aaea22
+231887	Editorial for the Special Issue: Dimensionality of Emerging Materials and Energy	10.1002/aenm.202103816
+232134	Deep learning-based inverse design of programmable disordered metamaterials	10.1016/j.ijmecsci.2025.110712
+237071	Modeling and feedforward control of a soft viscoelastic actuator with inhomogeneous deformation	10.1016/j.eml.2020.100881
+237411	Emergence of odd elasticity in a microswimmer using deep reinforcement learning	10.1103/physrevresearch.6.033016
+237631	Fabrication and characterization of SiO2 microcantilevers by direct laser writing and wet chemical etching methods for r	10.1016/j.mee.2019.04.005
+237955	Design and Testing of a Novel Nested, Compliant, Constant-Force Mechanism with Millimeter-Scale Strokes	10.3390/mi14020480
+237972	Macroscopic magnetic monopoles in a 3D-printed mechano-magnet	10.1016/j.jmmm.2024.171929
+238000	Pathways to controlled 3D deformation of graphene: Manipulating the motion of topological defects	10.1016/j.cossms.2020.100893
+238204	Passive swimming of a microcapsule in vertical fluid oscillation.	10.1103/physreve.98.023108
+238213	Electrically Powered Locomotion of Dual-Nature Colloid-Hedgehog and Colloid-Umbilic Topological and Elastic Dipoles in L	10.1021/acs.langmuir.1c02546
+239123	Electrothermally-induced controllable self-actuated oscillation in liquid crystal elastomer mechanical metamaterials und	10.1007/s00419-024-02714-2
+239163	Modular QZS metamaterials with enhanced load adaptability for low-frequency vibration isolation	10.1088/1361-665x/add3dc
+247823	Complex networks: from multivalent polymers to generative deep neural networks	10.32657/10356/205367
+253186	Model-Based Nonlinear Control of the Dielectric Elastomer Actuator With High Robustness and Precision	10.1115/1.4044498
+254093	Scalable Deep Gaussian Markov Random Fields for General Graphs	10.48550/arxiv.2206.05032
+254133	Power Transmission Design of Fast and Energy-Efficient Stiffness Modulation for Human Power Assistance	10.1109/icra48506.2021.9561044
+254379	Optimal Design of Asymmetric Rotor Pole for Interior Permanent Magnet Synchronous Motor Using Topology Optimization	10.3390/en15218254
+255104	Flexible, Light-Interacting, B-Shaped Structures for Computations	10.34133/research.0085
+255367	Predicting the properties of metamaterials consisting of curved-wall triangles using ensemble neural networks with inter	10.1016/j.engappai.2024.109408
+255755	A kinematically Bifurcated Metamaterial for Integrated Logic Operation and Computing	10.1002/advs.202509829
+255995	Evaluating Designer Learning and Performance in Interactive Deep Generative Design	10.1115/detc2022-90477
+261485	From Auto-Kirigami to Drumheads: Suspended, Self-Tearing, and Strained Graphene Nanostructures Formed by Nanoindentation	10.1021/acs.langmuir.4c03914
+271923	A Simple Dynamic Characterization Method for Thin Stacked Dielectric Elastomer Actuators by Suspending a Weight in Air a	10.3390/act10030040
+272017	Electro-interpenetration as tool for high strain trilayer conducting polymer actuator	10.1088/1361-665x/abd83c
+272289	Can Polymer Helicity Affect Topological Chirality of Polymer Knots?	10.1021/acsmacrolett.2c00600
+272386	Mechanical Neural Networks with Explicit and Robust Neurons	10.1002/advs.202310241
+273056	Gait adaptation to asymmetric hip stiffness applied by a robotic exoskeleton	10.1101/2023.10.10.561679
+273073	Design of a cosmetic glove stiffness compensation mechanism for toddler-sized hand prostheses	10.1371/journal.pone.0183233
+273077	Study on Damping Performance of Hyperboloid Damper with SMA-Negative Stiffness	10.3390/buildings12081111
+273079	Modulating hip stiffness with a robotic exoskeleton immediately changes gait	10.1109/icra40945.2020.9197054
+273129	Cuboidal liquid crystal phases under multiaxial geometrical frustration.	10.1039/c9sm02021g
+273683	Multistable Physical Neural Networks	10.1002/aisy.202400694
+273954	Polar domain walls induced by sequential symmetry breaking in frustrated mechanical metamaterials	10.1038/s42005-024-01823-2
+274221	Maxwell origami tube	10.1103/physrevresearch.7.013032
+274484	Neuromechanical Autoencoders: Learning to Couple Elastic and Neural Network Nonlinearity	10.48550/arxiv.2302.00032
+274667	Design and performance investigation on a novel QZS metamaterial featuring concave hexagonal framework and double-cosine	10.1140/epjs/s11734-025-01559-2
+276626	Effect of Surfaces of FeNbCuBSiP Ribbons	10.12693/aphyspola.126.152
+281600	Optimized design of auxetic substrates for enhanced electric power output in piezoelectric composites	10.1016/j.ymssp.2025.112428
+285695	Harnessing Physical Reservoir Computing in Nonlinear Mechanical Metastructures	10.2514/6.2022-1464
+293506	Self-Driven Graphene Tearing and Peeling: A Fully Atomistic Molecular Dynamics Investigation	10.1557/adv.2018.120
+294404	Modeling of rigidly-constrained pure shear dielectric elastomer actuators: electromechanical coupling network method	10.1088/1361-665x/ad1d08
+294779	Odd Microswimmer	10.7566/jpsj.90.075001
+294781	The dry history of liquid computers
+294986	Active Tension Network model of epithelial mechanics
+295720	Investigation on a class of 2D profile amplified stroke dielectric elastomer actuators	10.1115/1.4066131
+296481	Artificial Intelligence Metamaterials	10.3788/aos202141.0823004
+296632	Dynamic driving enables independent control of material bits for targeted memory
+296807	DM net: a multiple nonlinear regression net for the inverse design of disordered metamaterials	10.1016/j.addma.2024.104577
+297024	Integrated Electromagnetic Wave Absorption-Transmission via 3D-Printed Bilayered Metamaterial	10.1002/adfm.202531190
+297929	Algebraic language models for inverse design of metamaterials via diffusion transformers	10.1038/s42256-026-01218-8
+316284	Nonlinear Dynamics of a Resonant-Impact Dielectric Elastomer Actuator	10.3390/asi5060122
+316545	Converse piezoelectric behavior of three-dimensionally printed polymer and comparison of the in-plane and out-of-plane b	10.1016/j.mseb.2019.114447
+316589	Coupling free energy and surface anchoring mechanism in gold nanorod-nematic liquid crystal dispersions	10.1039/c7ra09378k
+316909	Mechanical Neural Network: Making AI Comprehensible for Everyone	10.1109/gecon58119.2023.10295144
+317775	Joint Stiffness Compensation for Application in the EXTEND Hand Orthosis	10.1109/biorob.2018.8487208
+317830	Numerical Evaluation of Bell-Shaped Proportional Damping Model for Softening Structures	10.23967/wccm-apcom.2022.083
+317865	Light-Responsive Nematic Colloids and Colloidal Crystals	10.1002/adom.202300513
+317908	Design of an Innovative Cylindrical Spring with a Negative Stiffness	10.1109/aim.2018.8452241
+317951	Characteristics of a Quasi-Zero-Stiffness Isolator Using a Double-Curved Beam as a Negative Stiffness Mechanism	10.1007/s11802-024-5762-2
+318435	Functional Response Conditional Variational Auto-Encoders for Inverse Design of Metamaterials
+318890	Transients and multiperiodic responses: a hierarchy of material bits	10.1088/1367-2630/ae45c7
+319040	Supervised learning in a mechanical system
+319137	The allosteric lever: towards a principle of specific allosteric response
+319360	A catastrophic approach to designing interacting hysterons	10.1088/1367-2630/ae26c1
+319414	Advancing Mechanical Computing: Modular Design and Multi-Dimensional Signal Transmission	10.1002/admt.202401979
+319534	Mechanical in-sensor computing: a programmable meta-sensor for structural damage classification without external electro	10.1016/j.ymssp.2025.113347
+320022	Mechanical signaling cascades.	10.1103/physreve.106.044212
+320115	Multi-stable straw-like carbon nanotubes for mechanical programmability at microscale	10.1080/19475411.2023.2296901
+320160	A compact quasi-zero stiffness metamaterial based on monolithic shells for vibration isolation	10.1038/s44455-025-00002-9
+322218	Spectral Analysis of Mechanical Reservoir Computing With ReLU Spring Networks	10.1115/smasis2024-141014
+331052	Symmetrically pulsating bubbles swim in an anisotropic fluid by nematodynamics	10.1038/s41467-024-45597-1
+331062	The morphology of doubly-clamped graphene nanoribbons	10.1088/2053-1583/abe952
+331172	Comparing Mechanical Neural-network Learning Algorithms	10.1115/1.4062313
+336620	Allosteric Lever: Toward a Principle of Specific Allosteric Response	10.1103/wv2k-676p
+342518	Stochastic kinetics reveal imperative role of anisotropic interfacial tension to determine morphology and evolution of n	10.1038/srep40059
+343972	Compressible dielectric elastomer actuators in high hydrostatic pressures: Models and experiments.	10.1103/physreve.110.l052501
+343998	Continuous piezoionicity-driven electromechanical coupling in mechanically robust conductive eutectogels	10.1038/s41467-025-67193-7
+344014	Linear-Quadratic Regulator for Control of Multi-Wall Carbon Nanotube/Polydimethylsiloxane Based Conical Dielectric Elast	10.3390/act9010018
+344706	Topological floppy modes in models of epithelial tissues.	10.1039/d1sm00637a
+344850	Multi-Instably Mechanical Systems for Computing-Storing Functions	10.1002/advs.202510880
+344875	Mind as Machine: The Influence of Mechanism on the Conceptual Foundations of the Computer Metaphor	10.22363/2313-2302-2022-26-4-755-769
+344884	Turing and von Neumann machines: Completing the new mechanism	10.1016/j.biosystems.2023.105046
+344948	From savannas to blue-phase LCD screens: Prospects and perils for child development in the Post-Modern Digital Informati	10.1073/pnas.1812850115
+345902	Topological defect coarsening in quenched smectic-C films analyzed using artificial neural networks.	10.1103/physreve.107.044701
+346005	Shape Instabilities Driven by Topological Defects in Nematic Polymer Networks	10.1007/s10659-025-10160-6
+346019	Design of a locust leg-like compliant constant-force mechanism supporting large-scale damage-free manipulation.	10.1063/5.0168051
+346026	Ankle-Foot-Orthosis “Hermes” Compensates Pathological Ankle Stiffness of Chronic Stroke-A Proof of Concept	10.1109/tnsre.2023.3310337
+346069	Residual stress chevron preloading amplifier for large-stroke stiffness reduction of silicon flexure mechanisms	10.1088/1361-6439/ada165
+346584	Topo-GenMeta: Generative design of metamaterials based on diffusion model with attention to topology	10.1016/j.cad.2025.103977
+347532	Wearable Metamaterials with Embodied Intelligence for Programmable Control of Human Limbs Tremor	10.1002/aisy.202500307
+348177	Three-dimensional biocompatible piezoelectric metamaterials for programmable multimodal bioelectronics	10.1016/j.matt.2025.102133
+348447	Inverse designing metamaterials with programmable nonlinear functional responses in graph space	10.48550/arxiv.2408.06300
+349280	Spectral Design of Active Mechanical and Electrical Metamaterials	10.1109/metamaterials49557.2020.9284976
+349500	Nonreciprocal buckling makes active filaments polyfunctional.	10.1073/pnas.2531723123
+350240	Characterization of adaptive magnetoelastic metamaterials under applied magnetic fields	10.1115/smasis2016-9252
+357642	GenCO: Generating Diverse Designs with Combinatorial Constraints
+363826	A novel electro-active bushing based on dielectric elastomer and circular double-V auxetic structure	10.1063/1.5100017
+372144	Optimizing Metamaterial Inverse Design with 3D Conditional Diffusion Model and Data Augmentation (Adv. Mater. Technol. 1	10.1002/admt.202570074
+380431	Variance-Aware Feel-Good Thompson Sampling for Contextual Bandits	10.48550/arxiv.2511.02123
+380435	Observable Propagation: Uncovering Feature Vectors in Transformers
+381700	Development of a Fish-Like Robot with a Continuous and High Frequency Snap-Through Buckling Mechanism Using a Triangular	10.20965/jrm.2021.p0400
+381713	Study of Soft Force and Displacement Sensor Based on Dielectric Elastomer	10.1109/icarm49381.2020.9195283
+383195	Magnet-Based Mechanical Logic Gates With Programmability and Continuous Operation Capability in High-Radiation Environme	10.1109/tmech.2025.3554874
+383200	General-purpose mechanical computing enabled by origami circuit reconfiguration with robotic addressing and activation	10.1038/s41467-025-65464-x
+384477	Conditions of appearance of the topological defects of optical indicatrix orientation in the glasses with residual stres	10.3116/16091833/17/4/167/2016
+384607	Gait Adaptation to Asymmetric Hip Stiffness Applied by a Robotic Exoskeleton	10.1109/tnsre.2024.3354517
+384627	Predicting rigidity and connectivity percolation in disordered particulate networks using graph neural networks.	10.1103/physreve.111.045411
+384796	Assembly and characterization of a DE-actuator based on polymeric domes as biasing element	10.3390/iecat2020-08490
+384822	Thermoplastic-polymer-based negative stiffness biasing mechanism for high stroke dielectric elastomer actuator systems	10.1117/12.3010883
+384827	Optimization of mechanical performance of a Bernoulli gripper based on the force characteristic curve synthesis method	10.1108/ir-01-2022-0010
+384845	Energy analysis of a DEAP based cylindrical actuator coupled with a radial negative stiffness spring	10.1117/12.2258382
+387063	Artificial Intelligence in Metamaterial Informatics for Sonic Frequency Mechanical Identification Tags	10.1002/adfm.202414670
+387192	A Multiphysics Reservoir Computing System with Mass-Spring Metamaterials and Spintronic Readout for Vibration Analysis	10.1109/nano63165.2025.11113695
+387588	Mechanical neural networks: An overview of self-learning metamaterials	10.1177/1045389x251332439
+387664	Inverse design of acoustic metamaterial-based vibration control for offshore wind turbines	10.3397/in_2024_3397
+387880	Generating Porous Metamaterial Designs Using Variational Graph Autoencoder and Large Language Model	10.1115/detc2024-143234
+387890	Thermoelastic wave-based logic for mechanically cognitive materials
+388541	Self-powered electronic mechanical metamaterials	10.1117/12.2652258
+389617	Mechanical transistors for logic-with-memory computing
+389713	Amplified sensitivity of rate-dependent mechanoluminescent metamaterials	10.1016/j.matt.2025.102335
+390349	A study on quasi-zero stiffness metamaterial vibration isolators based on large deformation of curved beams governed by 	10.1088/1361-665x/ade8c0
+391292	Physical learning in reprogrammable metamaterials for adaptation to unknown environments
+392417	Embodying Multifunctional Mechano-Intelligence in and Through Phononic Metastructures Harnessing Physical Reservoir Comp	10.1002/advs.202370235
+392601	Experimental realization of physical reservoir computing-based mechano-intelligence in self-adaptive phononic metastruct	10.1117/12.2657277
+393534	Mutual Sliding Motion of Wrapped Filaments for Biomedical and Engineering Applications.	10.1021/acs.langmuir.0c00446
+413020	Posture Dependent Spatiotemporal Modulation of Dynamic Torques During Sit-to-Stand Movements	10.1007/978-3-319-46669-9_150
+413055	A Kirigami MEMS Velocity Acoustic Transducer	10.1109/transducers50396.2021.9495502
+413541	Stress Analysis of Stirling Cryocooler Flexure Springs for Long Space Mission Lifetime	10.1088/1757-899x/1345/1/012005
+416284	Polymer-Ceramic Hybrid Composites for Lightweight Solar Thermal Collector Absorbers: Thermal Transport, Optical Selectiv	10.3390/polym18060678
+422626	Surface Acoustic Wave Sensor Using Electroactive Paper(EAPap)	10.5050/ksnvn.2008.18.11.1128
+424168	Continuum Modeling of Cell Contractility	10.11588/heidok.00025143
+425970	LifeGPT: Topology-Agnostic Generative Pretrained Transformer Model for Cellular Automata	10.1038/s44387-025-00014-w
+426101	Novel Configurations of Ionic Polymer-Metal Composites (IPMCs) As Sensors, Actuators, and Energy Harvesters
+426634	Thermal Computing with Mechanical Transistors (Adv. Funct. Mater. 25/2024)	10.1002/adfm.202470137
+429110	Cellulose Smart Material for Sensor, Actuator and MEMS Applications	10.1115/smasis2008-381
+429222	Design and Evaluation of a Microsensor for a Bionic Hand with Metamaterials	10.1007/978-981-16-7282-8_52
+431650	Measuring 3D Chemistry at 1 nm Resolution with Fused Multi-Modal Electron Tomography	10.1093/micmic/ozad067.717
+434802	Design Principles for Architected Battery Electrodes	10.1149/ma2024-012510mtgabs
+441012	Improved Electromechanical Coupling in Silicone-Based Elastomer Thin Membranes Filled by Silica-Coated Multiwalled Carbo	10.1021/acsaenm.3c00678
+442950	Motion Control of a Soft Circular Crawling Robot via Iterative Learning Control*	10.1109/cdc40024.2019.9029234
+442952	Data-driven modeling and identification of a bistable soft-robot element based on dielectric elastomer	10.3389/frobt.2025.1546945
+442965	Dynamic modeling and analysis of a vibration-driven robot driven by a conical dielectric elastomer actuator	10.21595/vp.2023.23355
+442977	Design and Analysis of Bistable Dielectric Elastomer Actuator with Buckling Beam	10.1109/marss.2018.8481188
+443236	An antagonistic variable-stiffness pneumatic flexible joint.	10.1063/5.0186757
+443337	Three degrees of freedom rigid-soft coupling biomimetic hip joint driven by dielectric elastomer	10.1088/1361-665x/ad952e
+443416	Electromechanical coupling induced multiple excitation mechanisms in conical dielectric elastomer resonators	10.1063/5.0243340
+443460	Modeling and simulation of an array of Dielectric Elestomeric Actuator Membranes	10.3390/iecat2020-08489
+443962	Bio-inspired Trajectory Generation for Robotic Manipulators Based on Intrinsic Tau Exponential Guidance Strategy	10.1109/cac53003.2021.9727753
+444314	Investigation of Interlayer Thermal Coupling of Multilayer Insulation in Spacecraft Equipment	10.2514/1.t6922
+444951	Topological Floppy Modes in Epithelial Tissues
+445002	Signal propagation in reversible digital mechanics.	10.1039/d5mh00509d
+446862	Learning Density Functionals to Bridge Particle and Continuum Scales
+447191	The effects of passive stiffness compensation, by negative stiffness, on active RoM and controllability of the ankle joi
+447233	Design for solving Negative stiffness Problem of redundant Planar rotational Parallel Mechanisms	10.2316/j.2019.206-5340
+447368	Complaint constant force mechanism using variable stiffness leaf-spring-like beam: Design and experiment	10.3934/mfc.2022035
+447405	Static Balancing of Four-Bar Linkages With Torsion Springs by Exerting Negative Stiffness Using Linear Spring at the Ins	10.1115/detc2020-22352
+447610	Development of One-Piece Zero-Compliance Mechanism for Force Measurement	10.1016/j.ifacol.2017.08.1380
+447614	Nematic and twist-bend nematic drops of surfactant-doped CB7CB as colloidal inclusions: topological defects and field ef	10.1080/02678292.2024.2302971
+447677	MolCrystalFlow: Molecular Crystal Structure Prediction via Flow Matching	10.48550/arxiv.2602.16020
+447732	Transport Novelty Distance: A Distributional Metric for Evaluating Material Generative Models	10.48550/arxiv.2512.09514
+447741	Multi-dimensional negative-stiffness thermoplastic bias mechanisms for high-stroke dielectric elastomer actuator arrays	10.1117/12.3051386
+447800	Design and Test of a Cone Dielectric Elastomer Actuator Driving Hopping Robot	10.3390/act14010003
+448694	Machine Learning for Metamaterials	10.17605/osf.io/65tyh
+448741	Nanomechanical Metamaterial Light Modulators
+448993	All-dielectric nanomechanical metamaterials for sub-GHz optical modulation
+449566	Analysing and manipulating near-field interaction in metamaterials	10.1109/iceaa.2010.5651751
+449653	Optical bistability in optomechanical metamaterial at sub-milliwatt power levels	10.1109/cleoe-eqec.2017.8087652
+450789	Duolingo: Dynamics Utilization for Online Translation of Actions	10.1109/icra55743.2025.11127601
+450910	Could a Neuroscientist Understand a Box of Sand: Lesioning Computational Embeddings within Granular Metamaterials	10.1162/isal.a.878
+451006	Causal-Structured Variational Autoencoder for Interpretable Metamaterial Design and Inverse Mapping	10.1145/3804601.3804651
+451270	Shape estimation of Metamaterials by neural network
+451359	Mechanical-luminescent metamaterial for mechanical computing	10.1117/12.3090540
+451819	Inverse design of stochastic metamaterials via multi-physical knowledge fusion driven by deep-generative-prior Bayesian 	10.1016/j.compstruc.2026.108162
+451829	Allosteric metamaterials: leveraging the enthalpy-entropy competition to mimic the responsiveness of biomolecules to ext	10.1016/j.bpj.2021.11.2393
+452204	Tuning methods for metamaterials	10.1117/12.855119
+452691	SELF-SENSING AND SELF-POWERING MULTIFUNCTIONAL STRUCTURES	10.12783/shm2021/36269
+453309	Civilizational Metamaterials: Engineering Coordination Under Capability Gradients and Structural Turbulence
+453677	Artificial Intelligence Design Metamaterials
+453715	Machine Learning for Metamaterials and Soft Robots	10.26226/morressier.5f5f8e69aa777f8ba5bd6165
+453813	Soft Active Metamaterials by Programing Ferromagnetic Domains
+453861	Quantum Gaussian Processes for Data-Driven Design of Metamaterials
+453867	Inverse designing Si metamaterials using tensorised image generator	10.1117/12.3099474
+453983	How to See Hidden Patterns in Metamaterials with Interpretable Machine Learning:	10.1016/j.eml.2022.101895
+454031	DESIGN AND EVALUATION OF A MICROSENSOR FOR A BIONIC HAND WITH METAMATERIALS- A REVIEW
+454050	Intrinsic optical bistability in nanomechanical metamaterials at milliwatt power levels
+454053	Ice Sculpting: Neuromorphic Training of Geometrically-Frustrated Magnetic Metamaterials
+454054	Autoregressive inverse design of disordered metamaterials for target nonlinear response	10.1016/j.tws.2026.114793
+454058	Hierarchical opening metamaterial offering mechanical frame for meta-intelligent system	10.1016/j.ijmecsci.2026.111646
+454308	Magnetically aware deep learning for band structure prediction and inverse design of tunable metamaterial with magnetorh	10.1016/j.mtcomm.2026.115220
+454336	BIOINSPIRED NANOENGINEERED METAMATERIAL PLATFORMS FOR SELF-ADAPTIVE STRUCTURAL INTELLIGENCE DISTRIBUTED ENERGY STORAGE A	10.34218/ijciet_16_04_008
+454366	Dataset for Optical addressing of nanomechanical metamaterials with subwavelength resolution	10.5258/soton/d0497
+455451	Viscous damping of tremor using a wearable robot with an optimized mechanical metamaterial	10.1017/wtc.2024.15
+455981	Development of self-sensing materials for extreme environments based on metamaterial concept and additive manufacturing.	10.2172/1887941
+456026	Embodying Intelligence into Mechanical Metamaterials via Reservoir Computing
+456048	METASYMBO: Multi-Agent Language-Guided Metamaterial Discovery via Symbolic Latent Evolution
+456593	Unstructured diffusion generative design of metamaterials for irregular design domains	10.1016/j.compstruc.2026.108111
+456853	Meta-tribo Materials: Enabling Advanced Multifunctional Materials Through Synergies of Mechanical Metamaterials and Trib	10.1016/j.nanoen.2026.112030
+456962	Hybrid Bistability in Nano-opto-mechanical Metamaterial	10.1364/cleo_qels.2021.fw3l.4
+457642	Reaching High Velocities in Micromachined Resonant Structures via Electrostatic Metamaterial Actuation	10.1109/mems64181.2026.11419287
+457831	Metamaterials genome: progress towards a community toolbox for ai metamaterials discovery	10.62512/conf.ukacm2024.025
+457867	Sensing Intelligence as a Trainable Metamaterial Property
+458080	Topological mechanical neural networks as classifiers through in situ backpropagation learning	10.1016/j.ymssp.2026.114198
+458135	Equilibrium learning: inverse design of intelligent mechanical machines for prescribed behavior control	10.1117/12.3011012
+458496	Generative model for information metamaterial design
+458653	Nano-optomechanical metamaterials
+459053	High-efficiency design of 3D hydrodynamic metamaterials with tailored permeability	10.1016/j.compstruc.2025.108036
+459326	Enabling inverse design of metamaterials via trustworthy and interpretable representation learning with epistemic uncert	10.1016/j.engappai.2026.114853
+459353	Optimization of metamaterial design for absorption and phase control by metaheuristics and artificial neural networks = 
+459534	Self-Learning Active Metamaterials: A Local Learning Framework for Non-reciprocal Linear Flow Networks	10.1109/metamaterials65622.2025.11174117
+459694	Design of a Passive Wearable Device Using an Optimized Mechanical Metamaterial for Mirror Therapy	10.1109/icorr58425.2023.10304724
+460263	Dynamic drives allow independent control of material bits for targeted memory	10.1126/sciadv.aec1606
+460776	Modeling the interpretable geometric-performance relationship of metamaterials on small datasets using Kolmogorov-Arnold	10.1038/s41598-026-55607-5
+461031	Model elasto-plastic metamaterials as generic computing platforms	10.1016/j.eml.2025.102390
+461177	PROGRAMMING SHAPE MORPHING IN METAMATERIALS	10.7712/150123.9932.450753
+461232	Chiral twisting metamaterials with bilayer helical rod	10.1016/j.ijmecsci.2026.111437
+461481	Data - driven design of a metamaterial unit cell using sparse Gaussian processes
+461680	Conditional diffusion modeling for constructing geometrical connectivity in multiscale metamaterial system	10.1016/j.eml.2026.102446
+461801	Hybrid multilayer perceptron-convolutional neural network model for non-iterative topology optimization of 2D chiral met	10.1016/j.ijmecsci.2026.111667
+463078	Interacting hysterons with asymptotically small or large spans	10.1088/1367-2630/ae5841
+463150	Programmable Mechanical Metamaterial Based on Rotationally Electromagnetic Variable Stiffness	10.1109/icarm65671.2025.11293658
+463205	Reconfigurable metamaterial neuromorphic computing	10.1121/10.0015459
+463382	Poly(lactic acid)-based piezoelectret metamaterials for high-sensitivity and shape-adaptive sensing applications	10.1007/s00339-026-09734-5
+463708	Metamaterial inverse design using diffusion models	10.1117/12.3042675
+464114	Parameter optimization and topological design of metamaterials with implementation of deep learning	10.1016/j.ijsolstr.2026.114127
+464322	Shape-morphing metamaterials with continuous relearning	10.1126/scirobotics.aei8549
+464370	Metamaterial tuning using near-field interaction	10.1364/qels.2010.jwa6
+464559	Correction for Xiu et al., Synthetically non-Hermitian nonlinear wave-like behavior in a topological mechanical metamate	10.1073/pnas.2318016120
+464961	3D-Printed Flexible Wings With Metamaterial Functionalities	10.54985/peeref.2209p3789644
+464985	Mechanical metamaterial-reinforced dielectric elastomer actuators	10.1117/12.3091549
+465701	Elastic bits in granular metamaterials: A quantum-inspired framework for robust topological computing	10.1121/10.0037756
+466082	Metastructure strategies for d33 enhancement beyond intrinsic limits in 3D-printed BaTiO3 metamaterials	10.1007/s40843-025-3660-5
+471262	In-memory phononic learning toward cognitive mechanical intelligence
+471332	Thickness-Deformation Collaborative Bandgap Control of Deep-Subwavelength Metallic Kirigami Metasurfaces.	10.1021/acsami.6c00973
+471377	Hybrid molecular solid state memories and electronic nanodevices based on polyoxometalates and other molecules of revers	10.12681/eadd/39659
+522965	Author Correction: Morphogenetic metasurfaces: unlocking the potential of Turing patterns	10.1038/s41467-024-47832-1
+529738	Development of an auxetic frame for scavenging human kinetic energy
+530640	Aerodynamics of Drones with Auxetic Landing Gears During Perching Conditions	10.35940/ijitee.b1225.1292s419
+531572	Spider Monkey Metaheuristic Tuning of Model Predictive Control with Perched Landing Stabilities for Novel Auxetic Landin	10.5755/j02.eie.34343
+533093	Bioinspired Auxetic Metastructures Enable Biomechanically Adaptive, Machine Learning-Enhanced Self-Powered Sensing with 	10.1007/s40820-026-02125-8
+533566	Information Propagation and Encoding in Solids: A Quantitative Approach Towards Mechanical Intelligence	10.48550/arxiv.2602.00140
+533916	Fin ray-inspired, Origami, Small Scale Actuator for Fin Manipulation in Aquatic Bioinspired Robots	10.48550/arxiv.2407.16821
+534278	Our first dedicated Impact issue: A snapshot of emerging original research	10.1557/s43577-022-00463-7
+566117	On-Demand Inverse Design of Meta-Atoms via Spectrum-Aligned Latent Diffusion with Manufacturability Constraints	10.1364/josab.589749
+567266	Intelligent Mechanical Metamaterials Toward Learning Static and Dynamic Behaviors	10.2139/ssrn.4805746
+583214	Mechanical signaling cascades
+584628	A model material as a generic computing platform
+587141	Technical note : Generation of tissue folds by oriented cells in a coupled von Karman--tensor model and application to b
+587717	Conception de matériaux à bandes interdites inspirée par la morphogenèse	10.70675/4e22f57az5ed7z4007z9ad0z88563c0c37d8
+592116	REGEN: Reference-Guided Synthetic Multivariate Time Series Generation for Forecasting
+592164	Effect of ionic liquid on soft epoxy-amine electroactuators	10.1016/j.polymer.2024.127601
+592879	Fabrication, Characterization and Modeling of Electroactive Polymer based Smart Structures for a Biological-like Artific
+596415	Design of multifunctional paired robots engaged across a thin plate for aircraft manufacturing and maintenance
+597540	Design and Development of Alignment Mechanism for Micro-Parts by Using Vibration Modes	10.1299/kikaic.79.203
+598408	Development of quadruped robot capable of Transitioning between both surfaces of thin plate	10.2316/j.2025.206-1180
+598946	Dynamic Modeling and Sensitivity Decoupling Control of a Macro-Micro Positionin Stage	10.1109/3m-nano65639.2025.11261083
+599134	Development of the Screw Coupling and the System for Continuous Evaluation of Connection Mechanism	10.1109/sii64115.2026.11404712
+599205	Electromechanical modelling of tapered ionic polymer metal composites transducers	10.1016/j.pisc.2016.03.020
+599293	Predicting Electromagnetic Performance Under Wrinkling in Thin-Film Phased Arrays	10.3390/aerospace12070630
+599562	Dielectric-elastomer-switch-inspired devices for autonomous soft robotics	10.1117/12.3089816
+599580	Design and Analysis of Stiffness-Variable Soft Fingers with Dielectric Elastomers	10.1109/robio49542.2019.8961782
+599721	Ionic Polymer Metal Composites	10.4028/www.scientific.net/df.23.64
+599776	A Flexible, Stretchable and Highly Durable Ultrasound Patch for Dynamic Monitoring of Muscle Tissue	10.1109/aim64088.2025.11175782
+599814	Performance of a bionic Carangidae robot fish based on a dielectric elastomer material	10.1038/s41598-025-25631-y
+599844	Reinforcement Learning Control of Jellyfish-Inspired Robot	10.1109/aim64088.2025.11175827
+599930	Enabling High-Speed Taxiing Motion in a Bionic Robotic Fish Using a Compliant Passive Joint	10.1109/lra.2026.3673979
+600187	Rotary Electromechanical System Integrating Non-Reciprocal Memory and Combinational Logic	10.1002/advs.202522133
+600223	The actuation performance analysis of a DEAP actuator under DC voltage	10.3233/jae-171130
+600401	Electromechanical Coupling in Ionic Polymer-Metal Composites	10.1115/imece2010-39582
+600519	Embedded-AI-Driven On-Site Traumatic Brain Injury Assessment Using Wireless Flexible Wearable Sensors for Real-Time Impa	10.1109/jiot.2026.3655010
+602639	A COMBINED EWM AND MULTIVARIATE STATISTICAL APPROACH FOR EVALUATING GREEN FINANCE AND ECONOMIC SUSTAINABILITY	10.61784/wjebr3100
+602753	A Graph Neural Network for High-Frequency Coupling Scattering Prediction	10.23919/aces-china66523.2025.11332614
+603312	Entropy-Reservoir Bregman Projection: An Information-Geometric Unification of Model Collapse	10.48550/arxiv.2512.14879
+603804	An interaction force study of plasma protein adsorption on polystyrene microlattices
+603868	Kinematic-energy decoupled bistability for reprogrammable, and scalable mechanical computing	10.1016/j.eml.2026.102489
+604092	D printed hierarchically-porous microlattice electrode materials for exceptionally high speci fi c capacity and areal ca	10.1016/j.addma.2018.07.006
+604244	Memory-integrated wave-based mechanical computing circuits	10.1117/12.3051515
+604281	Mechanical Neural Networks with Explicit and Robust Neurons (Adv. Sci. 33/2024)	10.1002/advs.202470196
+604480	The Mechanical Neural Network(MNN) - A physical implementation of a multilayer perceptron for education and hands-on exp	10.48550/arxiv.2207.07482
+604727	Structural investigation of smectic Q phase	10.1080/10587259708042024
+604866	Explanation of an Invisible Common Constraint of Mind, Mathematics and Computational Complexity
+605050	Flexible nanomechanical bit based on few-layer graphene.	10.1039/d3cp03241h
+605167	Logic-device-inspired mechanical computing system based on three-dimensional active components	10.1038/s41528-025-00497-2
+608026	Harnessing Oscillatory Dynamics for Reprogrammable Mechanical Functionality	10.1002/adfm.75229
+611210	Compensation of increased passive stiffness in the ankle joint: Design of Negative Stiffness Orthosis
+611215	Mechanically responding optical sensing with topological defects induced high twisted liquid crystals	10.1016/j.optlastec.2025.114548
+611884	Negative Stiffness Analysis and Regulation of In-Hand Manipulation with Underactuated Compliant Hands	10.1109/icra46639.2022.9811964
+612244	A Soft Robotic Fish With a Dielectric Elastomer Actuator Body and Negative Stiffness Spine	10.1002/adrr.202500173
+612276	On the number of mechanical configurations for nonlinear stiffness systems designed based on a linear spring with a nonl	10.1016/j.ijnonlinmec.2024.104638
+612365	Design and Analysis of Novel Millimetre-level Compliant Constant-force Mechanism	10.1109/3m-nano56083.2022.9941682
+612373	Necking of epithelial tissues with cellular topological transition
+612384	Optimization Design of a Kind of Compliant Constant Force Mechanism	10.1109/3m-nano61605.2024.10769744
+612422	Density-Driven Buckling Instabilities and Negative Stiffness in Patterned CNT Forest Architectures	10.1021/acsaenm.5c01018
+612480	A novel MSC origami structure for full-frequency domain vibration isolation: Design and realization	10.1177/10775463261438790
+612498	Adjustable constant-force mechanism principle exploration, design and experimental verification	10.1088/2631-8695/ae11e7
+612557	Design and Analyses of a Heavy-Load and Large-Stroke Micro-Positioning Tip-Tilt Stage with Flexure Levitation	10.1109/3m-nano61605.2024.10769747
+612595	Overground gait patterns changed by modulating hip stiffness with a robotic exoskeleton*	10.1109/biorob49111.2020.9224301
+612599	Topological Regularization for Force Prediction in Active Particle Suspension with EGNN and Persistent Homology	10.48550/arxiv.2509.06574
+612671	Characterization of a radial cylindrical spring using an electromechanical test bench	10.1109/aim.2019.8868897
+612715	On Generating Expected Kinetostatic Nonlinear Stiffness Characteristics by the Kinematic Limb-Singularity of a Crank-Sli	10.1186/s10033-019-0369-z
+612729	Intelligent optimization of compliant constant-force mechanism support extending work stroke	10.1088/2631-8695/ae5873
+612853	Compensating the Symptomatic Increase in Plantarflexion Torque and Mechanical Work for Dorsiflexion in Patients with Spa	10.3390/prosthesis7010012
+612858	Design of Two-Segment Constant-Force Compliant Mechanisms via Stiffness-Matched Parallel Integration	10.1002/eng2.70811
+612915	Flow Matching and Diffusion Models via PointNet for Generating Fluid Fields on Irregular Geometries	10.48550/arxiv.2601.03030
+612952	Topological Defects in Tactoid Nematic Phase	10.21869/2223-1528-2024-14-1-104-114
+613002	Nonlinear dynamics of a 3D-printed pre-compressed beam structure: an experimental investigation	10.1088/1742-6596/2647/9/092004
+613049	Static and Dynamic Analysis of a Novel Quasi-Zero-Stiffness Vibration Isolator Based on Flexural-Torsional Buckling	10.3390/technologies14060330
+613079	AMBIGUITY AND SINGULARITY MECHANISMS OF PARALLEL STRUCTURE OF BIGLIDE TYPE	10.32684/2412-5288-2023-1-22-45-52
+613142	Nanoindentation Response of Polycrystalline Graphene by Atomistic Simulations	10.2991/ame-16.2016.36
+614575	Artificial Topological Nanostructures: Strategies for Design, Manufacturing, and Biomedical Applications	10.1002/adma.73542

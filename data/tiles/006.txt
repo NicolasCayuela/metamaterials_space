@@ -1,0 +1,1266 @@
+537	Design of millimeter wave microstrip reflectarrays	10.1109/8.560348
+849	Reconfigurable Reflectarrays and Array Lenses for Dynamic Antenna Beam Control: A Review	10.1109/tap.2013.2287296
+2871	A 1-Bit $10 \times 10$ Reconfigurable Reflectarray Antenna: Design, Optimization, and Experiment	10.1109/tap.2016.2550178
+3722	A Wideband Transmitarray Using Dual-Resonant Double Square Rings	10.1109/tap.2010.2044356
+3997	60-GHz Electronically Reconfigurable Large Reflectarray Using Single-Bit Phase Shifters	10.1109/tap.2011.2152338
+5181	Modeling and Design of Electronically Tunable Reflectarrays	10.1109/tap.2007.902002
+5570	A 1600-Element Dual-Frequency Electronically Reconfigurable Reflectarray at X/Ku-Band	10.1109/tap.2017.2694703
+5791	Circularly-Polarized Reconfigurable Transmitarray in Ka-Band With Beam Scanning and Polarization Switching Capabilities	10.1109/tap.2016.2633067
+6107	A Study of Phase Quantization Effects for Reconfigurable Reflectarray Antennas	10.1109/lawp.2016.2574118
+6615	Aperture efficiency analysis of reflectarray antennas	10.1002/mop.24949
+6976	A Wideband 1 bit 12 × 12 Reconfigurable Beam-Scanning Reflectarray: Design, Fabrication, and Measurement	10.1109/lawp.2019.2914399
+7305	Beam-Scanning Reflectarray Antennas: A technical overview and state of the art	10.1109/map.2015.2453883
+7549	X-Band Reflectarray Antenna With Switching-Beam Using PIN Diodes and Gathered Elements	10.1109/tap.2012.2208612
+8234	Realizing an electronically tunable reflectarray using varactor diode-tuned elements	10.1109/lmwc.2005.850561
+8412	A Broadband High-Efficiency Reconfigurable Reflectarray Antenna Using Mechanically Rotational Elements	10.1109/tap.2017.2708079
+8413	Design of an Electronically Beam Scanning Reflectarray Using Aperture-Coupled Elements	10.1109/tap.2007.895586
+8469	Reconfigurable Transmitarray Design Approaches for Beamforming Applications	10.1109/tap.2012.2213054
+8910	High-Gain and Broadband Transmitarray Antenna Using Triple-Layer Spiral Dipole Elements	10.1109/lawp.2014.2334663
+9047	Electronically Reconfigurable Transmitarray at Ku Band for Microwave Applications	10.1109/tap.2010.2050426
+9770	Millimeter-wave folded reflector antennas with high gain, low loss, and low profile	10.1109/map.2002.1028731
+10188	Broadband Folded Transmitarray Antenna Based on an Ultrathin Transmission Polarizer	10.1109/tap.2018.2863121
+10433	Beam Switching Reflectarray Monolithically Integrated With RF MEMS Switches	10.1109/tap.2011.2173099
+10509	Transmitarray Antenna Design Using Cross-Slot Elements With No Dielectric Substrate	10.1109/lawp.2014.2298851
+10513	Using Reconfigurable Transmitarray to Achieve Beam-Steering and Polarization Manipulation Applications	10.1109/tap.2015.2479648
+10991	A Double-Layer Transmitarray Antenna Using Malta Crosses With Vias	10.1109/tap.2015.2513427
+11832	A Wideband Reconfigurable Transmitarray Element	10.1109/tap.2011.2180475
+11836	A Transmit-Receive Reflectarray Antenna for Direct Broadcast Satellite Applications	10.1109/tap.2011.2161449
+12044	RF MEMS Actuated Reconfigurable Reflectarray Patch-Slot Element	10.1109/tap.2008.2007388
+12047	1 Bit Electronically Reconfigurable Folded Reflectarray Antenna Based on p-i-n Diodes for Wide-Angle Beam-Scanning Appli	10.1109/tap.2020.2975265
+12693	Monolithic MEMS-Based Reflectarray Cell Digitally Reconfigurable Over a 360 $^{\circ }$ Phase Range	10.1109/lawp.2008.919327
+12821	Design and Experiment of a Single-Feed Quad-Beam Reflectarray Antenna	10.1109/tap.2011.2173126
+12948	Bandwidth Improvement Methods of Transmitarray Antennas	10.1109/tap.2015.2423706
+13497	Radiation Analysis Approaches for Reflectarray Antennas [Antenna Designer's Notebook]	10.1109/map.2013.6474499
+13758	Folded reflectarray antenna	10.1049/el:19980670
+13769	The Phoenix Cell: A New Reflectarray Cell With Large Bandwidth and Rebirth Capabilities	10.1109/lawp.2011.2108633
+14625	Low Loss MEMS-Reconfigurable 1-Bit Reflectarray Cell With Dual-Linear Polarization	10.1109/tap.2014.2344100
+14634	High Gain Dual-Band Beam-Steering Transmit Array for Satcom Terminals at Ka-Band	10.1109/tap.2017.2702658
+14918	Bifocal Design and Aperture Phase Optimizations of Reflectarray Antennas for Wide-Angle Beam Scanning Performance	10.1109/tap.2013.2264795
+15079	Proof of Concept of a Dual-Band Circularly-Polarized RF MEMS Beam-Switching Reflectarray	10.1109/tap.2012.2207690
+15565	Design of a Near-Field Focused Reflectarray Antenna for 2.4 GHz RFID Reader Applications	10.1109/tap.2010.2103030
+15734	Terahertz reflectarray as a polarizing beam splitter	10.1364/oe.22.016148
+15738	A Novel 1 Bit Wide-Angle Beam Scanning Reconfigurable Transmitarray Antenna Using an Equivalent Magnetic Dipole Element	10.1109/tap.2020.2964954
+16060	A High-Efficiency Transmitarray Antenna Using Double Split Ring Slot Elements	10.1109/lawp.2015.2409474
+16225	A Circularly Polarized 1 Bit Electronically Reconfigurable Reflectarray Based on Electromagnetic Element Rotation	10.1109/tap.2021.3069551
+16590	Low-Profile Slot Transmitarray Antenna	10.1109/tap.2014.2368576
+16707	Folded Transmitarray Antenna With Circular Polarization Based on Metasurface	10.1109/tap.2020.3016170
+16782	A Review of Wideband Reflectarray Antennas for 5G Communication Systems	10.1109/access.2017.2747844
+17683	High-Efficient Wideband Slot Transmitarray Antenna	10.1109/tap.2015.2476344
+17734	Review Paper on Transmitarray Antennas	10.1109/access.2019.2924293
+17867	High-Gain Dual-Band Transmitarray	10.1109/tap.2017.2705074
+18282	Wide-Angle Beam-Scanning Reflectarray With Mechanical Steering	10.1109/tap.2017.2775282
+19180	Reflectarray antennas: theory, designs and applications	10.1002/9781118846728
+19404	Dual-Band Transmitarrays With Dual-Linear Polarization at Ka-Band	10.1109/tap.2017.2762011
+20082	Design of Novel Reconfigurable Reflectarrays With Single-Bit Phase Resolution for Ku-Band Satellite Antenna Applications	10.1109/tap.2016.2535166
+20094	A Low-Cost, High-Efficiency and Full-Metal Reflectarray Antenna With Mechanically 2-D Beam-Steerable Capabilities for 5G	10.1109/tap.2020.2993077
+20336	A Low-Profile Dual-Band Dual-Circularly Polarized Folded Transmitarray Antenna With Independent Beam Control	10.1109/tap.2021.3125419
+20345	A Wideband Transmitarray Using Triple-Layer Elements Combined With Cross Slots and Double Square Rings	10.1109/lawp.2017.2651027
+20606	A 10 240-Element Reconfigurable Reflectarray With Fast Steerable Monopulse Patterns	10.1109/tap.2020.3008623
+20607	Octave Bandwidth Transmitarrays With a Flat Gain	10.1109/tap.2018.2858198
+20609	Electronically Reconfigurable FSS-Inspired Transmitarray for 2-D Beamsteering	10.1109/tap.2017.2723087
+20616	Design and Validation of a Reconfigurable Single Varactor-Tuned Reflectarray	10.1109/tap.2012.2226229
+20621	Circularly Polarized Transmitarray With Sequential Rotation in Ka-Band	10.1109/tap.2015.2474149
+20872	Reconfigurable Patch Antennas for Steerable Reflectarray Applications	10.1109/tap.2006.874311
+21119	On the Selection of the Number of Bits to Control a Dynamic Digital MEMS Reflectarray	10.1109/lawp.2008.920908
+21699	Design of Wideband Dual Linearly Polarized Transmitarray Antennas	10.1109/tap.2016.2536160
+22287	Design of Single-Feed Reflectarray Antennas With Asymmetric Multiple Beams Using the Particle Swarm Optimization Method	10.1109/tap.2013.2268243
+22305	Support Vector Regression to Accelerate Design and Crosspolar Optimization of Shaped-Beam Reflectarray Antennas for Spac	10.1109/tap.2018.2889029
+22572	A Wideband Low-Cost Reconfigurable Reflectarray Antenna With 1-Bit Resolution	10.1109/tap.2022.3176868
+22594	High-Efficient Wideband Transmitarray Antenna	10.1109/lawp.2018.2817363
+22873	Circularly Polarized 2 Bit Reconfigurable Beam-Steering Antenna Array	10.1109/tap.2019.2939669
+22896	Closed-Form Analysis of Reflection Losses in Microstrip Reflectarray Antennas	10.1109/tap.2012.2207318
+23855	An Amplifying Reconfigurable Reflectarray Antenna	10.1109/tap.2011.2167939
+23856	94 GHz Dual-Reflector Antenna With Reflectarray Subreflector	10.1109/tap.2009.2029275
+24200	Dual-Band Circularly Polarized Transmitarray Antenna for Satellite Communications at (20, 30) GHz	10.1109/tap.2019.2912495
+24862	A 1-Bit Electronically Reconfigurable Reflectarray Antenna in X Band	10.1109/access.2019.2918231
+25537	Dual-Band Circularly Polarized Transmitarray With Single Linearly Polarized Feed	10.1109/tap.2019.2963594
+25922	A Double-Layer Wideband Transmitarray Antenna Using Two Degrees of Freedom Elements Around 20 GHz	10.1109/tap.2019.2893265
+26271	Dual-Band Circularly Polarized Fully Reconfigurable Reflectarray Antenna for Satellite Applications in the Ku-Band	10.1109/tap.2021.3090577
+26277	Dual-Polarized and Polarization-Flexible Reflective Cells With Dynamic Phase Control	10.1109/tap.2010.2044333
+26293	Dual-Layer Transmitarray Antenna With High Transmission Efficiency	10.1109/tap.2020.2989555
+26317	Wideband Linearly Polarized Transmitarray Antenna for 60 GHz Backhauling	10.1109/tap.2017.2655018
+26669	Beam Steering Conformal Transmitarray Employing Ultra-Thin Triple-Layer Slot Elements	10.1109/tap.2019.2918496
+26684	A Millimeter-Wave Multibeam Transparent Transmitarray Antenna at Ka-Band	10.1109/lawp.2019.2899925
+27448	A 1-Bit Multipolarization Reflectarray Element for Reconfigurable Large-Aperture Antennas	10.1109/lawp.2016.2590478
+27459	Direct Optimization of Printed Reflectarrays for Contoured Beam Satellite Antenna Applications	10.1109/tap.2012.2232037
+27869	Design of Resistor-Loaded Reflectarray Elements for Both Amplitude and Phase Control	10.1109/lawp.2016.2626318
+28619	Ultra-Wideband, True-Time-Delay Reflectarray Antennas Using Ground-Plane-Backed, Miniaturized-Element Frequency Selectiv	10.1109/tap.2014.2381231
+29080	Wideband Transmitarray With Reduced Profile	10.1109/lawp.2018.2794605
+29240	High Gain Metal-Only Reflectarray Antenna Composed of Multiple Rectangular Grooves	10.1109/tap.2011.2165479
+29355	Phased Array Shaped-Beam Satellite Antenna With Boosted-Beam Control	10.1109/tap.2019.2930129
+29653	A Folded Reflectarray Antenna With a Planar SIW Slot Array Antenna as the Primary Source	10.1109/tap.2014.2317485
+30165	Single-Feed Quad-Beam Transmitarray Antenna Design	10.1109/tap.2016.2517660
+30167	A Novel Ultrawideband Transmitarray Design Using Tightly Coupled Dipole Elements	10.1109/tap.2018.2878079
+30665	Multilayer Antenna-Filter Antenna for Beam-Steering Transmit-Array Applications	10.1109/tmtt.2012.2195673
+30671	A Wideband 1-Bit Reconfigurable Reflectarray Antenna at Ku-Band	10.1109/lawp.2021.3138438
+30680	Circularly Polarized Transmitarray Antenna Using Low-Profile Dual-Linearly Polarized Elements	10.1109/lawp.2016.2583486
+31116	A Planar Reconfigurable Aperture With Lens and Reflectarray Modes of Operation	10.1109/tmtt.2010.2086373
+31160	Circularly Polarized Transmitarray Antennas at Ka-Band	10.1109/lawp.2018.2839021
+31679	A Mechanically Reconfigurable Reflectarray With Slotted Patches of Tunable Height	10.1109/lawp.2018.2802701
+32174	A Transportable Reflectarray Antenna for Satellite Ku-band Emergency Communications	10.1109/tap.2015.2398128
+32184	Mechanical beam scanning reflectarray	10.1109/tap.2005.858828
+32732	Dual Linearly-Polarized Unit-Cells With Nearly 2-Bit Resolution For Reflectarray Applications In X-Band	10.1109/tap.2012.2213051
+33227	Analysis and Characterization of a Multipole Reconfigurable Transmitarray Element	10.1109/tap.2010.2090456
+33229	Design and Experiment of a Dual-Band 1 Bit Reconfigurable Reflectarray Antenna With Independent Large-Angle Beam Scannin	10.1109/lawp.2020.3011578
+33783	Efficient phase-only synthesis of contoured-beam patterns for very large reflectarrays	10.1002/mmce.20028
+33844	Efficient Prediction of the EM Response of Reflectarray Antenna Elements by an Advanced Statistical Learning Method	10.1109/tap.2018.2835566
+34392	60-GHz electrically reconfigurable reflectarray using p-i-n diode	10.1109/mwsym.2009.5165912
+35002	A 100-GHz Metal-Only Reflectarray for High-Gain Antenna Applications	10.1109/lawp.2015.2436824
+35610	Ku-Band Transmitarrays With Improved Feed Mechanism	10.1109/tap.2018.2823777
+35611	A Wideband, Multifunctional Reflect-Transmit-Array Antenna With Polarization-Dependent Operation	10.1109/tap.2020.3016509
+35621	3D-Printable Dielectric Transmitarray With Enhanced Bandwidth at Millimeter-Waves	10.1109/access.2018.2865353
+35639	A Wide-Angle Coverage and Low Scan Loss Beam Steering Circularly Polarized Folded Reflectarray Antenna for Millimeter-Wa	10.1109/tap.2021.3118790
+35648	Dual Circularly Polarized Reflectarray With Independent Control of Polarizations	10.1109/tap.2015.2398458
+35661	An Efficient Dual-Band Orthogonally Polarized Transmitarray Design Using Three-Dipole Elements	10.1109/lawp.2017.2788412
+35685	Wideband, Beam-Steerable Reflectarray Antennas Exploiting Electronically Reconfigurable Polarization-Rotating Phase Shif	10.1109/tap.2022.3141060
+36266	Design of a Dual-Polarized Stacked Patch Antenna for Wide-Angle Scanning Reflectarrays	10.1109/tap.2016.2570804
+36861	Performance Improvement for a Varactor-Loaded Reflectarray Element	10.1109/tap.2009.2037697
+36894	A Review of High Gain and High Efficiency Reflectarrays for 5G Communications	10.1109/access.2017.2786862
+36896	Circularly Polarized One-Bit Reconfigurable ME-Dipole Reflectarray at X-Band	10.1109/lawp.2021.3136549
+38263	Dual-band, dual-polarised metallic slot transmitarray antenna	10.1049/iet-map.2016.0159
+38293	Three-dimensional printed millimetre wave dielectric resonator reflectarray	10.1049/iet-map.2017.0278
+38941	Aperture-coupled reflectarray element with wide range of phase delay	10.1049/el:20060472
+39444	Broadband Transmitarray Antenna Design Using Polarization-Insensitive Frequency Selective Surfaces	10.1109/tap.2015.2500230
+39761	Design and Measurement of a 220 GHz Wideband 3-D Printed Dielectric Reflectarray	10.1109/lawp.2018.2869033
+39765	2-D Scannable 40-GHz Folded Reflectarray Fed by SIW Slot Antenna in Single-Layered PCB	10.1109/tmtt.2018.2818698
+40437	Design of Broadband Transmitarray Unit Cells With Comparative Study of Different Numbers of Layers	10.1109/tap.2015.2402285
+40492	A Wideband Reconfigurable Dual-Branch Helical Reflectarray Antenna for High-Power Microwave Applications	10.1109/tap.2020.3016379
+41229	A steerable reflectarray antenna with mems controls	10.1109/past.2003.1257031
+41271	Broadband Dual-Polarized Single-Layer Reflectarray Antenna With Independently Controllable 1-Bit Dual Beams	10.1109/tap.2020.3037686
+42024	Transmitarray Antenna Design Using Forward and Inverse Neural Network Modeling	10.1109/lawp.2015.2514065
+42840	Low-Cost 1-D Beam-Steering Reflectarray With ±70° Scan Coverage	10.1109/tap.2019.2963572
+42882	Discrete Dielectric Reflectarray and Lens for E-Band With Different Feed	10.1109/lawp.2014.2313569
+43600	Electronically Reconfigurable 6 × 6 Element Transmitarray at K-Band Based on Unit Cells With Continuous Phase Range	10.1109/lawp.2019.2903338
+43620	Dual-Band Dual-Linear Polarization Reflectarray for mmWaves/5G Applications	10.1109/access.2020.2989581
+43697	Dual-Resonance Continuously Beam-Scanning X-Band Reflectarray Antenna	10.1109/tap.2020.2989559
+43703	Quad-Polarization Reconfigurable Reflectarray With Independent Beam-Scanning and Polarization Switching Capabilities	10.1109/tap.2023.3291460
+44505	Low-Profile and Wideband Dual-Circularly Polarized Reflect-Arrays Based on Rotated Metal-Backed Dual-Polarized Aperture-	10.1109/tap.2019.2948564
+44527	A Novel PRAMC-Based Ultralow-Profile Transmitarray Antenna by Using Ray Tracing Principle	10.1109/tap.2017.2670600
+45441	A Wideband 3-D Printed Reflectarray Antenna With Mechanically Reconfigurable Polarization	10.1109/lawp.2020.3018589
+45454	3-D Printed All-Dielectric Dual-Band Broadband Reflectarray With a Large Frequency Ratio	10.1109/tap.2021.3076528
+45455	Efficient Crosspolar Optimization of Shaped-Beam Dual-Polarized Reflectarrays Using Full- Wave Analysis for the Antenna 	10.1109/tap.2016.2633950
+46196	Polarization Diversity and Adaptive Beamsteering for 5G Reflectarrays: A Review	10.1109/access.2018.2821358
+46260	Phased Array Fed Reflector (PAFR) antenna architectures for space-based sensors	10.1109/aero.2015.7118963
+46952	Novel photonically-controlled reflectarray antenna	10.1109/tap.2006.872644
+47185	Characterization of a Reflectarray Gathered Element With Electronic Control Using Ohmic RF MEMS and Patches Aperture-Cou	10.1109/tap.2012.2207046
+47206	ANN Characterization of Multi-Layer Reflectarray Elements for Contoured-Beam Space Antennas in the Ku-Band	10.1109/tap.2012.2196941
+47263	Dual-Band Antenna Hybridizing Folded Transmitarray and Folded Reflectarray	10.1109/tap.2021.3137165
+48135	Dynamic Beam Shaping Using a Dual-Band Electronically Tunable Reflectarray Antenna	10.1109/tap.2015.2456939
+48181	Integrated mems reflectarray elements	10.1109/eucap.2006.4584619
+48256	Reflectarray antennas: a smart solution for new generation satellite mega-constellations in space communications	10.1038/s41598-020-78501-0
+48268	Anisotropic Impedance Surface-Enabled Low-Profile Broadband Dual- Circularly Polarized Multibeam Reflectarrays for Ka-Ba	10.1109/tap.2020.2975263
+48269	Phase-Delay Versus Phase-Rotation Cells for Circular Polarization Transmit Arrays-Application to Satellite Ka-Band Beam 	10.1109/tap.2017.2787540
+49256	A High-Gain Dual-Band and Dual-Polarized Transmitarray Using Novel Loop Elements	10.1109/lawp.2019.2912645
+49288	Wideband Transmit Arrays Based on Anisotropic Impedance Surfaces for Circularly Polarized Single-Feed Multibeam Generati	10.1109/tap.2019.2943343
+50220	Broadband True-Time-Delay Circularly Polarized Reflectarray With Linearly Polarized Feed	10.1109/tap.2016.2596900
+50244	Electronic THz Pencil Beam Forming and 2D Steering for High Angular-Resolution Operation: A 98 $\times$ 98-Unit 265GHz C	10.1109/isscc42614.2022.9731671
+50253	Scanning and Defocusing Characteristics of Microstrip Reflectarrays	10.1109/lawp.2010.2045217
+50287	A Broadband and FSS-Based Transmitarray Antenna for 5G Millimeter-Wave Applications	10.1109/lawp.2020.3042295
+50300	Radiation Pattern Synthesis for Monopulse Radar Applications With a Reconfigurable Transmitarray Antenna	10.1109/tap.2016.2586491
+50335	A V-Band Switched-Beam Linearly Polarized Transmit-Array Antenna for Wireless Backhaul Applications	10.1109/tap.2017.2723921
+51325	Contributions to the Modeling and Design of Reconfigurable Reflecting Cells Embedding Discrete Control Elements	10.1109/tmtt.2010.2048249
+51920	A new CubeSat design with reconfigurable multi-band radios for dynamic spectrum satellite communication networks	10.1016/j.adhoc.2018.12.004
+52494	Phased Transmitarray Antennas for 1-D Beam Scanning	10.1109/lawp.2019.2891071
+52500	The Generalized Direct Optimization Technique for Printed Reflectarrays	10.1109/tap.2013.2254446
+52544	Unit Cell for Frequency-Tunable Beamscanning Reflectarrays	10.1109/tap.2013.2281375
+53201	Terahertz Reflectarrays and Nonuniform Metasurfaces	10.1109/jstqe.2016.2640452
+53733	Ka-Band User Terminal Antennas for Satellite Communications [Antenna Applications Corner]	10.1109/map.2015.2501244
+54919	Dual-Band Beam-Scanning Antenna Using Rotatable Planar Phase Gradient Transmitarrays	10.1109/tap.2020.2963929
+54982	Design of Single-Layer Circularly Polarized Reflectarray With Efficient Beam Scanning	10.1109/lawp.2020.2986274
+54984	Design of Low-Profile Transmitarray Antennas With Wide Mechanical Beam Steering at Millimeter Waves	10.1109/tap.2023.3243796
+56034	1-Bit Wideband Reconfigurable Reflectarray Design in Ku-Band	10.1109/access.2021.3117693
+56129	Low-Profile Dual-Band Circularly Polarized Antenna Combining Transmitarray and Reflectarray for Satellite Communications	10.1109/tap.2022.3140501
+56153	Dielectric and Conductor Loss Quantification for Microstrip Reflectarray: Simulations and Measurements	10.1109/tap.2008.919225
+56159	Dual-Band Transmitarray With Low Scan Loss for Satcom Applications	10.1109/tap.2020.3031410
+56200	Investigations of the Effects of Mutual Coupling in Reflectarray Antennas	10.1109/map.2013.6529317
+56228	Low-Cost Metal-Only Transmitarray Antennas at Ka-Band	10.1109/lawp.2019.2913571
+56244	Fast and Accurate Modeling of Dual-Polarized Reflectarray Unit Cells Using Support Vector Machines	10.1109/tap.2018.2790044
+56452	Reflectarray Antennas for Independent Dual Linear and Circular Polarization Control	10.1109/tap.2019.2916596
+57488	Millimeter Wave Beam Steering Reflectarray Antenna Based on Mechanical Rotation of Array	10.1109/access.2019.2945318
+57519	Low-Profile Transmitarray Antenna With Cassegrain Reflectarray Feed	10.1109/tap.2019.2899029
+57583	Wideband Shaped-Beam Reflectarray Design Using Support Vector Regression Analysis	10.1109/lawp.2019.2932902
+57714	Dynamic Beam Shaping Using a Dual-Band Metasurface-Inspired Electronically Tunable Reflectarray Antenna	10.1109/tap.2015.2456939
+58777	A Wideband Circularly Polarized Transmitarray Antenna for Millimeter-Wave Applications	10.1109/tap.2022.3215252
+58840	Phase correcting zonal reflector incorporating rings	10.1109/8.376031
+58842	An Electronically Tunable Single-Layer Reflectarray Antenna Element With Improved Bandwidth	10.1109/lawp.2011.2104934
+58988	A Broadband Circularly Polarized Reflectarray With Magneto-Electric Dipole Elements	10.1109/tap.2021.3070653
+59001	Dual Circularly Polarized 3-D Printed Broadband Dielectric Reflectarray With a Linearly Polarized Feed	10.1109/tap.2022.3142735
+59774	A Broadband Filtering Circularly Polarized Folded Transmitarray Antenna Based on Metasurface	10.1109/lawp.2023.3288271
+60194	Design of Multiple-Polarization Transmitarray Antenna Using Rectangle Ring Slot Elements	10.1109/lawp.2016.2537386
+60222	Application of varactor diodes for reflectarray phase control	10.1109/aps.2002.1018173
+61657	An Accurate Technique for Calculation of Radiation From Printed Reflectarrays	10.1109/lawp.2011.2170652
+61666	A Circularly Polarized 3-D Printed Dielectric Transmitarray Antenna at Millimeter-Wave Band	10.1109/lawp.2021.3077290
+61744	Accurate analysis of printed reflectarrays considering the near field of the primary feed	10.1049/iet-map:20070325
+61824	A 2 bit Circularly Polarized Reconfigurable Reflectarray Using p-i-n-Diode-Tuned Crossed-Bowtie Patch Elements	10.1109/tap.2023.3291773
+61890	Synthesis of Shaped Beam Reflectarrays With Constrained Geometry by Exploiting Nonradiating Surface Currents	10.1109/tap.2018.2869036
+61901	Demonstration of a Reflectarray With Near-Field Amplitude and Phase Constraints as Compact Antenna Test Range Probe for 	10.1109/tap.2020.3030969
+63206	Mechanically Reconfigurable, Beam-Scanning Reflectarray and Transmitarray Antennas: A Review	10.3390/app11156890
+63261	An Offset Reflectarray Antenna for Multipolarization Applications	10.1109/lawp.2015.2508919
+63266	A Broadband Low-Profile Transmitarray Antenna by Using Differentially Driven Transmission Polarizer With True-Time Delay	10.1109/tap.2021.3111604
+64739	Analysis of dual-reflector antennas with a reflectarray as subreflector	10.1109/map.2008.4768921
+64800	‘Surrounded-element’ approach for the simulation of reflectarray radiating cells	10.1049/iet-map:20050291
+64854	Ultrabroadband All-Dielectric Transmitarray Designing Based on Genetic Algorithm Optimization and 3-D Print Technology	10.1109/tap.2020.3026922
+64925	A Review on the Development of Spaceborne Membrane Antennas	10.34133/2022/9803603
+66424	A 1296-Cell Reconfigurable Reflect-Array Antenna With 2-bit Phase Resolution for Ka-Band Applications	10.1109/tap.2024.3368220
+66451	A Monolithically BST-Integrated $K_{a}$ -Band Beamsteerable Reflectarray Antenna	10.1109/tap.2016.2627007
+66468	Wideband Reflectarrays for 5G/6G: A Survey	10.1109/ojap.2022.3195665
+66571	System-by-Design Multiscale Synthesis of Task-Oriented Reflectarrays	10.1109/tap.2019.2955217
+66582	Dual-Circularly Polarized High-Gain Transmitarray Antennas at Ka-Band	10.1109/tap.2020.2996680
+68105	A Wideband Dual-Polarized Magneto-Electric Dipole Transmitarray With Independent Control of Polarizations	10.1109/tap.2022.3168678
+68281	Wide-angle scanning active transmit/receive reflectarray	10.1049/iet-map.2013.0704
+68296	A BST-Integrated Capacitively Loaded Patch for ${K_a}$- and ${X}$-band Beamsteerable Reflectarray Antennas in Satellite 	10.1109/tap.2015.2389252
+68361	A Double-Layer Highly Efficient and Wideband Transmitarray Antenna	10.1109/access.2019.2893608
+69342	Transmitarray Design With Enhanced Aperture Efficiency Using Small Frequency Selective Surface Cells and Discrete Jones 	10.1109/tap.2018.2839755
+69869	Design and prototype of a 12-GHz transmit-array	10.1002/mop.22950
+69901	A MULTI FACETS COMPOSITE PANEL REFLECTARRAY ANTENNA FOR A SPACE CONTOURED BEAM ANTENNA IN KU BAND	10.2528/pierb13061407
+70008	Antenna-Filter-Antenna-Based Transmit-Array for Circular Polarization Application	10.1109/lawp.2016.2638469
+71062	Wideband Dual-Feed Dual-Polarized Reflectarray Antenna Using Anisotropic Metasurface	10.1109/lawp.2021.3121018
+71712	An E-Band Reconfigurable Reflectarray Antenna Using p-i-n Diodes for Millimeter-Wave Communications	10.1109/tap.2023.3291087
+71714	Design and Measurements of a High-Performance Wideband Transmitarray Antenna for D-Band Communications	10.1109/lawp.2021.3096743
+71771	An Integrated Dual-Band Dual-Circularly Polarized Shared-Aperture Transmit-Array Antenna for K-/Ka-Band Applications Ena	10.1109/tap.2023.3263214
+71821	Multifunctional Tri-Band Dual-Polarized Antenna Combining Transmitarray and Reflectarray	10.1109/tap.2021.3060938
+71869	Reflectarray Design at Infrared Frequencies: Effects and Models of Material Loss	10.1109/tap.2012.2207029
+71910	Dual-Band Wideband Reflect-Transmit-Array With Different Polarizations Using Three-Layer Elements	10.1109/lawp.2021.3079226
+73609	A Wideband Reflectarray Antenna Using Substrate Integrated Coaxial True-Time Delay Lines for QLink-Pan Applications	10.1109/lawp.2017.2734899
+73693	A Linearly-Polarized-Feed Dual-Circularly Polarized Dual-Beam Transmitarray With Independent Beam Control	10.1109/lawp.2022.3172368
+73754	A Wideband Reflectarray Based on Single-Layer Magneto-Electric Dipole Elements With 1-bit Switching Mode	10.1109/tap.2022.3209693
+73818	Design of a 2-bit Dual-Polarized Reconfigurable Reflectarray With High Aperture Efficiency	10.1109/tap.2023.3326951
+73824	A Wideband Metal-Only Transmitarray With Two-Layer Configuration	10.1109/lawp.2021.3081445
+73853	Millimeter-Wave Dual-Polarized Metal Transmitarray Antenna With Wide Gain Bandwidth	10.1109/lawp.2021.3132172
+75560	Miniaturized Beam Reconfigurable Reflectarray Antenna With Wide 3-D Beam Coverage	10.1109/tap.2021.3083732
+75561	Novel 1-Bit Beam-Scanning Reflectarray With Switchable Linear, Left-Handed, or Right-Handed Circular Polarization	10.1109/tap.2022.3226146
+75741	A phase shifter with one tunable component for a reflectarray antenna	10.1109/map.2008.4653662
+75750	Inflatable antenna for CubeSat: A new spherical design for increased X-band gain	10.1109/aero.2017.7943897
+75794	A High-Efficiency Double-Layer Transmitarray Antenna Using Low-Loss Dual-Linearly Polarized Elements	10.1109/lawp.2020.3033460
+75845	Reflectarray research at the communications research centre Canada	10.1109/map.2008.4653661
+75902	Analysis, Rigorous Design, and Characterization of a Three-Layer Anisotropic Transmitarray at 300 GHz	10.1109/tap.2022.3145506
+77682	A Novel Procedure To Hybridize the Folded Transmitarray and Fabry-Perot Cavity With Low Antenna Profile and Flexible Des	10.1109/lawp.2024.3398076
+77708	A new reflectarray cell using microstrip patches loaded with slots	10.1002/mop.20608
+77718	An equivalent waveguide approach to designing of reflect arrays with the use of variable-size microstrip patches	10.1002/mop.10407
+77730	$W$ -Band Low-Profile Transmitarray Antenna Using Different Types of FSS Units	10.1109/tap.2018.2851372
+77749	Implementation of transmitarray antenna concept by using aperture-coupled microstrip patches	10.1109/apmc.1997.659416
+77769	Dual-Layer Single-Varactor Driven Reflectarray Cell for Broad-Band Beam-Steering and Frequency Tunable Applications	10.1109/access.2018.2882093
+77934	Design and Optimization of a Single-Layer Planar Transmit-Receive Contoured Beam Reflectarray With Enhanced Performance	10.1109/tap.2014.2365039
+79271	Wideband Polarization Rotation Transmitarray Using Arrow-Shaped FSS at W-Band	10.1109/tap.2022.3140309
+79848	A Method for Transmitarray Antenna Profile Reduction Based on Ray Tracing Principle	10.1109/lawp.2022.3200991
+79961	A Low-Profile Quad-Beam Transmitarray	10.1109/lawp.2020.3000337
+79979	A Wideband Dual-Linearly Polarized Folded ME-Dipole Transmitarray Antenna With Low H/F Ratio	10.1109/tap.2023.3327773
+80011	Neural Network Characterization of Reflectarray Antennas	10.1155/2012/541354
+80012	Phase Characterization of Reflectarray Elements at Infrared	10.1109/tap.2007.908537
+80030	Terahertz Reflectarray with Enhanced Bandwidth	10.1002/adom.201900791
+80128	Planar infrared binary phase reflectarray	10.1364/ol.33.000779
+80131	Dual-Frequency Reflectarray Cell to Provide Opposite Phase Shift in Dual Circular Polarization With Application in Multi	10.1109/lawp.2019.2924354
+82112	An Amplifying Tunable Transmitarray Element	10.1109/lawp.2014.2313596
+82117	A Low-Power 28-nm CMOS FD-SOI Reflection Amplifier for an Active F-Band Reflectarray	10.1109/tmtt.2017.2695181
+82157	Reconfigurable aperture-coupled reflectarray element tuned by single varactor diode	10.1049/el.2011.3691
+82473	Experimental Characterization of a Circularly Polarized 1 Bit Unit Cell for Beam Steerable Transmitarrays at Ka-Band	10.1109/tap.2018.2880095
+83898	A Hybrid Design Method for Thin-Panel Transmitarray Antennas	10.1109/tap.2019.2923076
+84532	Millimeter-Wave Dual-Polarized Dielectric Resonator Reflectarray Fabricated by 3D Printing With High Relative Permittivi	10.1109/access.2021.3098982
+84643	Design of multifocal transmitarray antennas for beamforming applications	10.1109/aps.2013.6711495
+84827	A Dual-Mode Millimeter-Wave Folded Microstrip Reflectarray Antenna	10.1109/tap.2008.923310
+84910	DESIGN, FABRICATION AND CHARACTERIZATION OF A DIELECTRIC RESONATOR ANTENNA REFLECTARRAY IN KA-BAND	10.2528/pierb10071306
+84946	Reflect-Transmit-Array Antenna With Independent Dual Circularly Polarized Beam Control	10.1109/lawp.2022.3202955
+87131	Angle of Incidence Effects in Reflectarray Antenna Design: Making gain increases possible by including incidence angle e	10.1109/map.2016.2594699
+87135	Efficient Anomalous Reflector Design Using Array Antenna Scattering Synthesis	10.1109/lawp.2023.3260920
+87161	Rapid Design of 3D Reflectarray Antennas by Inverse Surrogate Modeling and Regularization	10.1109/access.2023.3254204
+87209	EQUIVALENT ELECTRICAL CIRCUIT FOR DESIGNING MEMS-CONTROLLED REFLECTARRAY PHASE SHIFTERS	10.2528/pier09112506
+87213	Reflectarray Antenna	10.1002/0471654507.eme515
+87266	An improved synthesis algorithm for reflectarrays design	10.1109/lawp.2005.852583
+87322	Computationally Efficient Surrogate-Assisted Design of Pyramidal-Shaped 3-D Reflectarray Antennas	10.1109/tap.2022.3191131
+87365	Wideband Conformal Transmitarrays for E-Band Multi-Beam Applications	10.1109/tap.2022.3191412
+87367	A Multilayer Dipole-Type Element for Circularly Polarized Transmitarray Applications	10.1109/lawp.2016.2542211
+87376	Transmitarray and Reflectarray Antennas Based on a Magnetoelectric Dipole Antenna	10.23919/emsci.2022.0009
+87393	Performance Improvement of Mechanically Beam-Steerable Transmitarray Antennas by Using Offset Unifocal Phase Symmetry	10.1109/tap.2022.3218942
+87433	Design of a Contoured-Beam Reflectarray for a EuTELSAT European Coverage Using a Stacked-Patch Element Characterized by 	10.1109/lawp.2012.2213567
+87554	Wideband, Beam-Steerable Reflectarrays Based on Minimum-Switch Topology, Polarization-Rotating Unit Cells	10.1109/access.2019.2904249
+87586	2-Bit Phase Quantization Using Mixed Polarization-Rotation/Non-Polarization- Rotation Reflection Modes for Beam-Steerabl	10.1109/tap.2020.3000517
+89799	Wideband Circularly Polarized High-Order Bessel Beam Reflectarray Design Using Multiple-Ring-Cascade Elements	10.1109/lawp.2020.2995936
+89964	Radial-Shaped Single Varactor-Tuned Phasing Line for Active Reflectarrays	10.1109/tap.2016.2562673
+90172	Dual-Band Shared-Aperture High-Efficiency Reflectarray Antenna Based on Structure-Reuse Technique	10.1109/lawp.2021.3050204
+90187	Light-Controlled Large-Scale Wirelessly Reconfigurable Microstrip Reflectarrays	10.1109/tap.2022.3230551
+92601	A reconfigurable active retrodirective/direct conversion receiver array for wireless sensor systems	10.1109/mwsym.2001.967088
+92639	Single-Glass-Layer Optically Transparent Transmitarray With High Aperture Efficiency and Low Profile at 5G Millimeter-Wa	10.1109/tap.2023.3305876
+92673	Printed MM-wave folded reflector antennas with high gain, low loss, and low profile	10.1109/aps.2000.875329
+92698	Design of a UWB Reflectarray as an Impedance Surface Using Bessel Filters	10.1109/tap.2016.2594056
+92715	Wideband Low-Profile Ku-Band Transmitarray Antenna	10.1109/access.2020.3048346
+92907	Fast phase-only synthesis of conformal reflectarrays	10.1049/iet-map.2009.0640
+92981	A Dual-Band Orthogonally Polarized Contour Beam Transmitarray Design	10.1109/tap.2020.3048513
+93119	A Wideband Circularly Polarized Magnetoelectric Dipole Transmitarray Antenna Based on Element Rotation Techniques	10.1109/tap.2023.3273907
+95540	Linear reflectarray antenna design using 1-bit digital phase shifters
+95545	A Wide-Angle and High-Efficiency Reconfigurable Reflectarray Antenna Based on a Miniaturized Radiating Element	10.1109/access.2022.3204400
+95625	A Wideband Low-Profile Folded Transmitarray Antenna Based on Magnetoelectric Dipole Elements	10.1109/tap.2023.3307280
+95716	TRANSMITARRAY USING PERFORATED DIELECTRIC MATERIAL FOR WIDEBAND APPLICATIONS	10.2528/pierm12020110
+95871	A Simple Model for Analyzing Transmitarray Lenses	10.1109/map.2015.2414641
+95881	Experimental Characterization of 2 × 2 Electronically Reconfigurable 1 Bit Unit Cells for a Beamforming Transmitarray at	10.26866/jees.2021.21.2.153
+98694	Reflectarray Design With Similarity-Shaped Fragmented Sub-Wavelength Elements	10.1109/tap.2014.2330578
+98709	Low-Profile High-Gain and Wide-Angle Beam Scanning Phased Transmitarray Antennas	10.1109/access.2020.2974066
+98845	Development of Novel Low-Cost Reflectarrays [Antenna Applications Corner]	10.1109/map.2012.6294005
+98881	A Wideband 2-Bit Transmitarray Antenna for Millimeter-Wave Vehicular Communication	10.1109/tvt.2022.3178843
+98947	Ka-Band Reconfigurable Reflectarrays Using Varactor Technology for Space Applications: A proposed design	10.1109/map.2021.3133502
+99053	A 1-Bit All-Metal Wide-Angle and Multipolarization Beam-Scanning Reconfigurable Reflectarray Antenna	10.1109/lawp.2022.3230751
+99057	Dual-Polarized Filtering Transmitarray Antennas With Low-Scattering Characteristic	10.1109/tap.2021.3082637
+99098	Novel reflectarray element with variable phase characteristics	10.1049/ip-map:19970963
+99136	A Wideband, 1 bit Transmitarray Antenna Design With Flat Gain Response	10.1109/tap.2020.2995417
+99192	3-D Printed Millimeter-Wave Metal-Only Dual-Band Circularly Polarized Reflectarray	10.1109/tap.2022.3184483
+99208	General Framework for the Efficient Optimization of Reflectarray Antennas for Contoured Beam Space Applications	10.1109/access.2018.2882271
+101793	Reflectarray antennas
+101883	Circularly Polarized Transmitarray Antenna for CubeSat Intersatellite Links in K-Band	10.1109/lawp.2020.3016340
+102322	Reflectarray element based on strip-loaded dielectric resonator antenna	10.1049/el:20080346
+102332	Basic Investigations of 35 GHz Reflectarrays and Tunable Unit-Cells for Beamsteering Applications	10.1109/eurad.2005.1605621
+102405	Millimeter-Wave High-Efficiency Double-Layer Transmitarray Antenna Using Miniaturized Dual-Polarized Elements	10.1109/tap.2022.3177477
+102416	Additively Manufactured Metal-Only Millimeter-Wave Dual Circularly Polarized Reflectarray Antenna With Independent Contr	10.1109/tap.2022.3184474
+102421	Improved Reflectarray Phase-Only Synthesis Using the Generalized Intersection Approach with Dielectric Frame and First P	10.1155/2017/3829390
+102432	A Dual-Band, Polarization-Rotating Reflectarray With Independent Phase Control at Each Band	10.1109/tap.2021.3060923
+105308	Active Reflectors: Possible Solutions Based on Reflectarrays and Fresnel Reflectors	10.1155/2009/653952
+105330	Wideband 3-D-Printed Metal-Only Reflectarray for Controlling Orthogonal Linear Polarizations	10.1109/tap.2023.3240583
+105462	Design of a reconfigurable reflectarray based on a varactor tuned element	10.1109/eucap.2012.6206624
+105503	Array antennas for JPL/NASA Deep Space Network	10.1109/aero.2002.1035672
+105510	Equivalent Circuit Modeling for Reflectarrays Using Floquet Modal Expansion	10.1109/tap.2017.2657483
+105583	Design and Fabrication of a Ternary Switch for MEMS-Controlled Reflectarray Elements	10.1109/lawp.2009.2030770
+105593	One-Bit Digital Coding Broadband Reflectarray Based on Fuzzy Phase Control	10.1109/lawp.2017.2647743
+105655	Design of cylindrically conformed metal reflectarray antennas for millimetre-wave applications	10.1049/el.2014.2206
+105709	Ultrawideband Low-Profile Transmitarray With Vivaldi Array Feed	10.1109/tap.2020.2969702
+105859	Wideband High-Efficiency Circularly Polarized Transmitarray With Linearly Polarized Feed	10.1109/lawp.2023.3246046
+109049	Design and Manufacture of Cosecant-Squared Complementary Reflectarrays for Low-Cost Applications	10.1109/tap.2017.2743743
+109151	A novel 2-bit reconfigurable reflectarray element for both linear and circular polarizations	10.1109/apusncursinrsm.2017.8073084
+109207	A Low-Profile Beam-Steering Reflectarray With Integrated Leaky-Wave Feed and 2-Bit Phase Resolution for Ka-Band SatCom	10.1109/tap.2021.3111172
+109372	Beam Scanning Capabilities of a 3D-Printed Perforated Dielectric Transmitarray	10.3390/electronics8040379
+109550	1-bit Coding Reconfigurable Array for 2-D Wide-Angle Scanning	10.1109/tap.2022.3228614
+109551	Double-Layer Transmitarray Antenna Using Specially Designed Substrate	10.1109/lawp.2021.3132680
+112838	1-Bit Wide-Angle Folded Reflectarray Antenna at Ka-Band	10.1109/lawp.2022.3206320
+112840	PERFORMANCE IMPROVEMENT OF REFLECTARRAYS BASED ON EMBEDDED SLOTS CONFIGURATIONS	10.2528/pierc10041904
+112850	Reconfigurable Reflectarrays Based on Optimized Spiraphase-Type Elements	10.1109/tap.2012.2186231
+112862	Aspects of Efficiency Enhancement in Reflectarrays with Analytical Investigation and Accurate Measurement	10.3390/electronics9111887
+112914	Beam steering of a microstrip flat reflectarray antenna	10.1109/aps.1994.407945
+112918	Active transmitarray submodule for K/Ka Band Satcom applications	10.1109/gemic.2015.7107787
+112972	A Reflectarray Antenna Using Hexagonal Lattice With Enhanced Beam Steering Capability	10.1109/access.2019.2909313
+113034	A Folded Reflectarray Antenna for 2D Scanning	10.1109/gemic.2009.4815898
+113113	Hybrid Polarization-Phase Tuning Methodology for Reflectarray Antennas	10.1109/tap.2021.3060023
+113114	Wideband Dual-Circularly-Polarized Reflect-Arrays Based on Dual-Functional-Layer Cells With Berry-Phase Compensation at 	10.1109/tap.2022.3184536
+113221	Application of artificial intelligence algorithms on modeling of reflection phase characteristics of a nonuniform reflec	10.1002/jnm.2689
+113252	ERASP: A new reflectarray antenna for space applications	10.1109/eucap.2006.4584615
+113330	Additively Manufactured Wideband Low-Profile Bidirectional 2-D Beam-Scanning Antenna Using Double Folded Transmitarrays 	10.1109/tap.2023.3322553
+113480	Experimental Demonstration of a 43-dBi Gain Transmitarray in PCB Technology for Backhauling in the 300-GHz Band	10.1109/tthz.2023.3286658
+113484	Design, Manufacture, and Measurement of a Low-Cost Reflectarray for Global Earth Coverage	10.1109/lawp.2015.2511300
+115894	Reconfigurable Reflectarray Antenna Based on Hyperuniform Disordered Distribution	10.1109/tap.2022.3193230
+116836	Multi-feed single-beam power-combining reflectarray antenna	10.1049/el:20045212
+116872	On Beam Squint in Offset-Fed Reflectarrays	10.1109/lawp.2012.2212171
+116893	Wideband High-Efficiency Transmitarray Antenna Using Compact Double-Layer Dual-Linearly Polarized Elements	10.1109/lawp.2023.3288552
+116916	Reconfigurable reflectarray antenna using single-layer radiator controlled by PIN diodes	10.1049/iet-map.2014.0227
+117013	A 3-D Printed 140 GHz Multifocal Dielectric Transmitarray Antenna for 2-D Mechanical Beam Scanning	10.1109/lawp.2024.3355940
+117110	Derivation and Validation of the Basic Design Equations for Symmetric Sub-Reflectarrays	10.1109/tap.2012.2189694
+117149	Evaluation of a Novel Topology for MEMS Programmable Reflectarray Antennas	10.1109/tmtt.2009.2034420
+117214	Radiation Analysis and Characteristics of Conformal Reflectarray Antennas	10.1155/2012/784045
+117387	Reflectarray Antenna Design With Arbitrary Incident and Reflection Beam Angle	10.1109/tap.2018.2864320
+119913	A Wideband Folded Reflectarray Antenna Based on Single-Layered Polarization Rotating Metasurface	10.1109/access.2020.3019822
+119969	Characteristic Mode Inspired Broadband Circularly Polarized Folded Transmitarray Antenna	10.1109/tap.2023.3284360
+120169	Dual-Band Focused Transmitarray Antenna for Microwave Measurements	10.1109/access.2020.2998131
+121151	Recent advances on millimetre wave reconfigurable reflectarrays
+121155	A comprehensive analysis on thestate-of-the-artdevelopments in reflectarray, transmitarray, andtransmit-reflectarrayante	10.1002/mmce.22272
+121237	Design and Measurements of 100 GHz Reflectarray and Transmitarray Active Antenna Cells	10.1109/tap.2017.2759840
+121348	Social Network Optimization Based Procedure for Beam-Scanning Reflectarray Antenna Design	10.1109/ojap.2020.3022935
+121408	Single Motor-Controlled Mechanically Reconfigurable Reflectarray	10.1109/tap.2022.3221036
+121550	A Multipolarized Metal-Only Reflectarray Antenna	10.1109/tap.2023.3275468
+121802	Reflectarray Compact Antenna Test Range With Controlled Aperture Disturbance Fields	10.1109/lawp.2021.3077739
+121992	Design and experimental validation of convex conformal reflectarray antennas	10.1049/el.2016.2128
+122027	Phase-Agile Dual-Resonance Single Linearly Polarized Antenna Element for Reconfigurable Reflectarray Applications	10.1109/tap.2019.2908041
+122042	A Reconfigurable Beam-Scanning Reflectarray With Switchable Polarization Using Independently Controlled Dual-Linearly Po	10.1109/lawp.2024.3360277
+124749	Wideband Reconfigurable Reflectarray Based on Reflector-Backed Second-Order Bandpass Frequency Selective Surface	10.1109/tap.2022.3209684
+124760	Ultrathin High-Gain D-Band Transmitarray Based on a Spatial Filter Topology Utilizing Bonding Layer Effect	10.1109/lawp.2022.3186686
+125811	Ku band active transmitarray based on microwave phase shifters
+125929	A broadband transmitarray using double square ring elements	10.1109/antemursi.2009.4805107
+125941	3D printed reflectarray antenna at 60 GHz
+126001	Design and Experiments of a Beam-Steerable Wideband Reflectarray Antenna for High-Power Microwave Applications	10.1109/tap.2022.3232750
+126074	Beam-Scanning Reflectarray Based on a Single Varactor-Tuned Element	10.1155/2012/290285
+126111	An All-Metal, Circularly Polarized Reflectarray Antenna for High-Power Microwave Applications	10.1109/tps.2022.3200736
+126112	A switched-beam linearly-polarized transmitarray antenna for V-band backhaul applications	10.1109/eucap.2016.7481257
+126196	Experimental investigation of a varactor loaded reflectarray antenna	10.1109/mwsym.2002.1011561
+126224	Folded Reflectarray With Spherical Polarizer	10.1109/tap.2020.2963920
+126277	Angularly Stable Linear-to-Circular Polarizing Reflectors for Multiple Beam Antennas	10.1109/tap.2020.3048494
+126405	Efficient, Accurate and Scalable Reflectarray Phase-Only Synthesis Based on the Levenberg-Marquardt Algorithm
+126548	Accurate method for synthesis of shaped-beam non-uniform reflectarray antenna	10.1049/iet-map.2013.0123
+127952	A comprehensive analysis on the state-of-the-art developments in reflectarray, transmitarray, and transmit-reflectarray 	10.1002/mmce.22272
+129472	Polarization-Insensitive Metalens and Its Applications to Reflectarrays With Polarization Diversity	10.1109/tap.2021.3112553
+130794	Design of large mm-wave beam-scanning reflectarrays	10.1109/eumc.2005.1610329
+130849	Modern Reflectarray Antennas: A Review of the Design, State-of-the-Art, and Research Challenges	10.1109/access.2024.3380358
+131063	Element suitability for circularly polarised phase agile reflectarray applications	10.1049/ip-map:20040508
+131102	Unit cell with flexible transmission phase slope for ultra-wideband transmitarray antennas	10.1049/iet-map.2018.5288
+131403	Lightweight, Solderless, Ultrawideband Transmitarray Antenna With True-Time-Delay Line	10.1109/lawp.2021.3104614
+131443	Integrative Transmitarray With Gain-Filtering and Low-Scattering Characteristics	10.1109/tap.2021.3119044
+131486	A Low-cost reconfigurable transmitarray element	10.1109/aps.2009.5171561
+131513	Four-state dual polarisation unit-cells for reflectarray applications	10.1049/el.2010.0770
+131646	On the Use of the Angle of Incidence in Support Vector Regression Surrogate Models for Practical Reflectarray Design	10.1109/tap.2020.3015707
+134423	Metasurface-based ultra-lightweight high-gain off-axis flat parabolic reflectarray for microwave beam collimation/focusi	10.1038/s41598-019-55221-8
+135873	Design and analysis of minkowski reflectarray antenna using 3-D CST microwave studio-based neural network model with par	10.1002/mmce.20711
+135966	Linearly Polarized Reconfigurable Reflectarray Surface	10.1109/tap.2021.3070719
+135980	Design and measurements of a 1-bit reconfigurable elementary cell for large electronic steerable reflectarrays	10.23919/eumc.2010.5616715
+135987	Cross-Polarization Reduction of Linear-to-Circular Polarizing Reflective Surfaces	10.1109/lawp.2019.2921883
+136008	Transmitarray for Ku band	10.1049/ic.2007.1623
+136151	Electronically Reconfigurable Reflective Phase Shifter for Circularly Polarized Reflectarray Systems	10.1109/lmwc.2016.2597208
+136153	A 7 m × 1.5 m Aperture Parabolic Cylinder Deployable Mesh Reflector Antenna for Next-Generation Satellite Synthetic Aper	10.1109/tap.2023.3283134
+136268	Dual-band 20/30 GHz circularly polarized transmitarray for SOTM applications	10.1109/eucap.2016.7481869
+136310	MEMS-based reconfigurable reflectarrays	10.1049/ic.2007.1301
+136459	A scanning reflector using an off-axis space-fed phased-array feed	10.1109/8.76339
+136495	Wideband circularly-polarized 3-bit transmitarray antenna in Ka-band	10.23919/eucap.2017.7928661
+136603	Improving the phase resolution of a micromotor-actuated phased reflectarray	10.1109/mnrc.2008.4683405
+136611	Electronic steerable MEMS antennas	10.1109/eucap.2006.4585079
+136919	Acceleration of Gradient-Based Algorithms for Array Antenna Synthesis With Far-Field or Near-Field Constraints	10.1109/tap.2018.2859915
+136927	A Broadband and High-Aperture-Efficiency Multilayer Transmitarray Based on Aperture-Coupled Slot Unit Cells	10.1109/tap.2023.3325051
+139199	A novel deployable telescope to facilitate a low-cost <1m GSD video rapid-revisit small satellite constellation	10.1117/12.2535928
+141560	An electronically tunable reflectarray using varactor diode-tuned elements	10.1109/aps.2004.1330555
+141640	Reflectarray Design for 120-GHz Radar Application: Measurement Results	10.1109/tap.2013.2273256
+141756	Passive Dual-Polarized Shaped-Beam Reflectarrays to Improve Coverage in Millimeter-Wave 5G Networks	10.23919/eucap51087.2021.9411196
+141764	Design and Validation of Gathered Elements for Steerable-Beam Reflectarrays Based on Patches Aperture-Coupled to Delay L	10.1109/tap.2011.2122222
+141784	Frequency-Controlled 2-D Focus-Scanning Terahertz Reflectarrays	10.1109/tap.2018.2888949
+141809	Double-Layer Ku/K Dual-Band Orthogonally Polarized High-Efficiency Transmitarray Antenna	10.1109/access.2021.3089489
+141898	Ka-band high-gain mesh deployable reflector antenna enabling the first radar in a CubeSat: RainCube	10.1109/eucap.2016.7481692
+141932	A Steerable Spot Beam Reflector Antenna for Geostationary Satellites	10.1109/lawp.2015.2430894
+142018	A Dual-Band Circularly Polarized Elliptical Patch Reflectarray Antenna for High-Power Microwave Applications	10.1109/access.2021.3080823
+142093	Ultrathin flat microwave transmitarray antenna for dual-polarised operations	10.1049/el.2016.1360
+142106	Design of Folded Reflectarray Antennas Using Pancharatnam-Berry Phase Reflectors	10.1109/access.2018.2838567
+142111	An All-Metal, Simple-Structured Reflectarray Antenna With 2-D Beam-Steerable Capability	10.1109/lawp.2022.3204617
+142142	Wideband 3-D-Printed Transmit-Reflect-Array Antenna With Independent Beam Control	10.1109/tap.2023.3265475
+142145	A Highly Selective Reflectarray Using ME Dipole Element With Gain-Filtering Characteristics	10.1109/tap.2023.3336074
+142282	Rx/Tx integration concepts for ground segment SatCom antenna arrays	10.1109/gemic.2016.7461547
+142308	A study on antenna gain degradation due to digital phase shifter in phased array antennas	10.1002/mop.26145
+142336	W-band beam-steerable MEMS-based reflectarray	10.1017/s1759078711000754
+142492	A Wideband Low-Profile Efficiency-Improved Transmitarray Antenna With Over-1-bit Phase-Shifting Elements	10.1109/access.2020.2971564
+142621	An Ultrathin Transmitarray Antenna With High Frequency Selectivity Using Antenna-Filter-Antenna Structure	10.1109/lawp.2023.3310212
+142677	Toward High-Power Beam-Steerable Reflectarrays Using Tunable-Height Dielectric	10.1109/tap.2023.3238671
+143969	Low-Profile Circular-Polarized Filtering Transmitarray Antenna in V-Band	10.1109/tap.2023.3334443
+146246	Ultrawideband Conformal Transmitarray Employing Connected Slot-Bowtie Elements	10.1109/tap.2020.3037785
+147733	Bandwidth Performances of Reconfigurable Reflectarrays: State of Art and Future Challenges	10.13164/re.2018.0001
+147750	Loss analysis of a reflectarray cell using ANNs with accurate magnitude prediction	10.23919/eucap.2017.7928256
+147796	Introduction to Reflectarray Antennas	10.1002/9781118846728.ch1
+147913	Reciprocity Considerations in Microstrip Reflectarrays	10.1109/lawp.2009.2035721
+147936	Specular Reflection Analysis for Off-Specular Reflectarray Antennas	10.1109/tap.2013.2243095
+147942	Radiation chararcteristics of reflectarray antennas: Methodology and applicatios to dual configurations	10.1109/eucap.2006.4584836
+147946	Analysis and design of wideband transmitarray antennas with different unit-cell phase ranges	10.1109/aps.2014.6904960
+147997	A Simplified, Double-Layer and Low-Profile 1-Bit Reconfigurable Reflectarray for 2-D Space-Time Beam Steering	10.1109/lawp.2023.3331721
+148024	A Mesh-Type Shared-Aperture Dual-Band Circularly Polarized Transmit- Reflect-Array Antenna	10.1109/tap.2022.3233453
+148041	Phased array using the sequential rotation principle: analysis of coupling effects	10.1109/past.2003.1257044
+148099	Recent developments on reflectarray antennas at Thales Alenia Space
+148138	Dual-band circularly polarized transmit-array unit-cell at X and K bands	10.1109/eucap.2016.7481440
+148166	Analysis and design of passive and active microstrip reflectarrays	10.1002/mmce.10101
+148173	An Accurate Method for Synthesis of Reflecting Elements to Design Wideband Reflectarray Antenna	10.1109/tap.2018.2816602
+148193	Dual-Band Dual-Linearly Polarized Transmitarray at Ka-Band	10.23919/eumc48046.2021.9337962
+148237	Reconfigurable Transmitarray Antennas
+148321	High-Resolution Probes for Near-Field Measurements of Reflectarray Antennas	10.1109/lawp.2009.2013167
+148392	Cavity-Filter-Based 3-D-Printed Gain-Filtering Transmitarray for Multibeam Applications	10.1109/tap.2023.3323785
+148509	Amplitude and Phase Controlled Reflectarray Element Based on an Impedance Transformation Unit	10.1109/tap.2009.2026596
+148511	Electromagnetically Controlled Beam-Steerable Reflectarray Antenna	10.1109/tap.2023.3249627
+148557	Wideband reflectarray antenna using true-time delay lines	10.1049/ic.2007.0939
+148593	Study of behavior of digital modulations for beam steerable reflectarray antennas	10.1109/tap.2004.842694
+148596	Reconfigurable aperture decade bandwidth array	10.1109/aps.2000.873824
+148667	Design of Broadband Element of Transmit-array with Polarization Transform	10.1109/iwat.2007.370131
+148695	Single-feed multi-beam reflectarray antennas	10.1109/aps.2010.5562104
+148722	A Ka-band Beam-Steering Transmitarray Achieving Dual-Circular Polarization	10.23919/eucap51087.2021.9411338
+148743	Design and optimization of multi-faceted reflectarrays for satellite applications	10.1109/eucap.2014.6902047
+148851	Support Vector Regression-Enabled Optimization Strategy of Dual Circularly-Polarized Shaped-Beam Reflectarray With Impro	10.1109/tap.2022.3215859
+148875	A 2-D Beam-Scanning Circularly Polarized Folded Reflectarray Antenna Based on Risley Prism at X-Band	10.1109/tap.2024.3414120
+154358	Steerable Simultaneous Multibeam Antenna Based on Reconfigurable Reflectarray	10.1109/lawp.2023.3273428
+154393	Artificial neural network application for novel 3D printed nonuniform ceramic reflectarray antenna	10.1002/jnm.2746
+154403	A High Aperture Efficiency 1-bit Reconfigurable Reflectarray Antenna With Extremely Low Power Consumption	10.1109/tap.2023.3310579
+154528	An All-Metallic Reflectarray and Its Element Design: Exploring the Radiation Characteristics of Antennas for Directional	10.1109/map.2018.2859166
+154857	Reflectarray Element Using Cut-Ring Patch Coupled to Delay Line	10.1109/lawp.2014.2372316
+154872	Realization of Focused Beam and Shaped Beam Transmitarrays Based on Broadband Unit Cells	10.1109/tap.2017.2717969
+154899	Combined Single-Layer K-Band Transmitarray and Beamforming S-Band Antenna Array for Satcom	10.1109/ojap.2022.3203253
+155061	Electronically reconfigurable unit cell for transmit-reflect-arrays in the X-band	10.1364/oe.414572
+155097	Wideband-reconfigurable reflectarrays based on rotating loaded split rings	10.1080/09205071.2014.993770
+155103	A Hybrid-Element Approach to Design Wideband ME-Dipole Transmitarray With Improved Aperture Efficiency	10.1109/lawp.2022.3167284
+155192	Satellite antennas based on MEMS tunable reflectarrays	10.1049/ic.2007.0941
+155239	Resonant Elements for Tunable Reflectarray Antenna Design	10.1155/2012/914868
+155246	Design of 1-Bit Digital Coding Reconfigurable Reflectarray Using Aperture-Coupled Elements Controlled by PIN Diodes	10.1109/icmmt.2018.8563752
+155387	A Single-Layer Reflect-Transmit-Array Antenna With Polarization-Dependent Operation	10.1109/access.2021.3137185
+155392	Sidelobe Modification for Reflector Antennas by Electronically Reconfigurable Rim Scattering	10.1109/lawp.2021.3072536
+159492	Low-Profile Dual-Band Dual-Polarized Transmitarray Antenna Based on Multilayer Frequency Selective Surfaces	10.1109/tap.2023.3296257
+161183	Beam Squint Suppression in Offset-Fed Reflectarrays	10.1109/lawp.2013.2260124
+161268	A Distributed Power-Amplifying Reflectarray Antenna for EIRP Boost Applications	10.1109/lawp.2017.2743712
+161335	B2. Single Feed Dual-Polarization Dual-Band Transmitarray for Satellite Applications	10.1109/nrsc.2013.6587911
+161459	Synthesis of Refiectarray Based on Deep Learning Technique	10.1109/csqrwc.2018.8454981
+161514	A 34- to 36-GHz Active Transmitarray for Ka-Band Tracking Radar Using 5G Tx/Rx Beamforming ICs: Design and 64-Element De	10.1109/tap.2023.3240557
+161681	An Evolvable Antenna Platform Based on Reconfigurable Reflectarrays	10.1109/eh.2005.9
+161686	Dual-Band Beam-Scanning Antenna at Ka-Band by Rotation of Two Transmitarrays	10.1109/lawp.2022.3180112
+161706	A Broadband 1-Bit Single-Layer Reconfigurable Reflectarray Unit Cell Based on PIN Diode Model	10.1109/access.2023.3237764
+161810	Development of an X-band phased array antenna using multilayer circuit board architecture	10.1109/array.2010.5613367
+161836	Design of a 2-bit reconfigurable reflectarray element using two MEMS switches	10.1109/aps.2015.7305472
+162058	Perturbation Technique to Analyze Mutual Coupling in Reflectarrays	10.1109/lawp.2009.2024336
+162114	Dynamic Analysis of Large In-Space Deployable Membrane Antennas
+162322	A Dual-Circularly Polarized Reconfigurable Reflectarray Antenna With Independent Beam Scanning Capability	10.1109/tap.2024.3430095
+162377	A Dual-Channel Linear-to-Circular Polarization Conversion Transmitarray With Independent Wavefront Control Capability	10.1109/tmtt.2024.3410331
+162452	Towards Efficient Reflectarray Digital Twins - An EM-Driven Machine Learning Perspective	10.1109/tap.2022.3155204
+162501	K-Band Circularly Polarized Beam Steerable Reflectarray Enabling Internet of Space: Conceptualization and Validation	10.1109/tap.2022.3161276
+166826	A Broadband Double-Layer Transmitarray Antenna Based on Polarization Conversion Elements	10.1109/lawp.2023.3266438
+168504	Active scan-beam reflectarray antenna loaded with tunable capacitor
+168540	Neural Network Characterization of Microstrip Patches for Reflectarray Optimization
+168648	High gain dielectric reflectarray antennas for THz applications	10.1109/aps.2013.6711222
+168651	Dual-Band Dielectric Resonator Reflectarray for C/X-Bands	10.1109/lawp.2012.2225593
+168692	Reflectivity of Reflectarrays Based on Dielectric Substrates	10.3844/ajeassp.2010.180.185
+168784	A Highly Efficient 1-bit Reflectarray Antenna Using Electromagnet-Controlled Elements	10.1109/tap.2023.3324457
+168889	A Far Field Pattern Analysis Technique for Reflectarrays Including Mutual Coupling Between Elements	10.1163/156939309787604607
+168931	Constant-phase dual polarization MEMS-based elementary cell for electronic steerable reflectarrays	10.23919/eumc.2009.5296304
+169006	Characterization of Tiled Architecture for C-Band 1-Bit Beam-Steering Transmitarray	10.3390/s21041259
+169133	Phase-Shifting Cell for Dual Linearly Polarized Reflectarrays With Reconfigurable Potentialities	10.1109/lawp.2013.2294873
+169158	Dual polarized transmitarray lens	10.1109/eucap.2014.6902276
+169179	Beam-scanning improvement of reflectarrays by reducing the cell size at millimetre waves	10.1002/mop.21534
+169402	Design of a 12 GHz transmit-array	10.1109/aps.2007.4395953
+169411	MUTUAL COUPLING ANALYSIS USING FDTD FOR DIELECTRIC RESONATOR ANTENNA REFLECTARRAY RADIATION PREDICTION	10.2528/pierb12031404
+169516	Wideband Transmitarray Antenna Using Compact 2-bit Filtering Unit Cells	10.1109/tap.2023.3291458
+169635	Reflectarray using an offset prolate feed at 94 GHz	10.1109/aps.2008.4619977
+169646	A cryogenic K-band ground terminal for NASA'S direct-data-distribution space experiment	10.1109/22.853464
+169674	Design and experimental verification of steerable reflect-arrays based on two-bit antenna-filter-antenna elements	10.1109/mwsym.2009.5165913
+169695	A Metal-Only Folded Reflectarray Antenna	10.1109/lawp.2023.3245149
+169699	Synthesis and Characteristic Evaluation of Convex Metallic Reflectarray Antennas to Radiate Relatively Orthogonal Multib	10.1109/tap.2018.2841422
+169706	3-D-Printed All-Metal Conformal Circularly Polarized Reflectarray Antenna at X-Band	10.1109/tap.2024.3387657
+169876	A Low-Profile and Beam-Steerable Transmitarray Antenna: Design, Fabrication, and Measurement [Antenna Applications Corne	10.1109/map.2021.3101445
+169927	Fast and low-cost beam steering using an agile mechanical feed system for exciting circular arrays	10.1049/iet-map.2015.0429
+170062	Shaped-Pattern Reflectarray Antennas for mm-Wave Networks Using a Simple Cell Topology	10.1109/access.2022.3144915
+170115	A Novel Design Approach to X-Band Minkowski Reflectarray Antennas using the Full-Wave EM Simulation-based Complete Neura
+171825	Additively Manufactured Dielectric Reflectarray Antenna for Millimeter-Wave Satellite Communication	10.1109/lawp.2024.3351891
+174720	On Folded Transmitarray With Dual Polarization	10.1109/tap.2023.3347872
+177113	Switched-beam E-band transmitarray antenna for point-to-point communications	10.23919/eucap.2017.7928369
+177219	A Dual-Band Transmitarray Antenna Employing Ultra-Thin, Polarization-Rotating Spatial Phase Shifters	10.1109/tap.2022.3184504
+177404	Minimization of MEMS Breakdowns Effects on the Radiation of a MEMS Based Reconfigurable Reflectarray	10.1109/tap.2010.2048861
+177784	Reflectarray for 120-GHz beam steering application: design, simulations, and measurements	10.1117/12.924167
+177897	Crossed dipoles fed with a turnstile network	10.1109/22.739298
+177920	A Millimeter-Wave Low-Profile and Metal-Only Transmitarray Antennas at 28 GHz	10.23919/eucap48036.2020.9135555
+177973	Design and Optimization of a Mechanically Reconfigurable Reflectarray Antenna with Pixel Patch Elements Using Genetic Al	10.1109/ieee-iws.2019.8804092
+177995	A Method for Reflectarray Antenna Design Assisted by Near Field Measurements	10.1109/tap.2006.875924
+178002	Terahertz reflectarray antennas: An overview of the state-of-the-art technology	10.1109/iceaa.2014.6903941
+178008	Analysis and Design of Reflectarray Elements	10.1002/9781118846728.ch2
+178049	A Low-Cost Ultrathin Metal-Only Transmitarray Antenna at X-Band	10.1109/lawp.2024.3358763
+178297	Design and experimental characterization of a reconfigurable transmitarray with reduced focal distance	10.1017/s1759078716000118
+178460	Reflectarray with arbitrarily-shaped conductive elements optimized by genetic algorithm	10.1109/aps.2011.5996437
+178677	Characterization of microstrip reflectarray square ring elements by means of an Artificial Neural Network
+178696	Enhanced Efficiency and Reduced Side Lobe Level Convex Conformal Reflectarray	10.3390/app11219893
+178732	Broadband Dual-Polarized and Circularly Polarized Reflectarrays Using Planar Magnetoelectric Resonator	10.1109/tap.2023.3328662
+178782	A Deployable Volume-Efficient Miura-Ori Reflectarray Antenna for Small Satellite Applications	10.1109/access.2023.3327057
+183741	Dual-Polarized Folded Reflectarray Antenna With Active Components	10.1109/tap.2024.3387842
+186119	Wideband dual-polarization reconfigurable elementary cell for electronic steerable reflectarray at Ku-band
+186637	Reconfigurable patch-slot reflectarray elements using RF MEMS switches: A subreflector wavefront controller	10.1109/aps.2007.4396719
+186748	A Radiation Viewpoint of Reconfigurable Reflectarray Elements: Performance Limit, Evaluation Criterion, and Design Proce	10.1109/tap.2023.3301609
+186755	PRACTICAL INVESTIGATION OF DIFFERENT POSSIBLE TEXTILE UNIT CELL FOR A C-BAND PORTABLE TEXTILE REFLECTARRAY USING CONDUCT	10.2528/pierb15091704
+186855	Analysis of printed reflectarrays using extended local periodicity
+186864	A New Approach Combining Surrounded-Element and Compression Methods for Analyzing Reconfigurable Reflectarray Antennas	10.1109/tap.2012.2196938
+186884	A 360° retrodirective self-oscillating mixer array [using HEMTs]	10.1109/mwsym.2000.863305
+186956	Integration of PIN diodes with slot embedded patch elements for active reflectarray antenna design	10.1109/istt.2012.6481581
+187133	Multibeam Transmitarrays for 5G Antenna Systems	10.1109/cce.2018.8465715
+187253	A wideband and low-profile transmitarray antenna using different types of unit-cells	10.1002/mop.31754
+187284	Some European satellite-antenna developments and trends	10.1109/74.500228
+187499	Tunable Reflectarray Cell for Wide Angle Beam-Steering Radar Applications	10.1155/2013/325746
+187520	Is It Possible to Design a 1-Bit Reconfigurable Transmitarray Element With a Single Switch?	10.1109/lawp.2022.3226451
+187523	Broadband Microstrip Beam Deflector Based on Dual-Resonance Conformal Loops Array	10.1109/tap.2014.2314741
+187607	$4\times8$ Patch Array-Fed FR4-Based Transmit Array Antennas for Affordable and Reliable 5G Beam Steering	10.1109/access.2019.2926379
+187812	Analysis of the Transmission Performance Limits for a Multilayer Transmitarray Unit Cell	10.1109/tap.2021.3111162
+187989	Near field synthesis of reflectarrays using intersection approach	10.23919/eucap.2017.7928179
+188012	Dual-Band, Aperture-Shared Transmitarray for Vehicular SatCom Applications	10.1109/access.2023.3293655
+188052	A Mechanically Rollable Reflectarray With Beam-Scanning Capabilities	10.1109/ojap.2022.3214273
+195900	Recent advances in reflectarray antennas
+195919	ANN element characterization for reflectarray antenna optimization
+195925	Design of a folded reflectarray antenna using Particle Swarm Optimization	10.23919/eumc.2010.5616953
+195926	Perforated transmitarray-enhanced circularly polarized antennas for high-gain multi-beam radiation
+196135	Comparison of different structures for transmitarray cells	10.1002/mop.27577
+196155	Studies on planar reflectarrays with spherical-phase distribution for 2-D beam-scanning	10.1109/aps.2013.6711494
+196242	Beam-Scanning Reflectarray Antennas	10.1002/9781118846728.ch10
+196248	On the Use of Metal-Only Polarization Rotation Elements for Reflectarray Designs	10.1109/lawp.2022.3218672
+196255	Proof-of-Concept on Misalignment Compensation for 5.8-GHz-Band Reflectarray Antennas by Varactor Diodes	10.1109/access.2021.3071090
+196434	Some preliminary results on conformal Reflectarrays	10.1109/aps.2015.7305456
+196485	Radiation characteristics of conformal reflectarray antennas	10.1109/aps.2011.5996719
+196491	Reflectarray Antenna Design for LEO Satellite Communications in Ka-band	10.23919/eucap51087.2021.9411420
+196607	Polarization-Reconfigurable Flat Transmitarray Based on Square Frame and Crossed Dipole Elements	10.1587/transcom.2016ebp3440
+196612	Nonlinear analysis of a reflectarray cell based on a voltage-controlled oscillator	10.1109/aps.2008.4619174
+196729	A microstrip patch antenna oscillator for reflectarray applications	10.1109/aps.2004.1330208
+196880	An Approach to High Frame Rate Radar Imaging Through Electronically Displaced-Phase-Center Antenna	10.1109/tgrs.2020.2967639
+196905	Double-Layer 45° Linearly Polarized Wideband and Highly Efficient Transmitarray Antenna	10.1109/ojap.2020.3046474
+197139	Low-profile transmitarray lens antenna of X-band with one layer of substrate and metallic vias	10.1049/el.2019.2106
+197266	One-bit wideband reconfigurable reflectarray with stable beam-scanning gain for X-band application	10.1002/mop.33682
+197282	Inflatable membrane antennas for small satellites	10.1109/aero47225.2020.9172737
+197409	Reconfigurable transmit-array antenna with multiple focal sources	10.1109/eucap.2014.6902277
+197436	Focal Plane Array-Fed Shaped-Beam Transmitarray With Small-Gain Ripple and Low Sidelobe Level	10.1109/lawp.2023.3254144
+197683	Frequency response optimization of a double layer reflectarray antenna	10.1109/aps.2007.4396748
+197720	Circularly polarised mechanically steerable reflectarray	10.1049/ip-map:20045111
+197755	Beam steering reflectarray using varactor diodes	10.1109/jec-ecc.2012.6186979
+197780	A Generalized Method for Gain Bandwidth Enhancement of Transmitarray Antennas Considering Oblique Incidences	10.1109/tcsii.2023.3297393
+197928	Dual-Band Quad-Polarized Transmitarray for 5G Mm-Wave Application	10.1109/access.2021.3106949
+197961	A Dual-Band Beam-Steering Array Antenna With Integration of Reflectarray and Phased Array	10.1109/lawp.2023.3237633
+197987	Transparent Transmitarray Antenna With Large Aperture for Significant Gain Enhancement in Millimeter-Wave 5G Communicati	10.1109/lawp.2023.3331840
+204409	A wideband quad-layer transmitarray antenna with double cross slot rings elements	10.1016/j.aeue.2019.153031
+206784	SNO Based Optimization for Shaped Beam Reflectarray Antennas
+206993	Reflectarrays for satellite telecommunication antennas	10.1049/ic.2007.1046
+207037	Millimeter-wave smart antennas for advanced satellite communications	10.1109/mwsym.2015.7166770
+207068	Enhancing aperture efficiency of reflectarray by accurately evaluating mutual coupling of reflectarray elements	10.1587/comex.2016xbl0116
+207186	A Simultaneous Beam Steering and Polarization Converting S-Band Transmitarray Antenna	10.1109/access.2022.3211303
+207200	High-Efficiency Wideband Transmitarray Antenna Using Polarization-Rotating Elements with Parasitic Stubs	10.23919/cje.2023.00.094
+207424	Low Scan Loss Bifocal Ka-band Transparent Transmitarray Antenna	10.1109/apusncursinrsm.2018.8609274
+207525	A dual-layered wideband microstrip reflectarray antenna with variable polarization	10.1002/mop.21640
+207591	A compensated spherical reflector antenna using sub-reflectarrays	10.1002/mop.24088
+207733	A reflectarray antenna in KA band with MEMS control	10.1109/antem.2004.7860668
+207791	Beam switching reflectarray using RF MEMS technology	10.1049/ic.2007.1341
+207797	Broadband Reflectarray for Millimeter Wave Coverage Enhancement in Indoor NLOS Scenario	10.1109/csqrwc.2019.8799157
+207803	Experimental Investigation of Optically Transparent Dual-Polarized Reflectarray with Suppressed Sidelobe Level	10.23919/isap47053.2021.9391483
+207892	Leaky-wave slot array antenna fed by a dual reflector system	10.1109/aps.2008.4619390
+207943	Reconfigurable Design of a Polarization-Decoupled Dual-Circularly Polarized Reflectarray	10.1109/tap.2023.3328110
+207962	A Miniaturized Reflectarray Antenna for Scanned Beam Applications	10.1109/tap.2016.2517676
+208124	Analysis of mutual coupling for the simulation of reflectarrays radiating cells	10.1109/eucap.2006.4584612
+208131	Design of a 24 GHz reconfigurable transmitarray element with continuous phase range	10.23919/eucap.2017.7928298
+208151	Systematic Framework for Reflectarray Synthesis Based on Phase Optimization	10.1155/2012/474073
+208197	Measurement of reflectarray for improving MIMO channel capacity of outdoor NLOS radio channel	10.1109/aps.2013.6711094
+208431	Preliminary results on Conformal Transmitarray Antennas	10.1109/apusncursinrsm.2018.8608872
+208646	A Wideband Thin Transmitarray Antenna by Using L-Probe Patch Antenna With True-Time Delay	10.1109/lawp.2023.3292250
+208842	Bifocal antenna based on dual-reflectarray dual-offset configuration	10.1109/eucap.2012.6206266
+208858	Electronically Controlled Phasing Element for Single-Layer Reconfigurable Reflectarray	10.1109/lawp.2012.2203290
+209076	Reconfigurable and Deployable Miura-Ori RA Analysis for Satellite Applications	10.1109/wamicon47156.2021.9443586
+209200	Hybrid Reflectarray Antenna of Passive and Active Unit Cells for Highly Directive Two-Direction Beam Steering	10.1109/access.2022.3232120
+209336	Plate-laminated Waveguide Slot Array Antennas and its Polarization Conversion Layers	10.7305/automatika.53-1.143
+211074	High Power AESAs for 20-60 GHz with Linear and Circular Polarizations	10.1109/past43306.2019.9020865
+211101	K/Ka Dual-Band Dual-Circular-Polarized Coplanar Phased Array Antenna with High Isolation for Satellite Communication	10.1109/icmmt49418.2020.9386688
+218786	Folded reflectarray antenna using a modified polarization grid for beam-steering
+218854	A Dual-Band Dual-Circularly Polarized Reflectarray for K/Ka-Band Space Applications	10.1109/tap.2020.2972650
+219064	Beam switching reflectarray with MEMS controls
+219194	Novel algorithm for designing reflect-array antennas based on analytical methods	10.1016/j.aeue.2018.09.016
+219233	Spacecraft Antenna Research and Development Activities Aimed at Future Missions	10.1002/0470052783.ch10
+219269	Structural and Radio Frequency Co-Design and Optimization of Large Deployable Reflectarrays for Space Missions	10.1109/tap.2023.3247940
+219434	A Reflectarray Antenna Based on Multiscale Phase-Shifting Cell Concept	10.1109/lawp.2008.2006073
+219468	Overview of Reconfiguration Technologies for Reflectarrays and Trasmitarrays	10.23919/eucap57121.2023.10133178
+219510	A Subwavelength 1-Bit Broadband Reconfigurable Reflectarray Element Based on Slotting Technology	10.23919/aces48530.2019.9060646
+219562	Tunable reflectarray unit cell element using BST technology	10.1109/rws.2012.6175302
+219573	Efficient Shaped-Beam Reflectarray Design Using Machine Learning Techniques	10.23919/eumc.2018.8541763
+219615	GENERAL NEAR FIELD SYNTHESIS OF REFLECTARRAY ANTENNAS FOR THEIR USE AS PROBES IN CATR	10.2528/pier17072705
+219650	W-Band Low-Profile Transmit Array Based on Wideband Partially Reflecting Surface	10.1109/tap.2022.3184554
+219660	Accurate Characterization of Graphene Reconfigurable Reflectarray Antenna Element by SVR	10.1109/jmmct.2021.3062147
+219677	Design and analysis of a millimetre-wave high gain antenna	10.1049/iet-map.2018.5768
+219950	Transmitarray antenna design using slot-type element	10.1109/aps.2013.6711337
+219951	Simultaneous transmit and receive reflectarray antennas on low cost UAV platforms	10.1109/apusncursinrsm.2017.8073066
+220074	Design and characterization of a 6 × 6 planar reconfigurable transmitarray
+220486	On the Use of Metallic Polarization Conversion Element With Continuous 360° Phase for High- Efficiency All-Metal Planar 	10.1109/lawp.2024.3371591
+220700	Modelling studies of microstrip reflectarrays	10.1049/ip-map:19951653
+220909	Digitized Reconfigurable Metal Reflectarray Surfaces for Millimeter-Wave Beam-Engineering	10.3390/app11135811
+220928	C-Band Linearly Polarised Textile-Reflectarray (TRA) Using Conductive Thread	10.1049/iet-map.2016.0630
+221088	Multimode reconfigurable nano-satellite antenna for PDTM application	10.23919/eucap.2017.7928184
+221109	Reconfigurable deployable antennas for space communications	10.1109/iwat.2014.6958623
+221185	Ka-band beam steering reflectarray study	10.1109/aps.1999.788272
+221298	A 60 GHz passive repeater array with quasi-endfire radiation based on metal groove unit-cells	10.1017/s1759078716000234
+221305	Electronically Reconfigurable Filtering Reflectarray Antenna Using Polarization Conversion Elements With Controllable Co	10.1109/tap.2024.3433577
+221325	Optimal design of transmitarray antennas via low-cost surrogate modelling	10.1038/s41598-023-42134-w
+221484	Optimisation of MEMS-controlled reflectarray phase shifter cell	10.1049/iet-map.2010.0124
+221612	Low-Profile Dual-Band Dual-Circularly-Polarized Antenna Hybridizing Folded Transmitarray and Multifeed Transmitarray	10.1109/lawp.2024.3514755
+228503	Design of a low loss and broadband active element of reconfigurable reflectarray antennas	10.1364/ome.9.004104
+228824	A Simplified Dual-Polarized Beam-Scanning Reflectarray Using Novel Wheel-Rudder Elements	10.1109/lawp.2024.3388162
+232364	Near field focusing in large reflectarray antennas using 1-bit digital phase shifters	10.1109/eumc.2009.5296377
+232375	Preliminary design of foldable reconfigurable reflectarray for Ku-band satellite communication
+232385	Analysis and optimization of a curved transmit-receive contoured beam reflectarray
+232721	Fast Phase-Only Synthesis of faceted reflectarrays
+232778	Optically reconfigurable unit cell for Ka-band reflectarray antennas	10.1049/el.2017.1866
+232808	Adjustable high impedance surface for active reflectarray applications	10.1049/ic.2007.1340
+233146	Design of a Ku-band triple-layer perforated dielectric transmitarray antenna	10.1109/aps.2016.7696397
+233158	Spatial power combiner using an active reflectarray of dual-feed aperture coupled microstrip patch antennas	10.1109/aps.2001.959578
+233222	Design of a reconfigurable transmit-array at X-band frequencies	10.1109/antem.2012.6262295
+233245	Enhancement of 5G Millimeter-Wave Coverage in Indoor Scenarios by Passive Shaped-Beam Reflectarray Panels	10.23919/eucap53622.2022.9769652
+233247	All Metal Focusing Transmitarray Antenna for High-Temperature Plasma Diagnosis	10.1109/access.2021.3064889
+233260	Highly integrated RF-modules for Ka-Band multiple-beam active phased array antennas	10.1109/mwsym.2002.1011559
+233568	A Design Methodology for Reconfigurable Reflectarrays with a Deformable Ground	10.23919/eucap48036.2020.9135257
+233578	A Two-Bit Reflectarray Element Using Cut-Ring Patch Coupled to Delay Lines	10.21553/rev-jec.97
+233597	Wide-angle beam scanning reflectarray antenna design using phase matching method	10.1109/gsmm.2017.7970310
+234011	Design of a circularly polarized reconfigurable reflectarray using micromotors	10.1109/aps.2015.7305466
+234052	Patents on Reconfigurable Reflectarray Antennas	10.2174/1874476110902010019
+234097	Basic investigations of 35 GHz reflectarrays and tunable unit-cells for beam steering applications	10.1109/eumc.2005.1610364
+234123	Reconfigurable and dual-polarization folded reflectarray antenna	10.23919/eumc.2012.6459261
+234254	Transmitarray Antenna for Conical Beam Scanning	10.1109/tap.2022.3191212
+234437	Reconfigurable reflectarray with variable height patch elements: design and fabrication	10.1109/aps.2004.1330548
+234447	Analysis, design and prototyping of reflectarray antennas for space applications	10.1109/lapc.2013.6711840
+234454	Dual-band dual-polarized transmitarray for satellite communications	10.1109/ieee-iws.2018.8400889
+234515	Electronically tunable reflectarray element based on C-patch coupled to delay line	10.1049/el.2014.1345
+234567	Recent advances in beam-scanning reflectarray antennas	10.1109/ursigass.2014.6929142
+234569	Circularly polarized transmit-array with sequentially rotated elements in Ka band	10.1109/eucap.2014.6902046
+234639	Contoured-beam reflectarray for improving angular coverage in DVB-S passive radars	10.23919/irs.2019.8768107
+235100	3D-printed wideband reflectarray antennas with mechanical beam-steering	10.1017/s1759078723000776
+235196	Accurate Synthesis of a Dual Linearly Polarized Reflectarray
+235210	MEMS controlled phase-shift elements for a linear polarised Reflectarray
+235296	Development of a Pin Diode-Based Beam-Switching Single-Layer Reflectarray Antenna	10.1155/2020/8891759
+235323	An Innovative Inverse Source Approach for the Feasibility-Driven Design of Reflectarrays	10.1109/tap.2022.3161558
+235324	A Wideband Circularly Polarized Transmitarray Using Matched Dipole-Spiral Elements	10.1109/lawp.2023.3348936
+235333	Characterization Techniques for Reconfigurable Reflectarray Unit Cells at 240 GHz	10.1109/lawp.2022.3185110
+235352	Antenna-Filter-Antenna-Based Wideband Filtering Transmitarray Antenna	10.1109/lawp.2024.3446856
+235378	Wideband Optically Transparent Transmitarrays With Fine Metal Line Structure	10.1109/lawp.2024.3367413
+235387	Effective XPD and XPI Optimization in Reflectarrays for Satellite Missions	10.1109/lawp.2018.2868375
+235389	Evaluation of a Dielectric-Only Transmitarray for Generating Multi-Focusing Near-Field Spots Using a Cluster of Feeds in	10.3390/s21020422
+235461	High-Gain Omnidirectional Transmitarray Antenna	10.1109/tap.2023.3314116
+235475	Dual Circularly Polarized Millimeter-Wave Transmitarray	10.1109/tap.2023.3342639
+235531	Electronically Reconfigurable Reflectarray Antennas Using 2-bit Phase Shift Unit Cells Embedded With Reflecting Circuits	10.1109/tap.2024.3511945
+243383	Design of Multilayer, Dualband Metasurface Reflectarrays	10.23919/eucap48036.2020.9135957
+244386	Nonuniform Amplitude Transmitarray for Multibeam Including Near-Field Focusing	10.1109/tap.2021.3098519
+244474	Low-Profile High-Efficiency Transmitarray Antenna for Beamforming Applications	10.3390/electronics12143178
+247820	Single-band and dual-band multilayer transmitarray antennas
+247826	Electronically switchable-beam reflectarray antenna
+247850	Wideband Planar Tightly Coupled Dipole Transmitarray
+247873	Terahertz reflectarray and transmitarray
+248140	Design of a near-field focused reflectarray antenna for RFID reader applications	10.1109/aps.2010.5561706
+248189	Design of single-feed multi-beam transmitarray antennas	10.1109/aps.2014.6904959
+248190	Design and comparison of four different reflectarray antennas towards THz applications	10.1109/aps.2014.6904837
+248192	Wideband Unit-cell for Linearly Polarized X-band Transmitarray Applications	10.1109/atc.2018.8587465
+248231	On-chip reconfigurable reflectarray for 2-D beam-steering at W-band	10.1109/ieee-iws.2018.8401013
+248239	High-gain beam-scanning reflectarray antennas using an active-feed scheme	10.1109/aps.2012.6348950
+248310	Smart antennas for satellite communications on the move	10.1109/iwat.2017.7915374
+248320	Optimization Environment Definition for Beam Steering Reflectarray Antenna Design	10.3390/math10010033
+248354	Circularly Polarized Transmitarray Antenna Design Using Meander Line Polarizer for Ku-Band Applications	10.1109/access.2021.3107531
+248443	A Transmitarray Illuminated by a Pencil Beam Source to Obtain Conical Beam With Fixed Linear Polarization and Circular P	10.1109/tap.2021.3138490
+248615	C-band active reflectarray based on high impedance surface	10.1109/array.2013.6731892
+248621	Experimental validation of design expressions for sub-reflectarrays	10.1109/apmc.2009.5384180
+248691	Characterization of a Low-Profile Quad-Feed Based Transmitarray Antenna at V-Band	10.23919/eumc.2019.8910753
+248707	Design A 1Bit High Gain 21×21 Reconfigurable Reflectarray Antenna for X-Band Applications	10.1109/mapcon56011.2022.10047125
+248742	Phase error analysis for reflectarray antennas based on study of quasi-periodic effect	10.23919/eucap.2017.7928485
+248766	S-band GaAs FET Reconfigurable Reflectarray for Passive Communications	10.1109/rws45077.2020.9050009
+248812	Beam-steering reflectarray based on two-bit aperture-coupled reflectarray element	10.1080/09205071.2017.1366369
+248822	Mechanically controlled reflectarray antenna for beam switching and beam shaping in millimetre-wave applications	10.1049/el:20030408
+248934	Design of 1-bit Reconfigurable Reflectarray Based on Miniaturized Reconfigurable Unit	10.1109/imws-amp53428.2021.9643997
+248985	X-band reflectarray antenna with arbitrarily (elliptical) polarization for high-power microwave applications	10.1016/j.jestch.2019.08.004
+249158	Reflectarrays antennas for SAR missions	10.1109/antem.2005.7852111
+249160	Reflectarray Antennas: Analysis and Synthesis Techniques	10.1155/2012/945682
+249215	Radiation performances of conformal dielectric reflectarray antennas at sub-millimeter waves	10.1109/icmmt.2016.7761728
+249297	Design of A 2-Bit Dual Linearly Polarized Reconfigurable Reflectarray Element	10.23919/isap47258.2021.9614474
+249310	Development of electronically controlled array antenna system for ETS-VIII applications	10.1109/iwat.2008.4511367
+249413	Reflectarray antennas: An intuitive explanation of reflection phase behavior	10.1109/ursigass.2011.6050485
+249420	Steerable Reflectarray Using Tunable Height Dielectric For High-Power Applications	10.23919/eucap48036.2020.9135191
+249474	Reconfigurable scan-beam hollow patch reflectarray antenna loaded with tunable capacitor	10.1002/mop.24050
+249707	Array lens antenna using element rotation	10.1109/antemursi.2009.4805099
+249713	Reflectarrays: Potentials and Challenges	10.1109/iceaa.2007.4387490
+249739	Earth science RADAR CubeSat deployable Ka-band mesh reflector antenna	10.1109/aps.2016.7696472
+249747	Comparison between the "Infinite Array "Approach and the "Surrounded-Element" Approach for the Simulation of Reflectarra	10.1109/aps.2006.1711592
+249758	Ka-band dual frequency switchable reflectarray	10.1109/eucap.2012.6206293
+249778	Advanced learning-based approaches for reflectarrays design	10.23919/eucap.2017.7928501
+249781	Optimal Cell Topology Constraint for Monolayer Dual-Polarized Beamscanning Reflectarrays	10.1109/lawp.2012.2193654
+249817	A technique for predicting specular reflections from reflectarrays	10.1109/aps.2007.4395944
+249900	Reconfigurable reflectarray using RF MEMS technology	10.1109/eucap.2006.4584967
+249913	New multi-layer millimetre-wave folded reflectarray antennas for satellite communications	10.1109/eucap.2012.6206316
+249934	A reconfigurable reflectarray antenna in Ka-band using optically excited silicon	10.1109/eucap.2016.7481611
+249976	B11. Rectangular dielectric resonator transmitarrays	10.1109/nrsc.2012.6208511
+249985	Recent Developments of Reflectarray Antennas for Reconfigurable Beams Using Surface-Mounted RF-MEMS	10.1155/2012/386429
+250300	Accurate characterization of multi-resonant reflectarray cells by artificial neural networks	10.1109/eucap.2014.6902180
+250305	Design of single-feed reflectarrays with asymmetric multi-beams	10.1109/aps.2012.6348725
+250313	Design of High Gain Low Cost Beam-Steering Reflectarray Antenna	10.1109/apusncursinrsm.2019.8888928
+250320	The analogy between offset configurations of parabolic reflectors and reflectarrays	10.1109/aps.2015.7305453
+250342	A Physically Reconfigurable Origami Reflectarray Based on the Augmented Square Twist Pattern	10.1109/wmcs52222.2021.9493220
+250389	High-frequency radiating element and modified 3 dB/90° electronic shifting circuit with circular polarisation for broadb	10.1049/el.2014.1453
+250406	Metallic Array on a Biased Ferrite Substrate as a Reconfigurable Reflectarray Antenna	10.1109/istel.2018.8661066
+250434	Wideband 3D-printed dielectric reflectarray in Ka-band	10.1002/mop.33170
+250471	A High Efficiency Transmitarray Using Two-Layer Elements Etched on Compound Substrate	10.1109/access.2022.3166164
+251060	Wideband and High-Efficiency Circularly Polarized Unit-Cell for X and Ka-Band Transmitarrays	10.1109/ojap.2024.3409746
+251133	Global technique analysis for reconfigurable reflectarray antennas
+251343	An Optimized Ka-Band Low Profile Dual-Polarized Transmitarray Antenna With 2D Beam Switching	10.1109/access.2024.3352449
+251431	Systematic Study of the Influence of the Angle of Incidence Discretization in Reflectarray Analysis to Improve Support V	10.3390/electronics9122105
+261611	Analysis and Efficient Design of Sub-THz Transmitarrays with Three Anisotropic Layers	10.23919/eucap51087.2021.9410974
+261771	A 20/30GHz Dualband Dual Circularly Polarized Antenna Hybridizing Folded Refelctarray and Folded Transmitarray	10.1109/iws55252.2022.9977531
+261785	Reconfigurable Transmitarray Based on Frequency Selective Surface for 2D Wide-Angle Beam Steering	10.3390/electronics12183854
+265822	Design of broad-beam microstrip reflectarray
+266124	Dual-polarisation gridded microstrip radiating element	10.1049/el:19950347
+266134	A simple phase-shifting cell for reflectarray using a slot loaded with a ferroelectric capacitor	10.1109/lapc.2014.6996361
+266140	Principle of bifocal antennas implemented in a dual reflectarray configuration
+266176	A novel reflectarray for smart X-band satellite antenna	10.1109/aps.2007.4396891
+266223	Dual-band dual-polarized transmitarrays at Ka-band	10.23919/eucap.2017.7928119
+266301	Shaped-beam reconfigurable reflectarray with gathered elements in an irregular lattice for LMDS base station
+266308	Rigorous investigation of the array-tilt aberration for hexagonal, optical phased arrays	10.1364/ao.53.002416
+266311	Experimental study of a 1-bit 10×10 reconfigurable reflectarray antenna	10.1109/aps.2015.7305465
+266462	Monolithic-Integrated MEMS-Tunable Reflective Cell for Ku-Band Mobile Satellite Two-Way Connectivity	10.1109/tap.2015.2391275
+266487	Wideband 3-D Printed All-Metal Reflectarray With Notches for Low-Cost Millimeter-Wave Applications	10.1109/ojap.2023.3237728
+266536	Low Profile Dual Linearly Polarized 1-bit Transmitarray Exploiting Two Metallic Layers	10.1109/access.2024.3390775
+266802	Dual Polarization, Dual Resonant Reflectarray Element for Beamsteering Applications at X Band	10.1109/apusncursinrsm.2018.8609317
+266844	Phase-only synthesis of non-/spl phi/-symmetric patterns for reflectarray antennas with circular boundary	10.1109/lawp.2004.837508
+266909	A Rigorous Approach to Designing Reflectarrays	10.1109/icecom48045.2019.9163636
+267104	A spherical to plane wave transformation using a reflectarray	10.1109/aps.1997.631801
+267168	A circular polarized reflectarray antenna with electronically steerable beam and interchangeable polarizations	10.1017/s175907872000104x
+267373	Active reflectarray based on high impedance surface	10.1109/aps.2007.4396750
+267376	A patch-slot combination approach for large band reflectarrays	10.23919/eumc.2012.6459392
+267443	Circularly Polarized Folded Transmitarray Antenna for Multi-beam Applications	10.1109/apcap50217.2020.9246123
+267487	Reflective passive phased array with open polarization phase shifters	10.1109/past.2003.1257029
+267555	Research progress on millimeter wave transmitarray in SKLMMW	10.1109/hsic.2012.6212950
+267686	Reconfigurable Transmitarrays at Ka-Band with Beam-Forming and Polarization Agility	10.23919/eucap57121.2023.10133517
+268016	Configuration design of MEMS switches in a digitally controlled reflectarray element	10.1109/apmc.2008.4958443
+268046	Design of a C-band Reflectarray Element with Full Phase Tuning Range using Varactor Diodes	10.1109/aps.2005.1552330
+268057	Integration of RF MEMS switches with the reconfigurable reflectarray element: A novel patch-slot implementation	10.1109/aps.2008.4619175
+268121	Design of a Ku-band 1-bit reconfigurable transmitarray with 16×16 slot coupled elements	10.1109/apusncursinrsm.2017.8073038
+268135	A frequency reconfigurable cell for beam-scanning reflectarrays	10.1109/aps.2013.6711492
+268163	Design an adaptive electronically beamsteering reflectarray antenna for RFID systems	10.1109/aps.2015.7305467
+268265	B10. Multilayer dielectric resonator antenna transmitarray for near-field and far-field fixed RFID reader	10.1109/nrsc.2012.6208510
+268342	Design of dual-reflectarray antenna for beam scanning	10.1109/aps.2010.5562013
+268358	New Cosine-q Pattern Formulas for the Analysis of Elongated-Aperture Antennas	10.1109/tap.2023.3348573
+268425	Broadband Dual-Polarization Thin Aperture Based on Dense Arrangement of Subwavelength Unit Cells for Low-Profile Transmi	10.1109/tap.2024.3387747
+268648	Triple-slot phase-shifting cell loaded with one variable capacitance for reflectarray applications	10.1049/el.2012.0594
+268667	3D-printable Perforated Dielectric Reflectarray in Ka-band	10.1109/apusncursinrsm.2019.8888338
+268683	X-band transmitarray using cut-ring patch	10.1109/cama.2017.8273460
+268697	Ground plane edge serrations for improved performance of microstrip active reflectarray elements	10.1109/lawp.2004.k24168
+268727	Arbitrarily-Shaped Reflectarray Resonant Elements for Dual-Polarization Use and Polarization Conversion	10.1587/transcom.2017isi0001
+268737	Electronically reconfigurable patches for transmit-array structures at 12GHz	10.1109/aps.2008.4619171
+268796	A Multilayer Unit-cell for Perforated Dielectric Transmitarray Antennas	10.1109/apusncursinrsm.2018.8608712
+268808	A Dual-Circularly Polarized Magneto-Electric Dipole Reflectarray With Independent Beam Control	10.1109/lawp.2024.3370594
+268831	Broadband low-profile transmitarray antenna using three-dimensional cross dipole elements	10.1002/mmce.21493
+268833	Equivalent electrical circuit model for design and optimization of MEMS-controlled reflectarray phase shifter cells
+268931	Design of Multi-Functional Transmitarray with Active Linear Polarization Conversion and Beam Steering Capabilities	10.3390/app12094319
+269088	A Study of Phased Array Antennas for NASA's Deep Space Network
+269258	Modulation transfer function for infrared reflectarrays	10.1364/ao.50.005344
+269413	A Novel Dual-Band and Dual-Polarized Reconfigurable Reflectarray Antenna Element	10.1109/csqrwc.2018.8455237
+269473	A low-profile transmitarray antenna using square patch elements with cross dipole slots and vias	10.1002/mmce.22106
+269809	Loss mechanisms of folded reflectarray antennas
+269832	Shaped-Beam Reflectarray Design by Means of Social Network Optimization (SNO)	10.3390/electronics10060744
+269842	Reflectarrays mounted on or embedded in cylindrical or spherical surfaces	10.1109/mecap.2012.6618189
+269845	A high gain broadband transmitarray antenna using dual-resonant E-shaped element	10.1002/mop.31197
+269895	Aperture Efficiency Study of Square Reflect Array Antennas	10.4236/wet.2018.93006
+270014	Support Vector Regression Models of Reflectarray Unit Cell in a Geometrical 4-D Parallelotope Domain Around a Rectangle 	10.1109/tap.2023.3266502
+270300	Design and Verification of a Miniaturized Multifunctional Transmitarray Unit Cell for the S-Band	10.26866/jees.2023.6.r.195
+281148	Single-Layer Metasurface-Based Reflectarray Antenna with H-Shaped Slotted Patch for X-Band Communication	10.3390/nano14181495
+282176	A 20/30GHz Dualband Dual Circularly Polarized Folded Transmitarray Antenna for Satellite Communications	10.1109/icmmt55580.2022.10022972
+286869	Design of an X-band Reflectarray using double circular ring elements
+286900	Active reflectarray element with large reconfigurability frequency range
+286902	New challenges for active reflectarrays
+286913	A simple reflectarray cell with 1-bit phase control and polarization flexibility
+286961	Folded reflectarray with dually polarized cells
+286996	Low-cost two-layer terahertz transmitarray	10.1049/el.2017.1024
+287007	Design of a high gain and dual polarized transmitarray using FSS of smaller unit cells
+287063	Analysis of parabolic reflectarray in dual-reflector configuration
+287364	20 GHz active reflectarray using 1-bit phase shifter	10.1109/aps.2013.6711493
+287437	Large-scale optimization of contoured beam reflectors and reflectarrays	10.1109/aps.2016.7696515
+287450	Electronically tunable phase response for phased array patches	10.1049/el.2010.1604
+287482	A dual-band tunable reflectarray	10.1109/aps.2014.6904843
+287493	Folded reflectarray antennas for shaped beam applications	10.1109/eucap.2006.4584617
+287505	Sub-Reflectarrays Performances for Reconfigurable Coverages	10.1109/tap.2012.2196907
+287550	Aperiodic conformal reflectarrays	10.1109/aps.2011.5996718
+287615	Parametric analysis of double-split ring resonator as a reflectarray unit cell	10.1109/apusncursinrsm.2017.8072093
+287616	Application of Machine Learning Method to the Prediction of EM Response of Reflectarray Antenna Elements	10.1109/piers-fall48861.2019.9021372
+287634	Fully 3D-Printed Lightweight Combination of a Circularly Polarized Transmitarray and a Feed Horn	10.1109/ap-s/usnc-ursi47032.2022.9886381
+287640	Reflectarray development for improving NLOS radio channel	10.1109/apmc.2013.6694895
+287746	Capacitive Loading Effect of Dual Element Reconfigurable Reflectarray Unit Cell	10.1109/micc48337.2019.9037584
+287751	A unit cell waveguide model of a reflectarray formed by microstrip patches and slots	10.1002/mop.10721
+287760	Electronically Beam-steerable Dual-band Reflectarray for Satellite Communications	10.1109/apwc.2019.8870431
+287764	Investigation of reflection area on strategic reflectarray resonant elements	10.1109/iswta.2013.6688805
+287882	Design and Validation of a Reflectarray Antenna with Optimized Beam for Ground Target Monitoring with a DVB-S-Based Pass	10.3390/s21165263
+288085	60 GHz triple folded reflector antenna	10.1049/el:20020779
+288097	Reflectarray Antennas printed on convex surfaces	10.1109/iceaa.2015.7297404
+288121	Estimation of frequency characteristics of reflectarray by introducing aberration theory	10.23919/eucap.2017.7928088
+288122	Phase-only synthesis of a-periodic reflectarrays
+288171	A 1-bit 220GHz Reconfigurable Reflectarray	10.1109/icmmt45702.2019.8992398
+288234	Polarizer reflectarray using resonant behavior of orthogonal elements for wideband use	10.1109/aps.2016.7696311
+288316	Reflectarray Antenna Changing Beam Direction by Polarization	10.23919/eucap48036.2020.9135904
+288327	Characterization of material properties for tunable reflectarray antenna design	10.1063/1.4803601
+288476	Multi-focus transmitarray antenna in near/far field design	10.1109/nrsc.2016.7450819
+288483	3D Metal-Only Phoenix Cell and its Application for Transmit-Reflect-Array	10.1109/access.2023.3338150
+288514	Dual-Band, Dual-Linearly Polarized Transmitarrays for SATCOM Applications at Ka-Band	10.23919/eucap53622.2022.9768892
+288805	Improved dual-feed single-beam power-combining reflectarray antenna	10.1049/el.2013.2877
+288860	Offset parabolic-torus-phase reflectarray antenna	10.1109/aps.2014.6904839
+288877	A design technique of reflectarrays with improved frequency performances	10.1049/ic.2007.1622
+288903	Open Resonator System for Reflectarray Elements Characterization	10.1155/2012/912809
+288945	Reflectarray design using capacitive loading on a slotted patch	10.1109/eucap.2006.4584920
+289068	Design of a CPSS-based reflectarray cell with controllable reflected phase for dual-circularly-polarised reflectarrays	10.1109/antem.2012.6262331
+289126	Concept of Transmitarray Compact Antenna Test Range	10.1109/icmmt52847.2021.9617842
+289146	Metal-Only Reflectarray Unit Cell for Dual-Polarization Control	10.23919/eucap53622.2022.9769306
+289319	Code-Dependent Beam Shaping and Polarization Control by Binary Transmitarray	10.1109/tap.2023.3265460
+289572	Reflectarray phase analysis: A simple and intuitive understanding	10.1109/aps.2010.5562240
+289581	Evaluation of a reflectarray with independent scanning of two linearly-polarized beams	10.1109/eucap.2012.6206008
+289611	An Active Reflectarray with Beamsteering Capabilities	10.1109/icecom.2005.204996
+289628	Reflectarray design by induced electromotive force method	10.1109/aps.2013.6711331
+289646	Orthogonally-polarized dual-band MEMS-tunable double-slotted unit cell for reflectarray applications	10.1109/aps.2012.6347988
+289674	Aperture Phase GA Optimization for Reflectarray Antennas with Feed Lateral Displacement	10.1109/iws52775.2021.9499602
+289696	Wideband dielectric resonator terahertz reflectarray	10.1109/compem.2015.7052631
+289753	Design of a Folded Reconfigurable Reflectarray Antenna for Mono-Pulse Radar Application	10.1109/isape.2018.8634152
+289779	1 Bit Electronically Reconfigurable Transmitarray Antenna with RCS Reduced Flexibly	10.1109/iwem53379.2021.9790422
+289847	A polarization-rotation AMC-based low-profile transmitarray antenna	10.1109/apmc.2016.7931299
+289883	Low-profile high efficiency transmitarray antenna using optimized phase compensation surface (PCS) and PEC sidewalls	10.1016/j.icte.2021.04.002
+289976	A Wideband Transmitarray Antenna Using Quad-Layer Double Circular Ring Elements	10.1109/icee.2018.8472557
+290299	Printed reflectarray antennas investigation based on the finite-infinite structures model	10.1109/eiconrusnw.2016.7448204
+290317	Phase-only synthesis of conformal aperiodic reflectarrays with multi-frequency specifications	10.1109/eucap.2012.6206620
+290343	Optimization of a Gangbuster Reflectarray Antenna	10.1109/aps.2005.1552331
+290347	Reconfigurable Reflectarrays and Transmitarrays: From Antenna Designs to System Applications	10.1049/cp.2018.0885
+290359	Design of a 3-Bit Transmitarray Antenna at 300 GHz using Asymmetric Linear Polarizers	10.1109/ieeeconf35879.2020.9330125
+290458	Ultra-Low-Loss, Binary-State Elements for a Mechanically Actuated Reconfigurable Reflectarray	10.1109/apusncursinrsm.2019.8889144
+290477	Study of bifocal dual reflectarray configurations for multi-beam antennas in ka-band	10.1109/apusncursinrsm.2017.8072634
+290549	Two-dimensions beam scanning reflectarray antenna	10.1109/aps.2013.6711496
+290577	Design of a compact antenna test range system based on reflectarray antenna	10.1002/mmce.23493
+290583	Space-fed antenna based on dielectric-only transmitarray	10.23919/eucap53622.2022.9769213
+290618	Dual frequency reflectarray cell using split-ring elements with RF MEMS switches	10.1109/aps.2010.5561008
+290706	A High Aperture Efficiency and Wideband Transmitarray Antenna Using Novel Double C-Shaped Elements	10.1109/lawp.2023.3346172
+291101	Scale changing technique design and optimisation tool for active reflect-arrays cell	10.1109/eumc.2007.4405360
+291121	Design of an E-Band 1-Bit Reconfigurable Reflectarray Antenna Using PIN Diodes	10.23919/eucap53622.2022.9769374
+291135	Near-field focused reflectarray antenna at 140 GHz	10.1109/ieee-iws.2018.8400891
+291137	Wideband terahertz reflectarrays with fixed/frequency-scanning beams	10.1109/ursigass.2014.6929158
+291183	Dual-band double circularly polarized wide-angle beam-scanning antenna using planar phase gradient transmitarrays	10.1002/mmce.23170
+291229	Ka-band Mechanically Beam Scanning Bifocal Reflectarray Antenna with Optimized Phase Distribution	10.1109/iccem47450.2020.9219497
+291230	A NARROW BEAM, BEAM STEERABLE AND LOW SIDE-LOBE REFLECTARRAY BASED ON MACRO ELECTRO-MECHANICAL TECHNIQUE	10.2528/pierc19120104
+291237	Beam-Scanning Transmitarray With Extended Wide Scanning Range	10.1109/lawp.2024.3420414
+291317	Wideband, Electronically Reconfigurable Reflectarrays With 1- and 2-Bit Phase Quantization	10.23919/eucap53622.2022.9769491
+291319	Design and Fabrication of a 220GHz Circularly Polarized Dielectric Reflectarray	10.1109/icmmt55580.2022.10022615
+291326	Electromechanical beamsteering reflectarray antenna for X-band applications	10.1016/j.aeue.2018.06.030
+291387	Design of X-and Ka-Band Reflectarray Antennas for Intercelestial Communication Using CubeSat Relay	10.1109/sharc51853.2021.9375885
+291397	Characterization of Loss and Bandwidth Performance of Reflectarray Antenna Based on Lumped Components	10.15676/ijeei.2010.2.2.4
+291418	Novel phase distributions for large electronically beam-scanning reflectarrays	10.1038/s41598-021-00883-6
+291461	Dual-Circularly Polarized Reflectarray Based on Polarization Selectivity of Single-Fed CP Antenna Element	10.1109/tap.2024.3472465
+291541	A Wideband Dual-Circularly Polarized Transmitarray Antenna Based on Magnetoelectric Dipole Elements and Source	10.1109/tap.2025.3533922
+291543	Design of High-Efficiency Transmitarray With Beam-Steering and Low-Scattering Characteristic	10.1109/tap.2025.3551616
+291545	A Geometric Phase Presetting Technique for CP Agile and Beam-Steering Reconfigurable Array With Enhanced AR Bandwidth	10.1109/tap.2024.3426315
+291647	Robustness optimization of MEMS-based reflectarray phase-shifting cells
+291656	Robust 2-bit dual-linearly-polarised unit-cell for reflectarray applications
+291777	Applications of polarization-independent frequency selective filters for transmitarray antennas	10.1109/aps.2014.6904855
+292165	A Beam-Steerable Wideband Reflectarray Antenna for C-Band High-Power Microwave Application	10.1109/access.2023.3281365
+292682	A 1-Bit Dual Linearly Polarized Reconfigurable Reflectarray Element in X-Band	10.1109/iws58240.2023.10222304
+292835	Design of Rim-Located Reconfigurable Reflectarrays for Interference Mitigation in Reflector Antennas	10.1109/tap.2024.3352250
+304482	Infrared polarizing reflectarray metasurfaces	10.1109/aps.2014.6904836
+304880	A broadband circularly polarized multi-beam folded transmitarray antenna	10.1002/mmce.23161
+304963	Axial ratio bandwidth enhanced circularly polarized transmitarray antenna with a flat gain response.	10.1364/oe.473188
+305271	A Dual-Polarized Reconfigurable Reflectarray Antenna Based on a Symmetrically Rotated Sub-Array	10.1109/access.2023.3280855
+306577	Design of a novel Ku/X-band reflectarray/transmit-array antenna with frequency selective surface	10.2528/pierc17011802
+306747	Dual-Band Frequency Selective Surface in Quartz for Transmitarray Applications at Sub-THz	10.1109/iceaa61917.2024.10701638
+306753	A Mechanical Reconfigurable Reflectarray Based on Magnetic Force Tuning	10.1109/lawp.2023.3329104
+312895	A Planar Integrated Beam Scanning Folded Reflectarray with Circular Polarization for Millimeter-Wave Applications	10.1109/imws-amp49156.2020.9199746
+313286	Doubly Curved Reflector Antenna Design Trade-Offs for a Hexagonal Lattice of Beams	10.23919/isap47053.2021.9391313
+313305	E-shaped element design for linearly polarized transmitarray antennas	10.1109/isanp.2014.7026634
+313306	Circular polarization transmitarray element with linear polarization feed	10.1109/icmmt.2016.7762438
+313323	Phase-shifting cell loaded with variable capacitances for dual linearly polarised reflectarrays	10.1049/el.2012.2677
+313359	Design of a Wideband Reconfigurable Transmitarrray Element Using a Novel Phase Shifter with Varactors and PIN Diodes
+313361	Design of a linearly-polarized 3-bit transmitarray antenna at 60 GHz	10.1109/aps.2016.7696105
+313374	Design of a reconfigurable reflectarray element with an internal slotted patch of tunable height	10.1109/aps.2016.7696419
+313395	Synthesis and Characterization of a Focused-Beam Transmitarray Antenna at 300 GHz	10.23919/eucap53622.2022.9769452
+313411	A 1-bit Reconfigurable Reflectarray Element with Independent Dual-band Phase Controlling Capability	10.1109/apusncursinrsm.2019.8888924
+313448	3-D Reflectarray Unit Cell with Wideband Performance and Integrated Sensing Capability	10.23919/eucap60739.2024.10501426
+313454	A Novel Circularly Polarized Folded Transmitarray Antenna with Integrated Radiation and Scattering Performance	10.3390/s22155503
+313456	Design of A Low RCS 1 Bit Electronically Reconfigurable Transmitarray Antenna	10.1109/icmmt58241.2023.10276629
+313457	Wideband low-profile transmitarray antenna for backhauling at 60 ghz	10.1049/cp.2018.1494
+313523	1-Bit Reconfigurable Transmitarray Antenna with Out-of-Band RCS Reduction	10.3390/app142311443
+313577	Planar reflectarray antennas with spherical phase distribution for two-dimensional beam-scanning	10.1109/usnc-ursi-nrsm.2013.6525139
+313658	A novel double-layered dielectric reflectarray	10.1109/ucmmt.2016.7873974
+313667	Design of a C-band Reflectarray Antenna for Near-Field Applications	10.1109/iceaa.2019.8879349
+313672	An electronically steerable reflectarray with integrated leaky-wave feed	10.1109/aps.2015.7305476
+313686	Method for accurately solving the scattering in planar reflectarrays under an arbitrary excitation	10.1109/eucap.2012.6206445
+313689	Dual-reflector antenna with a reflectarray subreflector for wide beam scanning range at 120GHz	10.1109/iceaa.2012.6328753
+313698	Dual-band MEMS-tunable slotted-cross reflective unit cell with orthogonal polarization	10.1109/aps.2012.6348728
+313713	Recent developments in reflectarrays: Multi-reconfiguration, solar cells, and graphene	10.1109/iwat.2014.6958613
+313755	Low-Loss Compact Re-configurable Reflectarray Element	10.1109/apusncursinrsm.2018.8608542
+313767	Reflectarray antenna with reduced crosspolar radiation pattern	10.1109/eucap.2016.7481099
+313828	Dual-band dual-polarized transmitarray with independent control of polarization at each band	10.1002/mmce.22957
+313858	Broadband electronically tunable reflection-based phase shifter for active-steering microwave reflectarray systems in Ku	10.1080/09205071.2016.1202786
+313859	3D-printed high-gain beam-switching dielectric transmitarray fed by an integrated lens antenna	10.1002/mop.34204
+314253	An Efficient Approach for Designing Ultrathin Transmitarray Antennas Based on Equivalent Circuit Analysis	10.1109/tap.2024.3412235
+314258	Monochromatic aberrations in resonant optical elements applied to a focusing multilevel reflectarray	10.1364/oe.18.010931
+317506	Enhancing Reflectarray Robustness Through Adjoint Optimization Enabled Recovery	10.1109/tap.2024.3365276
+317534	Multiobjective Optimization Design of Dual-Band Reflective Linear-to-Circular Polarizer Based on Equivalent Circuit and 	10.1109/lawp.2024.3397819
+319010	Design of a Wideband Flower-like Shape Metamaterial Reflectarray Antenna	10.1080/03772063.2023.2173671
+330288	A Low-Profile Spin-Decoupled Folded Reflectarray Antenna With Dual-Circularly Polarized Beams	10.1109/lawp.2024.3525024
+331521	Design of Multifunctional Reflectarray Elements Based on the Switchable Ground Plane	10.23919/isap47258.2021.9614460
+340362	Circularly-polarized reconfigurable unit-cell for transmitarray applications in Ka-band	10.1109/aps.2016.7696412
+340364	Advanced Synthesis of Reflectarrays using a Spherical Mapping of the 2nd Order Phoenix Cell
+340391	Optimized Artificial Neural Network for reflectarray cell modelling	10.1109/aps.2016.7696313
+340413	Triple-slot phase-shifting cell loaded with capacitances for reflectarray applications	10.1109/eucap.2012.6205958
+340415	Review of W-band Reconfigurable Reflectarray and Transmitarray Antennas at Tsinghua University	10.23919/eucap48036.2020.9135903
+340423	Circularly-polarized reconfigurable transmitarray in Ka-band	10.1109/eucap.2016.7481441
+340424	A FET-based Reconfigurable Reflectarray Antenna with Low Power Consumption	10.1109/icmmt55580.2022.10022364
+340432	Design of a dual-band orthogonally polarized transmitarray using 3-dipole elements	10.1109/apcap.2017.8420938
+340433	Study of a low-profile transmitarray element using 3 non-identical layers	10.1109/ieee-iws.2018.8400792
+340443	Switchable-beam reflectarray antenna with gathered elements using different lattices	10.1109/lapc.2010.5666177
+340480	Design of a beam-scanning reflectarray antenna with an offset mechanically rotational horn	10.1109/aps.2015.7305529
+340484	Analysis of a reconfigurable reflectarray cell comprising a multitude of MEMS control elements
+340496	Simple Measurement Method for Reflectarray Using Monostatic-Bistatic Equivalence Theorem	10.1109/iwat57102.2024.10535862
+340531	Optimisation by Unit-Cell Rotation of Linear-to-Circular Polarising Reflectors for Multiple Primary Feeds	10.1049/cp.2018.0730
+340540	Reflectarray-based Intelligent Reflecting Surface to Improve mm-Wave 5G coverage in outdoor scenarios	10.1109/ap-s/usnc-ursi47032.2022.9886349
+340549	Wideband High-Gain Transmitarray Antenna for Point-to-Point Communications at 300 GHz	10.23919/eumc50147.2022.9784222
+340558	A 28 dBm-EIRP Low-Profile D-band Transmitting Module with a Folded Transmitarray Antenna	10.1109/ims37964.2023.10188125
+340587	Design of a multi-polarization double-layer transmitarray element using cross dipoles with vias	10.1109/imws-amp.2016.7588467
+340640	Sub-Wavelength Anisotropic Unit-Cells for Low-Profile Transmitarray Antennas	10.23919/eucap60739.2024.10500978
+340649	Comparison of Classic and Generalized Intersection Approach for the Synthesis of Transmitarrays with Near-field Constrai	10.1109/iceaa57318.2023.10297882
+340698	Reflectarray Design Using a Discrete Dipole Framework	10.1109/ojap.2023.3245688
+340785	Reflectarrays	10.1007/978-3-319-62773-1_5
+340826	Applications of periodic structures to modern antenna designs	10.1109/iceaa.2009.5297459
+340837	Synthesis of a multi-beam dual reflectarray antenna using genetic algorithms	10.1109/apusncursinrsm.2017.8072632
+340840	Reflectarray Concept for Interference Mitigation in Radio Astronomy	10.1109/usnc-ursi52151.2023.10237818
+340861	Optimization of Reactively Loaded Reflectarrays via Semidefinite Relaxation	10.1109/apusncursinrsm.2018.8609052
+340863	Recent developments in reconfigurable reflectarrays
+340889	Dual-Resonance SIW-Based Reflectarray Unit Cell for Broadband Applications	10.23919/eucap60739.2024.10501062
+340890	Modeling of active reconfigurable reflectarray elements	10.1109/antemursi.2009.4805082
+340951	A receive-mode analysis of reflectarray antennas	10.1109/antem.2004.7860577
+340976	Design and analysis of reconfigurable reflectarray antennas for Ka-band satellite communications on the move	10.1109/antem.2016.7550186
+341006	A Dual-Band Polarization-Rotation Transmitarray With Independent Phase Control and Frequency Selectivity Characteristics	10.1109/lawp.2024.3357746
+341021	A tunable ferroelectric unit cell for wideband beam-steering reflectarray antennas	10.1109/apusncursinrsm.2019.8888859
+341035	Experimental Demonstration of Contoured Beam Reflectarrays for Satellite Applications
+341041	Alternating generalized projection method applied to phase-only synthesis process of satellite reflectarray antennas	10.1016/j.enganabound.2024.105871
+341090	Analysis, Design and Demonstration of a Dual-Reflectarray Antenna in Ku-band for European Coverage
+341185	A wideband beam steering transmitarray antenna for Ka-band applications	10.1016/j.aeue.2025.155720
+348348	High Power Metamaterial Based Dielectric Reflectarray Antenna	10.1109/isape.2018.8634182
+362311	A Wideband Low-Profile Transmitarray Antenna based on Metasurface	10.1109/isap53582.2022.9998686
+362965	Dual beam and dual circular polarized multiplexing reflectarray for Ku band satellite communication	10.1038/s41598-025-93079-1
+364603	Design of Circularly Polarized Filtering Transmitarray Antenna With Linearly Polarized Feed	10.1109/imws-amp54652.2022.10106797
+365395	Single Layer Circularly Polarized Transmitarray Antenna Using Non-resonant Frequency Selective Surface	10.1007/s40998-025-00798-2
+376667	Design, Simulation, and Construction of a Novel Adjustable Wideband and Multi-Polarized Unit Cell of Reflect-Array Anten	10.1109/access.2025.3558909
+377096	Near-field scanning characteristics of focused reflectarray antennas
+377098	A Review on Conformal Transmitarrays	10.23919/eucap51087.2021.9411265
+377150	Design of a 3-Facet Linearly-Polarized Transmitarray Antenna at Ka-band	10.1109/apusncursinrsm.2018.8608481
+377162	Design, fabrication, and measurement of dielectric reflectarray antennas at 100 GHz	10.1109/irmmw-thz.2013.6665906
+377173	Metal-Only Transmitarray Based on C-Shaped Slot	10.1109/apusncursinrsm.2018.8608611
+377189	Near-field characteristics of focused transmitarray antennas	10.1109/imws-amp.2015.7324939
+377207	Experimental characterization of an X-band transmitarray with a reduced focal distance	10.1109/aps.2015.7305459
+377220	A Fully Metallic 3-D mmWave Reflectarray With Independent Polarization Steering Control	10.1109/tap.2024.3384760
+377222	A two-layer transmitarray antenna	10.1109/aps.2014.6904760
+377238	Polarization Control of a Metal-Only Transmitarray Unit-Cell	10.1109/apusncursinrsm.2018.8609344
+377243	Sectored-beam reflectarray antenna with pattern reconfiguration by using RF-MEMS switches	10.1109/eucap.2012.6206009
+377250	"Pharmacist cross" phase-shifting cell loaded with MEMS switches for reconfigurable reflectarrays
+377253	A High-Efficiency 3D-Printed E-Band Dielectric Transmitarray For Integrated Space and Terrestrial Networks	10.1109/isap53582.2022.9998682
+377254	A reflectarray element design with both amplitude and phase control	10.1109/iceaa.2017.8065440
+377285	Recent Achievements on Passive and Beam Steering Transmitarrays at Millimeter Waves	10.23919/isap47258.2021.9614452
+377328	A Multifunctional Transmission/Reflection Element With Two Transmission Bands	10.1109/aps/ursi47566.2021.9703949
+377352	Design of Novel Fully Metallic mm-wave Reflectarray Antenna	10.23919/eucap60739.2024.10500932
+377377	Demonstration of a gathered element for reconfigurable-beam reflectarrays based on ohmic MEMS
+377384	Electronically-Steerable Transmitarray Antennas for SATCOM Terminals: a System Perspective	10.1109/iwat48004.2020.1570608649
+377395	Wideband Transmitarrays based on Anisotropic Unit-Cells for Next Generation sub-THz Applications	10.23919/eucap57121.2023.10133333
+377425	Modeling and analysis of quasi-periodic arrays	10.1109/iceaa.2017.8065427
+377458	Design and fabrication of low-loss RF MEMS switches for a broadband reflectarray	10.1117/12.539893
+377498	Continuous Rectangular Phoenix Cells Mapping for Direct Copolar and Crosspolar Optimization of Quasi-Periodic Reflective	10.23919/eucap57121.2023.10133691
+377729	Applications of projection method for beam shaping in reflectarray antennas
+377753	An overview of reflectarray technology: History, achievements, and future challenges	10.1109/antem.2000.7851715
+377766	An equivalent circuit model for reconfigurable reflectarrays based on Floquet modal expansion	10.1109/aps.2016.7696308
+377776	Application of Modified Bayesian Optimization Algorithm to the design of reflectarray antenna	10.1109/nemo.2014.6995720
+377809	Design of a Dual Circular-Polarized Shaped-Beam Reflectarray Antenna Using SVR	10.1109/ap-s/usnc-ursi47032.2022.9886194
+377815	A 1-bit 110GHz MEMS-based Beam-steerable Reflectarray	10.1109/icmmt55580.2022.10022792
+377819	Toward Electronically Reconfigurable Rims for Reflectors in Radio Astronomy	10.23919/ursigass57860.2023.10265427
+377820	A millimeter-wave transmitarray antenna	10.1109/antem.2016.7550126
+377855	Design and optimization of a multi-resonant reflectarray element	10.1109/eucap.2014.6902275
+377870	General analysis tool for reflectarray antennas in dualreflector configurations
+377871	An investigation of reflectarray operation using its component current contributions	10.1109/eucap.2012.6206022
+377886	Terahertz reflectarray for bidirectional beam splitting	10.1109/irmmw-thz.2014.6956410
+377928	Dual-band Reflect-Transmit-Array Antenna with High- Gain and Low- Profile	10.1109/aps/ursi47566.2021.9704066
+377937	Gain enhancement of circularly polarized antenna with dual-polarization conversion transmitarray	10.1002/mmce.21669
+377979	Dual-polarized single-layer reflectarray as passive reflecting surface for 5G applications	10.1109/iceaa61917.2024.10701582
+377983	Reflectarray probe optimization at millimeter frequencies	10.1109/eucap.2016.7481378
+377989	Advanced techniques for the design of reflectarrays including crosspolar optimization	10.1109/nemo.2017.7964242
+378000	Efficient optimization of the phase diagram in digitally-controlled reflective cells
+378001	Improving convergence in crosspolar optimization of reflectarray antennas	10.23919/eucap.2017.7928091
+378003	An amplifying reconfigurable reflectarray element	10.1109/aps.2010.5561002
+378013	Dual-Band Circularly-Polarized Beam-Steerable Reflectarray for Satellite Applications in the Ku band	10.1109/ieeeconf35879.2020.9330014
+378020	Dual-polarized low loss reflectarray cells with MEMS-based dynamic phase control
+378052	Dual reflectarray antennas for contoured beam and beam scanning applications	10.23919/eucap.2017.7928597
+378094	Reflectarray Pattern Optimization for Advanced Wireless Communications	10.5772/intechopen.88909
+378130	Efficient General Reflectarray Design and Direct Layout Optimization with a Simple and Accurate Database Using Multiline	10.3390/electronics11020191
+378203	Analysis and Experimental Demonstration of Reflectarray Antennas in Quasi-Regular Lattices	10.1109/ojap.2023.3303468
+378233	3D-Printed Reflect-Transmit-Array Antenna With Modified Transmitarray Mode for RCS Reduction	10.1109/access.2025.3574052
+384010	A circularly polarized Dual-Gridded Reflector prototype with a meander-line circular polarizer	10.1109/aps.2012.6347980
+386022	Wideband Metamaterial Crossed-Arm Unit Cell for the Design of Beam-Scanning Circularly Polarized Reflectarray Antenna	10.1109/iws58240.2023.10222486
+388820	Ultra-wideband, true-time-delay, metamaterial-based reflectarray antenna	10.1109/usnc-ursi.2014.6955482
+395634	Fabrication of the amendatory one-dimensional photonic crystals for SHF reflector antennas	10.1364/acp.2009.fx5
+399994	Time Modulated Reflectarray Unit-Cells with Nonreciprocal Polarization Control	10.23919/eucap48036.2020.9135079
+409558	Design of a Polarization Reconfigurable PGMS Reflectarray Antenna	10.1109/incap47789.2019.9134622
+409725	A Single Feed Multi-Beam Folded Reflectarray Antenna Based on Metasurface	10.1109/apcap50217.2020.9246084
+410265	A 19×19 Screen Printed Flexible Membrane Reflectarray Based on 1-Bit Metasurface	10.1109/apcap56600.2022.10069743
+410346	Ultra-Wideband and High Efficiency Multi-Polarization 1-Bit Reflectarray Element for C, X and Ku Bands	10.1109/icmac64768.2025.11003224
+411130	A Beam-Scanning Metal-Only Folded Reflectarray Antenna	10.23919/eucap60739.2024.10501640
+411162	Ka-Band Low-Profile Circularly Polarized Liquid Crystal Folded Reflectarray Antenna	10.1109/lawp.2025.3605393
+412407	A Novel Method for Enhancement of Gain Bandwidth of a Hybrid 3-State Reconfigurable Reflectarray Metasurface Antenna	10.26866/jees.2025.5.r.316
+414156	A high gain and compact transmitarray antenna for Ku-band satellite communications	10.1080/02726343.2021.1962603
+414297	Low Thickness and Wideband Triple-Layered Transmitarray Unit-cell Design	10.1109/cama57522.2023.10352715
+414341	A Wide-Angle Scanning Phased Array Antenna Based on Transmitarrays	10.1109/icmmt52847.2021.9617947
+414374	Electronically Tunable Beam Scanning Reflectarray using Frequency Selective Surface	10.1109/ieeeconf35879.2020.9330192
+414415	A Circularly Polarized Folded Reflectarray Antenna for Ka-band Satellite Communications Uplinks	10.1109/iwem53379.2021.9790717
+414419	Low Profile High-Efficiency Transmitarray Antenna Based on Hybrid Frequency Selective Surface	10.1587/transcom.2020ebp3008
+414538	A circularly polarized folded reflectarray antenna for Ka-band satellite communications uplinks	10.1002/mop.33312
+414568	ULTRA-WIDEBAND REFLECTARRAY ANTENNA USING TWO LAYERS SQUARE-LOOP FREQUENCY SELECTIVE SURFACES	10.2528/pierc21120501
+414699	Frequency Selective Surface (FSS) Based Antenna Array Design for Satellites Capable of All Four Polarizations	10.1109/ectc51909.2023.00318
+415321	Recent Advances in Transparent Reflectarray Antennas	10.1109/access.2025.3607095
+424088	Reconfigurable Dual-band and Wide-band Spatially-fed Array Antennas
+431285	Reconfigurable Reflectarray Antenna with Circular Polarization-Switching Capability	10.5515/kjkiees.2024.35.3.185
+434623	An Angle-Multiplexed Multifocal Method for D-Band 2-D Beam-Scanning Transmitarray Leveraging 3-D Transmission Line Compo	10.1109/lawp.2024.3514615
+435460	OPTIMIZATION STRATEGIES FOR DUAL POLARIZED REFLECTARRAYS
+435506	Single-layer reflectarrays - Past, present and future	10.23919/eucap.2017.7928239
+435703	Progress in reflectarray antenna research: From enhanced frequency features to advanced radiation capabilities
+435776	Modeling and Design of a Folded Transmitarray Antenna on Quartz for Radiometric Applications	10.1109/usnc-ursi52151.2023.10237729
+435804	Fully-metallic 3D mmWave Reflectarray with independent polarization steering control	10.36227/techrxiv.170326706.65106731/v1
+435820	LHCP/RHCP reconfigurable transmitarray in Ka-band	10.1109/aps.2015.7305498
+435841	A 2-Bit Low-Profile Reconfigurable Ka-Band Transmitarray Fed by a 2×2 Conformal Array	10.1109/cama57522.2023.10352713
+435845	Cylindrical Near-Field Scanning of Bistatic Radar Cross Section for Reflectarray With Two-Dimensional Reflection	10.1109/isap53582.2022.9998746
+435852	Single-Layer Reflectarray Providing Broadband Linear-to-Circular Polarization Conversion	10.1002/mop.70144
+435876	Design of a flexible dielectric reflectarray antenna for THz applications
+435881	A 1-bit double-layer square slot element for reconfigurable transmitarray design	10.1109/aps.2016.7696029
+435945	Multi-beam Transmitarray Antennas for 5G Radio Access at Ka-Band	10.1109/iceaa.2019.8879014
+435954	A Design of 1-bit Broadband Multipolarization Reconfigurable Reflectarray Antenna in Ka band	10.1109/icmmt55580.2022.10022974
+435998	Advanced Optimization of an Isoflux Reflectarray	10.1109/nemo51452.2022.10038969
+436019	E-Band Multibeam Conformal Transmitarrays for Beyond 5G Wireless Networks	10.1109/isap53582.2022.9998591
+436050	A Derivation of Monostatic RCS of Reflectarray for Prediction of Bistatic RCS	10.1109/isap57493.2023.10388850
+436055	An Effective Solution for Designing Wideband 3-layer D-band Transmitarrays in PCB Technology	10.1109/iceaa.2019.8879063
+436065	An X-band Reconfigurable Reflectarray Antenna with Steerable Monopulse Patterns	10.23919/acess.2018.8669296
+436093	The parabolic-torus-phase reflectarray antenna	10.1109/usnc-ursi-nrsm.2014.6927952
+436148	Dual Bands and Dual Polarization Reflectarray for Millimeter Wave Application by Supercell Structure	10.1587/transcom.2022ebp3057
+436155	Multi-beam Conformal Transmitarray Synthesis for Advanced Wireless Systems	10.23919/eucap57121.2023.10132996
+436185	Conformal Transmitarray and Its Beam Scanning
+436192	Analysis and Design of Low-Profile Transmitarrays: The Role of Oblique Incidence	10.1109/lawp.2025.3561065
+436195	A Study of Reconfigurable Array Elements with a Single Switch Based on Three-Port Network Theory	10.1109/icmmt58241.2023.10277303
+436207	Characterization of a D-Band Active Transmitarray System for Efficient Point-to-Point Links	10.23919/eucap60739.2024.10500961
+436212	Design of a Reflectarray Fed by a Planar Leaky-Wave Antenna for 3U CubeSats	10.1109/ucmmt62975.2024.10737762
+436227	Reflectarray Engineering and Emerging Applications	10.1002/9781118846728.ch11
+436258	A Comparative Study on Ray-Tracing and Physical-Optics Methods for the Analysis of Transmitarray Antennas	10.23919/eucap63536.2025.10999620
+436340	Wideband Metal-only Reflectarray for Controlling Orthogonal Polarizations	10.36227/techrxiv.20196173.v1
+436384	Reflectarray element for beam scanning with polarization flexibility
+436666	Dual-band Terahertz reflectarray integrated on a silicon substrate
+436700	Novel Varactor-Loaded Phasing Line for Reflectarray Unit Cell with Large Reconfigurability Frequency Range	10.1007/978-3-319-16528-8_1
+436704	0.32 THz dual circularly polarized reflectarray	10.1364/cleopr.2020.c11b_3
+436728	A synthesis algorithm for microstrip reflectarrays design	10.1109/aps.2003.1217581
+436745	Circuit Models and Implementations of Electronically Tunable Reflectarray Elements	10.1109/iceaa.2007.4387493
+436756	Desarrollo, análisis y diseño de antenas tipo reflectarray	10.22201/fi.25940732e.2005.06n4.017
+436778	Dual-Polarized Reflectarray Cell for 5G Applications	10.23919/ursigass49373.2020.9232345
+436821	A balanced bridged-T reconfigurable array lens element	10.1109/aps.2011.5996803
+436853	A Reconfigurable Reflectarray Antenna Unit Cell	10.1109/ap-s/usnc-ursi47032.2022.9886085
+436879	An impedance surface-based method for designing wideband reflectarrays	10.1109/aps.2015.7305457
+437003	Study of artificial neural network capabilities for the analysis and design of shaped-beam reflectarrays	10.1109/eucap.2012.6205866
+437068	Preliminary Simulations of Spherical Reflectarrays in Dual Configuration for Satellite Antennas in Ka-Band	10.23919/eucap63536.2025.10999691
+437081	Further on ‘broadband electronically tunable reflection-based phase shifter for active-steering microwave reflectarray s	10.1080/09205071.2017.1291367
+437102	A confocal reflector for a reflectarray-based scanning system	10.1109/eucap.2016.7481688
+437109	Design of polarization-dependent reflectarray for terahertz waves	10.1109/iwat.2014.6958639
+437120	Frequency Agile Radial-Shaped Varactor-Loaded Reflectarray Cell	10.13164/re.2016.0253
+437138	Reflectarray Antenna Direct Optimization Using Surrogate Models with Several Geometrical Degrees of Freedom per Polariza	10.1109/nemo51452.2022.10038951
+437184	Preliminary Results of a Multibeam Reflectarray Antenna in Ka-band for LEO Satellites Constellations	10.23919/eucap53622.2022.9768988
+437197	Dual-Band Reflectarray-Based Electromagnetic Skin to Provide Millimeter-Wave Coverage in the 28/60-GHz Bands	10.23919/eucap60739.2024.10501542
+437201	Combining space time block coding and adaptive sectorization using an electronically tunable reflectarray	10.1109/vetecf.2005.1557933
+437210	Evaluation of Low-Cost Compact Multi-beam Reflectarray Antenna	10.23919/eucap57121.2023.10133590
+437240	Analysis of reflectors fed by reconfigurable array lenses	10.1109/eucap.2014.6901681
+437257	Concept of a stub-loaded reconfigurable reflectarray unit cell	10.1109/apmc.2017.8251439
+437276	Circularly and Linearly Polarized Planar Reconfigurable Active Array Antennas in Ka Band	10.23919/eucap48036.2020.9135467
+437300	Efficient Methods to Enhance the Bandwidths of Transmitarray Antennas	10.1109/iwat57102.2024.10535775
+437303	Electronically reconfigurable phase shifter for reflectarray applications at microwave bands	10.1109/eucap.2016.7481657
+437342	A Honeycomb Mesh-Type Reflectarray with High Optical Transparency for Millimeter-Wave Applications	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266592
+437411	A High Gain Switchable Beam Reflectarray Antenna for Sub-6 GHz MIMO Applications	10.1109/mapcon56011.2022.10047421
+437417	Circularly polarised broadband planar lightweight reflectarray with eligible pattern for satellite communications in Ku-	10.1049/iet-map.2016.0390
+437440	Broadband Dual-Linearly Polarized Reconfigurable Reflectarray for Beam-Steering and RCS Reduction	10.1109/lawp.2025.3619565
+437456	Proof of Concept Low-Loss Reconfigurable Reflectarray for Beam Steering	10.1109/antem.2018.8572898
+437480	High Resolution Synthetic Aperture Radar Based on Multiple Reflectarray Apertures	10.3390/electronics14193832
+437925	Microstrip reflectarray design at MWIR and NIR	10.1109/aps.2008.4619979
+438351	A Wideband Circularly Polarized Magneto-Electric Dipole Transmitarray Antenna	10.1109/isap53582.2022.9998862
+446576	Measurement method of axial ratio using only the reflection coefficient of waveguide circular polarizer	10.1587/comex.2019xbl0121
+446613	A K/Ka-Band Diplex Circularly Polarized Horn Antenna with High Isolation	10.1109/iceict55736.2022.9909443
+446658	Design of A Circular Polarized Ku/K-Band Feed System for Reflector Antenna	10.1109/icmmt49418.2020.9386449
+446779	Adjoint Optimization of Reflectarray Antennas in the Presence of Failures	10.1109/usnc-ursi52151.2023.10237693
+455816	Compact Antenna Test Range Using Offset Gregorian Antenna for Over 100 GHz Antennas and Metamaterial Reflectors	10.23919/amta58553.2023.10293342
+463623	New Technologies for Intelligent High-Resolution Sensing from Small Satellite Platforms: CREWSR and Video	10.1109/igarss52108.2023.10283300
+511920	A Hardware-Accelerated FDTD Solver for the Optimization and Design of a Wideband Beam-Steerable Reflectarray	10.1109/ap-s/cnc-usnc-ursi55537.2025.11266615
+521242	Design of 3D Printing Only-Dielectric Wideband Polarization Rotating Metasurface Reflectarray Antenna	10.12677/ja.2022.113005
+521679	Design of Reflectarray Antenna Based on Amplitude-Phase Metasurface and Convex Optimization	10.1109/aces-china56081.2022.10065261
+522444	Design of Tightly-Coupled-Dipole Transmitarray for Broadband CATR Application	10.1109/icmmt55580.2022.10022547
+523449	A Dual-Band Shared-Aperture Antenna based on Folded Transmitarray	10.1109/imws-amp62793.2024.10966694
+523765	Dual-band and Dual-polarized Folded Transmitarray Antenna with Low Profile Based on Metasurface	10.1109/iwem58222.2023.10234912
+523870	Wideband Circularly Polarized Folded Transmitarray Antenna Using Characteristic Mode Analysis	10.1109/ap-s/inc-usnc-ursi52054.2024.10686691
+524104	Low-cost Reflective Metasurface with Rotatable Unit Elements for 5G mmW Signal Enhancement	10.1109/isap57493.2023.10388888
+524167	Study on high-gain reflectarray antenna for X-band based on phase gradient ultra-thin surface structure	10.1109/ivec56627.2023.10157255
+524233	An Antenna-Filter-Antenna Enabled Dual-Band Dual-Circularly-Polarized Transmit-Array Antenna	10.1109/ucmmt58116.2023.10310614
+525050	Single-Layer Four-Band, Dual Linear Polarization Reflective Metasurface	10.1109/icicsp59554.2023.10390627
+525335	A Low-Profile 2-D Circularly Polarized Beam-Scanning Folded Reflectarray Antenna Based on Risley-Prism	10.23919/inc-usnc-ursi61303.2024.10632532
+526105	Design of Metasurface Cavity for Transmitarray and Open Resonator Antenna	10.1109/apmc60911.2024.10867780
+526363	Design of Circularly Polarized Folded Reflectarray Antenna at Ka-band	10.1109/apcap59480.2023.10470245
+526472	A Wideband Folded Reflectarray Antenna Using Single-Layer Polarization Conversion Elements	10.23919/aces-china66523.2025.11333011
+526646	One-Bit Two-Component-Controlled Dual-Polarized Unit Cell Design for Dual-Beam Reflectarray Antenna	10.1109/csrswtc67757.2025.11384481
+526896	Design of a Broadband Dual-Polarized Transmitarray Using a High-Isolation Feeding Antenna for Radar Applications	10.1109/isap62502.2024.10846285
+526991	Double-Layer Lightweight Linearly Polarized High-Gain Transmitarray Antenna Design at Ka-Band Based on Ultra-thin Kapton	10.23919/usnc-ursinrsm66067.2025.10906916
+527003	Experimental Verification of D-Plane Performance in a 1024-Element SATCOM Phased-Array Transmitter	10.1109/iws65943.2025.11177873
+527013	Wideband Circularly Polarized Filtering Folded Transmitarray with Enhanced Gain Bandwidth	10.1109/isemc68048.2025.11292318
+527019	A Single Layer Metasurface Based Reflectarray for X-Band Application	10.1109/iceic64972.2025.10879775
+527694	Ku-Band Low-Profile Dual-Circularly Polarized Planar Reflectarray	10.1109/isape62431.2024.10841043
+527987	A Novel Dual-Band Dual-Polarized Folded Reflectarray Antenna with Polarization Reconfigurable Metasurface	10.1109/iws65943.2025.11177821
+528089	Multi-Beam Radiation Intensity Control of a Reflectarray Antenna Using Unit Cell Arrangement	10.26866/jees.2026.2.r.352
+528342	A Novel Low-Profile Circularly Polarized Folded Transmitarray Antenna	10.1109/icmmt61774.2024.10672484
+528394	Dual-Band Dual-Polarized 1-bit Reconfigurable Reflectarray Metasurface Antenna	10.1109/tap.2025.3624248
+529387	Millimeter Wave Dual-function Low-side-lobe Multi-beam Reflectarray Antenna Based on Genetic Algorithm	10.1109/piers62282.2024.10618492
+530835	Realization and Validation of Wide-Band Two-Type Unit Cell Reconfigurable Metasurface Reflect Array Antenna at E-Band Fr	10.3390/app151910839
+530943	A Dual-Polarized High Gain Folded Transmit Array with Dual Array Centers	10.1109/apcap65837.2025.11210600
+531410	Compact, High-Efficiency Circularly Polarized Reconfigurable Transmitarray Antenna Based on Electromagnetic Modulator	10.1109/lawp.2025.3604864
+531827	Wideband and High-Gain Folded Transmit-Array Antenna Based on 3-Bit FPTP Metasurface	10.1002/mop.70205
+535092	Reflectarray Power Handling Capability Analysis	10.1109/ap-s/usnc-ursi47032.2022.9886714
+535248	1-bit Dual-band Transmission Array Based on 3-D Frequency Selective Surface	10.1109/apcap59480.2023.10470329
+535458	Wideband Frequency Selective Surface Based Transmitarray Antenna at X-Band	10.52549/ijeei.v8i3.1270
+535604	Dual-beam Transmitarray Based on Guided-Wave Frequency Selective Surface	10.1109/apcap59480.2023.10469709
+535651	X-band Rectangular to Square Waveguide Transition for Transmitarray Unit Cell Characterization	10.1109/cama47423.2019.8959547
+535794	A Dual-polarized Wideband Reconfigurable Reflected / Transmitted Filter Array Antenna Element	10.23919/isap47258.2021.9614388
+535893	Low-Profile Transmitarray Antenna with High Selective Gain Filtering Characteristic	10.1109/mape62875.2024.10813795
+535974	Direct Optimization of Quasi-Periodic Surfaces in Multi-Reflector Systems	10.1109/apusncursinrsm.2018.8609233
+536035	Frequency Scanning Reflectarray Antenna Utilizing Complementary Split-Ring Resonator Elements	10.1109/nemo62710.2025.11215184
+536078	A Unit Cell of Reconfigurable Reflectarray with 1-bit Phase-shifting and Amplitude-controlling Characteristics	10.1109/icmmt55580.2022.10023368
+536520	Antenna-Filter-Antenna-Based Structures in Transmit-Arrays and Frequency Selective Surfaces	10.7939/r3348gt8m
+537320	Ka-band Broadband, RCS-reduced Transmitarray Using Polarization Converter without Resistors	10.23919/isap63122.2025.11362115
+537907	Polarization and Frequency Selective Surface-Based Wideband Transmit-Reflect-Array Antenna	10.1109/lawp.2026.3654607
+537976	A Spherically Conformal Transmit-Array Antenna with High Gain and Steerable Beams	10.1109/imws-amp66175.2025.11136529
+538021	Dual-Band Transmitarray Architecture for Low-Profile Design	10.1109/iceaa65662.2025.11305841
+538268	A Ku/Ka-Band Broadband Folded Transmitarray Antenna for Satellite Communication Based on Polarization Conversion Units	10.1002/mop.70630
+538495	A Steerable Dual-Polarized Monopulse Reflector Antenna With Gap-Waveguide Adaptive Phase Shifters for E-Band Backhaul	10.1109/lawp.2025.3588191
+538677	Sub-Wavelength Unit-Cell for Ultra-Low F/D Ratio Transmitarray Antenna	10.1109/ojap.2025.3608341
+557248	Fabrication of the amendatory one-dimensional photonic crystals for SHF reflector antennas	10.1117/12.852017
+571318	Dual-Linearly Polarized Unit-Cell and Transmitarray at Ka-Band
+571459	Cellule déphaseuse 3-bit pour les antennes réseaux réflecteurs à double polarisation linéaire
+571487	Phase-shifting cell loaded with variable capacitances for dual linearly polarized reflectarrays	10.1049/el.2012.2677
+571573	Crosspolar Optimization in Reflectarray Antennas for DBS missions
+571590	Comparison of Different Approaches in Reflectarray Synthesis Based on Intersection Approach
+571596	Survey on main concepts used for reflectarray antennas, capabilities and potential applications - ACE2 WP2-4-2 Milestone
+571617	Evaluation of the Impact of the Angle of Incidence Discretization in Surrogate Models of Periodic Cells in Reflectarray 
+572010	Circuit-based synthesis of a reflectarray	10.1109/apusncursinrsm.2017.8072631
+572103	Wideband and beam-scanning reflectarrays	10.1109/iwat.2015.7365307
+572232	Triple-layer transmitarray antenna designs	10.1109/usnc-ursi-nrsm.2014.6927953
+572255	Metal-Only Reflectarray Generating Two Independent Beams with Orthogonal Linear Polarizations	10.1109/ap-s/usnc-ursi47032.2022.9886622
+572495	Time-delay reflector for time-domain pulse splitting	10.1109/lapc.2014.6996338
+572588	Broadband high gain triple-layer transmitarray antenna	10.1109/aps.2014.6904962
+572596	350 GHz holographic surface for single- and multi-focusing	10.1109/usnc-ursi.2015.7303420
+572603	A study of the specular reflection effect in sub-reflectarray designs	10.1109/aps.2016.7696420
+572619	Reconfigurable Reflectarray Antenna
+572661	A Broadband Low Profile Transmitarray Based on SIW Structures	10.1109/piers55526.2022.9793259
+572689	Experimental Characterization of a Low-Profile 37-dBi Gain Transmitarray for Backhauling at E-Band	10.1109/usnc-ursi52151.2023.10238223
+572710	Antenna for Free Space-coupled Third-order Sub-harmonic Coherent Detector Array in the 300 GHz Band	10.1109/irmmw-thz57677.2023.10298910
+572749	Wide-angle reflectarray controllable by rotational and tilt angles for 28GHz communication systems	10.1587/comex.2022xbl0173
+572797	E-band Wide-Angle Multi-Beam Shaped Transmitarray	10.1109/aps/ursi47566.2021.9704605
+572922	A 1-Bit Dual-Band Reconfigurable Reflectarray Element with Independent Phase Control	10.1109/icmmt65948.2025.11188767
+572958	DUAL-ANNULAR SLOT PHASE-SHIFTING CELL LOADED WITH MEMS SWITCHES FOR RECONFIGURABLE REFLECTARRAYS
+573026	Design of Transmitarray Based on Optimization Algorithm for Compact Antenna Test Range	10.1109/piers62282.2024.10618612
+573262	Metal-Only Reflect-Transmit-Array Unit Cell with Polarization-Dependent Performance	10.23919/eucap57121.2023.10133394
+573266	Conformal Transmitarrays	10.1002/9781119712947.ch6
+573285	Low-cost metal-only transmit array antennas at Ka band	10.1109/lawp.2019.2913571
+573336	Shaping the Sub-Reflector of a Ring Focus Antenna for Tailored Beam Width Applications	10.23919/eucap60739.2024.10501232
+573457	Comparison Between Analytic Derivative and the Technique of Differential Contributions in Reflectarray Phase-Only Synthe
+573491	Beam Steering Range Enhancement of Bifocal Reflectarray Using Irregular Distribution of Meta-atoms	10.23919/eucap60739.2024.10501238
+573549	A Novel 2-bit Reconfigurable Folded Transmitarray Antenna With Low Profile and High Aperture Efficiency	10.1109/tap.2025.3613524
+573558	Analysis and Recovery Optimization of Sporadic Reflectarray Phase Failures Based on Array Factors	10.1109/past49659.2022.9974978
+573606	Investigation of a miniaturized reflectarray antenna radiating in unusually tilted directions	10.1002/mop.31262
+573715	Ultralow-Power-Consumption Reconfigurable Reflectarray Antenna for Beam Scanning and Phase, Amplitude, and Polarization 	10.1109/tap.2025.3641217
+574344	Final report on reflectarrays technology- ACE2 WP2-4-2 Deliverable D2, Progetto di ricerca internazionale ACE (Antenna C
+574886	Efficient MoM analysis of multilayered periodic arrays of stacked rectangular patches. Application in the design of refl
+574924	Equivalent Circuit Modeling of Active Reflectarray Element with Varactor Loaded Radial Phasing Line	10.1007/978-3-319-31307-8_35
+575046	Overlapped Feeds to Increase the Edge of Coverage Gain in Multi-Beam Re∞ector Antennas	10.1109/aps.2007.4396835
+575154	Design of Advanced Reflectarrays and Their Application in Future Antenna Systems	10.1109/apcap47827.2019.9472015
+575165	New developments in reflectarray research at the Communications Research Centre Canada (CRC)	10.1109/antem.2012.6262308
+575290	Design and Fabrication of a 3D Printed Double-layered 1THz All-dielectric Transmitarray	10.1109/apcap62011.2024.10881874
+575297	Printed reflectarrays as versatile solution for multibeam applications	10.1109/aps.2004.1329181
+575302	A 145GHz reconfigurable pillbox transmitarray design	10.1109/icmmt58241.2023.10277460
+575332	On the Sources Reconstruction Method application for a reflectarray antenna characterization
+575411	Estudio de reflectarray multihaz para aplicaciones de satélite en banda Ka utilizando discriminación en frecuencia
+575468	Single-layer Polarizing Reflectarray Unit Cell Designs Based on a PSO-driven Optimizer	10.1109/usnc-ursi52151.2023.10237943
+575486	Design of a Dual Polarized Amplifying Reflectarray Element	10.1109/mapcon61407.2024.10923324
+575559	Terahertz broadband reflectarray with parallel elliptical dipoles	10.1109/apcap.2015.7374287
+575615	Phase synthesis of reflectarray subreflector in dual-reflector configuration for beam scanning applications
+575687	Terahertz Focusing Reflectarray with Enhanced Bandwidth	10.1109/irmmw-thz.2018.8510345
+575790	Efficient and Accurate Modeling of Reflectarray Unit Cells Using SVMs	10.1109/apusncursinrsm.2018.8608724
+575815	Novel reflectarry for beam steering	10.1109/nrsc.2005.193982
+575854	ARCO: resumen de un proyecto en colaboración sobre tecnología de antenas
+575930	Study of Different Multi-Beam Reflectarray Configurations
+576060	Compact Beam-Scanning Reflectarray Antenna with SLL Reduction Using In-Plane Panel Translations	10.3390/app15084244
+576095	Low-Profile 3D Printed Transmit-array for Wide-Angle Beam Scanning at Ka-Band	10.1109/iceaa57318.2023.10297910
+576127	Machine Learning-Based Surrogate Modelling of Reflectarray Unit Cell in a 4-D Parallelotope-Shaped Domain	10.1109/mocast57943.2023.10176532
+576140	Wideband high-gain beam-steerable reflectarray for millimeter-wave non-terrestrial networks	10.1088/1402-4896/ae0b09
+576150	Wide Gain Bandwidth Beam-Steering Transmitarray Utilizing Additive Manufacturing and Metal Machining for Satellite Commu	10.1002/mop.70386
+576153	Mechanical Beam Steering Reflectarray Antennas Using Focal Arc Geometries: Performance and Limitations	10.23919/eucap63536.2025.10999467
+576161	Support Vector Machines to Accelerate Reflectarray Analysis and Optimization	10.1049/cp.2018.0863
+576209	Efficient Modeling of Multi-Purpose Dual-Band Reflectarray Cells Using Support Vector Regression	10.1109/iceaa65662.2025.11305859
+576389	Wirelessly Controllable Reflectarray Antenna	10.23919/eucap57121.2023.10133056
+576434	Polarization reconfigurable transmitarray antenna utilizing single-layer Huygen element for Ku-band satellite communicat	10.1002/dac.5866
+576438	Alternating Generalized Projection Method for Satellite Reflectarray Synthesis with Sequential Stages of Different Illum	10.3390/app15010181
+576467	Bifocal Single Reflectarrays with Application to Multibeam Satellite Antennas	10.23919/inc-usnc-ursi61303.2024.10632397
+576571	Design of Broadband Low-Profile Transmitarrays at Ka-Band With High-Permittivity 3-D-Printed Materials	10.1109/tap.2025.3597360
+576577	1-Bit Elliptical Slot-based Reconfigurable Reflectarray Antenna for Stripmap and Spotlight Synthetic Aperture Radar Appl	10.1109/tap.2026.3683250
+576608	Analytical Synthesis of 2-D Flat-Top Beam and Its Application on 2-D Beam-Steerable Transmitarray Antenna in the 25-GHz 	10.1109/tap.2025.3634236
+576627	Dual Band Liquid Crystal-based Single Layer Reconfigurable Reflectarray Antenna for Single Linear Polarization at Ka Ban	10.36227/techrxiv.175790833.33276588/v1
+576638	Wirelessly Controllable Modular Reflectarray for Satellite High-Gain Earth Observation and Communication Antennas	10.1109/maes.2026.3674109
+576643	3D Reflectarray Antenna Design for Ku Application using 3D Printer Technology	10.1109/access.2026.3700326
+576660	Design and optimization of reflectarray antennas
+576694	Contribution to the analysis and design of transmitarray lenses = Contribución al análisis de lentes tipo transmitarray	10.20868/upm.thesis.2978
+578255	Infrared focusing mirror based on multilevel reflectarray
+587011	A 3D-Printed Bi-Material Bragg-Based Reflectarray Antenna	10.3390/s24206512
+594890	1-Bit reconfigurable reflectarray antenna with T-shaped parasitic structure	10.1049/mia2.12542
+604381	Improved design of a wide-band reconfigurable reflectarray unit with loaded SPP structure	10.1117/12.2624847
+605823	A Multi-polarized Reflectarray Antenna Employing Planar Magnetoelectric Dipole Elements	10.1109/piers62282.2024.10618617
+608818	Robust Reflectarray Healing Enabled by Adjoint Optimization	10.23919/usnc-ursinrsm66067.2025.10906884
+609538	Reconfigurable Dual-Band Circular Polarizer Design	10.5515/kjkiees.2019.30.7.549
+609540	Evaluation method of axial ratio using only the reflection coefficient of waveguide circular polarizer	10.1587/comex.2019xbl0121
+610096	Compact Dual-Frequency Dual-Circularly Polarized Feed for Ku-Band Satellite Communication Applications	10.1002/mop.70368
+610529	Multi-objective Optimization Design of Reflective Dual-band Linear-circular Polarizer Based on Surrogate Method	10.1109/piers62282.2024.10618461

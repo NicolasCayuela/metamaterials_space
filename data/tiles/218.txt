@@ -1,0 +1,1141 @@
+101	Deep learning with coherent nanophotonic circuits	10.1038/nphoton.2017.93
+606	11 TOPS photonic convolutional accelerator for optical neural networks	10.1038/s41586-020-03063-0
+1290	Deep physical neural networks trained with backpropagation	10.1038/s41586-021-04223-6
+1304	Photonic analog-to-digital converters.	10.1364/ofc.2009.omi1
+1717	An on-chip photonic deep neural network for image classification	10.1038/s41586-022-04714-0
+2408	Training of photonic neural networks through in situ backpropagation and gradient measurement	10.1364/optica.5.000864
+2741	Training of Photonic Neural Networks through In Situ Backpropagation	10.1364/optica.5.000864
+2855	Photonic ADC: overcoming the bottleneck of electronic jitter.	10.1364/oe.20.004454
+3021	Large-Scale Optical Neural Networks based on Photoelectric Multiplication	10.1103/physrevx.9.021032
+3614	Photonic time-stretched analog-to-digital converter: fundamental concepts and practical considerations	10.1109/jlt.2003.821731
+4273	Reinforcement Learning in a large scale photonic Recurrent Neural Network	10.1364/optica.5.000756
+5946	Photonic time stretch and its application to analog-to-digital conversion	10.1109/22.775471
+6010	Large-scale photonic chiplet Taichi empowers 160-TOPS/W artificial general intelligence	10.1126/science.adl1203
+6124	Microcomb-based integrated photonic processing unit	10.1038/s41467-022-35506-9
+7230	Single-chip photonic deep neural network with forward-only training	10.1038/s41566-024-01567-z
+8045	A Review of Optical Neural Networks	10.1109/access.2020.2987333
+12198	All optical 2-bit analog to digital converter using photonic crystal based cavities	10.1007/s11082-016-0880-8
+13567	A Novel Proposal for All Optical Analog-to-Digital Converter Based on Photonic Crystal Structures	10.1109/jphot.2017.2690362
+14312	Performance of a time- and wavelength-interleaved photonic sampler for analog-digital conversion	10.1109/68.784241
+14698	Higher-dimensional processing using a photonic tensor core with continuous-time data	10.1038/s41566-023-01313-x
+14959	Backpropagation-free training of deep physical neural networks	10.1126/science.adi8474
+15054	Si Microring Resonator Crossbar Array for On-Chip Inference and Training of the Optical Neural Network	10.1021/acsphotonics.1c01777
+15303	Theory of neuromorphic computing by waves: machine learning by rogue waves, dispersive shocks, and solitons	10.1103/physrevlett.125.093901
+15511	Photonic subsampling analog-to-digital conversion of microwave signals at 40-GHz with higher than 7-ENOB resolution.	10.1364/oe.16.016509
+17771	Photonic perceptron based on a Kerr microcomb for high-speed, scalable, optical neural networks	10.1002/lpor.202000070
+19042	Photonic multiplexing techniques for neuromorphic computing	10.1515/nanoph-2022-0485
+20762	Efficient On-Chip Training of Optical Neural Networks Using Genetic Algorithm	10.1021/acsphotonics.1c00035
+21584	An Optical Frontend for a Convolutional Neural Network	10.1364/ao.58.003179
+21688	Optical frontend for a convolutional neural network	10.1364/ao.58.003179
+22659	Physical deep learning with biologically inspired training method: gradient-free approach for physical hardware	10.1038/s41467-022-35216-2
+23648	Successive approximation-like 4-bit full-optical analog-to-digital converter based on Kerr-like nonlinear photonic cryst	10.1016/j.physe.2016.04.007
+25109	Photonic analog-to-digital converter using soliton self-frequency shift and interleaving spectral filters.	10.1364/ol.28.000986
+30534	High-performance photonic analogue-digital converter	10.1049/el:19971443
+30537	Photonic analog-to-digital conversion	10.1007/978-3-540-44408-4
+31380	Photonic Generation of Microwave Waveforms Based on a Polarization Modulator in a Sagnac Loop	10.1109/jlt.2014.2312819
+32558	130-GSa/s photonic analog-to-digital converter with time stretch preprocessor	10.1109/68.998725
+32579	Ultrawide-band photonic time-stretch a/D converter employing phase diversity	10.1109/tmtt.2005.845757
+33137	Time interleaved optical samplingfor ultra-high speed A/D conversion	10.1049/el:19981428
+33664	Reduced Cost Photonic Instantaneous Frequency Measurement System	10.1109/lpt.2008.927895
+37772	ASP Vision: Optically Computing the First Layer of Convolutional Neural Networks Using Angle Sensitive Pixels	10.1109/cvpr.2016.104
+37955	A Compact Butterfly-Style Silicon Photonic-Electronic Neural Chip for Hardware-Efficient Deep Learning	10.1021/acsphotonics.2c01188
+39358	Dual adaptive training of photonic neural networks	10.1038/s42256-023-00723-4
+40779	Deep-learning-powered photonic analog-to-digital conversion	10.1038/s41377-019-0176-4
+40906	Electrically programmable phase-change photonic memory for optical neural networks with nanoseconds in situ training cap	10.1117/1.ap.5.4.046004
+41672	Si microring resonator crossbar array for on-chip inference and training of optical neural network	10.1021/acsphotonics.1c01777
+41805	Two bit optical analog-to-digital converter based on photonic crystals.	10.1364/oe.14.007966
+43421	Toward a 100-Gsample/s photonic A-D converter	10.1109/68.914332
+43553	PCNNA: A Photonic Convolutional Neural Network Accelerator	10.1109/socc.2018.8618542
+44106	Electronic Bottleneck Suppression in Next-Generation Networks with Integrated Photonic Digital-to-Analog Converters	10.1002/adpr.202000033
+44328	Time-warp correction and calibration in photonic time-stretch analog-to-digital converter.	10.1364/ol.33.002674
+46117	Single chip photonic deep neural network with accelerated training	10.48550/arxiv.2208.01623
+47060	On-Chip Optical Convolutional Neural Networks	10.48550/arxiv.1808.03303
+47711	Efficient training and design of photonic neural network through neuroevolution	10.1364/oe.27.037150
+48055	Fully nonlinear neuromorphic computing with linear wave scattering	10.1038/s41567-024-02534-9
+48959	Optical quantizing and coding for ultrafast A/D conversion using nonlinear fiber-optic switches based on Sagnac interfer	10.1364/opex.13.004296
+49702	All-optical analog-to-digital converters based on cascaded 3-dB power splitters in 2D photonic crystals	10.1016/j.ijleo.2014.08.030
+49709	Jitter-limited photonic analog-to-digital converter with 7 effective bits for wideband radar applications	10.1109/radar.2013.6586075
+50788	Compensation of multi-channel mismatches in high-speed high-resolution photonic analog-to-digital converter.	10.1364/oe.24.024061
+52249	A photonic analog-to-digital conversion scheme using Mach-Zehnder modulators with identical half-wave voltages.	10.1364/oe.16.000567
+52350	4$,times,$2.5 GHz Repetitive Photonic Sampler for High-Speed Analog-to-Digital Signal Conversion	10.1109/lpt.2004.823696
+54564	Photonic analog-to-digital conversion	10.1109/leosst.2005.1528067
+54682	Single-sideband modulation in photonictime-stretch analogue-to-digital conversion	10.1049/el:20010046
+55626	Ultrafast dynamic machine vision with spatiotemporal photonic computing	10.1126/sciadv.adg4391
+55862	Optical coding scheme using optical interconnection for high sampling rate and high resolution photonic analog-to-digita	10.1364/oe.15.015812
+56640	ROBIN: A Robust Optical Binary Neural Network Accelerator	10.1145/3476988
+56643	Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator	10.1109/hpca57654.2024.00059
+56755	Photonic microwave waveforms generation based on time-domain processing.	10.1364/oe.23.019442
+57097	Single-sideband modulation in photonic time-stretch analogue-to-digital conversion	10.1049/el:20010046
+58687	Ultra-low jitter modelocking of Er-fibre laserat 10 GHz and its applicationin photonic sampling for analogue-to-digital 	10.1049/el:20010066
+59655	Quantization-aware training for low precision photonic neural networks	10.1016/j.neunet.2022.09.015
+59933	4/spl times/2.5 GHz repetitive photonic sampler for high-speed analog-to-digital signal conversion	10.1109/lpt.2004.823696
+60558	Machine Learning Without a Processor: Emergent Learning in a Nonlinear Electronic Metamaterial	10.1073/pnas.2319718121
+60941	Five-bit parallel operation of optical quantization and coding for photonic analog-to-digital conversion.	10.1364/oe.19.016106
+61374	Demonstration of time interweaved photonic four-channel WDM sampler for hybrid analogue-digital converter	10.1049/el:19990041
+61555	Demonstration of time interweaved photonic four-channelWDMsampler for hybrid analogue-digital converter	10.1049/el:19990041
+62370	Integrated photonic neural network based on silicon metalines.	10.1364/oe.404386
+63968	Generation of triangular waveforms based on a microwave photonic filter with negative coefficient.	10.1364/oe.22.014993
+65520	Resolution upgrade toward 6-bit optical quantization using power-to-wavelength conversion for photonic analog-to-digital	10.1364/ol.38.004864
+65625	Efficient On-Chip Learning for Optical Neural Networks Through Power-Aware Sparse Zeroth-Order Optimization	10.1609/aaai.v35i9.16928
+68042	18 wavelengths 839Gs/s optical sampling clock for photonic A/D converters	10.1364/oe.18.021162
+69165	Experimental realization of convolution processing in photonic synthetic frequency dimensions	10.1126/sciadv.adi4956
+69461	Effects of crosstalk in demultiplexers for photonic analog-to-digital converters	10.1109/50.917890
+69508	Tera-sample per second real-time waveform digitizer	10.1063/1.2142087
+69539	Photonic Digital-to-Analog Converter Based on Summing of Serial Weighted Multiwavelength Pulses	10.1109/lpt.2008.2007502
+70738	Demonstration of a Large Stretch-Ratio $({\rm M}=41)$ Photonic Analog-to-Digital Converter With 8 ENOB for an Input Sign	10.1109/lpt.2012.2198881
+70952	L2ight: Enabling On-Chip Learning for Optical Neural Networks via Efficient in-situ Subspace Optimization	10.48550/arxiv.2110.14807
+70968	Human emotion recognition with a microcomb-enabled integrated optical neural network	10.1515/nanoph-2023-0298
+72829	SqueezeLight: Towards Scalable Optical Neural Networks with Multi-Operand Ring Resonators	10.23919/date51398.2021.9474147
+74582	18 wavelengths 83.9Gs/s optical sampling clock for photonic A/D converters.	10.1364/oe.18.021162
+76704	Photonic preprocessor for analog-to-digital-converter using a cavity-less pulse source.	10.1364/oe.20.00b419
+78653	10-GS/s 5-bit Real-Time Optical Quantization for Photonic Analog-to-Digital Conversion	10.1109/lpt.2012.2188503
+80982	Digital broadband linearization technique and its application to photonic time-stretch analog-to-digital converter.	10.1364/ol.36.001077
+81075	Highly Linear Broadband Photonic-Assisted Q-Band ADC	10.1109/jlt.2015.2408551
+81244	TRON: Transformer Neural Network Acceleration with Non-Coherent Silicon Photonics	10.1145/3583781.3590259
+83415	Effects of the photonic sampling pulse width and the photodetection bandwidth on the channel response of photonic ADCs.	10.1364/oe.24.000924
+83453	Photonic Generation of a Phase-Coded Chirp Microwave Waveform With Increased TBWP	10.1109/lpt.2017.2717698
+83616	Spatially varying nanophotonic neural networks	10.1126/sciadv.adp0391
+83622	Photonic advantage of optical encoders	10.1515/nanoph-2023-0579
+86006	Microwave Photonic Frequency Conversion With High Conversion Efficiency and Elimination of Dispersion-Induced Power Fadi	10.1109/jphot.2016.2571959
+86181	Photonic Convolutional Neural Networks Using Integrated Diffractive Optics	10.1109/jstqe.2020.2982990
+86701	Time-bandwidth product of the photonic time-stretched analog-to-digital converter	10.1109/tmtt.2003.814313
+86785	Photonic Bandwidth Compression Front End for Digital Oscilloscopes	10.1109/jlt.2009.2030519
+87579	Understanding delta-sigma data converters	10.1002/9781119258308
+87975	Quantum-limited stochastic optical neural networks operating at a few quanta per activation	10.1038/s41467-024-55220-y
+91122	Analog nanophotonic computing going practical: silicon photonic deep learning engines for tiled optical matrix multiplic	10.1515/nanoph-2022-0423
+91361	Wideband Photonic Compressive Sampling System	10.1109/jlt.2016.2532800
+91397	Integrated source-free all optical sampling with a sampling rate of up to three times the RF bandwidth of silicon photon	10.1364/oe.27.029972
+91606	Control-free and efficient integrated photonic neural networks via hardware-aware training and pruning	10.1364/optica.523225
+92130	Electronic photonic integrated circuits for high speed, high resolution, analog to digital conversion	10.1117/12.655762
+92188	Photonic analog-to-digital conversion with electronic-photonic integrated circuits	10.1117/12.767926
+94404	Broadband high-resolution microwave frequency measurement based on low-speed photonic analog-to-digital converters.	10.1364/oe.25.002355
+94524	Photonic Convolution Neural Network Based on Interleaved Time-Wavelength Modulation	10.1109/jlt.2021.3076070
+94567	Forward-Forward Training of an Optical Neural Network	10.48550/arxiv.2305.19170
+94577	Event-driven adaptive optical neural network	10.1126/sciadv.adi9127
+95180	Experimental Demonstration of a Photonic Analog-to-Digital Converter Architecture With Pseudorandom Sampling	10.1109/lpt.2008.2007747
+97021	A Silicon Photonic Accelerator for Convolutional Neural Networks with Heterogeneous Quantization	10.1145/3526241.3530364
+97281	Photonic microwave waveform generation based on phase modulation and tunable dispersion.	10.1364/oe.24.012524
+97320	Photonic Generation of Triangular Pulses Based on Phase Modulation and Spectrum Manipulation	10.1109/jphot.2016.2522089
+97592	Photonic neuromorphic architecture for tens-of-task lifelong learning	10.1038/s41377-024-01395-4
+98210	A Photonic Analog-to-Digital Converter Based on an Unbalanced Mach-Zehnder Quantizer	10.1364/oe.18.014598
+99753	High-Throughput Multichannel Parallelized Diffraction Convolutional Neural Network Accelerator	10.1002/lpor.202200213
+100257	Integrated Multifrequency Recognition and Downconversion Based on Photonics-Assisted Compressive Sampling	10.1109/jphot.2012.2195482
+100344	Photonic analog-to-digital conversion with equivalent analog prefiltering by shaping sampling pulses.	10.1364/ol.41.002779
+100631	Sophisticated deep learning with on-chip optical diffractive tensor processing	10.48550/arxiv.2212.09975
+103669	Digital Radio over Fibre for Future Broadband Wireless Access Network Solution	10.1109/icwmc.2010.32
+103809	Analysis of Performance Optimization for a Microwave Photonic Filter Based on Stimulated Brillouin Scattering	10.1109/jlt.2017.2740948
+104716	Characterization of the jitter in a mode-locked Er-fiber laser and its application in photonic sampling for analog-to-di	10.1109/jlt.2004.832425
+104727	Incoherent photonic digital-to-analogue converter based on broadband optical source	10.1049/el:20071784
+104997	Influence of the sampling clock pulse shape mismatch on channel-interleaved photonic analog-to-digital conversion	10.1364/ol.43.003530
+107519	Multidimensional Convolution Operation with Synthetic Frequency Dimensions in Photonics	10.1103/physrevapplied.18.034088
+107565	Programmable low-threshold optical nonlinear activation functions for photonic neural networks.	10.1364/ol.451287
+107623	Towards a high-density photonic tensor core enabled by intensity-modulated microrings and photonic wire bonding	10.1038/s41598-023-27724-y
+107629	Robust Architecture-Agnostic and Noise Resilient Training of Photonic Deep Learning Models	10.1109/tetci.2022.3182765
+110729	Dual frequency comb assisted analog-to-digital conversion	10.1364/ol.45.000173
+110897	Photonic Time-Stretched Analog-to-Digital Converter Amenable to Continuous-Time Operation Based on Polarization Modulati	10.1109/jlt.2011.2165937
+111031	Below 100-fs Timing Jitter Seamless Operations in 10-GSample/s 3-bit Photonic Analog-to-Digital Conversion	10.1109/jphot.2015.2425878
+111286	Transferable learning on analog hardware	10.1126/sciadv.adh3436
+111371	Universal Linear Optics Revisited: New Perspectives for Neuromorphic Computing With Silicon Photonics	10.1109/jstqe.2022.3228318
+112244	Photonic analog-to-digital converters A tutorial	10.1364/ofc.2009.omi1
+113835	Dual Frequency Comb Assisted Analog-to-Digital Conversion of Subcarrier Modulated Signals	10.1364/ol.45.000173
+114875	Proposal for photonic quantization with differential encoding using a phase modulator and delay-line interferometers.	10.1364/ol.36.001629
+115071	Full-duty triangular pulse generation based on a polarization-multiplexing dual-drive Mach-Zehnder modulator.	10.1364/oe.24.028606
+115423	Equalization of a 10 Gbps IMDD signal by a small silicon photonics time delayed neural network	10.1364/prj.483356
+116111	High-linearity 208-MS/s photonic analog-to-digital converter using 1-to-4 optical time-division demultiplexers	10.1109/68.930424
+118865	Simplified 2-bit photonic digital-to-analog conversion unit based on polarization multiplexing	10.1117/1.oe.55.3.031115
+118950	11 Tera-FLOP per Second Photonic Convolutional Accelerator for Deep Learning Optical Neural Networks	10.36227/techrxiv.13238423
+119266	Photonic Generation of Triangular Waveform Utilizing Time-Domain Synthesis	10.1109/lpt.2015.2438316
+119632	Integrated photonic convolution acceleration core for wearable devices	10.29026/oes.2023.230017
+119635	Reconfigurable Low-Threshold All-Optical Nonlinear Activation Functions Based on an Add-Drop Silicon Microring Resonator	10.1109/jphot.2022.3219246
+119653	Integrated photonic encoder for low power and high-speed image processing	10.1038/s41467-024-48099-2
+120956	Photonic Microwave Waveforms Generation Based on Frequency and Time-Domain Synthesis	10.1109/access.2018.2842250
+123719	CMOS-compatible 2-bit optical spectral quantization scheme using a silicon-nanocrystal-based horizontal slot waveguide	10.1038/srep07177
+123774	All-optical analog comparator	10.1038/srep31903
+125048	Photonic analog-to-digital conversion by distributed phase modulation	10.1109/68.896350
+125072	Photonic Analog-To-Digital Conversion by use of Nonlinear Fabry-Perot Resonators.	10.1364/ao.40.000240
+125297	High speed analog-to-digital conversion with silicon photonics	10.1117/12.808952
+125586	Simultaneous Microwave Photonic Analog-to-Digital Conversion and Digital Filtering	10.1109/lpt.2018.2789587
+125733	Photonic generation of flexible ultra-wide linearly-chirped microwave waveforms	10.1364/oe.446788
+128444	Novel Bipolar Photonic Digital-to-Analog Conversion Employing Differential Phase Shift Keying Modulation and Balanced De	10.1109/lpt.2012.2228258
+128656	Hardware Beyond Backpropagation: a Photonic Co-Processor for Direct Feedback Alignment
+128833	Ultra-fast all-optical ADC using nonlinear ring resonators in photonic crystal microstructure	10.1007/s11082-021-02769-3
+128864	Large-scale photonic natural language processing	10.48550/arxiv.2208.13649
+128866	Recurrent neural networks achieving MLSE performance for optical channel equalization.	10.1364/oe.423103
+128906	Recent advances on all-optical photonic crystal analog-to-digital converter (ADC)	10.1007/s11082-022-03568-0
+129891	InP-HBT optoelectronic integrated circuits for photonic analog-to-digital conversion	10.1109/gaas.2000.906264
+129899	Photonic analog-to-digital conversion techniques using semiconductor saturable absorbers	10.1117/12.391915
+133188	Experimental Study on a 4-b Serial Optical Digital to Analog Convertor	10.1109/jphot.2018.2818126
+134150	Diffraction-Driven Parallel Convolution Processing with Integrated Photonics	10.1002/lpor.202400972
+135027	A photonic wideband analog-to-digital converter	10.1109/aero.2001.931376
+135574	Photonic analog-to-digital conversion using a red frequency chirp in a semiconductor optical amplifier	10.1364/ol.43.002272
+138430	Multimode interference coupler based photonic analog-to-digital conversion scheme.	10.1364/ol.37.003699
+138831	Photonic integrator for A/D conversion	10.1117/12.860736
+139281	Simultaneous generation of ultra-wideband LFM and phase-coded LFM microwave waveforms based on an improved frequency-swe	10.1016/j.optcom.2019.124938
+139410	Programmable low-power consumption all-optical nonlinear activation functions using a micro-ring resonator with phase-ch	10.1364/oe.476110
+139435	Integrated Silicon Photonic Reservoir Computing With PSO Training Algorithm for Fiber Communication Channel Equalization	10.1109/jlt.2023.3270025
+139537	High-performance end-to-end deep learning IM/DD link using optics-informed neural networks.	10.1364/oe.487209
+139593	Asymmetrical estimator for training encapsulated deep photonic neural networks	10.1038/s41467-025-57459-5
+140889	An improved photonic analog-to-digital conversion scheme using Mach-Zehnder modulators with identical half-wave voltages	10.1016/j.optcom.2018.04.081
+141330	11 Tera-FLOP/s photonic convolutional accelerator for optical neural networks	10.31219/osf.io/vqt4s
+144915	Experimental demonstration of arbitrary waveform generation by a 4-bit photonic digital-to-analog converter	10.1016/j.optcom.2016.08.083
+145040	Variance Preserving Initialization for Training Deep Neuromorphic Photonic Networks with Sinusoidal Activations	10.1109/icassp.2019.8682218
+145237	RF-photonic deep learning processor with Shannon-limited data movement	10.1126/sciadv.adt3558
+145306	320 GHz Analog-to-Digital Converter Exploiting Kerr Soliton Combs and Photonic-Electronic Spectral Stitching	10.1109/ecoc52684.2021.9606090
+145322	PhotoFourier: A Photonic Joint Transform Correlator-Based Neural Network Accelerator	10.1109/hpca56546.2023.10070931
+145384	Analysis of Bandwidth Reduction and Resolution Improvement for Photonics-Assisted ADC	10.1109/jlt.2023.3279876
+146749	All-optical M-ary ASK signal demultiplexer based on a photonic analog-to-digital conversion.	10.1364/oe.15.017025
+150831	Pruning Coherent Integrated Photonic Neural Networks	10.1109/jstqe.2023.3242992
+150836	Mixed-precision quantization-aware training for photonic neural networks	10.1007/s00521-023-08848-8
+150877	A time-domain photonic arbitrary waveform generator.	10.1364/oe.20.012631
+151369	Towards On-Chip Optical FFTs for Convolutional Neural Networks	10.1109/icrc.2017.8123675
+151922	Easily Scalable Photonic Tensor Core Based on Tunable Units with Single Internal Phase Shifters	10.1002/lpor.202300001
+151937	Tensor-Compressed Back-Propagation-Free Training for (Physics-Informed) Neural Networks	10.48550/arxiv.2308.09858
+151970	Fundamentals and recent developments of free-space optical neural networks	10.1063/5.0215752
+153196	Differential photonic time-stretch analog-to-digital converter
+153249	Weighted, summing photonic digital-to-analogue converter	10.1049/el:20063429
+153280	Photonic analog-to-digital converters: fundamental and practical limits	10.1117/12.584164
+153353	A photonic ADC for radar and EW applications based on modelocked laser	10.1109/mwp.2008.4666680
+153425	Photonic analog-to-digital converter using Mach-Zehnder modulators having identical half-wave voltages with improved bit	10.1364/ao.48.004458
+153839	Broadband linearization in photonic time-stretch analog-to-digital converters employing an asymmetrical dual-parallel Ma	10.1364/oe.24.011546
+157331	11 Tera-FLOP/s photonic convolutional accelerator and deep learning optical neural networks	10.21203/rs.3.rs-493347/v1
+158138	Investigation of electronic aperture jitter effect in channel-interleaved photonic analog-to-digital converter.	10.1364/oe.27.009205
+160761	Mismatches analysis based on channel response and an amplitude correction method for time interleaved photonic analog-to	10.1364/oe.26.017859
+160961	Microring-based programmable coherent optical neural networks	10.1364/oe.492551
+164712	Modified deep-learning-powered photonic analog-to-digital converter for wideband complicated signal receiving.	10.1364/ol.405367
+165646	Photonic reservoir computing for nonlinear equalization of 64-QAM signals with a Kramers-Kronig receiver	10.1515/nanoph-2022-0426
+165710	Optoelectronic integrated circuits for analog optical computing: Development and challenge	10.3389/fphy.2022.1064693
+165739	Optical Convolutional Neural Networks: Methodology and Advances (Invited)	10.3390/app13137523
+165938	Lightator: An Optical Near-Sensor Accelerator with Compressive Acquisition Enabling Versatile Image Processing	10.1145/3649329.3656261
+166076	Scaling up for end-to-end on-chip photonic neural network inference	10.1038/s41377-025-02029-z
+167354	Time- and wavelength-interweaved photonic sampler for analog-to-digital conversion	10.1109/cleo.1999.834040
+167470	Demonstration of Distortion Suppression in Photonic Time-Stretch ADC using Back Propagation Method	10.1109/mwp.2007.4378157
+167503	Demonstrations of analog-to-digital conversion using a frequency domain stretched processor	10.1364/oe.17.011281
+168023	Equalization based inter symbol interference mitigation for time-interleaved photonic analog-to-digital converters	10.1364/oe.26.034373
+172893	A 16-fs aperture-jitter photonic ADC: 7.0 ENOB at 40 GHz	10.1364/cleo_si.2011.cthi6
+172894	Wideband photonic compressive sampling analog-to-digital converter for RF spectrum estimation	10.1364/ofc.2013.oth3d.1
+172952	Novel Photonic Analog-to-Digital Converter Architecture for Precise Localization of Ultra-Wide Band Radio Transmitters	10.1109/jsac.2011.110619
+173020	Six-bit all-optical quantization using photonic crystal fiber with soliton self-frequency shift and pre-chirp spectral c	10.1088/1674-1056/22/11/114211
+173189	Broadband linearization in photonic time-stretch analog-to-digital converters	10.1109/wocc.2016.7506567
+173192	Microwave photonic mixer with suppression of mixing spurs	10.1109/icocn.2015.7203697
+173433	High-accuracy automatic target recognition scheme based on a photonic analog-to-digital converter and a convolutional ne	10.1364/ol.411214
+173474	11.0 Tera-FLOP/second photonic convolutional accelerator for deep learning optical neural networks	10.36227/techrxiv.13238423
+173840	Integrated multi-operand optical neurons for scalable and hardware-efficient deep learning	10.1515/nanoph-2023-0554
+173930	OISA: Architecting an Optical In-Sensor Accelerator for Efficient Visual Computing	10.48550/arxiv.2311.18655
+174020	Photonic sampling analog-to-digital conversion based on time and wavelength interleaved ultra-short optical pulse train 	10.1364/oe.465733
+175612	Photonic Time-stretch Offers Solution to Ultrafast Analog-to-digital Conversion	10.1364/opn.9.12.000031
+175617	Impact of photodetector nonlinearities on photonic analog-to-digital converters	10.1109/cleo.2002.1033368
+175738	High speed integrated InP photonic digital-to-analog converter	10.1109/iciprm.2006.1634099
+175828	Demonstration of 4-bit Photonic Analog-to-digital Conversion Employing Self-frequency shift and SPM-induced Spectral Com	10.1049/ic:20070243
+178899	Deep optical neural network by living tumour brain cells.
+181787	Novel 2N bit bipolar photonic digital-to-analog converter based on optical DQPSK modulation coupled with differential de	10.1364/ol.37.001502
+181789	Improvement of Photonic ADC Based on Phase-Shifted Optical Quantization by Using Additional Modulators	10.1109/lpt.2012.2183634
+181814	Characterization of a compressively sampled photonic link	10.1364/ao.51.006448
+181837	Impact of Optical Nonlinearity on Performance of Photonic Time-Stretch Analog-to-Digital Converter	10.1109/jlt.2011.2157304
+182046	A photonic analog-to-digital converter using phase modulation and self-coherent detection with spatial oversampling.	10.1364/oe.22.012273
+182059	Photonic-assisted time-interleaved ADC based on optical delay line	10.1088/2040-8978/18/1/015704
+182615	Optical Neural Network Based on Synthetic Nonlinear Photonic Lattices	10.1103/physrevapplied.17.024011
+182642	A Convolution Neural Network Implemented by Three 3 × 3 Photonic Integrated Reconfigurable Linear Processors	10.3390/photonics9020080
+182896	Low-latency full precision optical convolutional neural network accelerator	10.1117/12.3003314
+182932	Physics-Aware Analytic-Gradient Training of Photonic Neural Networks	10.1002/lpor.202300445
+182989	Model-free front-to-end training of a large high performance laser neural network	10.48550/arxiv.2503.16943
+183078	Photonic neural networks at the edge of spatiotemporal chaos in multimode fibers	10.1515/nanoph-2024-0593
+184671	A photonic wide-band analog to digital converter	10.1109/mwp.2000.889835
+184716	10 Gsample/s photonic analog-to-digital converter constructed using 10-wavelength jitter-suppressed sampling pulses from	10.1109/cleo.2001.947470
+190774	O2NN: Optical Neural Networks with Differential Detection-Enabled Optical Operands	10.23919/date51398.2021.9474203
+190901	Initializing photonic feed-forward neural networks using auxiliary tasks	10.1016/j.neunet.2020.05.024
+191288	Progress in photonic analog-to-digital conversion	10.1364/ofc.2013.oth3d.5
+191289	Power-saving approach toward 7-bit optical quantization for photonic analog-to-digital conversion	10.1109/cleopr.2013.6600060
+191690	Photonic digital-to-analog conversion using a blue frequency chirp in a semiconductor optical amplifier.	10.1364/ol.386541
+191970	Low-Depth Optical Neural Networks	10.1016/j.chip.2021.100002
+192467	Programmable Tanh- and ELU-Based Photonic Neurons in Optics-Informed Neural Networks	10.1109/jlt.2024.3366711
+192673	Reaching the Peta-Computing: 163.8 TOPS Through Multidimensional AWGR-Based Accelerators	10.1109/jlt.2025.3532315
+194369	Real-time photonic analog-digital converter based on discrete wavelength-time mapping	10.1109/mwp.1999.819692
+194409	Photonic A/D converters	10.1109/cleo.1999.834038
+194607	High-speed photonically assisted analog-to-digital conversion using a continuous wave multiwavelength source and phase m	10.1364/ol.33.002230
+194664	Adaptive thresholding scheme in photonic analog-to-digital conversion.	10.1364/ol.34.002201
+195619	Wideband signal detection based on high-speed photonic analog-to-digital converter	10.3788/col201816.030601
+202630	Ultra-wideband signal acquisition by use of channel-interleaved photonic analog-to-digital converter under the assistanc	10.3788/col202018.123901
+202840	Fully-integrated photonic tensor core for image convolutions	10.1088/1361-6528/acde83
+202932	Feature Extraction From Images Using Integrated Photonic Convolutional Kernel	10.1109/jphot.2022.3163793
+203059	Microdisk modulator-assisted optical nonlinear activation functions for photonic neural networks	10.48550/arxiv.2306.04361
+203167	Annealing-inspired training of an optical neural network with ternary weights	10.1038/s42005-025-01972-y
+203236	Programmable Non-Volatile Photonic Analog-to-Digital Converter Based on Back-End-of-Line Compatible Phase-Change Materia	10.1002/adma.202419444
+203290	A Hardware-Efficient Photonic Tensor Core: Accelerating Deep Neural Networks with Structured Compression	10.1364/optica.559604
+205390	Sensing ultra-low-power radio signals by photonic analog-to-digital conversion
+205691	Experimentally realized in situ backpropagation for deep learning in nanophotonic neural networks	10.48550/arxiv.2205.08501
+206819	Optical Neural Networks for Holographic Image Recognition (Invited Paper)	10.2528/pier22092907
+212583	Comparison of the Jitter Performance of different Photonic Sampling Techniques	10.1109/jlt.2016.2518873
+213011	Robust symmetrical number system preprocessing for minimizing encoding errors in photonic analog-to-digital converters	10.1117/1.3609801
+213211	Analog-to-digital converters using photonic technology	10.1007/s11434-014-0403-6
+213223	Nonlinear cross-talk mitigation in polychromatic parametric sampling gate.	10.1364/oe.21.004145
+213289	Optical under-sampling by using a broadband optical comb with a high average power.	10.1364/oe.22.015502
+213320	20 GS/s photonic analog-to-digital converter using optical comb based on an optoelectronic oscillator	10.1364/cleo_at.2016.jtu5a.79
+213708	Photonic-assisted analog-to-digital conversion using integrated soliton microcombs	10.1049/cp.2019.1014
+213992	Optically enabled ADCs and application to optical communications	10.1109/ojsscs.2021.3110943
+214100	Photonic sampled and quantized analog-to- digital converters on thin-film lithium niobate platform.	10.1364/oe.474884
+214210	An integrated 2-bit all optical analog to digital converter based on photonic crystal semiconductor optical amplifier	10.1007/s11082-021-02858-3
+214273	A serial digital-to-analog conversion based on photonic time-stretch technology	10.1016/j.optcom.2022.127949
+214380	Echo State Network Based Nonlinear Equalization for 4.6 km 135 GHz D-Band Wireless Transmission	10.1109/jlt.2022.3220570
+214430	High-Speed Multi-Layer Convolutional Neural Network Based on Free-Space Optics	10.1109/jphot.2022.3180675
+214731	Time-wavelength multiplexed photonic neural network accelerator for distributed acoustic sensing systems	10.1117/1.ap.7.2.026008
+214818	Highly integrated all-optical nonlinear deep neural network for multi-thread processing	10.1117/1.ap.7.4.046003
+216126	Nonlinear Optical Joint Transform Correlator for Low Latency Convolution Operations
+217059	Photonic A/D conversion using low-temperature-grown GaAs MSM switches integrated with Si-CMOS	10.1109/jlt.2003.820054
+217276	Analysis of the resolution-bandwidth-noise trade-off in wavelength-based photonic analog-to-digital converters.	10.1364/ao.45.004310
+218087	An Optical Neural Network Architecture based on Highly Parallelized WDM-Multiplier-Accumulator	10.1109/photonics49561.2019.00008
+218899	Complex-valued trainable activation function hardware using a TCO/silicon modulator	10.1364/ome.497644
+223303	Quantum-noise-limited optical neural networks operating at a few quanta per activation	10.21203/rs.3.rs-3318262/v1
+223755	A surface-normal photodetector as nonlinear activation function in diffractive optical neural networks	10.48550/arxiv.2305.03627
+225225	Physical Layer-Aware Digital-Analog Co-Design for Photonic Convolution Neural Network	10.1109/jstqe.2023.3279586
+225282	Gradient descent in materia through homodyne gradient extraction	10.1038/s41467-025-65155-7
+225994	Optical switching matrix as time domain demultiplexer in photonic ADC
+226018	High precision photonic ADC with four time-domain-demultiplexed interleaved channels	10.1364/oecc_ps.2013.tuo1_3
+226214	Time-Frequency Uncertainty in the Photonic A/D Converters Based on Spectral Encoding	10.1109/lpt.2016.2514599
+226877	Free-Space Optical Neural Network Based on Optical Nonlinearity and Pooling Operations	10.1109/access.2021.3123230
+226908	All-Chalcogenide Programmable All-Optical Deep Neural Networks	10.21203/rs.3.rs-259851/v1
+227009	An optical analog-to-digital converter based on nonlinear resonant cavities in photonic crystals	10.1007/s11082-021-02880-5
+227086	Normalized Post-training Quantization for Photonic Neural Networks	10.1109/ssci51031.2022.10022168
+227313	Photonic-Assisted Analog-to-Digital Conversion Based on a Dispersion-Diversity Multicore Fiber	10.1109/jstqe.2023.3267507
+227498	Digital-analog hybrid matrix multiplication processor for optical neural networks	10.1038/s41467-025-62586-0
+227761	Multi-Band Multi-Format Switchable Microwave Waveforms Generation Based on an AML-OEO	10.1109/jlt.2024.3425958
+227913	Clements-Enhanced Complex-Valued Coherent Mesh With Balanced Detection Units for Photonic Neural Networks	10.1109/jlt.2024.3407820
+230380	505-MS/s photonic analog-to-digital converter	10.1109/cleo.2001.947466
+230668	Coded output photonic A/D converter based on photonic crystal slow-light structures.	10.1364/oe.16.013752
+230693	Photonic Analog-to-Digital Conversion with Femtosecond Lasers	10.1515/freq.2008.62.7-8.171
+230714	4-Channel Continuous-Time 77 GSa/s ADC using Photonic Bandwidth Compression	10.1109/mwp.2007.4378134
+231024	Switching response of dual-output Mach-Zehnder modulator in channel-interleaved photonic analog-to-digital converter	10.3788/col201816.120602
+232171	Time-gated filter for sideband suppression	10.1364/ol.34.000869
+239618	Modeling and Analysis of Crosstalk for Time-Interleaved Photonic ADCs	10.1109/jlt.2020.2984811
+239659	A Microwave Photonic Processor for Convolutional Neural Networks With Increased Effective Speed of Convolution	10.1109/jlt.2025.3571748
+239670	A Silicon Photonic Neural Network for Chromatic Dispersion Compensation in 20 Gbps PAM4 Signal at 125 km and its Scalabi	10.1109/jlt.2024.3466293
+239766	A Modulator-Free Photonic Triangular Pulse Generator Based on Semiconductor Lasers	10.1109/lpt.2018.2845850
+239822	Harmonics analysis of the photonic time stretch system.	10.1364/ao.55.007222
+240590	Mitigation of Group-Delay-Ripple Distortions for Use of Chirped Fiber-Bragg Gratings in Photonic Time-Stretch ADCs	10.1109/jlt.2013.2243404
+240974	Light-in-the-loop: using a photonics co-processor for scalable training of neural networks
+240984	Microwave Photonic Mixer Using DP-DDMZM for Next Generation 5G Cellular Systems	10.1080/01468030.2020.1826068
+241519	Weight Pruning Techniques Towards Photonic Implementation of Nonlinear Impairment Compensation Using Neural Networks	10.1109/jlt.2021.3117609
+241569	Frequency interleaving dual comb photonic ADC with 7 bits ENOB up to 40 GHz	10.1364/cleo_si.2022.sth5m.1
+241622	Architecture for integrated RF photonic downconversion of electronic signals.	10.1364/ol.474710
+241759	Bayesian Photonic Accelerators for Energy Efficient and Noise Robust Neural Processing	10.1109/jstqe.2022.3183444
+241947	Characterization of the Frequency Response of Channel-Interleaved Photonic ADCs Based on the Optical Time-Division Demul	10.1109/jphot.2021.3114028
+241959	Photonic analog-to-digital conversion based on time-to-frequency mapping	10.1016/j.optcom.2021.127440
+242000	Toward Terabit Receivers for Optical and Wireless Communications	10.1109/mcom.001.2200598
+242092	Optical Comb-Based Monolithic Photonic-Electronic Accelerators for Self-Attention Computation	10.1109/jstqe.2024.3425456
+242100	Recent advances in photonic crystal based all-optical analog to digital converter: a review	10.1515/joc-2023-0199
+242280	Microcomb-Driven Optical Convolution for Car Plate Recognition	10.3390/photonics10090972
+242379	Integrated Photonic Convolutional Neural Network Based on Silicon Metalines	10.1109/access.2023.3287094
+242410	Reduced Rank Photonic Computing Accelerator	10.1364/optica.485883
+242853	All-optical nonlinear activation functions realized on phase-change photonic integrated circuits with microheaters	10.1088/1674-4926/24090045
+245514	All-optical M-ary ASK signal demultiplexer based on photonic analog-to-digital conversion with bitwise signal allocation	10.1109/ofc.2006.215941
+246541	All-optical ultrafast ReLU function for energy-efficient nanophotonic deep learning	10.48550/arxiv.2201.03787
+253531	Blending Optimal Control and Biologically Plausible Learning for Noise-Robust Physical Neural Networks	10.1103/physrevlett.134.017301
+256077	Differentially Encoded Photonic Analog-to-Digital Conversion Based on Phase Modulation and Interferometric Demodulation	10.1109/lpt.2011.2170408
+256180	Integrated Ultra-Wideband Tunable Fourier Domain Mode-Locked Optoelectronic Oscillator	10.1002/lpor.202402094
+256715	All-optical parallelization for high sampling rate photonic ADC in fully digital radar systems	10.1364/ofc.2010.othu6
+256947	Linearized parametric gate for real-time photonic-sampled analog-to-digital conversion	10.1364/ofc.2011.othw5
+256983	Spurious-Free dynamic range of a high-resolution photonic time-stretch analog-to-digital converter system	10.1002/mop.27114
+257128	Undersampling a photonic analog-to-digital converter containing an optical hybrid combiner	10.1016/j.optcom.2012.09.062
+257284	Photonic generation of triangular waveforms based on a polarization modulator in a Sagnac loop	10.1109/mwp.2013.6724021
+257445	Theoretical study and demonstration of photonic asynchronous first-order delta-sigma modulator for converting analog inp	10.1002/mop.28907
+258007	Influence of the Demultiplexer on Channel-Interleaved Photonic Analog-to-Digital Converters	10.1109/jphot.2020.3024812
+258045	FPGA based time-to-digital converters	10.1117/12.2555997
+258111	Photonic quantization and encoding scheme with improved bit resolution based on waveform folding.	10.1364/oe.27.035565
+258451	Implementation of Pruned Backpropagation Neural Network Based on Photonic Integrated Circuits	10.3390/photonics8090363
+258621	A Photonics-Inspired Compact Network: Toward Real-Time AI Processing in Communication Systems	10.1109/jstqe.2022.3195824
+258627	Learning photonic neural network initialization for noise-aware end-to-end fiber transmission	10.23919/eusipco55093.2022.9909781
+258628	A Photonic-Circuits-Inspired Compact Network: Toward Real-Time Wireless Signal Classification at the Edge
+258681	Tuneable Microwave Photonics Filter Based on Stimulated Brillouin Scattering With Enhanced Gain and Bandwidth Control	10.1109/jlt.2021.3118315
+258711	A Photonic Deep Neural Network Processor on a Single Chip with Optically Accelerated Training	10.1364/cleo_si.2023.sm2p.2
+258731	Analysis of the effects of jitter, relative intensity noise, and nonlinearity on a photonic digital-to-analog converter 	10.1364/oe.427424
+258822	Band-Structure-Engineered Electronic-Photonic Nonlinear Activation Functions	10.1103/physrevapplied.18.064038
+259161	Dual Optical Frequency Comb Neuron: Co-Developing Hardware and Algorithm	10.1002/aisy.202200417
+259374	Training nonlinear optical neural networks with Scattering Backpropagation	10.48550/arxiv.2508.11750
+259579	Sub-milliwatt threshold power and tunable-bias all-optical nonlinear activation function using vanadium dioxide for wave	10.1038/s41598-025-90350-3
+259664	Noise-Resilient Photonic Analog Neural Networks	10.1109/jlt.2024.3433454
+259721	A Multi-Objective Particle Swarm Optimization Pruning on Photonic Neural Networks	10.1109/jlt.2024.3486718
+259760	Programmable electro-optic frequency comb empowers integrated parallel convolution processing
+262874	Ultrafast differential sample and hold using low temperature grown GaAs MSM for photonic A/D conversion	10.1109/cleo.2000.907480
+263331	Photonic analog-to-digital conversion using multiple comparators and Mach-Zehnder modulators with identical half-wave vo	10.1016/j.optcom.2008.10.035
+264181	Neuro-MMI: A Hybrid Photonic-Electronic Machine Learning Platform	10.1109/phosst.2018.8456766
+264554	Wavelength-based analog-to-digital conversion	10.1117/12.454385
+264803	Photoelectric hybrid convolution neural network with coherent nanophotonic circuits	10.1117/1.oe.60.11.117106
+265030	Optical-electronic implementation of artificial neural network for ultrafast and accurate inference processing	10.1117/12.2577966
+265310	Effects of the Nonlinearity Caused by 'MZM-WDM' Structure in Time-Wavelength Interleaved Photonic Analog-to-Digital Conv	10.1109/jlt.2021.3115940
+267991	An improved method for studying the high-power miter bend	10.1109/ivec.2012.6262229
+270308	Analog-to-digital conversion revolutionized by deep learning
+275500	Minimalist Photonic Processor for High-Volume and Versatile Linear Computation	10.1002/lpor.202402016
+275664	Near-energy-free photonic Fourier transformation for convolution operation acceleration	10.1117/1.ap.7.5.056007
+276150	Spectral Efficiency Improvement in Photonic Time-Stretch Analog-to-Digital Converter via Polarization Multiplexing	10.1109/lpt.2011.2142414
+276547	SNR approach for performance evaluation of time-stretching photonic analogue to digital converter system.	10.1364/oe.19.001493
+276554	Spatially distributed successive approximation register (SDSAR) photonic ADCs based on phase-domain quantization.	10.1364/oe.20.007833
+276575	Photonic analog-to-digital converter based on the robust symmetrical number system	10.1016/j.optcom.2012.07.076
+276795	Photonic time-stretch analog-to-digital converter employing envelope removing technique	10.1016/j.ijleo.2013.10.027
+277045	Break even point analysis of photonic analog-to-digital conversion on power consumption	10.1109/ecoc.2015.7341975
+277097	Dual-output modulation in time-wavelength interleaved photonic analog-to-digital converter based on actively mode-locked	10.3788/col201614.030602
+277297	Optical Convolutional Neural Networks -- Combining Silicon Photonics and Fourier Optics for Computer Vision
+277363	Photonic quantization using dual-output Mach-Zehnder modulators and balanced photodetectors	10.1016/j.optcom.2019.04.069
+277478	Photonic Digital-to-Analog Conversion Based on Blue Chirp Spectral Slicing Using a Quantum-Dot SOA	10.23919/ps.2019.8818023
+277618	Adaptive Initialization for Recurrent Photonic Networks using Sigmoidal Activations	10.1109/iscas45731.2020.9181106
+277787	Stability optimization of channel-interleaved photonic analog-to-digital converter by extracting of dual-output photonic	10.3788/col202018.012502
+277956	Distortion compensation in continuous-time photonic time-stretched ADC based on redundancy detection.	10.1364/ao.417088
+277991	Fully integrated 3-bit all-optical analog to digital converter based on photonic crystal semiconductor optical amplifier	10.1016/j.optlastec.2021.107773
+278102	Designing an Integrated All-Optical Analog to Digital Converter	10.29252/ijop.14.1.3
+278521	Signal recovery in optical wireless communication using photonic convolutional processor.	10.1364/oe.464657
+278591	DOTA: A Dynamically-Operated Photonic Tensor Core for Energy-Efficient Transformer Accelerator	10.48550/arxiv.2305.19533
+278678	Low in-band spurious arbitrary waveform generator based on a 1-bit time-wavelength interleaved photonic digital-to-analo	10.1364/ol.515301
+278719	Equivalence of photonic sampling to signal holding in channel-interleaved photonic ADCs by controlling photo-detection r	10.1364/oe.459695
+278724	Photonics Assisted Analog-to-Digital Conversion of Wide-Bandwidth Signals by Orthogonal Sampling	10.23919/eumc58039.2023.10290623
+278735	Photonic compressive sampling of wideband sparse radio frequency signals with 1-bit quantization.	10.1364/oe.486976
+278787	Parallel Photonic Convolutional Processing on-Chip With Cross-Connect Architecture and Cyclic AWGs	10.1109/jstqe.2022.3226138
+279122	Ultrafast Silicon/Graphene Optical Nonlinear Activator for Neuromorphic Computing	10.1002/adom.202401686
+279245	Single-shot matrix-matrix photonic processor based on spatial-spectral hypermultiplexed parallel diffraction	10.1038/s41467-026-68452-x
+279416	Scalable Photonic Digital-to-Analog Converters	10.3390/photonics11020112
+283441	Analog-to-digital conversion using high-speed photonic processing	10.1117/12.455412
+283551	Photonic analog-to-digital conversion based on oversampling techniques	10.1117/12.391914
+283634	Signal processing at the speed of lightwaves [photonic ADCs]	10.1109/mcd.2002.1035349
+283639	Ultrahigh-speed photonic analog-to-digital conversion technologies	10.1117/12.548220
+283649	Hybrid photonic analog-to-digital conversion using superconducting electronics	10.1109/tasc.2004.838319
+283778	A Pseudorandom Sampled High Speed Photonic Analog-to-Digital Converter Architecture	10.1109/leos.2007.4382299
+284058	Analysis and compensation of dispersion-induced bit loss in a photonic A/D converter using time-wavelength interweaved s	10.1364/oe.17.017764
+284255	A new proposal of photonic analog-to-digital conversion based on polarization modulator and polarizer	10.1109/apcc.2009.5375564
+284287	Power scaling in photonic time-stretched analog-to-digital converters	10.1109/avfop.2009.5342732
+284785	Time-Division Multiplexed Vector Signal Synthesizer Based on Continuous PTS	10.1109/lpt.2018.2826527
+285471	Relaxing the ADC Sampling Rate in High-Resolution Radar Systems Through Photonic Analogue-to-Digital Conversion	10.1109/icton.2018.8473984
+285962	Scalable orthogonal delay-division multiplexed OEO artificial neural network trained for TI-ADC equalization	10.1364/prj.493888
+285975	Simulation study on an improved frequency-doubled triangular-shaped pulse train generator with reduced harmonic distorti	10.3788/col201412.120602
+286735	L2ight: Enabling On-Chip Learning for Optical Neural Networks via\n Efficient in-situ Subspace Optimization	10.48550/arxiv.2110.14807
+286803	Physics-aware training for the physical machine learning model building	10.1016/j.xinn.2022.100287
+292364	Exploring the hidden dimensions of an optical extreme learning machine	10.1051/jeos/2023001
+295672	Compact lensless convolution processor for an optoelectronic convolutional neural network	10.1088/1361-6463/acd06d
+298179	Noise Characterization for Time Interleaved Photonic Analog to Digital Converters	10.1109/jlt.2019.2957481
+298355	Training Deep Neural Networks in Situ with Neuromorphic Photonics	10.1109/ipc47351.2020.9252268
+298478	On-chip Reconfigurable Optical Neural Networks	10.21203/rs.3.rs-155560/v1
+298652	Ultrahigh sampling rate photonic time stretch analog-to-digital converter employing phase modulation	10.1016/j.ijleo.2013.02.011
+299377	Demonstration of a 10 GHz CMOS-compatible integrated photonic analog-to-digital converter	10.1364/cleo_si.2011.cthi1
+299724	Demonstration of optical sample parallelisation for high-speed photonic assisted ADCs	10.1049/el.2010.2950
+299846	Photonic second-order duty-cycle modulator	10.1117/12.903286
+299943	Optical quantization for 6 bit photonic A/D conversion	10.1109/icton.2013.6602792
+299975	An integrate-and-dump receiver for high dynamic range photonic analog-to-digital conversion	10.1109/sirf.2012.6160158
+300223	Photonic sampled ADC’s: state of the art	10.1117/12.2268144
+300485	Recent progress in photonic analog-to-digital converters	10.1109/avfop.2015.7356649
+300734	A photonic assisted analog-to-digital converter (p-ADC) based on a 10 GHz frequency comb source	10.1109/piers-fall.2017.8293605
+301001	A photonic analog-to-digital converter with multiplied sampling rate using a fiber ring	10.1109/mwp.2017.8168671
+301076	Photonic analog-to-digital converter powered by a generalized and robust convolutional recurrent autoencoder.	10.1364/oe.413897
+301089	Spurious-Free Dynamic Range of the Photonic Time-Stretch System	10.1109/lpt.2017.2685624
+301286	Demonstration of High-Speed Digital-to-Analog Conversion using Photonic Integration	10.1364/cleo_at.2020.aw3m.3
+301287	Noise analysis of SOA-based All-optical Photonic Deep Neural Network with WDM input	10.1364/psc.2021.tu3b.4
+301294	Photonic-Assisted Modulation Classification for RF Signals using Probabilistic Neural Network	10.1364/ofc.2019.th3c.7
+301302	Photonic-Assisted Digital-to-Analog Conversion taking advantage of Low frequency technology	10.1109/mwp53341.2021.9639411
+301320	An Optically Sampled ADC in 3D Integrated Silicon-Photonics/65nm CMOS	10.1109/vlsitechnology18217.2020.9265101
+301463	ROPUST: Improving Robustness through Fine-tuning with Photonic Processors and Synthetic Gradients
+301543	Optical Neural Network Architecture for Deep Learning with Temporal Synthetic Dimension	10.1088/0256-307x/40/3/034201
+301643	4-Bit Resolution of Photonic Digital-to-Analog Conversion by Frequency Chirp in a QD-SOA	10.1109/oecc48412.2020.9273640
+301723	Photonic serial implementation of a flash analog-to-digital converter.	10.1364/ol.387164
+301767	Photonic Crystal Analog to Digital Converter A Literature Review, Challenges, and Some Novel Trends	10.21608/mjeer.2022.132434.1052
+302033	Photonic-assisted FSK signal generation based on carrier phase-shifted double sideband modulation	10.3788/col202119.103901
+302061	Experimental demonstration of a photonic convolutional accelerator based on a monolithically integrated multi-wavelength	10.1364/ol.477624
+302126	Joint device architecture algorithm codesign of the photonic neural processing unit	10.1117/1.apn.2.3.036014
+302243	Implementation of energy-efficient convolutional neural networks based on kernel-pruned silicon photonics.	10.1364/oe.495425
+302347	Effects of Optical Sampling Pulse Power, RF Power, and Electronic Back-End Bandwidth on the Performance of Photonic Anal	10.3390/mi14122155
+302547	Bipolar segmented photonic digital-to-analog converter with wavelength multiplexing and balanced detection.	10.1364/ol.500668
+302658	Mutual Information-Based Neural Network Distillation for Improving Photonic Neural Network Training	10.1007/s11063-023-11170-y
+302696	Instantaneous bandwidth expansion of photonic sampling analog-to-digital conversion for linear frequency modulation wave	10.1364/oe.499948
+303235	Integrated Photonic Convolution Accelerator Empowered by Thin-Film Lithium Niobate Modulators	10.1109/lpt.2025.3541048
+303267	Unconventional Computing Based on Four Wave Mixing in Highly Nonlinear Waveguides	10.1109/jqe.2024.3405826
+303570	All-optical convolutional neural network based on phase change materials in silicon photonics platform	10.1038/s41598-025-06259-4
+303666	Highly efficient photonic convolver via lossless mode-division fan-in	10.1038/s41467-025-62954-w
+303701	ASTRA: A Stochastic Transformer Neural Network Accelerator with Silicon Photonics	10.1145/3769092
+308151	Photonic sampling and time stretching for analog-to-digital conversion	10.1049/cp:19990449
+308255	A highly-parallel mismatch tolerant photonic A/D converter	10.1109/cleo.2001.947467
+308272	High-speed, photonic analog-to-digital conversion using phase modulation	10.1109/cleo.2001.947471
+308386	Real-time A/D conversion at 480 Gsample/s using the phase-diversity photonic time-stretch system	10.1109/mwp.2004.1396870
+308556	Photonic Analog-to-Digital Conversion Technology
+308637	80 GSPS photonic analogue to digital conversion system using broadband continuous wave source	10.1109/cleo.2005.201960
+308699	Time warps in photonic time stretch ADC and their mitigation	10.1109/mwp.2008.4666630
+308718	A 10.24GSPS photonic sampled bandpass /spl Delta//spl Sigma/ modulator direct-sampling at 12GHz	10.1109/cicc.2005.1568686
+308799	Photonic analog-to-digital conversion using LiNbO3 asymmetric Mach-Zehnder Interferometer	10.1117/12.803239
+308875	An Unbalanced MZM based Photonic Analog-to-Digital Converter	10.1109/leos.2007.4382300
+309208	Cognitive radio by photonic analog-to-digital conversion sensing	10.1109/iwcld.2009.5156537
+309364	4 X 2.5 GHz repetitive photonic sampler for high-speed analog to digital signal conversion	10.1109/mwp.2002.1158926
+309707	High-Speed DACs and ADCs for Next Generation Flexible Transceivers	10.1364/sppcom.2014.sm3e.1
+310282	Ultra-fast GST-based optical neuron for the implementation of integrated photonic neural networks	10.1364/optcon.526057
+310687	Method of Analog-to-Digital Conversion of Sub- Terahertz Signals by Photonic Time-Stretched Analog-to-Digital Conversion	10.1109/apeie.2018.8545733
+311676	A Simple Technique for Triangular Waveform Generation based on a Dual-Polarisation Modulator	10.1109/jphot.2018.2844778
+311809	Signal Spectral-Interval Estimation in Fast Photonic Analog-to-digital Converters	10.23919/piers.2018.8598200
+312234	Hardware-efficient photonic tensor core: accelerating deep neural networks with structured compression	10.1364/optica.559604
+317044	Perfecting Imperfect Physical Neural Networks with Transferable Robustness using Sharpness-Aware Training	10.48550/arxiv.2411.12352
+320947	Photonic-Assisted Modulation Format Identification for RF Signals under Low Sampling Rate	10.1109/jlt.2022.3176445
+321185	Dual-Function Frequency and Doppler Shift Measurement System using a Phase Modulator Incorporated Lyot Filter	10.1364/ofc.2019.th2a.36
+321466	Hundred-layer photonic deep learning	10.1038/s41467-025-65356-0
+321562	Linearization of copy-and-sample photonics analog to digital converter based on a multidimensional look-up table	10.1364/ofc.2012.om2b.6
+321563	Arbitrary waveform generation by a 4-bit photonic digital-to-analog converter with 3.49 effective number of bits	10.1109/mwp.2016.7791298
+321718	Self-Oscillating Triangular Pulse Generator Based on 90° Photonic-Assisted Phase Shifter	10.1109/lpt.2016.2623361
+321780	Photonic Sampling Analog-to-Digital Conversion With Read-In Timing Jitter	10.1109/tcomm.2021.3116711
+322388	High performance photonic ADC for space and defence applications	10.1109/comcas.2011.6105951
+322901	Wideband photonic and compressive sampling analog-to-digital converter: architecture, device requirements, and applicati	10.1117/12.908513
+322952	An 8-bit Integrate-and-Sample Receiver for Rate-Scalable Photonic Analog-to-Digital Conversion	10.1109/tmtt.2012.2222042
+323003	Localization and Fingerprint of Radio Signals Employing a Multichannel Photonic Analog-to-Digital Converter	10.1109/tmtt.2010.2076730
+323192	100-GS/s 5-Bit Real-Time Optical Quantization for Photonic Analog-to-Digital Conversion	10.1587/transele.e96.c.223
+323212	High performance photonic ADC for space and defence applications	10.1109/mwp.2013.6724081
+323567	A low-power photonic quantization approach using OFDM subcarrier spectral shifts.	10.1364/oe.22.028719
+323627	Towards Trainable Media: Using Waves for Neural Network-Style Training
+323825	Progress in photonic sampled analog-to-digital conversion	10.1364/ofc.2015.m2e.1
+323830	Photonic parametric sampled analog-to-digital conversion at 100 GHz and 6 ENOBs	10.1109/ecoc.2014.6964086
+324121	Dual Frequency Comb Photonic Analog to Digital Conversion	10.1109/sum48678.2020.9161029
+324364	High performance photonic ADC for space applications	10.1117/12.2309100
+324476	Demonstration of Sub-Nyquist Photonic Sampled Analog-to-Digital Converter for S-band RADAR Systems	10.1364/fio.2020.jtu1a.31
+324776	Single photonic perceptron based on a soliton crystal Kerr microcomb for high-speed, scalable, optical neural networks
+324872	Physical Limitation Aware Quantization Model for Photonic Convolutional Neural Network	10.1364/acpc.2021.t4a.170
+324957	Optical tensor core architecture for neural network training based on dual-layer waveguide topology and homodyne detecti	10.3788/col202119.082501
+325269	High-Bandwidth Signal Reception with Improved ENOB by Frequency-Time Coherence Photonics Sampling	10.1364/sppcom.2022.sptu4j.4
+325401	Real-time identification of frequency-hopping millimeter-wave signals using photonic time stretch and reservoir computin	10.1117/12.2601446
+325454	A High-Resolution Single-Photon Arrival-Time Measurement With Self-Antithetic Variance Reduction in Quantum Applications	10.1109/tqe.2022.3209211
+325534	Optical Neural Ordinary Differential Equations	10.1364/ol.477713
+325773	Recovery of 40 Gbps PAM4 in a 50 km optical link through a delayed complex perceptron	10.1109/siphotonics55903.2023.10141932
+325787	Online training and pruning of photonic neural networks	10.1109/ipc57732.2023.10360757
+325813	Design and testing of silicon photonic 4F system for convolutional neural networks	10.1117/12.2650228
+325944	Raman based on-chip photonic quantizers for ADCs.	10.1364/josab.486286
+325958	A High-Accuracy Single-Photon Time-Interval Measurement in Mega-Hz Detection Rates With Collaborative Variance Reduction	10.1109/tcsi.2022.3206406
+326025	Visualizing and simplifying convolutional recurrent autoencoder for mismatch compensation of channel-interleaved photoni	10.1364/ol.428433
+326034	Silicon-Based Metastructure Optical Scattering Multiply-Accumulate Computation Chip	10.3390/nano12132136
+326198	Terabit sampling system with photonic time-stretch analog-to-digital converter	10.1117/12.2607818
+326281	PhotoFourier: silicon photonics joint transfer correlator for convolution neural network	10.1117/12.2678666
+326375	Broadband and linearized photonic time-stretch analog-to-digital converter based on a compact dual-polarization modulato	10.1364/ao.478901
+326462	High-speed ADC based on photonic time-stretched technology with dispersion-tunable CFBG.	10.1364/oe.479846
+326468	Integrated convolutional kernel based on two-dimensional photonic crystals.	10.1364/ol.540184
+326513	Decoupling and one-time elimination of the timing skew in a time-demultiplexing photonic analog-to-digital converter for	10.1364/ol.500228
+326590	End-to-End Optimization for a Compact Optical Neural Network Based on Nanostructured 2 × 2 Optical Processors	10.1109/jphot.2023.3309835
+326630	Adaptive Photochemical Nonlinearities for Optical Neural Networks	10.1002/aisy.202300229
+326690	CHARLES: A C++ fixed-point library for Photonic-Aware Neural Networks	10.1016/j.neunet.2023.03.007
+326718	Beyond Terabit/s Integrated Neuromorphic Photonic Processor for DSP-Free Optical Interconnects	10.48550/arxiv.2504.15044
+326789	Multi-channel Sampling Time Delay Measurement and Control for Time-wavelength Interleaved Photonic Analog-to-digital Con	10.1109/mwp58203.2023.10416570
+326862	Energy Efficiency Bounds for Photonic Analog to Digital Converters	10.1109/jlt.2023.3328317
+326930	Integrated Photonic Encoder for Terapixel Image Processing
+327015	Nonlinear Distortion Equalization in Multi-Span Optical Links Via a Feed-Forward Photonic Neural Network	10.1002/lpor.202500855
+327042	PhotoGAN: Generative Adversarial Neural Network Acceleration with Silicon Photonics	10.1109/isqed65160.2025.11014358
+327056	Streamlined optical training of large-scale modern deep learning architectures with direct feedback alignment	10.1073/pnas.2532022123
+327068	Photonic Neural Networks with Kramers-Kronig Activation	10.1002/adpr.202300062
+327171	ReFOCUS: Reusing Light for Efficient Fourier Optics-Based Photonic Neural Network Accelerator	10.1145/3613424.3623798
+327312	EO nonlinear function generator.	10.1364/ol.514381
+327359	All-optical instantaneous RF signal frequency measurement system based on a linear ACF with a steep slope.	10.1364/ao.519808
+327656	Reconfigurable time-space photonic integrated convolutional accelerator	10.1117/12.3002622
+327733	TOMFuN: A tensorized optical multimodal fusion network	10.1063/5.0255883
+327870	Generation of Multi-Format Linearly Chirped Microwave Waveform Based on Dual-Domain Mode-Locked Optoelectronic Oscillato	10.1109/jlt.2025.3529862
+327977	Towards Direct Sampling of Ultra-Broadband Microwave Signals: A Review of Integrated Photonic Analog-to-Digital Converte	10.1109/jlt.2025.3593265
+333483	Photonic analog-to-digital converters	10.1117/12.308935
+333692	Effects of crosstalk in demultiplexed photonic analog-to-digital converters	10.1109/cleo.2000.907477
+333726	Wideband photonic A/D conversion using 2D spatial oversampling and spectral noise shaping	10.1117/12.455441
+333932	Development of an Analog-to-Digital Converter Using Photonic Crystals	10.1117/12.706888
+333999	High-Performance Photonic Analog-to-Digital Converter and Low-Noise Mode-Locked Fiber Lasers	10.21236/ada415094
+334051	Performance of a photonic oversampled sigma-delta quantiser	10.1117/12.604263
+334065	Photonic Analog-to-Digital Converters
+334236	A new proposal of spectral encoded photonic analog-to-digital converter	10.1109/mwp.2008.4666683
+334871	Progress toward a high-speed pseudorandom photonic sampled analog to digital converter	10.1109/leos.2008.4688468
+335173	Training of Photonic Neural Networks through In Situ Backpropagation	10.23919/cleo.2019.8749705
+335546	A novel time and wavelength interleaved optical pulsed signal for a high resolution photonic analogue to digital convert	10.1007/s11082-018-1358-7
+336034	Photonic Analog-to-Digital Conversion of Microwave Signals Using Spectral-Interval Estimation	10.23919/eumc.2018.8541512
+336902	IC design of 8×8 digital CNN with optoelectronic interface	10.1109/cnna.2000.877367
+336915	A 10.24GSPS photonic sampled bandpass ΣΔ modulator direct-sampling at 12GHz	10.1109/cicc.2005.1568686
+337409	Inter Symbol Interference Correction Based on Zero-forcing Equalization for Time Interleaved Photonic Analog to Digital 	10.1364/cleo_si.2018.sth3b.5
+337839	Photonic analog-to-digital conversion using LiNbO 3 asymmetric Mach-Zehnder Interferometer	10.1117/12.803239
+338589	Design and Implementation of Multi-Channel Photonic Time-Stretch Analog-to-Digital Converter	10.3788/cjl201542.0505001
+339820	Deep learning with synthetic photonic lattices for equalization in optical transmission systems	10.1117/12.2537462
+344768	Physical Deep Learning with Biologically Plausible Training Method	10.48550/arxiv.2204.13991
+345924	Optical-electronic hybrid Fourier convolutional neural network based on super-pixel complex-valued modulation.	10.1364/ao.478540
+345965	Optical Neural Network in Free-Space and Nanophotonics	10.1109/access.2023.3300231
+346740	Optical activation function using a metamaterial waveguide for an all-optical neural network.	10.1364/ol.540234
+348544	Integrated Photonic FFT for Optical Convolutions towards Efficient and High-Speed Neural Networks
+349782	Improving Noise Resilience in End-to-End Deep Learning Optical Fiber Transmission Links	10.1109/acp55869.2022.10088537
+350141	Broadband Photonic Down-Conversion Preprocessor for ADC With Arcsine Equalization	10.1109/jphot.2020.2998525
+350286	Optical coding by 2-dimensional stacked pulse shapers for 6bit photonic analog-to-digital conversion
+350359	Device dependent distortion correction in time-stretch photonic analog to digital converters using deep neural networks	10.1364/ofc.2024.m4c.6
+350614	Wideband SiN pulse interleaver for optically-enabled analog-to-digital conversion: a device-to-system analysis with cycl	10.1364/oe.441406
+350629	BPhoton-CNN: An Ultrafast Photonic Backpropagation Accelerator for Deep Learning	10.1145/3386263.3406932
+350672	Enhancement of data reuploading for photonic neural computing without nonlinear optical components	10.1117/12.3042431
+350702	High-clockrate free-space optical in-memory computing	10.1038/s41377-026-02206-8
+351043	Photonic convolutional processor for network edge computing (Conference Presentation)	10.1117/12.2545970
+351045	Serial photonic digital-to-analog converter based on time and wavelength interleaving processing	10.1109/wocc.2016.7506627
+351168	A Simple Nonlinear Classifier Using a Multimode Optical Chip	10.1002/adpr.202300253
+351967	Photonic Analog-to-Digital Converter Preprocessing Using the Robust Symmetrical Number System for Direct Digitization of
+352511	B-10-58 100-GS/s 5-bit real time Optical Quantization for Photonic Analog-to-Digital Conversion	10.1587/transele.e96.c.223
+352641	Effective Sample Parallelization in a Single Nonlinear Device for High Sampling Rate Photonic Assisted ADC	10.1364/ps.2010.pwd1
+352649	Optical quantization for 7-bit photonic A/D conversion	10.1109/icton.2012.6253733
+352852	Photonic asynchronous delta-sigma modulator system for analog-to-digital conversion	10.1002/mop.26760
+352894	Photonic analogue-to-digital converter based on wavelength division multiplexing technique	10.5220/0003551501110120
+353288	Low-frequency analog signal distribution on digital photonic networks by optical delta-sigma modulation	10.1117/12.2038114
+353312	Full characterization of self-phase-modulation based low-noise, cavity-less pulse source for photonic-assisted analog-to	10.1364/oe.20.00b110
+353496	High resolution broadband photonic sampled ADC: 8.0 ENOB at 40 GHz
+353634	High-resolution, photonically-sampled, analog-to-digital conversion employing spatial oversampling	10.1364/ofc.2014.th3d.1
+354038	Recent progress in photonic ADC and its application to antenna systems	10.1109/mwp.2015.7356716
+354049	Two-bit Photonic Digital-to-Analog Conversion Unit based on Polarization Multiplexing	10.1364/acpc.2015.am1g.5
+354111	Photonic time-stretched analog-to-digital converter with suppression of dispersion-induced power fading based on polariz	10.1109/ipcon.2014.6995326
+354115	Photonic analog-to-digital converter design optimization through photodiode pulsed response	10.1109/ipcon.2016.7831200
+354196	Photonic analog-to-digital converters	10.1109/ursigass.2014.6929388
+354495	An SBS based single passband microwave photonic filter with wideband tunability	10.1109/oecc.2017.8114831
+354501	Characterization of X-band analog-to-digital converter based on high-order harmonic-repetition-rate passively mode-locke	10.1109/piers.2017.8262001
+354602	A Segmented Photonic Digital-to-analog Converter with a High Effective Number of Bits	10.1109/mwp.2019.8892090
+354608	Real-time jitter correction in a photonic analog-to-digital converter.	10.1364/ol.397249
+354807	Performance evaluation of an integrated photonic convolutional neural network based on delay buffering and wavelength di
+354967	Further development potential of photonic ADCs under contention among error terms in SNR	10.1109/sum48678.2020.9161055
+354971	Tensor-Train Decomposed Synaptic Interconnections for Compact and Scalable Photonic Neural Networks	10.1109/ipc47351.2020.9252477
+355046	A 300MS/s 10bit SAR with loop-embedded input buffer for a photonic system	10.1109/newcas44328.2019.8961259
+355088	Precise, High-Bandwidth Digital-to-Analog Conversion by Optical Sinc-Pulse Sequences	10.23919/gemic.2019.8698196
+355320	11 TeraFLOPs per second photonic convolutional accelerator for deep learning optical neural networks
+355618	Photonic generation of a dual-chirp waveform with an optoelectronic oscillator based on stimulated Brillouin scattering.	10.1364/ao.440925
+355793	Tera-OPs Photonic Convolutional Neural NetworksBased on Kerr Microcombs	10.20944/preprints202102.0549.v1
+355849	Ti3C2Tx MXene Enabled All-Optical Nonlinear Activation Function for On-Chip Photonic Deep Neural Networks	10.21203/rs.3.rs-919901/v1
+355858	Reservoir Based Edge Training on RF Data To Deliver Intelligent and Efficient IoT Spectrum Sensors	10.1109/smartcomp52413.2021.00023
+356006	Influence of Optical Fiber Length on the Jitter Performance of Subsampled Photonic Downconverter for S-band RADAR System	10.1109/csndsp49049.2020.9249606
+356163	Instantaneous microwave frequency measurement with single branch detection based on the birefringence effect.	10.1364/ao.461728
+356361	Broadband Signal Digitization Based on Low-Speed Non-Uniform Photonic Sampling	10.3390/photonics9110831
+356533	Photonic-Aware Neural Network: a fixed-point emulation of photonic hardware	10.23919/oecc/psc53152.2022.9850019
+356567	All-optical, ultrafast energy-efficient ReLU function for nanophotonic neural networks	10.1364/cleo_si.2022.sth5g.6
+356635	High speed and reconfigurable optronic neural network with digital nonlinear activation	10.1016/j.ijleo.2021.168043
+356922	Optically-interconnected, hardware-efficient, electronic-photonic neural network using compact multi-operand photonic de	10.1117/12.2658041
+357149	Optical Neural Networks with Tensor Compression and Photonic Memory	10.1364/ofc.2024.tu3f.5
+357168	Design and Model of On-Chip Metalens for Silicon Photonics Convolutional Neural Network	10.1364/cleo_at.2023.jw2a.77
+357201	Integrated Photonic Analog-to-Digital Converter and Its Applications	10.1109/mwp62612.2024.10736318
+357298	Numerical Analysis of a Self-Calibrating Time-Spatial Interleaving Photonic Convolutional Accelerator	10.1109/psc57974.2023.10297193
+357459	Scalable orthogonal delay-division multiplexed OEO artificial neural network	10.48550/arxiv.2305.06040
+357674	Monolithically Integrated Optical Convolutional Processors on Thin Film Lithium Niobate	10.1088/0256-307x/43/1/010404
+357769	STADIA: Photonic Stochastic Gradient Descent for Neural Network Accelerators	10.1145/3607920
+357800	Dynamic Range of a Digital Radio Receiver with a Photonic Analog-to-Digital Converter	10.22213/2413-1172-2023-4-77-85
+357864	Higher-Accuracy Photonic Neural Networks via Duplication Schemes for Noise Reduction	10.1109/psc57974.2023.10297256
+357935	Photonic convolution accelerator based on a hybrid integrated multi-wavelength laser array by photonic wire bonding for 	10.1364/ol.518837
+358178	Time-synthetic optical neural networks with stable programmable gain	10.1038/s41467-026-72773-2
+358308	An Efficient Frequency Encoding Scheme for Optical Convolution Accelerator	10.3390/photonics12010026
+358452	Signal-to-noise ratio enhancement for digitalizing low amplitude wideband signals in photonic analog-to-digital converte	10.1364/oe.539905
+358483	End-to-end closed-loop optoelectronic computing breaking precision-accuracy coupling	10.1117/1.ap.8.1.016005
+358493	Adaptive Microwave Photonic Multi-Coset Sampling With Optimized Sampling Pattern	10.1109/tmtt.2025.3588746
+358499	Online training and pruning of multi-wavelength photonic neural networks	10.1515/nanoph-2025-0296
+358583	Photonic KAN: a Kolmogorov-Arnold Network Inspired Efficient Neuromorphic Accelerator	10.1364/ofc.2025.w2a.40
+358706	Microwave FSK Signal Generation Based on Optoelectronic Oscillator and PolM	10.1109/lpt.2024.3407585
+358728	Chromatic dispersion compensation via an all-optical perceptron	10.1117/12.2692979
+358777	Activation Functions in Non-Negative Neural Networks	10.1109/access.2025.3622408
+358807	Photonic Kolmogorov-Arnold networks based on self-phase modulation in nonlinear waveguides.	10.1364/ol.584316
+359065	HEANA: A Hybrid Time-Amplitude Analog Optical Accelerator with Flexible Dataflows for Energy-Efficient CNN Inference	10.1145/3711845
+359171	Scalable and Energy-Efficient Photonic Neural Networks Through Convolution Compression	10.1109/acp/ipoc63121.2024.10809912
+359242	A hardware-efficient silicon electronic-photonic chip for optical structured neural networks	10.1117/12.3000787
+359337	P-DAC: Power-Efficient Photonic Accelerators for LLM Inference	10.1109/dac63849.2025.11132618
+359560	In-situ training in programmable photonic frequency circuits	10.1515/nanoph-2025-0125
+359629	Sampling bandwidth expansion in channel-interleaved photonic analog-to-digital converters based on optical spectral conv	10.1364/oe.557678
+359674	Integrated photonic deep neural network with end-to-end on-chip backpropagation training
+359691	Neuromorphic reservoir for nonlinear optical signal equalization	10.1117/12.3002627
+359699	DOCTOR: Dynamic On-Chip Temporal Variation Remediation Toward Self-Corrected Photonic Tensor Accelerators	10.1109/jlt.2024.3409208
+360232	On-Chip Photonic Convolutional Processing Lights Up Fourier Neural Operator	10.3390/photonics12030253
+367309	High-speed A/D conversion using a photonic implementation of an error diffusion neural network and oversampling techniqu
+367357	High-performance photonic analog-to-digital converters	10.1109/ofc.2001.928409
+367385	Distributed photonic A/D conversion using a neural network, oversampling, and spectral noise shaping	10.1109/ofc.2001.928501
+367388	Photonic time-stretch: a potential solution for ultrafast A/D conversion	10.1109/mwp.1998.745662
+367406	Photonics technologies for analog-to-digital conversion at GHz sampling rates	10.1109/leos.2000.890745
+367494	A MMIC compatible photonic A/D converter	10.1049/cp:19990453
+367622	Novel approach to photonic A/D conversion based on a fully connected distributed mesh feedback architecture	10.1117/12.386851
+367630	Mismatch-tolerant distributed photonic analog-to- digital conversion using spatial oversampling and spectral noise shapi	10.1117/1.1484496
+368041	Contrast ratio enhancement in a saturable absorber-based photonic analog-to-digital converter	10.1117/12.477436
+368184	Performance of photonic oversampled analog-to-digital converters.
+368594	Diamond-Shaped Semiconductor Ring Lasers for Analog to Digital Photonic Converters	10.21236/ada421293
+368737	Photonic time stretch enhanced recording scope	10.1109/leos.2008.4688847
+368784	Adaptive error compensation for photonic analog-to-digital converters	10.1109/cleo.2008.4551207
+368802	Demonstration of a photonic analog-to-digital converter scalable to 40 GS/s with 8-bit resolution	10.1109/cleo.2008.4552376
+369080	Power Scaling in High Speed Analog-to-Digital Converters using Photonic Time Stretch Technique
+369336	Dynamic range improvement in photonic Time-Stretch Analog-to-digital converter	10.1364/ofc.2009.omi2
+369342	Impulse response of the photonic time-stretched analog-to-digital converter	10.1109/avfop.2009.5342647
+370702	Shedding Light on LLMs: Harnessing Photonic Neural Networks for Accelerating LLMs	10.1145/3676536.3697137
+370808	Pipelined photonic analog-to-digital converter	10.1088/2040-8986/aad922
+370848	Neural Network Calculations at the Speed of Light Using Optical Vector-Matrix Multiplication and Optoelectronic Activati	10.1587/transfun.2020kep0016
+370892	Convolutional neural networks with coherent nanophotonic circuits	10.1117/12.2604731
+371034	An Enhanced Photonic-Assisted Sampling Approach for Spectrum-Sparse Signal by Compressed Sensing	10.1109/access.2022.3175458
+371252	Intensity Jitter Suppression and Quantum Fluctuation for Resolution Improvement in Photonic Analog-to-Digital Conversion	10.1109/icton.2018.8473792
+372731	Single-chip photonic deep neural network for instantaneous image classification	10.48550/arxiv.2106.11747
+373346	Design and experimental demonstration of a hardware-efficient integrated optical neural network	10.1117/12.2610255
+373541	Optical Neural Networks: Analysis and Prospects for 5G Applications	10.32604/cmc.2023.039956
+383007	Function regression using the forward forward training and inferring paradigm	10.48550/arxiv.2510.06762
+383028	Near-Equilibrium Propagation training in nonlinear wave systems	10.48550/arxiv.2510.16084
+383057	Binary Optical Machine Learning: Million-Scale Physical Neural Networks with Nano Neurons	10.1145/3636534.3649384
+383170	Physical neural networks using sharpness-aware training	10.1038/s41467-026-68470-9
+391205	Learning with Deep Photonic Neural Networks	10.1109/wrap.2017.8468594
+391233	The Unlikely Hero: Nonidealities in Analog Photonic Neural Networks as Built-in Adversarial Defenders	10.1145/3658617.3697771
+391522	Photonic analog-to-digital conversion with emphasis on parallel-configuration-free aspect	10.1117/12.2080959
+391802	Integrated optical digital-to-analogue converter for a 2-bit BPSK-modulated signal based on a silicon photonics waveguid	10.1049/el.2020.0950
+391904	Wideband spectrum compressive sensing utilizing photonic multi-coset sampling with dual low-rate optical pulses	10.1364/ao.522727
+392038	Noise analysis of photonic digital-to-analog converters.	10.1364/ao.458295
+392144	Direct image classification using an on-chip photonic deep neural network	10.1117/12.2655383
+392159	Simplified architecture for photonic analog-to-digital conversion, utilizing an array of optical modulators	10.1117/12.2212755
+392162	Mode-locked laser timing jitter limitation in optically enabled, spectrally sliced ADCs
+392333	Accelerating Pooling Layers in Photonic Convolutional Neural Networks	10.23919/oecc/psc53152.2022.9850194
+392657	Proposal of Photonic Analog-to-digital Conversion Using Weighted Multiwavelength Pulses and Balanced Photodetector	10.1109/mwp.2019.8892045
+393941	Integrated photonic analog-to-digital converters
+394041	A square root analog to digital converter to optimally convert photonic signals for computed tomography
+394176	Broadband linearization and its application to photonic time-stretch ADC	10.1109/mwp.2010.5664633
+394274	Time-stretch analog-to-digital conversion with a photonic crystal fiber	10.1007/s11801-011-0149-1
+394850	Photonic Analog-to-Digital Conversion Using Spatial Oversampling
+395331	Accurate photonic analog-to-digital conversion	10.1109/ursigass.2011.6050626
+395588	Effects of amplitude and timing jitter on the performance of photonic sigma-delta modulators	10.1117/12.872762
+396027	Spurious-Free Dynamic Range of a High-Speed Photonic Time-Stretch A/D-Converter System	10.1364/sppcom.2012.sptu4a.2
+396055	A 2N-bit bipolar photonic digital-to-analog converter based on multi-wavelength optical DQPSK modulation in combination 	10.1364/nfoec.2012.jw2a.78
+396168	Proposal for an all optical analog-to-digital converter based on modal birefringence in a polarization maintaining fiber	10.1117/1.oe.52.2.025005
+396412	Photonic analog-to-digital converter via asynchronous oversampling	10.1117/12.919727
+397081	High-speed, rate-scalable photonic-assisted digitizer equalization by frequency comb referencing.	10.1364/oe.22.021227
+397562	Photonic analog-to-digital conversion scheme using an array of optical modulators	10.1109/ogc.2015.7336871
+397638	Photonic sub-sampling of signal at 43.1-GHz using optical comb based on an optoelectronic oscillator	10.1109/mwp.2017.8168721
+397930	Multi-channel race-track shaped resonators for photonic analog to digital converter	10.1109/iraniancee.2014.6999587
+398286	Disambiguation of sub-sampled photonic links by acousto-optic delay modulation	10.1109/avfop.2017.8169778
+398440	Electro-optical switching based demultiplexing in high-speed photonic analog-to-digital converter based on actively mode	10.1109/mwp.2017.8168675
+398653	An Innovative Optical Sampling ADC Approach For Direct digitisation of Modulated RF signals in Radar applications	10.1109/conecct50063.2020.9198615
+398668	Reference frequencies comb generation for microwave photonics ADC with signal spectral-interval estimation	10.1051/itmconf/20193014005
+399113	Available Spectral Space in C-Band Expansion Remaining After Optical Quantization Based on Intensity-to-Lambda Conversio	10.1587/transcom.2019obi0002
+399277	A Photonic Digitization Scheme With Enhanced Bit Resolution Based on Hierarchical Quantization	10.1109/access.2020.3016147
+399340	Photonic Digitization With Differential Encoding Based on Orthogonal Vector Superposition	10.1109/jphot.2019.2945780
+399502	A scalable optical neural network architecture using coherent detection	10.1117/12.2546940
+399611	Photonic Digital-to-Analog Converter based on Microring Resonator and Photonic-Nonvolatile-Memory	10.1364/acpc.2021.w2d.3
+399630	An Energy-efficient Non-volatile Silicon Photonic Accelerator for Convolutional Neural Networks (NVSP-CNNs)	10.1364/acpc.2021.t4a.244
+400023	Compatible Learning for Deep Photonic Neural Network
+400155	Robust Training of Optical Neural Network with Practical Errors using Genetic Algorithm: A Case Study in Silicon-on-Insu	10.1109/icicdt51558.2021.9626509
+400323	On-chip photonic convolutional accelerator for image processing	10.1364/oecc.2021.w4c.6
+400356	Vector-mode Multiplexing For Photonic Tensor Accelerator	10.23919/oecc/psc53152.2022.9849902
+400429	An Optoelectronic Joint Equalization Scheme Based on Photonic Reservoir Computing and TDNN for CD and Nonlinearity Compe	10.1109/icocn55511.2022.9901289
+400739	Physical Aware Clustering Training Method for Integrated Photonic Convolution Neural Network with Nonlinear Distributed 	10.1109/acp55869.2022.10088518
+400847	Linearization in the digital domain for photonic sampling analog-to-digital conversion	10.1117/12.2626208
+400955	11 Tera-OPs/s photonic convolutional accelerator and deep optical neural network based on an integrated Kerr soliton cry	10.1117/12.2607906
+401143	Power dissipation bounds for photonic analog to digital converters	10.23919/ofc49934.2023.10116920
+401241	Design and Testing of Integrated 4F System into Silicon Photonics Chip for Convolutional Neural Network	10.1364/iprsn.2022.im4b.5
+401264	Inference and Gradient Measurement for Backpropagation in Photonic Neural Networks	10.1364/cleo_si.2022.sth5g.2
+401308	Photonic digital-to-analog converter based on spectral encoding	10.1002/mop.32934
+401590	Experimental demonstration of a dynamic range enhancement method for a phase-shifted PADC by using a modulo operation.	10.1364/oe.502023
+401735	High-performance digital-to-analog conversion based on dual-electrode Mach-Zehnder modulators	10.1117/1.oe.61.4.045101
+402022	Photonic Analog-to-Digital Converter with Electronic Quantization and Optical Sampling at Rates up to 10 GSa/s	10.1134/s1064226923020031
+402140	Digital-Analog Co-Design for Precision Compressed Integrated Photonic Convolution Neural Network	10.1364/ofc.2022.m2g.2
+402227	Sparse radio frequency signal sampling based on 1-bit quantized photonic compressive sensing system	10.1109/mwp58203.2023.10416625
+402271	Modeling aperiodic sampling to increase the signal processing bandwidth of the sampling analog optical path	10.15593/2411-4375/2023.7.04
+402323	Tutorial: High-Speed Analog-to-Digital Converters	10.1109/isscc49661.2025.11076112
+402348	A novel instantaneous frequency measurement scheme with high precision assisted by photonics	10.1117/12.2656198
+402374	A Photonic Time-Interleaved ADC Architecture Based on Optical Clock Distribution and Elector-Optical Modulation Technolo	10.1166/jno.2023.3409
+402378	Estimation of Parameters of Photonic Analog-to-Digital Converters	10.1109/weconf57201.2023.10147926
+402529	Photonic Generation of Multiband and Multi-Format Chirped Microwave Waveforms Based on an Optoelectronic Oscillator	10.3390/photonics11121163
+402546	A Novel Method Based on Probability Density Function Used in Instantaneous Frequency Measurement System for Wider Range 	10.1109/jlt.2024.3363003
+402571	Optical Microwave Waveforms Generation Based on the Round-Trip Phase of the DFB Laser	10.1109/jphot.2023.3238133
+402665	On-chip 4F-system based on concave mirrors for optical neural networks	10.1117/12.2687410
+402717	Optical Neural Network With Complementary Decomposition to Overcome the Phase Insensitive Constrains	10.1109/jstqe.2023.3234641
+402732	A Photonics Approach for Microwave Waveform Generation Based on PM-IM Conversions Using Two Dual-Output Sagnac Interfero	10.1109/access.2023.3262944
+402750	LuxIA: A Lightweight Unitary matriX-based Framework Built on an Iterative Algorithm for Photonic Neural Network Training	10.48550/arxiv.2512.22264
+403086	LuxNAS: A Coherent Photonic Neural Network Powered by Neural Architecture Search	10.48550/arxiv.2503.03731
+403209	A Heterodyne Detection Based Photonic-assisted ADC Using Quantum Dash Mode-locked Laser	10.1109/mwp62612.2024.10736269
+403447	A High-Speed Microwave Photonic Processor for Convolutional Neural Networks	10.1109/mwp62612.2024.10736312
+403470	Building a photonic neural network based on multi-operand multimode interference ring resonators	10.11591/ijres.v14.i2.pp311-319
+403615	Experimental demonstration of a time-delay reservoir network for multiscenario microwave waveform generation of frequenc	10.1117/1.oe.64.5.054109
+403649	Design of a Reconfigurable Activation Function for All-Optical Neural Networks	10.1109/newcas58973.2024.10666337
+403738	Parallel In-Memory Dot Product Engine Using Non-Volatile Ferroelectric Microring Resonator Weight Bank for High-Throughp	10.1109/iedm50854.2024.10873466
+403759	Photonic Compressive Sensing System Based on 1-Bit Quantization for Broadband Signal Sampling	10.1109/jlt.2025.3599903
+403830	PMONN: an optical neural network for photonic integrated circuits based on micro-resonator.	10.1364/oe.511245
+404310	Photonic Deep Learning using in-situ optical backpropagation for training photonic linear neural layers	10.1364/ofc.2026.th2a.31
+404553	Integrated PCM-based DAC/ADC design for energy-efficient photonic computing	10.1117/12.3066474
+404554	Opto-electronic machine learning network for Kramers-Kronig receiver linearization.	10.1364/oe.522673
+404664	Optical logic convolutional neural network.	10.1126/sciadv.aea9278
+404710	Bandwidth-Extended Microwave Frequency Measurement System Based on Stimulated Brillouin Scattering Effect	10.1109/jlt.2025.3571173
+405047	Integrated Photonic Processor for High-Efficiency Megapixel RGB Image Encoding	10.1002/lpor.202501417
+405081	Asynchronous Dense-Frequency-Interleaved Analog-to-Digital Conversion Breaking the Trade-Off Between Bandwidth and Dynam	10.1109/jlt.2025.3588164
+405119	Monolithic Amplitude-Phase Modulator for Scalable Optical Convolution	10.1002/adfm.202530161
+405206	Control-free and efficient silicon photonic neural networks via hardware-aware training and pruning	10.48550/arxiv.2401.08180
+405239	Shem: A Hardware-Aware Optimization Framework for Analog Computing Systems	10.48550/arxiv.2411.03557
+405258	Large-scale artificial intelligence with 41 million nanophotonic neurons on a metasurface
+405260	A Phase-Transition-Driven All-Optical Neuron with Sub-Nanosecond Nonlinear Activation	10.1002/adma.202522820
+405276	Noise-resilient photonic neural networks through adaptive quantization	10.1007/s00521-026-11984-6
+405316	Multi-channel photonic sampled ADC with hybrid deep-learning for distortion recovery	10.1016/j.optcom.2024.131192
+405430	Photonic Analog-to-Digital Architecture for Accelerating Multiply-Accumulate Operations	10.1364/ofc.2025.w3d.5
+405580	Blind signal reconstruction for continuous-time photonic time-stretch analog-to-digital converters.	10.1364/ol.550391
+405592	Waveguide configuration analysis for optical joint transform correlator: optimizing accuracy in photonic convolutional a	10.1117/12.3066472
+405636	WDM-based degenerate architecture for array photonic analog to digital converters with high-accuracy synchronization and	10.1364/ol.550217
+405727	Noise and Quantization Parameterization of Photonic Convolution Accelerator	10.1109/vlsi-soc64688.2025.11421730
+405829	Integrated Photonic-electronic Deep Neural Networks: from Sub-nanosecond Image Classification to PVT-tolerant Activation	10.1109/cicc63670.2025.10983432
+405897	Local learning for stable backpropagation-free neural network training towards physical learning
+406089	Measurement and Data Correction of Channel Sampling Timing Walk-Off of Photonic Analog-to-Digital Converter in Signal Re	10.3390/mi15020290
+406135	A Fully Reconfigurable All-Optical Integrated Nonlinear Activator
+407032	High-fidelity photonic convolution neural network through on-chip lens-optimized joint transform correlator architecture	10.1117/12.3042069
+407243	Binomial training algorithm for neuromorphic photonics applied to channel equalization.	10.1364/ao.566414
+418211	Trends in Photonic Analog-to-Digital Conversion	10.1007/978-3-540-44408-4_10
+418264	All-optical analog-to-digital converter for photonic networks using multilevel signaling	10.1109/icton.2000.874155
+418412	Design of a data acquisition unit using photonic devices	10.1007/bf02096243
+418501	A fully connected, distributed mesh feedback approach to photonic A/D conversion	10.1109/cleo.2000.907293
+418590	130 Gsample/s photonic analog to digital converter	10.1109/mwp.2002.981827
+418632	Development of semiconductor saturable absorbers for use in photonic analog-to-digital converters	10.1117/12.434222
+418659	Recent advancements in photonic converters	10.1117/12.399392
+418694	Improved resolution of photonic A/D conversion using oversampling techniques	10.1117/12.330386
+418720	A fully-connected, distributed mesh feedback architecture for photonic A/D conversion	10.1109/leosst.2000.869701
+418847	Oversampled photonic A/D converters using self-electro-optic effect devices
+418975	Photonic Analog-to-Digital Conversion, B.L. Shoop. Springer, Berlin (2001), (XIII/330pp., 259 figs., £61.50, US$89.95, H	10.1016/j.ijleo.2005.07.010
+419599	Two decades of photonic analog-to-digital converters
+419925	Photonic analogue to digital conversion system using broadband mode locked laser with 20 GHz bandwidth	10.1049/cp:20050725
+419930	Photonic Analog-to-Digital Conversion Using Electro-Absorption Modulator and Supercontinuum Light	10.1109/ecoc.2006.4800972
+420084	Photonic A/Ds employing S-SEED comparators	10.1117/12.523253
+420611	LINEAR ELECTRO-OPTIC CONVERSION OF SAMPLED SIGNALS FOR A PHOTONIC-ASSISTED ANALOG-TO-DIGITAL CONVERTER
+420705	Digital equalization of ultrafast data using real-time burst sampling	10.1364/ofc.2010.otun3
+420741	An approach to generate multi-wavelength sampling clock for photonic A/D converters	10.1109/oecc.2009.5214893
+420792	7-ENOB resolution photonic analog-to-digital conversion of narrowband microwave signals at 40 GHz	10.1109/cleo.2008.4551204
+420796	Time-stretched photonic analog-to-digital sampling using a CW multi-wavelength source and phase modulation	10.1109/cleo.2007.4453070
+420815	Photonic analogue-to-digital conversion using electroabsorption modulator and supercontinuum light	10.1049/el:20061633
+420912	Spectral Encoded Photonic Analog-to-Digital Converter Based on Cascaded Unbalanced MZMs	10.1109/lpt.2008.2010460
+420952	Oversampled Time Estimation Techniques for Precision Photonic Detectors	10.1109/vlsisoc.2006.313202
+421132	Applying Low Power Consumption Superconductive Device Technology to Real-Time Waveform Monitoring for Photonic Network	10.1109/saint.2008.41
+421242	Optically-synchronized encoder and multiplexer scheme for interleaved photonics analog-to-digital conversion	10.1117/12.781672
+421714	Design and analysis of a chip-scale photonic analog-to-digital converter	10.1117/12.818546
+422315	Analogtodigital converters using photonic technology
+424261	Ultra-high density and nonvolatile nanophotonic convolution processing unit	10.1016/j.rinp.2023.107198
+425345	Power-aware pruning for ultrafast, energy-efficient, and accurate optical neural network design	10.1145/3489517.3530405
+426691	Novel Design of Photonic Digital Sensors for Distinguishing Uniformly-Distributed Refractive Indices of Fluids	10.1590/2179-10742018v17i11135
+429108	Modelling of Artificial Neural Networks with Integrated Photonics
+429370	Optimization of Nonlinear Nanophotonic Media for Artificial Neural Inference	10.1364/cleo_at.2019.jm3m.4
+431529	Optical neural networks: principles, challenges, and future prospects in computing and astrophotonics	10.61977/ati2025031
+431924	Multispectral sampling sequence formation in an analog optical link: the possibility of automatization using digital fee	10.32446/0368-1025it.2023-6-34-39
+432036	A Hybrid Opto-Electrical Floating-point Multiplier	10.1109/mcsoc57363.2022.00057
+432366	Dual optical frequency comb analog to digital conversion
+433375	MRR-Assisted MZI Crossbar Array for Energy-Efficient Optical Parallel Computing	10.1002/lpor.202501035
+433522	Tunable Nonlinear Activation Functions Enabled by WO₃ Films for Adaptive Diffractive Deep Neural Networks	10.1002/lpor.202500558
+433638	Reconfigurable optical synaptic weighting engine using a liquid crystal-based multimode interference coupler	10.3389/fnano.2025.1593347
+435429	Demonstration of photonic digital-to-analog conversion (DAC) utilizing a single silicon Mach-Zehnder modulator (Conferen	10.1117/12.2309643
+440223	Photonic single perceptron at Giga-OP/s speeds with Kerr microcombs for scalable optical neural networks	10.1117/12.2584011
+444983	Hybrid Physical - Neural Network Modeling of Animal Cell Cultures	10.1016/s1474-6670(17)32960-9
+446888	Duality Principle and Biologically Plausible Learning: Connecting the Representer Theorem and Hebbian Learning	10.48550/arxiv.2309.16687
+447226	Diffractive Coupling for Optical Neural Network	10.1364/np.2018.npth4g.4
+447751	Processing the output signals of joint transform correlators using a pre-trained convolutional neural network	10.1364/jot.92.000120
+461008	Heterogeneous convolutional neural networks to build movement routes of the objects in spatial environment with accumula	10.37791/2687-0649-2021-16-3-21-37
+463441	Wave-based Neuromorphic Circuit Networks: Tunable 2D Transmission-Line Metamaterials	10.1364/ome.599576
+465158	Photonic multi-threshold comparator based on Mach-Zehnder modulator	10.1109/acp/poem59049.2023.10369272
+465711	Optical Spiking Neural Networks via Rogue-Wave Statistics
+465776	Tunable phosphorene modulators - accelerating medical diagnosis with ultra-efficient photonic platforms	10.29026/oea.2026.250332
+465835	ENLighten: Lighten the Transformer, Enable Efficient Optical Acceleration	10.1109/asp-dac66049.2026.11420774
+466154	Photonic microwave waveform generation based on dual-wavelength time domain synthesis technology	10.7498/aps.68.20190151
+466729	Demonstration of a 10Fold StretchFactor Photonic AnalogtoDigital Converter For a 5 GHz RadioFrequency Signal	10.3788/gzxb20144307.0706015
+466736	Impact of Nonlinearity Effect on the Performance of Photonic Time-Stretch Analog-to-Digital Converter System	10.3788/aos201434.0606002
+466975	Photonic analog-to-digital conversion for energy-conscious architecture	10.1109/oecc.2015.7340101
+466990	Electronic Quotation and Optical Sampling of a Photonic Analog to Digital Converter at Rates up to 10 GS/s	10.31857/s0033849423020031
+467167	Coherent Parallel Binary-Weighted Digital-to-Analog Converter in Silicon Photonics	10.1364/cleo_si.2020.sth4o.6
+467379	Photonic Reservoir Computing Enabled Time-Domain Demodulation for Frequency Modulated LiDAR	10.1109/ipc60965.2024.10799899
+467485	High-Fidelity OFDM Signal Demodulation Enabled by Optical-Sample-and-Hold Photonic ADC	10.1109/acp66871.2025.11351008
+467573	Implementation of Ultra-wideband Photonic Analog-to-Digital Conversion System	10.1109/icmmt49418.2020.9386639
+467858	Photocurrent-Summation-Based High-Speed Integrated Photonic Digital-to-Analog Converter	10.1109/jlt.2022.3199559
+468137	A silicon photonics feed-forward neural network for nonlinear distortion mitigation in an optical link
+468224	Micro mirrors based coupling of light to multi-core fiber realizing in-fiber photonic neural network processor	10.1117/12.2253426
+468293	Hybrid Photonic-digital Accelerator for Attention Mechanism	10.48550/arxiv.2501.11286
+468298	Dyna-Optics: Architecting a Channel-Adaptive DNN Near-Sensor Optical Accelerator for Dynamic Inference	10.1109/coins65080.2025.11125769
+468357	Probing a theoretical framework for a photonic extreme learning machine	10.1088/1367-2630/ae51b5
+468437	A Flexible Photonic Convolution Processor Based on a Tunable Electro-Optic Frequency Comb	10.3390/photonics13010007
+468473	A hybrid photonic neural network equalizer for coherent WDM fiber links using a physical Clements mesh and microring non	10.1515/joc-2025-0515
+468602	Theoretical analysis on the sampling criteria for time-interleaved photonic analog-to-digital converters	10.1117/12.2072440
+470046	Scaling Laws and Topology-Properties of Boolean Reinforcement Learning in Photonic Neural Networks	10.1109/cleoe-eqec.2019.8872462
+470223	Microwave Photonic-Assisted Analog-to-Digital Converters Using Quantum Dash Mode-Locked Laser	10.1109/jlt.2025.3586999
+471247	Reservoir computing-based recurrent neural network for mitigating interference in multiradar environment of photonics ra	10.1117/12.3041847
+474141	Performance Evaluation of Photonic Sigma Delta ADCs
+474152	Key techniques in high-speed photonic A/D conversion
+474242	Front-end circuits for a photonic analog-to-digital converter
+474433	Phase-Shifted Photonic Analog-to-Digital Converter by Using Fiber Squeezer	10.3788/m0000120103703.0748
+474861	Experimental demonstration of 10-GS/s 5-bit optical quantization for photonic analog-to-digital conversion
+475293	High frequency photonic analog-to-digital conversion using nonuniform sampling	10.1364/ofc.2010.othu5
+475358	Doubling the Spectral Efficiency of Photonic Time-Stretch Analog-to-Digital Converter by Polarizatio	10.1364/fio.2010.fthi3
+476754	Extending the dynamic range of a photonic RSNS ADC using a segmentation approach
+476809	Photonic Analog-to-Digital Conversion
+476996	Towards a narrowband photonic sigma-delta digital antenna
+477385	A Photonic Analog to Digital Convert Technology with Time Stretched Preprocessor
+477673	Pipeline time-interleaved all-photonic sampling and quantization analogue-to-digital converter
+477819	Experimental Demonstration of 10GS/s 5bit Optical Quantization for Photonic Analog-to-Digital Conversion
+477854	System demonstration of an optically-sampled, wavelength-demultiplexed photonic analog-to-digital converter
+478127	A subranging photonic ADC based on cyclic code	10.1109/ipcon.2012.6358572
+478268	Approaches for differentially-encoded photonic analog-to-digital conversion	10.1049/cp.2011.1306
+478546	Time Stretching of UWB Radio Signals Using a Photonic Analogue-to-Digital Converter System Based on Wavelength Division 	10.1007/978-3-642-35755-8_14
+478590	Optical quantization and coding for 5bit photonic A/D conversion	10.1109/icton.2011.5970984
+478768	Encoding Scheme Minimizes Errors in Photonic Converters	10.1117/2.1201112.003950
+478810	A novel 2-bit photonic digital-to-analog converter based on quadrature phase modulation and differential demodulation	10.1117/12.904172
+479233	Asynchronous photonic A/D converter	10.1109/mwp.2012.6474090
+479275	Review on photonic method for generating optical triangular pulses	10.1007/s12200-013-0315-0
+480259	Amplitude control and test of optical sampling photonic analog to digital conversion system	10.3788/hplpb20142609.91019
+480539	Demonstration of a 10-Fold Stretch-Factor Photonic Analog-to-Digital Converter For a 5 GHz Radio-Frequency Signal	10.3788/gzxb20144307.0706015
+481174	Photonic Analog-to-Digital conversion with emphasis on parallel-configuration-free characteristics	10.1364/sppcom.2013.spm1d.2
+481203	Removal of Dispersion Penalty of Time-Stretch Photonic Analog-to-Digital Conversion System by use of Chirped Intensity M	10.1364/acpc.2014.ath1f.1
+481430	Photonic analog-to-digital conversion and photonic microwave signal generation	10.32657/10356/54890
+482051	Photonic time-stretch analog-to-digital converter employing phase-modulation and envelope removing	10.1117/12.2038314
+484348	Adaptive correction of amplitude noise for time-interleaved photonic analog-to-digital converter	10.1109/oecc.2015.7340104
+484364	Reduction of self-phase-modulation induced phase jitter in multiplexing repetition rate of actively mode-locked laser fo	10.1117/12.2077925
+484524	Research of photonic-assisted triangular-shaped pulses generation based on quadrupling RF modulation	10.1007/s11801-015-5018-x
+485718	Amplitude Correction Method of Time-Wavelength Interleaved Photonic Analog-to-Digital Conversion	10.3788/cjl201643.0505001
+485897	Demonstration of a 10-fold stretch-factor photonic analog-to-digital convertor for a 5 GHz radio-frequency signal	10.3788/gzxb20144307.0706015
+486301	Linear technique of optical quantization for photonic analog-to-digital conversion	10.1109/ipcon.2016.7831227
+486674	A versatile photonic waveform generation scheme by using a dual-drive Mach Zehnder modulator	10.1109/iccchina.2014.7008256
+487426	Performance analysis of low jitter high-speed photonic analog-to-digital converters in silicon photonics	10.14279/depositonce-6459
+487431	Basic Theoretical Model and Sampling Criteria for Time-Interleaved Photonic Analog-to-Digital Converters
+488232	Photonic Time-Stretched Analog-to-Digital Converter System Based on Complementary Dual Mach-Zehnder Modulator Structure	10.3788/cjl201744.1206001
+488544	10-GSamples/s Cascaded Operation of Photonic D/A and A/D Converters Using Frequency Chirp in SOAs	10.1364/psc.2020.psth3f.6
+488717	Arbitrary Waveform Generation with a Doubled Bandwidth based on an IQ Photonic Digital-to-analog Converter	10.1364/acpc.2020.m4a.337
+489156	Single-Shot Photonic Time-Stretch Analog-to-Digital Converter Based on Dissipative Soliton	10.1109/icsidp47821.2019.9173173
+489352	Intelligent photonic memory towards real-time decision making (Conference Presentation)	10.1117/12.2559080
+489515	Resolution-enhanced photonic quantization scheme based on weighted modulation transfer functions of lithium niobate Mach	10.1364/ao.403310
+490204	Photonic digital-to-analog and analog-to-digital conversion based on frequency chirp in SOAs
+490282	Wideband Photonic A/D Conversion Using 2-D Spatial Oversampling and Spectral Noise Shaping (Invited Paper)
+490299	Photonic Digital-to-Analog Conversion Using Frequency Chirp in a Quantum-Dot Semiconductor Optical Amplifier
+490591	Towards Optical Neural Networks with Fabrication Noise Immunity	10.23919/cleo.2019.8750227
+490879	Integrated photonic digital to analog conversion based on unsymmetrical directional coupler	10.1364/fio.2019.jw3a.78
+491280	Impact of optical-electrical conversion responsivity in sub-sampled photonic analog-to-digital converter	10.3788/col201917.040602
+491527	Microwave Photonic Filter with Two Highly-Selective and Independently- Tunable Passbands	10.1109/icsidp47821.2019.9173122
+491691	Hardware-irrelevant parallel processing system
+491698	Integrated photonic FFTs for convolutional neural networks and real-time processing (Conference Presentation)	10.1117/12.2518764
+491738	Laser and Photonics Reviews photonic single perceptron based on time-wavelength multiplexing with a microcomb for optica	10.31219/osf.io/4m3gc
+492214	Photonic Analog-to-digital Conversion with Differential Encoding Based on Vector Superposition	10.3788/gzxb20204903.0306004
+492234	4-bit Photonic Digital-to-Analog Conversion Using a Frequency Chirp in a Semiconductor Optical Amplifier
+492455	A Nonuniform Quantization Scheme based on Optical Phase-shifted Devices	10.1364/acpc.2021.t4a.256
+493174	Photonic time-stretch analog-to-digital conversion based on complementary parallel single-sideband modulation architectu	10.1117/12.2585239
+493262	IEEE Microwave Photonics Conf 2020 P.26 perceptron OSF	10.31219/osf.io/wkrzg
+493386	Optimization of optical signal-to-distortion ratio in a channel-interleaved photonic ADC via a coherent multi-frequency 	10.3788/col202119.083901
+493428	Photonic perceptron operating at 12 GigaOPs based on a Kerr microcomb for high-speed, scalable, optical neural networks	10.31219/osf.io/jf4kr
+493448	Massively parallel Fourier-optics based processor	10.1117/12.2568260
+493817	A single photonic perceptron based on a soliton crystal microcomb for scalable, high speed, optical neural networks	10.36227/techrxiv.11925225
+493914	Gradient descent in materia through homodyne gradient extraction
+493963	Fourier Optical Convolutional Neural Network Accelerator	10.1364/sppcom.2021.spm5c.2
+494232	Frequency Comb Assisted Photonic Digital-to-Analog Conversion Based on Frequency Chirp in a QD-SOA	10.1364/oecc.2021.w2f.4
+494653	Photonic Digital to Analog Conversion Using Supercontinuum Multi-Channel Clocks	10.23919/oecc/psc53152.2022.9849874
+494705	A Simple Full-duty-cycle Triangular Pulse Train Generation Scheme Based on a Dual-drive Mach-Zehnder Modulator	10.1364/acpc.2020.m4a.343
+494757	AnalogVNN: A Fully Modular Framework for Photonic Analog Neural Networks	10.1109/ipc53466.2022.9975607
+494855	Photonic-assisted Modulation Format Identification Using Convolutional Neural Networks	10.1109/acp55869.2022.10088461
+494897	Bayesian Training in Photonic Neural Meshes	10.1109/compeng50184.2022.9905470
+494901	Deep Neural Networks with Time-Domain Synthetic Photonic Lattices	10.1109/cleo/europe-eqec52157.2021.9542271
+495309	Ultrabroadband electronic-photonic data converters in silicon photonics technology (Conference Presentation)	10.1117/12.2564220
+495447	Optoelectronically interconnected hardware-efficient deep learning using silicon photonic chips	10.1117/12.2616217
+495451	Progress on photonic tensor processors based on time multiplexing and photoelectric multiplication	10.1117/12.2576990
+495517	Optical neural networks: from integrated photonics to free-space solutions (Conference Presentation)	10.1117/12.2547495
+495759	Generation of triangular waveform radiofrequency signals based on photonic filtering using a broad-spectrum source	10.31349/revmexfis.68.050901
+495768	Photonic convolutional accelerator operating at Tera-OPs speeds for neural networks with Kerr microcombs	10.36227/techrxiv.14038328.v1
+495833	Study of Filter-based Neuromorphic Photonic Reservoir Computing for Signal Equalization in 224Gbps Sub-carrier Modulatio	10.1109/ogc55558.2022.10051043
+496333	Sub-Nyquist Photonic Sampled Analog-to-Digital Converter with Simultaneous Operation in S, C and X-band	10.1364/iprsn.2023.jtu4a.31
+496400	High Speed Photonic Time-Stretched ADC based on Dispersion-Tunable CFBG	10.1109/icocn55511.2022.9900958
+496411	Influence of pulse repetition rate on SINAD performance of time-stretched photonic ADCs	10.1109/wrap54064.2022.9758353
+496434	Tunable Photonic Analog-to-Digital Conversion enabled by a Dispersion-Diversity Multicore Fiber	10.1364/sppcom.2023.sptu3e.4
+496485	Large Scale Frequency-Encoded RF-Photonic Neural Networks	10.1364/cleo_si.2022.sm3n.4
+496824	Photonic convolutional accelerator and neural network in the Tera-OPs regime based on soliton crystal Kerr microcombs	10.1364/sppcom.2021.spm5c.1
+496988	Analog photonic neural networks for large-scale AI at the quantum limit	10.1117/12.2680563
+497016	Time-interleaved sampling analog-to-digital conversion utilizing photonic radio frequency memory	10.1117/12.2654942
+497182	Photonic-chip Fourier convolution processor	10.1117/12.2647183
+497247	High-speed Digital-to-analog Conversion by Fiber-dispersion-based Temporal Compression	10.1109/icocn55511.2022.9901143
+497255	Low Latency Fiber Communication System Equalizer Based on Photonic Reservoir Computing	10.1109/acp/poem59049.2023.10368782
+497601	Reduction of sampling rate in a time-interleaved photonic ADC for RF direct sampling	10.1117/12.3007661
+497605	Designing Energy Efficient Neural Networks According to Device Operation Principles	10.1109/piers59004.2023.10221493
+497683	A wavelength-multiplexed photonic tensor processor based on Mach-Zehnder modulator	10.1117/12.2690776
+497818	Non-volatile and ultra-fast photonic vector accelerator with optical phase change materials and integrated microcomb	10.1117/12.3007875
+497904	Analysis of the effect of jitter and non-idealities on photonic digital-to-analog converters based on Nyquist pulses	10.1117/12.2609501
+497937	Light-AI interaction: the convergence of photonic AI and cross-layer circuit-architecture-algorithm co-design	10.1117/12.2653932
+497974	Photonic perceptron at Giga-OP/s speeds with Kerr microcombs for scalable optical neural networks	10.22541/au.163880769.90010918/v1
+498042	Investigations on intelligent photonic signal processing technology	10.1117/12.2577549
+498505	Investigation of a Photonic Reservoir Computing based Equalizer for Short Reach Applications	10.1364/iprsn.2023.jw2e.4
+498508	Noisy samples-robust Neural Network Equalizer for Coherent Optical Transceiver Nonlinearity Compensation	10.23919/ofc49934.2023.10117259
+498513	Optical Sub-Nyquist Sampling of S and C-band Signals with 1 GHz Clock Source and Its Performance	10.1109/acp55869.2022.10088857
+498526	Photonics-Based Arbitrary Waveform Generator Based on Time Interleaved 1-Bit Delta-Sigma DAC	10.1109/acp/poem59049.2023.10369686
+498550	Differential Evolution Algorithm for Compact and Highly Accurate Photonic Extreme Learning Machines	10.1109/cleo-pr60912.2024.10676608
+498571	Meta-Learning for On-chip Photonic Neural Network Training	10.1364/cleo_at.2025.aa128_5
+498668	Asymmetrical Training for Fully-Integrated Photonic Neural Network Processors	10.23919/oecc/psc62146.2025.11111165
+498673	Back-Propagation-Free Photonic Deep Learning with Random Nonlinear Projection	10.1364/cleo_si.2023.sm2p.7
+499257	Quantization-Aware Training for Mixed Precision Photonic Neural Networks	10.1109/mlsp55844.2023.10285966
+499463	Integrated Photonic Accelerator Based on Optical Spectrum Slicing for Convolutional Neural Networks	10.48550/arxiv.2303.10357
+499506	Experimental Realization of Complex Tensor Convolution in Photonic Frequency Synthetic Dimensions	10.1109/jlt.2025.3548324
+499567	Clustering-Based Nonlinear Training Algorithm for Precision Constrained Photonic Micro-Ring Convolution Chip	10.1109/jlt.2024.3422223
+499847	Optical computing for neural ordinary differential equations	10.1117/12.3005767
+499882	Time-stretch enabled multifunctional incoherent optical processor for analog-digital computing	10.1117/12.3068130
+500025	Reducing the impact of non-ideal PRBS on microwave photonic random demodulators by low biasing the optical modulator via
+500172	High-dimension Photonic Multi-Channel Convolution Parallel Acceleration Unit	10.1109/acp/ipoc63121.2024.10809764
+500389	An energy-efficient quantized inference framework for electro-photonic computing system	10.1117/12.2666848
+500490	Использование радиофотонного аналого-цифрового преобразователя в структуре цифрового радиоприёмного устройства	10.25686/2306-2819.2023.3.33
+500587	Optical Neural Networks Based on the Intrinsic Nonlinearity of Silicon Photonic Modulators	10.1016/j.optcom.2026.133437
+500871	Experimental Validation of Online Learning in Deep Photonic Neural Networks	10.1364/cleo_at.2024.jth2a.85
+500890	Experimental Demonstration of a Photonic ADC with High-Dynamic-Range at a Low Oversampling Ratio	10.1364/cleo_at.2024.jth2a.94
+500944	Optics-informed Neural Networks: Bridging Deep Learning with Photonic Accelerators	10.1364/ofc.2024.tu3f.1
+500968	Multi-stage Optical Sampling for Photonics-assisted Wideband Signal Analog-to-Digital Conversion	10.1364/cleo_at.2024.jtu2a.79
+501009	Segmented Thin-Film Lithium Niobate Modulator for Photonic Digital-to-Analog Conversion and High-Level PAM Signal Genera	10.1109/acp/ipoc63121.2024.10809428
+501031	Realization of a Compact Photoelectric Platform for Optical Convolution Processing	10.1364/cleo_si.2024.sm4m.2
+501080	A Reconfigurable-Resolution OADC Based on Programmable Photonic Integrated Circuits with Automatic Defect-Tolerant Confi	10.23919/oecc/psc62146.2025.11110371
+501096	Photonic Network-in-Network with On-Chip Optical Diffraction to Enable High-Order Tensor Inputs	10.1364/cleo_si.2025.ss169_4
+501109	Differentiable Neural Architecture Search for Photonic-Aware Neural Networks	10.23919/oecc/psc62146.2025.11109505
+501125	High-Speed Photonic Convolution with Direct 300 GHz Wireless Output	10.1109/sum65312.2025.11121742
+501290	PAM4 Signal Regenerator using Mach-Zehnder Interferometer based Optical Neural Network (ONN)	10.1109/siphotonics60897.2024.10543376
+501315	Neuromorphic Photonics-Enabled Near-Field RF Sensing with Residual Signal Recovery and Classification	10.1109/ipc65510.2025.11282402
+501356	40 Gb/s Operation of Photonic Digital-to-Analog Conversion Using Frequency Chirp in a QD-SOA	10.1109/psc57974.2023.10297227
+501478	A 10-Bit SAR Facilitated Digital-Slope Analog-to-Digital Converter for PNN Systems	10.1109/isocc66390.2025.11330039
+501872	Digital twins for neuromorphic photonic edge devices	10.1117/12.3041645
+501929	Nonlinear Photonic Neural Network With Frequency Comb Lines	10.1364/ol.596734
+501948	Highly efficient convolution computing architecture based on silicon photonic Fano resonance devices	10.1007/s11801-023-3047-4
+502029	Optoelectronic Pipeline Architecture of Convolutional RNN for Energy Efficient Inference at the Speed of Light	10.1587/transele.2024lhp0004
+502327	Enhancing Neurophysiological Analysis and Emotion Recognition with EEG Channel Spatial Metadata through Graph Neural Net	10.18287/jbpe24.10.020304
+502466	On-Chip Parallel Optical Convolution Accelerator Based on a Coupling-Tuned Micro-Disk Resonator Crossbar Array	10.1109/mwp65272.2025.11372006
+502575	Reuse and Blend: Energy-Efficient Optical Neural Network Enabled by Weight Sharing	10.48550/arxiv.2409.01836
+502578	On-chip deep residual photonic neural networks using optical-electrical shortcut connections.	10.1364/ol.549158
+502591	HyAtten: Hybrid Photonic-Digital Architecture for Accelerating Attention Mechanism	10.23919/date64628.2025.10993031
+502738	Space-efficient optical neural networks enhanced by polarization-controlled MZI architectures	10.1117/12.3083751
+502752	Comparison of Harris Performance as Activation Function to Rectified Linear Unit (ReLU), Leaky ReLU, and Tanh in Convolu	10.70922/4cya0y10
+502923	On-Chip Photonic Convolution Framework Enabled by Fine-Grained Diffractive Slabs With Reduced Error and Wavelength Insen	10.1109/jlt.2025.3617451
+503078	From Pixels to Reasoning: A Cross-Layer Photonic Design for Edge Visual Intelligence	10.1109/isvlsi65124.2025.11130318
+503093	Novel High-Scalability Architecture for Photonic Deep Learning
+503097	Zeros, Negatives, and Fewer Bits: Stress-Testing a Photonic Convolutional Neural Network	10.1109/pgc68487.2025.11319465
+503185	TOPS-Speed Reconfigurable Photonic Transposed Convolution Accelerator for Generative Tasks	10.1002/lpor.202500771
+503192	Training Photonic Mach Zehnder Meshes for Neural Network Acceleration	10.1109/hipc62374.2024.00020
+503287	All-Optical Doubly Resonant Cavities for ReLU Function in Nanophotonic Deep Learning
+503401	Photonics-enhanced intelligent decision framework for cognitive and behavioral learning analytics	10.1117/12.3101908
+503586	A gradient-free training approach for optical neural networks based on stochastic functions	10.1117/12.3034514
+503617	On-chip large-scale all-optical interconnect for ultra-low-latency deep neural network inference	10.1093/nsr/nwag282
+503825	Low-rank surrogate modeling and stochastic zero-order optimization for training of neural networks with black-box layers	10.48550/arxiv.2509.15113
+504175	A 73-dB linear dynamic range, 120-dB Ω transimpedance amplifier for photonic memristors array readout	10.1016/j.aeue.2026.156396
+504203	Attention-Assisted Deep Neural Network for Nonlinear Equalization and Denoising in Time-Stretched Photonic ADC	10.1364/oe.596196
+504295	Demonstration of efficient hardware training for on-chip photonic processors based on zeroth-order optimization with lin	10.1117/12.3079640
+504438	Photonic Neural Network and In-Situ Training in a Synthetic Frequency Dimension	10.1109/pn62551.2024.10621792
+504508	Training Photonic Neural Networks with Dual Backpropagation	10.1364/cleo_si.2024.sm3m.4
+504561	Photonic Analog-to-Digital Conversion (ADC) using Photonic Neural Network-assisted Quantization	10.1364/ofc.2026.w3c.5
+504635	Multi-output all-optical nonlinear element for Photonic Neural Networks with super-efficient activation reshaping	10.1364/ofc.2026.th3h.2
+504862	Photonic ADC Bandwidth Extension based on Homologous LOs Segment Receiver	10.1109/acp/ipoc63121.2024.10809897
+505075	On Behavior of Sampled Signal when Value of Sampling Period Tends to Zero and Analog-to-Digital Conversion in Microwave 	10.24425/ijet.2024.152360
+505146	Sustainable Transformer Neural Network Acceleration with Stochastic Photonic Computing
+505216	An Ultra-wideband ADC using LSTM and Photonic Time Stretching	10.1109/mwp62612.2024.10736266
+505322	An integrated photonic accelerator for 2D convolutions based on phase modulators	10.1117/12.3092978
+505365	Inverse design of convolutional neural networks via nanophotonic kernels	10.1080/09205071.2024.2360554
+505418	Microwave Photonic Filter Assisted Asymmetric Triangular Waveform Generation	10.1109/acp66871.2025.11350957
+505699	Training transformers for analog photonic neural networks	10.1117/12.3043994
+505701	Cavity-Independent Time-Frequency Interleaved Photonic ADC Enabled by Monolithic TFLN Electro-Optic Comb for 40-GSa/s Sa	10.1109/jlt.2026.3692477
+505768	Dual-wavelength sub-Nyquist sampling scheme for clipping-avoidance photonic ADC.	10.1364/ol.539203
+505779	All-optical nonlinear activation function based on nonlinear absorption in silicon and germanium waveguides	10.1063/5.0287988
+506203	Photonic Convolutional Paradigm in Synthetic Frequency Dimensions	10.1109/jlt.2026.3681287
+506208	Enhancing and up-scaling of integrated photonic 4F convolution neural networks	10.1117/12.2692958
+506602	A Novel Scheme of All-optical Analog-to-Digital Conversion Based on 4-bits Intensity-Phase Quantization	10.1109/cisce65916.2025.11065280
+506773	Methods and Analysis of Accelerating Edge Computing with Photonic Neural Networks in the Context of Autonomous Driving	10.61173/h7z3b012
+507108	Manifold partitioning induced sequential optical reasoning and decision framework for photonic computing	10.21203/rs.3.rs-9434834/v1
+507148	High-speed electro-optic engine for quantized photonic neural network	10.1364/optica.584297
+507205	Reconfigurable Integrated Silicon Photonic Analog-to-Digital Converter	10.1109/jlt.2026.3655727
+507830	Photonic convolutional neural network with pre-trained in-situ training
+507881	Robustness-Oriented Training for Automated Design of Photonic Tensor Cores	10.1364/oe.588175
+508750	Optical digital-to-analog converters (oDACs) for ultra-high-speed highly energy-efficient photonic transceivers/intercon	10.1117/12.3051743
+508976	Adaptive Noise Compensation for Optical Convolution Systems: A Machine Learning Retraining Approach	10.1109/acp66871.2025.11349862
+509011	High Efficient Optical Convolution via Multidimensional Photonic Multiplexing	10.1109/acp66871.2025.11349932
+509035	Boosting Photonic Computing Efficiency with Photonic Memory and Energy Efficient ADC/DAC design	10.23919/moc65514.2025.11269210
+509210	Photonic Kolmogorov Arnold Networks utilizing SOA-based SPM broadening and filtering learnable activations	10.1364/ofc.2026.w3c.3
+509360	Exploring YOLO Inference Using Digital-Analog Hybrid Photonic Processor	10.1109/ecoc66593.2025.11263029
+509457	PhotoFourier: accelerating convolutional neural network by employing silicon photonics Fourier transform	10.1117/12.3003720
+509478	Demonstrating completeness in optical neural computing	10.1038/s41377-025-02123-2
+509611	Photonic-assisted compressive sensing with bipolar random sequence signals	10.1117/12.3076085
+509779	PGKET: A Photonic Gaussian Kernel Enhanced Transformer	10.48550/arxiv.2507.19041
+509924	High Speed Processing Using a Complex Photonic Perceptron Based on Tunable MZIs	10.1109/imoc65414.2025.11365656
+509936	Machine learning-enhanced dual-task processor for next generation access networks	10.1117/12.3016286
+509970	A Microwave Photonic Convolutional Accelerator With Increased Computational Efficiency	10.1109/mwp65272.2025.11372017
+509997	Reconfigurable time-wavelength integrated convolutional accelerator	10.1117/12.3042887
+510084	Spatiotemporal chaos-based photonic neural networks	10.1117/12.3044177
+510201	A Hybrid Photonic-Electronic Inception CNNs with Nonlinear APMR Convolutions⋆	10.25073/2588-1086/vnucsce.6886
+510273	Parameter-Efficient Residual Interferometric Neural Network for Speech Representation	10.1109/ipc65510.2025.11282156
+510285	Benchmarking a Photonic Neural Network for Optical Signal Equalization	10.1109/ipc65510.2025.11282205
+510297	Photonic edge computing based on directly modulated laser array	10.1016/j.optlastec.2025.113651
+510486	Photonic Generation of Microwave Waveforms Based on Cascaded Modulator Using PSO-CNN Algorithm	10.1109/jphot.2025.3649903
+510514	High-speed DACs and ADCs for multichannel silicon photonic accelerators (Conference Presentation)	10.1117/12.3044402
+510560	Digitization method for a photonic analog-to-digital converter with phase-shifted optical quantization.	10.1364/ol.507144
+510622	Scalable Optical Convolutional Neural Networks for Edge Applications	10.1109/iccvw69036.2025.00183
+510717	Mitigation of distortions in fiber-optic communication systems using optical neural network-based equalizer	10.1117/12.3040918
+510826	Proposal of Compact Photonic Quantization Based on Dual-Output Mach-Zehnder Modulators	10.3390/photonics13050461
+510848	Reuse and Blend: A Weight-Sharing Energy-Efficient Optical Neural Network	10.1145/3658617.3697705
+510887	Breakthroughs in Large-Scale Intelligent Photonic Computing Inference	10.1360/csb-2025-0699
+511245	Optically-Synthesized Digital-To-Analog Converter Based on a Multi-Segmental TFLN Mach-Zehnder Modulator	10.1002/lpor.202501525
+511251	Wavelength division multiplexing on-chip parallel convolution processing core	10.1117/12.3076398
+511263	GGPD: Defending Against Phase Gradient Attack on Photonic Neural Networks	10.1109/jlt.2025.3619071
+511314	SFDR Improvement in a Photonic ADC Using a Polarization-Maintaining Fiber	10.1109/lpt.2025.3620271
+511827	High-Density Photonic Convolution Computing Enabled by a Soliton Microcomb and a Microdisk Mesh Array	10.1109/mwp65272.2025.11371970
+511881	Programmable Optical Spectrum Shapers as Computing Primitives for Accelerating Convolutional Neural Networks	10.1109/jlt.2026.3695890
+511887	Cross-domain knowledge distillation for integrated optical neural networks: toward robust and compact learning with pseu	10.1364/oe.570333
+511889	Non-Negative Gated Recurrent Neural Networks	10.1109/tetci.2026.3668523
+512039	Optical sample-and-hold for clock skew immunity in high-speed channel-interleaved photonic analog-to-digital converters.	10.1364/oe.571841
+512041	General-Purpose Photonic Computing Primitive for Contemporary Artificial Intelligence
+512245	An all-optical convolutional neural network for image identification
+512272	The Unlikely Hero: Nonideality in Analog Photonic Neural Networks as Built-in Defender Against Adversarial Attacks	10.48550/arxiv.2410.01289
+512283	Ultra-broadband and high-dynamic-range photonic analog-to-digital converter via 24-channel dense frequency-interleaving	10.1364/prj.588686
+512302	Programmable Mode-Locked Optoelectronic Oscillator for Wideband Arbitrary Microwave Waveforms Generation	10.1109/tmtt.2025.3595450
+512349	Photonic Mixture-of-Experts for scalable multi-task on-chip optical neural networks	10.1038/s41467-026-73983-4
+512380	MMORR-PCNN: A mode-wavelength multiplexed photonic neural network for edge AI inference	10.1016/j.rio.2026.101058
+512494	DOCTOR: Dynamic On-Chip Remediation Against Temporally-Drifting Thermal Variations Toward Self-Corrected Photonic Tensor	10.48550/arxiv.2403.02688
+512675	Software-controlled high-dimensional coherent optical tensor computing via wavelength multiplexing.	10.1364/oe.578919
+512690	Photonic Compute-in-Wire: Remotely Driven Photonic Deep Neural Network with Single Nonlinear Loop	10.34133/adi.0121
+512835	All-digital optical computing paradigm with ultra-high calculating precision for optical neural network applications.	10.1364/oe.575441
+512888	О возможности расширения динамического диапазона радиоприёмного устройства с фотонным АЦП	10.25686/2306-2819.2025.1.6
+514173	Unfair Photonics? How Encoding May Lead to Bias in Photonic Neural Networks	10.1364/cleo_at.2025.jps100_106
+514181	Live Demonstration of Modulation Format Identification Using a Photonic Neural Network	10.1364/ofc.2025.m3z.12
+514247	GHz RF DACs and ADCs for High-Bandwidth Silicon Photonic CNN Accelerators	10.1109/rapid64712.2025.11151396
+514542	A 12-b 5-GS/s Frontend IC for Photonic Sampling ADC System	10.1109/mwscas53549.2025.11244412
+514996	Dual-function electro-optical modulation for fully hardware-implemented photonic restricted Boltzmann machine	10.1007/s11431-025-3061-x
+515230	Universal convolution from wave dynamics: photonic processing and encryption in synthetic dimension
+515553	Towards On-Device Learning and Reconfigurable Hardware Implementation for Encoded Single-Photon Signal Processing	10.48550/arxiv.2504.09028
+515610	High-Speed, Low-Power ADC Design Leveraging Emerging Material Interfaces for Terahertz Signal Processing xApplications	10.1109/ietacs68750.2025.11385371
+519245	Near-energy-free Photonic Fourier Transformation for Convolution Operation Acceler	10.1117/1.ap.7.5.056007
+520459	A scalable and programmable optical neural network in a time-synthetic dimension
+520538	Integrated electro-optic digital-to-analog link for efficient computing and arbitrary waveform generation	10.1038/s41566-025-01719-9
+545809	Photonically assisted analog-to-digital conversion
+546196	Photonic A/D Converters for Wideband and High-Dynamic-Range Performance
+546338	Final Report (98-ERD-092) Photonic Analog-to-Digital Converter (ADC) Technology
+547087	Nyquist-Rate Photonic Analog-to-Digital Conversion	10.1007/978-3-540-44408-4_5
+547095	Oversampled Photonic Analog-to-Digital Conversion	10.1007/978-3-540-44408-4_6
+547101	A Photonic-Based Error Diffusion Neural Network	10.1007/978-3-540-44408-4_8
+547102	Photonic Devices for Analog-to-Digital Conversion	10.1007/978-3-540-44408-4_4
+547106	4 /spl times/ 2.5 GHz repetitive photonic sampler for high-speed analog to digital signal conversion	10.1109/mwp.2002.1158926
+547223	Photonic A/D Conversion Based on a Fully Connected, Distributed Mesh Feedback Architecture	10.1007/978-3-540-44408-4_9
+547266	Optoelectronic receivers with application to photonic ADCs	10.1109/leos.2000.890775
+547289	Photonic data conversion	10.1109/apmc.2000.925890
+547369	High-speed photonic analog-to-digital converter	10.1117/12.434223
+547552	Characterization of a hybrid photonic analog-digital converter based on WDM technique	10.1109/leos.1998.737890
+547878	Photonic analog to digital converter using ultrafast photoconductors	10.1109/leos.2001.969268
+548254	Photonic High-Speed Analog-to-Digital System Technology (PHAST)	10.21236/ada397963
+548298	LDRD final report: photonic analog-to-digital converter (ADC) technology	10.2172/13923
+548550	Photonic analog to digital conversion	10.1016/s0143-8166(03)00002-2
+548673	Mode locked fiber laser for Photonic ADC system
+549737	Photonic Analog-to-Digital Conversion of Time-Continuous Signals using a TDM Switching-Wavelength Sampling Source
+549765	Experimental Demonstration of a Real-time Photonic Analog-to-Digital Conversion Scheme Operating at 40 Gigasamples/s
+549809	Double heterostructure opto-electronic switch (DOES) analysis and its application for photonic analog-to-digital convers
+549919	Photonic AD conversion -- A novel optical quantizing and coding scheme for ultrafast all-optical analog-to-digital conve
+550055	Angle En-Decoding for Photonic RF Amplifiers and A/D Converters	10.1364/cota.2006.jwb14
+550551	Time-stretch and wavelength-division sampling: photonic preprocessing techniques for ultrafast analog-to-digital convers	10.1109/leosst.2003.1224332
+551844	Photonic Techniques for Real-Time Analog-to-Digital Conversion
+552223	Photonic analog-to-digital coonversion using a robust symmetrical number system
+552236	Demonstration of an ultrafast novel photonic analog-to-digital conversion scheme
+552259	Demonstration of a 40 gigasample/s photonic real-time analog-to-digital converter
+553238	Intermodulation distortion in a photonic time-stretch ADC	10.1109/cleo.2006.4628356
+553363	Development of High Performance Electronics and Optical-to-Electrical Advanced Circuitry for Photonic Analog-to-Digital 	10.21236/ada444702
+553384	Analysis of influence of polarization drifts on an ultrafast photonically interferometric analog-to-digital converter	10.1117/12.688367
+553396	An electro-optical feedforward system for dynamic control of a chirped laser source suitable for photonic analog-to-digi	10.1109/leos.2008.4688469
+553663	Demonstration of a 40 gigasample/s real-time photonic analog-to-digital converter	10.1109/mwp.2005.203544
+553943	A photonic recirculating delay line for analog-to-digital conversion and other applications	10.1117/12.783962
+554417	Photonic Analog-to-Digital Conversion	10.5860/choice.39-0964
+555011	Photonic Front-End and Comparator Processor for a Sigma-Delta Modulator
+555110	Numerical analysis of photonic ADC based on photonic crystal CROW structures
+555115	Distortion Cancellation in Photonic Time Stretch Analog-to-Digital Converter	10.1109/mwsym.2007.380369
+555442	Long-term analog-to-digital conversion development by short-term photonic crystal development
+556299	Demonstration and Evaluation of all-optical M-ary ASK signal Demultiplexer Based on Photonic Analog-to-digital Conversio	10.1109/ecoc.2006.4800970
+556325	Simulation and Theory for Coding of a 2-bit Photonic Analog-to-digital Converter that utilizes Semiconductor Optical Amp	10.1515/joc.2006.27.5.249
+556503	Photonic Digital to Analog conversion	10.1109/eeei.2008.4736685
+556684	A photonic digital-to-analog conversion based on multi-wavelength sampling	10.1117/12.803498
+557149	Photonic analog-to-digital converter based on wavelength sampling and quantizing	10.1109/apcc.2009.5375584
+558790	Phase-shifted photonic analog-to-digital conversion system with 40GS/s sampling rate	10.1109/leos.2009.5343129
+558881	Multi-wavelength space multiplexing photonic A/D converters	10.1109/apcc.2009.5375585
+565677	Magnitude-Controlled Phase Based on Euler's Formula	10.1002/adom.202301258
+565988	Electrooptic multiwavelength analog-to-digital converters and modulators for optical computing	10.1364/oam.1991.wd3
+566743	Proposal for low-latency photonic digital/analogue converters
+566744	Demonstration for Scalable Photonic Digital/Analog Converters
+567129	Proposal for a photonic D/A converter whose loss decreases against the scale
+569694	In-situ Backpropagation in Photonic Neural Networks	10.1364/fio.2018.fw1c.3
+570156	An Optical Accelerator for Deep Neural Network Based on Integrated Nanophotonics	10.1109/icrc2020.2020.00017
+570359	Experimentally Realizing Convolution Processing in the Photonic Synthetic Frequency Dimension	10.48550/arxiv.2305.03250
+570795	Single-Shot Matrix-Matrix Photonic Processor based on Spatial-SpectralHypermultiplexed Dispersion	10.21203/rs.3.rs-6669260/v1
+570917	Ti$_3$C$_2$T$_x$ MXene Enabled All-Optical Nonlinear Activation Function for On-Chip Photonic Deep Neural Networks	10.48550/arxiv.2109.09177
+570958	An ITO Graphene hybrid integrated absorption modulator on Si-photonics for neuromorphic nonlinear activation	10.48550/arxiv.2109.09440
+582777	Greedy Boolean learning in large photonic neural networks: empirical findings of convergence and scaling
+583587	Photonic multiplexing architectures for optical neuromorphic networks
+583764	Photonic perceptron at 11 Giga-OP/s with Kerr microcombs for scalable optical neural networks	10.22541/au.163880769.90010918/v1
+583902	Neuromorphic photonic computing based on wavelengthdivision multiplexing with optical microcombs	10.2139/ssrn.4269070
+584740	Computer microvision-based precision motion measurement by digital holographic microscopy and photonic neural networks
+584836	Diffractive coupling for optical neural networks	10.70675/6eafa227zd7a7z42fbz9a56z4b12ce01be14
+586897	Neuromorphic machine learning photonic computing based on wavelength-division multiplexing technologies
+588587	Advanced learning strategies for spatio-temporal photonic neural networks	10.70675/2657c8c5z08d4z4c69z88fcza9939b852a16
+591863	Non-normal spectral signatures of instability in neural network training dynamics
+603273	Calibratable 90° hybrid based on a reconfigurable on-chip optical neural network.	10.1364/ao.573884
+603669	The importance of nonlinearity for physical neural networks
+604639	Multimodal transistors as ReLU activation functions in physical neural network classifiers	10.1038/s41598-021-04614-9
+605017	Training deep physical neural networks with local physical information bottleneck	10.48550/arxiv.2602.09569
+605269	Backpropagation-free Training of Analog AI Accelerators	10.1109/metamaterials62190.2024.10703263
+605435	Learning Nonlinear Heterogeneity in Physical Kolmogorov-Arnold Networks	10.48550/arxiv.2601.15340
+611557	Neural nonlinearity using a surface normal photodetector for diffractive optical neural networks	10.1364/fio.2023.fw6e.2
+612786	Training of Mixed-Signal Optical Convolutional Neural Networks With Reduced Quantization Levels	10.1109/access.2021.3072193
+612828	Optical Spiking Neurons Enable High-Speed and Energy-Efficient Optical Neural Networks
+612860	Compact lensless optoelectronic convolutional neural network for image classification	10.1117/12.3000602
+613009	Nonlinear Uni-Traveling Hole photodiode for diffractive optical neural network	10.1088/1361-6641/ae4b61

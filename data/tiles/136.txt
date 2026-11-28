@@ -1,0 +1,1800 @@
+1169	A deconvolution approach for the mapping of acoustic sources (DAMAS) determined from phased microphone arrays	10.1016/j.jsv.2005.12.046
+2098	Myoelastic-Aerodynamic Theory of Voice Production	10.1044/jshr.0103.227
+3629	Finite-difference time-domain simulation of low-frequency room acoustic problems	10.1121/1.413817
+3753	Fundamentals of Acoustics	10.1063/1.3051072
+3894	Computational Acoustics of Noise Propagation in Fluids - Finite and Boundary Element Methods	10.1007/978-3-540-77448-8
+4226	Evidence for Nonlinear Sound Production Mechanisms in the Vocal Tract	10.1007/978-94-009-2037-8_10
+5818	Foundations of Engineering Acoustics	10.1121/1.1445786
+5891	Foundations of Engineering Acoustics	10.1016/b978-0-12-247665-5.x5000-0
+6018	ESTIMATION OF ACOUSTIC SOURCE STRENGTH BY INVERSE METHODS: PART I, CONDITIONING OF THE INVERSE PROBLEM	10.1006/jsvi.1999.2837
+7266	A general method of modelling sound propagation in layered media	10.1006/jsvi.1995.0243
+7354	Interpretation of biomechanical simulations of normal and chaotic vocal fold oscillations with empirical eigenfunctions	10.1121/1.409875
+8516	Unsteady Flow Computations of a Slat with a Blunt Trailing Edge	10.2514/2.892
+9207	Diffraction of sound around corners and over wide barriers	10.1121/1.1914668
+9774	LARGE-EDDY SIMULATION FOR ACOUSTICS	10.1017/cbo9780511546143.002
+10187	Single-unit selectivity to azimuthal direction and sound pressure level of noise bursts in cat high-frequency primary au	10.1152/jn.1990.63.6.1448
+10276	A review of parametric acoustic array in air	10.1016/j.apacoust.2012.04.001
+10827	Turbulent boundary layer trailing-edge noise: Theory, computation, experiment, and application	10.1016/j.paerosci.2021.100737
+11137	Unsteady Flow Computations of a Slat with a Blunt Trailing Edge	10.2514/2.892
+11147	Modal Array Signal Processing: Principles and Applications of Acoustic Wavefield Decomposition	10.1007/978-3-540-40896-3
+11461	Cross-spectral method of measuring acoustic intensity without error caused by instrument phase mismatch	10.1121/1.382145
+12261	Fundamental of acoustics	10.1119/1.1932798
+12508	Effects of nonlinearities on speech encoding in the auditory nerve	10.1121/1.384825
+15229	Extension of DAMAS Phased Array Processing for Spatial Coherence Determination (DAMAS-C)	10.2514/6.2006-2654
+15735	Outdoor ground impedance models	10.1121/1.3569740
+16046	Wiener and Volterra analyses applied to the auditory system	10.1016/0378-5955(93)90139-r
+16052	On reconstruction of acoustic pressure fields using the Helmholtz equation least squares method	10.1121/1.428639
+17292	Limitations in the use and interpretation of continuous relative phase	10.1016/s0021-9290(02)00341-x
+17831	Edge-source acoustic green's function for an airfoil of arbitrary chord, with application to trailing-edge noise	10.1093/qjmam/54.1.139
+19610	BOUNDARY LAYER INDUCED NOISE IN AIRCRAFT, PART I: THE FLAT PLATE MODEL	10.1006/jsvi.1996.0178
+20595	Formulas for ambient noise level and coherence	10.1121/1.415392
+21396	Medial efferent inhibition produces the largest equivalent attenuations at moderate to high sound levels in cat auditory	10.1121/1.416066
+21705	Phased Array Beamforming Applied to Wind Tunnel And Fly-Over Tests	10.4271/2010-36-0514
+23852	Comparison of deconvolution methods for the visualization of acoustic sources based on cross-spectral imaging function b	10.1016/j.ymssp.2014.03.012
+24489	A Framework for Biomarkers of COVID-19 Based on Coordination of Speech-Production Subsystems	10.1109/ojemb.2020.2998051
+25530	Modeling of Complex Geometries and Boundary Conditions in Finite Difference/Finite Volume Time Domain Room Acoustics Sim	10.1109/tasl.2013.2256897
+25908	Fast calculation system specialized for head-related transfer function based on boundary element method	10.1121/1.2191608
+27439	Inverse and Reciprocity Methods for Machinery Noise Source Characterization and Sound Path Quantification Part 1: Source	10.20855/ijav.1997.2.107
+27894	Back propagation simulations using limited precision calculations	10.1109/ijcnn.1991.155324
+28691	Simulation of acoustic scattering from a trailing edge	10.2514/6.1999-231
+28744	An evaluation of eight computer models of mammalian inner hair-cell function	10.1121/1.401957
+30087	Turbulent boundary-layer noise: direct radiation at Mach number 0.5	10.1017/jfm.2013.134
+30127	Perturbation analysis of TK method for harmonic retrieval problems	10.1109/29.1515
+30132	Principles of Digital Waveguide Models of Musical Instruments	10.1007/0-306-47042-x_10
+31147	Computation of the head-related transfer function via the fast multipole accelerated boundary element method and its sph	10.1121/1.3257598
+31571	Time-domain Impedance Boundary Conditions for Computational Acoustics and Aeroacoustics	10.1080/10618560410001673515
+32155	Theoretical models for duct acoustic propagation and radiation
+32197	A 2D finite-element scheme for fluid-solid-acoustic interactions and its application to human phonation	10.1016/j.cma.2009.06.009
+33262	Determination of Absolute Levels from Phased Array Measurements Using Spatial Source Coherence	10.2514/6.2002-2464
+33385	Analytic solution for aerodynamic noise generated by plates with spanwise-varying trailing edges	10.1017/jfm.2018.431
+33683	A nonlinear dynamical systems analysis of fricative consonants	10.1121/1.411971
+33815	Sound field reconstruction with sparse sampling and the equivalent source method	10.1016/j.ymssp.2018.02.031
+34419	Fast multipole boundary element method to calculate head-related transfer functions for a wide frequency range	10.1121/1.3177264
+34458	Room impulse response reconstruction with physics-informed deep learning.	10.1121/10.0024750
+34965	A UNIFIED BOUNDARY INTEGRAL METHODOLOGY FOR AERODYNAMICS AND AEROACOUSTICS OF ROTORS	10.1006/jsvi.1996.0713
+35597	Boundary element method calculation of individual head-related transfer function. II. Impedance effects and comparisons 	10.1121/1.1412441
+35647	A review of commonly used analytical and empirical formulae for predicting sound diffracted by a thin screen	10.1016/j.apacoust.2004.06.004
+36211	Supersonic acoustic intensity	10.1121/1.412991
+36256	Time domain room acoustic simulations using the spectral element method	10.1121/1.5109396
+37489	Near Field Zones of Quiet	10.1006/jsvi.1994.1202
+37545	History of acoustic beamforming
+37775	Nonlinear phenomena as observed in the ear canal and at the auditory nerve	10.1121/1.391878
+38209	A Noise Source Identification Technique Using an Inverse Helmholtz Integral Equation Method	10.1115/1.3269485
+38260	Aero-Performance Efficient Noise Reduction for the F404-400 Engine	10.2514/6.2005-3048
+38808	Reduction of blade-vortex interaction noise through porous leading edge	10.2514/3.12011
+40448	Level Estimation of Extended Acoustic Sources Using a Parametric Method	10.2514/1.3053
+40480	Spectral Noise Logging Data Processing Technology (Russian)	10.2118/162081-ru
+40490	Chaotic vibration induced by turbulent noise in a two-mass model of vocal folds	10.1121/1.1509430
+41098	Array technology for acoustic wave field analysis in enclosures	10.1121/1.420330
+41118	The role of the sinus cavities in the production of nasal vowels	10.1109/icassp.1982.1171561
+41153	Numerical Simulation of Two-Dimensional Blade-Vortex Interactions Using Unstructured Adaptive Meshes	10.2514/2.1670
+42011	Acoustic Array Systems: Theory, Implementation, and Application	10.1002/9780470827253
+42049	Finite Volume Time Domain Room Acoustics Simulation under General Impedance Boundary Conditions	10.1109/taslp.2015.2500018
+42773	Parametric array in air: Distortion reduction by preprocessing	10.1121/1.421645
+42816	FDTD Methods for 3-D Room Acoustics Simulation With High-Order Accuracy in Space and Time	10.1109/taslp.2017.2744799
+43557	The prediction of echograms and impulse responses within the Epidaure software	10.1016/0003-682x(93)90045-8
+44509	Fast iteration algorithms for implementing the acoustic beamforming of non-synchronous measurements	10.1016/j.ymssp.2019.106309
+44521	High frequency formulation for the acoustic power spectrum due to cascade-turbulence interaction	10.1121/1.2139626
+44543	Plasticity and Signal Representation in the Auditory System	10.1007/b100827
+45394	Rotorcraft Vibration Reduction and Noise Prediction Using a Unified Aeroelastic Response Simulation	10.4050/1.3092846
+46170	Intelligibility of Sentences Recorded from the Uterus of a Pregnant Ewe and from the Fetal Inner Ear	10.1159/000073519
+46237	Calculation of impulse responses and acoustic parameters in a hall by the finite-difference time-domain method	10.1250/ast.29.256
+46292	Modeling of reflections and air absorption in acoustical spaces a digital filter design approach	10.1109/aspaa.1997.625594
+48089	Numerical simulation of aeroacoustic sound generated by generic bodies placed on a plate. I - Prediction of aeroacoustic	10.2514/6.1999-1896
+49452	The relative effectiveness of different stimulus waveforms in evoking VEMPs: Significance of stimulus energy and frequen	10.3233/ves-2009-0345
+50058	Airfoil Performance at Low Reynolds Numbers in the Presence of Periodic Disturbances	10.1115/1.2175165
+50062	Turboprop and rotary-wing aircraft flight parameter estimation using both narrow-band and broadband passive acoustic sig	10.1121/1.1286150
+50752	3D-FV-FE Aeroacoustic Larynx Model for Investigation of Functional Based Voice Disorders	10.3389/fphys.2021.616985
+51320	Kernel Ridge Regression with Constraint of Helmholtz Equation for Sound Field Interpolation	10.1109/iwaenc.2018.8521334
+51344	Quieter propeller with serrated trailing edge	10.1016/j.apacoust.2018.11.020
+51428	Aeroacoustic Measurements	10.1115/1.1584413
+52367	Upstream-radiated rotor-stator interaction noise in mean swirling flow	10.1017/s0022112004002010
+52546	Sound Propagation: An Impedance Based Approach	10.3397/1.3560886
+53295	Effects of yawed inflow on the aerodynamic and aeroacoustic performance of ducted wind turbines	10.1016/j.jweia.2020.104174
+53569	Computational acoustics	10.1016/0378-4754(91)90052-5
+53597	Modeling of the seat dip effect using the finite-difference time-domain method	10.1121/1.417929
+53646	Effects of higher order propagation modes in vocal tract like geometries	10.1121/1.4906166
+53657	Computational Models of the Auditory System	10.1007/978-1-4419-5934-8
+54764	Time-Accurate Simulations and Acoustic Analysis of Slat Free-Shear-Layer: Part II	10.2514/6.2002-2579
+54900	AN EFFICIENT PROCEDURE FOR VISUALIZING THE SOUND FIELD RADIATED BY VEHICLES DURING STANDARDIZED PASSBY TESTS	10.1006/jsvi.1999.2794
+54931	Deconvolution for three-dimensional acoustic source identification based on spherical harmonics beamforming	10.1016/j.jsv.2015.01.047
+56072	Improved Finite Element Modeling of the Turbofan Engine Inlet Radiation Problem	10.1115/1.2873853
+56357	An Analytic Solution for the Noise Generated by Gust-Aerofoil Interaction for Plates with Serrated Leading Edges	10.1017/jfm.2018.583
+57370	Sound propagation from a point source over extended-reaction ground	10.1121/1.423307
+57425	The interaction between a high-frequency gust and a blade row	10.1017/s0022112092002039
+58829	A finite-element method using dispersion reduced spline elements for room acoustics simulation	10.1016/j.apacoust.2013.12.010
+58922	Modeling Circuits With Arbitrary Topologies and Active Linear Multiports Using Wave Digital Filters	10.1109/tcsi.2018.2837912
+58973	Rotorcraft comprehensive code assessment for blade-vortex interaction conditions	10.1016/j.ast.2018.07.013
+59202	Room acoustics modelling in the time-domain with the nodal discontinuous Galerkin method.	10.1121/1.5096154
+60171	Estimation of acoustic source strength within a cylindrical duct by inverse methods	10.1016/j.jsv.2003.06.032
+60175	Time-frequency analysis of acoustic signals from a high-lift configuration with two wavelet functions	10.1016/j.apacoust.2017.07.024
+60272	A novel boundary integral formulation for three-dimensional analysis of thin acoustic barriers over an impedance plane	10.1121/1.423342
+60361	Controlled experiments of the diffraction of sound by a curved surface	10.1121/1.396385
+60373	Implementation of Lighthill's Acoustic Analogy in a Finite/Infinite Elements Framework	10.2514/6.2004-2891
+60375	Expression of medium and heavy chain neurofilaments in the developing human auditory cortex	10.1007/s00429-011-0352-7
+61833	A hybrid approach for aeroacoustic analysis of the engine exhaust system	10.1016/s0003-682x(00)00008-6
+62673	Transition, intermittency and phase interference effects in airfoil secondary tones and acoustic feedback loop	10.1017/jfm.2022.129
+63066	The synthesis of spatially correlated random pressure fields	10.1121/1.1850231
+63198	A brief tutorial on the fast field program (FFP) as applied to sound propagation in the air	10.1016/0003-682x(89)90060-1
+63306	Cymbal array: a broad band sound projector	10.1016/s0041-624x(99)00111-0
+63312	The delay & sum algorithm applied to microphone array measurements: Numerical analysis and experimental validation	10.1016/j.ymssp.2007.01.001
+64735	Corrections for Mirror Sources in Phased Array Processing Techniques	10.2514/6.2003-3196
+64793	Beamforming regularization matrix and inverse problems applied to sound field measurement and extrapolation using microp	10.1016/j.jsv.2011.07.022
+66293	ACOUSTIC NOISE SOURCE MODELLING BASED ON MICROPHONE ARRAY MEASUREMENTS	10.1006/jsvi.1999.2548
+66324	Effects of head geometry simplifications on acoustic radiation of vowel sounds based on time-domain finite-element simul	10.1121/1.4818756
+66436	THE APPLICATION OF A BOUNDARY INTEGRAL EQUATION METHOD TO THE PREDICTION OF DUCTED FAN ENGINE NOISE	10.1006/jsvi.1999.2394
+66869	Computational aeroacoustics of the EAA benchmark case of an axial fan	10.1051/aacus/2020021
+66873	Design of broadband time-domain impedance boundary conditions using the oscillatory-diffusive representation of acoustic	10.1121/1.4962277
+67948	LES Prediction of Flow and Acoustic Field of a Coaxial Jet	10.2514/6.2005-2884
+68081	Inverse Filter of Sound Reproduction Systems Using Regularization
+68088	Active and reactive, coherent and incoherent sound fields	10.1016/0022-460x(89)90072-2
+68119	Formulation of Locally Reacting Surfaces in FDTD/K-DWM Modelling of Acoustic Spaces	10.3813/aaa.918107
+68315	An efficient method for computer aided analysis of noisy electromagnetic fields	10.1109/mwsym.2011.5972651
+69597	Vowel formants from the wave equation	10.1121/1.2741599
+69785	Fundamental accuracy of time domain finite element method for sound-field analysis of rooms	10.1016/j.apacoust.2010.06.004
+69864	Moving microphone arrays to reduce spatial aliasing in the beamforming technique: Theoretical background and numerical i	10.1121/1.2998778
+71504	Airfoil Performance at Low Reynolds Numbers in the Presence of Periodic Disturbances	10.1115/1.2175165
+71637	Extension of sound field separation technique based on the equivalent source method in a sparsity framework	10.1016/j.jsv.2018.10.050
+71644	A Platform for Benchmark Cases in Computational Acoustics	10.3813/aaa.918875
+71763	Aeroelastic response of helicopter rotors using a 3D unsteady aerodynamic solver	10.1017/s0001924000001664
+71828	Aeroacoustic Integrals Accelerated by Fast Multipole Method	10.2514/1.j050861
+73564	Time-Domain Approach for Acoustic Scattering of Rotorcraft Noise	10.4050/jahs.57.042001
+73661	The near field, Westervelt far field, and inverse-law far field of the audio sound generated by parametric array loudspe	10.1121/10.0003606
+73670	A method for selecting an optimum sensor array	10.1016/s0925-4005(00)00498-6
+74258	Classification of soils based on acoustic impedance, air flow resistivity, and other physical soil parameters	10.1121/1.392930
+74895	Jet-installation noise and near-field characteristics of jet-surface interaction	10.1017/jfm.2020.294
+75285	Hybrid methodologies for the computational aeroacoustics analysis of confined subsonic flows
+75404	Numerical studies of the flow around an airfoil at low Reynolds number
+75559	Sound generated by aerodynamic sources near a deformable body, with application to voiced speech	10.1017/s0022112007008488
+75661	The Very Near Field Theory, Simulations and Measurements of Sound Pressure and Particle Velocity in the Very Near Field
+75677	Data extrapolation method for boundary element method-based near-field acoustical holography	10.1121/1.1641377
+75715	Functional delay and sum beamforming for three-dimensional acoustic source identification with solid spherical arrays	10.1016/j.jsv.2016.03.024
+76211	Sound propagation in realistic interactive 3D scenes with parameterized sources using deep neural operators	10.1073/pnas.2312159120
+77899	THE OBSERVED AEROACOUSTIC BEHAVIOUR OF SOME FLOW-EXCITED EXPANSION CHAMBERS	10.1006/jsvi.2000.3223
+78313	Examination of propeller sound production using large eddy simulation	10.1103/physrevfluids.3.064601
+79599	Effect of spanwise domain size on direct numerical simulations of airfoil noise during flow separation and stall	10.1063/5.0009664
+79839	Responses of auditory-nerve fibers to multiple-tone complexes	10.1121/1.395643
+80100	An iterative microphone removal method for acoustic beamforming array design	10.1016/j.jsv.2018.11.005
+81325	Space-Time-Frequency Processing of Acoustic Wave Fields: Theory, Algorithms, and Applications	10.1109/tsp.2010.2052045
+81353	Analysis of transonic buffet using dynamic mode decomposition	10.1007/s00348-020-03111-5
+81904	The KW-Boundary Hybrid Digital Waveguide Mesh for Room Acoustics Applications	10.1109/tasl.2006.881681
+82259	Sound radiation from a resilient spherical cap on a rigid sphere	10.1121/1.3303978
+82324	Evaluation of a separation method for source identification in small spaces	10.1121/1.4809647
+82337	ROOM ACOUSTICS MODELLING USING GPU-ACCELERATED FINITE DIFFERENCE AND FINITE VOLUME METHODS ON A FACE-CENTERED CUBIC GRID
+82355	Directive sources in acoustic discrete-time domain simulations based on directivity diagrams	10.1121/1.2739113
+82836	Tonal noise reduction by unevenly spaced blades in a forward-curved-blades centrifugal fan	10.1016/j.apacoust.2018.11.007
+82909	Analytical model for investigation of interior noise characteristics in aircraft with multiple propellers including sync	10.1016/s0022-460x(86)80028-1
+83289	ACAT1 Benchmark of RANS-Informed Analytical Methods for Fan Broadband Noise Prediction: Part II-Influence of the Acousti	10.3390/acoustics2030033
+84417	Aeroacoustic simulation of automotive ventilation outlets	10.1121/1.2933531
+84533	Modeling Frequency-Dependent Boundaries as Digital Impedance Filters in FDTD and K-DWM Room Acoustics Simulations
+84610	Influence of lips on the production of vowels based on finite element simulations and experiments	10.1121/1.4950698
+84770	On the inadvisability of using single parameter impedance models for representing the acoustical properties of ground su	10.1121/1.4931447
+84829	A 2.5D BEM Model for Ground-Structure Interaction	10.1260/1351010042250376
+84850	Adaptive near-field beamforming techniques for sound source imaging	10.1121/1.3050248
+84918	Time domain simulation of sound diffusers using finite-difference schemes
+85204	Reverberant Sound Localization with a Robot Head Based on Direct-Path Relative Transfer Function	10.1109/iros.2016.7759437
+85331	SIDLAB : New 1D sound propagation simulation software for complex duct networks
+86309	Decorrelation of Acoustic Wave Propagation through the Shear Layer in Open Jet Wind Tunnel	10.2514/6.2015-2976
+86892	Turbofan Aft Noise Predictions Based on Lilley's Wave Model	10.2514/1.32046
+87001	Numerical Simulation of Aerodynamic Noise with DLR's aeroacoustic code PIANO
+87017	Blade Tip Clearance Flow and Compressor Nonsynchronous Vibrations: The Jet Core Feedback Theory as the Coupling Mechanis	10.1115/1.2812979
+87068	Modern Acoustics and Signal Processing
+87162	Noise Source Localization and Optimization of Phased-Array Results	10.2514/1.38073
+87163	Finite Difference and Finite Volume Methods for Wave-based Modelling of Room Acoustics	10.13140/rg.2.2.31081.70240
+87233	A framework for auralization of boundary element method simulations including source and receiver directivity	10.1121/1.5096171
+87397	Periodicity extraction in the anuran auditory nerve. II: Phase and temporal fine structure	10.1121/1.405693
+87445	Deconvolution of azimuthal mode detection measurements	10.1016/j.jsv.2018.02.029
+87469	Applications of inverse beamforming theory	10.1121/1.413814
+89774	The application of integral equation methods to the calculation of sound attenuation by barriers	10.1016/0003-682x(90)90055-y
+89814	A two-layer composite model of the vocal fold lamina propria for fundamental frequency regulation	10.1121/1.2749460
+89956	A spherical expansion for audio sounds generated by a circular parametric array loudspeaker	10.1121/10.0001261
+90029	Wideband and Isotropic Room Acoustics Simulation Using 2-D Interpolated FDTD Schemes	10.1109/tasl.2009.2023645
+91688	MRI-Based Vocal Tract Representations for the Three-Dimensional Finite Element Synthesis of Diphthongs	10.1109/taslp.2019.2942439
+92248	Low-Frequency Ground Vibrations from Underground Trains	10.1177/026309239501400105
+92399	Physics of Vibrating Turbine Airfoils at Low Reduced Frequency	10.2514/1.b35572
+92410	Theoretical study of magnetic and ultrasonic sensors: dependence of magnetic potential and acoustic pressure on the sens	10.1117/12.434201
+92672	Benchmark problems and solutions
+92728	Sound Propagation	10.1002/9780470825853
+92904	Removal of incoherent noise from an averaged cross-spectral matrix	10.1121/1.4997923
+93114	Ripple Analysis in Ferret Primary Auditory Cortex. 3. Prediction of Unit Responses to Arbitrary Spectral Profiles	10.21236/ada455589
+93598	Point Clouds Meets Physics: Dynamic Acoustic Field Fitting Network for Point Cloud Understanding	10.1109/cvpr52734.2025.02066
+95256	Aeroacoustic Computations for Turbulent Airfoil Flows	10.2514/1.40399
+95757	Genetic optimisation of a plane array geometry for beamforming. Application to source localisation in a high speed train	10.1016/j.jsv.2016.02.004
+95811	Acoustic Analogy Formulations Accelerated by Fast Multipole Method for Two-Dimensional Aeroacoustic Problems	10.2514/1.j050338
+95837	Validation of a New Hybrid CAA Strategy and Application to the Noise Generated by a Flap in a Simplified HVAC Duct	10.2514/6.2009-3352
+95895	A comparison of compressive equivalent source methods for distributed sources	10.1121/10.0001073
+95904	Ripple Analysis in Ferret Primary Auditory Cortex. II. Topographic and Columnar Distribution of Ripple Response Paramete
+98635	A unified analytical approach for the acoustic conceptual design of fans of modern aero-engines	10.14279/depositonce-5935
+98645	Acoustical signature analysis of a helicopter cabin in steady-state and run up operational conditions	10.1016/j.measurement.2009.10.007
+98815	Multicomponent AM-FM signal separation and demodulation with null space pursuit	10.1007/s11760-012-0354-9
+98963	Acoustic centering of sources with high-order radiation patterns	10.1121/1.4916594
+99334	Trailing-Edge Noise Research (Section 3.1)	10.1016/j.jsv.2008.07.020
+100789	Direct and integral noise computation of two square cylinders in tandem arrangement	10.1016/j.jsv.2018.09.008
+101739	Numerical Study of Self-Noise Produced by an Airfoil with Trailing-Edge Serrations	10.2514/6.2012-2184
+101827	Application of convex optimization to acoustical array signal processing	10.1016/j.jsv.2013.07.029
+101875	Two Types of Frequency-Domain Acoustic-Velocity Formulations for Rotating Thickness and Loading Sources	10.2514/1.j053230
+101993	Influence of voxelization on finite difference time domain simulations of head-related transfer functions	10.1121/1.4947546
+101996	High-resolution fly-over Beamforming using a small practical array	10.2514/6.2012-2229
+102195	Absorbing surfaces in ray-tracing programs for coupled spaces	10.1016/s0003-682x(01)00063-9
+102236	Microphone array geometry optimization for traffic noise analysis	10.1121/1.4982694
+102264	Acoustic Shielding for a Model Scale Counter-rotation Open Rotor	10.2514/6.2011-2940
+102948	Robustness of Multiplicative Processes in Auditory Spatial Tuning	10.1523/jneurosci.2924-04.2004
+103633	Adjoint-based Aeroacoustic Design-Optimization of Flexible Rotors in Forward Flight	10.4050/jahs.62.042005
+104192	Spurious noise in direct noise computation with a finite volume method for automotive applications	10.1016/j.ijheatfluidflow.2018.06.008
+105333	Time-domain impedance boundary condition modeling with the discontinuous Galerkin method for room acoustics simulations	10.1121/10.0001128
+105637	Aeroacoustic study of flap-tip noise reduction using continuous moldline technology	10.2514/6.2000-1976
+105804	Treatment of boundary conditions by finite difference time domain method	10.1250/ast.28.16
+106414	Startle response to short acoustic stimuli in rats.	10.55782/ane-2003-1451
+107751	Direct noise computation of a generic vehicle model using a finite volume method	10.1016/j.compfluid.2019.104243
+108797	Hybrid Empirical/Computational Aeroacoustics Methodology for Rocket Noise Modeling	10.2514/1.38634
+108873	Design of Logarithmically Spaced Constant-Directivity Transducer Arrays
+108915	A NOTE ON FINITE DIFFERENCE ESTIMATION OF ACOUSTIC PARTICLE VELOCITY	10.1006/jsvi.2002.5023
+108916	Effects of Geometric Details on Slat Noise Generation and Propagation	10.2514/6.2006-2664
+109033	Cochlear Nerve and Cochlear Nucleus Responses to the Fundamental Frequency of Voiced Speech Sounds and Harmonic Complex 	10.1016/b978-0-08-041847-6.50032-0
+109228	On the Application of Acoustic Analogies in the Numerical Simulation of Human Phonation Process	10.1007/s10494-018-9900-z
+112805	Effective impedance of rough porous ground surfaces	10.1121/1.1288940
+113062	Advanced equivalent source methodologies for near-field acoustic holography	10.1016/j.jsv.2018.08.028
+113101	A study on regularization parameter choice in Near-field Acoustical Holography	10.1121/1.2934037
+113318	Experimental and numerical investigation of the sound generation mechanisms of sibilant fricatives using a simplified vo	10.1063/1.5013632
+113398	Overview on state-of-the-art numerical modeling of the phonation process	10.1051/aacus/2023014
+113582	Time-domain impedance formulation for transmission line matrix modelling of outdoor sound propagation	10.1016/j.jsv.2011.08.004
+114045	Impact of the Sub-Grid Scale Turbulence Model in Aeroacoustic Simulation of Human Voice	10.3390/app11041970
+114902	Fully-coupled aeroelastic simulation with fluid compressibility - For application to vocal fold vibration	10.1016/j.cma.2016.11.010
+116427	Review of Computational Aeroacoustics in Propulsion Systems	10.2514/2.5472
+116616	Leading-Edge Profiles for the Reduction of Airfoil Interaction Noise	10.2514/1.j058456
+116967	Performance and Environmental Assessment of an Advanced Aircraft with Open Rotor Propulsion	10.13140/rg.2.1.4847.3687
+117030	Acoustic interaction between the right and left piriform fossae in generating spectral dips	10.1121/1.4818744
+117063	Spectral estimation method for noisy data using a noise reference	10.1016/j.apacoust.2010.09.004
+117146	Lossless pole-zero modeling of speech signals	10.1109/89.232610
+117256	Exact solutions for sound radiation from a moving monopole above an impedance plane	10.1121/1.4794389
+117527	Nonlinear auditory models yield new insights into representations of vowels	10.3758/s13414-018-01644-w
+118140	Broadband impedance boundary conditions for the simulation of sound propagation in the time domain.	10.1121/1.2999339
+120800	Computation of Fan Noise Radiation through an Engine Exhaust Geometry with Flow	10.1260/147547207782419534
+121336	A note on the use of an approximate formula to predict sound fields above an impedance plane due to a point source	10.1121/1.413381
+121489	Chest- and falsetto-like oscillations in a two-mass model of the vocal folds	10.1121/1.416976
+121587	An accelerated BEM for simulation of noise control in the aircraft cabin	10.1016/j.ast.2011.10.001
+121825	Development of a SMA-Based, Slat-Cove Filler for Reduction of Aeroacoustic Noise Associated With Transport-Class Aircraf	10.1115/smasis2013-3100
+122663	A compressive-sensing-based method for radial mode analysis of aeroengine fan noise	10.1016/j.jsv.2019.114930
+122862	The Acoustic Analogy-Thirty Years On	10.1093/imamat/32.1-3.113
+124326	The NLMS Algorithm with Time-Variant Optimum Stepsize Derived from a Bayesian Network Perspective	10.1109/lsp.2015.2439392
+125534	Simple conformal methods for finite-difference time-domain modeling of pressure-release surfaces	10.1121/1.423962
+125614	Numerical Simulation of Two-Dimensional Blade-Vortex Interactions Using the Finite Difference Lattice Boltzmann Method	10.2514/1.30964
+125639	Noise generation by high-frequency gusts interacting with an airfoil in transonic flow	10.1017/s0022112099008095
+125857	Noise source location techniques: Simple to advanced applications
+126081	WAVE DIGITAL MODELING OF THE OUTPUT CHAIN OF A VACUUM-TUBE AMPLIFIER
+126178	Efficient acoustic calculations by the BEM and frequency interpolated transfer functions	10.1016/s0955-7997(03)00023-7
+126374	Phase-Aware Music Super-Resolution Using Generative Adversarial Networks	10.21437/interspeech.2020-2605
+126442	Improvement of sound source localization in a finite duct using beamforming methods	10.1016/j.apacoust.2015.10.007
+126636	Multiple acoustic diffraction around rigid parallel wide barriers	10.1121/1.3147491
+127397	Avaliação da influência da idade no potencial evocado auditivo de tronco encefálico	10.1590/s0034-72992004000100014
+128359	Acoustic Modeling Using the Aeroacoustic Wave Equation Based on Pierce’s Operator	10.2514/1.j062558
+129183	Recent Advances in Acoustics of Transitional Airfoils with Feedback-Loop Interactions: A Review	10.3390/app11031057
+130242	High-Resolution Simulation of Parallel Blade-Vortex Interactions	10.2514/1.j050381
+130372	A Finite-Volume Euler Solver for Computing Rotary-Wing Aerodynamics on Unstructured Meshes	10.4050/jahs.38.61
+130480	Flutter suppression of thin airfoils using active acoustic excitations	10.2514/3.11632
+131049	Finite Difference Room Acoustics Simulation with General Impedance Boundaries and Viscothermal Losses in Air: Parallel I
+131107	Effect of spatial sampling in the calculation of ultrasonic fields generated by piston radiators	10.1121/1.404190
+131145	Performance of a DGM scheme for LEE and applications to aircraft engine exhaust noise	10.2514/6.2008-2884
+131184	Parametric Study of Gust Scattering and Sound Transmission Through a Blade Row	10.2514/6.2007-3690
+131308	Sound fields separation and reconstruction of irregularly shaped sources	10.1016/j.jsv.2014.09.040
+131310	Towards the use of boundary element method in computational aeroacoustics	10.2514/6.1999-1980
+131596	Sound field reconstruction using sparse Bayesian learning equivalent source method with hyperparametric-coupled prior	10.1016/j.apacoust.2023.109496
+132184	Numerical Simulation of Sound Wave Propagation with Sound Absorption Using Digital Huygens' Model	10.1143/jjap.46.4809
+132284	Low-Frequency Spike-Field Coherence Is a Fingerprint of Periodicity Coding in the Auditory Cortex	10.1016/j.isci.2018.10.009
+132364	Simulation of three-dimensional sound propagation with multidimensional wave digital filters	10.1109/icassp.1998.679634
+132368	Benchmarks for time-domain simulation of sound propagation in soft-walled airways: steady configurations.	10.1121/1.4900563
+132403	Numerical analysis on noise of rotor with unconventional blade tips based on CFD/Kirchhoff method	10.1016/j.cja.2013.04.045
+132468	Experimental and Computational Modeling of the Effects of Voice Therapy Using Tubes.	10.1044/2019_jslhr-s-17-0490
+134249	On the mechanism of acoustic resonances from a leading-edge slat	10.1016/j.ast.2021.106711
+135883	Integrated Noise Model (INM) version 6.0 technical manual
+136121	Translations of spherical harmonics expansion coefficients for a sound field using plane wave expansions	10.1121/1.5041742
+136242	Active twist rotor blade modelling using particle-wake aerodynamics and geometrically exact beam structural dynamics	10.1016/j.jfluidstructs.2004.01.007
+136519	Three-Dimensional Sound Field Analysis Using Compact Explicit-Finite Difference Time Domain Method with Graphics Process	10.7567/jjap.52.07hc11
+136583	An experimental comparison of the focused beamformer and the inverse method for the characterisation of acoustic sources	10.1016/j.jsv.2012.05.005
+136639	Finite element simulation of sound transmission in vocal tract.	10.1250/ast.14.63
+136720	Tonal noise reduction of an electric ducted fan using over-the-rotor acoustic treatment	10.1016/j.apacoust.2023.109298
+136788	Spectral and Pseudospectral Properties of Finite Difference Models Used in Audio and Room Acoustics	10.1109/taslp.2014.2332045
+137869	A method for the prediction of noise and velocity levels in ship constructions	10.1016/s0022-460x(84)80020-6
+138008	Numerical inverse method predicting acoustic spinning modes radiated by a ducted fan from free-field test data.	10.1121/1.2931952
+139659	ON THE SINGLE-MASS MODEL OF THE VOCAL FOLDS	10.1088/0169-5983/42/1/015001
+139732	Analysis of spurious sound due to vortical flow through permeable surfaces	10.1016/j.ast.2019.105544
+141220	Computational aeroacoustic study of co-rotating rotors in hover	10.1016/j.ast.2024.109381
+141518	Bio-Inspired Finlets for the Reduction of Marine Rotor Noise	10.2514/6.2017-3867
+141592	Initial Investigation of the Acoustics of a Counter Rotating Open Rotor Model With Historical Baseline Blades in a Low S	10.2514/6.2011-2760
+141638	Supersonic intensity and non-negative intensity for prediction of radiated sound	10.1121/1.4948567
+141647	Psychoacoustic Optimization of the Spacing of Propellers, Helicopter Rotors, and Axial Fans	10.2514/1.b35960
+141692	Experimental and numerical study on the propagation of impulsive sound around buildings	10.1016/j.apacoust.2012.04.011
+141776	SIMULATION OF THE TRANSFER FUNCTION FOR A HEAD-AND-TORSO MODEL OVER THE ENTIRE AUDIBLE FREQUENCY RANGE	10.1142/s0218396x07003469
+141779	Directional Sources in Wave-Based Acoustic Simulation	10.1109/taslp.2018.2881336
+141970	Improving beamforming by optimization of acoustic array microphone positions
+141975	A circular passive synthetic array: an inverse problem approach	10.1109/48.126953
+142155	Source implementation to eliminate low-frequency artifacts in finite difference time domain room acoustic simulation	10.1121/1.3652886
+142183	An Energetic Approach for the Simulation of Diffraction within Ray Tracing Based on the Uncertainty Relation	10.3813/aaa.918304
+142232	Experimental methodology for turbocompressor in-duct noise evaluation based on beamforming wave decomposition	10.1016/j.jsv.2016.04.035
+142312	Time-domain experiments on the diffraction of sound by a step discontinuity	10.1121/1.410201
+142704	Sonic boom minimization using inverse design and probabilistic acoustic propagation	10.2514/1.20457
+143412	Conditioning the auditory system with continuous vs. interrupted noise of equal acoustic energy: is either exposure more	10.1016/s0378-5955(97)00199-8
+143674	Local Sound Field Synthesis by Virtual Acoustic Scattering and Time-Reversal
+145681	Superhuman spatial hearing technology for ultrasonic frequencies	10.1038/s41598-021-90829-9
+145717	Jet noise analysis using an efficient LES/high-Order acoustic coupling method	10.1016/j.compfluid.2020.104438
+146961	Performance Expression in Commuted Waveguide Synthesis of Bowed Strings
+146968	Euler solutions to nonlinear acoustics of non-lifting rotor blades
+147584	Holographic Design of a Source Array Achieving a Desired Sound Field
+147663	COMPARISON OF THEORY AND EXPERIMENT ON AEROACOUSTIC LOADS AND DEFLECTIONS	10.1006/jfls.1998.0192
+147686	Reflection on Collins' split-step Padé solution for the parabolic equation	10.1121/10.0009374
+147821	On the wind noise reduction mechanism of porous microphone windscreens	10.1121/1.5008860
+147840	Pinna-related transfer functions and lossless wave equation using finite-difference methods: Verification and asymptotic	10.1121/1.5131245
+147842	A Compressed Equivalent Source Method Based on Equivalent Redundant Dictionary for Sound Field Reconstruction	10.3390/app9040808
+147852	On the Numerical Evaluation of Tone Noise Emissions Generated by a Turbine Stage: An In-Depth Comparison Among Different	10.1115/gt2015-42376
+148067	Air-borne sound source characterization by patch impedance coupling approach	10.1016/j.jsv.2010.06.003
+148076	An enhanced multizone model and its application to optimum placement of CBW sensors: Discussion
+148248	Phased Array Measurements of Full-Scale Engine Exhaust Noise	10.2514/6.2007-3612
+148395	Computational aeroacoustics to identify sound sources in the generation of sibilant /s/	10.1002/cnm.3153
+148518	ADAPTIVE PHASE DISTORTION SYNTHESIS
+148562	Optimization of a spherical microphone array geometry for localizing acoustic sources using the generalized cross-correl	10.1016/j.ymssp.2019.07.010
+148617	The application of inverse methods to spatially-distributed acoustic sources	10.1016/j.jsv.2013.06.009
+149044	Room Impulse Response Reconstuction using Physics-Constrained Neural Networks	10.61782/fa.2023.0804
+149700	Coupling boundary elements to a raytracing procedure	10.1002/nme.2080
+149736	Numerical study on aerodynamic drag and noise of high-speed pantograph by introducing spanwise waviness	10.1080/19942060.2023.2260463
+151104	Analysis of the effect of intermittency in a high-pressure turbine blade	10.1063/5.0018679
+154149	Noise Characteristics of a Model Tiltrotor
+154303	Analysis of Loudspeaker Line Arrays
+154436	The application of sound intensity technique in research on noise abatement in ships	10.1016/0003-682x(94)00031-p
+154509	A tutorial example of duct acoustics mode detections with machine-learning-based compressive sensing	10.1121/1.5128399
+154719	Validation of Frequency-Domain Method to Compute Noise Radiated from Rotating Source and Scattered by Surface	10.2514/1.j053674
+154742	Surface contributions to scattered sound power using non-negative intensity	10.1121/1.4961200
+154816	Investigations on prediction of ship noise using the FWH acoustic analogy with incompressible flow input	10.1016/j.oceaneng.2022.111531
+154937	Analysis of shielding of propeller noise using beamforming and predictions	10.1121/1.5121398
+155040	A new subband echo canceler structure	10.1109/icassp.1991.150250
+155071	Efficient crosstalk canceler design with impulse response shortening filters	10.1109/icassp.2012.6287899
+155077	Simulation of three-dimensional sound propagation with multidimensional wave digital filters	10.1109/icassp.1998.679634
+155089	Incident field recovery for an arbitrary-shaped scatterer	10.1109/icassp.2017.7952196
+155119	Inverse Numerical Acoustics of a Truck Engine	10.4271/2003-01-1692
+155235	Kernel Interpolation of Acoustic Transfer Functions with Adaptive Kernel for Directed and Residual Reverberations	10.1109/icassp49357.2023.10095429
+155291	Numerical inverse method predicting acoustic spinning modes radiated by a ducted fan from free-field test data	10.1121/1.2931952
+155315	Sound source characterisation: the focussed beamformer and the inverse method
+155399	Region-to-Region Kernel Interpolation of Acoustic Transfer Functions Constrained by Physical Properties	10.1109/taslp.2022.3201368
+156312	Changes in nasal resonance following septoplasty in adults: Acoustic and perceptual characteristics	10.3109/14015439.2015.1007160
+156315	Computation of Sound Propagation by Boundary Element Method
+160323	ANALYSIS OF FLOW-STRUCTURE COUPLING IN A MECHANICAL MODEL OF THE VOCAL FOLDS AND THE SUBGLOTTAL SYSTEM	10.1016/j.jfluidstructs.2009.08.002
+160805	Finite Element Simulation of Flow-Induced Noise using Lighthill's Acoustic Analogy
+161032	Noise sources and effects - a new look
+161038	Acoustic imaging in enclosed spaces	10.70675/878d0ea8z21dez42cez9fdbzb4e7473b3a32
+161116	Open rotor tone scattering	10.1016/j.jsv.2011.12.001
+161283	Airframe Shielding of Noncompact Aviation Noise Sources: Theory and Experiment	10.2514/6.2015-2691
+161323	Empennage Noise Shielding Benefits for an Open Rotor Transport	10.2514/6.2011-2764
+161367	Using the Diffuse Approximation for Optimizing the Location of Anti-Sound Sources	10.1006/jsvi.1994.1100
+161368	Identification of noise sources in factory’s sound field by using genetic algorithm	10.1016/j.apacoust.2007.02.007
+161394	FORMULATION OF FOUR POLES OF THREE-DIMENSIONAL ACOUSTIC SYSTEMS FROM PRESSURE RESPONSE FUNCTIONS WITH SPECIAL ATTENTION 	10.1006/jsvi.1998.1875
+161531	A Parallel Dissipation-Free and Dispersion-Optimized Explicit Time-Domain FEM for Large-Scale Room Acoustics Simulation	10.3390/buildings12020105
+161553	Array Design and Performance for a Large Scale Airframe Noise Study	10.2514/6.2002-2576
+161582	Investigations and measures to improve the acoustic characteristics of the German-Dutch Wind Tunnel DNW-LLF	10.2514/6.2012-2176
+161676	Dipole-based beamforming method for locating dipole sources with unknown orientations in three-dimensional domains	10.1121/10.0000491
+161697	A wide-band in-air parametric array source composed of a circular plate with steps and a Langevin transducer with a horn	10.1016/j.apacoust.2018.07.022
+161792	Efficiency of room acoustic simulations with time-domain FEM including frequency-dependent absorbing boundary conditions	10.1016/j.apacoust.2021.108212
+161859	Reproduction of a plane-wave sound field using planar and linear arrays of loudspeakers	10.1109/isccsp.2008.4537462
+162037	Series expansion for the sound field of a ring source	10.1121/1.3500678
+162157	Impact of optimized variable rotor speed and active blade twist control on helicopter blade-vortex interaction noise and	10.1016/j.jfluidstructs.2021.103285
+162367	A priori mesh grading for the numerical calculation of the head-related transfer functions	10.1016/j.apacoust.2016.07.005
+163397	Fuselage Boundary-Layer Effects on Sound Propagation and Scattering	10.2514/3.48907
+163461	Wavelet-based pressure decomposition for airfoil noise in low-Mach number flows	10.1063/5.0152072
+164927	Numerical Investigation of Tonal Trailing-Edge Noise Radiated by Low Reynolds Number Airfoils	10.3390/app11052257
+166146	Linearized Euler Equations for the Determination of Scattering Matrices for Orifice and Perforated Plate Configurations 	10.3390/aerospace3040033
+166227	A boundary element method based near field acoustic holography in noisy environments.	10.1121/10.0001225
+166258	Acoustic Resonance in an Axial Multistage Compressor Leading to Non-Synchronous Blade Vibration	10.1115/1.4050626
+167575	An experimental investigation of the generation and consequences of acoustic waves in an axial-flow compressor: the effe	10.1016/s0022-460x(87)81381-0
+167958	Fourier based high-resolution near-field sound imaging	10.6100/ir639528
+168215	Inversion Technique for Determining the Strength of Rotating Broadband Sources in Ducts	10.2514/6.2005-3018
+168253	Navier-Stokes Simulation of Transonic Blade-Vortex Interactions	10.1115/1.2909435
+168278	Direct numerical simulations of flap side edge noise	10.2514/6.1999-1803
+168473	SOME REMARKS ON THE SIMULATION OF SOUND REFLECTION FROM CURVED WALLS
+168539	A Free-Wake Euler and Navier-Stokes CFD Method and its Application to Helicopter Rotors Including Dynamic Stall	10.21236/ada278000
+168593	An acoustic compound eye for omnidirectional broadband signal enhancement	10.1016/j.ijmecsci.2024.109164
+168768	BEAMFORMING AND DECONVOLUTION FOR AERODYNAMIC SOUND SOURCES IN MOTION
+168867	Sound source identification in a noisy environment based on inverse patch transfer functions with evanescent Green's fun	10.1016/j.jsv.2015.08.026
+169056	Speed of Sound	10.1016/s1874-5644(03)80009-7
+169123	Advanced propeller noise prediction in the time domain	10.2514/3.11224
+169206	Near-field identification of vibration sources, resonant cavities, and diffraction using acoustic intensity measurements	10.1121/1.401942
+169223	Feasibility of low-frequency directive sound source with high range resolution using pulse compression technique	10.7567/jjap.53.07kc03
+169449	Passive volumetric time domain simulation for room acoustics applications	10.1121/1.5095876
+169521	Numerical Prediction of Tonal Noise in Centrifugal Blowers	10.1115/gt2018-75243
+169548	A Statistical Subgrid Scale Noise Model: Formulation	10.2514/6.2003-3252
+169571	Average beamforming in reverberant fields: Application on helicopter and airplane cockpits	10.1016/j.apacoust.2012.07.010
+169584	Time-Frequency Analysis of Oscillatory Gamma-Band Activity: Wavelet Approach and Phase-Locking Estimation	10.1007/978-1-4612-1260-7_224
+169735	Spatial sound field synthesis and upmixing based on the equivalent source method	10.1121/1.4835815
+169738	A cylindrical expansion of the audio sound for a steerable parametric array loudspeaker	10.1121/10.0007280
+169779	Numerical technique to reduce cross-coupling in acoustical arrays	10.1016/s0041-624x(02)00168-3
+170131	Coupling boundary elements to a raytracing procedure	10.1002/nme.2080
+171193	Study on Flow Noise Characteristics of Transonic Buffeting over an Airfoil	10.1063/5.0138636
+171202	Development of the head, pinnae, and acoustical cues to sound location in a precocial species, the guinea pig (Cavia por	10.1016/j.heares.2017.10.015
+172802	Spatial sound intensity vectors in spherical harmonic domain.	10.1121/1.5090197
+174228	Effect of Clocking on Compressor Noise Generation	10.2514/1.j057256
+175203	On the flow-acoustic coupling of fan blades with over-the-rotor liner	10.1017/jfm.2022.323
+176111	Unsteady Aerodynamic Response of Oscillating Contra-Rotating Annular Cascades Part I: Description of Model and Mathemati	10.2322/tjsass.49.175
+176146	INFLOW/OUTFLOW CONDITIONS FOR TIME-HARMONIC INTERNAL FLOWS	10.1142/s0218396x02001668
+176325	Experimental Validation of a Cascade Response Function For Fan Broadband Noise Predictions	10.2514/6.2008-2844
+176540	Compositionality in Neural Systems
+176562	Gap junction-mediated glycinergic inhibition ensures precise temporal patterning in vocal behavior	10.7554/elife.59390
+176898	Measurement of Directional Scattering Coefficients Using Near-Field Acoustic Holography and Spatial Transformation of So
+177034	On the use of pseudo-forces to consider initial conditions in 3D time- and frequency-domain acoustic analysis	10.1016/j.cma.2005.09.007
+177073	Improving the resolution of beamforming measurements on wind turbines
+177155	Theoretical study of the acoustic benefit of an open rotor with uneven blade spacings	10.1121/1.405212
+177160	On the interaction of a fan stator and acoustic treatments using the transfer element method	10.1088/0169-5983/42/1/015005
+177166	A comparative study of preprocessing methods in the parametric loudspeaker	10.1109/apsipa.2014.7041678
+177218	Directional sound source modeling using the adjoint Euler equations in a finite-difference time-domain approach	10.1121/10.0002425
+177221	Real-time location of coherent sound sources by the observer-based array algorithm	10.1088/0957-0233/22/6/065501
+177267	Aeroacousto-Elastic Modeling for Response Analysis of Helicopter Rotors	10.1007/978-1-4614-2435-2_2
+177274	Trailing-edge noise of a flat plate with several liner-type porous appendices	10.2514/6.2018-3119
+177369	Two-dimensional noise source imaging with a T-shaped microphone cross array	10.1121/1.1320477
+177534	Analytical and Numerical Methods in Acoustics	10.1007/978-3-662-07296-7_14
+177576	Time-dependent Aero-acoustic Adjoint-based Shape Optimization of Helicopter Rotors in Forward Flight	10.2514/6.2016-1910
+177602	Noise characterization by voronoi cell modeling for perpendicular double layer media	10.1109/intmag.2000.871880
+177681	Effects of sources on time-domain finite difference models	10.1121/1.4881916
+177759	Aerial propagation of spherical sound waves in bounded spaces	10.1121/1.398563
+177786	Low Frequency Audio Sound Field Generated by a Focusing Parametric Array Loudspeaker	10.1109/taslp.2022.3209944
+177816	A Numerical Study on the Acoustic Radiation from a Scarfed Intake	10.2514/6.2003-3245
+177840	Identifying equivalent sound sources from aeroacoustic simulations using a numerical phased array	10.1016/j.jsv.2017.01.051
+177843	INVESTIGATION ON SOUND FIELD MODEL OF PROPELLER AIRCRAFT-THE EFFECT OF VIBRATING FUSELAGE BOUNDARY	10.1006/jsvi.1997.1232
+177939	Comparing sound radiation from a loudspeaker with that from a flexible spherical cap on a rigid sphere
+177976	Bias error analysis for phase and amplitude gradient estimation of acoustic intensity and specific acoustic impedance	10.1121/1.5007834
+178101	Acoustic intensity measurement of the sound field radiated by a concert harp	10.1016/j.apacoust.2004.05.006
+178118	A Non-Conforming Finite Element Method for Computational Aeroacoustics in Rotating Systems	10.2514/6.2014-2739
+178226	The effect of blade sweep on the reduction and enhancement of supersonic propeller noise	10.1017/s0022112095001686
+178312	On addressing wind turbine noise with after-market shape blade add-ons	10.1016/j.renene.2019.03.056
+178371	Modal analysis of the influence of freestream on global rotor noise	10.1016/j.jsv.2023.117715
+178585	Prediction of sound level at high-frequency bands by means of a simplified boundary element method	10.1121/1.1517254
+178610	A numerical investigation of sound radiated from subsonic jets with application to human phonation
+178776	Sound source localization - state of the art and new inverse scheme	10.1007/s00502-021-00881-6
+178961	Expression for the estimation of time-averaged acoustic energy density using the two-microphone method (L)	10.1121/1.1567273
+179834	Prediction and control of sound propagation in turbofan engine bypass ducts
+179890	Numerical modelling of sound propagation in rooms bounded by walls with rectangular-shaped irregularities and frequency-	10.1016/j.jsv.2018.08.059
+179902	Beamforming for measurements under disturbed propagation conditions using numerically calculated Green's functions	10.1016/j.jsv.2021.116638
+179909	Broadband Noise Predictions on the ACAT1 Fan Stage Using Large Eddy Simulations and Analytical Models	10.2514/6.2020-2519
+180006	Application of the Kurtosis Metric to the Assessment of Hearing Loss Associated with Occupational Noise Exposure	10.46234/ccdcw2021.105
+185082	Highly Efficient Simulation and Visualization of Acoustic Wave Fields
+185303	A Sound Source Localization Method Based on Frequency Divider and Time Difference of Arrival	10.3390/app13106183
+185309	Parallel Computation of 3D Acoustic Radiation from an Engine Intake	10.2514/6.2005-2947
+185453	Blade Tip Clearance Flow and Compressor NSV: The Jet Core Feedback Theory as the Coupling Mechanism	10.1115/gt2007-27286
+185595	Three-dimensional indicial response of finite aspect ratio yawed wings	10.1017/s0001924000004619
+186051	Subglottal pressure oscillations in anechoic and resonant conditions and their influence on excised larynx phonations	10.1038/s41598-020-79265-3
+186105	Distortion and Directivity in a Digital Transducer Array Loudspeaker
+186207	Schallausbreitung im Freien	10.1007/978-3-642-18893-0_7
+186208	Non-linear rotorcraft analysis	10.1016/0020-7462(88)90011-x
+186220	THE BOUNDARY ELEMENT METHOD IN OUTDOOR NOISE PROPAGATION	10.25144/19167
+186230	Sound source reconstruction using inverse sound field calculations
+186239	Effects of distributed source coherence on the response of phased acoustic arrays	10.2514/6.2000-1935
+186256	Source fields reconstruction with 3D mapping by means of the virtual acoustic volume concept	10.1016/j.jsv.2016.06.019
+186421	Complex point source model to calculate the sound field radiated from musical instruments	10.1121/1.4934107
+186462	Assessing Calculated Blade Loads of the Tilt Rotor Aeroacoustic Model	10.2514/1.c034624
+186484	Europe's Largest Aero Acoustic Test Facility for Aero Engine Fans - The Development and Operation of the AneCom AeroTest	10.2514/6.2005-3050
+186493	Formulas of Acoustics	10.1007/978-3-662-07296-7
+186664	Measurements and Visualization of Sound Intensity Around the Human Head in Free Field Using Acoustic Vector Sensor	10.17743/jaes.2015.0009
+186726	Systematic Comparison of Microphone Array Measurements in Open and Closed Wind Tunnels	10.2514/6.2010-3734
+186733	Sound cancellation by the use of secondary multipoles: Experiments	10.1121/1.428408
+186750	Feasibility of a finite-difference time-domain model in large-scale acoustic simulations	10.1121/10.0012218
+186769	THE SOUND FIELD OF A ROTOR IN A STATIONARY DUCT	10.1006/jsvi.2002.5131
+186796	MEASURING THE RELATIVE STRENGTHS OF A SET OF PARTIALLY COHERENT ACOUSTIC SOURCES	10.1006/jsvi.1996.0743
+186888	Integrating finite difference schemes for scalar and vector wave equations	10.1109/icassp.2013.6637631
+186932	On Computing Impulse Responses from Frequency-Domain Finite Element Solutions	10.1142/s2591728520500243
+187030	Simulation of Vehicle Pass-by Noise Radiation	10.1115/1.2893964
+187095	Optimization of serrations for broadband trailing-edge noise reduction using an analytical model	10.2514/6.2019-2655
+187153	Directivity control and efficiency of parametric loudspeakers with horns	10.1121/1.4812446
+187210	Calculation of sound propagation in three-dimensional field with constant cross section by Duhamel's efficient method us	10.1250/ast.30.72
+187301	An unsteady lifting surface method for single rotation propellers
+187327	Numerical modelling of sound propagation in rooms bounded by walls with rectangular-shaped irregularities and frequency-	10.1016/j.jsv.2018.08.059
+187583	Reconstruction of Aircraft Engine Noise Source using Beamforming and Compressive Sensing	10.1109/access.2018.2801260
+187620	A GPU Implementation of an Explicit Compact FDTD Algorithm with a Digital Impedance Filter for Room Acoustics Applicatio	10.1109/taslp.2015.2434212
+187769	Circular Harmonics Beamforming with Multiple Rings of Microphones	10.2514/6.2012-2224
+187819	Time domain finite element method for the calculation of impulse response of enclosed spaces. Room acoustics application	10.1063/1.4939430
+187829	A note on the physical interpretation of frequency dependent boundary conditions in a digital Waveguide Mesh
+187893	Landing gear interwheel tonal noise characterization with the Boundary Element Method	10.1016/j.jsv.2019.06.010
+188214	Long-range sound propagation modeling with the Semi-AnalyticFinite-Element method	10.1121/10.0037375
+189205	Synthesis of Musical Instrument Sounds: Physics-Based Modeling or Machine Learning?	10.1121/at.2020.16.1.20
+189631	Wave envelope and infinite element schemes for fan noise radiation from turbofan inlets	10.2514/6.1983-709
+191167	Shock Propagation and MPT Noise From a Transonic Rotor in Nonuniform Flow	10.1115/1.4006497
+192700	Acoustic characteristics of the flow over different shapes of nozzle chevrons	10.13111/2066-8201.2013.5.3.6
+192897	Fourier at the heart of computer music: From harmonic sounds to texture	10.1016/j.crhy.2019.07.005
+192917	Direction of arrival estimation of an acoustic wave using a single structural vibration sensor	10.1016/j.jsv.2023.117671
+193909	Numerical Aerodynamic and Aeroacoustic Analysis of Toroidal Propeller Designs	10.23890/ijast.vm05is01.0102
+195363	Time-domain simulation of acoustical waveguides with arbitrarily spaced discontinuities	10.1121/1.426730
+195790	One and Two Mass Model Oscillations for Voice and Instruments
+195874	The prediction of tonal and broadband slat noise
+195946	Acoustic Source Localization based on Pressure and Particle Velocity Measurements
+196014	Transmission line matrix acoustic modelling on a PC	10.1016/s0003-682x(96)00069-2
+196038	Optimization of Microphone Array Wall-Mountings in Closed-Section Wind Tunnels	10.2514/6.2010-3738
+196161	A non-paraxial model for the audio sound behind a non-baffled parametric array loudspeaker	10.1121/10.0000793
+196327	Inverse Patch Transfer Functions Method as a Tool for Source Field Identification	10.1115/1.4029000
+196346	Emergency Noises	10.3726/b11569
+196420	Numerical evaluation of source-receiver transfer functions with the Fast Multipole Boundary Element Method for predictin	10.1016/j.jsv.2011.11.030
+196617	Efficient Numerical Acoustic Simulation on Graphics Processors Using Adaptive Rectangular Decomposition
+196639	Beamforming Method for Extracting the Broadband Noise Sources of Counter-Rotating Open Rotors	10.2514/1.j058934
+196700	Beamforming array optimisation and phase averaged sound source mapping on a model wind turbine
+196703	Iterative Adaptive Unsymmetric Trimmed Shock Filter for High-Density Salt-and-Pepper Noise Removal	10.1007/s00034-018-0984-4
+196786	Sound source reconstruction using inverse BEM
+196921	Grazing incidence propagation over a soft rough surface	10.1121/1.419728
+197030	A Transmission Line Matrix model for sound propagation in arrays of cylinders normal to an impedance plane	10.1016/j.jsv.2016.11.005
+197158	Prediction of sound pressure in the far field using the inverse boundary element method	10.3397/1.3220625
+197260	A modified convolution model for calculating the far field directivity of a parametric array loudspeaker	10.1121/10.0017361
+197261	Efficient 3D Acoustic Simulation of the Vocal Tract by Combining the Multimodal Method and Finite Elements	10.1109/access.2022.3187424
+197278	Development of a Far-Field Noise Estimation Model for an Aircraft Auxiliary Power Unit	10.1109/access.2021.3112390
+197300	WIDEBAND ACOUSTIC ECHO CANCELLER WITH TWO FILTER STRUCTURE	10.1016/b978-0-444-89587-5.50105-5
+197324	Finite element simulation of non-linear acoustic generation in a horn loudspeaker	10.1016/s0022-460x(02)01407-4
+197467	FINITE ELEMENT MODELING OF ACOUSTICS USING HIGHER ORDER ELEMENTS PART II: TURBOFAN ACOUSTIC RADIATION	10.1142/s0218396x04002353
+197677	Compressive sensing method with enhanced sparsity for aeroengine duct mode detection	10.1121/1.5116893
+198024	Pinna-related transfer functions and lossless wave equation using finite-difference methods: Validation with measurement	10.1121/10.0001230
+199365	Noise reduction analysis of supersonic unheated jets with fluidic injection using large eddy simulations	10.1177/1475472x18778285
+199388	Optimal Transport Based Impulse Response Interpolation in the Presence of Calibration Errors	10.1109/tsp.2024.3372249
+199496	Sound production mechanisms of audible nasal emission during the sibilant /s/.	10.1121/1.5135566
+199856	Effects of Phase- and Amplitude Spectrum in the Nonlinear Processing of Complex Stimuli in Single Fibers of the Auditory	10.1007/978-1-4613-2247-4_26
+203417	Near-Field Sound Localization Based on the Small Profile Monaural Structure	10.3390/s151128742
+203501	Highly directional acoustic waves generated by a horned parametric acoustic array loudspeaker	10.1115/1.4040771
+203693	Assessment of synchrophasing for a pair of rotors in close proximity	10.1016/j.ast.2024.109808
+204535	Identification of surface acoustic impedances in a reverberant room using the FDTD method	10.1109/iwaenc.2014.6953349
+204776	An Experimental Study of the Aeroacoustic Properties of a Propeller in Energy Harvesting Configuration	10.3390/fluids7070217
+205866	Towards Accurate Flow and Acoustic Prediction Techniques for Cavity Flow Noise Applications	10.2514/6.2005-2978
+205958	Noise prediction via large eddy simulation: Application to radial fans	10.3397/1.3117158
+206415	Rough Wall Boundary Layer Noise	10.2514/6.2006-2409
+206564	Leading edge noise studies using CAA	10.2514/6.1999-1897
+206773	Functionality of cochlear micromechanics - As elucidated by upward spread of masking and two tone suppression
+206944	Transient modal radiation of axisymmetric sources: Application to loudspeakers	10.1016/j.apacoust.2009.10.003
+207019	Signal processing techniques for sound reproduction in parametric arrays
+207023	Verification of Acoustic Propagation Over Natural and Synthetic Terrain	10.1109/hpcmp-ugc.2007.80
+207064	Computational aeroacoustics of human phonation	10.1051/epjconf/20134501085
+207142	Computation of sound in a simplified HVAC duct based on aerodynamic pressure	10.2514/6.2012-2070
+207223	Aeroacoustic response of a ten-bladed rotor to grid-generated turbulence	10.2514/6.1999-1883
+207300	Parametric acoustic array: Theory, advancement, and applications	10.1016/j.apacoust.2012.06.016
+207314	Aircraft System Noise Shielding Prediction with a Kirchhoff Integral Method	10.2514/6.2017-3196
+207327	An empirical de-reverberation technique for closed-section wind tunnel beamforming	10.2514/6.2016-2760
+207484	Sound field separation for planar sources facing a parallel reflector	10.1016/j.apacoust.2019.01.030
+207623	Geometric Acoustics for Aircraft Noise Scattering	10.2514/6.2022-3077
+207681	Analytical Modelling of Sound Transmission Through the Passage of Centrifugal Compressors	10.2514/6.2007-3704
+207912	Toward an Integration of Aerodynamics and Aeroacoustics of Rotors
+207927	Study of Active Rotor Control for In-Plane Rotor Noise Reduction	10.2514/1.c034873
+207934	Anisotropic minimum dissipation subgrid-scale model in hybrid aeroacoustic simulations of human phonation	10.1121/10.0017202
+208022	Three techniques for harmonic retrieval in unknown colored noise	10.1016/0888-3270(91)90042-4
+208046	Numerical Analysis of Active Flap for Noise Reduction Using Moving Overlapped Grid Method	10.4050/jahs.52.189
+208171	A review of engine noise source diagnostic methods for static engine tests, with phased arrays and polar correlation tec	10.2514/6.2008-2854
+208209	Propagation of sound from a monopole source above an impedance-backed porous layer	10.1121/1.4714337
+208245	Virtual room acoustics using finite difference methods. How to model and analyse frequency-dependent boundaries?	10.1109/isccsp.2008.4537465
+208261	Effect of a serrated trailing edge on sound radiation from nearby quadrupoles	10.1121/1.4982201
+208371	Accurate barrier modeling in the presence of atmospheric effects	10.1016/s0003-682x(98)00023-1
+208422	Partial Field Decomposition in Near-field Acoustical Holography by the Use of Singular Value Decomposition and Partial C
+208561	Validation of a Hybrid CAA Method: Noise Generated by a Flap in a Simplifed HVAC Duct	10.2514/6.2010-3995
+208663	Interior near-field acoustic holography based on finite elements	10.1121/1.5126513
+208888	Quadratic Variational Framework for Signal Design on the 2-Sphere	10.1109/tsp.2011.2162506
+208933	TIME-DOMAIN SIMULATION OF ACOUSTIC SOURCES OVER AN IMPEDANCE PLANE	10.1142/s0218396x0200170x
+209134	Review of Control Technologies for Quiet Operations of Advanced Air-Mobility	10.3390/app13042543
+209156	Theoretical Analysis of Open Spherical Microphone Arrays for Acoustic Intensity Measurements	10.1109/taslp.2013.2294581
+210668	A Sound Source Localization Device Based on Rectangular Pyramid Structure for Mobile Robot	10.1155/2019/4639850
+210707	An Acoustics Intensity Based Investigation οf the Energy Flow Over the Barriers	10.12693/aphyspola.118.172
+211210	Reduction of high-speed impulsive noise by blade planform modification of a model helicopter rotor
+215386	Theory of the momentum source method for synthetic turbulence	10.1063/5.0209156
+217554	Aero-Acoustic Modelling using Large Eddy Simulation	10.1088/1742-6596/75/1/012085
+217560	Estimation of the number of wideband sources in an acoustic wave field using eigen-beam processing for circular aperture	10.1109/aspaa.2005.1540181
+218054	Prediction of the compression pressure wave generated by a high-speed train entering a tunnel	10.1080/10618566412331286328
+218326	Improved Empirical Methods for Rocket Noise Prediction Through CAA Computation of Elementary Source Fields	10.2514/6.2008-2939
+218371	Numerical techniques for computational aeroacoustics
+218487	Accurate filter for removing impulse noise from one- or two-dimensional signals	10.1049/ip-e.1992.0017
+218516	Massively parallel nodal discontinous Galerkin finite element method simulator for room acoustics	10.1177/10943420231208948
+218557	Experimental validation of a three-dimensional through-flow model for high-speed compressor surge	10.1016/j.ast.2022.107775
+218572	A Simple Model for Identifying the ‘Flutter Bite’ of Fan Blades	10.1115/gt2016-56336
+218575	A Novel MPT Noise Prediction Methodology for Highly- Integrated Propulsion Systems with Inlet Flow Distortion	10.2514/6.2009-3366
+218707	A Physiologically Inspired Model for Solving the Cocktail Party Problem	10.1007/s10162-019-00732-4
+218734	Holographic Nearfield Measurement of Loudspeaker Directivity
+218988	Sound Field Prediction and Separation in a Moving Medium Using the Time-Domain Equivalent Source Method	10.3813/aaa.919070
+218999	Acoustic-based modal filtering of orthogonal radiating functions for global error sensing: Part I theory and simulation	10.1016/j.ymssp.2006.08.003
+219065	Robust noise modelling with application to audio restoration	10.1109/aspaa.1995.482977
+219101	Noise Variance Estimation Through Joint Analysis of Intrinsic Dimension and Differential Entropy	10.1109/lsp.2019.2929437
+219199	ADVANCED BEAMFORMING TECHNIQUES IN VEHICLE ACOUSTICS
+219283	CSA-based acoustic beamforming for the contribution analysis of air-borne tyre noise	10.1016/j.ymssp.2021.108409
+219403	Benchmarking of finite-difference time-domain method and fast multipole boundary element method for room acoustics	10.1016/j.apacoust.2022.108662
+219410	Narrow-edged beamforming based on individual phase inversion in amplitude-modulated wave for parametric array loudspeake	10.1016/j.apacoust.2022.109060
+219748	Time domain boundary element method for room acoustics
+219825	Effect of the ultrasonic emitter on the distortion performance of the parametric array loudspeaker	10.1016/j.apacoust.2016.05.013
+219826	A three-dimensional hybrid finite element/spectral analysis of noise radiation from turbofan inlets	10.1016/j.jsv.2006.03.006
+219854	Determination of noise source height, part I: The measurement of equivalent acoustic source height above a reflecting su	10.1016/0022-460x(90)90565-h
+219871	Sound Intensity Measurements	10.1002/9780470209707.ch45
+220045	Investigating the aeroelasticity effects on aeroacoustics and aerodynamics of a MW-class HAWT	10.1016/j.jweia.2021.104617
+220086	Using Numerical Acoustics to Diagnose Noise Problems	10.4271/2005-01-2324
+220128	A steerable non-paraxial Gaussian beam expansion for a steerable parametric array loudspeaker	10.1121/10.0016816
+220194	A sliding Goertzel algorithm for adaptive passive neutralizers	10.1016/j.jsv.2012.01.007
+220250	Equalization of acoustic source using multi-pole sources and source strength estimation using inverse method	10.1016/j.apacoust.2016.06.030
+220380	A filter representation of diffraction at infinite and finite wedges	10.1121/10.0013686
+220453	Insertion loss of a thin partition for audio sounds generated by a parametric array loudspeaker	10.1121/10.0001568
+220459	Minimizing wind effects on active control systems for attenuating outdoor transformer noise	10.3397/1.2827968
+220548	Investigation of a Pylons Effect on the Character of Counter-Rotating Open Rotor Noise Using Beamforming Technology	10.3813/aaa.919287
+220561	Active control of sound using a parametric array
+220602	The Effect of Blade Deformation on Rotorcraft Acoustics	10.4050/jahs.53.398
+220823	A Time Domain Inverse Method for Identification of Random Acoustic Sources at Launch Vehicle Lift-Off	10.1115/1.4002124
+220872	Analytic solutions for reduced leading-edge noise aerofoils	10.2514/6.2018-3284
+220950	Functional Beamforming applied to full scale landing aircraft
+220965	Noise control in power plant	10.1243/0957650971537015
+221116	Partial Equalization of Non-Minimum-Phase Impulse Responses	10.1155/asp/2006/67467
+221209	A Comparison of Seven Different Noise Identification Techniques	10.4271/2003-01-1690
+221290	eVTOL Rotor Noise in Ground Effect	10.4050/f-0077-2021-16684
+221374	Combined Broadband Impulse Responses Using FEM and Hybrid Ray-Based Methods
+221395	A hybrid time and frequency domain beamforming method for application to source localisation on high-speed trains	10.1016/j.ymssp.2023.110494
+221400	Characteristics of a spark discharge as an adjustable acoustic source for scale model measurements
+221613	The Robustness of Acoustic Analogies
+223053	Sound propagation measurement using swept-sine signal
+223116	Evaluation of hearing protection used by police officers in the shooting range	10.1016/j.bjorl.2014.08.003
+223122	Sound propagation above a porous road surface with extended reaction by boundary element method.	10.1121/1.2749407
+223168	Simulations of a Full-Scale Aircraft with Installed Airframe Noise Reduction Technologies	10.2514/6.2018-2974
+228239	Compensating for source directivity in immersive wave experimentation.	10.1121/1.5131029
+230915	Separation of forward and backward acoustic waves in a car exhaust by array processing	10.1109/icassp.1995.480590
+231126	Acoustic system for aircraft detection and tracking based on passive microphones arrays	10.1121/1.4785506
+231270	Effect of leading-edge porosity on blade-vortex interaction noise	10.2514/6.1993-601
+231729	Adaptive Euler simulations of airfoil-vortex interaction	10.1002/fld.1306
+231915	Using phase-plane plots to assess glottal inversefiltering	10.1049/el:19960117
+232321	Operational Modal Analysis of a Wind Turbine Wing Using Acoustical Excitation
+232516	Theoretical and Computational Acoustics 2001	10.1142/4979
+232575	A New Plate Design to Improve the Accuracy of Aircraft Exterior Noise Measurements on the Ground	10.2514/6.2021-2158
+232692	Continuous model of the vocal source	10.1109/icassp.1980.1170922
+232736	Modeling of Parametric Loudspeakers by Gaussian-Beam Expansion Technique	10.1143/jjap.49.07he18
+232738	Source Directivity Simulation in Digital Waveguide Mesh-Based Room Acoustics Models
+232881	FINITE ELEMENT DETERMINATION OF THE HEAD-RELATED TRANSFER FUNCTION	10.1142/s0219519415500669
+232884	The early reflections of the impulse response in an auditorium.	10.1250/ast.8.127
+232971	Beamforming and Wavenumber Processing	10.1007/978-0-387-30441-0_9
+232987	Theory and Application of Acoustic Sources Using Complex Analysis	10.1007/978-981-33-6040-2
+232992	Acoustic behaviour of ground plates for aircraft noise flight tests	10.2514/6.2018-3295
+233029	Noise sources modeling and intensimetry using antenna measurement and identification procedures	10.1016/s0022-460x(88)80188-3
+233184	On the use of the equivalent source method for free-field calibration of an acoustic radiator in a reverberant tank	10.1016/j.jsv.2019.05.018
+233319	Application of the constrained interpolation profile method to room acoustic problems: Examination of boundary modeling 	10.1250/ast.33.21
+233469	FE Modelling of the Fluid-Structure-Acoustic Interaction for the Vocal Folds Self-Oscillation	10.1007/978-94-007-2069-5_108
+233492	Influences of prolate spheroidal baffle of sound diffraction on spatial directivity of acoustic vector sensor	10.1007/s11431-010-4065-6
+233669	On the Use of the Fast Multipole Method for Accurate Automotive Body Panel Acoustic Load Predictions	10.4271/2007-01-2313
+233680	A dipole loudspeaker with a balanced directivity pattern	10.1121/1.3493446
+233724	Development of a domain decomposition method for computational aeroacoustics
+233781	An overview of the inverse problem for sound reconstruction in interior spaces	10.1121/1.425301
+233890	Obtaining absolute acoustic spectra in an aerodynamic wind tunnel	10.1016/j.jsv.2010.10.039
+234244	A high frequency model of cascade noise	10.2514/6.1998-2318
+234265	Acoustic sources’ localization in presence of reverberation	10.1121/1.4779539
+234294	Simulation of Helicopter Community Noise in a Realistic Urban Environment	10.2514/6.2010-4004
+234341	Numerical Simulation of Aircraft Engine Installation Acoustic Effects	10.2514/6.2005-2920
+234345	The application of source methods in estimation of an interior sound field	10.1016/s0003-682x(01)00033-0
+234405	Determination of the directivity of a planar noise source by means of near field acoustical holography, 1: theoretical b	10.1006/jsvi.1995.0069
+234417	Generalization of the method of azimuthal decomposition of an acoustic field of a compact source for measurements in the	10.1134/s1063771015010066
+234580	Correlating Noise Sources Identified by Beamforming with Sound Power Measurements	10.4271/2005-01-2510
+234690	Dynamic vibration mode decomposition of auto-oscillating vocal fold replicas without and with vertical tilting	10.1016/j.jsv.2021.116504
+234736	Acoustic Reflection and Transmission of 2-Dimensional Rotors and Stators, Including Mode and Frequency Scattering Effect
+234771	Investigation of external acoustic loadings on a launch vehicle fairing during lift-off.
+234978	Measurement of the Sound Power Incident on the Walls of a Reverberation Room with Near Field Acoustic Holography	10.3813/aaa.918258
+235001	THREE-DIMENSIONAL ACOUSTIC SOURCE MAPPING
+235050	Signal modeling of the conditioning stage of a parametric array loudspeaker by statistical design of experiments	10.1016/j.apacoust.2020.107713
+235221	Improving the Equivalent Source Method for noise source identification in enclosed spaces
+235277	A boundary element approach to acoustic radiation and source identification	10.3990/1.9789036520515
+235542	Review of Subcritical Source-Driven Noise Analysis Measurements	10.2172/814835
+237160	Classification of New and Used Bills Using Acoustic Energy Pattern of a Banking Machine	10.1541/ieejeiss1987.118.12_1745
+237475	The effect of time regime in noise exposure on the auditory system and behavioural stress in the zebrafish	10.1038/s41598-022-19573-y
+240257	Components of the acoustic swallowing signal: preliminary study.	10.1590/s2179-64912012000300006
+240258	A cross-species framework for classifying sound-movement couplings.	10.1016/j.neubiorev.2024.105911
+240268	Numerical investigation of a deep cavity with an overhanging lip considering aeroacoustic feedback mechanism
+242712	A New Model for Acoustic Wave Propagation and Scattering in the Vocal Tract	10.21437/interspeech.2016-1513
+242915	Effects of Engine Acoustic Waves on Aerooptical Environment in Subsonic Flight	10.2514/1.j059484
+243019	Study of the Effect of the Scatter of Acoustic Modes on Turbine Flutter	10.1115/1.4043909
+243036	Application of parametric speakers to radio acoustic sounding system	10.5194/amt-12-5699-2019
+243124	Hidden Markov Modeling-Based Decision-Making Using Short-Length Sensor Time Series	10.1115/1.4043428
+244599	Characterization of sound scattering using near-field pressure and particle velocity measurements.	10.1121/1.5126942
+246272	Estimation of the number of wideband sources in an acousticwave field using eigen-beam processing for circular apertures	10.1109/aspaa.2005.1540181
+246338	Computational Aeroacoustics	10.1002/9780470686652.eae344
+246933	Differential and gradient microphone arrays	10.1121/1.4778848
+246958	Installation Effects on Contra-Rotating Open Rotor Noise at High-Speed	10.2514/6.2014-2971
+247204	Seeing With Sound: Long-Range Acoustic Beamforming for Multimodal Scene Understanding	10.1109/cvpr52729.2023.00101
+247330	Evaluation of an inverse filtering technique using physical modeling of voice production	10.21437/interspeech.2004-204
+247420	Nonlinear Acoustic Sources in Squeezed Car Tyre Cavities	10.1260/0957456001497481
+247451	Review of launcher lift-off noise prediction and mitigation	10.1016/j.rineng.2024.102679
+247492	Euler solutions to nonlinear acoustics of non-lifting hovering rotor blades
+247708	Variations with Mach number for gust-airfoil interaction noise	10.1063/5.0139656
+247819	Temporal Matching of 2-D and 3-D Wave-Based Acoustic Modeling for Efficient and Realistic Simulation of Rooms
+248085	Combined analytical models for sound generation and transmission in cambered axial-flow outlet guide vanes	10.1016/j.euromechflu.2016.10.006
+248105	Scattering by a cylinder covered with an arbitrary distribution of impedance and application to the optimization of a tr	10.1016/j.jsv.2012.07.002
+248390	Dispersion-Reduced Time Domain FEM for Room Acoustics Simulation	10.18154/rwth-conv-239005
+248402	Comparative study of different analytical approaches for modelling the transmission of sound waves through turbomachiner	10.2514/6.2016-2927
+248436	Spherical Reverse Beamforming for Sound Source Localization Based on the Inverse Method	10.3390/s19112618
+248502	Unsolved Problems of Noise	10.1142/9789814529495
+248540	Indirect calibration of a large microphone array for in-duct acoustic measurements	10.1016/j.jsv.2016.04.033
+248642	A Beam-Tracing Domain Decomposition Method for Sound Holography in Church Acoustics	10.1109/dcabes.2013.18
+248690	Formulation of a locally reacting wall in finite difference modelling of acoustic spaces
+248696	Efficient computation of the sound fields above a layered porous ground	10.1121/1.4714763
+248711	Camber effects in cascade-gust interaction noise through a simple extension of analytical models	10.2514/6.2012-2307
+248740	Sound field simulation by computational acoustics. Part I: Simulation algorithm	10.1002/1099-1115(200009)14:6<663::aid-acs609>3.0.co;2-r
+248780	Inverse Source Identification based on Acoustic Particle Velocity Measurements
+248931	A hybrid deconvolution approach to separate acoustic sources in multiple motion modes	10.1121/1.4994284
+248982	Numerically stable explicit time-domain finite element method for room acoustics simulation using an equivalent impedanc	10.3397/1/376615
+249044	SCATTERING AT RIGID BUILDING CORNERS	10.1006/jsvi.1998.1870
+249178	Transparent acoustic source condition applied to the Euler equations	10.2514/3.12718
+249461	Knowledge Mining In Web-Based Learning Environments	10.5281/zenodo.1057999
+249509	Numerical realization of diffuse sound pressure fields using prolate spheroidal wave functions	10.1121/10.0009764
+249564	Effects of Motion on Acoustic Sources	10.1007/978-1-4471-0399-8_14
+249658	Exploring Airfoil Tonal Noise Reduction with Elastic Panel Using Perturbation Evolution Method	10.2514/1.j059191
+249803	A functional model of the early auditory system	10.1109/tftsa.1992.274237
+249865	Ray-trace modeling of acoustic Green's function based on the semiclassical (eikonal) approximation	10.1121/1.4964295
+249888	Simulation of sound propagation over porous barriers of arbitrary shapes	10.1121/1.4904553
+249941	Acoustic Measurement of 1:42 Scale Booster and Launch Pad	10.1121/1.4879265
+249984	Research of the improved mapping of acoustic correlated sources method	10.1016/j.apacoust.2018.10.009
+249992	Scattering by a rigid sphere of audio sound generated by a parametric array loudspeaker	10.1121/10.0009750
+250091	Engine noise source breakdowns from an improved inverse method (AFINDS) of processing phased array measurements	10.2514/6.2014-3067
+250118	AUDITORY EVALUATION OF SOUND SIGNALS RADIATED BY A VIBRATING SURFACE	10.1006/jsvi.2001.3791
+250129	Using Mode Matching Methods and Edge Diffraction in Horn Loudspeaker Simulation	10.3813/aaa.918871
+250172	Acoustic based modal filtering of orthogonal radiating functions for global error sensing: Part II. Implementation	10.1016/j.ymssp.2006.08.012
+250529	Novel Methods for Acoustic Indoor Measurements and Applications in Aero-Engine Test Cells
+250546	A spherical wave expansion for a steerable parametric array loudspeaker using Zernike polynomials	10.1121/10.0014832
+250597	The space-time structure of sound produced by stacked rotors in hover using Vold-Kalman filters and proper orthogonal de	10.1177/1475472x231199186
+250608	Experimentelle Analyse und Reduktion aeroakustischer Schallquellen an einfachen Modellstrukturen
+250712	Flow and geometrical effects on radiated noise from exhaust pipes computed by the Fourier pseudospectral time-domain met	10.1016/j.compfluid.2015.04.017
+250718	Artificial implementation of auditory neurons: A comparison of biologically motivated models and a new transfer function	10.1007/s004220050373
+251084	Application of the adaptive array reduction method for offset acoustic source localisation	10.1016/j.jsv.2020.115358
+251297	Vibrational dynamics of vocal folds using nonlinear normal modes	10.1016/j.medengphy.2012.11.002
+251437	Features for Evaluating Source Localization Effectiveness in Sound Maps from Acoustic Cameras	10.3390/s24144696
+251438	Reduced basis methods for numerical room acoustic simulations with parametrized boundaries	10.1121/10.0012696
+253281	A Transmission Line Matrix model for sound propagation in arrays of cylinders normal to an impedance plane	10.1016/j.jsv.2016.11.005
+253286	Spectral Enrichment in Brass Instruments Due to Nonlinear Sound Propagation: a Comparison of Measurements and Prediction
+253288	IUTAM Symposium on Computational Aero-Acoustics for Aircraft Noise Prediction Benchmarking of Different Wave Models for 
+253300	An efficient sound propagation software simulator based on cellular automata	10.1109/iseee.2010.5628499
+253323	Fatigue Level Estimation of Bill by Using Supervised SOM Based on Feature-Selected Acoustic Energy Pattern	10.1109/his.2008.75
+253604	Numerical study on the noise propagation characteristics of rotor in non-uniform downwash flowfield Based on Linearized 	10.1177/1475472x221136883
+254017	Transmission of Sound through Air at Low Pressure	10.1119/1.1991117
+259873	Towards the prediction of noise from realistic rotor wake/stator interaction using CAA	10.1016/j.proeng.2010.09.022
+259972	Physics of Vibrating Airfoils at Low Reduced Frequency	10.1115/gt2013-94906
+260003	Numerical Methods for Near-Field Acoustic Holography over Arbitrarily Shaped Surfaces	10.5772/17828
+260172	Applicability of two hybrid sound prediction methods for assessing in-duct sound absorbers of turbocharger compressors	10.1051/aacus/2022025
+260281	Phased Array Characterization of Slat Noise Radiation from a High-Lift Common Research Model	10.2514/6.2022-2805
+260316	NUMERICAL SIMULATION OF THE ACOUSTIC WAVE REFLECTION FROM A ROTATING BLADE ROW	10.15593/2224-9982/2018.52.01
+260453	Noise-generation mechanisms of a wing-tip vortex at moderate angle of attack	10.1017/jfm.2025.11001
+260465	Impact of acoustic wave propagation characteristics on aerodynamic damping of rotor blades in a transonic axial compress	10.1016/j.cja.2024.08.009
+261721	Identification and contribution analysis of vehicle interior noise based on acoustic array technology	10.1177/1687814017730031
+261958	Prediction of Aircraft Surface Noise in Supersonic Cruise State	10.3390/aerospace10050439
+263504	The computation and analysis of acoustic waves in transonic airfoil-vortex interactions
+263800	Method for extracting forward acoustic wave components from rotating microphone measurements in the inlets of turbofan e
+264355	Numerical Aeroacoustic Analysis of a Linear Compressor Cascade with Tip Gap	10.2514/1.j061380
+264392	Wavenumber frequency spectra of turbulence in a lifting wake for broadband noise prediction	10.2514/6.1997-1699
+264527	Real-time Sound Generation of Spark Discharge	10.1109/pg.2007.29
+264528	Separation of forward and backward acoustic waves in a car exhaust by array processing	10.1109/icassp.1995.480590
+264652	Acoustic Flutter Control of Three-Dimensional Transonic Rotor Flow	10.2514/2.6048
+265123	Real-time visualization of acoustic wave fronts by using a two-dimensional microphone array	10.1121/1.397230
+265254	The Hyper-Mandolin	10.1145/3123514.3123539
+265570	On the use of filtering techniques for hybrid methods in computational aero-acoustics
+265663	How the Idea of a Parametric Acoustic Array was Conceived
+265685	Massive parallel nodal discontinuous Galerkin finite element method simulator for room acoustics
+265800	Measurement of Turbulent Air Noise Distortion in Loudspeaker Systems
+265896	Determination of regularization parameters in near-field acoustical holography based on equivalent source method
+266092	Shift of the Acoustic Center of a Closed-Box Loudspeaker in a Linear Array: Investigation Using the Beamforming Techniqu	10.17743/jaes.2015.0018
+266106	Beamforming Techniques for Environmental Noise
+266250	A program for calculating audible noise levels around power substations	10.1109/67.53226
+266606	A Comparison of Beamforming Processing Techniques for Low Frequency Noise Source Identification in Mining Equipment	10.1115/imece2009-12194
+266667	Sound Transmission Analysis in Reactive Fields by Sound Intensimetry	10.3397/1.2827682
+266742	Acoustic based sensing of orthogonal radiating functions for three-dimensional noise sources: Background and experiments	10.1016/j.jsv.2008.04.044
+266898	Initial laboratory experiments to validate a phase and amplitude gradient estimator method for the calculation of acoust	10.1121/2.0000348
+267198	Numerical Comparison of Different Equivalent Source Models and Source Quantification Techniques for Use in Sound Synthes	10.3813/aaa.918394
+267206	An Analytically Derived Sound Particle Diffraction Model	10.3813/aaa.918367
+267241	Comment on the aeroacoustic formulation of Hardin and Pope	10.2514/3.14140
+267293	Fast Multipole Boundary Element Method with Stochastic Sources for Broadband Noise Simulation	10.2514/6.2017-3515
+267590	A comparison of SONAH and IBEM for near-field acoustic holography	10.1121/1.2934039
+267735	Active Sources in the Cutoff of Centrifugal Fans to Reduce the Blade Tones at Higher-Order Duct Mode Frequencies	10.1115/1.2930146
+267808	Flow and geometrical effects on radiated noise from exhausts computed by a hybrid extended Fourier PSTD method	10.2514/6.2011-2844
+267830	Turbulence-resolving simulations for engineering applications
+267841	Introduction to numerical acoustics
+267915	Optimized Boundary Treatment of Curved Walls for High-Order Computational Aeroacoustics Schemes	10.2514/1.9105
+268122	Noise source identification with increased spatial resolution used in automotive industry	10.1121/1.4708008
+268172	SPECTRAL DELAY FILTERS WITH FEEDBACK AND TIME-VARYING COEFFICIENTS
+268238	Finite element computation of diphthong sounds using tuned two-dimensional vocal tracts
+268397	Cyclic Sound Intensity and Source separation from NAH measurements on a Diesel engine	10.1121/1.2934044
+268424	Determination of the optimal number of expansion terms in the HELS method	10.1121/1.4743253
+268464	Entering an acoustic phase	10.1038/nphys3273
+268467	Propagation of sound in open air	10.4324/9781315838205-14
+268483	Noise reduction using nonlinear optimization modeling	10.1016/s0360-8352(98)00086-2
+268502	Active tab, a new active technique for helicopter noise reduction
+268524	Computations of rotorcraft aeroacoustics with a Navier-Stokes/Kirchhoff method
+268773	A ray-acoustics approach to fuselage scattering of rotor noise	10.2514/6.1990-4013
+268847	Mixer-ejector noise characteristics with aerodynamic performances	10.2514/6.1998-2325
+269002	Two-mass model of the vocal folds: Negative differential resistance oscillation	10.1121/1.396326
+269086	On the estimation of structural admittances from acoustic measurement using a dynamic substructuring approach	10.1016/j.apacoust.2021.108115
+269186	Analysis of the numerical properties of the transmission line matrix model for outdoor sound propagation	10.1016/j.jsv.2022.116974
+269204	Separation of non-stationary multi-source sound field based on the interpolated time-domain equivalent source method	10.1016/j.ymssp.2015.10.014
+269372	On Rayleigh distance and absorption length of parametric loudspeakers	10.1109/apsipa.2015.7415476
+269565	A nonlinear sound field control method for a multi-channel parametric array loudspeaker array	10.1121/10.0035797
+269828	El paisaje serrano de Tandilia: un tesoro geológico, ecológico y cultural
+270116	Sound source identification using the boundary element method in a sparse framework	10.1177/10775463231194705
+271429	ASE: Practical Acoustic Speed Estimation Beyond Doppler via Sound Diffusion Field	10.1145/3749475
+272135	Approximate impedance models for point-to-point sound propagation over acoustically-hard ground containing rectangular g	10.1121/10.0000490
+272141	Time-domain simulation of the influence of close barriers on sound propagation to the environment	10.1121/1.418101
+272146	Classification of bill fatigue levels by feature-selected acoustic energy pattern using competitive neural network	10.1109/ijcnn.2000.859404
+272198	Single frequency sound propagation in flat waveguides with locally reactive impedance boundaries.	10.1121/1.3608124
+272233	Effect of Blade Curvature on Fan Integration in Engine Cooling Module	10.3390/acoustics2040043
+272429	Wavelet-Based Characterization of Spatiospectrotemporal Structures in F404 Engine Jet Noise	10.2514/1.j063944
+272963	Prediction of sound fields in acoustical cavities using the boundary element method
+273440	Experimental determination of the main noise sources in a propfan model by analysis of the acoustic spinning modes in th
+279984	On Acoustic Modeling for Broadband Beamforming	10.23919/eusipco.2019.8902947
+280003	acdecom - A Python module for acoustic wave decomposition in flow ducts	10.1016/j.simpa.2020.100025
+280075	A Fast UTD-Based Method for the Analysis of Multiple Acoustic Diffraction over a Series of Obstacles with Arbitrary Mode	10.3390/sym12040654
+280215	Time Difference of Arrival Estimation with Deep Learning - From Acoustic Simulations to Recorded Data	10.1109/mmsp48831.2020.9287131
+280227	Parametrization of Suppressing hypersonic second-mode waves by transverse rectangular microgrooves	10.7498/aps.71.20220851
+280238	Scattering of entropy waves into sound by isolated aerofoils	10.1017/jfm.2021.569
+280483	On the modification of tip leakage noise sources by over-tip liners	10.1063/5.0187951
+284512	Effect of signal jitter on the spectrum of rotor impulsive noise
+284619	An immersed boundary method for efficient computational studies of nozzles designed to reduce jet noise
+284813	Active Control of Turbomachine Discrete Frequency Noise Utilizing Oscillating Flaps and Pistons	10.2514/2.210
+284924	The Influence of Flow Domain Modeling on the Accuracy of Direct and Hybrid Aeroacoustic Noise Calculations	10.2514/6.2006-2419
+284965	Accurate interfacing schemes for the coupling of CFD data with high order DG methods for aeroacoustic propagation
+285288	AccMyrinx	10.1145/3550338
+285329	Numerical and Experimental study of shock boundary layer interaction in unsteady transonic flow
+285633	Development and Application of an Arbitrary Lagrangian Eulerian Solver for Turbomachinery Aeromechanics	10.2514/1.36068
+285664	Experimental investigation of local blowing for noise and flow control of a circular cylinder	10.2514/6.2023-3742
+285672	Speech production-physics, models and prospective applications	10.1109/ispa.2001.938596
+286077	Special Issue on Uncertainty Quantification in Multiscale System Design and Simulation	10.1115/1.4037447
+286336	Active aerodynamic control of wake-airfoil interaction noise - Theory
+286805	Advances in aeroacoustics
+286809	Acoustic Scattering of Rotorcraft Noise
+286865	A Spherical Array Approach for Simulation of Binaural Impulse Responses using the Finite Difference Time Domain Method
+287006	Numerical case study on the development of acoustic equivalent source models for use in sound synthesis methods
+287065	Time domain modelling of room acoustics
+287092	A multiple multipole expansion approach for predicting the sound power of vibrating structures
+287127	Audio Object Classification Using Distributed Beliefs and Attention	10.1109/taslp.2020.2966867
+287182	Reconstruction of acoustic source strength distributions and their interactions by inverse techniques
+287196	Harmonic Distortion	10.1109/9780470546284.ch2
+287242	Impact of Permeable Surface on Trailing-Edge Noise at Varying Lift	10.2514/6.2017-3497
+287254	Optimum attenuation of gas turbine noise by acoustical corner treatment	10.1016/0003-682x(92)90056-x
+287303	A fully coupled fluid-structure-acoustic interaction simulation on reed-type artificial vocal fold	10.1016/j.apacoust.2021.108339
+287424	Acoustic power output from moving point singularities	10.1121/1.394783
+287536	A note on the audio sound power generated by a parametric array loudspeaker	10.1121/10.0023955
+287564	Wave Generation by a Finite Baffle Array in Application to Beam-Forming Analysis	10.2478/v10168-010-0051-z
+287743	Fast multipole BEM modeling of head releated transfer functions of a dummy head and torso
+287929	Sound Intensity	10.1121/1.400195
+287933	A rectangular plane sound source	10.1016/0003-682x(89)90033-9
+287989	A simulation of condenser microphones in free field by boundary element approach	10.1016/0022-460x(87)90458-5
+287991	On Stability and Efficiency of 3D Acoustic BE Procedures for Moving Noise Sources	10.1007/978-3-642-79654-8_504
+288296	Initial laboratory experiments to validate a phase and gradient estimator method for the calculation of acoustic intensi	10.1121/1.4920743
+288354	On a novel application of the Helmholtz integral in the development of a virtual sonar	10.1121/1.1320470
+288445	FREQUENCY DOMAIN DECONVOLUTION FOR ROTATING SOURCES ON AN AXIAL FAN
+288503	A finite element simulation of vocal folds vibrations	10.1109/nebc.1988.19380
+288518	Localisation of Sonic Sources on a Contemporary Violin Made on a Guarneri del Gesù Model	10.1007/978-3-031-05415-0_15
+288583	NUMERICAL SIMULATION OF SPRING REVERBERATION
+288620	A simple multiband approach for solving frequency dependent problems in numerical time domain methods
+288660	Computational Acoustics: Theory and Implementation
+288697	An experimental study of on-blade active tab for helicopter noise reduction
+288751	A Metaphorical Scrutiny in Banishing Salt and Pepper Noise Using Time Domain and Frequency Domain Filters	10.13005/bbra/1596
+288887	Interference studies of acoustic pressure and intensity fields of two simple sources	10.1121/1.402019
+288969	Directional Loudspeaker Using a Parametric Array	10.14311/862
+288972	Discrete wavelet analysis of blade vortex interaction noise	10.1121/1.413064
+289032	Improved Finite Difference Schemes for a 3-D Viscothermal Wave Equation on a GPU	10.13140/2.1.4291.0083
+289071	Parallel Blade-Vortex Interaction Modelling for Helicopter Rotor Noise Control Synthesis	10.1260/1475-472x.13.7-8.587
+289204	A parametric method of computing acoustic characteristics of simplified three-dimensional vocal-tract model with wall im	10.1250/ast.34.113
+289275	A User''s Guide to the Zwikker-Kosten Transmission Line Code (ZKTL)
+289291	Time analysis for aero-engine acoustic modes exploiting block sparsity	10.1016/j.cja.2024.06.016
+289402	Design of a multipolar weighting for acoustic antennae	10.1016/j.apacoust.2008.05.001
+289511	Identification of Sound Source Model Using Inverse-Numerical Acoustic Analysis: Validation of Effectiveness and Applicab	10.4271/2014-01-2318
+289542	Multiple Source Interference with Sound	10.1119/1.5131125
+289601	Theory and applications of electrically tapered electro-acoustic arrays	10.1109/icassp.1976.1170044
+289697	Simulation of pass-by noise of automotive vehicles in the mid-frequency range using Fast Multipole BEM
+289720	Optimal Acoustic Design of Fan Inlets for Tone Noise Radiation	10.2514/6.2003-3269
+289826	Uncorrelated Noise Sources Separation Using Inverse Beamforming	10.1007/978-3-319-15236-3_5
+289945	Finite-element method analysis of a three-dimensional vocal tract model with branches	10.1121/1.417442
+289959	Sound source modelling by nonnegative matrix factorization for virtual reality applications	10.3397/in-2021-1742
+290002	Piezoelectric transducer with resonant modes control for parametric speaker	10.1250/ast.39.1
+290013	Verification of Inverse Image Source Method Applied for Acoustic Field Creation in Open Area	10.12693/aphyspola.119.966
+290021	SEPARATION OF MAIN AND TAIL ROTOR NOISE SOURCES FROM GROUND-BASED ACOUSTIC MEASUREMENTS USING TIME-DOMAIN DE-DOPPLERIZAT	10.13140/2.1.3923.1360
+290056	Simulation Methodologies of Engine Noise Shielding by Wings Within Conceptual Aircraft Design	10.2514/1.c035847
+290078	Dissipation-free and dispersion-optimized explicit time-domain finite element method for room acoustic modeling	10.1250/ast.42.270
+290122	17th International Conference on Acoustics
+290165	Investigation on identifying structural modes by sound pressure signals	10.1007/s00502-009-0641-5
+290203	Identification of acoustic sources through an inverse energy method	10.1080/17415977.2011.559656
+290367	Vector acoustic intensity around a tuning fork	10.1119/1.4769784
+290404	Hotspot Identification Methods for the Derivation of Acoustic Equivalent Source Models	10.4271/2003-01-1631
+290486	A Complex Equivalent Source Method for Scattering Effect of Aircraft Noise	10.2514/6.2014-3302
+290511	Broadband directive sources for acoustic discrete-time simulations	10.1121/1.3257580
+290647	Finite difference approximation errors in sound intensity estimates of interfering sources	10.1121/1.396841
+290690	Analytical study of wind-tunnel acoustic testing of propellers	10.2514/3.45948
+290696	Revisiting Implicit Finite Difference Schemes for 3-D Room Acoustics Simulations on GPU	10.13140/2.1.1359.8083
+290729	Low-frequency radiation from a vibrating cap on a rigid spherical shell with a circular aperture	10.1121/10.0023936
+290797	On the sound fields of oblate and prolate hemispheroids in infinite baffles for directivity control	10.1121/10.0006730
+290852	Speech can produce jet-like transport relevant to asymptomatic spreading of virus	10.1073/pnas.2012156117
+290875	Development of Slat Gap and Slat Cove Filler Treatments for Noise Reduction Assessment on the High Lift Common Research 	10.2514/6.2022-2989
+290908	Domain decomposition technique for aeroacoustic simulations	10.1016/j.apnum.2003.12.006
+291269	Region-to-Region Kernel Interpolation of Acoustic Transfer Function with Directional Weighting	10.1109/icassp43922.2022.9746842
+291406	A model based approach for estimating the strength of acoustic sources within a circular duct	10.2514/6.1996-1766
+291734	Four decades of near-field acoustic holography	10.1121/10.0011806
+291942	Deconvolution beamforming based on a fast gradient algorithm for sound source localization	10.1177/14613484221136047
+292507	Simulation of Sound Propagation in Boundary Layers Based on Möhring's Acoustic Analogy	10.2514/6.2003-3272
+292893	Tuned two-dimensional vocal tracts with piriform fossae for the finite element simulation of vowels	10.1016/j.jsv.2022.117168
+292912	Open-source software for the application of microphone array methods	10.1177/0957456517699024
+292960	A benchmark case for aeroacoustic simulations involving fluid-structure-acoustic interaction transferred from the proces	10.1051/aacus/2024005
+293431	On the reproducibility of fully convolutional neural networks for modeling time-space evolving physical systems	10.1017/dce.2022.18
+294476	Coupling BEM and GFPE for complex outdoor sound propagation
+294479	A hybrid GFPE-BEM approach for complex outdoor sound propagation
+294480	Aeroacoustic testing for sound propagation through turbine vanes	10.2514/6.2018-1003
+294482	Sound propagation in long enclosures with a vertical or inclined branch	10.1016/j.apacoust.2006.01.007
+294483	3-d FEM analysis of sound propagation in the nasal and paranasal cavities	10.21437/icslp.1994-46
+294500	A Full Finite-Volume Time-Domain Approach towards General-purpose Code Development for Sound Propagation Prediction with
+294552	Experiments to investigate the acoustic properties of sound propagation	10.1088/1361-6552/aaaddc
+294608	Radiated BPF sound measurement of centrifugal compressor	10.1088/1757-899x/52/2/022045
+294677	Non-contact measurement of facial surface vibration patterns during singing by scanning laser Doppler vibrometer	10.3389/fpsyg.2015.01682
+294705	Texture Classification Using Spectral Entropy of Acoustic Signal Generated by a Human Echolocator	10.3390/e21100963
+294746	Numerical Computation of Sound Propagation and Radiation in a Duct	10.2514/6.2001-2179
+294816	Comparison of continuous sampling with active noise cancelation and sparse sampling for cortical and subcortical auditor	10.1002/mrm.28902
+294884	Study of tongue-palate pressure patterns during the hold phase in the production of French denti-alveolar and velar stop	10.1080/02699206.2019.1610978
+294997	On turbulent flow and aerodynamic noise of generic side-view mirror with cell-centred finite difference method	10.1080/14685248.2022.2037621
+295004	Direct numerical simulations and flow-pressure acoustic analyses of flapping-uvula-induced flow evolutions within normal	10.1007/s00162-023-00638-1
+299567	Numerical and Experimental Investigations of Modal Coherence Characteristics for the Determination of Broadband Noise in	10.3389/fenrg.2022.873749
+303801	Fundamental Indirect Noise Generation by Interactions between Entropy, Vorticity and Acoustic Waves in the Context of Ae
+303806	Simulations of acoustic waves in a turbo-fan engine air intake	10.2514/6.2010-3999
+303812	Visualization Method of Acoustic Wave Propagation Based on the Sound Intensity Measurements	10.1007/978-94-007-2619-2_24
+303850	Hump-Shaped Broadband Noise on a Fan at Off-Design Conditions	10.17265/2159-5291/2015.09.004
+304392	Time-Frequency Domain Fusion Enhancement for Audio Super-Resolution	10.1145/3664647.3681486
+304427	A Data-Driven Approach for Generalizing the Laminar Kinetic Energy Model for Separation and Bypass Transition in Low- an	10.1115/gt2023-102902
+307625	Measurement of echo reduction for passive-material samples using sparse Bayesian learning and least squares estimation.	10.1121/10.0006753
+309480	ACOUSTIC ANALYSIS OF THE LIQUID CLASS OF CONSONANT SOUNDS OF SINDHI
+309567	Some comments about the existing theory of sound with comparison to the experimental research of vector effects in real-
+309571	Aero-acoustics in a tangential blower: validation of the CFD flow distribution using advanced PIV techniques	10.1260/175095407783419325
+309826	Modelling speech production using Yee's finite difference method	10.1109/icassp.1995.479687
+309860	Approach to simulating acoustics in supersonic flow by means of multidimensional vector-WDFs	10.1109/iscas.1994.409303
+309951	Three-Dimensional Time-Resolved Flow Field in the First and Last Turbine Stage of a Heavy Duty Gas Turbine: Part II - In	10.1115/2000-gt-0439
+310285	Simulating alveolar trills using a two-mass model of the tongue tip	10.1121/1.5012688
+310363	Development of an Efficient Binaural Simulation for the Analysis of Structural Acoustic Data
+310393	Synthesis of VV Utterances from Muscle Activation to Sound with a 3D Model	10.21437/interspeech.2017-1614
+310477	Analysis of the Sources and the Modal Content of the Acoustic Field in a Radial Compressor Outflow	10.1115/gt2016-57405
+310678	Speech simulation based on MR images of the vocal tract	10.1117/12.209691
+310760	Interface Source Terms for High-Order Aeroacoustics	10.2514/1.j058317
+310851	Thresholds for detection of a change in the displacement, velocity, and acceleration of a synthesized sound-emitting sou	10.1121/1.409304
+311348	Large-Eddy Simulation of a Linear Compressor Cascade with Tip Gap: Aerodynamic and Acoustic Analysis	10.2514/6.2021-2312
+311844	Noise Generation by Fans with Supersonic Tip Speeds	10.2514/6.2003-3292
+312243	Computation of mode radiation from a generic aeroengine intake
+312290	Towards a Quiet Vehicle Cabin Through Digitalization of HVAC Systems and Subsystems Aeroacoustics Testing and Design	10.4271/2019-01-1476
+313058	Sound Propagation Modeling	10.1016/b978-0-12-811240-3.00003-5
+313952	Applications of the Acoustic Centre
+313979	126th Meeting of the Acoustical Society of America
+313996	Further Consideration of the Limitations and Validity of the Acoustic Analogy Theory	10.2514/6.2002-2425
+313999	Wave-Speed Analysis of Discontinuous Galerkin Finite-Element Method for Aeroacoustics
+314036	A Comparison of Frequency-Domain Microphone Array Methods for the Characterization of Rotating Broadband Noise Sources	10.3813/aaa.919288
+314052	Physics-based sound radiation estimation from multiple speakers by combined lumped parameter and reduced-order finite el	10.1016/j.ymssp.2021.108585
+314061	Carrier frequency influence on the audible and ultrasonic fields generated by an omnidirectional parametric loudspeaker 	10.1016/j.apacoust.2022.109073
+314100	Use of Near-Field Acoustical Holography in Noise and Vibration Measurements	10.1002/9780470209707.ch50
+314135	A fast and accurate approximation of power-law adaptation for auditory computational models	10.1121/10.0034457
+314171	Boundary element implementation of generalized nearfield acoustic holography for an axisymmetric geometry	10.1121/1.2025973
+314214	Stochastic Sources of Broadband Noise for Time-Domain Simulations of Duct Acoustics	10.2514/6.2012-2239
+314220	Locally Reacting Impedance in a Digital Waveguide Mesh by Mixed Modeling Strategies for Room Acoustic Simulation	10.3813/aaa.918237
+314243	Correlation Analysis of Car Exterior and Interior Noise Tests under Different Yaw Angles with Beamforming	10.2991/ifmca-16.2017.80
+314269	Active Twist Rotor Controller Identification for Blade-Vortex Interaction Noise Alleviation	10.2514/6.2013-2290
+314280	Analysis of the oblique incidence of periodic structures in a sound field by the finite-difference time-domain method	10.1016/j.apacoust.2020.107357
+314283	Sound Radiation from a Loudspeaker, from a Spherical Pole Cap, and from a Piston in an Infinite Baffle	10.1260/0957-4565.43.4.12
+314317	Benchmarking for acoustic simulation software	10.1121/1.2934429
+314336	A Unified Numerical Simulation of Vowel Production That Comprises Phonation and the Emitted Sound	10.21437/interspeech.2017-1239
+314338	Study of a concert harp's radiation using acoustic imaging methods	10.1121/1.2932600
+314340	Physically Architected Recurrent Neural Networks for Nonlinear Dynamical Loudspeaker Modeling	10.1109/tsp.2024.3480321
+314380	Effect of Trailing-Edge Bevel Angle on the Sound Generation of a Flat Plate	10.2514/6.2020-2503
+314432	Mapping 3D Sound Intensity Streamlines in a Car Interior	10.4271/2009-01-2175
+314433	Multipolar expansion for aircraft noise equivalent sources	10.1016/j.ast.2024.109629
+314460	Extension of the source localization method SODIX for coherent sound sources	10.2514/6.2021-2128
+314467	Extracting engine noise source levels from phased arrays with improved internal source models and evaluation against sim	10.2514/6.2012-2272
+314469	Extension of the source localization method SODIX for the determination of partially coherent sound sources	10.2514/6.2022-2812
+314570	Tailored Green's Functions for the Prediction of the Noise Generated by Single and Tandem Diaphragms in a Circular Duct	10.3813/aaa.918993
+316390	Sound propagation at tunnel openings	10.3397/1.2827818
+316411	Acoustic optimisation and prediction of sound propagation in turbofan engine ducts
+316496	Efficient realizations of a sound propagation processor as a cellular nonlinear network	10.1109/isscs.2011.5978685
+316544	Computational fluid dynamics simulation of sound propagation through a blade row.	10.1121/1.4740499
+316617	Noise Characteristics of Automobile Cooling Fan Based on Circumferential Mode Analysis	10.1115/1.4051953
+316623	Maintenance of a High-Voltage Overhead Transmission Line: Sustainability and Noise Impact Assessment	10.3390/su10020491
+316688	Denoising Weighting Beamforming Method Applied to Sound Source Localization With Airflow Using Microphone Array	10.1115/1.4040521
+316701	Aeroacoustic Numerical Investigation of a Scaled Compressor Cascade	10.33737/gpps20-tc-94
+316851	Sound Field Modelling and Noise Reduction for a Forklift Power Compartment Based on Perfectly Matched Layer and Acoustic	10.24425/aoa.2021.138141
+316936	Effects of false vocal folds on intraglottal velocity fields	10.1016/j.jvoice.2020.02.001
+316952	Wavelet analysis of multiple tonal phenomena generated from a simplified nose landing gear and a ring cavity	10.1016/j.jsv.2019.114980
+317015	Change in aeroacoustic sound mechanism during sibilant sound with different velopharyngeal opening sizes	10.1007/s11517-021-02356-4
+317673	On acoustic near field measurements	10.1016/s0022-460x(75)81311-3
+317752	Sound Radiation Patterns of Gas Turbine Exhaust Stacks	10.1121/1.1907060
+317756	Geometrical theory of diffraction by an open rectangular box	10.1121/1.390298
+318400	Acoustic spinning-mode analysis by an iterative threshold method	10.2514/3.46726
+322568	Assessment of Turbulence Models for Cylinder Flow Aeroacoustics	10.3390/aerospace11090707
+328141	Reprint of: Towards the Prediction of Noise from Realistic Rotor Wake/Stator Interaction Using CAA☆	10.1016/j.piutam.2010.10.022
+328212	The Effect of Turbulent Scales on Low-Pressure Turbine Aerodynamics: Part A - An Optimized Turbulent Boundary-Condition	10.1115/gt2018-75162
+328329	Aerodynamic Sound Sources from Flows around a Rectangular Cylinder with a Low Mach Number	10.1299/kikaib.79.344
+328380	Computational Aero-Acoustics for Aircraft Noise Prediction Future Challenges in Computational Aeroacoustics for Fan Broa
+328515	3D Interpolation in Wave-Based Acoustic Simulation	10.1109/lsp.2021.3137750
+328534	An Active Noise Control System Based On Soundfield Interpolation Using A Physics-Informed Neural Network	10.1109/icassp48485.2024.10447208
+328632	Acoustic Based Method for Automatic Segmentation of Images of Objects in Periodic Motion: detection of vocal folds edges	10.1109/ipta.2018.8608152
+328669	Parametric speaker consisting of small number of transducers with sonic crystal waveguide	10.1250/ast.41.865
+328682	Numerical geometric acoustics	10.1121/1.5147456
+328710	Analysis of Aeroacoustic Phenomena in Centrifugal Compressors Using a Lattice Boltzmann Flow Simulation Approach	10.1115/gt2020-14157
+328731	Large-Eddy Simulations of Rim Seal Flow in a One-Stage Axial Turbine	10.33737/gpps20-tc-104
+328761	Influence of Intrarow Interaction on the Aerodynamic Damping of an Axial Turbine Stage	10.1115/gt2018-76777
+329126	Neural Impedance Boundary (NeIB): a neural-network based framework for acoustic surface impedance estimation utilizing s	10.3397/in_2024_3955
+335701	Towards Numerical Simulations of Trailing-Edge Aeroacoustics
+335779	Sound Generation and Scattering from a Rotor in Nonuniform Flow	10.2514/6.2010-3743
+335830	Applying acoustic array processing to the estimation of the propagation speed of waves in a car exhaust	10.1109/icassp.1997.604724
+336052	IMPROVEMENT OF A HIGH-FREQUENCY BROADBAND ENERGY-INTENSITY BOUNDARY ELEMENT METHOD TO INCLUDE HIGH RESOLUTION SPECULAR R	10.1142/s0218396x05002542
+336063	Acoustic Assessment of BLI Effects on Airbus Nautilius Engine Integration Concept - Part II: Noise Radiation	10.2514/6.2022-2992
+336081	Toward Relating Open- and Closed-Test Section Microphone Phased Array Aeroacoustic Measurements	10.2514/6.2021-2127
+336102	Higher-order Statistical Metrics for Characterizing Rotor Acoustics.	10.2514/6.2023-1350
+336514	Accounting for the Influence of Decorrelation in Microphone Phased Array Deconvolution Methods	10.2514/6.2022-2814
+336527	An Absorbing Inlet Buffer Layer for Rotor Wake/Stator Time Domain Computations	10.1115/gt2009-59346
+336583	Forward noise generation by a cascade of blades with camber and thickness	10.2514/6.1997-1633
+336640	Development of a Computationally Efficient Binaural Simulation for the Analysis of Structural Acoustic Data
+336697	Airfoil Optimization for Unsteady Flows with Application to High-lift Noise Reduction
+337221	An evaluation of finite volume direct simulation and perturbation methods in CAA applications	10.2514/6.1993-151
+337249	Characterization of Slat Noise Radiation from a High-Lift Common Research Model	10.2514/1.j062867
+337660	Studies on a speech signal testing method based on adaptive filtering feedback technology	10.1109/icosp.2000.894549
+337665	Aeroacoustic Simulation around a Rectangular Cylinder on the Ground Surface	10.1299/kikaib.72.956
+337685	Modelling of an infinite impedance ground plane for aircraft noise flight simulation	10.2514/6.2021-2141
+337757	Application of Statistical Noise Generation and Radiation for Aeroacoustic Predictions in the Automotive Industry	10.4271/2005-01-2494
+337841	A broadband energy-based boundary element method for predicting vehicle interior noise	10.1121/1.4783530
+337875	A study for sound wave scattering by corrugated ground with complex trench structures	10.1080/17455030902725630
+338251	Measurement of Sound in Airflow
+338418	Numerical investigation of the transonic blade-vortex interaction	10.2514/6.1997-1846
+338470	Reduction of tip-leakage noise by using over-tip liners	10.2514/6.2022-2930
+338910	Software components for simulation and optimization
+338958	Circumferential Variation of Noise at the Blade-Pass Frequency in a Turbocharger Compressor with Ported Shroud	10.4271/2021-01-1044
+339757	Aerodynamic and aeroacoustic optimization of a small centrifugal fan with backward-curved blades by means of inverse des
+339939	Optimization of the Aerodynamic and Aeroacoustic Characteristics of a Small Centrifugal Fan by Means of Inverse Design a	10.1115/fedsm2020-20219
+339968	Acoustic NLOS Imaging with Cross Modal Knowledge Distillation	10.24963/ijcai.2023/156
+340052	Tonal Fan-Noise Radiation From Aero-Engine Bypass With Serrated End Treatments	10.1115/1.4043882
+341238	Feasibility of Noise Source Location by Phased Array Beamforming in Engine Ducts
+341256	Aft Fan Noise Shielding by a Lifting Surface: Analytical, Numerical and Experimental Results	10.2514/6.2006-2617
+341272	Theoretical and Experimental Comparison of Amplitude Modulation Techniques for Parametric Loudspeakers
+341286	Estimation of acoustic source strength by inverse methods: Part II: Methods for choosing regularisation parameters
+341294	Noise source identiﬁcation in a vehicle cabin using an iterative weighted approach to the equivalent source method
+341462	Spherical Sector Harmonics Based Soundfield Radial Extrapolation And Robustness Analysis	10.1109/icassp49357.2023.10095410
+341469	Low-Noise Technologies for Wind Turbine Blades	10.1016/j.jsv.2017.10.016
+341481	Structural Source Identification from Acoustic Measurements Using an Energetic Approach	10.1017/jmech.2017.24
+341499	Optimal Design and Acoustic Assessment of Swept-tip Helicopter Rotor Blades
+341513	An analytical model for wedge-shaped acoustic arrays	10.1016/j.jsv.2018.09.041
+341531	Calibration of parametric acoustic array	10.1109/icics.2011.6173515
+341546	Determination of the stresses and strain on the superior surface of excised porcine larynges during phonation using digi	10.1121/1.4800977
+341562	Multi-dimensional spectral analysis of the noise contribution from a drum washer with a dehydrating condition	10.1007/s12206-007-1042-5
+341603	Acoustic shielding of engine noise by the Silent Aircraft airframe	10.1121/1.4785128
+341641	Intensity Potential Approach for Modeling High-Frequency Sound Fields	10.3813/aaa.918391
+341679	Reconstruction of sound source pressures in an enclosure using the phased beam tracing method	10.1121/1.3132502
+341703	Some comments about graphic processing unit architectures applied to finite-difference time-domain room acoustics simula	10.1121/1.4806744
+341722	Interference effects in phased beam tracing using exact half-space solutions	10.1121/1.4971283
+341729	Further Development of Velocity-based Airborne TPA: Scan & Paint TPA as a Fast Tool for Sound Source Ranking	10.4271/2012-01-1544
+341808	Verfication of Noise Prediction Through Acoustic Analogy	10.2514/6.2007-3558
+341925	Study of the Possibility Of Replacing an Integrated Airframe with a Flat Polygonal Screen to Estimate The Efficiency of 	10.1134/s1063771020060020
+342001	On the shear-layer oscillation and low-frequency tonal noise in a slat cove	10.1063/5.0260403
+342749	The factorization method and Capon's method for random source identification in experimental aeroacoustics	10.1088/1361-6420/ac90e4
+343544	Offline coupling of segregated multi-physical simulations with consistent boundary conditions and source terms based on 	10.48550/arxiv.2308.04608
+344150	Auralisation of airplanes considering sound propagation in a turbulent atmosphere
+344176	Parameter optimization of forward sound propagation models using Bayesian inference for sound field control purposes
+344315	Active Acoustic Impedance Mapping Using Mobile Robots	10.1109/cdc.2018.8618924
+344492	Tone Noise Predictions of a Full-Scale UHBR Engine at Approach Condition with Inflow Distortion Effects	10.2514/6.2019-2606
+344551	Aeroacoustic Simulation of Human Phonation with the Wale Sub-Grid Scale Model	10.14311/tpfm.2020.027
+344554	Application of LES combined with a wave equation for the simulation of noise induced by a flow past a generic side mirro	10.1177/1475472x221079542
+344678	Estimation of aerodynamic noise of diaphragms through IEC 60534-8-3 and CFD	10.1177/0020294021989764
+344802	Part-Span Approximation of Tone Noise Propagation in an Aeroengine Intake. Part 1: Linear Propagation	10.2514/6.2024-3072
+344862	Hemispheric and Sex Differences in Mustached Bat Primary Auditory Cortex Revealed by Neural Responses to Slow Frequency 	10.3390/sym13061037
+345756	A REVIEW OF THE THEORY OF TRAILING EDGE NOISE. CONTRACTOR REPORT
+345820	Sound propagation over curved barriers
+352176	Case Study: Regulation of Noise Produced by a Rotary-screw Propulsion Unit in an All-terrain Vehicle	10.5220/0009570605480551
+352343	Trapped Acoustic Modes in an Axial Multi-Stage Compressor Leading to Non-Synchronous Blade Vibrations	10.3390/ijtpp7010006
+352404	Behavior recognition algorithm based on a dual-stream residual convolutional neural network	10.1515/jisys-2024-0239
+360011	A linearized method for tone noise generation and propagation analysis in a multistage contra-rotating turbine	10.29008/etc2011-211
+360172	Direct and Hybrid Aeroacoustic Simulations Around a Rectangular Cylinder	10.5772/intechopen.70810
+360274	Analysis of Measured and Simulated Supraglottal Acoustic Waves.	10.1016/j.jvoice.2015.08.006
+360316	Subsonic Indicial Aerodynamics for Aerofoil's Unsteady Loads via Numerical and Analytical Methods
+360623	A comparative study of two-dimensional vocal tract acoustic modeling based on Finite-Difference Time-Domain methods
+360790	Basic study of electromagnetic noise waveform extraction using independent component analysis	10.1109/apmc52720.2021.9661884
+360815	Flow Field Analysis and Nearfield Acoustic Signature Reduction of a Stationary Fan Blade Array	10.1115/1.4049116
+360821	The Magnitude of the Frequency Jitter of Acoustic Waves Generated by Wind Instruments Is of Relevance for the Live Perfo	10.3390/acoustics3020027
+360865	Part-Span Approximation of Tone Noise Propagation in an Aeroengine Intake. Part 2: Non-Linear Propagation	10.2514/6.2024-3073
+360882	On the Incipient Indicial Lift of Thin Wings in Subsonic Flow: Acoustic Wave Theory with Unsteady Three-Dimensional Effe	10.3390/acoustics4010003
+360901	A Coupled LES-Synthetic Turbulence Method for Jet Noise Prediction	10.3390/aerospace9030171
+360908	[Normal swallowing spectographic profile in adults].	10.20960/nh.2173
+360916	WIP: Threat Modeling Laser-Induced Acoustic Interference in Computer Vision-Assisted Vehicles	10.14722/vehiclesec.2024.23060
+360985	Clarification of acoustic source and propagation process of aerodynamic noise radiated from a forward step with an incom	10.1299/transjsme.18-00199
+360991	Assessment of Mixer-Ejector Nozzle with Thermal Acoustic Shield for Jet Noise Reduction	10.2514/6.2019-0545
+361398	Injection of acoustic waves via volumetric sources on a control surface for computational aeroacoustics.	10.1121/10.0042388
+361552	The Influence of Mode Shape on Flutter Stability of a Scaled Composite UHBR Fan	10.1115/gt2024-126529
+369755	Leading edge boundary layer receptivitivy to oblique free stream acoustic waves on parabolic bodies
+370694	A Two-Dimensional Numerical Investigation of Aerodynamic Noise from an Inclined Plate	10.4186/ej.2022.26.6.41
+370992	A Semi-Polar Grid Strategy for the Three-Dimensional Finite Element Simulation of Vowel-Vowel Sequences	10.21437/interspeech.2017-448
+371012	Active Control of Discrete-Frequency Noise Generated by Rotor-Stator Interactions	10.2514/2.5903
+371057	An experimental modal decomposition method to compute sound power of multi-dimensional acoustic waves from turbocharger 	10.3397/1/377111
+371582	Numerical characterisation of noise generated by a distributed-propulsion propeller	10.2514/6.2022-2878
+372432	Computation of Transonic Nozzle Sound Transmission and Rotor Problems by the Dispersion-Relation-Preserving Scheme
+372461	Inferring Blade Rate Propeller Forces From Wind Tunnel Sound Power Measurements	10.1115/imece1998-0506
+372634	Evaluation of Acoustic Flutter Suppression for Cascade in Transonic Flow	10.1115/1.1365933
+372662	Computational Aeroacoustics of the Coaxial Flow Exhaust System of a Gas Turbine Engine	10.1115/gt2007-28193
+372708	Numerical assessment of fan noise confinement effects in a closed wind-tunnel	10.2514/6.2021-2302
+372777	Modélisations analytiques du bruit tonal d'interaction rotor/ stator par la technique de raccordement modal	10.70675/cf4be387z11cdz4203zb7c2z102058985a35
+373106	Mixed-signal VLSI microsystem for acoustic source separation	10.1109/mwscas.2013.6674863
+373133	Prediction of Blade-Vortex Interaction Noise Using Airloads Generated by a Finite-Difference Technique	10.4050/jahs.37.38
+373390	Hybrid computational model for noise propagation through a fuselage boundary layer	10.2514/3.13308
+373422	Multiconvolution in waveguides with arbitrarily spaced discontinuities.	10.1121/1.403343
+373480	Aeroacoustics Simulation Around a Wind Turbine Blade Using Compressible LES and Linearized Euler Equations	10.1115/fedsm2003-45368
+373582	Effect of Trailing-Edge Vortex Shedding on Rotor Noise Using High-Fidelity Numerical Simulations	10.2514/6.2025-3366
+374130	Effect of weak sound on separated flow over an airfoil	10.1016/j.fluiddyn.2003.08.002
+374368	Etude d'un jet rectangulaire supersonique à nombre de Mach 1.45 vectorisé par actionneur fluidique
+375061	Numerical Simulation of Airfoil-Vortex Interaction in Tandem Airfoils	10.2514/6.2024-2334
+375228	Lumped Power-Balanced Modelling and Simulation of the Vocal Apparatus : a Fluid-Strucutre Interaction Approach	10.70675/50299cbaz4f27z4d4az9088zd9cec468c617
+375246	Estimating the Direction of Arrival of a Spoken Wake Word Using a Single Sensor on an Elastic Panel	10.1109/waspaa58266.2023.10248068
+376752	Sound propagation in a wind tunnel: Comparison of experiments with FFP and residue solution	10.1016/0003-682x(94)90031-0
+376777	Pioneering study of outdoor sound propagation	10.1121/10.0010350
+376817	A basic investigation for prediction of outdoor sound propagation in large area using fast multipole boundary element me	10.1250/ast.37.87
+376835	Sound propagation of sonic booms through real atmospheres emitted from a new supersonic business aircraft.	10.1080/07399338509515712
+376874	Modelling the nonlinear sound propagation and radiation of supersonic fan tones	10.2514/6.2014-2945
+376915	Physics-based computational methods for aero-acoustics	10.1016/j.proeng.2010.09.020
+376970	SwirlProp: A tool for sound propagation and attenuation in swirling flows	10.1177/1475472x211052591
+377009	A COMPUTATIONAL ANALYSIS OF SOUND DIRECTIVITY FROM SOUND PROPAGATION THROUGH NON-ISOTHERMAL, TURBULENT EXHAUST JETS IN C	10.25144/24445
+377022	Sound propagation through elevated, heated jets in cooler cross-flow: An experimental study	10.1121/10.0005489
+378261	A Boundary Integral Method for Aeroacoustics of Rotors
+378288	A composite model of the auditory periphery with feedback regulation
+378292	An Adaptive, High-Order Finite Element Method for Aeroengine Acoustics	10.2514/6.2016-2970
+378293	Numerical Modelling of Sound Diffraction at a Half Plane Trailing Edge	10.2514/6.2007-3503
+378343	Applicability of an explicit time-domain finite-element method on room acoustics simulation	10.1250/ast.36.377
+378363	Coding of Fundamental Frequency in Auditory Nerve Fibers: Effects of Signal Level and Phase Spectrum.	10.1515/9783110879018.29
+378376	A Comparative Evaluation between Numerical Techniques for Implementing the Acoustic Diffusion Equation Model
+378385	Order-based beamforming to identify tonal noise sources from a variable speed array measurement	10.1016/j.apacoust.2024.110433
+378395	A Velocity-Potential-Based Boundary-Element Method for the Aeroacoustic Analysis of Rotors and Propellers in Arbitrary M	10.2514/6.2002-2539
+378403	Application of cepstral techniques for the determination of reflection coefficients for dispersive systems--I. Theory an	10.1006/mssp.1993.1024
+378422	The sound field in front of a wall	10.1201/9781351228206-4
+378438	Numerical Acoustics	10.1007/978-3-540-69460-1_3
+378447	Validation Methodology: Review and Comments	10.1007/978-1-4613-8342-0_9
+378461	A ROAD TRAFFIC NOISE SIMULATION BASED ON STABILIZED TD-FMBEM AND ITS IMPLEMENTATION OF AN AURALIZATION SYSTEM	10.2208/jscejam.72.i_257
+378478	A new laser vibrometry-based 2D selective intensity method for source identification in reverberant fields: part II. App	10.1088/0957-0233/21/8/089803
+378482	Nonlinear compression in an auditory-nerve model	10.1109/iembs.1999.802495
+378516	Estimation of parametric sound field controlled by source amplitudes and phases using numerical simulation	10.1063/1.4749372
+378551	The Relationship between Sound Field Reproduction and Near-Field Acoustical Holography
+378552	High-order numerical simulation of fluid-structure interaction in the human larynx	10.1504/pcfd.2012.047459
+378612	A preliminary experimental study of parameters' effects on parametric loudspeaker	10.1109/ultsym.2016.7728548
+378623	Broadband directive sources modeling for acoustic discrete-time domain methods	10.1121/1.2935481
+378671	Measurement and projection of acoustic fields	10.1109/imtc.1991.161593
+378763	Fast Calculation of Far-Field Sound Directivity Based on Fast Multipole Boundary Element Method	10.1142/s2591728519500245
+378766	Wavefront control by wave number domain focusing	10.1121/1.4809085
+378769	Finite element simulation of diphthongs in three-dimensional realistic vocal tracts with flexible walls	10.1121/1.4987213
+378791	Practical method for parametric array source evaluation at 120 kHz frequency range in the near-field region	10.3397/1/376833
+378833	DESIGN OF A GENERIC ROTOR NOISE SOURCE FOR HELICOPTER FUSELAGE SCATTERING TESTS
+378844	REDUCTION OF THE HYDRODYNAMIC NOISE ON A BEAMFORMING ARRAY
+378847	Towards the Optimization of Propeller Tonal Noise in the Frequency Domain Using the Discrete Adjoint Method	10.2514/6.2024-3153
+378869	An Improved Time-Domain Equivalent Source Method for Accurate Indoor Simulation of Pass-By Noise	10.1115/1.4056195
+378881	An innovative approach to predict sound field in a complex outdoor environment	10.1121/1.421864
+378892	TLM modelling for room acoustics
+378935	n finite element sound field analysi Accuracy of large-scale finite element sound field analysis in rooms by use of a be
+378938	Influence of reflecting walls on edge diffraction simulation in geometrical acoustics	10.1121/1.4800811
+378965	Acoustical Methods and Experiments for Studying Rotorcraft Fuselage Scattering
+378973	Identifying of interior noise sources in a vehicle cabin using the inverse method
+378993	Fourier acoustics: Uncovering the origins of sound	10.1121/10.0018675
+379042	Physics-constrained adaptive kernel interpolation for region-to-region acoustic transfer function: a Bayesian approach	10.1186/s13636-024-00362-6
+379080	Synergizing mode decomposition and numerical analysis for creating sound sources with known power output: Application to	10.1016/j.measurement.2025.117956
+379100	Synthesis of Drive-by Noise Based on Numerically Evaluated Source-Receiver Transfer Functions Employing the FMBEM	10.4271/2011-01-1610
+379118	The aeroacoustics of finite wall-mounted cylinders	10.4225/55/5823c711b5717
+379461	Comparison of parallel implementation strategies for the image source method for real-time virtual acoustics	10.1016/j.apacoust.2021.108000
+379471	High resolution near-field acoustic holography
+379508	Temporary Threshold Shifts from Exposures to Equal Equivalent Continuous A-weighted Sound Pressure Level	10.3813/aaa.918731
+379656	Sound Generation by a Turbulent Flow in Musical Instruments - Multiphysics Simulation Approach -
+382123	Chapter 2 - Sound Propagation	10.1016/b978-0-12-811240-3.00002-3
+382139	3-d Fem Analysis of Sound Propagation in the Nasal Tract	10.21437/eurospeech.1995-339
+382150	Modelling three-dimensional sound propagation in wedge environments
+382152	Computer simulation of sound propagation in inlet and exhaust systems
+382155	Measurement and Prediction of Sound Propagation Over AN Absorbing Plane
+382164	An improved Transmission Line Model for Visco-thermal Lossy Sound Propagation
+382197	The cellular automata model of sound propagations and its application in structural noise calculations	10.1016/j.apacoust.2021.108262
+382208	Erratum: ``Model study of sound propagation over ground of finite impedance'' [J. Acoust. Soc. Am. 90, 2678-2682 (1991)]	10.1121/1.408264
+382221	Fatigue level estimation of bill based on feature-selected acoustic energy pattern by using supervised SOM	10.1145/1456223.1456291
+382226	Numerical Simulation of the Sound Generation and the Sound Propagation from Air Intakes in an Aircraft Cabin	10.1007/978-3-319-64519-3_56
+382232	Sound propagation over underlying surface	10.1051/matecconf/202032000029
+382253	A quasi-one-dimensional model of aerodynamic and acoustic flow in the time-varying vocal tract: source and excitation me	10.21437/eurospeech.2001-10
+382322	Symplectic time-domain finite element method (STD-FEM) for room acoustic modeling	10.3397/in_2023_0447
+382345	Distribution of Acoustic Power Spectra for an Isolated Helicopter Fuselage	10.1051/epjconf/201611402062
+382617	Distortion-product otoacoustic emission growth curves in neonates.	10.1590/1806-9282.60.06.020
+382625	Computational Accuracy and Efficiency of Room Acoustics Simulation Using a Frequency Domain FEM with Air Absorption: 2D 	10.3390/app14010194
+382766	The Nasal Nitric Oxide Response to External Acoustic Energy: A Pilot Study of Sampling Dynamics	10.3390/sinusitis1010013
+383070	Numerical Simulation of Axial Inflow Characteristics and Aerodynamic Noise in a Large-Scale Adjustable-Blade Fan	10.32604/fdmp.2020.09611
+383244	Spinning Wave Scattering From a Flow Pipe With Serrations	10.1115/1.4048891
+383272	Influence of position and angulation of a voice prosthesis on the aerodynamics of the pseudo-glottis.	10.1016/j.jbiomech.2021.110594
+383289	Numerical Prediction of Trailing Edge Noise at Low Reynolds Number with Modified Trailing Edges of a NACA 0015 Airfoil	10.37934/cfdl.16.8.6494
+384380	Far-field methods of duct mode detection for broad-band noise sources	10.2514/6.1977-1331
+384415	Prediction of sound fields in acoustical cavities using the boundary element method. M.S. Thesis
+385478	Experimental study of the acoustic spinning modes generated by a helicopter turboshaft engine
+394368	Acoustic control study of turbofan nozzles with triangular chevrons	10.13111/2066-8201.2014.6.1.2
+394685	Effect of Intake Acoustic Reflection on Blade Vibration Characteristics	10.3390/aerospace11050358
+407365	Investigation into Noise Frequency Spectrum Characteristics Corresponding to Blade Nonsynchronous Vibration in Multi-Sta	10.4028/www.scientific.net/aef.2-3.870
+407402	Correction: Acoustic Modeling Using the Aeroacoustic Wave Equation Based on Pierce’s Operator	10.2514/1.j062558.c1
+407487	ON PRECISION ACOUSTIC WAVE CALCULATION IN A FREQUENCY DOMAIN	10.35784/iapgos.2966
+407560	Bayesian inference and neural estimation of acoustic wave propagation	10.48550/arxiv.2305.17749
+407834	Two-dimensional visualisation of a travelling sound wave over porous medium	10.3397/in_2024_3635
+407844	Learned Acoustic Reconstruction Using Synthetic Aperture Focusing	10.14288/1.0402577
+407877	A Preliminary Study of the Auditory Stimulation Relieving Mental Fatigue Behaviours	10.1109/icicsp55539.2022.10050657
+407925	Experimental studies of vibration fields of a freight train in the far zone	10.1088/1742-6596/2131/5/052051
+407946	Hybrid Artificial Boundary Conditions for the Application of Blunt-Body Aerodynamic Noise Prediction	10.24425/aoa.2019.126357
+408068	Acoustic propagation simulation of closed cavity with obstacles based on finite volume method	10.3397/in_2023_0334
+408151	Silent Ships - a New Challenge for the Shipbuilding Industry	10.11648/j.ajmp.20211004.12
+408312	Effects of S-Shaped Intake on Aeromechanical Characteristics of a Transonic Fan	10.1115/gt2020-14750
+409005	Effect of sound-induced vibrations of the pinna on head-related transfer functions: Experimental and numerical investiga	10.1121/10.0025773
+409205	Material Classification in Acoustic NLOS Environments Using an Attention-Based U-Net and Multimodal Fusion With the ANLO	10.1109/access.2026.3664294
+409217	Vehicle Interior Audio System Noise Prediction Based on Inverse Acoustic Approach and Directivity Pattern	10.4271/2025-01-8640
+416913	Indoor Object Identification based on Spectral Subtraction of Acoustic Room Impulse Response	10.1109/icspcc50002.2020.9259462
+422014	Elastic wing response’s to an incoming gust	10.1260/175095407781421577
+422209	Investigation of computational and spectral analysis methods for aeroacoustic wave propagation
+422561	A hybrid LES/CAA method applied to a 3D shear flow simulation
+422631	Theoretical Prediction of Noise Generated by Unsteady Loading of Marine Propellers
+422641	BPM simulations of surface acoustic waves in planar waveguide structures on LiNbO3
+422643	Acoustic Analysis of Horn Call Phenomenon Observed at South Jiangsu N4A Monument
+422776	Unsteady acoustic wave propagation in a transonic compressor cascade	10.1201/9780203734919-20
+422891	Active control of turbomachine discrete tones
+422970	Inverse Acoustic Wave Field Synthesis	10.1063/1.2210398
+423072	Estimation of radial acoustic wave propagation in relative motion
+423183	COMPUTATION OF MODAL RADIATION THROUGH AN ENGINE EXHAUST ON ADAPTIVELY REFINED MESHES
+423823	Separation of Linearly Mixed Speech Signals using DWT based ICA	10.5120/12256-8348
+423953	DEVELOPMENT OF UNEVEN FAN BY AERO-ACOUSTICS ANALYSIS & OPTIMIZATION METHOD	10.6112/kscfe.2012.17.1.016
+424428	Applying Inverse Methods to Distributed Aeroacoustic Sources	10.2514/6.2005-3000
+424473	Passive Control of Turbomachine Noise
+425016	Small directional microelectromechanical systems microphone arrays	10.1121/1.4805527
+425394	Acoustic Source and Data Acquisition System for a Helicopter Rotor Blade-Vortex Interaction (BVI) Noise Reduction Experi
+425426	Transonic airfoil buffet at high Reynolds number by using wall-modeled large-eddy simulation	10.1615/tsfp10.1190
+425600	Beamforming for a microphone array embedded in asymmetrically shaped objects	10.1121/1.4780663
+425635	Comparison of multi-microphone probes and estimation methods for pressure-based acoustic intensity	10.1121/2.0000787
+425643	Surface impedance design with ground corrugation for mitigation of large-calibre gun blast noise	10.1080/17455030802078437
+425988	Future challenges in computational aeroacoustics for fan broadband and combustor noise	10.1016/j.proeng.2010.09.021
+426076	A dynamic model of the auditory periphery based on the responses of single auditory-nerve fibers
+426098	Unsteady Flow Analysis of the Stator-Rotor Interaction in an Axial Flow Fan	10.1115/fedsm2003-45394
+427074	Axisymmetric computations of fan noise radiation from turbofan inlets	10.2514/6.1999-483
+427144	The dynamically varying digital waveguide mesh
+427538	Numerical investigation of the tip leakage vortex of an isolated plate/airfoil T-junction with gap
+428422	Ducted Fan Noise Prediction Based on a Hybrid Aerodynamic- Aeroacoustic Technique
+428516	Contemplations about the numeric transposition of the generalized Kirchhoff integral with the intention of active noise 	10.1121/1.424832
+428570	High Amplitude Infrasound in Railway Tunnels	10.1260/0263092001492831
+428605	Parallel FW-H Implementation Using Generalized Surface for Low Mach Number Aerodynamic Noise	10.2514/6.2008-3006
+428907	Evaluation of CFD methodologies for Predicting Wind Noise Sources over the Front Side Window of a Sport Utility Vehicle	10.2514/6.2023-0048
+429028	A computational and experimental investigation into the aeroacoustics of low speed flows
+430057	On the sound generated by boundary-layer vorticity	10.1121/1.2933069
+430076	Linearized Euler Simulations of Leading-Edge Slat Flow	10.2514/6.2003-364
+430086	Analysis of the Helishape Descent Database with Regards to Blade-Wake Interaction Noise	10.1260/1475-472x.11.1.79
+430254	A Study of BVI Noises by the Finite Difference Lattice Boltzmann Method	10.2514/6.2007-3498
+430321	Simulation directe du bruit de bord de fuite d’un profil par une méthode multi domaines
+430423	An Optimized Software-Defined-Radio Implementation of Time-Slotted Carrier Synchronization for Distributed Beamforming
+430501	Acoustic Control of a Maneuverable Marine Hydrokinetic Cycloturbine	10.1115/imece2019-11381
+430614	Numerical simulation of rotorcraft
+430632	Kinematic Modeling of Asymmetric Vocal Fold Vibration
+431464	Wind Instrument Sound Synthesis through Physical Modeling
+431664	Control of chaotic vibrations in lumped mass models of the vocal folds	10.3397/no_2023_0046
+432050	High-Fidelity Flow and Noise Simulations of a Double-Stream Jet Installed in a T-Tail Configuration	10.2514/6.2024-3312
+432196	Flow and Noise Generation of a High-Lift Wing With Sweep Angle in Closed Test Section: A Numerical Approach	10.2514/6.2024-3241
+432376	Distilling the acoustics of stacked rotors using conventional POD with Vold-Kalman filters.	10.2514/6.2024-2472
+432412	On the Phase Relation in Aeroacoustic Feedback Loops	10.2514/6.2024-3345
+432559	Multi-model simulation for optimal control of aeroacoustics
+433559	Cross-modal and Cross-medium Adversarial Attack for Audio	10.1145/3581783.3612475
+433742	Aeroacoustic Improvements during Lift-off of Launch Vehicles	10.4995/thesis/10251/204805
+433795	A virtual herschel-quincke tube using slow sound
+434170	A flexible acoustic waveguide array for sound source localization	10.1016/j.apacoust.2025.111109
+434175	Experimental Study on the Earth Surface Acoustic Impedance Measurement
+434217	Detection of acoustic vortex generation from rotors using a virtual rotating receiver method	10.1016/j.apacoust.2025.110870
+434552	Recognition of acoustic vortex fields based on a convolutional attention neural network	10.1103/physrevapplied.22.014051
+434602	Aeroacoustic Optimization of Installed Propeller Configurations With Scattering and Shielding Effects	10.2514/6.2024-3039
+435003	A Multidimensional State-Space Approach For The Numerical Simulation Of Sound Propagation In Enclosures	10.5281/zenodo.37880
+435278	Accelerated sound propagation using an error-free Fourier method coupled with the spectral-element method	10.3397/in_2022_0383
+436229	Application of the modal-FE method to the study of open periodic lattices
+437364	Mom: An Extensible Platform For Rapid Prototyping And Design Of Electroacoustic Instruments	10.5281/zenodo.1302680
+437563	Mathematics and acoustics	10.1016/b978-0-12-810998-4.00003-x
+437584	A Boundary Integral Method in Rotor Aeroacoustics
+437604	Finlet Rails for the Reduction of the Trailing-Edge Noise	10.2139/ssrn.4405518
+437616	The Forgotten Measurement: Sound Pressure and Particle Velocity
+437658	Near and Far-field Control of Focused Sound Radiation Using a Loudspeaker Array
+437713	Validation of hybrid numerical methods for aeroacoustic simulations in an industrial environment
+437714	Estimating the sound power radiated by a nozzle-based source in a test cell using a phased array	10.2514/6.2015-2979
+437792	Effects of resistive windscreens and foam inserts on the acoustic response of an in-flow phased microphone array	10.2514/6.2021-0217
+437810	Reply to “Comment on ‘An approximate transfer function for the dual-resonance nonlinear filter model of auditory frequen	10.1121/1.1695000
+437816	Application of cepstral techniques for the determination of reflection coefficients for dispersive systems--II. Comparis	10.1006/mssp.1993.1025
+437826	The Min-Norm Beamformer: A New Estimate Of The Propagation Speed Of Waves In A Car Exhaust	10.5281/zenodo.36667
+437829	Special Issue on Modelling, Simulation and Data Analysis in Acoustical Problems	10.3390/app9235261
+437897	Sound Fields in Cavities and in Rooms	10.1007/978-3-030-51202-6_4
+437998	Fdtd Calculation of Linear Acoustic Phenomena and Its Application to Architectural Acoustics and Environmental Noise Pre	10.1007/978-1-4020-8823-0_64
+438012	Diffraction of sound by a smooth ridge
+438039	CHARACTERIZATION OF ACOUSTICAL ENVIRONMENTS BY NUMERICAL SIMULATION	10.1093/tropej/28.4.196
+438044	Application of Wavelet Transform to Measurement of Short Reverberation Times in Car Compartment	10.4271/2003-01-1634
+438046	High Performance Computing Network Techniques for Vibroacoustic Analysis: Audio Applications
+438132	The relationship between sound field reproduction and near-field holography
+438215	Can we hear the shape of a noise source
+438266	Acoustic centering of a baffled piston in the circular harmonics domain	10.1121/1.4944691
+438285	Análisis de Ruido en el Diseño y Construcción de una Cámara Semianecoica para Diagnóstico de Motores de Combustión Inter	10.4067/s0718-07642016000500014
+438302	Simulation of open- and ducted-rotor noise using CAA-Multidomain method
+438326	Wavenumber-domain method for source reconstruction from far-field array measurements in flow
+438343	Analytic expression to derive the image source point between two symmetrical sloping planes	10.1121/1.4806585
+438442	Sound-field lattice gas cellular automaton for real-time acoustic rendering	10.1109/iucs.2010.5666030
+438494	Recent advances in exterior and interior NAH at NRL	10.1121/1.417426
+438550	An analytical decomposition of the Biot-Tolstoy edge diffraction model	10.1121/1.424491
+438554	An acoustic intensity analysis system based on boundary element method and its applications.	10.1299/kikaic.55.1187
+438565	Nonlinear feedback models for the tuning of auditory nerve fibers	10.1007/bf02660893
+438576	Coupling Boundary Elements to a Raytracing Procedure using the Singular Indirect Method	10.1002/pamm.200510281
+438599	Integrated simulation model for prediction of acoustic environment of launch vehicle	10.1121/1.4970276
+438608	Simultaneous Sound Power Measurement of Engine Components	10.4271/2016-01-1774
+438609	Particle velocity sensors for enhancing vehicle simulations
+438665	Assessing Vehicle Exterior Noise Using a Virtual Phased Array (VPA)	10.4271/2013-01-1968
+438684	Development of a low cost microphone array system for vehicle noise source identification	10.1121/1.2942568
+438736	Experimental investigation of the diffraction of sound by a curved surface of finite impedance	10.1121/1.2024498
+438738	Broadband Time-domain Impedance Boundary Modeling with the Discontinuous Galerkin Method for Room Acoustics Simulations	10.18154/rwth-conv-239230
+438749	An equivalent source technique for calculating the sound in enclosures	10.1121/1.423689
+438759	An explicit time-domain finite-element method for room acoustics simulation
+438766	PARAMETRIC LOUDSPEAKER: FROM THEORY TO AP- PLICATIONS
+438767	Optimized vector sound intensity measurements with a tetrahedral arrangement of microphones in a spherical shell	10.1121/1.4934347
+438806	Frequency-dependent directivity and sound power measurements of two launched United Launch Alliance Atlas V rockets	10.1121/10.0023753
+438832	Study on the Indoor Acoustic Field Analysis using the Blast Wave Model	10.14346/jkosos.2015.30.4.142
+438835	Einfluss der Schaufelzahlpaarung auf den Rotor-Stator-Interaktionslärm unter Berücksichtigung einer Lärmbewertungsmethod
+438852	Assessment of engine noise shielding by the wings of current turbofan aircraft
+438856	On the use of tailored functional bases for space launcher noise sources localization and reconstruction	10.1121/1.3655005
+438893	Generalized inverse beam-forming in applications to aeroacoustic problems.	10.1121/1.3588961
+438897	A single-layer formulation of Fourier-based planar NAH for enclosed spaces
+438900	Meanings of SVD and wave-vector filtering in the near-field acoustical holography using the inverse BEM	10.1121/1.4743354
+438967	Time domain source localization technique based on generalized cross correlation and generalized mean
+438992	Application of High-Order Scheme for Flow/Acoustic Simulation at the Interface Between Air and Porous Medium	10.1115/imece2009-11694
+439031	Spatially distributed models of broadband turbomachinery and jet exhaust noise for engine source breakdown processing of	10.2514/6.2011-2770
+439068	An efficient method for fast frequency sweeps in exterior acoustics	10.2139/ssrn.5531652
+439086	Reply to comments on “Absorbing surfaces in ray-tracing programs for coupled spaces”	10.1016/s0003-682x(03)00036-7
+439110	Vibro-acoustic analysis of propeller aircraft, integrating advanced experimental modeling with in-flight data analysis
+439333	DETERMINATION OF MONOPOLE AND DIPOLE SOURCES OF FLOW AROUND A CYLINDER USING A VIRTUAL MICROPHONE ARRAY	10.36336/akustika20213976
+439407	Tonal Noise Emission of an Elastic Propeller in Hover Using a Mid-Fidelity Approach	10.2514/6.2025-1241
+439477	Efficient numerical room acoustic simulations with parametrized boundaries using the spectral element and reduced basis 
+439627	Development of hybrid methods for the computation of tonal and broadband fan noise source and propagation
+443511	Chapter 2 - Sound Propagation	10.1016/b978-012487570-8/50004-0
+443534	An Overview of Techniques on Sound Propagation Simulation	10.3724/sp.j.1089.2019.17548
+443631	An application of the boundary element method to two-dimensional sound propagation over an irregular topography
+443633	Theory and three-dimensional numerical simulation of sound propagation along a long enclosure with side opening
+443637	Simulation of the sound propagation inside a wind instrument by means of the Finite-Difference Time- Domain Method
+443643	Sound Propagation: An Impedance Based Approach. John Wiley & Sons, Asia (2010). 416 pp., $140.00 USD, ISBN:10:0470825839	10.1016/j.jsv.2012.08.014
+443647	Experimental validation study of an analytical model of discrete frequency sound propagation in closed-test-section wind
+443717	POLUIÇÃO SONORA: SÍNTESE DE PRINCÍPIOS FUNDAMENTAIS DA TEORIA ACÚSTICA	10.14295/holos.v10i2.4728
+443724	Synchronization with sound propagation delays	10.1209/0295-5075/90/18005
+443792	Green’s Function Applicable to Turbofan Exhaust Noise in Jets with an External Center-Body	10.2514/6.2018-3613
+443875	Sound propagation near tunnel outlets	10.1080/02533839.2001.9670630
+443886	Numerical Simulation of Engine Noise Shielding around Blended Wing Body Aircraft	10.2322/tjsass.58.83
+444078	Experimental observation of the sound field around a moving source using parallel phase-shifting interferometry	10.3397/in_2022_0525
+444142	MicEye: Locating Sound Source in 3D with Small-size Microphone Array	10.1109/iccc57788.2023.10233561
+444150	Dataset for indoor air temperature measurements using ultrasonic travel-time tomography	10.1016/j.dib.2024.110523
+444222	Advancing sound field analysis with physics-informed neural networks	10.1121/10.0022920
+444355	A Scaling Method for Modal Sound Propagation in Annular Ducts	10.1115/gt2015-42839
+444423	Investigation of Vortex Sound Propagation using a FE Implementation	10.2514/6.2006-2518
+444435	Non-uniform Rectilinear Grid in the Waveguide Modeling of the Vocal Tract	10.24425/aoa.2020.135247
+444447	Graduate programs in physical, engineering, and underwater acoustics at the Naval Postgraduate School	10.1121/10.0015752
+444497	Acoustic Optimization Approach for Annular Diffusers in Turbomachinery Applications Using Plane Wave Modelling	10.1115/gt2022-80517
+444524	Development of Closed Organa Pipe Props as Learning Media to Determine the Speed of Sound Propagation in Air Assisted by	10.58706/ijorce.v1n2.p33-38
+444542	Acoustic Radiation Study of Wind-Induced Aerodynamic Noise From a Large Cruise Ship Chimney Based on the CAS-RTM Method	10.1115/omae2024-126619
+444575	Functional specialisation of multisensory temporal integration in the mouse superior colliculus	10.1038/s41467-025-64600-x
+444599	A master’s degree in acoustics through distance education from Penn State	10.1121/1.5101259
+444966	Optimization of the convergent-divergent nozzle tip and reducing the acoustic energy	10.31127/tuje.1561759
+445225	Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Narrowing With an	10.1016/j.jvoice.2024.07.035
+445390	Breakdown of primary frequencies used in pediatric hearing screening with distortion-product otoacoustic emissions (DPOA	10.1080/21695717.2020.1807278
+447093	A Survey of Techniques for Visulization of Noise Fields	10.3397/1.2827649
+447228	Sound Transmission Systems	10.1007/978-3-642-69810-1_2
+447650	A π shift in the spatial distribution of response phases of auditory-nerve fibers	10.1121/1.2022602
+447773	OPTIMALLY DESIGNED PROPELLERS CONSTRAINED BY NOISE (BLADE, SOUND, AIRCRAFT)
+460715	The graduate program in acoustics at Penn State	10.1121/10.0015762
+461019	Advances in Aeroacoustics Modelling and Noise Mitigation Strategies for Axial Fans: From High-Fidelity CFD to Multi Obje	10.70112/arme-2026.15.1.4333
+463251	Graduate acoustics education in the Cockrell School of Engineering at The University of Texas at Austin	10.1121/1.4899975
+474387	Simulations of acoustic waves in channels and phonation in glottal ducts
+474691	Filtering methods of leaky acoustic wave signals based on blind source separation technique
+475779	Numerical simulation of low-frequency acoustic wave scattering by corrugated structures	10.1109/piers-fall.2017.8293552
+475852	Four Decades of Digital Waveguides
+475947	Aerodynamic Noise Prediction and Control Based on Impedance Boundary Condition	10.23919/ccc58697.2023.10239972
+476304	Quantifying tongue tip visibility in ultrasound images of /r/ tongue shapes using numerical ultrasound simulations	10.1121/10.0019217
+476311	Practical considerations for ray casting shear layer corrections	10.1177/1475472x211052698
+476347	An efficient time domain solver for the acoustic wave equation	10.1121/1.4708473
+513245	COMPUTATIO AL A ALYSIS OF AEROACOUSTIC WAVES I DUCED BY ROTATI G TIRE
+513435	Eulerian Simulation of Acoustic Waves Over Long Range in Realistic Environments
+514180	AN AURALIZATION OF ROAD TRAFFIC NOISE BY THE LARGE SCALE ACOUSTIC WAVE ANALYSIS BASED ON THE TIME DOMAIN FM-BEM	10.2208/jscejam.71.i_311
+514394	Prediction for Outlet Noise of Rolling Piston Comperssor	10.1051/matecconf/20153502009
+514454	Acoustic investigation on nozzles with different types of six lobed chevrons	10.13111/2066-8201.2013.5.4.2
+514851	Bioinspired Dynamic Sensing of Acoustic Waves	10.1115/ajkfluids2015-4680
+514956	Aeroacoustic source term filtering based on Helmholtz decomposition	10.2514/6.2017-3696
+515706	Adversarial Generation of Acoustic Waves with Pair Supervision
+516134	Computational Aeroacoustics Based on a Helmholtz-Hodge Decomposition	10.4271/2018-01-1493
+516297	ASA's computational acoustics Technical Committee	10.1121/10.0026672
+516684	Complex Source Distributions in Wave-based Virtual Acoustics	10.3397/in_2023_0669
+516884	Computer-aided simulation of some acoustic phenomena	10.46727/c.v3.24-25-03-2023.p353-357
+516960	On improving sound source localization in the wind tunnel	10.3397/in_2024_3878
+517060	Modal coupling of acoustic wave propagation and mechanical wall vibration in the time-varying vocal tract	10.1121/10.0007657
+517121	A boostlet transform for wave-based acoustic signal processing in space-time	10.1016/j.sigpro.2026.110528
+517124	Hybrid CFD-CAA Numerical Simulation of Rotor-Stator Interaction Tonal Noise	10.1109/ibcast.2019.8667185
+517134	Higher-Order Statistical Metrics for Characterizing Multirotor Acoustics	10.2514/1.j064032
+517219	On the multiple tones in trailing edge noise of an aerofoil at low-to-moderate Reynolds number flows	10.3397/in_2023_0591
+517304	An explicit time-domain FEM for acoustic simulation in rooms with frequency-dependent impedance boundary: Comparison of 	10.3397/in-2021-1757
+517337	Numerical Investigation of the Aerodynamic and Aeroacoustic Characteristics of a Double-suction Centrifugal Fan under Di	10.47176/jafm.18.6.3225
+517507	Оptimization of the parameers of the placement of elements of the acoustic system for orientation of rescuer's equipment	10.52363/2524-0226-2023-38-20
+517511	Equalizer of Amplitude-Frequency Response of Acoustic Channels and its Adaptive Filter Based on Recursive Least Squares 	10.17587/it.29.335-344
+517554	Numerical and physical experiments on the passby noise of the iShare	10.46720/f2020-mcf-005
+517612	On the application of incomplete FWH surfaces for aeroacoustic predictions
+518526	Maximum Likelihood Estimation of the Direction of Sound in a Reverberant Noisy Environment	10.1109/iwaenc61483.2024.10694196
+518979	Introduction to ASA's Computational Acoustics Technical Committee	10.1121/10.0040096
+519106	The Technical Committee on physical acoustics: scope, methods, and interdisciplinary connections	10.1121/10.0040093
+519302	Lumped Modeling of Far-Field Sound Propagation for Airborne Acoustic Transducers Using Acoustic Transmission Lines	10.1109/mems64181.2026.11419450
+519593	Experimental Study of Propeller Noise Reduction Based on Acoustic wave Interference Principle	10.1109/icicsp62589.2024.10809274
+519604	On Improving CLEAN-SC Maps in the Wind Tunnel	10.4271/2024-01-2936
+519732	CNN-Based Vision-to-Speech Recovery: Training with Chirp, Testing with Speech	10.1109/picc67314.2025.11291347
+519787	AD2 : Analysis and Detection of Adversarial Threats in Visual Perception for End-to-End Autonomous Driving Systems	10.1109/wacv61042.2026.00170
+519796	AD$^2$: Analysis and Detection of Adversarial Threats in Visual Perception for End-to-End Autonomous Driving Systems	10.1109/wacv61042.2026.00170
+519805	A PARAMETRIC STUDY ON THE INFLUENCE OF ACOUSTIC TREATMENTS IN FAN FLUTTER	10.1115/1.4070818
+519806	Modelling of courtyard acoustics using the nodal discontinuous Galerkin finite element method to validate a newly develo	10.3397/in_2024_3333
+520044	Source Term-Based Synthetic Turbulence Generator Applied to Compressible DNS of the T106A Low-Pressure Turbine	10.3390/ijtpp10030013
+520150	Parametric Study on the Duct Intake Reflection Coefficients for Fan Flutter Analyses	10.1115/gt2024-129159
+520259	PAWS: A Physical Acoustic Wave Simulation Dataset for Sound Modeling and Rendering	10.1109/icasspw65056.2025.11011275
+520274	A 2.5-dimensional acoustic wave solver: Modeling simplified vocal tract geometries with reduced computational load	10.1121/10.0043475
+520520	Integration of Soft-Robotics and Deep Learning to Assess the Coordinated Biosonar Emission and Reception Dynamics in Hip	10.1002/adrr.202500016
+520541	Identification of structures driving trailing-edge noise. Part I -- Experimental investigation
+520578	Identification of structures driving trailing-edge noise. Part II -- Numerical investigation
+520603	A unified multiscale framework for shock-boundary-layer interaction in transonic buffet	10.1063/5.0326645
+520713	A Finite-Element-Simulation Workflow and First Results of the Aero- and Vibro-Acoustic Signature of an Enclosed Centrifu	10.4271/2024-01-2940
+520762	Prediction of the aerodynamic noise of an airfoil via the hybrid methods of aeroacoustics	10.1177/1475472x241259103
+520776	Installation Effect of the Rear-Mounted Tails of a Compound Helicopter on Its Propeller Noise	10.3390/aerospace13020157
+520783	Computer-aided modeling and visualization of sound waves propagation in a Tapered Quarter Wavelength Tube	10.34185/1562-9945-1-156-2025-01
+534775	Evaluation on Performance of Spatial Sound-image Projection on Acoustic Hologram with Multiple Parametric Loudspeakers A
+538806	Study and Design Frontal Area of a Car to Curtail Aerodynamic Noise	10.22214/ijraset.2021.37640
+541464	Acoustic analysis method considering sound absorption model and application to moving sound source problem
+542524	Broadband noise characteristics of fans with different blades under identical working conditions	10.1121/10.0022943
+542684	Research and Development Trends of Noise Control Technology for Civil Aviation Aircraft	10.54254/2755-2721/2026.ka29872
+542797	Noise Sources of Combined Heat and Power Plants and Methods for Noise Estimation in Adjacent Urban Areas	10.1088/1757-899x/1079/4/042050
+560595	3. Shock/vortex ring interaction and the generation of acoustic waves (2)	10.1007/bf03181721
+560596	2. Shock/vortex ring interaction and the generation of acoustic waves (1)	10.1007/bf03181720
+560936	Estimation for arrival direction of acoustic wave and sound localization in a near field
+561129	Unicorns: Application of Harmonic Coordinates to the Acoustic Wave Equation on Regular Grids in 2D
+561375	Asymptotic signals and bilinear time scale representation application to acoustic waves radiated by high speed trains
+561445	A plane wave channel, a loudspeaker construction, a linear loudspeaker array and a method to generate a plane acoustic w
+561604	Measurement of Distance in Multiagent by Acoustic Waves at Different Frequencies	10.14864/softscis.2006.0.2153.0
+561901	THREE DIMENSIONAL ACOUSTIC WAVE MOTION ANALYSIS OF THE WIDE AREA BY A BOUNDARY INTEGRAL EQUATION METHOD USING A RESPONSE	10.3130/aije.68.21_1
+562064	2A1-B11 Construction of Virtual Low-Noise Space under Noisy Environment : Comparison of System Construction with Operato	10.1299/jsmermd.2008._2a1-b11_1
+562176	Operator detection method for the construction of virtual low-noise space using spread spectrum acoustic waves.	10.13031/2013.25122
+562183	Array processing estimation of non-linearly superimposed acoustic waves	10.1109/sam.2000.878066
+565693	Measurement and empirical prediction of bottom surface acoustic pressures on a hover aircraft model	10.1121/1.420836
+565736	The effect of finite surface acoustic impedance on sound fields near a smooth diffracting ridge	10.1121/1.2024841
+565809	Spatial Interpolation of Room Impulse Responses based on Deeper Physics-Informed Neural Networks with Residual Connectio
+566059	Graduate acoustics at Brigham Young University	10.1121/10.0027403
+566102	Graduate acoustics at Brigham Young University	10.1121/10.0015753
+566123	SELF-OSCILLATING MODELS OF THE TONGUE TIP FOR SIMULATING ALVEOLAR TRILLS	10.25144/23806
+566152	Visualization of Sound Transmission Into a Vehicle Passenger Compartment	10.1115/imece2001/nca-23540
+566253	Reconstruction of Radiated Acoustic Pressure Fields From a Complex Vibrating Structure	10.1115/imece1998-0528
+566279	Diagnostic Study of Pneumonia Based on Voice Feature Recognition	10.2174/0126662558401721251004162602
+566332	Acoustic Evaluation of Forward and Backward Swept Axial Fan Design for Automotive Applications With Identical Aerodynami	10.1115/gt2024-128775
+566847	Simulation of Sound Propagation over Barriers of Arbitrary Shapes	10.2514/6.2012-11
+567086	DO WE NEED AN ULTRASONIC BANDWIDTH FOR HIGHER FIDELITY SOUND REPRODUCTION?	10.25144/17857
+567332	Measurement of the spatial sound propagation with a low-cost sound intensity scanner
+570098	Reprint of: Physics-Based Computational Methods for Aero-Acoustics	10.1016/j.piutam.2010.10.020
+570203	Time-domain simulations of sound propagation near a ground surface in comparison with the ANSI impedance measurement mod	10.1121/1.5101517
+571029	Application Of The Method Of Fundamental Solutions As A Coupling Procedure To Solve Outdoor Sound Propagation Problems
+571329	Correction: Acoustic characteristics of a quad-copter under realistic flight conditions	10.2514/6.2019-2587.c1
+571861	Measurement Procedures for Spatial Harmonic Analysis	10.1007/978-3-032-12689-4_4
+572299	Une méthode mixte EF-modale pour l'étude de la propagation acoustique en milieu urbain
+573223	Multimodal propagation of sound in streets
+573519	A benchmark study on room acoustic simulations with various material input complexities	10.3397/in_2022_0858
+573629	A study on improving the sound radiation capability of stepped-plate parametric array loudspeakers	10.1121/10.0023203
+574780	THE USE OF NUMERICAL MODELS FOR UNDERSTANDING ACOUSTIC PHENOMENA	10.21125/inted.2016.1809
+576701	Sound Intensity Probe	10.11372/souonseigyo1977.28.75
+576705	Numerical Noise Simulation
+576751	Modeling Sound Processing in Cochlear Nuclei
+576772	BR715 - Noise source localisation measurements.
+576803	Reduction of the cross coupling in acoustical arrays
+576864	Prediction of sound radiation with a hybrid LES-CAA approach
+576884	Advances in aeroacoustics and applications, March 15-19, 2004
+576896	EXAMINATIONS OF METHOD FOR CALCULATING L AE OF HELICOPTER NOISE
+576897	A boundary element phantom head for binaural hearing simulation	10.1016/j.enganabound.2005.10.005
+576904	WIND TUNNEL BACKGROUND NOISE ASSESSMENT FOR AEROACOUSTICS TESTS	10.26678/abcm.cobem2019.cob2019-2407
+576911	Acoustic sources localisation during A340 flight tests in Tarbes
+576915	Sound diffraction by multiple wedges and noise barriers, Part II
+576921	Une antenne acoustique adaptative, aspects materiels et logiciels
+576943	Finite element modeling of wind turbines for vibroacoustic analysis	10.1063/5.0328393
+576957	Experimental Characterisation of Rotor Noise in Tandem Configuration	10.2139/ssrn.4552639
+576972	A frequency domain least squares method for modelling acoustic fields
+576978	Numerical study for the study of medium speed internal noise problems
+576986	Rotor High-Speed Noise Prediction with a Combined CFD-Kirchhoff Method
+576993	Dynamic Capability of Sound Intensity Measurements at High Frequencies
+577030	A Study of Sound Generation by an Airfoil via Direct Numerical Simulation
+577044	Use of regularization techniques to identify structure-borne noise sources
+577065	Numerical Simulation of Broadband Sound with a Prescribed Frequency Spectrum
+577070	Validation of a discontinuous Galerkin method for turbofan nacelle acoustics
+577072	Lecture 1: Introduction to experimental aeroacoustics
+577085	Improved Acoustic Holography to Identify the Indoor and Outdoor Noise Sources
+577103	LEAST SQUARES TECHNIQUES FOR THE ESTIMATION OF ACOUSTIC SOURCE STRENGTH SPECTRA	10.25144/19830
+577116	Estimation of acoustic source strength by inverse methods: part III: experiments
+577137	Measurement of the plane wave aeroacoustics characteristics of an exhaust systems
+577169	Screech tone effects on the jet-plate induced vibration noise	10.48465/fa.2020.0599
+577196	Experimental Investigation of Low-Rank Spanwise Structures Driving Trailing-Edge Noise	10.2139/ssrn.5310300
+577197	Vergleichbarkeit von Mikrofon-Array-Messungen in Offenen und Geschlossenen Windkanälen
+577203	Proceedings of the 17th International Congress on Acoustics, Rome, September 2-7, 2001
+577207	Fundamental Study on Sound Source Exploration Method inside Structure Using DNN and CAE
+577228	APPLICATION OF THE BOUNDARY ELEMENT METHOD TO THE DESIGN OF A MICROPHONE ARRAY BEAMFORMER	10.25144/16456
+577234	The design of a directional sound source for numerical simulation based on wave acoustics
+577236	Aeroacoustic beamforming of a model wind-turbine in anechoic and reverberant environments
+577241	Correction: On the balance between the tonal and broadband noise of uninstalled propellers	10.2514/6.2021-2308.c1
+577245	A consideration of Near-field Acoustic Holography from computational dynamic point of view	10.1299/jsmecmd.2000.13.445
+577253	Near-field acoustic holography and non-negative intensity for prediciton of sound radiation
+577270	146 Validation Study of CFD Methodology for Predicting Lift-Off Acoustics of Launch Vehicles	10.1299/jsmecmd.2015.28._146-1_
+577310	On the Use of the Sound Intensity Method for Detecting Noise Sources Near the Reflecting Planes
+577325	Prediction capability for 2D-aero-acoustic problems based on a hybrid approach
+577355	A boundary integral method for noise shielding analysis in non-conventional aircraft configurations
+577358	Responses of cochlear afferents to low-frequency tones: intensity dependence: Structure and Function
+577379	Design of a Source Array for the Rendering of a Desired Sound Field Using the Equivalent Source Method
+577403	Numerical simulation of parametric sound array and visualization of difference frequency beam generation
+577404	Correction: Experimental Slat Noise Assessment Through Phased Array and Hot-Film Anemometry Measurements	10.2514/6.2018-0758.c1
+577410	On the art of combining experimental and numerical techniques to assess aeroacoustic installation effects	10.35294/ls2025-01-ragni
+577431	An Efficient Broadband Noise Prediction Framework Based on Stochastically Forced Vorticity Transport Equation	10.2514/6.2026-3306
+577446	Quelques développements récents pour l'analyse des mécanismes sources en aéroacoustique
+577466	NUMERICAL AND EXPERIMENTAL ANALYSIS ON HELICOPTER'S MAIN ROTOR TRANSMISSION FOR PREDICTING STRUCTURE-BORNE NOISE	10.25144/14398
+577496	Grid convergende of aero-acoustic sources using LES with second and fourth order discretization of convective terms
+577506	Wave Propagation Modelling Approach for Improved Assessment of the Acoustic Field in Closed Test Section Wind Tunnels	10.2139/ssrn.4983160
+577517	Hybrid Method for Broadband Noise Predictions, Part I: Discontinuous Galerkin Method for the Linerized Euler Equations
+577580	A study for the reconstruction of acoustic free field from the measured data in a closed space by using boundary element
+577614	Improvement of Reconstruction Accuracy by Using the Nonsingular BEM in the Near-Field Acoustical Holography Based on the	10.1142/9789812777362_0059
+577618	CONTRIBUTED PAPERS / NOISE / VIBRATION / Time-Frequency Domain Analysis of Acoustic Signatures Using Pseudo Wigner-Ville
+577753	Corrigendum to “Pseudo-intensity vector based sound speed measurement in indoor environments and its application to beam	10.1016/j.jsv.2025.119620
+577754	Corrigendum to “Synergizing mode decomposition and numerical analysis for creating sound sources with known power output	10.1016/j.measurement.2025.118263
+577767	Some facts on sound waves, sources, and hearing	10.1201/9781003389873-1
+577810	Application Examples	10.1002/9780470827253.ch9
+577820	Statistical estimation of trailing edge noise from finite wall-mounted airfoils
+577837	Correction to: Aircraft noise generation and assessment	10.1007/s13272-019-00391-4
+577867	Theoretical Preliminaries of Acoustics	10.1002/9780470827253.ch2
+577913	Une Méthode Numérique pour Calculer la Diffusion Acoustique d’une Source Mobile par Plusieurs Objets
+577939	Relationship between Consecutive Frames in Generalized Harmonics Analysis
+577954	Optimal Filters in the KLE Domain with Model 1	10.1007/978-3-031-02560-0_5
+578264	Dataset from a microphone arraymeasurement of a rotating fan	10.14279/depositonce-11692
+578321	Measurements and models of small-scale surface roughness effects at audio-frequencies in air	10.1121/1.424836
+578330	Uniform design algorithm for delay time corrections of sound wave
+578546	Sparse recovery beamforming using a combined linear and spherical array	10.1121/10.0037864
+578568	Overall sound power levels from four launch vehicles	10.1121/10.0018202
+578572	BEM for Aerodynamics and Aeroacoustics of Rotors in Subsonic/Transonic Forward Flight	10.2514/6.1996-1699
+578593	Geräuschberechnungsverfahren	10.1007/978-3-322-94864-9_5
+578626	Continuation of a Near-Field Acoustic Solution to the Far Field	10.1017/cbo9780511802065.015
+578655	Comparative Noise Measurements at Serrated and Porous Trailing-Edge Modifications
+578682	Boundary element models of horn loaded loudspeakers
+578684	121st meeting of the Acoustical Society of America held in Baltimore	10.1121/1.401406
+578691	The field of a sound source reflected from a hard ground
+578704	Comparative studies on lift-off acoustic environments among flight data of the H-IIB launch vehicle, sub-scale acoustic 	10.1121/1.5137535
+578715	The influence of modeling assumptions on the modal analysis of vocal fold structures	10.1121/1.4780719
+578751	Rotor noise radiation under influence of blade deformation, compressibility and different fuselage modelling
+578752	Computation of tonal noise in an automobile door cavity using hybrid techniques
+578757	Exploiting free-eld PNAH in the presence of a reecting surface
+578771	Prediction of Surface Normal Velocity for an Arbitrary Acoustic Source Using an Equivalent Phased Array Method	10.1143/jjap.38.4233
+578882	Extension of modal analysis techniques: Wind instruments and radiated sound fields	10.1121/1.407875
+578884	Physics-Informed Machine Learning For Sound Field Estimation	10.48550/arxiv.2408.14731
+578906	A comprehensive discrete-time computer modeling of acoustic Transmission Line loudspeakers	10.1016/j.apacoust.2011.04.003
+578908	Analytic and signal-processing approaches to the acoustic centering of a baffled circular piston
+578912	Numerical Prediction of Acoustic Load Around a Hammerhead Launch Vehicle at Transonic Speed	10.5139/jksas.2021.49.1.41
+578928	A novel numerical method for solving the Kirchhoff-Helmholtz integral equation based on the sound field representation u	10.3397/in_2024_3914
+578975	Sound Field Estimation Based on Physics-Constrained Kernel Interpolation Adapted to Environment	10.36227/techrxiv.24455380
+578977	Phased geometrical acoustics in a small cabin
+579021	Numerical Simulation of Perforated Plate for Cylinder Noise Reduction	10.2514/6.2025-3213
+579031	Vector sound intensity measurements with a tetrahedral arrangement of microphones in a spherical probe	10.1121/1.4708388
+579063	Comparing acoustical measurements from Falcon 9 launches	10.1121/10.0023755
+579067	Technologien zur Schallreduzierung für Windkraftanlagen
+579078	Applying the equivalent source method to the sound radiation from musical instruments in rooms	10.1121/1.422289
+579097	Real-time sound field separation of multiple unsteady rotating loading sources	10.3397/in_2023_0684
+579131	Designing an array for performing Near-field Acoustic Holography with a small number of p-u probes
+579132	Acoustic performance of toroidal caps: A path to constant beam width transducers	10.1121/10.0036774
+579144	Experimental assessment of a single-layer near-field acoustic holography method in an enclosed space
+579147	Ongoing analysis of far-field acoustical measurements during the Artemis-I launch	10.1121/10.0023750
+579174	Flat and curved parametric acoustic loudspeakers measured with exponential sine sweeps	10.61782/fa.2025.0405
+579184	MATHICSE Technical Report: Time domain room acoustic simulations using a spectral element method	10.5075/epfl-mathicse-265368
+579197	Experimental study of wavy trailing edge serrations on flat rotor blades	10.3397/in-2021-1970
+579203	Self-calibration of dual, closed surface microphone arrays	10.1121/1.5068248
+579217	HYPER-DIMENSIONAL DIGITAL WAVEGUIDE MESH FOR REVERBERATION MODELING
+579250	Time domain simulation of porous surfaces for comparison with the ANSI impedance measurement	10.1121/1.5035597
+579304	Reflector Responses: A Comparison between ODEON’s Modified Ray Tracing Algorithm and a Filtered Boundary Element Method 
+579309	On the reconstruction of sound field using the equivalent source modeling	10.1121/1.4779313
+579331	Tandem Cylinder Noise Reduction Using Perforated Plates	10.2514/6.2025-3210
+579338	A stepped-plate radiator as a parametric array loudspeaker	10.1121/1.4933718
+579384	The potential for finite difference time domain in room acoustics
+579411	Sound Generation and Radiation from Rotor Tip-Vortex Pairing Phenomenon
+579433	Convolutional sparse formulation of the sound field in an enclosure
+579437	A method for rapid computation of flow noise excitations of very large area planar arrays	10.1121/1.2029121
+579449	Far field directivity of an omnidirectional parametric loudspeaker consisting of piezoelectric ultrasonic transducers se	10.1121/1.4987892
+579452	Pre-echo artifact in generating a focused source	10.1121/1.4800853
+579459	On the variation of the acoustic intensity vector near an open end of a pipe
+579470	Acoustic source identification in an enclosed space using the inverse phased beam tracing at medium frequencies	10.1121/1.2933749
+579500	Noise Source Identification in a Cab Interior	10.4271/2001-01-1630
+579540	Near-ground sound fields and surfaces of finite impedance	10.1121/1.2024975
+579554	Time-domain approaches to the edge diffraction problem: Applications to boxed loudspeakers	10.1121/1.416885
+579555	Active noise absorption as an inverse source problem	10.1121/1.2026017
+579557	Holographic reconstruction in the interior space using the boundary element method	10.1121/1.417427
+579599	Wideband fast multipole boundary element method for flow-induced noise analysis based on Lighthill's equation	10.3397/in_2023_0206
+579638	Predicting scattering at the mid-frequency range	10.1121/1.3654435
+579663	Ground effect due to rough and resonant surfaces	10.1121/1.4899462
+579664	Propagation and reflection properties of computational setups for radial compressor aeroacoustic simulations	10.48465/fa.2020.0350
+579665	Near-field Acoustic Holography for partial measurements inside complex structures	10.1121/1.2933755
+579688	A total generalized variation approach for near-field acoustic holography	10.1121/1.4988558
+579771	Prediction of the far-field of a vibrating cylindrical shell using near-field acoustical holography	10.1121/10.0036921
+579786	Measurement of the structural admittance matrix using external random noise sources	10.1121/1.4970104
+579809	Broadband interaction noise predictions for an axial compressor stator	10.33737/gpps24-tc-194
+579827	Design of Acoustic Source Array Using the Concept of Holography Based on the Inverse Boundary Element Method
+579851	Application of the Euler-Maclaurin Sum Formula to Obtain a Closed form Analytical Solution for Acoustical and Heat Diffu	10.12691/ajme-8-3-3
+579895	Technology development for directional acoustic arrays	10.1121/1.4777120
+579900	Predicting the pass-by signature of vehicle flow sound sources including the influence of nearby built environment	10.1121/1.4988412
+579925	On the implementation of room acoustics modeling software using Digital Waveguide Mesh	10.1121/1.2935347
+579942	Hybrid acoustic modeling: far-field predictions from scanning 3D sound intensity data	10.3397/in_2024_3959
+579952	An experimental and computational study of beam-steering of parametric array	10.1121/1.4877342
+580004	A high-order explicit time-domain FEM using 15-node tetrahedral elements for room acoustics modeling: Basic performance	10.3397/in_2023_0740
+580045	Portable goniometers with high angular resolutions and large radii for experimental investigations of acoustic diffracti	10.1121/1.5035617
+580052	Experimental Investigation of the Tonal Noise Generation From Tandem Cylinders with Different Diameter	10.2514/6.2025-3212
+580060	Modeling a loudspeaker as a flexible spherical cap on a rigid sphere
+580115	Diffraction assisted rough ground effect.	10.1121/1.3508435
+580198	Exhaust pipe noise radiation modelling: applicability of using the Fourier PSTD and DG methods
+580261	Audible sound analysis of parametric speaker by concentrated mass model (Steady-state response analysis for cylindrical 	10.1299/transjsme.22-00096
+580264	Mechanisms of within- and across- channel processing in comodulation masking release
+580288	NOISE PROPAGATION OVER INHOMOGENEOUS GROUND USING AN EXTENDED RAYLEIGH INTEGRAL METHOD
+580299	Anwendung des hybriden APE Lösers DISCO++ zur Berechnung von Schallabstrahlung auf unstrukturierten Gittern
+580303	Formant coding in the cochlear nucleus-Is there a place for time?	10.1121/1.2028915
+580304	Experimental Analysis of Noise Intermittency Induced by Tandem Rotor Aeroacoustic Interference	10.1088/1742-6596/3063/1/012005
+580319	Zur Längenskalenanisotropie in der Modellierung des Kopfspaltgeräusches von Axialventilatoren
+580339	Comparison of Modal Analysis Methods for 3D Broadband Flap Side Edge Noise Sources	10.2514/6.2026-3254
+580374	Predicting sound power radiated from engine bays using decomposition of the vector field of sound intensity
+580386	Acoustical Methods Towards Accurate Prediction of Rotorcraft Fuselage Scattering
+580421	Sound radiation of a non-rigid piston and pole cap compared with loudspeakers
+580549	Effect of Head-Movement on Sound-Field ASSR Measurements
+580736	Use of structural intensity for source localization in building acoustics
+580802	Investigation of a finite element formulation of Lighthill's acoustic analogy
+580852	218 Noise rating examination and numerical analysis for inside of fuselage model	10.1299/jsmekyushu.2012.65.77
+580857	Improvements to the array reduction method for acoustic beamforming array designs	10.2514/6.2019-2678
+580985	Investigation of the appliciability of acoustical analogies to predict aeroacoustical loads
+581007	Acceleration of BEM analyses for wide frequency range noise predictions
+581075	Advantages of finite-difference time-domain simulation for solving mid-frequency range acoustic problems
+581081	Interferencia de ondas acústicas en la calibración primaria de micrófonos por reciprocidad en campo libre
+581273	Développement de méthodes hybrides pour le calcul de la génération et de la propagation de bruit de raies et à large ban
+581328	Acoustique environnementale - Le bruit des éoliennes
+581544	Improving the Localization Accuracy of Dipole Sound Sources Using Planar Microphone Arrays	10.31857/s0320791923600063
+581784	Improvements on the directional characteristics of a calibration sound source using the Boundary Element Method	10.1121/1.2934169
+581799	ACOUSTICS2008/1200 Improvements on the directional characteristics of a calibration sound source using the Boundary Elem
+581827	Implementering av akustiska analogier i Openfoam och CALFEM/Matlab
+581858	The extended model to simulate the Quetzal echo at the Mayan pyramid of Kukulkan at Chichen Itza in Mexico
+581999	Effect of high-density additional rippled patterns on ripple density resolution thresholds	10.1121/10.0011113
+582073	Optimal initial stencil pattern for adaptive array reduction beamforming arrays	10.2514/6.2022-2851
+582109	Simulations of head-related transfer functions in wideband acoustics	10.1121/1.4786885
+582112	Model order reduction for efficient numerical room acoustic simulations with parametrized boundaries	10.1121/10.0004405
+582184	A standardized approach to identify nonlinearity in fighter jet noise during ground run-ups	10.3397/in_2023_0402
+582275	Physics-informed neural operators for the in situ characterization of locally reacting sound absorbers	10.48550/arxiv.2604.07412
+582333	An acoustic beamforming array design method for spatially restricted experimental facilities	10.2514/6.2020-3104
+583244	An Acoustic Demonstration of Galileo's Law of Falling Bodies
+585887	Proceedings of the 39th Scandinavian Symposium on Physical Acoustics
+586156	Time domain BEM for sound radiation of tires	10.1007/s00466-016-1281-3
+586314	Comparison of Large Eddy Simulation and experimental results of the flow around a forward-backward facing step	10.1115/fedsm2002-31337
+586317	Aerodynamically forced response and flutter of structurally mistuned bladed disks in subsonic flow	10.1051/jp3:1992109
+586367	On the Kutta condition for the sound transmission through outlet guide vanes
+586513	Physics-driven inverse problems made tractable with cosparse regularization	10.1109/tsp.2015.2480045
+586974	Aero-acoustic Shape Optimization of a Supersonic Business Jet	10.70675/d0e9dcd6z5a49z4a2dzaedez15a9a6878560
+587082	FDTD Modelling of Sound Propagation in Air Including Viscothermal and Relaxation Effects	10.48465/fa.2020.0819
+587349	Open Fan Noise Confinement Effects in a Closed Wind-Tunnel: Numerical Methodology and Evaluation	10.2514/6.2024-3071
+587653	Acoustic impact of the gradual glottal abduction on the production of fricatives: A numerical study	10.1121/1.5000232
+587676	A high-resolution preserving sliding-mesh approach based on meshless methods: application to acoustic propagation in pre
+587785	Attack transients in clarinet models with different complexity - a comparative view
+588277	Two-Way Coupling between Flow and High-Order Non-linear Acoustic Unstructured Solvers: Application to Space Launcher Lif
+588449	On a two-dimensional mode-matching technique for sound generation and transmission in axial-flow outlet guide vanes	10.1016/j.jsv.2017.04.031
+588626	A boundary condition to control acoustic reflexion for turbomachinery aeroelasticity
+588703	Computational aeroacoustics strategies for the simulation of voice sequences involving sibilants	10.48465/fa.2020.0145
+588730	Non-synchronous forced response due to trapped acoustic modes in an axial multi-stage compressor
+588817	The interaction of vocal tract geometry and flow conditions in fricative consonants: mechanical modelling and computer s
+589205	How do source-filter interactions reflects on glottal-flow parameters?
+589509	Integrated circuits and systems for energy-efficient processing and advanced communication systems
+589520	Modélisation, simulation et synthèse sonore de sources de bruit d'origine aérodynamique et vibratoire
+589926	Couplage de méthodes hybrides acoustiques pour la prévision du bruit de jet par Simulation des Grandes Echelles
+590337	Modeling and simulation of the sound propagation by the FDTD method
+590461	Analysis and modelling of wake-airfoil interaction aeroacoustics	10.2514/6.2024-3055
+590706	TLM OpenCL multi-GPUs implementation
+590775	A positive semi definite tensor factorization method for separation of non stationary noise sources	10.3397/in_2024_4247
+590870	Estimation of multiple sound sources with data and model uncertainties using the EM and evidential EM algorithms	10.1016/j.ymssp.2015.06.011
+591183	Reduced Modal Modelling of Time-Domain Propagation in Complex Waveguide Networks	10.3813/aaa.918718
+591322	Diffraction-assisted rough ground effects
+591404	Analytical model of the source and radiation of sound from the trailing edge of a swept airfoil	10.1016/j.jsv.2020.115838
+591508	Airborne noise characterisation of a complex machine using a dummy source approach	10.70675/8fb86c54z5240z452az8972z62eb247cd346
+591948	Manipulation of acoustic focusing for multi-target sensing with distributed microphones in smart car cabin	10.1145/3729470
+592390	Simulation d’écoulement et de bruit direct pour une maquette d’aile hyper-sustentée dans une section d’essai à veine fer
+592475	Beamforming and time-reversal techniques for aeroacoustic source identification in a wind-tunnel using three-dimensional	10.70675/6f9ce6dbze31az48e7zbf0fz6697a42920d9
+592497	Analyse numérique et expérimentale de la propagation acoustique extérieure : effets de sol en présence d'irrégularités d	10.70675/f39dff71zb1adz48b2zaa8bzb4f5c0ebda65
+592503	Modélisation en domaine temporel de la propagation acoustique	10.70675/f5a59e21z986az49e5zbe5bze7d0d5ea9c32
+592565	Reconstruction of sound quadratic properties from non-synchronous measurements with insufficient or without references: 	10.1016/j.jsv.2015.03.008
+592570	Synergies between the high-frequency Boundary Element Method and Geometric Acoustics	10.48465/fa.2020.1077
+592608	Linearized Navier-Stokes Equations for Aeroacoustics using Stabilized Finite Elements: Boundary Conditions and Industria	10.1016/j.compfluid.2018.01.011
+592609	Large Eddy Simulation of the ACAT1 fan stage for broadband noise prediction	10.1016/j.jsv.2023.117888
+592802	Etude expérimentale du bruit de bord de fuite à large bande d'une grille d'aubes linéaire et de sa réduction par disposi	10.70675/9a1c2c5az42f3z40f5zbb1ez2dcf9ba00c03
+592883	Modélisation par une approche temporelle de la propagation acoustique en milieu extérieur : traitement de frontières com	10.70675/ade6ee73zb612z43fazafa1z170cb565dea8
+593704	An aero-acoustical study on compressor constrained by hoops with damping layers and sound absorption guiding cone
+593735	P1-50 Numerical Simulation of Sound Wave Propagation with Sound Absorption by Digital Huygens' Model(Poster session 1)
+594381	A new approach to the effect of bandpass filters on sound absorption calculations	10.1121/1.2029133
+600659	Sound Propagation and Attenuation	10.1007/978-94-009-2881-7_10
+600670	Sound Transmission and Sound Propagation	10.1163/9789004501935_005
+600690	Computer simulation of sound propagation in ducts
+600705	Sound Propagation over Multiple Wedges and Barriers
+600708	Enhanced spectrum acoustic energy projection system	10.1121/1.3592828
+600713	A 2-D description of 3-D effects in sound propagation
+600714	Numerical models for sound propagation in long spaces
+600756	Localization of noise sources using sound propagation theory
+600759	Time Delay Estimation for Boiler Tube Leak Sound Propagation
+600778	Single channel system for assigning sources of acoustic energy
+600781	Nature of Sound Propagation: Naive, Scientific and Experimental
+600786	A stochastic model for sound propagation over irregular surfaces
+600788	INVESTIGATION ON EFFECT OF ROTOR BLADES ON THE SOUND PROPAGATION
+600789	The Nasal NO Response To External Acoustic Energy: A Pilot Study	10.1016/j.jaci.2013.12.288
+600808	Sound Propagation over a Flat Ground with an Impedance Discontinuity	10.20855/ijav.2003.8.2138
+600809	A Problem Based Approach to Sound Propagation in Different Materials
+600829	Simulation of sound propagation around a truck using numerical methods
+600848	Capon spatial spectrum estimation based on analytic acoustic energy flux
+600853	Finite element simulation of sound propagation concerning wind conditions
+600885	Experiment on engine sound propagation path using a compact microphone array	10.1504/ijvnv.2021.10043713
+600900	Numerical estimation of the influence of ground impedance on sound propagation	10.1121/1.419660
+600903	Development in Source Modeling and Sound Propagation for Jet Noise Predictions
+600923	Study on Characteristics of Sound Propagation and Speech Transmission in Tunnels
+600966	Research of Volume Visualization and Clip Plane Technology in Acoustic Energy Fields
+600971	The 2.5D MST for sound propagation through arrays of cylinders parallel to the ground
+600998	Simulation of Sound Propagation in the Interior Space Using the Time-Domain Acoustic BEM
+601006	Hybrid geometrical and wave acoustics method for transient sound propagation in open area
+601036	Sound propagation model for sound source localization in area of observation of an audio robot
+601062	Simulation modeling and implementation of two-dimensional enclosed space sound propagation system
+601082	PREDICTION OF SOUND PROPAGATION/RADIATION OF DUCTED-FAN BY USING BEM BASED ON ACOUSTIC ANALOGY THEORY
+601095	PREDICTION OF SOUND PROPAGATION EFFECTS OF INSTALLED JET CONFIGURATIONS AT SUBSONIC OPERATING CONDITIONS	10.26678/abcm.cobem2017.cob17-1924
+601111	TIME DOMAIN SIMULATION FOR SOUND PROPAGATION OVER VARIOUS OBJECTS AND UNDER VORTICAL BACKGROUND CONDITIONS
+601139	An Experimental Study on the Effects of Jet Flow in Wind Tunnel for Full-scale Vehicle on Sound Propagation Path
+601144	Sound Propagation: An Impedance Based Approach, Yang-Hann Kim. John Wiley & Sons, ISBN: 978-0-470-825-83-9 (2010)	10.1016/j.ymssp.2010.10.003
+601156	Prediction of two-dimensional sound propagation over an arbitrarily-shaped barrier using the boundary element method
+601160	Development of a Calibrator for Simultaneous Calibration of Multiple Microphones on an Acoustic Energy Density Probe
+601162	Identification of Sound Propagation Paths Within a Reciprocating Compressor Via Multiple-Input/Single-Output Modeling
+601245	Ecological Study on Sound Field Characteristics and Sound Propagation Law in Environment of Fully Mechanized Mining Face
+601270	TOMAS - theoretisch overdrachtsmodel aardewallen en schermen / TOMAS - a theoretical model for sound propagation over ea
+601290	SOUND PROPAGATION OVER SURFACES CONSISTING OF HARD AND SOFT AREAS	10.25144/23206
+601305	Preface to the Special Issue on the New Frontiers of Acoustic Modeling and Optimization	10.3390/app122111230
+601318	Numerical simulations of sound propagation	10.3179/jjmu.jjmu.r.94
+601427	Research on simulation of sound propagation system	10.1109/iccasm.2010.5622444
+601456	Application of beamform to sound propagation in the atmosphere	10.2514/6.1990-3990
+601499	Sound field visualization around a rigid object based on physics-informed neural networks	10.1117/12.3058707
+601571	Fuselage boundary layer effects on sound propagation and scattering	10.2514/6.1989-1098
+601578	Calculations of Inhomogeneous Ground Effects in Outdoor Sound Propagation Using the Boundary Element Method (BEM)	10.21236/ada430712
+601663	Sound pressure distributions and propagation paths in the vocal tract with the pyriform fossa and the larynx	10.21437/icslp.2000-758
+601731	Software for Research of Acoustic Characteristic of Power Plants on the Basis of Discrete-Time Model	10.1109/dvm55487.2022.9930908
+601812	High-Directional Sound Propagation Over the Earth’s Surface	10.24425/aoa.2020.135280
+601869	A higher-order Finite-Difference Time-Domain method for sound propagation	10.1109/icalip.2016.7846563
+601873	Signal approximation in Hilbert space and its application on articulatory speech synthesis	10.21437/icslp.2000-384
+601892	The Effects of the Jet-Flow on Sound Propagation in Low-Speed Wind Tunnel	10.4028/www.scientific.net/amm.226-228.368
+601898	SOFTWARE DEVELOPMENT FOR ESTIMATION OF LOW FREQUENCY SOUND PROPAGATION IN GAS GUIDES OF POWER PLANTS TAKING TO ACCOUNT A	10.18287/2409-4579-2019-5-4-36-44
+602078	Scheduling Algorithms With Application to Parallel Computing of Aeroacoustics	10.1115/imece2000-2109
+602085	Errors of the sound propagation direction measured by an automatic measurement technique of acoustic intensity.	10.1299/kikaic.54.410
+602104	Development and approbation of program provision for calculation of low frequency sound caused by gas pressure oscillati	10.1109/dvm49764.2020.9243900
+602123	Directivity of sound propagation from an commercial supersonic engine inlet	10.3397/in-2021-2633
+602209	on Computational Aero-Acoustics for Aircraft Noise Prediction Physics-Based Computational Methods for Aero-Acoustics
+602231	Analysis of Compressor Sound Propagation Characteristics Driven by Simulation and Actual Data	10.1109/phm-beijing63284.2024.10874491
+602258	Method and practice of microphone array speech source localization based on sound propagation modeling	10.2478/amns-2024-2681
+602351	Numerical prediction of noise generated from a box fan	10.3397/in_2023_0370
+602380	Variation of Sound Directivity From a Supersonic Nacelle	10.1115/imece2022-96515
+602437	One Method of Acquiring Radiated Sound Based on Spatial Transformation	10.1109/coa50123.2021.9520002
+602577	Aerodynamic and aeroacoustic characterization of an axial fan using Adaptive Mesh Refinement (AMR) based CFD and CAA	10.3397/in_2024_2951
+602580	Influence of airflow on sound propagation in a curved tunnel	10.1121/1.421485
+602631	Sound propagation through the large front-cavity volume of American English rhotic sounds	10.1121/1.4785496
+602677	Analysis of an acoustic propagation model for sources of noise with directivity in indoor environments	10.1121/10.0015884
+602689	An Efficient Method for Rotor Aeroacoustic Calculation Accounting for Rotor Downwash Influence	10.3390/aerospace12121101
+602736	Sound Propagation Through the Turbulent Boundary Layer of a Large-Scale Cockpit-Fuselage Model	10.2514/6.2026-3584
+602742	Prediction of Fan Tone Radiation Scattered By A Cylindrical Fuselage	10.1088/1757-899x/1226/1/012050
+602806	MEASUREMENT OF SOURCE DATA USING OPTIMISED BEAMFORMING TECHNIQUES ON MOVING SOURCES FOR OUTDOOR SOUND PROPAGATION MODELL	10.25144/16316
+602887	Is higher acoustic energy at faster rates necessary for the click-rate-induced improvement in acoustic reflex thresholds	10.1121/1.415020
+602900	Is it worth applying sound particle scattering methods to sound propagation in factory halls?-Results and comparisons of	10.1121/1.425383
+602922	Modeling of sound propagation in the vicinity of rigid porous ground by boundary element method	10.1121/1.4877979
+602997	Graduate education in acoustics at a distance from Penn State	10.1121/10.0015763
+603051	Transmission line matrix model: numerical dispersion effects on simulated specular reflection	10.1051/aacus/2025057
+603078	Acoustic Characterization, Monitoring, and Modeling of Noise Emissions from an Electrical Substation: A Literature Revie	10.3397/in_2025_1073861
+603084	A discrete implementation of a Hankel transform technique for predicting multipole sound propagation over plane, absorbi	10.1121/1.404636
+603089	Reconstruction of quasi-stationary and wide-area sound field using compressive sensing with non-synchronous measurements	10.1121/10.0040402
+603104	An Acoustic Diagnosis Scheme for Rubbing in Dual-Rotor Systems Based on Posterior Approximating	10.1109/iecon51785.2023.10312408
+603108	Pursuing graduate degrees in acoustics at Penn State	10.1121/1.5101258
+603181	Multi-user transmit beamforming for broadband acoustic systems	10.1121/10.0019100
+603210	Aerodynamic Noise Prediction Using stochastic Turbulence Modeling	10.3844/ajassp.2008.1233.1238
+603366	Batı Müziği Teorisi Temel Bilgiler	10.37609/akya.337
+603395	Predicting Cooling Fan Noise of Electric Motor Using Compressible Large Eddy Simulation	10.1115/ajkfluids2019-4699
+603427	Propagação sonora em Megaichnus major (paleotocas) como evidência de comunicação acústica de Mylodontoidea fossoriais	10.4072/rbp.2024.4.0428
+603516	CRITERION SUBSUBLIC AT THE NATURAL MODELUVAN OF ACOUSTIC PROCESSES	10.33042/2522-1809-2020-4-157-86-90
+603535	Similarity Conditions for Modal Sound Propagation in Turbomachinery Test Rigs	10.15488/11156
+603548	Extension of the concept of Ffowcs-Williams and Hawkings type wave extrapolation to non-trivial flow effects and exterio	10.1177/1475472x221107365
+603837	A16-a5 - Acoustic Energy Transmission on Mobile Sensors (AEToMS) in Closed (Pipe) Systems	10.5162/ultrasonic2025/a16-a5
+603838	Acoustic focusing using beamforming for augmented sensing = 감각 증강을 위한 빔형성 기법에 근거한 음향학적 집속
+604385	Design of a computational method to optimise acoustic output of the human vocal tract	10.1051/aacus/2024054
+604627	Sound source identification based on balance of acoustic energy	10.61782/fa.2025.0790
+604700	Acoustic focusing by microphone array for human interactive mobile robot	10.1117/12.417297
+604753	Limit cycles for speech	10.48550/arxiv.2512.04642
+604754	Limit cycles for speech
+604789	MEMS microphone intensity array for cabin noise measurements	10.3397/in-2021-2288
+604978	Low Frequency Sound Generated by Industrial Equipment and its Negative Impact on Human Health	10.2478/scjme-2025-0030
+605024	Utilizing Time-of-Flight LIDARs For Spatial Audio Processing	10.1109/ieeeconf53345.2021.9723358
+605239	Analysis of Physical Factors Influencing Acoustic Energy Distribution in the Human Voice via One-Dimensional Models.	10.1016/j.jvoice.2026.02.021
+605460	An approach to designing the ultrasonic transducer emission array	10.1117/12.2631926
+605559	Passive Blade-Vortex Interaction Noise Reduction Using Embedded In-Blade Resonator Cavities	10.2514/1.j064772
+605597	Conditioning the Auditory System With Continuous Versus Interrupted Noise of Equal Acoustic Energy: Is Either Exposure M	10.31390/gradschool_disstheses.6280
+605916	Advancement of flow velocity measurements in excised canine larynx model	10.1121/1.5067814
+605930	Acoustic signal intensity analysis in patients with dysphonia rehabilitated with two different designs for tongue prosth	10.1016/j.prosdent.2024.10.019
+610802	On the Output of Acoustical Sources	10.1121/1.388139
+610977	Image Source Modeling of Time Reversal for Room Acoustics Applications
+611426	Discussion on the paper given by: P. Calcagno, R. Maltese and F. Pinazzi: Applications of Two Mathematical Approaches to	10.1007/978-94-009-3515-0_46
+611825	Research and Development of a Cochlear Microphonic Response to Low-Frequency Noise.
+611926	Noise propagation over a surface of variable impedance	10.1121/1.2001855
+612240	Preliminary account of some recent experiments on sound diffraction by barriers	10.1121/1.2003226
+612254	Aerodynamic noise: Acoustic model sources versus acoustic energy sources	10.1121/1.2002090
+612328	Computer-mediated measurement of acoustic radiation fields	10.1121/1.2019989
+612375	Recovery from Sound Exposure: Comparison of Human Performance and Responses from Single Auditory-Nerve Fibers in the Cat	10.1121/1.1981844
+612460	Application of nearfield acoustical holography to infrasonic noise source determination	10.1121/1.2023603
+612631	Analytical models of sound diffraction by barriers: A review	10.1121/1.2019347
+613012	The discrepancy between the measured sound field of an oscillating solid and that predicted from the Kirchhoff formulati	10.1121/1.2016859
+614808	Experimental Analysis of Acoustic Spinning Modes in the Exit Plane of a Propfan Model.

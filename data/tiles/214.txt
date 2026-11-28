@@ -1,0 +1,500 @@
+9048	5 GHz laterally-excited bulk-wave resonators (XBARs) based on thin platelets of lithium niobate	10.1049/el.2018.7297
+14355	Piezoelectric transformer structural modeling - a review	10.1109/tuffc.2007.369
+14754	(YBa 2 Cu 3 O 7-δ ,Au)/SrTiO 3 /LaAlO 3 thin film conductor/ferroelectric coupled microstripline phase shifters for phas	10.1063/1.120251
+17667	Design and Analysis of Piezoelectric Transformer Converters
+18289	5 Ghz lithium niobate MEMS resonators with high FoM of 153	10.1109/memsys.2017.7863565
+22586	Figure-of-Merit Enhancement for Laterally Vibrating Lithium Niobate MEMS Resonators	10.1109/ted.2013.2281734
+23475	dc field and temperature dependent acoustic resonances in parallel-plate capacitors based on SrTiO3 and Ba0.25Sr0.75TiO3	10.1063/1.2209727
+25173	Piezoelectric ceramic transformer operating in thickness extensional vibration mode for power supply	10.1109/ultsym.1992.275961
+25552	Analog tunable matching network using integrated thin-film BST capacitors	10.1109/mwsym.2004.1335862
+27916	Laterally excited bulk wave resonators (XBARs) based on thin Lithium Niobate platelet for 5GHz and 13 GHz filters	10.1109/mwsym.2019.8700876
+28247	Bandpass filters for 8 GHz using solidly mounted bulk acoustic wave resonators	10.1109/tuffc.2005.1504014
+29202	Nonlinear response and power handling capability of ferroelectric BaxSr1-xTiO3 film capacitors and tunable microwave dev	10.1063/1.1314327
+29620	33 GHz Overmoded Bulk Acoustic Resonator	10.1109/lmwc.2022.3166682
+30182	A DC Voltage Dependant Switchable Thin Film Bulk Wave Acoustic Resonator Using Ferroelectric Thin Film	10.1109/mwsym.2007.380009
+33141	Screening of the surface-acoustic-wave potential by a metal gate and the quantization of the acoustoelectric current in 	10.1103/physrevb.58.10589
+34356	1 GHz tunable resonator on bulk single crystal SrTiO 3 plated with YBa 2 Cu 3 O 7- x films	10.1049/el:19950427
+34898	Single-electron acoustic charge transport on shallow-etched channels in a perpendicular magnetic field	10.1103/physrevb.62.1564
+36164	Classical dynamics of electrons in quantized-acoustoelectric-current devices	10.1103/physrevb.63.165418
+36254	State-of-the-art Piezoelectric Transformer technology	10.1109/epe.2007.4417637
+36913	Development of an X-Band Filter Using Air-Gap-Type Film Bulk Acoustic Resonators	10.1143/jjap.47.4007
+38803	On the acoustoelectric current in a one-dimensional channel	10.1088/0953-8984/8/24/001
+38888	Coherent Time Evolution of a Single-Electron Wave Function	10.1103/physrevlett.102.156801
+39711	New electrode material for low-loss and high-Q FBAR filters	10.1109/ultsym.2004.1417754
+39757	Synthesis of c-axis-oriented AlN thin films on high-conducting layers: Al, Mo, Ti, TiN, and Ni	10.1109/tuffc.2005.1504003
+41175	Ferroelectric thin film characterization using superconducting microstrip resonators	10.1109/77.403116
+42484	A Manufacturable AlScN Periodically Polarized Piezoelectric Film Bulk Acoustic Wave Resonator (AlScN P3F BAW) Operating 	10.1109/ims37964.2023.10188141
+42789	Unipoled Disk-type Piezoelectric Transformers	10.1143/jjap.41.1446
+44538	Ferroelectric Phase Shifters at 20 and 30 GHz	10.1109/tmtt.2006.889322
+45332	Improvement in performance of electrically tunable devices based on nonlinear dielectric SrTiO3 using a homoepitaxial La	10.1063/1.122031
+46051	Apparent Inconsistency of Observed Composite Fermion Geometric Resonances and Measured Effective Mass	10.1103/physrevlett.75.2988
+46106	Quantized charge pumping through a quantum dot by surface acoustic waves	10.1063/1.1757016
+46236	An ultra-broadband single-component fractional-order capacitor using MoS2-ferroelectric polymer composite	10.1063/1.5040345
+46276	Analysis and Removal of Spurious Response in SH0 Lithium Niobate MEMS Resonators	10.1109/ted.2016.2543742
+46790	Correlations between microstructure and Q-factor of tunable thin film bulk acoustic wave resonators	10.1063/1.3626939
+48788	High $Q$ Antisymmetric Mode Lithium Niobate MEMS Resonators With Spurious Mitigation	10.1109/jmems.2020.2967784
+49232	Microwave integrated circuits using thin-film BST	10.1109/isaf.2000.941540
+51336	New piezoelectric transformer converter for AC-adapter	10.1109/apec.1997.575615
+51357	Ferroelectric films: nonlinear properties and applications in microwave devices	10.1109/mwsym.1998.705157
+51416	Extensional vibration of a nonuniform piezoceramic rod and high voltage generation	10.3233/jae-2002-221
+52241	Acoustoelectric drag effect in the two-dimensional electron gas at strong magnetic field	10.1103/physrevb.47.9910
+52422	A comprehensive review of microwave system requirements on thin-film ferroelectrics	10.1080/10584589908215593
+52450	Analysis and optimization of a phase shifter controlled by a piezoelectric transducer	10.1109/22.981254
+53625	A Si MMIC compatible ferroelectric varactor shunt switch for microwave applications	10.1109/lmwc.2005.858992
+54781	Efficiency improvement of piezoelectric-transformer DC-DC converter	10.1109/pesc.1998.703167
+54909	HTS/ferroelectric devices for microwave applications	10.1109/77.621737
+56068	Ferroelectric phase shifters and their performance in microwave phased array antennas	10.1080/10584589508012301
+56195	An ultra-narrowband HTS bandpass filter	10.1109/mwsym.2003.1210524
+57261	A mm-Wave Trilayer AlN/ScAlN/AlN Higher Order Mode FBAR	10.1109/lmwt.2023.3271865
+57426	Low loss, 3.7GHz wideband BAW filters, using high power single crystal AlN-on-SiC resonators	10.1109/mwsym.2017.8058901
+57460	Step-Down Piezoelectric Transformer for AC-DC Converters	10.1143/jjap.40.3637
+58766	Ferroelectric Thin Films-Based Technology for Frequency- and Phase-Agile Microwave Communication Applications	10.1080/10584580210845
+58887	High tunability of the permittivity of YBa2Cu3O7-∂/SrTiO3 heterostructures on sapphire substrates	10.1063/1.364155
+63232	HTS/ferroelectric thin films for tunable microwave components	10.1109/77.403270
+64670	A thickness-shear high voltage piezoelectric transformer	10.3233/jae-1999-131
+64879	Analysis of Rosen piezoelectric transformers with a varying cross-section	10.1109/tuffc.2008.837
+64886	Tunable Ferroelectric Capacitor-Based Voltage-Controlled Oscillator	10.1109/tuffc.2007.314503
+66238	An Intrinsically Switchable FBAR Filter Based on Barium Titanate Thin Films	10.1109/lmwc.2009.2020013
+66385	Solidly mounted BAW filters for 8 GHz based on AlN thin films	10.1109/ultsym.2003.1293383
+66462	X-band thin film acoustic filters on GaAs	10.1109/22.238530
+66505	Monolithic Multi-Frequency Wideband RF Filters Using Two-Port Laterally Vibrating Lithium Niobate MEMS Resonators	10.1109/jmems.2014.2308259
+66561	Reduced Size Frequency Agile Microwave Circuits Using Ferroelectric Thin-Film Varactors	10.1109/tmtt.2008.2006807
+68101	A Miniature Low-Loss Slow-Wave Tunable Ferroelectric BandPass Filter From 11-14 GHz	10.1109/mwsym.2006.249653
+68152	Improving Linearity of Ferroelectric-Based Microwave Tunable Circuits	10.1109/tmtt.2006.889323
+69956	Piezoelectric transformer converter with frequency control	10.1109/intlec.1995.498948
+70983	Tunable thin film bulk acoustic wave resonators with improved Q-factor	10.1063/1.3441413
+71639	XBAR physics and next generation filter design	10.1109/ius52206.2021.9593721
+71681	High-power, multioutput piezoelectric transformers operating at the thickness-shear vibration mode	10.1109/tuffc.2004.1320823
+73727	Digital reflection-type phase shifter based on a ferroelectric planar capacitor	10.1109/7260.959311
+75275	Solidly mounted bulk acoustic wave filters for the GHz frequency range	10.1109/ultsym.2002.1193546
+76964	An mm-Wave Trilayer AlN/ScAlN/AlN Higher Order Mode FBAR	10.1109/lmwt.2023.3271865
+77580	Single-Electron Population and Depopulation of an Isolated Quantum Dot Using a Surface-Acoustic-Wave Pulse	10.1103/physrevlett.98.046801
+80125	Intrinsically switchable, high-Q ferroelectric-on-silicon composite film bulk acoustic resonators	10.1109/tuffc.2014.6722609
+81340	Single-Crystal Multilayer Nitride, Metal, and Oxide Structures on Engineered Silicon for New-Generation Radio Frequency 	10.1002/pssa.201900813
+82028	Quantum Simulator for the Hubbard Model with Long-Range Coulomb Interactions Using Surface Acoustic Waves	10.1103/physrevlett.99.016405
+84386	Quantized pumped charge due to surface acoustic waves in a one-dimensional channel	10.1103/physrevb.65.241401
+84722	Lower order modes of YBCO/STO/YBCO circular disk resonators	10.1109/22.538968
+84821	A Piezoelectric-Resonator-Based DC-DC Converter Demonstrating 1 kW/cm Resonator Power Density	10.1109/tpel.2022.3217773
+87042	An L-Section DC Electric Field Switchable Bulk Acoustic Wave Solidly Mounted Resonator Filter Based on Ba0.5Sr0.5TiO3	10.1109/tuffc.2012.2424
+90133	Finite element analysis on piezoelectric ring transformer	10.1109/tuffc.2004.1350952
+90182	A New Topology of DC-DC Converter Based on Piezoelectric Resonator	10.1109/tpel.2022.3142997
+93043	A comparison of tunable ferroelectric Π- and T-matching networks	10.1109/eumc.2007.4405135
+93059	Trilayer Periodically Poled Piezoelectric Film Lithium Niobate Resonator	10.1109/ius51837.2023.10306831
+95445	Solidly mounted bulk acoustic wave filters for the GHz frequency range	10.1109/ultsym.2002.1193546
+95699	A ferroelectric-based impedance tuner for adaptive matching applications	10.1109/mwsym.2008.4632992
+95884	Spurious mode suppression in SH0 Lithium Niobate laterally vibrating MEMS resonators	10.1109/iedm.2015.7409728
+97644	XBAW, An Enabling Technology for Next Generation Resonators and Filter Solutions for 5G and Wi-Fi 6/6E/7 applications (I	10.1109/iedm45625.2022.10019537
+98541	Suppression of spurious lateral modes in thickness-excited FBAR resonators	10.1109/tuffc.2005.1504006
+98790	Some microwave applications of BaSrTiO3 and high temperature superconductors	10.1080/10584589508012311
+101538	Surface-acoustic-wave-induced carrier transport in quantum wires	10.1103/physrevb.66.165330
+101857	High-isolation BST-MEMS switches	10.1109/mwsym.2002.1011599
+101900	XBAR	10.1109/ius54386.2022.9957805
+101925	Planar tunable HTS microwave filter with patterned ferroelectric thin film	10.1088/0953-2048/19/2/010
+101953	Fabrication of a Low insertion loss intrinsically switchable BAW filter based on BST FBARs	10.1109/mwsym.2017.8058900
+101966	New type of piezoelectric transformer with very high power density	10.1109/isaf.2000.941564
+102078	Fixed-Frequency Control of Piezoelectric Resonator DC-DC Converters for Spurious Mode Avoidance	10.1109/ojpel.2021.3128509
+102132	Next Generation Of BAW: The New Benchmark for RF Acoustic Technologies	10.1109/ius54386.2022.9958625
+102365	An Intrinsically Switchable Ladder-Type Ferroelectric BST-on-Si Composite FBAR Filter	10.1109/tuffc.2016.2517643
+105060	Quantized acoustoelectric current in the presence of large tunneling counterflow	10.1103/physrevb.70.235345
+105580	12E-2 X-Band Filters Utilizing AlN Thin Film Bulk Acoustic Resonators	10.1109/ultsym.2007.291
+105889	High-Temperature Acoustic and Electric Characterization of Ferroelectric Al₀.₇Sc₀.₃N Films	10.1109/jmems.2022.3147492
+107086	Intrinsically switchable thin film bulk acoustic wave resonators	10.1063/1.4881141
+108957	Noise characteristics of piezoelectric-transformer DC-DC converter	10.1109/pesc.1998.703168
+108978	A laterally excited bulk acoustic resonator with scattering vias in electrodes	10.1063/5.0161447
+109182	Discrete Barium Strontium Titanate (BST) Thin-Film Interdigital Varactors on Alumina: Design, Fabrication, Characterizat	10.1109/mwsym.2006.249652
+109307	Characterization of reversed c-axis AlN thin films	10.1109/ultsym.2010.5935971
+111501	X-band Bulk Acoustic Wave Resonator (XBAW) using Periodically Polarized Piezoelectric Films (P3F)	10.1109/ius51837.2023.10306825
+112780	High-Q active ring microwave resonators based on ferrite-ferroelectric layered structures	10.1063/1.2931085
+112816	AlN-based film bulk acoustic resonator devices with W/SiO2 multilayers reflector for rf bandpass filter application	10.1116/1.1385685
+112915	Analysis of a thickness-shear piezoelectric transformer	10.3233/jae-2005-676
+112949	Presentation of a New Equivalent Circuit of a Piezoelectric Transformer under High-Power Operation	10.1143/jjap.38.5592
+113072	Wide piezoelectric tuning of ltcc bandpass filters	10.1109/mwsym.2005.1516910
+113203	A Spurious-Free Piezoelectric Resonator Based 3.2 kW DC-DC Converter for EV On-Board Chargers	10.1109/tpel.2023.3334211
+113289	BAW filter design method based on intrinsically switchable ferroelectric BST FBARs	10.1109/mwsym.2016.7540105
+113374	A voltage controlled oscillator using barium strontium titanate (BST) thin film varactor	10.1109/rawcon.2004.1389079
+115517	Parametric study of laterally acoustically coupled bulk acoustic wave filters	10.1109/tuffc.2012.2515
+116455	Quantized acoustoelectric current in a finite-length ballistic quantum channel: The noise spectrum	10.1103/physrevb.63.153309
+116635	Recent measurements of single electron transport of surface acoustic wave devices at the NPL	10.1109/19.918108
+116719	Accurate measurement of currents generatedby single electronstransported in a one-dimensional channel	10.1049/ip-smt:20000449
+116906	Frequency Tuning and Spurious Signal Generation at Microwave Frequencies in Ferroelectric ${\hbox{SrTiO}}_{3}$ Thin-Film	10.1109/tmtt.2006.889346
+116980	Piezoelectric transformer with high power density and multiple outputs	10.1049/el:20040523
+116986	Influence of Load Resistance on Higher Harmonic Voltages Generated in a Piezoelectric Transformer	10.1143/jjap.37.5330
+117139	Tunable Microwave Device: Status and Perspective	10.1109/newcas.2005.1496728
+117244	Microwave properties of bst thin film interdigital capacitors on low cost alumina substrates
+117329	Time-delay phase shifter controlled by piezoelectric transducer on coplanar waveguide	10.1109/lmwc.2002.807707
+117353	Low-Loss Piezoelectric Transformer Using Energy Trapping of Width Vibration	10.1143/jjap.32.2317
+117461	Electrically tunable superconducting quasilumped element resonator using thin-film ferroelectrics	10.1002/(sici)1098-2760(20000205)24:3<155::aid-mop3>3.0.co;2-u
+121020	Quantum teleportation of electrons in quantum wires with surface acoustic waves	10.1103/physrevb.81.045312
+121242	Ferroelectric Ba 0.6 Sr 0.4 TiO 3 Phase Shifters Under High Power Microwave	10.1080/713716279
+121264	A 1-GHz active phase shifter with a ferroelectric varactor	10.1109/lmwc.2006.873529
+121350	Response time and power handling capability of tunable microwave devices using ferroelectric films	10.1080/10584589808208053
+121490	Comparison of Techniques for Microwave Characterization of BST Thin Films	10.1109/tmtt.2006.889350
+121795	Highly c-axis-oriented AlN film using MOCVD for 5GHz-band FBAR filter	10.1109/ultsym.2003.1293381
+121917	DC bias-dependent shift of the resonance frequencies in BST thin film membranes	10.1109/tuffc.2007.565
+126212	LH phase shifter using ferroelectric varactors	10.1109/rws.2006.1615180
+126226	Fully Screen-Printed Tunable Microwave Components Based on Optimized Barium Strontium Titanate Thick Films	10.1111/ijac.12276
+129092	High rejection UNII 5.2GHz wideband bulk acoustic wave filters using undoped single crystal AlN-on-SiC resonators	10.1109/iedm.2017.8268460
+129158	Compact Intrinsically Switchable FBAR Filters Utilizing Ferroelectric BST	10.1109/tuffc.2018.2839756
+130520	Acoustoelectric Y-branch switch	10.1063/1.2176847
+131056	Weakly nonlinear behavior of a plate thickness-mode piezoelectric transformer	10.1109/tuffc.2007.322
+131489	Theoretical modeling of a thickness-shear mode circular cylinder piezoelectric transformer	10.1109/tuffc.2007.285
+134197	An L-section DC electric field switchable bulk acoustic wave solidly mounted resonator filter based on Ba0.5Sr0.5TiO3	10.1109/isaf.2011.6014000
+135324	Piezoelectric thin films for bulk acoustic wave resonator applications	10.5075/epfl-thesis-2991
+135506	Quantum entanglement for acoustic spintronics	10.1103/physreva.70.050302
+135968	Resonant piezoelectric ring transformer	10.1109/ultsym.1998.762305
+136431	Ferroelectric (Ba,Sr)TiO3 thin-film 60-GHz phase shifter	10.1134/1.1432340
+136462	A cryogenic GaAs PHEMT/ferroelectric Ku-band tunable oscillator	10.1051/jp4:1998337
+136899	Wideband RF Filters Using Medium-Scale Integration of Lithium Niobate Laterally Vibrating Resonators	10.1109/led.2017.2662066
+138692	Resonant spectrum method for characterizing Ba0.5Sr0.5TiO3 based high overtone bulk acoustic wave resonators	10.1063/1.4990961
+138759	A High Quality Factor, 19-GHz Periodically Poled AlScN BAW Resonator Fabricated in a Commercial XBAW Process	10.1109/ted.2024.3435175
+141453	Electrically Controlled HTSC/Ferroelectric Coplanar Waveguide	10.1049/ip-map
+141594	Active tuning of high frequency resonators and filters	10.1109/77.919355
+141738	40.6 Watt, High Power 3.55 GHz Single Crystal XBAW RF Filters for 5G Infrastructure Applications	10.1109/ius46767.2020.9251387
+141886	Linearity analysis of intrinsically switchable ferroelectric FBAR filters	10.1109/mwsym.2013.6697782
+141933	Development of the Multilayer Alternately Poled Piezoelectric Transformers	10.1143/jjap.37.2891
+142256	Tunable Passive Integrated Circuits Using BST Thin Films	10.1080/10584580215481
+142468	Discrete RF-power MIM BST thick-film varactors	10.1109/eumc.2015.7345919
+142502	Modeling and analysis of dual-output piezoelectric transformer operating at thickness-shear vibration mode	10.1109/tuffc.2006.1610566
+142539	Reconfigurable Radios Employing Ferroelectrics: Recent Progress on Reconfigurable RF Acoustic Devices Based on Thin-Film	10.1109/mmm.2020.2971376
+145582	Intrinsically tunable 0.67BiFeO3-0.33BaTiO3 thin film bulk acoustic wave resonators	10.1063/1.4769346
+147820	Effect of AlN Film Thickness and Top Electrode Materials on Characteristics of Thin-Film Bulk Acoustic-Wave Resonator De	10.1143/jjap.44.1397
+147922	Millimeter-Wave Loaded Line Ferroelectric Phase Shifters	10.1080/10584580390259290
+148008	A formula for the admittance of laterally excited bulk wave resonators (XBARs)	10.1049/ell2.12261
+148045	An Investigation of Lateral Modes in FBAR Resonators	10.1109/tuffc.2016.2531744
+148296	High-performance low-cost phase-shifter design based on ferroelectric materials technology	10.1049/el:20046119
+148337	Arraying SH0 Lithium Niobate laterally vibrating resonators for mitigation of higher order spurious modes	10.1109/memsys.2016.7421570
+148576	RF performance evaluation of ferroelectric varactor shunt switches	10.1002/mop.21172
+152138	Intrinsically Switchable and Bandwidth Reconfigurable Ferroelectric Bulk Acoustic Wave Filters	10.1109/tuffc.2019.2958675
+154175	Metal-Organic Chemical Vapor Deposition-Grown AlScN for Microelectromechanical-Based Acoustic Filter Applications	10.1002/pssa.202200849
+154553	A resonantly driven piezoelectric transformer for high voltage generation	10.1109/ipmc.2008.4743592
+154564	An On-Chip Fractally Chipped FBAR Filter With Ba-Zn-Fe-Sc-O Thin Film in 5G-FR2 Millimeter-Wave Band	10.1109/led.2023.3250423
+154669	Generic operational characteristics of piezoelectric transformers	10.1109/pesc.2000.880553
+154674	Intrinsically switchable interdigitated barium titanate thin film contour mode resonators	10.1109/mwsym.2010.5517816
+154696	Design of BST-on-Si composite FBARs for switchable BAW filter application	10.1109/eumc.2016.7824515
+154745	Enumeration and Analysis of DC-DC Converter Implementations Based on Piezoelectric Resonators	10.1109/compel.2019.8769690
+155093	Intrinsically Switchable Frequency Reconfigurable Barium Strontium Titanate Resonators and Filters	10.1109/tmtt.2017.2696012
+155405	Growth-microstructure-thermal property relations in AlN thin films	10.1063/5.0106916
+157670	Theoretical and experimental study of shear mode bulk acoustic wave transformer based on c-axis zigzag ScAlN multilayer 	10.1063/5.0041623
+160788	Single-Electron Transport Driven by Surface Acoustic Waves: Moving Quantum Dots Versus Short Barriers	10.1007/s10909-006-9285-6
+161178	Bragg reflector thin film resonator using aluminium nitride deposited by RF sputtering	10.1109/apmc.2000.926131
+161198	Piezoelectric transformers - state of the art and development trends	10.1109/ultsym.2002.1193485
+161275	An improved method for analyzing the performance of multilayer piezoelectric transformers	10.1109/ultsym.1999.849144
+161407	High-temperature superconductor filters: modeling and experimental investigations	10.1109/77.783803
+161651	Optimization of thin AlN sputtered films for X-band BAW resonators	10.1109/ultsym.2010.5935515
+166137	Intrinsically Switchable Filter Bank Employing Ferroelectric Barium Strontium Titanate	10.1109/tmtt.2018.2867196
+166221	Suppression of Spurious Lateral Modes and Undesired Coupling Modes in Frame-Like FBARs by 2-D Theory	10.1109/tuffc.2019.2942343
+168136	Acoustoelectric current transport through a double quantum dot	10.1103/physrevb.72.121311
+168663	Narrowband Barium Strontium Titanate (BST) tunable bandpass filters at X-band	10.1109/mwsym.2009.5165883
+168966	Microwave phase shifter employing srtio3ferroelectric varactors	10.1080/10584589908215598
+169037	High-Quality-Factor and Low-Temperature-Dependence SMR FBAR Based on BST Using MOD Method	10.1109/tuffc.2016.2630690
+169180	A Switchless Quad Band Filter Bank Based on Ferroelectric BST FBARs	10.1109/lmwc.2021.3069880
+169193	Analytical Modeling of Piezoelectric Transformers	10.1080/00150190701354299
+169420	Wideband ZVS half-bridge circuit for piezoelectric transformers with small inductance	10.1049/el.2011.3917
+169685	Tunable Ferroelectric Filters for Software Defined Tactical Radios	10.1109/isaf.2006.4387903
+169955	Modeling and Investigation of Multilayer Piezoelectric Transformer with a Central Hole for Heat Dissipation	10.5370/jeet.2011.6.5.671
+169980	Quality factor concept in piezoceramic transformer performance description	10.1109/tuffc.2006.1593382
+170059	A dual-output magnetoelectric gyrator	10.1088/1361-6463/aaf18c
+170063	40 GHz Lumped Element Tunable Bandpass Filters with Transmission Zeros Based on Thin Ba0.25Sr0.75TiO3 (BST) Film Varacto	10.1109/smic.2005.1587989
+175202	Thermal Characterization of Ferroelectric Aluminum Scandium Nitride Acoustic Resonators	10.1109/mems51782.2021.9375203
+176277	Switchable Mechanical Resonance Induced by Hysteretic Piezoelectricity in Ferroelectric Capacitors	10.1109/transducers.2019.8808623
+177343	Frequency agile microwave devices based on Y-Ba-Cu-O/Sr-Ti-O//La-Al-O structure	10.1109/77.919377
+177441	Lateral-wave spurious-modes elimination in switchable ferroelectric BST-on-Si composite FBARs	10.1109/mwsym.2016.7540120
+177631	A finline 60-GHz phase shifter based on a (Ba,Sr)TiO3 ferroelectric thin film	10.1134/1.1467288
+177673	Study of microwave circuits based on Metal-Insulator-Metal (MIM) diodes on flex substrates	10.1109/ectc.2014.6897603
+177706	Tunable high temperature superconductor microstrip resonators	10.1109/mwsym.1993.276731
+177932	High-frequency thin-film piezoelectric transformers	10.1109/fcs.2012.6243690
+177950	Composite ferroelectric fbars that are switchable between the first and second harmonics: experimental demonstration	10.1109/tuffc.2014.006501
+178191	Theoretical investigation of the resonance properties of an active ring made of a ferrite-ferroelectric layered structur	10.1134/s106378421207016x
+178534	Study of the Performance Enhancement of Sc-Doped AlN Super High Frequency Cross-Sectional Lamé Mode Resonators	10.3390/mi14030515
+183151	Electronically switchable bulk acoustic wave resonator based on paraelectric state ferroelectric films	10.1049/el.2011.3006
+185123	Intrinsically switchable contour mode acoustic wave resonators based on barium titanate thin films	10.1109/mwsym.2009.5165640
+185232	Quantized acoustoelectric single electron transport close to equilibrium	10.1063/1.2364451
+186428	Study of High-Q Laterally Excited Bulk Wave Resonator With Smaller Gap-Width Reflectors	10.1109/led.2023.3285813
+186631	Fundamental limits on energy transfer and circuit considerations for piezoelectric transformers	10.1109/pesc.1998.703251
+186684	A DC voltage dependent switchable acoustically coupled BAW filter based on BST-on-silicon composite structure	10.1109/mwsym.2012.6259733
+186860	Experiments on the high efficiency operation of the modified peniotron oscillator	10.1080/00207218908921101
+187286	High frequency thin film ferroelectric acoustic resonators and filters	10.1080/10584580108012811
+187444	Air-gap type TFBAR-based filter topologies	10.1002/mop.10470
+187464	A reflective microwave switch made of Tl-Ca-Ba-Cu-O for signal control applications	10.1109/75.89099
+187491	New equivalent lumped electrical circuit for piezoelectric transformers	10.1109/tuffc.2006.1621508
+187543	Experimental Investigation of a Piezoelectric Ceramic Transformer Using Radial Vibration of Disks Combined with a Coupli	10.1143/jjap.37.2896
+187700	Tunable dielectric resonator with ferroelectricelement	10.1049/el:20010731
+187729	On the nonlinear behavior of a multilayer circular piezoelectric plate-like transformer operating near resonance	10.1109/tuffc.2013.2623
+187807	Ferroelectric thin film acoustic devices with electrical multiband switching ability	10.1038/s41598-017-14895-8
+192882	A 6-GHz XBAR Filter Using Trapezoidal Electrodes Based on LiNbO3 Thin Films	10.1109/lmwt.2025.3529017
+196120	Resonator size effects on the TFBAR ladder filter performance	10.1109/lmwc.2003.815689
+196181	Large signal performance of ferroelectric FBARs	10.1109/mwsym.2012.6259695
+196244	Power-Handling Capability of Superconducting Filters Using Disk- and Ring-Type Bulk Resonators	10.1109/tasc.2014.2377251
+196580	A longitudinal traveling wave piezoelectric transformer	10.1016/j.sna.2019.04.014
+196789	Voltage Controlled GaN-on-Si HFET Power Oscillator Using Thin-Film Ferroelectric Varactor Tuning	10.1109/eumc.2006.281206
+196951	Fast Switching Ferroelectric Materials for Accelerator Applications	10.1063/1.2409151
+197104	Impedance tuner using BST varactors in alumina-based IPD technology	10.1109/eumc.2016.7824527
+197393	FEM based modeling of tunable BAW resonators with Ba0.8Sr0.2TiO3	10.1109/isaf.2017.8000200
+197494	Microwave characterization of ferroelectric thin films for novel compact tunable BST filters
+197496	4D-4 Fabrication of FBAR for GHz Band Pass Filter with AlN Film Grown Using MOCVD	10.1109/ultsym.2006.103
+197505	Parallel connection of piezoelectric transformers	10.1109/pesc.2004.1355385
+197525	Unbalanced device comprised of FBAR resonators	10.1109/ultsym.2012.0018
+197666	Application of nanodimensional barium-strontium titanate films in tunable microwave devices	10.1134/s1063784206100173
+197779	Equivalent circuit and optimum design of a multilayer laminated piezoelectric transformer	10.1109/tuffc.2011.2113
+197786	Piezoelectric Resonator Second Harmonic Cancellation in Class Φ2 Inverters	10.1109/compel52922.2021.9646078
+197821	Multiorder-Cascaded Matching of Coupling Structures for High-Efficiency Phase Locking Between Multiple Magnetrons	10.1109/ted.2024.3392548
+205799	Broadband dielectric spectroscopy of BiFeO3thin film up to Ku band frequency	10.1088/1361-6463/aa6fd1
+206132	Thin-film resonator ladder filter	10.1109/mwsym.1995.405905
+207036	Experimental Verification of a Fractional-Order Wien Oscillator Built Using Solid-State Capacitors	10.1109/mwscas.2018.8624060
+207128	Intrinsically Switchable and Bandwidth Reconfigurable FBAR Filter Employing Electrostriction in Ferroelectric BST	10.1109/mwsym.2018.8439509
+207157	An electrically tunable high-T/sub c/ microwave bandpass filter	10.1109/77.621816
+207544	Several microstrip-based conductor/thin film ferroelectric phase shifter designs using (YBa2Cu3O7-δ,Au)/SrTiO3/LaAlO3 st	10.1080/10584589808208057
+207600	P1H-4 FBAR Characteristics with AlN Film Using MOCVD Method and Ru/Ta Electrode	10.1109/ultsym.2007.358
+207788	Discrete tunable RF-power GaN-BST transistors	10.23919/eumc.2012.6459263
+207794	High temperature superconducting filter with linear phase on LaAlO3 substrates	10.7498/aps.58.4194
+207829	Intrinsically switchable, BST-on-silicon composite FBARs	10.1109/mwsym.2011.5972960
+207913	Design and construction of a multifunction piezoelectric transformer	10.1007/s41779-018-0206-3
+207956	Comparison of Power Density Characteristics among Disk and Plate Shaped Piezoelectric Devices	10.1143/jjap.49.021502
+208128	CPW phase shifter using barium strontium titanate thin film on silicon substrate	10.1109/aps.2003.1220072
+208266	Vertically Stacked Piezoelectric Transformer for High-Frequency Power Amplifier	10.1109/apec43580.2023.10131481
+208439	Tunable Filters Based on Ferroelectrics	10.1080/10584580215469
+208638	Design of HTS Modified Double-Strip Resonator Filter Structure for Transmit Filter Applications	10.1109/tasc.2014.2371043
+208687	A reduced intermodulation distortion tunable ferroelectric capacitor: architecture and demonstration	10.1109/mwsym.2003.1210549
+208786	Ultra-Selective Constant-Bandwidth Electromechanically Tunable HTS Filters	10.1109/mwsym.2006.249727
+208954	Effects of a parallel resistor on electrical characteristics of a piezoelectric transformer in open-circuit transient st	10.1109/tuffc.2007.216
+208962	LOW PASS AND QUAD BAND PASS TUNABLE FILTER BASED ON STUB RESONATORS TECHNIQUE	10.5455/jjcit.71-1557923217
+208965	Transient response analysis of a Rosen-type piezoelectric transformer and its applications	10.1109/tuffc.2005.1516026
+215182	Aluminum Nitride Based Film Bulk Acoustic Resonator With Anchor Column Structure	10.1109/jmems.2023.3243001
+218412	Acoustoconductance in a nonuniform quantum channel	10.1103/physrevb.56.15299
+219121	Intrinsically Switchable Ferroelectric Contour Mode Resonators	10.1109/tmtt.2013.2271756
+219225	A Lithium Niobate Piezoelectric Transformer Resonant High-Voltage Power Source	10.1109/tps.2016.2548427
+219249	Analysis of High-Efficiency Operating Modes for Piezoelectric Resonator-Based DC-DC Converters	10.1109/apec39645.2020.9124577
+219476	Ferroelectric-ferrite tunable phase shifters	10.1109/mwsym.2000.861793
+219484	Compact ferroelectric reflection phase shifters at X-band	10.1109/mwsym.2003.1210550
+219640	Piezoelectric ceramic transformer using radial vibration mode disks	10.1109/ultsym.1998.762297
+219877	Parameter extraction for tunable TFBARs based on BaxSr1-xTiO3	10.1109/mwsym.2009.5165642
+219977	Class E Power Amplifier with Piezoelectric Resonator Output Branch	10.1109/compel52922.2021.9645966
+220138	Synthesis of c-axis oriented AlN thin films on metal layers: Al, Mo, Ti, TiN and Ni	10.1109/ultsym.2002.1193409
+220318	A ferroelectric tunable microstrip Lange coupler for K-band applications	10.1109/mwsym.2000.861794
+220352	Forward-Zero Cycle Closed-Loop Control of Piezoelectric Resonator DC-DC Converters	10.1109/compel53829.2022.9829965
+220368	Room temperature thin film Ba/sub x/Sr/sub 1-x/TiO/sub 3/ Ku-band coupled microstrip phase shifters: effects of film thi	10.1109/mwsym.1999.779865
+220432	Impedance of DC-bias-controlled composite FBARs	10.1109/tuffc.2013.2628
+220484	Morphological investigation of aluminium nitride films on various substrates for MEMS applications	10.1179/174329408x326407
+220513	Effect of Temperature on Impedance Behavior of Insulation Layer in a HTS MEMS Switch for RF Applications	10.1109/tasc.2005.850133
+220916	Design and Characterization of MoO3/Mg/MoO3 Interfaces	10.1109/ted.2020.3015470
+220944	AlN/Al0.8Sc0.2N film S mode lamb wave resonator with spurious mode suppression	10.1063/5.0099896
+220981	Modelling and analysis of radial mode piezoelectric transformers and inductor-less resonant power converters.
+221165	Modeling and Characterization of Radial-mode Disk-type Piezoelectric Transformer for AC/DC Adapter	10.1109/pesc.2005.1581691
+231338	High Figure-of-Merit Film Bulk Acoustic Wave Resonator Based on Al0.87Sc0.13N Film Prepared Using a Novel Dual-Stage Met	10.1109/led.2024.3381172
+232346	Filter-phase shifters based on thin film ferroelectric varactors
+232690	Advancing Lithium Niobate Based Thin Film Devices for 5G Front-Ends	10.1109/mwsym.2019.8700993
+232715	Compact low loss IF balanced bridge filters	10.1109/ultsym.1995.495539
+232832	Active reflectors for high performance lithium niobate on silicon dioxide resonators	10.1109/memsys.2015.7051128
+233080	Piezoelectric transformers	10.1049/el:19880301
+233085	Broadband phase shifter combining high temperature superconductors and ferroelectric thin films	10.1080/10584589508012299
+233182	A reflection-type phase shifter controlled by a piezoelectric transducer	10.1002/mop.25885
+233246	Neural Network-Aided Spurious Modes Optimization Targeting Lithium Niobate MEMS Resonators	10.1109/ims37962.2022.9865277
+233555	Microwave properties of ferroelectric (Ba,Sr)TiO3 varactors at high microwave power	10.1080/10584589908215599
+233807	c-Axiszig-zag polarization inverted ScAlN multilayer for FBAR transformer rectifying antenna	10.1109/ultsym.2017.8092551
+234061	An Intrinsically Switchable, Monolithic BAW Filter Using Ferroelectric BST	10.1109/lmwc.2015.2505623
+234102	Patterning of tunable planar ferroelectric capacitors based on the YBCO/BSTO film structure	10.1088/0953-2048/11/3/006
+234159	Augmented Piezoelectric Resonators for Power Conversion	10.1109/compel52922.2021.9645976
+234161	Integrated ferroelectric millimeter-wave phase shifters with a periodic structure	10.1134/1.2051462
+234178	Improving Power-Handling Capability of 4-Pole HTS Filters by Expanding Line Width of Resonator 2 With Narrow Slits	10.1109/tasc.2012.2234189
+234181	Power-Handling Capability of Superconducting Transmit Bandpass Filter When Number of Bulk Resonators Is Increased	10.1109/tasc.2016.2527695
+234218	Fixed-frequency and frequency-agile (Au,HTS) microstrip bandstop filters for L-band applications	10.1109/77.919366
+234465	Tunable bandpass filters with constant absolute bandwidth	10.1109/isape.2010.5696695
+234600	Analysis of a three-layered piezoelectric ceramic transformer filter	10.1109/81.390262
+234622	Influence of the biasing scheme on the performance of Au/SrTiO3/LaAlO3 thin film conductor/ferroelectric tunable ring re	10.1080/10584589808208056
+234907	Experimental Characterization of the 3rd Order Nonlinearities in Thin Film Parallel-Plate Ferroelectric Varactors	10.1109/mwsym.2007.380012
+235021	Metal micromechanical filter-power amplifier utilizing a displacement-amplifying resonant switch	10.1109/transducers.2013.6627306
+235090	Novel Design of Band-Pass Waveguide Filter With HTS E-Plane Insert	10.1109/tasc.2017.2654350
+235449	Nonlinear Losses and Material Limits of Piezoelectric Resonators for DC-DC Converters	10.1109/apec48139.2024.10509514
+235535	Progress in economically viable phase shifters based on thin ferroelectric films	10.1080/10584580108011953
+243046	Shear Mode Polarity Inverted ScAlN Multilayer for Application to BAW Transformer in Rectifying Antenna	10.1109/ultsym.2019.8926197
+246547	Giant acoustoelectric current in suspended quantum point contacts	10.1103/physrevb.94.235305
+247031	Two-electron correlations and the acoustoelectric current through a quantum dot	10.1103/physrevb.81.073302
+247045	Missing conductivity peak in a surface acoustic wave measurement atν=23	10.1103/physrevb.75.153307
+247605	Tunable composite piezoelectric resonators: A possible “Holy Grail” of RF filters?	10.1109/mwsym.2012.6258361
+247615	Temperature as a limitation to the accuracy of SETSAW devices as quantum standards of current	10.1049/ip-smt:20020744
+248218	Extrinsic loss mechanisms in BST for tunable RF/Microwave passive components	10.1109/isaf.2000.941539
+248253	AgTa0.5Nb0.5O3THIN FILM MICROWAVE COPLANAR WAVEGUIDE TUNABLE CAPACITORS	10.1080/10584580500413624
+248787	A Compact Intrinsically Switchable Filter Bank Employing Multifunctional Ferroelectric BST	10.1109/mwsym.2018.8439700
+248795	LOW VOLTAGE TUNABLE BAND PASS FILTERS USING BARIUM STRONTIUM TITANATE PARALLEL PLATE CAPACITORS	10.1080/10584587.2009.484656
+248796	Tunable Lumped Element Filters With BST Thin-Film Varactors	10.1109/eumc.2008.4751800
+248814	Adhesion layer-bottom electrode interaction during BaxSr1-xTiO3 growth as a limiting factor for device performance	10.1063/1.4730781
+248867	Laterally coupled BAW filters with 5% bandwidth	10.1109/ultsym.2010.5935612
+248922	Parameters and design optimization of the ring piezoelectric ceramic transformer	10.1142/s2010135x15500228
+249441	Experiment research on multilayer piezoelectric transformer	10.1109/spawda.2008.4775844
+249450	Ferroelectric Based Technologies for Accelerators	10.1063/1.3080935
+249468	Tunable Ba 0.5 Sr 0.5 TiO 3 film bulk acoustic resonators using SiO 2 /Mo Bragg reflectors	10.1088/1674-1056/21/10/106801
+249472	Bar piezoelectric ceramic transformers	10.1109/tuffc.2013.2720
+249726	14 GHz Tunable Filters Base on Ferroelectric Films	10.1080/10584580390259362
+249779	An Intrinsically Switchable Balanced Ferroelectric FBAR Filter at 2 GHz	10.1109/ims30576.2020.9223799
+249816	Tunable and switchable resonators and filters based on ferroelectric BST thin films for wireless communications	10.1109/isaf.2015.7172654
+249896	Tunability and loss tangent of ferroelectric films in superconducting resonator	10.1088/0953-2048/11/9/008
+249977	Transformation and Load Parameters of the Disk Piezoelectric Transformer	10.1109/tpel.2015.2430375
+250211	Model for a novel CPW phase shifter	10.1109/mwsym.1995.406243
+250482	Regimes of piezoelectric transformer operation II	10.1088/0957-0233/20/5/055108
+250601	Measurement of effective k/sub t//sup 2/, q, R/sub p/, R/sub s/ vs. Temperature for Mo/AlN FBAR resonators	10.1109/ultsym.2002.1193550
+250745	Investigation of the HTS microstrip filters based on dual-mode ring resonators	10.1109/mikon.1998.737909
+250776	Temperature dependent characteristics of intrinsically switchable ferroelectric composite FBARs	10.1109/mwsym.2015.7167036
+250863	Micromechanics predictions of effective elastic, piezoelectric and dielectric properties of composite piezoelectric film	10.35848/1882-0786/ac8bc3
+250932	A Stacked Radial Mode Lithium Niobate Transformer for DC-DC Conversion	10.1109/compel57542.2024.10613959
+251348	Noncontact excitation of multi-GHz lithium niobate electromechanical resonators	10.1038/s41378-024-00771-9
+251495	A transverse traveling wave piezoelectric transformer	10.1088/1361-665x/ab1945
+256838	Design and Fabrication of 3.5 GHz Band-Pass Film Bulk Acoustic Resonator Filter	10.3390/mi15050563
+259866	Intrinsically switchable ferroelectric bulk acoustic wave filters based on barium strontium titanate thin films	10.1109/ieee-iws.2013.6616782
+260412	Lithium niobate-based laterally excited bulk acoustic resonator with wave-shaped electrodes and its filter	10.1063/5.0249295
+260424	Practical Demonstrations of FR3-Band Thin-Film Lithium Niobate Acoustic Filter Design	10.1109/tuffc.2025.3632215
+265717	Impact of the electrodes on the tunability of paraelectric BST film based FBARs
+265769	A simple nonlinear mBVD model parameter extraction method for intrinsically switchable ferroelectric FBARs
+266244	A 6.2-7.5 GHz tunable bandpass filter with integrated Barium Strontium Titanate (BST) interdigitated varactors utilizing	10.1109/rws.2009.4957432
+266371	Impedance matching for underwater piezoelectric transducers using piezoelectric transformer	10.1109/ibcast.2013.6512170
+266416	A compact ferroelectric phase shifter using lumped-element quarter-wave-length transmission lines	10.1109/rawcon.2003.1227954
+266557	A theoretical study of thermal management of FBAR considering thickness- and temperature-dependent thermal conductivity 	10.1063/5.0106963
+266811	Un-cooled resonant IR detectors based on Barium Strontium Titanate switchable FBARs	10.1109/eumc.2015.7345921
+266820	Tunable microwave filters with controlled ferroelectric capacitors	10.1134/s1063785013090241
+266924	An advanced design of piezoelectric ceramic transformer for high voltage source	10.1109/ultsym.1989.67029
+267093	A tunable capacitor using an immiscible bifluidic dielectric	10.1109/mwsym.2004.1339108
+267565	Hairpin bandpass filter with tunable center frequency and tunable bandwidth based on screen printed ferroelectric varact	10.1109/eumc.2016.7824621
+267645	Double-sided Tl2Ba2Ca2Cu3O10 thin films based high temperature superconducting filter operating above 100 K	10.1063/1.4894735
+267694	New phase shifters and phased antenna array designs based on ferroelectric materials and CTS technologies	10.1109/mwsym.2001.966883
+267761	Effect of pre-deposition RF plasma etching on wafer surface morphology and crystal orientation of piezoelectric AlN thin	10.1109/tuffc.2014.006742
+267999	Quality of ferroelectric capacitors used in tunable microwave filters	10.1134/s1064226911050147
+268015	Self-packaged SISL dual-band BPF using a new quadruple-mode resonator	10.1049/el.2016.1076
+268147	Switchable and tunable film bulk acoustic resonator fabricated using barium strontium titanate active layer and Ta2O5/Si	10.1063/1.4960361
+268162	Modeling of the dual-output piezoelectric transformer operating at thickness shear vibration mode	10.1109/isaf.2004.1418377
+268223	Silicon Bulk Micromachined High Q Film Bulk Acoustic Resonator Devices with Mo/AlN/Mo Structures	10.1080/10584580590899289
+268234	Discussion of millimeter wave FBAR with very thin AlN film fabricated using MOCVD method	10.1109/ultsym.2009.5441657
+268647	AC CONDUCTIVITY AND DIELECTRIC PROPERTIES OF Al2O3 THIN FILMS
+268889	Design and Simulation of a Tunable Multilayer Lange Coupler	10.1080/10584580210837
+269261	AC-DC converter with worldwide range input voltage by series and parallel piezoelectric transformer connection	10.1109/pesc.2004.1355253
+269340	Physics-based large-signal modeling of intrinsically tunable and switchable ferroelectric FBARs	10.1109/mwsym.2014.6848610
+269580	High-Performance Film Bulk Acoustic Resonator and Filter Based on an Al0.8Sc0.2N Film Prepared by a Low-Temperature Stag	10.1109/ted.2024.3508659
+269952	Sputter technique for deposition of AlN, ScAlN, and Bragg reflector thin films in mass production	10.1109/ultsym.2017.8092612
+269978	Design of a New Step-like Frame FBAR for Suppression of Spurious Resonances
+270070	High-Q film bulk acoustic resonator with high quality AlN film based on transfer method	10.1088/1402-4896/ad6719
+279828	Thin film bulk acoustic wave resonators tuning from first principles	10.1063/1.4807648
+279987	A Laterally Excited Bulk Acoustic Wave Resonator towards High Figure-of-Merit in Radio-Frequency Applications	10.1109/imws-amp54652.2022.10107320
+280024	Studying Laterally Excited Higher-Order Plate Mode Spectrum towards Design of Spurious-Free Sub-6GHz XBARs	10.1109/ius51837.2023.10306724
+280090	Extracting mechanical Q factor of the pure AlN, ScAlN, and ZnO films without etching substrate	10.1109/ius46767.2020.9251667
+280303	Frequency-switchable polarity-inverted BAW resonators based on electric-field-induced piezoelectric PMN-PT/PZT epitaxial	10.1063/1.5092753
+280350	A High-Selectivity 11.9-GHz Filter Realized in a Periodically Poled Piezoelectric AlScN Film	10.1109/lmwt.2025.3581841
+280380	Laterally Excited Bulk Acoustic Resonators with Convex Interdigital Electrodes towards SHF Applications	10.1109/ic-mam60575.2024.10539035
+286556	High-K2 eff High Frequency BAW Resonators Based on Single-Crystal Polarity-Inverted AlxSc1-xN Piezoelectric Films	10.1109/uffc-js60046.2024.10793833
+287365	Design and experiments of auto-resonant peniotron oscillator	10.1117/12.2301413
+287402	Performance limitation of a tunable resonator with a ferroelectric capacitor	10.1109/mwsym.2000.861796
+287416	Tunable superconducting band-stop filters	10.1109/mwsym.1998.705168
+287426	Simulation and fabrication of BST FBAR resonator	10.23919/ropaces.2018.8364296
+287552	Tunable microstrip resonators with ferroelectric capacitors	10.3103/s0735272710080042
+287560	High Qm×K2t intrinsically switchable BST thin film bulk acoustic resonators	10.1109/mwsym.2017.8059101
+287723	Surface Micromachining Process for the Integration of AlN Piezoelectric Microstructures
+287726	Step-down transformer utilizing the piezoelectric transversal effect	10.1002/(sici)1520-6440(199812)81:12<23::aid-ecjc3>3.0.co;2-s
+287813	Full integrated process to manufacture RF-MEMS and MMICs on GaN/Si substrate	10.1017/s1759078710000474
+287828	Construction of a low-frequency high-power piezoelectric transformer with a specified step-up voltage transformation rat	10.7567/jjap.54.067301
+287902	Piezotransformer with ring-dot-shape for easy heat radiation and high efficiency power	10.1109/isaf.2011.6014159
+288390	3-Phase Inverter Using Frequency Divide Function of Ferro-Resonant Circuit.	10.3379/jmsjmag.15.517
+288999	Analysis of piezoelectric transformer by using finite element method and equivalent-circuit considering load variation	10.1109/ultsym.2001.991663
+289185	A Method for Extracting Mechanical Q Factor of the Piezoelectric Film without Etching Substrate	10.1109/ultsym.2019.8926088
+289209	YBa2Cu3O7-x/SrTiO3//LaAlO3 heterostructures obtained by injection MOCVD	10.1080/10584580008222279
+289575	Microwave phase shifter with planar capacitors using strontium titanate films	10.1134/1.1262653
+289614	Modal FEM Analysis of XBAR	10.1109/ius51837.2023.10306456
+289621	Comparison of barium strontium titanate varactors on magnesium oxide and alumina substrates	10.1109/wamicon.2011.5872902
+289718	Tuneable Two-Pole One-Dielectric-Resonator Filter with Elliptic Characteristics	10.1080/10584580490895581
+289739	Intrinsically Switchable Miniature Ferroelectric Stacked Crystal Filters	10.1109/mwsym.2019.8700965
+289757	High-Q tunable YBCO disk resonator filters for transmitter combiners in radio base stations	10.1109/mwsym.1998.689393
+289780	A compact ferroelectric tunable bandpass filter with flexible frequency responses	10.1109/icwits.2012.6417702
+289822	The Design, Fabrication and Measurement of Tapped Microstrip “T”-Resonator Using MEMS Switch High-TC Superconductor	10.1063/1.1774635
+289865	Piezoelectric Transformers Model Parameters Extraction Based on Time Domain Measurements	10.1109/apec.2006.1620748
+290040	Efficient Waveform Preservation of Discrete Spectrum Signals With Multilayered Piezoelectric Transformer	10.1109/tpel.2013.2284052
+290074	A hybrid phase shifter circuit based on TlCaBaCuO superconducting thin films	10.1109/22.372102
+290327	DIELECTRIC RESONATORS LOADED BY FERROELECTRIC VARACTORS FOR TUNABLE Ka BAND FILTER	10.1080/10584580601085446
+290452	A New Ferroelectric Varactor Shunt Switch for Microwave and Millimeterwave Reconfigurable Circuits	10.1515/freq.2005.59.1-2.37
+290661	Analysis of large-signal and small-signal instabilities in piezoelectric transformers driving cold cathode fluorescent l	10.1109/apec.2004.1296062
+291176	A Fast Thermo-Piezoelectric Finite Element Model of 3D Transient FBAR Dynamics Under Large RF Signal	10.1109/ultsym.2018.8580132
+291231	Power Handling Capability of Ferroelectric Film Varactors and Tunable Microwave Devices	10.1109/mwsym.2006.249462
+291329	High-Frequency Power Amplifier Using a Piezoelectric Transformer with Scalable Voltage Gain	10.1109/compel52896.2023.10221111
+291408	Large-Signal Characterization of Piezoelectric Resonators for Power Conversion	10.1109/apec48139.2024.10509141
+291765	Modelling of tuneable acoustic resonators based on BSTO films with induced piezoelectric effect	10.1109/eumc.2007.4405181
+294837	A High Q 6.203 GHz Laterally-excited Bulk Acoustic Resonator with Reflective Grids	10.1109/ius51837.2023.10307036
+303834	Intrinsically switchable thin film ferroelectric resonators utilizing electric field induced piezoelectric effect	10.1109/ieee-iws.2013.6616787
+303875	Switched Mode Thin Film Bulk Acoustic Wave Resonators	10.1109/mwsym.2019.8700959
+304081	Reconfigurable Transfer Function BST Acoustic Wave Lumped Element Resonator Filters	10.23919/eumc50147.2022.9784219
+304153	In-Plane Bulk Acoustic Resonators Using 50nm-Thick Nano-Laminated Ferroelectric Hf0.5Zr0.5O2	10.1109/transducers50396.2021.9495745
+304417	Aluminum Scandium Nitride for mm-Wave Acoustic Filtering: Challenges and Outlook	10.1109/eftf/ifcs57587.2023.10272126
+309811	The effect of a magnetic field on the acoustoelectric current in a narrow channel	10.1088/0953-8984/13/20/103
+310024	Acoustoelectric charge transport in quasi-one-dimensional systems	10.17863/cam.7051
+310859	In-plane magnetic field effect on hole cyclotron mass andgzfactor in high-mobility SiGe/Ge/SiGe structures	10.1103/physrevb.90.125436
+311591	Y-junction splitting spin states of a moving quantum dot	10.1103/physrevb.86.121301
+313103	Screening, Nonadiabaticity, and Quantized Acoustoelectric Current	10.1023/a:1004679009078
+313906	Modelling of tunable bulk acoustic resonators and filters with induced piezoelectric effect in BSTO film in a wide tempe	10.1109/eurcon.2009.5167605
+328099	Switchable FBAR based on paraelectric films	10.23919/eumc.2010.5616603
+328498	Phenomenological Circuit Modeling of Ferroelectric-Driven Bulk Acoustic Wave Resonators	10.1109/tmtt.2021.3130609
+328499	Al0.8Sc0.2N film-based BAW filters using transfer process for Wi-Fi6 applications	10.1063/5.0243234
+328758	GHz BAW Piezoelectric Transformers with High Voltage Gain using the Combination of High and Low Dielectric Constant Thin	10.1109/ius46767.2020.9251634
+329147	Near-Spurious-Free 6.5 GHz XBARs With Dimension-Matched and Response-Averaged Electrodes	10.1109/jmems.2025.3577619
+335240	8 GHz microwave filters based on bulk acoustic waves in piezoelectric AlN thin films	10.1109/isaf.2002.1195889
+336287	Tunable BaxSr1-xTiO3 FBARs based on SiO2/W Bragg reflectors	10.1109/mwsym.2010.5517889
+336334	Wide-range tunable Ba0.7Sr0.3TiO3 films capacitors on LiNbO3 substrates	10.35848/1882-0786/ac7632
+337451	Silicon substrate integration of BST based tunable TFBARs using all-dielectric SiO2/AlN Bragg reflectors	10.1109/smic.2010.5422942
+340966	Electrically Tunable Bulk Acoustic Filters with Induced Piezoelectric Effect in BSTO Film	10.1109/eumc.2008.4751801
+352185	Acoustic Confinement in XBARs	10.1109/uffc-js60046.2024.10793999
+360015	MOD deposited thin film BST based bulk acoustic wave resonators	10.1109/isaf.2012.6297726
+360037	Intrinsically switchable bulk acoustic wave resonators based on paraelectric films	10.1109/eumc.2014.6986441
+360814	Self-Standing FBAR Transformer based on Shear Mode Zig-zag ScAlN Multilayer for Rectenna Application	10.1109/ius46767.2020.9251481
+360820	c-Axis oriented ScAlN/SiO2 multilayer BAW transformer for rectifying antenna applications	10.1109/ius46767.2020.9251603
+360899	Switchable and tuneable high-performance acoustic modes in the L-X band using ferroelectric thin film on sapphire	10.1038/s41378-025-01080-5
+361279	High-K2eff High Frequency BAW Resonators Based on Single-Crystal Polarity-Inverted AlxSc1-xN Piezoelectric Films	10.1109/uffc-js60046.2024.10793833
+361297	XBAR Filter Technologies for Wi-Fi Applications	10.1109/ius62464.2025.11201436
+361410	Zig-Zag ScAlN 12-Layer for Shear Mode BAW Transformer Application in Rectenna	10.1109/tuffc.2025.3546780
+370043	High-q thin film bulk acoustic wave resonator using highly [111]-oriented aluminum electrode	10.1109/ultsym.2005.1602832
+370288	Characterization of nanomechanical and piezoelectric properties of AlN thin film for thin film bulk acoustic wave resona	10.1117/12.668203
+371394	8 GHz microwave filters based on bulk acoustic waves in piezoelectric AlN thin films	10.1109/isaf.2002.1195889
+371519	Electrical characterization of thin film ferroelectric capacitors
+371626	Smearing of quantum states and giant oscillations of the acoustoelectric current in a quantum channel	10.1088/0953-8984/9/40/006
+371837	Role of Si-doped Al0.3Ga0.7As layers in the high-frequency conductivity of GaAs/Al0.3Ga0.7As heterostructures under cond	10.1134/1.1766376
+371915	Switchable and Tunable Ferroelectric Devices for Adaptive and Reconfigurable RF Circuits.
+372310	Giant oscillations of the acoustoelectric current in a quantum channel	10.1088/0031-8949/1997/t69/064
+373906	Nonlinear absorption of surface acoustic waves by composite fermions	10.1209/epl/i2001-00343-4
+377524	A chain matrix model for an acoustically coupled, lead zirconate titanate core, electrical transformer	10.1121/1.401872
+378079	Demonstration of Microwave Harvesting Through Pyroelectricity in Cryogenic Conditions: A Quantum-to-Experimental Approac	10.1109/lmwt.2024.3391214
+381140	MI017 - Integrated microwave frequency tunable bandpass filter using barium strontium titanate varactors	10.1109/isaf.2008.4693757
+394402	Enhanced Piezoelectric $\mathrm{AL}_{1-\mathrm{X}}\mathrm{SC}_{\mathrm{X}}\mathrm{N}$ RF-MEMS Resonators for Sub-6 GHz R	10.1109/mems46641.2020.9056296
+394587	A Fast Approach for the Structural Design of Frame-Like Fbar Based on 2d Plate Theory	10.1109/spawda48812.2019.9019305
+406833	Towards bulk acoustic wave filters at Ka-band	10.1109/imws3.2011.6061872
+407532	Quality Factor Enhancement of Laterally-excited Bulk Acoustic Resonators with Reflectors	10.1109/ius51837.2023.10307348
+407742	Temperature and Bias-Dependent Switchability and Tuneability of Very High-Quality Factor GHz Resonators	10.1109/mems58180.2024.10439480
+408059	Miniature High-Coupling Lithium Niobate Thin Film Bulk Acoustic Wave Resonators at 10-30 GHz	10.1109/ims40360.2025.11103794
+408197	All-Oxide Varactor Electromechanical Properties Extracted by Highly Accurate Modeling Over a Broad Frequency and Electri	10.1109/tuffc.2021.3070749
+408813	High performance BAW resonators with improved AlN thin films quality based on BaF2 buffer layer	10.1063/5.0245758
+408868	Impact of a Trap-Rich Layer on the Performance of D-BAW Resonators	10.1109/uffc-js60046.2024.10794104
+408891	Aluminium Scandium Nitride Thin Film BAW Resonators (FBAR) for 5G Applications	10.52783/jes.3002
+409000	Advanced AlN-based bulk acoustic wave filters on trap-rich/Si substrate	10.1088/1402-4896/adc34a
+409014	2D α-In2Se3 Flakes for High Frequency Tunable and Switchable Film Bulk Acoustic Wave Resonators	10.1002/aelm.202400498
+424065	Transport d'un électron unique dans des nanostructures	10.70675/b2bfaac2ze967z4cbdzac87z44b1be19dfe7
+424354	A tunable ferroelectric based unreleased RF resonator	10.48550/arxiv.1905.05903
+428232	Interaction of a quantum Hall system with waveguide elastic modes	10.1063/1.593741
+428546	Roughness effect on electron transport through quantum wires	10.1002/pssc.200776544
+428598	Effect of spin-orbit interaction on the quenching of the acoustoelectric current in a quasi-one-dimensional channel	10.1103/physrevb.73.085303
+429922	Commensurability oscillations in the surface-acoustic-wave-induced acoustoelectric effect in a two-dimensional electron 	10.1103/physrevb.71.241301
+432452	Electron-quantum-optics experiments at the single particle level	10.70675/304250f3ze275z4ef5zaa63z54d19150d5aa
+432524	Ondes acoustiques de surface comme banc d'essai pour les qubits volants d'électrons
+439220	Towards a High Quality Factor DC Electric Field Switchable Barium Strontium Titanate Solidly Mounted Resonator	10.1557/proc-1199-f06-16
+475543	Linearity Measurements of Intrinsically Switchable BST FBAR Filters	10.23919/eumc.2018.8541805
+515201	Effect of growth conditions on microstructure of BiFeO 3-0 . 33 BaTiO 3 films and performance of bulk acoustic wave reso	10.1063/1.4866420
+515561	Fabrication of electronically switchable and tunable bulk acoustic wave resonators with graphene electrodes	10.25560/68035
+516066	ScAlN-Based Bulk Acoustic Wave Technology for 5G Filtering Applications	10.1109/edtm61175.2025.11041690
+516098	Physics Based Modeling of Electrostriction Based BAW Resonators	10.1109/ims19712.2021.9574949
+516409	Porous silicon based Bulk Acoustic Wave device using Barium Strontium Titanate thin film	10.1109/isaf51494.2022.9870155
+516492	SPST Acoustic Switch Based on Poled Ferroelectrics	10.1109/ims40175.2024.10600205
+516523	Hybrid integration of BAW resonators with an on-chip inductor to improve the stopband rejection of the N78 band filter	10.1002/mop.34238
+516578	Hybrid Frequency-time Domain Analysis of Bulk Acoustic Wave Circulator	10.1109/nems51815.2021.9451529
+518751	Fabrication of Bulk Acoustic Wave Resonator with Multilayer Graphene Electrode	10.1002/pssb.202400638
+518757	A Ferroelectric Acoustic Quadrature Amplitude Modulation Circuit	10.1109/tmtt.2025.3649367
+519071	Phonon Trapping Lateral Field Excited Suspended Bulk Acoustic Wave Resonators (XBARs)
+519126	Laterally Excited Bulk Acoustic Wave (LBAW) X-Cut Lithium Niobate Resonators	10.1109/eftf/ifcs64367.2025.11194602
+519867	Thermal Optimization of High-Power-Handling Bulk Acoustic Wave Filters via Acoustic-Electromagnetic-Thermal Multi-Physic	10.1109/ius62464.2025.11201374
+520225	Unveiling the Dispersive Nature of Periodically Poled Al(Sc)N-Based Bulk Acoustic Wave Resonators	10.1109/ted.2026.3663129
+562398	Bulk acoustic wave transducers and resonators based on AlN thin films	10.1109/ultsym.2009.5441496
+573661	Dual-Band Decoupling Between Extremely Closely Spaced PIFAs Based on LC Resonator	10.1109/tap.2025.3587884
+578944	Effect of a middle layer on piezoelectric plate transformer	10.1109/spawda.2013.6841114
+580163	Numerical Simulation and Experimental Verification of Mechanical Displacements in Piezoelectric Transformer	10.1002/adts.202401232
+604516	Precision Engineering of SiO2/Air Periodic Nanocavity Wafers for Integrated Optoelectronic Systems	10.1109/ius62464.2025.11201454
+605007	Visualization of energy trapping and loss in 2.6 GHz FBARs with novel core-embedded frame	10.1109/ius62464.2025.11201295
+613644	Reconfigurable AlScN FBAR Resonators and Filters Enabled by Ferroelectric Switching	10.1109/ius62464.2025.11201658

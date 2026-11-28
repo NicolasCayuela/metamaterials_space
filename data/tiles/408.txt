@@ -1,0 +1,918 @@
+7321	Optimal Sizes of Dielectric Microspheres for Cavity QED with Strong Coupling	10.1103/physreva.67.033806
+8362	Analytical Expression of Average Power-Coupling Coefficients for Estimating Intercore Crosstalk in Multicore Fibers	10.1109/jphot.2012.2221085
+9162	Low-Power Design of a Self-powered Piezoelectric Energy Harvesting System With Maximum Power Point Tracking	10.1109/tpel.2011.2172960
+11166	On the efficiencies of piezoelectric energy harvesting circuits towards storage device voltages	10.1088/0964-1726/16/2/031
+11616	Polymorphism in AB13 Nanoparticle Superlattices:  An Example of Semiconductor-Metal Metamaterials	10.1021/ja050510z
+13406	Structural diversity in binary superlattices self-assembled from polymer-grafted nanocrystals	10.1038/ncomms10052
+14874	Polymorphism in AB(13) nanoparticle superlattices: an example of semiconductor-metal metamaterials.	10.1021/ja050510z
+16952	Active Piezoelectric Energy Harvesting: General Principle and Experimental Demonstration	10.1177/1045389x08098195
+17927	The effect of complex coupling coefficients on distributed feedback lasers	10.1109/jqe.1982.1071364
+24784	Bistable Magnetoresistance Switching in Exchange-Coupled CoFe2O4-Fe3O4 Binary Nanocrystal Superlattices by Self-Assembly	10.1021/nn3052617
+24790	Studies of Liquid Crystalline Self-Assembly of GdF3 Nanoplates by In-Plane, Out-of-Plane SAXS	10.1021/nn203049t
+25928	Comparison between four piezoelectric energy harvesting circuits	10.1007/s11465-009-0031-z
+27028	Polymorphism in Self-Assembled AB6 Binary Nanocrystal Superlattices	10.1021/ja108708v
+28036	Plasmonic Supercrystals.	10.1021/acs.accounts.9b00213
+32129	Observation of an AB Phase in Bidisperse Nanocrystal Superlattices	10.1002/cphc.200400382
+42846	Advanced Boundary Control of Inverters Using the Natural Switching Surface: Normalized Geometrical Derivation	10.1109/tpel.2008.2005378
+43716	Reduction of effective linewidth enhancement factor alpha /sub eff/ of DFB lasers with complex coupling coefficients	10.1109/68.141957
+49926	A Nail-Size Piezoelectric Energy Harvesting System Integrating a MEMS Transducer and a CMOS SSHI Circuit	10.1109/jsen.2019.2941180
+51345	Optimized Resonators for Piezoelectric Power Conversion	10.1109/ojpel.2021.3067020
+52748	Robust Adaptive Beamforming Against Mutual Coupling Based on Mutual Coupling Coefficients Estimation	10.1109/tvt.2017.2714459
+58006	Softness- and Size-Dependent Packing Symmetries of Polymer-Grafted Nanoparticles.	10.1021/acsnano.0c00668
+58443	Power Management Circuit for Wireless Sensor Nodes Powered by Energy Harvesting: On the Synergy of Harvester and Load	10.1109/tpel.2018.2885827
+59353	Assembly of planar chiral superlattices from achiral building blocks	10.1038/s41467-022-31868-2
+60649	Applications of Ferro-Nanofluid on a Micro-Transformer	10.3390/s100908161
+62137	Direction of Arrival Estimation and Robust Adaptive Beamforming With Unfolded Augmented Coprime Array	10.1109/access.2020.2968956
+63825	2D Freestanding Janus Gold Nanocrystal Superlattices	10.1002/adma.201900989
+64962	Coupling coefficient modulation of waveguide grating using sampled grating	10.1109/68.329645
+65187	Simulative study of raised cosine impulse function with Hamming grating profile based Chirp Bragg grating fiber	10.1515/joc-2021-0062
+66853	Corrigendum to “Analysis of the Coupling Coefficient in Inductive Energy Transfer Systems”	10.1155/2016/5929347
+68591	Dependence of spectral linewidth on cavity length and coupling coefficient in DFB laser	10.1049/el:19880415
+68594	Spectral characteristics of distributed feedback laser diodes with distributed coupling coefficient	10.1109/50.365207
+68813	Understanding and tailoring ligand interactions in the self-assembly of branched colloidal nanocrystals into planar supe	10.1038/s41467-018-03550-z
+68830	Two-dimensional gold trisoctahedron nanoparticle superlattice sheets: self-assembly, characterization and immunosensing 	10.1039/c7nr09443d
+69392	A 32nA Fully Autonomous Multi-Input Single-Inductor Multi-Output Energy-Harvesting and Power-Management Platform with 1.	10.1109/isscc42614.2022.9731732
+70303	Frequency tuning of piezoelectric energy harvesters thanks to a short-circuit synchronous electric charge extraction	10.1088/1361-665x/aaf0ea
+73165	Binary superlattices of nanoparticles: self-assembly leads to "metamaterials".	10.1002/anie.200301704
+74118	Derivation of an Analytical Expression for the Power Coupling Coefficient for Offset Launch Into Multimode Fiber	10.1109/jlt.2009.2034475
+74141	A Compact 3-30-GHz 68.5-ps CMOS True-Time Delay for Wideband Phased Array Systems	10.1109/tmtt.2020.3023710
+76216	Single-Stage 48 V/1.8 V Converter With a Novel Integrated Magnetics and 1000 W/in3 Power Density	10.1109/tie.2023.3310020
+77183	Synchronous extraction circuit with self-adaptive peak-detection mechanical switches design for piezoelectric energy har	10.1016/j.apenergy.2018.09.051
+79343	Synchronized bias-flip interface circuits for piezoelectric energy harvesting enhancement: A general model and prospects	10.1177/1045389x16642535
+82533	Coupling coefficients in gain-coupled DFB lasers: inherent compromise between coupling strength and loss	10.1109/68.93871
+82809	Second-Order Cone Programming (SOCP) Model for Three Phase Optimal Power Flow (OPF) in Active Distribution Networks	10.1109/tsg.2023.3241216
+85310	Variation of coupling coefficients by sampled gratings in complex coupled distributed-feedback lasers	10.1109/2944.401213
+85320	Transfer functions of a transformer at different values of coupling coefficient	10.1049/iet-cds.2015.0147
+87915	Method for calculating the coupling coefficient in step-index optical fibers.	10.1364/ao.46.001477
+89184	Energy harvesting based routing protocol for underwater sensor networks	10.1371/journal.pone.0219459
+90847	3D Directed Self-Assembly of Peptide Nanowires into Micron-Sized Crystalline Cubes with Nanoparticle Joints	10.1002/anie.201004716
+93515	Calculation of the coupling coefficient in strained step index plastic optical fibers.	10.1364/ao.47.004935
+96433	Adaptive Radar Detection and Bearing Estimation in the Presence of Unknown Mutual Coupling	10.1109/tsp.2023.3259551
+96521	LAPAREX-An Automatic Parameter Extraction Program for Gain- and Index-Coupled Distributed Feedback Semiconductor Lasers,
+96565	Measurement Techniques and Challenges of Wireless LC Resonant Sensors: A Review	10.1109/access.2023.3309300
+102491	High power operation of phase-shifted DFB lasers with amplitude modulated coupling coefficient	10.1109/islc.1992.763644
+102905	2-D DOA and mutual coupling coefficient estimation for arbitrary array structures with single and multiple snapshots	10.1016/j.dsp.2016.03.011
+103249	All-Perovskite Multicomponent Nanocrystal Superlattices	10.1021/acsnano.3c13062
+106334	A study on the coupling coefficients for multi-core fibers	10.1016/j.ijleo.2015.12.021
+106385	Mixed rectilinear sources localization under unknown mutual coupling	10.1016/j.jfranklin.2019.01.019
+106412	Magnetic Integration Into a Silicon Carbide Power Module for Current Balancing	10.1109/tpel.2019.2899393
+106835	Tunable assembly of truncated nanocubes by evaporation-driven poor-solvent enrichment	10.1038/s41467-019-12237-y
+109645	Integrated III-V Bragg Gratings for Arbitrary Control Over Chirp and Coupling Coefficient	10.1109/lpt.2008.2004780
+110013	Planar Inductors Using NiZn Ferrite Thin Plates And The Application To High-freouency Dc-to-dc Converters	10.1109/20.281146
+110056	Ray optics determination of the DFB coupling coefficient in separate confinement and multiquantum-well laser structures	10.1109/3.272054
+110089	Coupled modes, frequencies and fields of a dielectric resonator and a cavity using coupled mode theory.	10.1016/j.jmr.2013.10.016
+110114	A Low Complexity Algorithm for Direction of Arrival Estimation With Direction-Dependent Mutual Coupling	10.1109/lcomm.2019.2950029
+113991	Bandwidth equalization of purely phase-sampled fiber Bragg gratings for broadband dispersion and dispersion slope compen	10.1364/opex.12.005595
+114047	Bidirectional Q-Z-Source DC Circuit Breaker	10.1109/tpel.2022.3153889
+115942	Circuit Techniques for High Efficiency Piezoelectric Energy Harvesting	10.3390/mi13071044
+115961	Modeling and implementation of nonlinear boost converter using local feedback deep recurrent neural network for voltage 	10.1002/cta.3143
+115968	An Improved Rectifier Circuit for Piezoelectric Energy Harvesting from Human Motion	10.3390/app11052008
+118093	Coupling coefficients for trapezoidal gratings	10.1109/3.86
+118102	Study of thin film micro transformer with high operating frequency and coupling coefficient	10.1109/20.281137
+118104	Threshold and above-threshold analysis of corrugation-pitch-modulated DFB lasers with inhomogeneous coupling coefficient	10.1049/ip-opt:19971345
+118113	General expressions and physical origin of the coupling coefficient of arbitrary tuned coupled electromagnetic resonator	10.1063/1.4935634
+122139	Piezoelectric Materials for the DC-DC Converters Based on Piezoelectric Resonators	10.1109/compel52922.2021.9645999
+122606	Wireless interrogation techniques for sensors utilizing inductively coupled resonance circuits	10.1016/j.proeng.2010.09.086
+124883	Piezoelectric vibration energy harvesting: A connection configuration scheme to increase operational range and output po	10.1177/1045389x16682846
+127319	Distributed feedback coupling coefficient in diode lasers with metallized gratings	10.1109/68.59328
+127331	Coupled-Mode Theory of Multipath Interference in Quasi-Single Mode Fibers	10.1109/jphot.2014.2387260
+127371	Multiple-wavelength distributed-feedback laser arrays with high coupling coefficients and precise channel spacing.	10.1364/ol.42.001800
+127391	Development of an expression for the output voltage ripple of the DC-DC boost converter circuits by using particle swarm	10.1016/j.measurement.2020.107694
+127392	Coupled Inductors With an Adaptive Coupling Coefficient for Multiphase Voltage Regulators	10.1109/tpel.2022.3203855
+127396	A Novel PCB-Embedded Coupled Inductor Structure for a 20-MHz Integrated Voltage Regulator	10.1109/jestpe.2022.3194133
+129699	An Improved Self-Powered H-Bridge Circuit for Voltage Rectification of Piezoelectric Energy Harvesting System	10.1109/jeds.2020.3025554
+129701	Characterization the influences of diodes to piezoelectric energy harvester	10.1080/19475411.2018.1454532
+131752	Ideal mode expansion for planar optical waveguides: application to the TM-TM coupling coefficient for grating structures	10.1364/josaa.7.000636
+132374	A High Frequency High Efficiency GaN Based Bi-Directional 48V/12V Converter with PCB Coupled Inductor for Mild Hybrid Ve	10.1109/wipda.2018.8569067
+135529	Development of a Quick Dynamic Response Maximum Power Point Tracking Algorithm for Off-Grid System With Adaptive Switchi	10.1115/1.4007852
+137553	Multi-Phase Inductor Coupling Scheme with Balancing Winding in VRM Applications	10.1109/apex.2007.357596
+137559	Investigation of electrical and magnetic properties of ferro-nanofluid on transformers	10.1186/1556-276x-6-264
+137610	A Transfer Function Based Calculation Method for Radio Frequency Interference	10.1109/temc.2019.2912361
+137617	Core Size Scaling Law of Two-Phase Coupled Inductors - Demonstration in a 48-to-1.8 V Hybrid Switched-Capacitor MLB-PoL 	10.1109/apec43599.2022.9773645
+137622	Matrix Coupled All-in-One Magnetics for PWM Power Conversion	10.1109/compel52922.2021.9645954
+138069	Supercrystallographic Reconstruction of 3D Nanorod Assembly with Collectively Anisotropic Upconversion Fluorescence.	10.1021/acs.nanolett.0c02779
+140282	Vibration Based Piezoelectric Energy Harvesting Utilizing Bridgeless Rectifier Circuit	10.17576/jkukm-2016-28-10
+140303	A Sub-μ A Stand-By Current Synchronous Electric Charge Extractor for Piezoelectric Energy Harvesting	10.1145/2700244
+140309	Short Circuit Synchronous Electric Charge Extraction (SC-SECE) Strategy for Wideband Vibration Energy Harvesting	10.1109/iscas.2018.8351559
+140936	26.7 An Impedance-Transforming N-Path Filter Offering Passive Voltage Gain	10.1109/isscc42613.2021.9365778
+143385	A numerical study of the coupling coefficients for pot core transformers	10.1109/20.376237
+143413	A High Coupling Coefficient and Symmetric Transformer Based on TSV	10.1109/tcpmt.2024.3503561
+143428	High-Power Single-Longitudinal-Mode DFB Semiconductor Laser Based on Sampled Moiré Grating	10.1109/lpt.2019.2906562
+143439	Modeling and Analysis of TSV Noise Coupling Effects on RF LC-VCO and Shielding Structures in 3D IC	10.1109/temc.2018.2800120
+143441	Modulated Coupled Inductor for Input-Serial-Output-Parallel Dual-Active-Bridge Converter	10.1109/tie.2021.3088364
+143458	Dynamic Coupling Strategy for Interdependent Network Systems Against Cascading Failures	10.1109/tnse.2023.3245105
+143460	Joint Range and Angle Estimation by FDA-MIMO Radar With Unknown Mutual Coupling	10.1109/taes.2022.3230383
+144321	Double-Lattice Packing of Pentagonal Gold Bipyramids in Supercrystals with Triclinic Symmetry	10.1002/adma.202200883
+146195	An Impedance-Transforming N-Path Filter Offering Passive Voltage Gain	10.1109/isscc42613.2021.9365778
+146443	dSPACE Controller-Based Enhanced Piezoelectric Energy Harvesting System Using PI-Lightning Search Algorithm	10.1109/access.2018.2888912
+148948	Dynamic switching conversion for piezoelectric energy harvesting systems	10.1109/icsens.2008.4716535
+149638	Transformer topologies for mmW integrated circuits	10.23919/eumc.2009.5296187
+149646	Surface emission from episide-down short distributed-feedback quantum cascade lasers.	10.1364/oe.16.011920
+149657	Sparse Bayesian Learning for DOA Estimation with Mutual Coupling	10.3390/s151026267
+149723	A bionic point-source polarisation sensor applied to underwater orientation	10.1017/s0373463321000308
+150020	Coupling coefficient of gain-guided lasers	10.1364/ao.23.002231
+150756	Pushing the Frontiers: Artificial Intelligence (AI)-Guided Programmable Concepts in Binary Self-Assembly of Colloidal Na	10.1002/advs.202501000
+152924	A Novel Medium Access Policy Based on Reinforcement Learning in Energy-Harvesting Underwater Sensor Networks	10.3390/s24175791
+156207	Influence of a nonuniform coupling coefficient on the static and large signal dynamic behavior of Bragg-detuned DFB lase	10.1109/50.661370
+156217	Measuring Coupling Coefficient of Windings With Dissimilar Turns’ Number or Tight Coupling Using Resonance	10.1109/tpel.2018.2794621
+156259	Fully Symmetric 3-D Transformers With Through-Silicon via IPD Technology for RF Applications	10.1109/tcpmt.2019.2943404
+156260	Numerical simulation of helical structure mode-division multiplexing with nonconcentric ring vortices	10.1016/j.optcom.2018.12.002
+156263	DOA Estimation Algorithm for Strictly Noncircular Sources With Unknown Mutual Coupling	10.1109/lcomm.2019.2947424
+156270	Coupled-Inductor-Based Buck-Type Converter With Autonomous Voltage Balancing for Bipolar DC Microgrid	10.1109/tpel.2024.3403712
+156274	Study on DFB Semiconductor Laser Based on Sampled Moiré Grating Integrated With Grating Reflector	10.1109/jqe.2019.2953695
+159658	Active AC/DC control for wideband piezoelectric energy harvesting	10.1088/1742-6596/773/1/012059
+159676	A 5.1-to-7.3 mW, 2.4-to-5 GHz Class-C Mode-Switching Single-Ended-Complementary VCO Achieving >190 dBc/Hz FoM	10.1109/tcsii.2018.2848301
+163335	Joint Gain/Phase and Mutual Coupling Array Calibration Technique with Single Calibrating Source	10.1155/2012/625165
+163373	Simplified coupling power model for fibers fusion	10.2478/s11772-009-0002-2
+163432	Integrated MEMS Toroidal Transformer With Ni-Zn Ferrite Core for Power Supply on Chip	10.1109/tpel.2022.3160698
+163440	A Novel Topology of a Liquid Metal Current Limiter for MVDC Network Applications	10.1109/tpwrd.2019.2892501
+163446	Adaptive Target Detection and DOA Estimation With Uniform Rectangular Arrays in the Presence of Unknown Mutual Coupling	10.1109/trs.2023.3289991
+163452	Mode competition in broad-ridge-waveguide lasers	10.1088/1361-6641/abc6e7
+163460	Island Partition of Distribution System with Distributed Generators Considering Protection of Vulnerable Nodes	10.3390/app7101057
+167030	Fast-Convergence Self-Adjusting SECE Circuit With Tunable Short-Circuit Duration Exhibiting 368% Bandwidth Improvement	10.1109/lssc.2020.3012340
+167034	A New Method for a Piezoelectric Energy Harvesting System Using a Backtracking Search Algorithm-Based PI Voltage Control	10.3390/mi7100171
+171055	Longitudinal fiber parameter measurements of multi-core fiber using OTDR.	10.1364/oe.22.030137
+171390	High-Performance All-Organic DFB and DBR Waveguide Laser with Various Grating Height Fabricated by a Two-Photon Absorpti	10.1038/s41598-019-47098-4
+175326	Applicability of synchronized charge extraction technique for piezoelectric energy harvesting	10.1117/12.880508
+176736	Gold Nanopolyhedron-Based Superlattice Sheets as Flexible Surface-Enhanced Raman Scattering Sensors for Detection of 4-A	10.1021/acsanm.1c02884
+178970	Self-powered High Efficiency Coupled Inductor Boost Converter for Photovoltaic Energy Conversion	10.1016/j.egypro.2013.07.075
+179703	A distributed cooperative learning algorithm based on Zero-Gradient-Sum strategy using Radial Basis Function Network	10.1016/j.neucom.2018.10.001
+179740	DFB laser with nonuniform coupling coefficient realized by double-layer buried grating	10.1109/68.248403
+179861	DoA Estimation in the Presence of Mutual Coupling Using Root-MUSIC Algorithm	10.1109/iceee52452.2021.9415938
+179892	Design and Fabrication of a Weakly-Coupled OAM Ring-Core Fiber Supporting 5-Mode-Group-Multiplexed MIMO-Free Transmissio	10.1109/jlt.2023.3316837
+184333	Electrical impedance matching based on piezoelectric ceramics for energy harvesting application	10.1080/10667857.2020.1746526
+184383	Piezoelectric energy harvesting and management in WSN using MPPT algorithm	10.1109/wispnet.2016.7566538
+189075	Realization of high coupling coefficients in 1.53 μm InGaAsP/InP first-order quarter-wave shifted distributed feedback l	10.1063/1.103639
+189076	Enhanced dynamics of QWS-DFB lasers by longitudinal variation of their coupling coefficient	10.1109/68.605505
+189083	An Efficient Algorithm for Direction Finding against Unknown Mutual Coupling	10.3390/s141120064
+189233	DOA Estimation of Linear Dipole Array With Known Mutual Coupling Based on ESPRIT and MUSIC	10.1029/2021rs007294
+189234	Fully-Metallic Additively Manufactured Monolithic Double-Ridged Waveguide Rotman Lens in the K/Ka-Band	10.3390/s23146573
+189246	DOA Estimation for Massive MIMO Systems with Unknown Mutual Coupling Based on Block Sparse Bayesian Learning	10.3390/s22228634
+189247	External Magnetic Field Minimization for the Integrated Magnetics in Series Resonant Converter	10.1109/tpel.2021.3095491
+189260	Sparse Array Mutual Coupling Reduction	10.1109/ojap.2023.3339368
+199191	Low-Loss Ring-Core Fiber Supporting 4 Mode Groups	10.23919/cleo.2019.8749981
+199192	Wigner-distribution-function representation of the coupling coefficient.	10.1364/ao.34.006758
+199195	Comparative investigation on various on-chip center-tapped interleaved transformers	10.1002/mmce.20029
+199217	1.53 mu m InGaAsP-InP first-order lambda /4-shifted distributed feedback lasers with high coupling coefficients	10.1109/3.89981
+199234	Joint Angles and Mutual Coupling Estimation Algorithm for Bistatic MIMO Radar	10.1155/2012/921878
+199238	Γ-Z-source DC circuit breaker operation with variable coupling coefficient k	10.1109/eit.2017.8053411
+199287	Inter-core crosstalk in weakly coupled MCFs with arbitrary core layout and the effect of bending and twisting on the cou	10.1364/oe.27.000074
+199330	Mutual Coupling Self-Calibration for Parameter Estimation with Vector Antennas	10.1109/icsidp47821.2019.9173012
+199337	Balancing Limits of Flying Capacitor Voltages in Coupled Inductor FCML Converters	10.1109/compel53829.2022.9830009
+199346	A Discrete Coupled Multiphase Interleaved LLC Converter With Symmetrical Components Analysis	10.1109/tpel.2023.3279822
+199352	Pulse Train Controlled Single-Input Dual-Output Buck Converter With Coupled Inductors	10.1109/access.2018.2854223
+199353	An Isolated DC-DC Converter Using a Cross-Coupled Shoot-Through-Free Class-D Oscillator With Low EMI Emissions	10.1109/jssc.2024.3407599
+199361	Additive Manufacturing of Hetero-Magnetic Coupled Inductors	10.1109/tcpmt.2021.3083179
+199363	DOA estimation via ULA with mutual coupling in the presence of non-uniform noise	10.1016/j.dsp.2019.102612
+199377	Analysis and Design of Coupled Inductor for Interleaved Buck-Type Voltage Balancer in Bipolar DC Microgrid	10.3390/en13112775
+200921	In-situ imaging of nucleation and growth of superlattices from nanoscale colloidal nanoparticles	10.1016/j.jcrysgro.2022.126955
+204660	Experimental validation of wideband piezoelectric energy harvesting based on frequency-tuning synchronized charge extrac	10.1088/1742-6596/1052/1/012050
+204744	Performance analysis of piezoelectric energy harvesting system employing bridgeless power factor correction boost rectif	10.1016/j.matpr.2020.02.085
+209994	Accurate Mode-Coupling Characterization of Low-Crosstalk Ring-Core Fibers using Integral Calculation based Swept-Wavelen	10.1109/jlt.2021.3101674
+210458	Coupling coefficients of gain-coupled distributed feedback lasers with absorptive grating	10.1049/el:19960839
+210459	Remote measurement of mode-coupling coefficients in birefringent fiber.	10.1364/ol.19.000913
+210471	Meaning of resonator's coupling coefficient in bandpass filter design	10.1002/ecjb.20241
+210505	An Equivalent-Asymmetric Coupling Coefficient DFB Laser With High Output Efficiency and Stable Single Longitudinal Mode 	10.1109/jphot.2014.2368776
+210556	A fast and automatically paired 2-D direction-of-arrival estimation with and without estimating the mutual coupling coef	10.1029/2009rs004260
+210626	Low Power CMOS VCO Using an 8-shaped Transformer	10.1109/sirf56960.2023.10046255
+210660	Design and analysis of a novel coupled inductor structure with variable coupling coefficient	10.1049/iet-pel.2017.0566
+211543	Depletion-Induced Tunable Assembly of Complementary Platonic Solids.	10.1021/acs.nanolett.4c04923
+211610	Nanoparticle self-assemblies with modern complexity	10.1557/s43577-024-00700-1
+211941	Near-field electromagnetic coupling between helices	10.1088/1361-6463/ac1d71
+216706	Spectroscopic study of a diffusion-bonded sapphire cell for hot metal vapors.	10.1364/ao.57.000052
+221850	Analytical expression for mode-coupling coefficient between non-identical step-index cores and its application to multi-	10.1016/j.optcom.2021.127552
+222919	High Turn Ratio and High Coupling Coefficient Transformer in 90-nm CMOS Technology	10.1109/led.2009.2015784
+222964	The impact of laterally coupled grating microstructure on effective coupling coefficients	10.1088/0957-4484/21/13/134015
+223065	Miniature and Symmetrical Transformer Based on Through-Silicon Vias	10.1109/tcpmt.2022.3209826
+223079	Dual-Wavelength DFB Laser Array Based on Sidewall Grating and Lateral Modulation of the Grating Coupling Coefficient	10.1109/jlt.2023.3237601
+223081	Design and testing of a novel rotary transformer for rotary ultrasonic machining	10.1587/elex.14.20171033
+223086	Behavior and measurement method of inter-core crosstalk in multicore fibers with core-dependent loss.	10.1364/oe.480209
+223089	Complex coupling coefficient in laterally coupled microcavity laser diode arrays	10.1063/5.0014468
+223121	A Design of PWM Inverter Passive Filter Based on CM Transformer	10.24295/cpsstpea.2020.00015
+223125	A Thorough Analysis for the Impact of the Coupling Coefficient on the Behavior of the Coupled Inductor High Step-Up Conv	10.1109/tpel.2020.2965030
+223156	Torque ripples enhancement of a PMBLDC motor propelled through quadratic DC-DC boost converter at varying load.	10.1016/j.isatra.2023.08.027
+223181	Impact of Longitudinal Variation of the Coupling Coefficient Due to Bending and Twisting on Inter-Core Crosstalk in Weak	10.1109/jlt.2018.2852953
+224093	Protein Cage Directed Assembly of Binary Nanoparticle Superlattices	10.1002/advs.202408416
+224886	An ultra-thin multi-layered metamaterial for power transformer noise absorption	10.1177/1351010x211041704
+229653	Design and Fabrication of a 29 μH Bondwire Micro-transformer with LTCC Magnetic Core on Silicon for Energy Harvesting Ap	10.1016/j.proeng.2014.11.597
+229662	Design of Piezoelectric Energy Harvesting andStorage Devices	10.15662/ijareeie.2014.0308007
+229695	Power conversion and integrated circuit architecture for high voltage piezoelectric energy harvesting	10.1109/newcas.2012.6329035
+229787	Design and implementation of piezoelectric energy harvesting circuit	10.1108/cw-12-2016-0065
+236958	Axial distribution of coupling coefficient of distributed feedback laser diode	10.1016/j.optlastec.2005.08.001
+236967	Detailed modulation response analyses on enhanced single-mode QWS-DFB lasers with distributed coupling coefficient	10.1016/j.optcom.2007.05.006
+236979	Determination of coupling coefficient of DFB lasers by a newly proposed method	10.1049/el:19870072
+236984	Evaluation of the coupling coefficient of a distributed feedback laser with residual facet reflectivity	10.1063/1.339618
+236986	Optical space domain reflectometry (OSDR) for determination of strength and chirp distribution along optical fiber grati	10.1364/bgppf.1997.bsuc.2
+236989	Direction Finding with Gain/Phase Errors and Mutual Coupling Errors in the Presence of Auxiliary Sensors	10.1155/2014/429426
+236993	Evaluation of an automatic method to extract the grating coupling coefficient in different types of fabricated DFB laser	10.1109/3.655017
+237012	Room Temperature Generation of Amplitude Squeezed Light From 1550 nm Distributed Feedback Semiconductor Laser	10.1109/cleoe.1998.719134
+237023	Sidemode gain in semiconductor lasers	10.1364/josab.9.001288
+237024	Tilted Gaussian Beams Multiplexer for Graded-Index Multimode Fiber in Data-Centers Interconnections	10.1109/jphot.2015.2434871
+237137	Monolithic Dual Wavelength DFB Lasers Based on Sidewall Gratings for THz/MMW Signal Generation	10.1109/jstqe.2024.3427770
+237194	Integrated CM Inductor for Both DC and AC Noise Attenuation in DC-Fed Motor Drive Systems	10.1109/tpel.2022.3205773
+237201	Parameter Extraction For Quantum Well DFB Lasers Based on 1D Traveling Wave Model	10.1109/jphot.2022.3201578
+237242	PCB-Based Magnetics Integration and Common-Mode Noise Suppression for A High-Frequency PFC	10.1109/apec43580.2023.10131526
+237268	Coordinated DC Interruption Method Based on Magnetic Coupling Current-Limiting and Dissipation	10.1109/tpel.2022.3215461
+237303	Non-Contact Measurement Method of Phase Current Based on Magnetic Field Decoupling Calculation for Three-Phase Four-Core	10.3390/electronics12061443
+244749	Hysteresis controlled MPPT for piezoelectric energy harvesting	10.1587/elex.16.20190722
+244810	Performance Analysis of an Efficient Active Rectifier for Powering LEDs using Piezoelectric Energy Harvesting Systems	10.1109/iccpct.2013.6528844
+244817	Feasibility Study of a Piezoelectric Footstep Power Generator for Smart University Campus	10.1109/mscc62288.2024.10697059
+244829	Comprehensive comparative analysis of piezoelectric energy harvesting circuits for battery charging applications	10.1109/iecon.2013.6700241
+244839	Digitally Controlled Power Management Circuit With Dual-Functioned Single-Stage Power Converter for Vibration Energy Har	10.1109/jestpe.2021.3123174
+244862	Shunt-diode rectifier: a new scheme for efficient piezoelectric energy harvesting	10.1088/1361-665x/aaefc5
+244871	Advances in Interface Circuits for Self-Powered Piezoelectric Energy Harvesting Systems: A Comprehensive Review	10.3390/s25134029
+251755	High-efficiency single-frequency Brillouin fiber laser with a tunable coupling coefficient	10.1364/josab.21.001424
+251760	Separation of coupling coefficient between resonators into electric and magnetic contributions	10.1002/ecjb.20251
+252407	A systematic approach for designing zero-DGD coupled multi-core optical fibers	10.1364/ol.41.001917
+252454	Coordination and Antenna Domain Formation in Cloud-RAN systems	10.1109/icc.2016.7511264
+253081	Effect of metal contact's reflection on the effective coupling coefficient of second-order DFB laser diodes	10.1002/mop.20296
+253124	Rectangular Array Multicore Fiber Realizing Low Crosstalk Suitable for Next-Generation Short-Reach Optical Interconnects	10.1109/jphot.2016.2591002
+253317	Narrow linewidth laser based on a sidewall grating active distributed Bragg reflector.	10.1364/oe.514686
+253328	Robust and Efficient Design of On-Chip Compact Delay Units Based on Bridged T-Coil	10.1109/epeps58208.2023.10314869
+253332	RETRACTED ARTICLE: Performance characteristics of single Bragg grating fiber under various filter impulse functions and 	10.1515/joc-2022-0152
+253355	Design of Zero-Ripple-Current Coupled Inductors With PWM Signals in Continuous Conduction Mode	10.1109/tie.2019.2962399
+253359	Design and analysis of a high temperature superconducting thin film transformer	10.1088/1361-6668/ab78bb
+253361	Fast Prediction Model of Coupling Coefficient Between Pantograph Arcing and GSM-R Antenna	10.1109/tvt.2020.3015057
+253365	Mode Coupling and Steady-State Distribution in Multimode Step-Index Organic Glass-Clad PMMA Fibers	10.3390/photonics9050297
+253385	Low Phase Noise Concurrent Dual-Band (5/7 GHz) CMOS VCO Using Gate Feedback on Nonuniformly Wound Transformer	10.1109/lmwc.2020.3045192
+253397	1.55-μm AlGaInAs/InP Sampled Grating Laser Diodes for Mode Locking at Terahertz Frequencies	10.1109/jstqe.2018.2827672
+253432	On Silicon-Integrated Micro-Transformers and Their Applications in Quasi-Resonant Flyback Converters	10.1109/tmag.2022.3166696
+255484	A snapshot review of dynamic colloidal nanoparticle superlattices	10.1557/s43580-024-00859-4
+255975	Rapid and Direct Liquid-Phase Synthesis of Luminescent Metal Halide Superlattices	10.1002/adma.202210749
+262134	A Fully Integrated AC-DC Converter in 1 V CMOS for Electrostatic Vibration Energy Transducer with an Open Circuit Voltag	10.3390/electronics10101185
+262149	Design and Analysis of a Buck-Boost Converter Circuit for Piezoelectric Energy Harvesting System	10.1109/iccce.2016.53
+262163	Study of Charging Efficiency of a Piezoelectric Energy Harvesting System Using Rectifier and Array Configuration	10.1080/00150193.2013.822767
+262194	An electric-field high energy harvester from medium or high voltage power line with parallel line	10.1515/ehs-2022-0085
+262248	A Piezoelectric Harvesting Interface with Capacitive Partial Electric Charge Extraction for Energy Harvesting from Irreg	10.3390/en13081939
+262261	Impedance analysis for piezoelectric energy harvesting devices under displacement and force excitations	10.1109/icinfa.2010.5512334
+262274	Effects of electrical loads containing non-resistive components on piezoelectric energy harvesting	10.1016/j.ymssp.2018.04.015
+262317	Comparison between overall and respective electrical rectifications in array of piezoelectric energy harvesting	10.1093/jom/ufac039
+264180	Binäre Überstrukturen aus Nanopartikeln: selbstorganisierte “Metamaterialien”	10.1002/ange.200301704
+271843	Coupling Coefficient In Distributed Feedback Diode Lasers With Metallized Gratings	10.1109/leos.1990.690632
+271850	Local Coupling Coefficient Characterization of Fiber Bragg Gratings by Optical Low Coherence Reflectometry
+271865	Simple determination of coupling coefficient in DFB waveguide structures	10.1049/el:19880673
+271868	A novel single metal layer MEMS-based step-down transformer	10.1016/j.mejo.2016.09.003
+271871	Measurement of optical waveguide coupling coefficients using multiple waveguide systems	10.1109/50.50713
+271877	On-Chip RF Transformer Performance Improvement Technique	10.30684/etj.28.4.4
+271883	Coupling coefficients for signal lines separated by ground lines on PC boards	10.1109/test.1989.82294
+271895	Coupling coefficient calculation for GaSb-based quantum well distributed feedback lasers with laterally coupled gratings	10.1088/0022-3727/45/50/505109
+271898	Large signal dynamics of distributed feedback lasers with spatial modulation of their coupling coefficient and grating p	10.1063/1.120204
+271943	Monolithically Integrated Four-Channel DFB Semiconductor Laser Array With an Equivalent-Distributed Coupling Coefficient	10.1109/jphot.2015.2420621
+272124	On-Chip Coupled Solenoid Inductors for Integrated Power Conversion	10.1109/ted.2021.3119260
+272130	Power Coupling Between Light Diffusing Fibers: Modelling and Validation	10.1109/jlt.2021.3120865
+272137	Study on Prediction Models of EMI Filter with Near-field Coupling Effect	10.1109/isape.2018.8634097
+272162	S-Parameter Model of IB-Shape Interconnect Lines Including Crosstalk Perturbation	10.1109/temc.2020.2982380
+272165	Closed-Form Expressions for Nonlinearity Coefficients in Multimode Fibers	10.1109/jsac.2025.3543504
+272227	An Active Power Feedforward Compensation-Based Power Decoupling Method for Droop Control Converters	10.1109/tpel.2025.3532666
+272269	Performances Evaluation of On-Chip Large-Size-Tapped Transformer for MEMS Applications	10.1109/tim.2020.2974409
+272562	Dark-field imaging as a noninvasive method for characterization of whispering gallery modes in microdisk cavities.	10.1364/ol.41.000749
+274760	Superfast and Wafer-Scale Superlattice Film Engineering Enabled by an Ultralow-Interfacial-Energy Microenvironment.	10.1021/jacs.4c17238
+282600	A Brief Review of the Literature of Piezoelectric Energy Harvesting Circuits	10.1002/9781119991151.ch11
+282616	Piezoelectric Energy Harvesting Using PMW-PNN-PZT Ceramics for DC-DC Converter Application	10.1080/07315171.2015.1068505
+282641	A Piezoelectric Energy Harvesting Interface for Irregular High Voltage Input with Partial Electric Charge Extraction wit	10.1109/a-sscc47793.2019.9056937
+282705	A Coil Connection Switching Strategy for Maximum Power Delivery in Electromagnetic Vibration Energy Harvesting System	10.1109/ecce47101.2021.9595410
+282798	A bidirectional energy conversion circuit for piezoelectric energy harvesting and vibration exciting purposes	10.1117/12.2515217
+286619	Spectrum and waveband assignment in elastic optical waveband networks	10.1109/glocom.2012.6503557
+291254	A Modified Quadratic Boost Based P-Type Structure with Inverting Output	10.1109/sefet61574.2024.10718216
+294166	Calculating component coupling coefficients
+294180	Steady state analysis of optical bistability in distributed coupling coefficient DFB semiconductor laser amplifiers	10.1016/j.sse.2008.10.004
+294188	Multisection distributed feedback lasers with a phase-adjustment region and a nonuniform coupling coefficient for high i	10.1016/s0030-4018(97)00650-0
+294192	Calculation of coupling coefficient between core mode and cladding modes of fiber grating	10.1109/apcc.1999.820556
+294204	Calculation of the coupling coefficient in step index glass optical fibers.	10.1364/ao.48.004496
+294210	Coupling length as an algebraic function of the coupling coefficient in step-index plastic optical fibers	10.1117/1.3049858
+294218	Predictive calculation of coupling coefficient between on-chip small-area multilayer inductors	10.1109/icsict.2012.6467603
+294224	TE- and TM-coupling coefficients in multiquantum well distributed feedback lasers	10.1109/68.97827
+294231	An Electrically Tunable Liquid Crystal Lens for Fiber Coupling and Variable Optical Attenuation	10.4172/2332-0796.1000124
+294241	Joint 2-D DOA estimation and mutual coupling calibration for uniform rectangular arrays	10.1109/wcsp.2015.7340991
+294312	Calculation of the coupling coefficient of electron beam in TWTs using parameters of equivalent line	10.1134/s1064226910020142
+294434	Electromechanical Coupling Parameter Identification for Flexible Conductor Wire Interconnection Considering Interaction 	10.3390/electronics10040464
+294502	Scaling of the nonlinear coupling coefficient in multimode fibers	10.1049/icp.2023.2554
+294515	Accurate Magnetic Coupling Coefficient Modeling of 3-D Transformer Based on TSV	10.1109/lmwc.2022.3195193
+294516	InAs/GaAs quantum dot laterally coupled distributed feedback lasers at 1.3 μm	10.3788/col202321.011402
+294519	1.3 μm 10-Wavelength Laterally Coupled Distributed Feedback Laser Array with High-Duty-Ratio Gratings	10.1002/pssa.201800490
+294529	Modeling and Analysis of The Balance Network for Common Mode EMI Noise Suppression	10.1109/ecce55643.2024.10860857
+294535	Optimized Crosstalk and Impedance Design for HBM3 Channels in InFO	10.1109/edaps53774.2021.9656991
+294548	Method for the calculation of coupling coefficient between two arbitrary-shaped coils	10.1049/iet-pel.2019.0556
+294556	Design of “EIE” Shape Coupling Inductors and Its Application in Interleaved LLC Resonant Converter	10.1109/peac.2018.8590626
+294602	Measurement of Principal Modes in Few-Mode Fibers by S2 Method	10.1109/jphot.2020.2979861
+294624	Investigation on Conducted EMI for Single and Parallel Connected Inverters	10.1109/pedg51384.2021.9494241
+294625	High-Performance 3-D Silicon-Embedded Coupled Solenoid Inductors With Inserted Magnetic Core	10.1109/ted.2024.3381920
+294652	A Novel Planar Nonlinear Coupled Inductor for Improving Light and Intermediate Load Efficiency of DC/DC Converters	10.1109/jestpe.2022.3204727
+294695	Coupling Coefficient of Flux Density and Density Gradient of Reflected Sound Energy in Quasi-Diffuse Sound Fields	10.1142/s2591728518500536
+294715	A Data-Driven DOA Estimation-Based Target Localization for Internet of Unmanned System	10.1109/jiot.2025.3553511
+294717	Efficient Mutual Conversion of High-Order Core Mode in Few-Mode Fiber Employing Long Period Fiber Gratings	10.1109/jlt.2023.3339185
+307106	PWM interface for piezoelectric energy harvesting	10.1049/el.2013.1278
+307108	An adaptive piezoelectric energy harvesting interface circuit with a novel peak detector	10.1109/iceac.2015.7352204
+307141	Efficient rectifier for piezoelectric energy harvester using active diode	10.1109/devic50843.2021.9455903
+307257	Self-Powered Multiinput Hybrid Rectifier With Arbitrary Phase Difference and Low Start-Up Voltage for Piezoelectric Ener	10.1109/tpel.2024.3497940
+307264	Simulation and performance analysis of self-powered piezoelectric energy harvesting system for low power applications	10.11591/ijece.v12i6.pp5861-5871
+307296	Review of Active Circuit and Passive Circuit Techniques to Improve the Performance of Highly Efficient Energy Harvesting	10.37934/araset.31.1.271290
+307313	Statistical Analysis and Energy-Efficient Routing for Tsunami Early Alarming in Internet of Underwater Things Using SDN 	10.1109/tgcn.2024.3426307
+315110	Spectral coherence properties of continuum generation in bulk crystals	10.1364/oe.459123
+316046	Mode Coupling Coefficient Measurement of a Two-Mode Fiber	10.1364/acpc.2014.ath3a.95
+316052	Grating optimization and experiment on high-power distributed feedback lasers	10.7498/aps.56.1613
+316053	Coupling coefficient dependence on oscillation frequency stability of self-pulsating DFB laser diodes	10.1049/el:20052284
+316057	Investigation of the processes of propagation and diffraction of light in periodic mediums with sinusoidally modulated c	10.1117/12.275637
+316060	Limit behavior of the magnetic coupling coefficient for mid-range, near-field applications	10.1088/1742-6596/476/1/012116
+316084	Nonlinear analysis of a dielectric distributed feedback laser with complex coupling coefficient	10.1109/3.391099
+316088	Coupling coefficients for partially meltback trapezoidal gratings	10.1109/3.8526
+316123	Rapid characterization of the ultraviolet induced fiber Bragg grating complex coupling coefficient as a function of irra	10.1364/ao.46.008237
+316139	DOA estimation and mutual coupling calibration with the SAGE algorithm	10.1016/j.cja.2014.10.020
+316157	Improved implementation of optical space domain reflectometry for characterizing the complex coupling coefficient of str	10.1364/ao.48.004506
+316173	2D-DOA and Mutual Coupling Estimation in Vehicle Communication System via Conformal Array	10.1155/2015/841341
+316287	Minimizing a Wireless Passive LC-Tank Sensor to Monitor Bladder Pressure: A Simulation Study	10.1007/s40846-017-0244-2
+316439	The Complex Coupling Coefficient of Coherent VCSEL Arrays	10.1109/islc.2018.8516184
+316444	First-Order Grating TM Coupling Coefficients for Distributed Feedback Quantum Cascade Lasers	10.1109/jqe.2018.2850438
+316475	Direction finding with a single spatially stretched vector sensor in the presence of mutual coupling	10.1186/s13634-018-0537-9
+316483	A Nested-Nested Sparse Array Specially for Monostatic Colocated MIMO Radar with Increased Degree of Freedom	10.3390/s23229230
+316485	Gain-Coupled High-Power Low-RIN 1.55 μm Single-Mode DFB Lasers With Wide Ridge Waveguide	10.1109/lpt.2024.3386701
+316505	Design and Implementation of a Novel Three Phase Interleaved Integrated Coupling Inductor	10.1109/peac.2018.8590267
+316509	The Performance of an Integrated Transformer in a DC/DC Converter	10.12928/telkomnika.v15i3.4251
+316530	Planar Nonlinear Coupled Inductors for Improving Light Load Efficiency of DC/DC Converters	10.1109/ecce.2018.8558210
+316554	A Novel Window Reluctance Calculation to Improve Leakage Inductance Estimation of “E3E” Integrated Magnetic Components	10.1109/tie.2022.3204864
+316571	A 2.3-GHz Fully Integrated DC-DC Converter Based on Electromagnetically Coupled Class-D LC Oscillators Achieving 78.1% E	10.1109/lssc.2021.3126736
+316586	Fast and simple method for estimation of the insertion loss at the connection of singlemode optical fibers with contamin	10.1117/12.2566456
+316610	Estimation of Unknown Parameters of the Equivalent Electrical Model During an Eddy Current Test	10.1109/tim.2019.2961573
+316618	Design and Inscription of Optical Filters Based on Multi-Phase-Shifted Fiber Bragg Gratings	10.3788/aos202040.2206002
+316631	Self-Aligned Emission of Distributed Feedback Lasers on Optical Fiber Sidewall	10.3390/nano11092381
+316649	Extremely Efficient DFB Lasers with Flat-Top Intra-Cavity Power Distribution in Highly Erbium-Doped Fibers	10.3390/s23031398
+316694	Random Fiber Grating Characterization Based on OFDR and Transfer Matrix Method	10.3390/s20216071
+316698	A compact repetitive high energy-density accelerator HEART-20 based on propylene carbonate pulse forming line.	10.1063/5.0103221
+316700	First-Order Grating Coupling Coefficients in Asymmetric Three-Layer Waveguides for Transverse Electric Modes	10.1109/jlt.2017.2661842
+317755	TE and TM coupling coefficients in distributed feedback double-heterostructure PbSnTe lasers	10.1109/jqe.1981.1071108
+317939	NSEA: A Resilient ERP Framework Integrating Quantum-Safe Cryptography and Neuro-Symbolic Reasoning for Industrial Adapta	10.1109/access.2025.3562739
+318366	Energy-Aware Unified Data Collection and Energy Replenishment in Consumer Mobile WSNs	10.1109/tce.2025.3574170
+320639	Decoding the Pathway-Dependent Self-Assembly of Polymer-Grafted Nanoparticles by Ligand Crystallization.	10.1002/smll.202306671
+331800	A High Power 200kW Medium Frequency Transformer With Improved Thermal Management	10.1109/ecce53617.2023.10362391
+332275	A self-controlled piezoelectric energy harvesting interface circuit	10.1109/circuitsandsystems.2013.6671625
+332289	A Novel Self-Powered Hybrid Rectifier for Piezoelectric Energy Harvesting	10.1080/10584587.2023.2296319
+332303	Optimised Model for Piezoelectric Energy Harvesting Circuits Design	10.1109/newcas50681.2021.9462792
+332460	A Single-Stage Dual-Mode AC-DC Converter for Vibration Energy Harvesting with Uninterrupted Output	10.1109/ecce47101.2021.9595495
+332471	A low power electronics converter with input resistance control for piezoelectric energy harvesting	10.1109/aim.2014.6878169
+332539	Assessment of mosfet/diode based rectifier interface circuits for piezoelectric energy harvesting from structural vibrat	10.1007/s10470-023-02143-1
+332594	WiLongH: A Custom Hand-Held Platform for Long-Range HaLow Mesh Networks in Human-to-Human Communication	10.1109/ojcoms.2025.3547615
+342851	Analytical approximations for magnetic coupling coefficients between adjacent coils	10.1109/tmag.2023.3344214
+343656	Estimating the mutual coupling coefficient of arrays
+343663	Coupling Coefficients and Random Geometrical Imperfections of an Image Fiber
+343702	4.6 nm Mode-Hop-Free Tunable DFB Laser with High Coupling Coefficient Gratings	10.1109/leos.2006.278867
+343708	Analysis and comparison of intermodal coupling coefficient of standard and hollow core few moded fibres	10.1109/ecoc.2015.7341645
+343710	Feedback stabilization of semiconductor laser arrays with complex coupling coefficients	10.1109/2944.401192
+343712	Dependence of mode stability and linewidth of DFB lasers on facet reflectivity and coupling coefficient	10.1049/el:19910372
+343715	Novel tunable DFB laser with separated high coupling coefficient gratings	10.1109/iciprm.2006.1634113
+343717	Calculation of the voltage transfer ratio of the asymmetrical half-bridge DC/DC converter using transformer's windings c	10.1109/pesc.1998.703451
+343718	Estimation of mutual coupling coefficient by simulated annealing algorithm	10.1109/isape.2003.1276681
+343725	Reduction of coupling coefficients for distributed Bragg reflection in corrugated narrow-rib waveguides	10.1049/ip-opt:19970829
+343743	Determining the Coupling Parameters of Shielded Multiconductor Cables	10.23919/emc.1998.10834709
+343760	A Fast Technique to Estimate the Mutual Coupling Coefficients From the Transmitting Characteristics of an Isolated Eleme	10.1109/lawp.2010.2100018
+343761	Optimisation of a single phase-shift distributed coupling coefficient DFB laser structure near threshold regime	10.1109/melcon.2008.4618469
+343776	Generation of electromagnetic energy in a magnetic cumulation generator with the use of inductively coupled circuits wit	10.1134/s0021894417040010
+343784	Improving the lightning protection effect of multi-circuit tower by installing coupling ground wire	10.1016/j.epsr.2014.03.018
+343789	Ray-optical determination of the coupling coefficients of grating waveguide by use of the rigorous coupled-wave theory	10.1109/50.914493
+343795	Coupling coefficient improvement for inductor coupled vertical interconnect in 3D IC die stacking	10.1109/ectc.2009.5074165
+343797	Improvements on Corrugation Pitch Modulated Distributed Coupling Coefficient Distributed Feedback laser structures for s	10.1109/icton.2009.5185272
+343838	An inherent curvature-compensated voltage reference using non-linearity of gate coupling coefficient	10.1088/1674-4926/36/8/085001
+343842	Surface-grating distributed bragg reflector quantum-well lasers fabricated in AlGaAs-GaAs asymmetric epitaxial waveguide	10.1364/ao.38.006325
+343860	Dependence of coupling coefficient and lasing wavelength on injection current in pure gain-coupled distributed feedback 	10.1080/09500340.2010.493242
+343911	An OPMA for Robust Mutual Coupling Coefficients Estimation of URA with Single Snapshot in MIMO HF Sky-Wave Radar	10.1155/2016/7515028
+343917	Systematic theoretical analysis of dual-parameters RF readout by a novel LC-type passive sensor	10.1155/2017/4938732
+343959	Impact of Grating Duty-Cycle Randomness on DFB Laser Performance	10.3390/photonics11060574
+344085	A Fast Evaluation Method for Electrical Performance of Frequency and Pattern Reconfigurable Microstrip Antenna Based on 	10.3390/mi13091412
+344170	The Coupling Coefficient Impact on the DC Voltage Gain of the Passive Clamp Coupled Inductor Boost Converter
+344195	Which multi-core fiber layout is best for highest capacity network design?	10.1049/icp.2023.2081
+344198	Phased Array Tracking of Semiconductor Laser Arrays With Complex Coupling Coefficients	10.1109/jstqe.2017.2701283
+344205	A RF Integrated Transformer with Fe3O4 Nanoparticles Film	10.1109/edtm50988.2021.9420979
+344206	Investigation of red-emitting distributed Bragg reflector lasers by means of numerical simulations	10.1049/iet-opt.2018.0025
+344208	Characterizing an Array's Mutual Coupling via a Time-Modulated Array Technique	10.1109/lawp.2024.3514073
+344209	Visualization of Noise Coupling Paths Based on the Reciprocity Theorem	10.1109/temc.2024.3425575
+344217	Floquet-Bloch Analysis for Distributed Feedback Quantum Cascade Lasers With a Non-Rectangular Top-Metal Grating Profile	10.1109/jqe.2019.2891824
+344230	The effect of facets reflectivity on the static characteristics of (DFB) semiconductor laser	10.1109/cistem.2018.8613390
+344237	Minimizing Noise in Distributed Reflector Laser Types Under Optical Injection Locking	10.1109/jqe.2024.3412088
+344267	Analytical evaluation of coupling coefficients of a nine-core homogeneous optical fiber	10.1016/j.ijleo.2019.163204
+344270	Control of Excitation of Cladding Modes by Tapering an Insertion of Special Fiber	10.3390/s21072498
+344285	Calculation of the Coupling Coefficient of Twin-Core Fiber Based on the Supermode Theory with Finite Element Method	10.4236/opj.2021.118029
+344287	Omnicoupled Inductors (OCI) Applied in a Resonant Cross-Commutated Buck Converter	10.1109/tie.2020.2988232
+344298	A 2.3GHz Fully Integrated DC-DC Converter based on Electromagnetically Coupled Class-D LC Oscillators achieving 78.1% Ef	10.23919/vlsicircuits52068.2021.9492491
+344300	An Interleaved 1×8 Dual-Polarized L-Band Phased Array With Digital Transmit/Receive Beamforming Using RFSoC	10.1109/lmwt.2025.3554001
+344301	Coupled Inductor Based Non-Isolated High Conversion Ratio Boost Extender	10.1109/apec43580.2023.10131533
+344307	Integrated Magnetics Design for an Interleaved Three-Phase Buck Converter	10.1109/ecce44975.2020.9235677
+344311	Small Signal Modeling of Interleaved Voltage Balancer with Coupled-inductor	10.1109/epec48502.2020.9320064
+344314	Physical interpretation of intercore crosstalk in multicore fiber: effects of macrobend, structure fluctuation, and micr	10.1364/oe.493025
+344321	Bi-directional Y-Source DC Circuit Breaker Design and Analysis Under Different Conditions of Coupling	10.1109/pedg.2018.8447539
+344326	A Blind Direction of Arrival and Mutual Coupling Estimation Scheme for Nested Array	10.1109/sam48682.2020.9104291
+344341	Six-phase Symmetric Inverse Fully Coupled Non-isolated Interleaved Bidirectional Buck/Boost Converter With Low Current R	10.1109/peac.2018.8590617
+344347	An Array Switching Strategy for Direction of Arrival Estimation with Coprime Linear Array in the Presence of Mutual Coup	10.3390/s20061629
+344368	Manufacturing and Characterization of Planar Transformers as Molded Interconnect Device Technology Component for an Indu	10.1109/ectc51529.2024.00370
+344390	A Fast Prediction Method for the Electromagnetic Response of the LTE-R System Based on a PSO-BP Cascade Neural Network M	10.3390/app13116640
+344426	High-Frequency Transformer Design with Hollow Core for Solid State Transformer	10.1088/1742-6596/1973/1/012088
+344444	Variable Coupling Coefficient Integrated Inductor for Hybrid Energy Source Systems	10.23919/ipec-himeji2022-ecce53331.2022.9806951
+344446	A 4 mm toroidal microtransformer built with wire bonding and MCM technologies	10.1109/sbmicro.2019.8919297
+344481	Gratings with longitudinal variations in coupling coefficients: super-efficiency and unidirectionality in distributed fe	10.1088/1367-2630/abbc2a
+344483	Optimized Signal and Power Integrity of Silicon Interposer for HBM2E in CoWoS Packaging	10.1109/tsipi.2024.3487547
+344494	Development of a High Current Protection Device against Ultrashort Pulse	10.1109/icieam57311.2023.10139254
+344504	High winding ratio, high frequency, ultracompact step-up transformers with laminated metallic magnetic cores	10.1016/j.mee.2021.111547
+349593	A Metamaterial Coupled-Inductor-Based High-Gain DC-DC Converter With Low Ripple for Renewable Energy System	10.1109/jestpe.2025.3568646
+365767	Electrostatic Energy Harvesting Circuit with DC-DC Convertor for Vibration Power Generation System	10.1088/1742-6596/773/1/012045
+365772	Piezoelectric energy harvesting from DC-DC converters	10.1080/00150193.2020.1735904
+365905	A real-time Arduino based AC-DC Boost converter for Vibration Energy Harvesting devices	10.1109/coins54846.2022.9854992
+365914	An Energy Interface Circuit for Piezoelectric Using 180nm CMOS Process Technology for Sensor Node Applications	10.1109/asiancon62057.2024.10838097
+365988	Energy Generating from Footsteps on Piezoelectric Module	10.1109/ieacon61321.2024.10797263
+366035	SIMULATION MODEL FOR A LOW-POWER PIEZOELECTRIC ENERGY HARVESTING APPLICATION	10.7712/150123.9940.444402
+366114	Piezoelectric Floor Mat Systems for Sustainable Energy Harvesting	10.36348/sjet.2025.v10i06.002
+371469	A Comparative Study on Variable vs. Fixed Subchannel Symbol Rates with Different Modulation Formats in WSS Filtering Pen	10.1109/icton51198.2020.9203299
+374203	Adaptive routing and spectrum allocation in Elastic waveband switching Optical Networks	10.1109/icocn.2016.7875812
+376820	First observation of changing coupling coefficients in a gain-coupled DFB laser with absorptive grating by automatic par	10.1109/cleo.1997.603332
+381520	Corrigendum: ‘Coupling coefficients of synchronous modes on two arbitrarily-shaped weakly-guiding optical waveguides’	10.1007/bf00620318
+381543	Analysis of Bifurcation Phenomena of Voltage-fed inductively Coupled Power Transfer System Varying with Coupling Coeffic	10.3923/itj.2013.1176.1183
+381556	Reconstruction of a strong fiber Bragg grating's complex coupling coefficient in erbium doped fiber with optical space d	10.1364/cleo.2009.cthe5
+381558	Characteristic impedance and coupling coefficients for multilayer PC boards	10.1109/test.1988.207777
+381597	Rapid Near-Field Techniques for EMC Applications	10.23919/emc.1993.10781294
+381602	Investigation of electromechanical coupling characteristics of a double magnet system	10.21741/9781644902578-8
+381612	Coupling coefficients of gratings with graded refractive index waveguides	10.1023/a:1018520020331
+381625	An Analysis of kii Coupling Coefficients	10.7227/ijeee.49.1.2
+381630	Effect of the Magnetic Field Model on Cosmic Ray Coupling Coefficient Calculations	10.5636/jgg.42.1137
+381647	Fabrication and properties of chirped fibre gratings with reflection bandwidths exceeding 50 nm and narrow bandpass fibr	10.1109/cleoe.1994.636416
+381655	Analysis of coupling coefficient between two vertical cavity surface emitting lasers for two-dimensional phase-locked ar	10.1049/el:19900585
+381696	Theoretical investigation of threshold properties of purely and partly gain-coupled distributed-feedback semiconductor l	10.1364/josab.15.002689
+381732	Effects of three coupling coefficients on the spectrum characteristics of superstructure fiber grating	10.1007/s11859-009-0410-7
+381800	The calculation methods of coupling coefficient between resonators	10.1109/isape.2012.6408877
+381809	Monolithic DWDM source with precise channel spacing	10.1088/1674-4926/42/4/042301
+381915	The Application of Electrical Dissection Theory in the Occurrence of Large-Scale Power Loss	10.1109/powercon.2018.8601633
+381951	Mutual Coupling Compensation on Spectral-based DOA Algorithm	10.1088/1757-899x/160/1/012110
+381968	A Frequency Up-Conversion Piezoelectric Energy Harvester Shunted to a Synchronous Electric Charge Extraction Circuit	10.3390/mi15070842
+381992	New self-consistent method for determining the coupling coefficient and the grating losses of DBR lasers using MATLAB	10.1117/12.414104
+382224	Electrical Detection of Coherent Coupling in Vertical Cavity Phased Laser Arrays	10.1109/ipcon.2019.8908527
+382259	Impact of Mutual Coupling on Performance of DoA Estimation using MUSIC	10.1109/ictc.2018.8539655
+382267	Design Method of Coupled Inductor for Multi-Phase Coupled Interleaving Boost Converter	10.1109/icems56177.2022.9982897
+382272	Design and fabrication of a quantum cascade laser with a chirped sampling grating	10.1364/osac.2.001783
+382274	A 33.5-92.6-GHz CMOS Injection-Locked Frequency Divider Using Fourth-Order Resonator	10.1109/lmwt.2024.3444001
+382279	On the Modelling of the Quasi-Optical Coupling between Two Photoconductive Antennas under Pulsed Laser Illumination	10.1109/irmmw-thz50926.2021.9567003
+382288	Spatial-to-spectral phase coupling mechanisms in bulk continuum generation	10.1088/2515-7647/ad41ac
+382332	Parasitic Capacitance Cancellation Technique by Using Mutual Inductance and Magnetic Coupling	10.1109/iecon.2019.8927137
+382334	Research on Definition of Short-Circuit Region for Γ-Source Circuit Breaker	10.1109/tpel.2024.3361254
+382341	Area-efficient and Coupling Noise Suppressive Voltage-controlled Oscillator	10.1109/uffc-js60046.2024.10794105
+382347	Unified Analytical Model Based on Lorentzian and Squared Lorentzian Power Spectrum Densities for Evaluating Crosstalk in	10.1109/jlt.2024.3432903
+382348	Coupled Inductor Design Methodology for Optimization of Boost Extending Topology	10.1109/apec48139.2024.10509217
+382351	A Ka-Band Single-Gm Dual-Core Transformer-Based Cryogenic VCO for Quantum Computing Application	10.1109/iws61525.2024.10713738
+382401	Injection-locked Frequency Divider Using an 8-shaped Transformer	10.1109/iws61525.2024.10713762
+382421	A High Frequency Coupled Inductor with Distributed Air Gap for High Power DC-DC Converters	10.1109/apec48143.2025.10977216
+382440	An Efficient 2-D DOA Estimation for a Cylindrical Conformal Array with Unknown Mutual Coupling	10.1155/2018/4015980
+382476	Online Mutual Coupling Calibration Using a Signal Source at Unknown Location	10.1109/sam.2018.8448510
+382485	ESTIMATING ANTENNA COUPLING FACTOR FOR PROBLEM OF TOPSIDE IONOSPHERE SOUNDING FROM SPACE BY CHIRP SIGNALS	10.12737/stp-54201914
+382488	Evaluating the Optimality of Dynamic Coupling Strategies in Interdependent Network Systems	10.1109/icc45041.2023.10278888
+382493	Classification and Localization of Mixed Sources after Blind Calibration of Unknown Mutual Coupling	10.1155/2019/5943956
+382506	Dual-wavelength distributed feedback laser array based on four-phase-shifted sampled Bragg grating for terahertz generat	10.1364/ol.524107
+382513	Calculation of the Coupling Coefficient in Step-Index Multimode Polymer Optical Fibers Based on the Far-Field Measuremen	10.3389/fphy.2022.927907
+382516	Conducted EMI of Interleaved CCM Boost PFC Converter with Different Coupling Coefficients	10.1109/ecce.2018.8558209
+382519	Benchmarking the light coupling efficiencies under varied-NA combinations between fibers and lenses.	10.1364/oe.550981
+382614	Wafer-Level Fabricated Tight-Coupling Dual-Solenoid Transformer Chips With Watt-Scale Power Transfer	10.1109/tpel.2022.3231600
+382655	Design and Wafer-Level Fabrication of Stacked-Type Transformers for High-Density Power Converters	10.1109/tpel.2024.3355243
+382663	DOA Estimation Using Fourth-Order Cumulants in Nested Arrays with Structured Imperfections	10.3390/s20040994
+382677	Performance evaluation of mode group power coupling for short reach SDM	10.1016/j.yofte.2018.12.010
+382714	Investigation of mutual coupling coefficients in dual-polarized antenna arrays	10.18469/1810-3189.2023.26.4.78-87
+382762	In Situ Calculation of Spaceflight Magnetometer Coupling Coefficients for Interference Removal Using the Reduction Algor	10.1029/2024ea003914
+382995	Mod Tanh-Activated Physical Neural Network MPPT Control Algorithm for Varying Irradiance Conditions	10.1002/ese3.70062
+388620	Superstructural phase transitions in polymer-grafted nanooctahedra	10.1126/sciadv.adw2740
+390362	Colloidal chemistry routes for fabrication of nanoparticle-based metamaterials	10.1117/12.855110
+415773	A bridgeless buck AC-DC converter for piezoelectric energy harvesting	10.1109/iecon.2016.7793292
+415804	Two self-powered energy harvesting interfaces based on the optimized synchronous electric charge extraction technique	10.1088/1742-6596/476/1/012098
+415839	Vibration Energy Harvesting Using a MISO Converter Employing Hybrid Cockcroft-Walton/Dickson Multipliers	10.1109/icpea52760.2021.9639336
+415895	Sustainable Piezoelectric Energy Harvesting for Device Charging with RFID Authorization	10.1109/icnews60873.2024.10730932
+415946	Complete charging for piezoelectric energy harvesting system	10.1007/s12209-014-2318-3
+415947	Optimal power management for grid connected piezoelectric energy harvesting system with battery	10.1016/j.ifacol.2017.12.043
+416114	Prototyping and Performance Analysis of a Step Driven Piezoelectric Energy Generation System	10.47392/irjaem.2024.0163
+416188	Sliding Mode Control of AC/DC Bridgeless Converter using Piezoelectric Energy Harvesting System	10.1109/icepe-p51568.2021.9423490
+416270	Technology trends, requirements and challenges for ubiquitous self-powered IOT systems deployment	10.1109/igcc.2018.8752113
+416295	Integrating Mobile Technologies with Energy Harvesting for Disaster Detection in Underwater Wireless Sensor Networks Usi	10.3991/ijim.v20i03.60127
+416318	Efficacious piezoelectric energy harvesting, including storage from low-frequency non-periodic bridge vibrations	10.18520/cs/v123/i4/554-567
+417839	Stochastic Eigen Analysis and Unified Control Mode for Grid-Forming and Grid-Following Inverter Based Resources	10.1109/piicon56320.2022.10045198
+423551	Design of SDN-Based Multi-Layer Control Plane for Elastic Wavelength Switch in Optical Network	10.4028/www.scientific.net/amm.411-414.765
+424882	A Waveband Routing Method in Optical Networks Based on the Deep Reinforcement Learning	10.1364/oecc.2021.js3c.1
+425089	Ordered Gold Nanoarrays: 3D Ordered Gold Strings by Coating Nanoparticles with Mesogens (Adv. Mater. 17/2009)	10.1002/adma.200990057
+427366	Prophet-based energy forecasting of large-scaled solar photovoltaic plant	10.1201/9781003393580-133
+434061	Graph-Based Topological Embedding and Deep Reinforcement Learning for Autonomous Voltage Control in Power System	10.3390/s25030733
+435064	Ray-optical determination of strong backward coupling coefficients of waveguide grating devices	10.1364/domo.2000.dtud10
+440520	Moir\'e patterns of space-filling curves	10.1103/physrevresearch.6.l032035
+442582	Analysis on the Coupling Coefficient of Coils in Intestinal Microsystems
+442602	Coupling coefficient modulated distributed feedback gratings with E-beam lithography	10.1016/0167-9317(94)90198-8
+442651	Near Threshold Regime Optimization of a Corrugation-Pitch-Modu lated DFB Laser Structure with Inhomogeneous Coupling Coe
+442682	Novel method to optimize complex coupling coefficients by sampled gratings	10.1109/islc.1994.519318
+442701	Purely phase-sampled fiber Bragg gratings for broadband dispersion and dispersion slope compensation based on the coupli	10.1109/qels.2005.1549125
+442703	Surface emitting quantum-cascade lasers with a second-order grating and increased coupling coefficient	10.31857/s036767652370148x
+442722	Coupling coefficient calculaltion of laterally coupled distributed feedback laser structure with metal surface gratings	10.1109/iciprm.2008.4702918
+442726	Analysis of Errors in Some Simplified Textbook Interpretations of Coil Coupling Coefficient	10.7227/ijeee.50.2.2
+442743	Optimum Antenna Placement on a Mobile Board with Registration of EMC	10.23919/emc.1996.10783968
+442744	Time-Domain Large Signal Investigation on Dynamic Responses of the GDCC Quarterly Wavelength Shifted Distributed Feedbac	10.14569/ijacsa.2012.030924
+442779	Requirements for Calculation of Coupling Coefficients for Generic Arrays from Infinite Array Scan Reflection Data	10.1109/aps.2006.1711713
+442805	Distributed Coupling Coefficient DFB SOA-Based Optical Switch	10.1109/icton.2007.4296396
+442809	A new measurement technique for capacitive coupling coefficients and 3-D capacitance characteristics in floating-gate de	10.1109/edms.1994.771283
+442815	SPM Response of a Distributed coupling coefficient DFB-SOA All-Optical Flip-Flop	10.1234/mjee.v4i1.113
+442825	Phase Noise of Multiphase CMOS LC Oscillators Coupled by Mutual Inductors	10.2299/jsp.20.245
+442843	Analytical Method for Calculation of the Photon Lifetime and External Coupling Coefficient in Index-Coupled Phase-Shifte	10.1109/jstqe.2015.2445493
+442845	2.7 μm GaSb-based distributed feedback lasers with laterally coupled gratings	10.1088/1402-4896/aca056
+442848	Performances of interleaved and Face to Face integrated magnetic transformers	10.1051/epjconf/20134016005
+442851	AC-DC Converter using the PFC Inductor and LLC Resonant Transformer with an Integrated Magnetic Core	10.6113/tkpe.2015.20.3.262
+442869	Ray optics determination of the DFB coupling coefficient for trapezoidal gratings	10.1109/50.664087
+442871	Usage of the contactless vector network analysis with varying transmission line geometries	10.5194/ars-6-19-2008
+442881	Dispersion properties of uniform trapezoidal optical waveguides	10.1088/1742-6596/1400/6/066041
+442890	Cramér-Rao Bound for Parameter Estimation in Sensor Arrays with Mutual Coupling	10.1109/tla.2013.6502784
+442893	Transmit/Receive Spatial Smoothing with Improved Effective Array Aperture for Angle and Mutual Coupling Estimation in Bi	10.1155/2016/6271648
+442898	A method for measuring coupling coefficients between cores and corrections to mode propagation constants in multicore fi	10.1070/qel16635
+442904	Performance Improvement of On-Chip Solenoid Type Power Inductors	10.1109/peds44367.2019.8998908
+442925	A Hybrid Method for Determining the Coupling Coefficient of Near Field Identification Systems	10.1109/eumc.2008.4751638
+442982	Dynamic Response of Two-Electrode Distributed Feedback Laser for Stable Signal Mode Operation	10.11591/ijece.v5i1.pp23-30
+443027	Analytical formulation for the coupling coefficient of equivalent impedance to calculated shielding effectiveness by TLM	10.1109/emc-b.2017.8260424
+443034	DFB Semiconductor Laser With Discrete Coupling Coefficient Based on the Equivalent Technique	10.1109/jphot.2015.2426872
+443057	Electromagnetic waves in multilayer corrugated waveguides with space-modulated coupling coefficient: application to the 	10.1117/12.237652
+443097	Coupling Influence on Signal Readout of a Dual-Parameter LC Resonant System	10.1155/2015/437869
+443135	A DOA Estimation Method in the presence of unknown mutual coupling based on Nested Arrays	10.1109/apsipaasc47483.2019.9023028
+443149	Crosstalk Limitations due to Intercore Coupling on the BER Performance of an Optical Communication System with Homogeneo	10.1515/joc-2019-0114
+443155	Quality and Value Analysis of Software Product Line Architectures	10.5220/0001888700640071
+443172	Analysis of volume-phase-grating characteristics that a variety of refractive index distributions influence. Part 1: der	10.1364/josaa.36.001861
+443173	A new process-variation-immunity method for extracting capacitance coupling coefficients in flash memory cells	10.1109/led.2002.1015226
+443190	Novel self-consistent method for determining optical coupling coefficients and grating losses of distributed Bragg refle	10.1117/1.1465428
+443270	DFB laser arrays with precise channel separation and high coupling coefficient	10.1109/cleoe-eqec.2017.8086369
+443506	Modeling of Corona at Ultra High Voltage Transmission Lines	10.2991/icmeis-15.2015.130
+443654	Fast Prediction of Coupling Coefficient between Monopole Antennas on Electrically Large Cylindrical Platforms Using a Li
+443669	Bending Radius Dependence of Power Coupling Coefficient and Spatial Mode Dispersion in Coupled Multi-Core Fibers	10.23919/ofc49934.2023.10116490
+443675	Coupling Path to Attached Cables in an Arbitrary Flyback Converter	10.1109/emceurope57790.2023.10274193
+443678	High Resonance Frequency in a Coupled Cavity DFB-LD with Asymmetric Grating Coupling Coefficients by Photon-Photon Reson	10.1109/nusod.2019.8806782
+443722	A DOA Estimation Algorithm for Dual-Polarized Cylindrical Conformal Array with Unknown Mutual Coupling	10.1109/itoec53115.2022.9734428
+443725	Mutual Inductance Evaluation Between Two Parallel Conductors on a PCB	10.1109/icecs58634.2023.10382803
+443738	Classical Approach to Transient Analysis in Magnetically Coupled Electrical Circuits	10.1109/comsci59259.2023.10315797
+443755	On Ripple Reduction of PWM Coupled Inductors	10.36227/techrxiv.14773515.v1
+443767	A Ka-Band Metallic Mikaelian Lens Antenna Based on Bed of Nails with Continuous Gradient	10.1109/icmmt61774.2024.10672249
+443777	Simulation of RFI Cancellation Using Subspace Projection Algorithm for PAF Receiver	10.1088/1674-4527/ad0b84
+443781	Analysis of Coupling Coefficient Between Two UCA-OAM Antennas Based on Infinitesimal Dipole Modeling	10.1109/lawp.2025.3541349
+443803	Voltage-Controlled-Oscillator with Hybrid Tail Inductor and Source-Degenerated Inductor	10.1109/sirf63957.2025.11076690
+443809	In-Phase Supermode Operation in Ring Coherent VCSEL Arrays With a Fractional Talbot Cavity	10.1109/jlt.2024.3420795
+443812	Analysis of coupling coefficient and crosstalk in a homogenous multicore optical fiber	10.23919/icact.2018.8323859
+443813	Laplace Transform Method to Transient Analysis in Magnetically Coupled Electrical Circuits	10.1109/comsci59259.2023.10315852
+443817	An Optimized Modeling Method for Transformer Design	10.1109/asicon47005.2019.8983686
+443823	High-Inductance-Density MEMS 3D-solenoid Transformers with Inserted Thin-Film Ferrite Magnetic Core For On-Chip Integrat	10.1109/mems49605.2023.10052574
+443832	Effect of Electric Field on the Magnetic Probe	10.1109/emceurope48519.2020.9245846
+443833	Moiré patterns of space-filling curves	10.1103/physrevresearch.6.l032035
+443840	Blind Calibration Against Mutual Coupling and Parameter Estimation of Non-Circular Sources with Polarization Sensitive A	10.1109/sips66314.2025.11261294
+443861	Cross-Coupled SLS for pairs trading: an adaptive control approach	10.1109/ccta54093.2023.10252316
+443870	A Study on High-Efficiency 24-GHz CMOS Voltage Control Oscillator	10.1109/apmc52720.2021.9661920
+443877	High-Accuracy Distributed Polarization Crosstalk Measurements Based on White Light Interferometry	10.1109/i2mtc.2019.8827130
+443882	Diode optical amplifier with phase control of the output wave for high-power laser systems with coherent beam combining	10.1088/1361-6463/ab57c6
+443890	Common Mode Noise Reduction with Balance Technique Considering Soft Saturation Characteristics	10.1109/icrera62673.2024.10815316
+443920	Coupling Effects of Adjacent Inductors on the Transformer in the Millimeter-Wave Regime	10.1145/3456415.3456471
+443927	Continuous phase modulation technology based on grating period interval for high grating coupling coefficient and precis	10.1364/ol.543872
+443986	Low Profile, Laminated Nife Transformers for Flyback Converters	10.1109/apec48143.2025.10977551
+444025	Pulse-Coupled Synchronization Protocol and Its Optimized Algorithm for Wireless Sensor Networks	10.1142/s0218001421590473
+444057	Inertia control and dynamic performance optimization of interlinking converter based on parameter adaptation	10.1109/acfpe56003.2022.9952343
+444072	Enhancing Single-Mode Stability and Dynamic Characteristics in Complex-Coupled Grating Wire-Like Active-Region Membrane 	10.1109/jqe.2025.3567583
+444082	Low permeability composite magnetic core transformer with high coupling coefficient and its application to PFM controlle	10.3379/msjmag.1708r003
+444103	Direct Position Determination using Distributed Unfold Coprime Arrays with Unknown Mutual Coupling: based on Reduced-Dim	10.1145/3573428.3573706
+444126	Strong and Short Bragg Waveguide Gratings With Trapezoidal-Shaped Grooves	10.1109/jlt.2021.3074137
+444132	Experimental Comparison of Integrated Transformers in a 28 nm Bulk CMOS Technology	10.23919/eumc.2018.8541548
+444151	Coupling Coefficient Tuning to Ensure Zero/Low Ripple in a QBC in a Wide Duty Cycle Range	10.1109/ecce50734.2022.9948127
+444152	Inter-Mode Crosstalk Estimation between Cores for LPmn Modes in Weakly Coupled Few-Mode Multicore Fiber with Perturbatio	10.3390/s24185969
+444184	Design and analysis of multi core fiber with 2 × 3 supermodes for high spatial density optical links	10.1117/1.oe.61.12.126111
+444194	Research on Noise Suppression in High-Speed Optical Communication Systems	10.54254/2755-2721/2025.20232
+444230	Basic Characteristics of Thin-Film Single-Layer Coreless Micro-Transformers for Digital Isolators	10.1109/tia.2023.3347684
+444249	Coupling Characteristics of Laterally Coupled Gratings with Slots	10.1088/1674-1056/ac5c30
+444258	Impact of transformer’s leakage inductance on duty cycle in isolated dc-dc converters	10.12720/sgce.9.1.61-68
+444259	An Improved Two-Stage RARE Algorithm for Mixed Far-Field and Near-Field Source Localization Under Unknown Mutual Couplin	10.3390/s26030839
+444265	A Novel Grating Coupling Coefficient Extraction Method for DFB Laser Diodes Based on Side Mode Spacing	10.1109/jphot.2022.3163705
+444292	Coordinated Capacity Configuration Method for Distributed Resources of Virtual Power Plants Considering Time-Varying Pow	10.3390/en19030614
+444293	Adaptive-coupled Inductors for Multiphase Voltage Regulators	10.1109/apec43599.2022.9773653
+444298	Estimation of Parasitic Inductances of a Two-Phase Interleaved Buck Converter with Coupled Inductors Through Detailed Ex	10.1109/pedes61459.2024.10961546
+444301	K-Band Low Phase Noise Inductive Coupled VCO	10.1109/apmc47863.2020.9331376
+444302	Design of Multistage Fiber Bragg Grating (FBG) with Variable Filter Parameters	10.12720/jcm.19.5.242-247
+444304	The Mitigation of Mutual Coupling Effects in Multi-Beam Echosounder Calibration under Near-Field Conditions	10.3390/jmse12010125
+444322	An Estimation Method of Magnetic Coupling Coefficient Between Two Microstrip Lines Using Machine Learning of Near-Field 	10.1109/tmag.2023.3302907
+444325	Coupling Coefficient Tuning to Ensure Zero/Low Ripple in a QBC in a Wide Duty Cycle Range	10.1109/tia.2024.3429077
+444328	An Ultra-Wideband Low Noise Colpitts VCO Using SiGe Bi-CMOS Technology	10.1049/tje2.70132
+444338	Theoretical Study on Light Field Coupling of Lateral Asymmetric Gratings	10.3788/aos202141.0823020
+444348	Overvoltage Response at the Terminal for Impulse Current Injection to 10 kV Distribution Line	10.1109/tpwrd.2021.3135490
+444389	A k-Independent Wireless Readout Technique for Resistive Sensors in Series-RLC Configuration: Design, Implementation, an	10.1109/tim.2025.3599248
+444406	Optimization of supply and demand matching in supply chain coupling mechanism	10.1051/ro/2024023
+444425	Analytical Approximations for Fitting Magnetic Coupling Coefficients Between Adjacent Coils	10.1109/tmag.2023.3344214
+444429	Non-symmetrical vortex beam shaping in VECSEL laser arrays	10.1364/prj.542842
+444489	Importance Resampling Approach for Sensor Mutual Coupling Correction	10.1109/jsen.2022.3175843
+444494	Magnetic Integration into SiC Power Module for Current Balancing	10.1109/ecce.2018.8558462
+444502	Resilience Assessment of Cascading Failures in Dual-Layer International Railway Freight Networks Based on Coupled Map La	10.3390/app152010899
+444506	General analysis of LC oscillator with active and passive transconductance amplification	10.1002/cta.3576
+444527	Implementation of Traveling Wave Models of Grating-Based Integrated Optical Devices for Circuit Simulation	10.1109/access.2023.3250611
+444540	The Influence of Structure of the Electromagnetic Coupler in the Wired Drill Pipe on Its Equivalent Circuit Parameters	10.1109/aemcse51986.2021.00063
+444541	Performance Improvement of Ultra-Short Distributed Feedback Fiber Lasers by Engineering of Coupling Coefficient Profiles	10.1109/jqe.2021.3130945
+444544	Tensor-Based 2-D DOA Estimation for Uniform Planar Arrays With Unknown Mutual Coupling	10.1109/jiot.2025.3638991
+444546	High slope efficiency single-mode surface-emitting DFB lasers with optimized λ/4 phase shift position.	10.1364/oe.560886
+444563	Design of precision spatial scheme for MDM-multiplexer channel positioning at the core end of silica 100-μm-core multimo	10.1117/12.2527544
+447694	DNS Response Time Analysis Across Diverse Top-Level Domains	10.58346/jisis.2025.i4.015
+447813	Quantum-Resistant AI Models for Next-Generation Cyber Defense	10.47191/etj/v10i09.23
+450992	Correlated Microspectroscopy and Electron Microscopy of Binary Superlattices of Infrared Plasmonic and Excitonic Nanocry	10.1021/acsami.5c08047
+451015	Enhancing SWIPT Systems: A Systematic Review of Rectifier Technologies, Efficiency, and Integration Strategies	10.1109/access.2025.3637690
+460550	Zero electromagnetic coupling of closely spaced identical helical resonators	10.1038/s41598-026-36975-4
+463021	A comprehensive review of ambient RF energy harvesting in wireless systems	10.30574/wjaets.2025.17.2.1481
+539645	Piezoelectric energy harvesting system for hostile environments	10.1109/prime.2016.7519544
+539671	Design of Microscale Piezoelectric Energy Harvesting System	10.1109/mwscas.2019.8885210
+539688	Design of digital controlled power conditioning unit for piezoelectric energy harvesting scheme	10.1080/21681724.2023.2210294
+539733	Design of Power Management Circuits for Piezoelectric Energy Harvesting System	10.1109/qpain66474.2025.11171756
+539852	Rectifiers for Piezoelectric Transformers	10.1109/telfor52709.2021.9653303
+539912	Piezoelectric Energy Harvesting through Synchronous Electric Charge Extraction for Biomedical Sensors Implemented using 	10.1109/hnicem64917.2024.11258657
+539947	Enhanced circuit topologies for maximizing power output in piezoelectric energy harvesters	10.26634/jcir.12.2.21731
+539956	Analysis of Split Proof Mass Pieozoelectric Cantilever based MEMS Energy Harvesting System using Ultra Low Power Rectifi	10.1109/tensymp54529.2022.9864535
+539964	Short Circuit Synchronized Electric Charge Extraction (SC-SECE): a tunable interface for wideband vibration energy harve
+539981	Setup for Piezoelectric Energy Harvesting System	10.1109/siitme47687.2019.8990858
+540019	Integrated Antenna Design with SAW Filters	10.14419/fwcbdd76
+540076	Duty Cycle Tuning Matching Circuit for Piezoelectric Vibrating Energy Harvesting	10.1109/iecon.2019.8927210
+540093	Comparative study of vibration energy harvesting on home appliances using piezoelectric energy harvester	10.1088/1742-6596/2550/1/012006
+540112	ANN - Based Optimal Power Point Tracking for an Independent Solar Power System	10.1109/csitss64042.2024.10816937
+540162	Piezoelectric Energy Harvesting from Human Energy Waste: A Review of Materials, Performance, and Environmental Potential	10.4038/jepsl.v14i1.7906
+540168	Design of a Multi-Input Piezoelectric Energy Interface Circuit Based on Symmetrical Buck-Type Synchronous Switching	10.1109/jsen.2025.3622314
+540228	A COMPARATIVE ANALYSIS OF PIEZOELECTRIC ENERGY HARVESTER CIRCUITS	10.31079/2415-8658-2025-1-5-11
+540272	Design and Fabrication of inTouch Power Generation Tiles	10.1109/icdcot61034.2024.10515896
+540340	Smart Sidewalks: Exploring Piezoelectric Energy Harvesting for Sustainable Urban Transport Systems	10.1109/icmtim69588.2026.11525531
+540343	Integration of Piezoelectric Sensors With Energy Storage for Sustainable Power Generation and Power Delivery	10.1109/eict68394.2025.11355609
+540415	Energy-Efficient Street Lighting System Using Piezoelectric Harvesting and Motion-Activated Dimming	10.1109/asiancon66527.2025.11280737
+540422	Optimized Footstep-Based Energy Harvesting Approach using Node Distribution and LTC3588 Nanopower Interface for Efficien	10.1109/iecon58223.2025.11221604
+540455	Transcending Conventional Urban Infrastructure through a Smart Energy-Generating Bench for On-the-Go Charging	10.1109/iceamst67459.2025.11335887
+540473	Innovative Piezoelectric Energy Harvesting Design for Footstep-Driven Power Generation: Analysis and Performance Evaluat	10.1109/icspc63060.2024.10862709
+540525	A Piezoelectric Energy Harvesting Interface With Type Detection and Variable-Duty-Cycle-Based MPPT for Periodic and Shoc	10.1109/jssc.2025.3609346
+540554	Extracting Maximum Power in the Presence of Internal Inductance of Electromagnetic Energy Harvesting Systems	10.1115/detc2020-22751
+540605	High-Efficiency Energy Extraction Interface for Piezoelectric Energy Harvesting	10.1109/asicon66040.2025.11326220
+540618	Simulation and Analysis of Piezoelectric Energy Harvesting Device: Effects of Applied Weight on Output Voltage	10.1109/iccsce58721.2023.10237177
+540681	Design and Implementation of a Piezoelectric-based Micro Generation System using a Series Connected Forward Flyback Conv	10.1109/icscn67106.2025.11308689
+540723	StepGen: Piezoelectric Power Generation for Smart Cities - A Sustainable Footstep-Based Energy Harvesting System	10.1109/aimla67915.2026.11522468
+540725	Adaptive ANN-Based MPPT Control for Piezoelectric Vibration Energy Harvesting System	10.35940/ijies.c4737.13030326
+540768	A self-powered P-SSHI and SECE hybrid array circuit for piezoelectric energy harvesting in vibration isolation systems	10.1088/1361-6439/ae7293
+540828	Walk to Watt: Energy harvesting smart park using piezoelectric technology	10.30574/ijsra.2026.18.2.0302
+540840	CHARGE AS YOU WALK: PIEZOELECTRIC FOOTWEAR FOR MOBILE ENERGY GENERATION AND IOT CONNECTIVITY	10.30537/sjet.v8i1.1531
+540850	Design and Implementation of Hybrid Energy Harvesting System for Low Power Devices	10.17485/ijst/2016/v9i47/106887
+540928	Piezoelectric Footpaths Convert Pedestrian Motion into Clean Electricity	10.1109/inspire67328.2025.11300591
+540960	Dynamic Exit Selection for Comprehensive and Energy Efficient Gait-Based User Authentication on IoT Devices	10.1109/isvlsi61997.2024.00051
+540979	Optimizing Power Extraction in Low-Frequency Vibration Energy Harvesting: A Comparative Analysis of AC-DC Converter Circ	10.1088/1742-6596/2998/1/012012
+540983	Adaptive Switch Control Method for Effective Piezoelectric Vibration Energy Harvesting using Fuzzy Control	10.1299/jsmedmc.2018.618
+541001	Optimizing Sustainable Power Delivery in Sensor Networks through Hybrid Energy Harvesting for Autonomous Energy Storage 	10.52589/ajafs-1uetxt40
+541013	Dynamic voltage control in piezoelectric energy harvesting systems via self-powered h-bridge rectifiers	10.22271/27084531.2024.v5.i2a.76
+541085	Footstep Powered Energy Harvesting System	10.1109/esic64052.2025.10962581
+541090	Piezoelectric energy harvesting interface circuits for energy autonomous sensors	10.32657/10356/72884
+541689	2.3 J, 25 Hz Nd:YAG/sapphire composite powerchip amplifier operating at room temperature	10.1051/epjconf/202430704059
+541693	Tiny Integrated Laser by Room Temperature Surface Activated Bonding	10.23919/ltb-3d.2019.8735358
+542704	Research on key technology of low noise transformer and its application on 110kV transformer	10.1109/wipda-asia63772.2025.11183862
+544494	Low Phase Noise VCO Using the Metamaterial Broadside Coupled Spiral Resonator	10.5515/kjkiees.2009.20.9.961
+563627	Topology-Aware Reinforcement Learning over Graphs for Resilient Power Distribution Networks
+563711	Optimal Battery Placement in Power Grid	10.48550/arxiv.2507.10123
+568500	Analytical expression for mode-coupling coefficient between non-identical step-index cores and its application to multi-
+569891	Numerical Analysis of Coupling Coefficient Between Phase Locking Units of a High-Power Laser Diode Array with an Externa
+570651	Anomalous behavior of coupling coefficient effect and spatial carrier density variation inside sampled grating DFB laser	10.1117/12.382103
+584501	AI-based global MPPT for partial shaded grid connected PV plant via MFO approach	10.1016/j.solener.2018.06.109
+589698	Analysis of spontaneous emission rate of distributed feedback semiconductor lasers	10.1049/el:19890238
+589731	Inductorless impedance matching strategy using multiple capacitance configurations
+589787	Effects of a loop array layer on a micro-inductor for future RF MEMS components	10.1109/eumc.2003.1262210
+589852	Analysis of distributed feedback lasers using optical low-coherence reflectometry	10.1109/50.669020
+590112	New tunable RF MEMS microinductors design	10.1088/0960-1317/14/9/003
+590146	Modeling and Characterization of On-Chip Transformers for Silicon RFIC
+590159	Feedback-resistant p-type doped InAs/InP quantum-dash distributed feedback lasers for isolator-free 10 Gb/s transmission	10.1063/1.3525374
+590185	Transient analysis of a modular multilevel converter with coupled arm inductors	10.1109/apec.2018.8341240
+590459	Investigation of noise correlations in the phase-locked class-A VECSEL array	10.1364/oe.501051
+590537	Solenoidal Transformers for Magnetic Materials Integration	10.1109/apmc.2012.6421757
+590599	Semiclassical model of semiconductor laser noise and amplitude noise squeezing. II. Application to complex laser structu	10.1109/3.641326
+590686	Regenerative synchronous electrical charge extraction for highly coupled piezoelectric generators	10.1109/mwscas.2017.8052904
+590712	The Coupling Factor Dependence of Lossy Voice Coil Impedance Based of Transformer Model	10.48465/fa.2020.0598
+590759	Design methodology for a high insulation voltage power transmission voltage power transmission function for IGBT gate dr
+590893	Analysis of the Coupling Effect in Different Meander-Type Winding Planar Transformers	10.1109/tmag.2013.2243417
+591150	Virtual experimentation for EMC parameters extraction : case of the parasitic capacitance in wound structures
+591477	Auto-Calibration and 2D-DOA Estimation in UCAs via an Integrated Wideband Dictionary
+591486	Optimisation of a corrugation-pitch-modulated DFB laser structure with inhomogeneous coupling coefficient for stable sin	10.1051/epjap/2009186
+591633	Modélisation de transformateurs planaires intégrés	10.70675/aebb1c9fz8af5z452bzabdbz7f11627119d0
+591896	Frequency Chirp Stabilization in Semiconductor Distributed Feedback Lasers With External Control	10.1117/12.906470
+592306	Adaptive approaches to energy management and energy harvesting for connected objects	10.70675/5b5428b0zb28cz4cd4z8c5bz5504f8094d8d
+592480	Simulation analysis of a novel bandpass fiber filter	10.1117/12.853647
+592496	Steep and flat bandpass filter using linearly chirped and apodized fiber Bragg grating	10.1117/12.842689
+592748	Design and implementation of piezoelectric technology based power devices
+592888	Noise in coupled VECSEL array	10.70675/fc1494e7z1a0bz4867z953cz7117365f5637
+592913	AC-DC converter based on piezoelectric material and adiabatic power Transfer	10.70675/4079a902z8949z4151zb12az1c0c231935ee
+593898	Quasi-phase-matched Harmonic Generation In Gallium Arsenide And Zinc Selenide Single-crystal Plates	10.1109/cleo.1997.602244
+593965	Determination of Coupling Coefficient in Large Optical Cavity Distributed Feedback Laser Structure with Metal Surface Gr	10.1007/978-981-97-1571-8_22
+597029	Sintered Ferrite Thin Plate Noise Suppressor Mounted on IC Chip Interposer	10.1109/emccompo.2019.8919832
+598183	A capacitor decreases the coupling coefficient changes
+598201	Coupling Coefficient Control of Phase-shifted Fiber Grating	10.3788/gzxb20194805.0506003
+598206	Analysis of Tesla Transformer with High Coupling Coefficient
+598207	Coupling Coefficient Parametric For Power Transient Function
+598245	Edge expansion type high coupling coefficient non-contact transformer
+598246	Analysis of the Modes and Coupling Coefficient of Long-period Grating
+598247	The Study of Coupling Coefficient of Coated Long Period Fiber Grating
+598252	Coupling coefficient stabilizing layer for distributed feedback lasers
+598253	Coupling Coefficient and Coupling Capacitor in High Frequency Circuits
+598271	Use width deliberate mismatch decreases the coupling coefficient changes
+598295	Lasing Behavior of an Active NIM-PIM DC with Different Coupling Coefficients
+598303	Grating coupler with a tapering waveguide for changing a coupling coefficient
+598313	Mode Coupling Coefficient Measurement of a Two-Mode Fiber Using Bending Method
+598314	Influence of Coupling Coefficient on Signal Readout of Wireless Passive Sensor
+598330	Linearly Chirped Fiber Gratings with Different Distributed Coupling Coefficients
+598340	Inductive assessment of the coupling coefficient of an electromagnetic transponder
+598343	Core Structure' Impact on the Coupling Coefficients of Loosely Coupled Transformers
+598352	Coupling coefficients for guided modes in distributed feedback quantum cascade lasers	10.1016/s0921-5107(00)00341-x
+598361	Analysis of Output Coupling Coefficient and Threshold of Semiconductor Microring Laser
+598371	Calculation of mutual self inductance and coupling coefficient for closely spaced loops
+598372	Cladding Mode Field Distribution and Coupling Coefficients in Long Period Fiber Grating
+598375	Effects of Coupling Coefficient on the Reflection Spectrum of Linearly Chirped Gratings
+598380	The optoelectronic component with distributed feedback variierbarem coupling coefficient
+598398	Estimation of Mutual Coupling Coefficient Among Array Antenna With Single Assistant Source
+598415	Variable optical attenuator using long period fiber grating with high coupling coefficients
+598431	Gain-coupled Distributed-feedback Laser Triode-novel Structure For Tuning Coupling Coefficient	10.1109/cleopr.1997.614173
+598458	Union Estimation Algorithm for DOA of CM Signal and Mutual Coupling Coefficients of Array Antennas
+598465	Influence of the random fluctuation in grating period on the Coupling Coefficient of QWS-DFB Lasers
+598491	Effects of Coupling Coefficient on Static Properties of Bistable QWS-DFB Semiconductor Laser Amplifiers	10.2528/pierc09062401
+598499	Distributed feedback laser diode having asymmetric coupling coefficient and manufacturing method thereof
+598530	Analysis of a Seventh-Order Contact-less DC-DC Resonant Converter with 0.13 Coupling Coefficient Transformer
+598537	Analyzing the coupling coefficients between emitters of a diode laser array phase locked in an external cavity
+598562	Taper형 결합계수분포를 갖는 GACC 광필터의 해석 ( An Analysis of GACC Optical Filter with Tapered Coupling Coefficient Distribution )
+598567	플로팅 게이트 반도체 소자의 커플링 상수 측정 및 measuring coupling coefficients and capacitance characterization of floating-gate devices
+598586	Enhancement of Front/Rear Facet Light Output Ratio in Resonance-Shifted DFB-LD with Different Coupling Coefficient Regio
+598592	Analysis of the Factors Affecting the Capacitance Coupling Coefficient of the Star quad in Symmetrical Communications Ca
+598617	기하광학 방법을 이용한 사다리꼴 회절격자의 결합계수 계산 ( Calculation of the coupling coefficient for trapezoidal gratings using the ray optics 
+598620	Ray Optics 방법을 이용한 사다리꼴 회절격자의 결합계수 계산 ( Calculation of the coupling coefficient for Trapezoidal Gratings using Ray Optic
+598621	Coupling coefficients arising from different lateral modes between emitters of a diode laser array phase locked in an ex
+598651	Graded Index 광섬유의 Mode Coupling Coefficient 결정에 관한 연구 ( A Study on the Determination of Mode Coupling Coefficient in Gra
+598666	회절격자 주기의 랜덤 변이가 QWS-DFB 레이저의 정규화된 결합계수에 미치는 영향 ( Influence of the random fluctuation in grating period on the Coupling C
+598671	확장된 새로운 층 방법을 이용한 사다리꼴 회절격자의 TM 모드의 결합계수 격자 ( Extended Additional Layer Method for the Calculation of TM mode coupling c
+598673	확장된 새로운 층 방법을 이용한 사다리꼴 회절격자의 TM 모드의 결합계수 계산 ( Calculation of TM Mode Coupling Coefficient for Trapezoidal Gratings using
+598691	부분 이득결합 DFB LD에서 단일모드 발진을 위하여 필요한 정규화된 Gain Margin의 관점에서의 복소결합계수 ( Complex Coupling Coefficient in the Partly Gain-Coupl
+598703	Side mode suppression ratio for 1.3-μm loss-coupled DFB lasers with large loss-coupling coefficient	10.1117/12.238998
+598704	Optoelectronic component based on DFB or DBR grating with quasi-continuously axially distributable refractive index vari
+598708	Optoelectronic component with feedback grating, with axially quasi-continuous and almost arbitrarily variable grating co
+598716	An automatic method to extract the grating coupling coefficient in DFB lasers: evaluation of different types of fabricat	10.1049/cp:19971451
+598720	Mode-coupling Coefficients of Semiconductor/Shiny-metal Waveguides for DFB Lasers	10.1364/ls.2011.ltha4
+598729	1.53 /spl mu/m InGaAsP/InP first order /spl lambda//4 shifted DFB lasers with high coupling coefficients	10.1109/islc.1990.764489
+598733	Analysis of Coupling Coefficient in a Laterally Tapered Waveguide Distributed Feedback Laser Using Ray Optics Technique	10.1515/joc.2002.23.1.2
+598756	Corrections to “Impact of Longitudinal Variation of the Coupling Coefficient Due to Bending and Twisting on Inter-Core C	10.1109/jlt.2019.2921430
+598773	Effect of coupling coefficients on self-pulsation characteristics in multisection DFB lasers with amplifying optical fee	10.1117/12.688103
+598776	Influence of spatial field effect on dynamic operation of DFB laser with complex coupling coefficient	10.1117/12.280477
+598782	Computer Programs for Calculating Bounds of Interference between Receiving Wire Antennas	10.23919/emc.1987.10779041
+598794	Analysis of a distributed coupling coefficient phase-controlled distributed feedback optical filter	10.1587/elex.1.103
+598802	Mode coupling coefficient in chalcogenide-glass multimode fibers in the midinfrared	10.1117/12.281406
+598805	Application of Selective Area MOVPE for DFB Gratings with Modulated Coupling Coefficient	10.1557/proc-340-153
+598809	Ray-optical determination of strong backward coupling coefficients of waveguide gratings by use of the rigorous coupled-	10.1109/cleopr.1999.817961
+598828	Spectral linewidth characteristics of /spl lambda//4-Shifted MQW-DFB Lasers as a Function of Coupling Coefficient	10.1109/islc.1992.763663
+598879	Nonlinear analysis of distributed-feedback laser with complex coupling coefficient	10.1117/12.203316
+598881	Analysis of Coupling Coefficient DFB and DBR Circular Grating Waveguide Lasers	10.1109/cleoe.1998.719000
+598883	Analysis and Optimization of Antenna Coupling Coefficients	10.23919/emc.1988.10832802
+598885	Experimental determination of coupling coefficient in semiconductor optical amplifier subjected to the cross polarizatio	10.1117/12.675834
+598895	Effect of Coupling Coefficients on Self-Pulsation Characteristics in Multi-Section Distributed Feedback Lasers with Ampl	10.1143/jjap.46.7325
+598899	Study on the noise coupling and shielding between through silicon vias	10.1109/isemc.2019.8825298
+598900	Optical Bistability Behavior in a Distributed Coupling Coefficient Nonuniform DFB Semiconductor Laser Amplifier	10.1109/iceaa.2007.4387441
+598908	Optical bistability and switching performance in QWS distributed coupling coefficient DFB SLA’s	10.1109/icton.2008.4598813
+598922	Direction-of-arrival and mutual coupling coefficient estimation with a single observation for arbitrary array structures	10.1109/siu.2016.7495937
+598992	Effects of multiple quantum well nonlinearities on coupling coefficient and wavelength detuning in distributed-feedback 	10.1117/12.328722
+598994	Simultaneous Switching Noise Minimization Technique Using Dual Layer Power Line Mutual Inductors	10.1155/2001/25179
+599011	LED PSU using an Integrated Transformer of New Shape	10.6113/tkpe.2017.22.1.27
+599020	Investigation of Bragg gratings as beam splitters in channel waveguide intersections	10.1364/oam.1990.thy39
+599059	Defining a coupling coefficient for rock samples in a parallel-plate capacitor	10.1007/bf03402258
+599064	Enhancing output of DFB Lasers with Asymmetric Phase Shift and Coupling Coefficient	10.1109/acp66871.2025.11349765
+599068	Simulation and evaluation of frequency coupling coefficients in the nonlinear dispersive regime of single-mode fibers	10.1117/12.498591
+599090	Firefly-Inspired Synchronicity Algorithm with Self-Adaption Coupling Coefficient	10.1109/ccitsa.2015.36
+599099	A new equivalent circuit for inverters and its application for the determination of coupling matrix elements of narrow R	10.1002/mmce.20409
+599103	Evaluation of Coupling Coefficients for Laterally-Coupled Distributed Feedback Lasers	10.1143/jjap.35.4654
+599131	Calculating of mutual coupling coefficients in presence cylinder	10.1109/icatt.2003.1239167
+599147	Integrated optics nonlinear resonator with distributed coupling	10.1364/oam.1990.fj4
+599182	Precise measurement of coupling coefficients in distributed feedback lasers by using an external cavity	10.1364/ofc.1993.tuc4
+599196	Spectral-threshold characteristics of a distributed-feedback laser with the sinusoidal modulation of coupling coefficien	10.1070/qe2004v034n04abeh002673
+599219	Decoupling self-correcting method for non-uniform dual circular array	10.1049/joe.2019.0347
+599225	Coupling Coefficient Improvement and Electromagnetic Induced Noise Reduction using Short-Circuited Winding for Loosely C	10.1541/ieejjia.5.174
+599251	A Numerical Analysis for Optimizing the Gratings Length and Coupling Coefficient for High Reflectivity and Low Cavity Lo	10.2174/1874843001603010055
+599259	Fast Signal Recovery in the Presence of Mutual Coupling Based on New 2-D Direct Data Domain Approach	10.1155/2011/607679
+599280	Cascaded stimulated Brillouin scattering in high-finesse all-fibre ring resonators	10.1364/nldos.1992.tub2
+599322	The Calculation of the Evanescent Wave and the Coupling Coefficient of the Whispering-Gallery-Mode Disk Microcavity	10.4028/www.scientific.net/ssp.121-123.1375
+599376	Radiation characteristics of concentric-circle grating, surface-emitting, semiconductor lasers	10.1364/oam.1992.thu4
+599411	Guided-Mode Resonance in Waveguide Cavity	10.23919/piers.2018.8597659
+599625	Effects of the Phase Difference Between the Coupling Constants Upon the Threshold Characteristics of Nonuniformly Comple	10.1109/cleoe.1998.719406
+599804	High-efficiency distributed-feedback lasers optimally designed for stable single-mode operation	10.1063/1.36860
+599870	Study of modeling aspects of long period fiber grating using three-layer fiber geometry	10.1007/s13320-014-0188-x
+600279	IoT and Ethereum Blockchain Integrated Pest Detection Using CBAM-TPS-YOLOv8 for Early Intervention	10.1109/icvadv67766.2026.11470468
+600363	The Coupling Capacitance between Different Configurations of Copper Tracks on a PCB	10.23919/emc.2002.10842329
+600621	Field Coupling into Shielded Cables, Installed in a Complex Enviroment	10.23919/emc.2002.10842661
+600772	Crosstalk-correction in digitizers using coupling coefficients
+600842	A transformer with high coupling coefficient and small area based on TSV	10.1016/j.vlsi.2021.07.003
+600927	Effects of Asymmetric Grating Coupling Coefficients in a Resonance-Shifted DFB-LD
+601043	Multiple wavelength DFB laser arrays with high coupling coefficient and precise channel spacing
+601105	Effect of Coupling Coefficient and Shapes of Gratings on Laser Characteristics in Resonance Shifted DFB-LD
+601166	Design of active disturbance rejection and efficiency tracking method for DWPT system coupling coefficient fluctuation	10.1016/j.epsr.2026.113303
+601170	Transverse magnetic coupling coefficients in asymmetric three-layer waveguides derived using a magnetic surface current	10.1117/12.3079420
+601233	INVESTIGATION OF THE DEPENDENCE OF THE MUTUAL COUPLING COEFFICIENTS OF ANTENNA ARRAY ELEMENTS ON THE ANGLE BETWEEN THEIR	10.26907/rwp29.2025.581-584
+601291	Flockhart, Gordon M. H. and Cranch, Geoffrey A. and Kirkendall, Clay K. (2007) Rapid characterization of the ultraviolet
+601299	Machine Learning Analysis of 2×1 VCSEL Array Coherence and Imaginary Coupling Coefficient	10.1364/cleo_at.2021.jtu3a.110
+601313	Extraction of Coupling Coefficient for Coherent 2x1 VCSEL Array	10.1364/cleo_at.2021.jth3a.3
+601322	3D Guidance Algorithm for TAEM Phase Based on Coupling Coefficient	10.1007/978-981-15-8155-7_343
+601327	The Accurate Determination of Grating Coupling Coefficient of DFB Lasers by a Novel Approach	10.1109/cleo-pr60912.2024.10676531
+601329	Theoretical Derivation of Mode Coupling Coefficient for the Crosstalk of Super-modes in Few-mode Multicore Fiber	10.1109/acp55869.2022.10088905
+601342	Numerical simulation of a multi-beam cylindrical antenna in the GSM-900 frequency range	10.1088/1742-6596/2140/1/012005
+601343	Dual-Wavelength DFB Laser with 1.28 THz Frequency Spacing Based on Four Phase Shifted Sampling Gratings	10.1109/ipc53466.2022.9975634
+601360	Investigation of Nonlinear Coupling and Parametric Interactions in Coupled Multi-Core Fibers	10.1109/ecoc66593.2025.11263391
+601375	Theoretical and experimental method to determine the effective coupling coefficients in (N+l)GTWave fibers	10.1109/lo.2018.8435845
+601379	CALCULATION OF THE COUPLING COEFFICIENT OF PARALLEL OPTICAL FIBERS, TAKING INTO ACCOUNT THE CORE	10.61527/appfe-2025.230-232
+601384	High efficiency operation of membrane distributed-reflector laser with reduced index coupling coefficient structure	10.1109/cleopr.2017.8119098
+601386	The analytical formula for estimating a nonlinear coupling of optical fiber modes	10.1117/12.2593079
+601394	A Study and Comparison of Interleaved Boost DC/DC Converters Powered by Fuel Cells	10.1109/elma65795.2025.11083410
+601416	Method for calculating coupling coefficient in W-type multimode optical fibers	10.1088/1555-6611/abf094
+601429	Impact of mode coupling effects on few-mode optical fiber communication line performance	10.1117/12.2318888
+601430	A Mutual Coupling Based Self-calibration Method Using RFSoC for L-band Synthetic Aperture Radar	10.1109/apmc65046.2025.11379139
+601433	A High Coupling Coefficient Transformer Based on Coaxial TSV	10.1109/icet58434.2023.10211819
+601466	A 7.6-to-10.3GHz Mode-Switch-Less DM/CM Phase-Flipping Series-Resonance Oscillator Achieving 208.3dBc/Hz FoMTA at 10MHz	10.1109/cicc65509.2026.11509600
+601472	Simulation Analysis of Inductive Coupling and Capacitive Coupling between Cables	10.1109/ceepe51765.2021.9475676
+601482	Problem of Topside Ionosphere Sounding Using Chirp Signals	10.1109/rwp.2019.8810208
+601498	Angle-Dependent Mutual Coupling in Antenna Arrays by Electromagnetic Modelling of Sub-Volumes	10.1109/eurad48048.2021.00017
+601503	A Multi-band CMOS VCO Based on Triple-coil Inductors	10.1109/icsict49897.2020.9278156
+601516	Model based on Prony decomposition for mode coupling of optical fibers of a cable delivery length	10.1109/itnt49337.2020.9253342
+601554	Deep Unfolding Network for DOA Estimation in the Presence of Mutual Coupling	10.1109/icmmt61774.2024.10672049
+601556	Research on the coupling effect of a vehicle-mounted antenna system	10.1117/12.2644184
+601574	Energy Storage Frequency Modulated -Impedance Remodeling Oscillation Suppression Strategy for HVDC Transmission System	10.1109/icesep62218.2024.10652158
+601581	Modification of the reconstruction algorithm for the coupling coefficients and propagation constants matrix in a weakly 	10.15862/83mnnpk25.11
+601606	A 4.2-to-5.6 GHz Transformer-Based PMOS-only Stacked-gm VCO in 28-nm CMOS	10.1109/icta56932.2022.9962984
+601617	Study on DFB semiconductor laser based on sampled moiré grating integrated with grating reflector	10.1109/icocn.2019.8933926
+601644	Lateral mode selection in a surface DBR ridge-waveguide laser diode	10.1109/iclo54117.2022.9840220
+601667	High-Precision Mutual Coupling Coefficient Estimation for Adaptive Beamforming	10.1155/2020/6669547
+601685	A Dual-Core Quad_Mode VCO with Reconfigurable Magnetic Coupling Mode and Negative-Resistive Mode Switch	10.1109/asicon58565.2023.10396169
+601689	Optimization of Fiber Bragg Grating for Sidelobe Reduction of Reflectivity	10.1109/imoc53012.2021.9624744
+601691	OPTIMAL COUPLING COEFFICIENT CALCULATION FOR INDUCTANCES IN INTERLEAVED BIDIRECTIONAL DC-DC CONVERTERS	10.15407/techned2018.04.041
+601696	Поверхностно-излучающие квантово-каскадные лазеры с дифракционной решеткой, сформированной методом прямой ионной литогра	10.21883/ftp.2022.09.53414.9857
+601709	Microstrip Coupled Lines Crosstalk Reducing using Center Step Impedance Transmission Lines	10.1109/incit60207.2023.10412945
+601742	Power Decoupling Method for Droop Control Inverters Based on Voltage Compensation	10.1109/ipemc-ecceasia60879.2024.10567221
+601771	Investigating of bidirectional dc-dc converter in different operational modes and designing of component considering the	10.1049/iet-pel.2019.0133
+601776	Effect of Injection Current on the Normalized Gain Amplitude, Normalized Detuning Coefficient and the Output Power of Ax	10.32792/utq/utjsci/vol3/4/24
+601786	Observation of strong mode coupling in multimode step index silica optical fibers with fluorinated thermoplastic polymer	10.1088/1555-6611/abdc2a
+601788	Analysis of nonlinear crosstalk suppression in weakly multi-core fiber based on coupled-power theory	10.1117/12.2601923
+601799	Robust DOA estimation for two-level nested arrays in unknown mutual coupling	10.1049/ell2.13255
+601852	DOA Estimation Using Non-uniform Sparse Array with Unknown Mutual Coupling	10.1109/ictc51749.2021.9441626
+601863	Analysis of the effect of coupling coefficients on the slope of PDH-locked frequency discriminator	10.1063/5.0251061
+601904	Antenna Modeling by Near Field Equivalent Sources in Radio Frequency Interoperability	10.1109/apwc.2019.8870355
+601916	Die Thickness - a Neglected Design Parameter	10.1109/imas61316.2024.10818057
+601917	A Study on coupling Coefficients Between Adjacent Earth Systems	10.37394/23204.2020.19.21
+601927	Identification and Visualization of Coupling Path Between Antennas	10.1109/nemo62710.2025.11215197
+601929	Design and Electromagnetic Analysis of Interconnects in Silicon Interposer	10.63438/qdzv9943
+601937	Construction of a model of light propagation in a seven-core fiber with weak coupling in linear regime	10.15593/2411-4375/2026.1.03
+601939	Influence of width of launch beam distribution and mode coupling on transmission characteristics of W-type plastic optic	10.1088/1555-6611/ac1071
+601946	A Design of Resonant Cavity with Improved Coupling-adjusting Mechanism for the W-band EPR Spectrometer	10.1088/1674-1056/ac7bfd
+601993	A 34.16-39.6 GHz low phase noise VCO for frequency-modulated continuous-wave radar in a 28-nm CMOS	10.1002/mop.33790
+602003	A New Winding Structure for Balance Technique Considering Soft Saturation Characteristics of Powder Cores	10.1109/apec51134.2026.11516721
+602025	Application of an O8-shaped Inductor for a Low-power Degenerated Source 2.8-GHz Voltage-controlled Oscillator	10.29292/jics.v20i3.1061
+602049	Low Phase Noise CMOS Using a Voltage Boosting 3:1 8-Shaped Transformer Resonator	10.1109/access.2026.3659870
+602053	Far-End Crosstalk Suppression of Serpentine Delay Line Using High-Impedance Line	10.1109/ecice59523.2023.10383128
+602064	Parameter Estimation and Mutual Coupling Self-Calibration with Orthogonal Polarization Sensitive Array	10.1088/1742-6596/2525/1/012005
+602096	Research on high voltage power supply for electrical pulse disintegration	10.1117/12.3025632
+602117	DETERMINATION OF PARAMETERS OF TRANSFORMER MODELS OF ELECTRICAL SYSTEMS USING PASSPORT DATA	10.15407/publishing2025.72.082
+602155	Coupled Inductor Analysis and Finite Element Modeling Assisted Design for Boost Extender Topology	10.1109/apec48143.2025.10977409
+602156	Comparison of Conventional and Planar Transformers in Server Power Supply Application	10.1109/ifeec65025.2025.11301533
+602161	Monolithic Optical Injection Locking DFB Lasers Based on Four Phase-Shifts Sampling Sections	10.1109/cleo/europe-eqec57999.2023.10231480
+602173	High-Voltage-Isolated Mems Quad-Solenoid Transformers with S-Shape SIO2 Isolation Barriers for Compact Galvanically-Isol	10.1109/mems58180.2024.10439379
+602187	Wavelength Dependence of Spatial Mode Dispersion in High-Density Randomly Coupled Multi-Core Fiber Cables	10.1109/jlt.2025.3601229
+602191	Multi-UAV Cooperative Dynamic Anti-Interference Measurement Method for High-Voltage Transmission Line Parameters	10.1109/icepae66132.2025.11275767
+602205	An Improved Two-Stage Mixed Source Localization Algorithm in the Presence of Unknown Mutual Coupling	10.1109/icicsp66564.2025.11338433
+602255	Impact and Mitigation of Mutual Inductance Between Inductors in LPFs for Multi-Phase Surge Protection	10.1109/khpiweek61436.2025.11288552
+602292	Fast Optimization of the Antenna Installation Position on the Train’s Roof	10.1109/eeeac66585.2025.11155357
+602318	A Robust Direct Position Determination Method Based on Block Sparse Bayesian Learning in the Presence of Unknown Mutual 	10.1109/icspcc59353.2023.10400318
+602320	Simultaneous Radar Detection and DOA Estimation in the Presence of Unknown Mutual Coupling	10.1109/radarconf2351548.2023.10149697
+602322	A Battery Pack Coupling Coefficient for Scaling a Cell Electrical Model for an All Electric Aircraft Application	10.1109/ecce55643.2024.10860951
+602340	Angle Estimation Using Local Searching for Bistatic MIMO Radar with Unknown MCM	10.1155/2021/9938071
+602364	An estimation method of magnetic coupling coefficient between two microstrip lines using machine leaning of near field i	10.1109/intermagshortpapers58606.2023.10228737
+602366	Design of an Isolated DC-DC Converter Using On-Chip Transformer for Miniaturized Electronic Systems	10.1109/aetcse69203.2026.11503914
+602377	Application of Mn-Zn Ferrite to Passive Common-Noise Canceller Placed on Inverter DC Side	10.23919/icems60997.2024.10921159
+602403	Crosstalk Reduction on Delay Line with Rectangular-Patches (RPs) Design	10.47037/2020.aces.j.360102
+602423	Effect of Dielectric Permittivity Non-Uniformity on Microwave Far-End Crosstalk in Coupled PCB Microstrip Transmission L	10.1109/jmw.2025.3639206
+602430	Mutual inductance parameter measurement and experimental research of double circuit based on different frequency method	10.1049/gtd2.13226
+602431	An Echo-Cancellation Hybrid Transceiver for Full-Duplex Signaling in 3D-Stacked ICs	10.1109/mwscas53549.2025.11244568
+602448	Optimal Placement and Sizing of Hybrid Distribution Transformers in Active Distribution Networks Under Load and PV Gener	10.23919/icems60997.2024.10920923
+602456	Analytical-Based Mode Group Division Multiplexer Design Using Gaussian Beam Generalized Launch	10.1109/jlt.2024.3391925
+602476	Operation of the Bifilar Common-mode Voltage Suppressor	10.1109/emcsipi49824.2024.10705573
+602520	A 19.19-43.6 GHz Quad-Mode VCO with Even-Mode Magnetically Coupled Capacitors	10.1109/imws-amp57814.2023.10381091
+602570	A Quad-Core Triple-Mode VCO With FoMT Optimization and Automatic-Mode-Tracking Wideband Output Buffers	10.1109/tmtt.2025.3582613
+602654	Modeling, Analysis, and Winding Loss Calculation of Different Litz and Solid Wire on Coupled Inductor in DC-DC Cuk Conve	10.1080/15325008.2024.2318410
+602657	Dual-wavelength DFB Laser Based on Four Phase-shifts Sections and Equivalent Chirp Technology for Millimeter-wave Genera	10.1109/cleo/europe-eqec57999.2023.10232082
+602684	Analysis and investigation of inductively coupled coils in linear electric circuits	10.29114/ajtuv.vol9.iss2.362
+602776	Linear and Nonlinear Propagation Models for Coupled-Core Multi-Core Fibers	10.1109/jlt.2026.3684822
+602785	An Adaptive-Feedforward Power Decoupling for Grid-Forming Converters with Pre-Synchronization via Sliding-Mode Control	10.3390/en19030784
+602809	A 60GHz Cross-Coupled Transformer-Based Quadrature-Phase Coupler in 22nm FD-SOI	10.23919/eumic61603.2024.10732821
+602817	Design and Development of a Planar Flyback Transformer for Isolated Power Supply Applications	10.1109/cpeee64598.2025.10987495
+602827	Analysis of Wavelength Sensitivity of Coupling Coefficients and Inter-core Crosstalk in a 9 core Multi-core Fiber	10.21203/rs.3.rs-1036964/v1
+602842	Network security big data analysis system based on cross-layer adaptive mutation particle swarm optimization algorithm	10.1117/12.3067054
+602863	Modeling and Characterization by Experiment of Higher Order Surface Bragg Gratings for Ultra-Narrow Linewidth Diode Lase	10.1109/jlt.2025.3608625
+602867	Dynamic Modeling of Peak Current Mode Controlled Two-phase PWM Converters with Coupled Inductors	10.1109/apec43580.2023.10131666
+602888	2D-DOA Estimation in Uniform Circular Arrays in the Presence of Mutual Coupling	10.1109/ciss64860.2025.10944686
+602949	A High Power Density Coupled Inductor Design for Multi-phase Buck Converters	10.1109/ceepe64987.2025.11034294
+602954	Deep Learning Embedded Variable Pattern-Coupled SBL for Microwave Staring Correlated Imaging	10.1109/icmmt55580.2022.10022868
+602967	Analysis of wavelength sensitivity of coupling coefficients and inter-core crosstalk in a 9 core fiber	10.1007/s12596-022-00959-0
+603001	Simulation-Driven Design of a Fully Enclosed Secondary-Winding Transformer for High-Current PSFB Converters with Enhance	10.1109/ifeec65025.2025.11301506
+603014	1.3μm laterally coupled distributed feedback laser with a triangular prism etched facet	10.1117/12.2517896
+603130	Simultaneous and Independent Evaluation of Single Element Inductive and Resistive Sensors Using a k-Insensitive Wireless	10.1109/jsen.2026.3669026
+603159	Computationally Efficient Impact Estimation of Coil Misalignment for Magnet-Free Cochlear Implants	10.3390/s25144379
+603184	High-Frequency Magnetic Integration Planar Transformer Design for DCZVS Converters	10.1109/iaecst64597.2024.11118018
+603202	Reconstruction of switching overvoltage waveform measuring in a 500kV substation using electro-optical E-field sensor	10.1109/ei264398.2024.10991510
+603238	Methods for generating magnetic and electric fields for ironless high-voltage pulse transformers	10.25699/c4473-1405-2261-t
+603311	Simulation analysis of high-order high-duty-cycle surface gratings.	10.1364/ao.469387
+603379	Optimization of the optical coupling efficiency of fiber with Gaussian pulsed laser	10.1117/12.2651401
+603391	Calculation Research on the Distance Between the Grounding wire and Conducting wire of the Middle Span for ±800kV Transm	10.1109/apl.2019.8816014
+603407	Topology and Parameter Design of the Resistance-Capacitance Hybrid DC Circuit Breaker with Coupling Reactors	10.1109/icdcm50975.2021.9504665
+603492	A Novel Magnetic Integration High-Efficiency Converter with Low Ripple and High Dynamic Response for the Hybrid Power Su	10.3390/aerospace11120965
+603511	Mutual Coupling Coefficients of Rotated Rectangular Dielectric Resonators in Open Space	10.20535/radap.2022.88.60-68
+603537	ВЛИЯНИЕ КОМПОНОВКИ И МАТЕРИАЛОВ НА ЭФФЕКТИВНОСТЬ ПРОЕКТИРОВАНИЯ И ОПТИМИЗАЦИЮ ПАРАМЕТРОВ СИЛОВЫХ ТРАНСФОРМАТОРОВ	10.36622/1729-6501.2025.21.1.014
+603544	FEATURES OF MODELING ELECTROMAGNETIC PROCESSES IN ELECTRICAL SYSTEMS WITH POWER TRANSFORMERS	10.18664/1994-7852.213.2025.341845
+603547	ИССЛЕДОВАНИЕ СОВРЕМЕННЫХ АНТЕННЫХ СИСТЕМ НА ОСНОВЕ ЛИНЗ РОТМАНА	10.36622/1729-6501.2024.20.4.018
+605348	A physical-neural network approach for residential load forecasting with dynamic load control	10.1049/icp.2023.0522
+612470	A Comprehensive Review of Ad Hoc Hexagonal Lattice Networks for Android-Based Wireless Communication	10.1142/s1469026825500142
+613004	A Unified Cryptographic and Machine Learning Framework for Digital Banking Fraud Mitigation Technical Analysis, Threat M	10.15680/ijirset.2025.1407008
+613037	Design of a VLSI Enabled Quantum-Resistant Blockchain Architecture with AI (Artificial Intelligence)-Driven Intrusion De	10.1109/icasst68917.2026.11484519
+613064	Quantum-Resilient GNN and CLD-Net Framework for Intrusion Detection in 6G Networks: Comparative Analysis with CNN, RNN, 	10.1109/iconstem65670.2025.11374765

@@ -1,0 +1,86 @@
+5529	Performance Analysis of Reconfigurable Intelligent Surface-Assisted Wireless Systems and Comparison With Relaying	10.1109/access.2020.2995435
+12543	Stacked Intelligent Metasurfaces for Holographic MIMO-Aided Cell-Free Networks	10.1109/tcomm.2024.3403499
+14858	Toward Integrated Sensing and Communications for 6G: Key Enabling Technologies, Standardization, and Challenges	10.1109/mcomstd.0007.2300043
+33600	Achievable Rate Optimization for Stacked Intelligent Metasurface-Assisted Holographic MIMO Communications	10.1109/twc.2024.3399318
+45093	Joint AP-UE Association and Precoding for SIM-Aided Cell-Free Massive MIMO Systems	10.1109/twc.2025.3546927
+46617	Is Channel Estimation Necessary to Select Phase-Shifts for RIS-Assisted Massive MIMO?	10.1109/twc.2022.3177700
+69287	Multi-User MISO With Stacked Intelligent Metasurfaces: A DRL-Based Sum-Rate Optimization Approach	10.1109/tccn.2025.3558008
+74964	DRL-Based Orchestration of Multi-User MISO Systems with Stacked Intelligent Metasurfaces	10.1109/icc51166.2024.10622385
+77042	Achievable Rate Optimization for Large Stacked Intelligent Metasurfaces Based on Statistical CSI	10.1109/lwc.2024.3407863
+83798	Six Integration Avenues for ISAC in 6G and Beyond	10.1109/mvt.2025.3529403
+91788	Uplink Performance of Stacked Intelligent Metasurface-Enhanced Cell-Free Massive MIMO Systems	10.1109/twc.2025.3540404
+100929	Joint Beamforming and Power Allocation Design for Stacked Intelligent Metasurfaces-Aided Cell-Free Massive MIMO Systems	10.1109/tvt.2024.3499968
+111715	Design of Stacked Intelligent Metasurfaces With Reconfigurable Amplitude and Phase for Multiuser Downlink Beamforming	10.1109/ojcoms.2025.3526126
+129378	Performance Comparisons between Reconfigurable Intelligent Surface and Full/Half-duplex Relays	10.1109/vtc2021-fall52928.2021.9625201
+145912	Towards Integrated Sensing and Communications for 6G: A Standardization Perspective	10.48550/arxiv.2308.01227
+152406	Energy-Efficient Designs for SIM-Based Broadcast MIMO Systems	10.1109/tcomm.2025.3618180
+157159	Location Prediction Using Bayesian Optimization LSTM for RIS-Assisted Wireless Communications	10.1109/tvt.2024.3409739
+164368	Robust Transmission Design for RIS-Assisted Integrated Sensing and Communication Systems	10.1109/tvt.2024.3426042
+166426	Performance Comparison between Reconfigurable Intelligent Surface and Relays: Theoretical Methods and a Perspective from
+166560	Enhancing Physical Layer Security for SISO Systems Using Stacked Intelligent Metasurfaces	10.1109/apwcs61586.2024.10679315
+183745	Joint SIM Configuration and Power Allocation for Stacked Intelligent Metasurface-assisted MU-MISO Systems with TD3	10.1109/globecom52923.2024.10901233
+201017	BER Analysis of RIS Assisted Multicast Communications with Network Coding	10.1109/spcom50965.2020.9179528
+208689	Low-Overhead Separate Channel Estimation for Hybrid XL-RIS-Aided MIMO Systems	10.1109/tcomm.2024.3403517
+215975	Secrecy Rate Maximization in the Presence of Stacked Intelligent Metasurface	10.1109/tifs.2025.3583242
+220975	Ergodic Capacity Analysis of Reconfigurable Intelligent Surface Assisted MIMO Systems With a Practical Phase Shift and A	10.1109/tvt.2024.3376071
+228759	Energy-Efficient SIM-Assisted Communications: How Many Layers Do We Need?	10.1109/twc.2025.3612266
+229042	Scaling Achievable Rates in SIM-Aided MIMO Systems With Metasurface Layers: A Hybrid Optimization Framework	10.1109/lwc.2025.3579296
+243693	Capacity Characterization for Reconfigurable Intelligent Surface Aided MIMO Communication Under Practical Phase Shift Mo	10.1109/pimrc50174.2021.9569381
+243776	Stacked Intelligent Metasurfaces-Aided Rate Splitting Multiple Access System	10.1109/lwc.2025.3567312
+243827	Max-Min Fairness for Stacked Intelligent Metasurface-Assisted Multi-User MISO Systems	10.1109/ojcoms.2025.3583850
+260763	A Novel RIS-Aided Optimization Strategy for Semantic Communication System	10.1109/lwc.2024.3385492
+261084	Harnessing Stacked Intelligent Metasurface for Enhanced Cell-Free Massive MIMO Systems: A Low-Power and Cost Approach	10.48550/arxiv.2409.12851
+261101	Stacked Intelligent Metasurface-Enhanced Wideband Multiuser MIMO OFDM-IM Communications
+281158	Joint Power Allocation and Phase Shift Design for Stacked Intelligent Metasurfaces-aided Cell-Free Massive MIMO Systems 	10.48550/arxiv.2502.19675
+281245	Achievable Sum Secrecy Rate of STAR-RIS-Enabled MU-MIMO ISAC	10.1109/iccworkshops67674.2025.11162192
+281288	Stacked Intelligent Metasurface Assisted Multiuser Communications: From a Rate Fairness Perspective	10.1109/tcomm.2025.3636089
+281306	RIS-Enabled ISAC in 6G: Exploring the Role of Wave Domain Computing	10.1109/mcomstd.2025.3573062
+305221	Uplink Performance and Beamforming Design of SIM-enhanced Cell-Free Massive MIMO Systems	10.1109/apwcs61586.2024.10679324
+305366	SIM-Enabled Hybrid Digital-Wave Beamforming for Fronthaul-Constrained Cell-Free Massive MIMO Systems	10.1109/twc.2025.3628306
+305605	Transmission Design for Hybrid RIS and DMA Assisted MIMO Multiple-Access Channel Over Spatially Correlated Rician Fading	10.1109/tcomm.2024.3351356
+305651	Stacked Intelligent Metasurfaces for Multicarrier Cognitive Radio ISAC
+305655	A Refined Alternating Optimization for Sum Rate Maximization in SIM-Aided Multiuser MISO Systems	10.1109/lwc.2025.3647745
+305907	Fundamental Trade-off in Wideband Stacked Intelligent Metasurface Assisted OFDMA Systems	10.1109/globecom59602.2025.11431689
+329586	Energy-Efficient Precoder Design in RIS-Assisted Multiuser MIMO Cognitive Radio Networks	10.1109/globecom48099.2022.10000679
+330436	Electromagnetically Consistent Bounds on Information Transfer in Real-World RIS-Parametrized Wireless Channels
+362429	Downlink Sum-Rate Maximization for Joint Active and Passive Stacked Intelligent Metasurfaces	10.1109/vcc63113.2024.10914484
+362439	STAR-RIS Assisted NOMA with Receive Spatial Modulation	10.1109/cict59886.2023.10455667
+362861	Sum Rate Maximization for Reconfigurable Intelligent Surface-Aided SIM-RSMA System	10.1109/lcomm.2025.3634431
+362919	Channel Aging Effects in SIM-Enhanced Cell-Free Massive MIMO System for HST Communications	10.1109/lcomm.2025.3585895
+362997	Max-Min Fairness in Stacked Intelligent Metasurface-Aided Rate Splitting Networks	10.48550/arxiv.2505.08521
+363179	Joint Association and Phase Shifts Design for UAV-mounted Stacked Intelligent Metasurfaces-assisted Communications	10.1109/globecom59602.2025.11431872
+363203	On the Application of Active RIS to Stacked Intelligent Metasurface Systems	10.1109/pimrc62392.2025.11274698
+363295	Interplay of STAR-RIS and SIM: Joint Computing and Communication for Full-Space Coverage	10.1109/pimrc62392.2025.11275106
+363298	Stacked Intelligent Metasurfaces-Aided eVTOL Delay Sensitive Communications	10.1109/tnse.2026.3690526
+363686	Stacked Intelligent Metasurface for Simultaneous Wireless Information and Power Transfer	10.1109/icc52391.2025.11161741
+388527	DRL-based Joint Beamforming Design for RIS-assisted mmWave MU-MISO system	10.1109/wcsp55476.2022.10039335
+410425	On the Mutual Information of Large Stacked Intelligent Metasurfaces Based on Statistical CSI	10.1109/pimrc62392.2025.11275183
+410617	Ergodic Mutual Information and Outage Probability for SIM-Assisted Holographic MIMO Communications	10.1109/tvt.2025.3625663
+410930	Precoding-Free Hierarchical Rate-Splitting Multiple Access via Stacked Intelligent Metasurface	10.1109/jiot.2026.3658960
+411339	Hybrid Digital-Wave Beamforming for Cell-Free Massive MIMO Systems With Fronthaul Compression	10.1109/pimrc62392.2025.11275192
+411882	Efficient Beamforming for Discrete SIM-Aided Multiuser Systems Under Statistical CSI	10.48550/arxiv.2601.14803
+411958	Stacked Intelligent Metasurfaces-Enabled Transceiver: Functional Coding and Data-Enhanced Deep Unfolding Detection	10.1109/twc.2026.3679383
+411964	Two-Stage Coded-Sliding Beam Training and QoS-Constrained Sum-Rate Maximization for SIM-Assisted Wireless Communications	10.1109/twc.2026.3661858
+411981	Low-Complexity Multi-Agent Continual Learning for Stacked Intelligent Metasurface-Assisted Secure Communications	10.48550/arxiv.2602.01653
+458213	Ergodic Capacity Analysis of Reconfigurable Intelligent Surface Assisted MIMO Systems with the source to destination lin	10.1109/vtc2023-spring57618.2023.10200566
+507556	Powering the 6G and Beyond Wireless Era: AI and Deep Learning Innovations	10.1109/iceet67911.2025.11424121
+524992	Transmit Power Minimization in Stacked Intelligent Metasurface-Aided Multi-User Systems	10.1109/globecom59602.2025.11432150
+525107	Resource Allocation and Beamforming in FIM-Assisted BS and STAR-BD-RIS-Aided NOMA: An AIW-Meta-Learning Approach
+526576	TD3-Based Statistical-CSI Optimization for Stacked Intelligent Metasurfaces in MU-MISO Downlink Systems	10.1109/lcomm.2026.3680278
+526756	Simulation and Analysis of a Stacked Intelligent Metasurface (SIM) Architecture in a Real-World Scenario for 2D DFT Impl	10.1109/radio65825.2025.11296372
+527097	Low-Complexity Learning-Based Max-Min Fairness for SIM-Assisted MISO Communications	10.1109/lwc.2026.3663860
+527747	Enhancing Performance of Full-Duplex Cooperative NOMA Systems via Reconfigurable Intelligent Surface	10.1109/atc63255.2024.10908165
+527851	Delay-Augmented Stacked Intelligent Metasurfaces: Potential, Challenges, and Opportunities	10.1109/mcom.001.2500354
+528751	URLLC Service for Stacked Intelligent Metasurface-Assisted RSMA Systems	10.1109/tvt.2026.3663408
+528883	Stacked Intelligent Metasurface Assisted Multiuser Systems With Transceiver Hardware Impairments	10.1109/tcomm.2026.3698872
+529228	Cell-Free Massive MIMO-Assisted SWIPT Using Stacked Intelligent Metasurfaces	10.1109/twc.2026.3668904
+529325	Trajectory-Aware Multi-RIS Activation and Configuration: A Riemannian Diffusion Method	10.48550/arxiv.2602.07937
+529451	Position-Aware Hybrid Beamforming for ISAC: Leveraging RIS and Stacked Intelligent Metasurfaces	10.1109/twc.2026.3693946
+529454	Resource Allocation and AoI-Aware Detection for ISAC with Stacked Intelligent Metasurfaces
+529465	Harmonizing Flexibility and Intelligence: RIS-Aided Flexible Intelligent Metasurface Systems	10.1109/pimrc62392.2025.11274788
+531459	Joint Phase and Power Optimization in SIM-Assisted NOMA Downlink Systems	10.1109/globecom59602.2025.11432135
+531721	Stacked Intelligent Metasurface Systems with Non-Orthogonal Multiple Access	10.1109/globecom59602.2025.11431803
+531804	Efficient Resource Allocation in RIS-Assisted UAVs-Enabled B5G/6G Networks Using Digital Twins	10.1109/access.2025.3594366
+591630	Distribution-Aware Constellation Learning for Image Transmission
+605674	Stacked Intelligent Metasurface Assisted Multiuser Communications: From a Rate Fairness Perspective	10.36227/techrxiv.175416038.88954274/v1
+614659	Weighted Sum-Rate Enhancement for Flexible Intelligent Metasurface-Assisted Multicell Systems

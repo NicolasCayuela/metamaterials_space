@@ -1,0 +1,1449 @@
+992	The validity of the perturbation approximation for rough surface scattering using a Gaussian roughness spectrum	10.1121/1.398342
+2194	Modeling Premixed Combustion-Acoustic Wave Interactions: A Review	10.2514/2.6193
+3115	FEEDBACK CONTROL OF COMBUSTION OSCILLATIONS	10.1146/annurev.fluid.36.050802.122038
+3127	Wave propagation simulation in a linear viscoacoustic medium	10.1111/j.1365-246x.1988.tb06706.x
+3742	Recent Developments in Inverse Acoustic Scattering Theory	10.1137/s0036144500367337
+3995	3D finite-difference frequency-domain modeling of visco-acoustic wave propagation using a massively parallel direct solv	10.1190/1.2759835
+4402	Mixed-grid and staggered-grid finite-difference methods for frequency-domain acoustic wave modelling	10.1111/j.1365-246x.2004.02289.x
+4456	Seismic Migration-Imaging of Acoustic Energy by Wave Field Extrapolation	10.1016/b978-0-444-41904-0.x5001-3
+4719	Deep learning for denoising	10.1190/geo2018-0668.1
+4984	Acoustic source localization.	10.1016/j.ultras.2013.06.009
+5133	Physics-Informed Neural Network for Ultrasound Nondestructive Quantification of Surface Breaking Cracks	10.1007/s10921-020-00705-1
+6297	Prediction of combustion instability limit cycle oscillations by combining flame describing function simulations with a 	10.1016/j.combustflame.2015.06.020
+6298	Stochastic Seismic Waveform Inversion Using Generative Adversarial Networks as a Geological Prior	10.1007/s11004-019-09832-6
+8105	THE INVERSE SCATTERING PROBLEM FOR TIME-HARMONIC ACOUSTIC WAVES IN AN INHOMOGENEOUS MEDIUM	10.1093/qjmam/41.1.97
+8409	Wave equation for sound in fluids with unsteady inhomogeneous flow	10.1121/1.399073
+9244	Large-Eddy Simulation of Combustion Dynamics of Lean-Premixed Swirl-Stabilized Combustor	10.2514/2.6194
+9686	Effects of vorticity on rocket combustion stability	10.2514/3.23887
+9926	A Dynamically Adaptive Multilevel Wavelet Collocation Method for Solving Partial Differential Equations in a Finite Doma	10.1006/jcph.1996.0111
+10880	A model for combustion instability involving vortex shedding	10.1080/00102200302349
+10932	The Propagation of Sound in an Inhomogeneous and Moving Medium I	10.1121/1.1916368
+11502	Constructive and Destructive Interference of Acoustic and Entropy Waves in a Premixed Combustor with a Choked Exit	10.20855/ijav.2001.6.382
+12031	Acoustic scattering from a ‘‘Pierson-Moskowitz’’ sea surface	10.1121/1.2027716
+12068	Biot model of sound propagation in water-saturated sand	10.1121/1.412304
+13336	Backscattering from a suspension in the near field of a piston transducer	10.1121/1.412100
+15200	The interaction of a shock with a vortex: Shock distortion and the production of acoustic waves	10.1063/1.868738
+15571	A generalization of the Fourier pseudospectral method	10.1190/1.3509472
+16222	Acoustics in Moving Inhomogeneous Media	10.1201/b18922
+17630	The interaction of an isotropic field of acoustic waves with a shock wave	10.1017/s0022112095003739
+18462	Thermoacoustic Oscillations in an Annular Combustor	10.1115/2001-gt-0037
+19348	AN ACCURATE SCHEME FOR SEISMIC FORWARD MODELLING*	10.1111/j.1365-2478.1987.tb00830.x
+19350	Measurements of acoustic wave velocities and attenuation in marine sediments	10.1121/1.399084
+19360	On the numerical solution of a three-dimensional inverse medium scattering problem	10.1088/0266-5611/17/6/314
+19453	Wave propagation in random media	10.1017/s0022112071000326
+19820	Generalization of the Bremmer coupling series	10.1063/1.531566
+20377	Low Mach number limit for the full compressible magnetohydrodynamic equations with general initial data	10.1016/j.aim.2014.03.022
+20551	Far-Field Patterns for Acoustic Waves in an Inhomogeneous Medium	10.1137/0520096
+20554	Dense sets and far field patterns for acoustic waves in an inhomogeneous medium	10.1017/s0013091500006799
+20576	Super-Knock Prediction Using a Refined Theory of Turbulence	10.4271/2013-01-1109
+20820	Topological sensitivity for 3D elastodynamic and acoustic inverse scattering in the time domain	10.1016/j.cma.2005.10.026
+21092	Large-eddy simulations of turbulent swirling flows injected into a dump chamber	10.1017/s0022112004002927
+22857	Two efficient modeling schemes for fractional Laplacian viscoacoustic wave equation	10.1190/geo2015-0660.1
+23141	SEISMIC AND ELECTRICAL PROPERTIES OF UNCONSOLIDATED PERMAFROST1	10.1111/j.1365-2478.1988.tb02168.x
+23333	A Physics-Informed Neural Network for Quantifying the Microstructural Properties of Polycrystalline Nickel Using Ultraso	10.1109/msp.2021.3118904
+24053	Numerical prediction of combustion instability limit cycle oscillations for a combustor with a long flame	10.1016/j.combustflame.2017.06.018
+24130	The numerical solution of the three-dimensional inverse scattering problem for time harmonic acoustic waves	10.1137/0908035
+25483	Low-Order Modelling of Thermoacoustic Limit Cycles	10.1115/gt2004-54245
+25602	MAESTRO: An Adaptive Low Mach Number Hydrodynamics Algorithm for Stellar Flows	10.1088/0067-0049/188/2/358
+26246	Acoustic energy and momentum in a moving medium	10.1103/physreve.62.1341
+26612	Low Mach Number Limit of Viscous Polytropic Flows: Formal Asymptotics in the Periodic Case	10.1111/1467-9590.01440
+27003	A Regularized Sampling Method for Solving Three-Dimensional Inverse Scattering Problems	10.1137/s1064827598340159
+27007	REDUCED-ORDER MODELING AND DYNAMICS OF NONLINEAR ACOUSTIC WAVES IN A COMBUSTION CHAMBER	10.1080/00102200590900219
+30605	A GENERALIZED MODEL OF ACOUSTIC RESPONSE OF TURBULENT PREMIXED FLAME AND ITS APPLICATION TO GAS-TURBINE COMBUSTION INSTA	10.1080/00102200590927012
+31033	Statistical description of acoustic turbulence	10.1103/physreve.56.390
+31038	Computer simulation of acoustic wave scattering from rough surfaces	10.1088/0022-3727/21/2/006
+32089	Simulation of acoustic wave propagation in dispersive media with relaxation losses by using FDTD method with PML absorbi	10.1109/58.741419
+32105	Low Mach number limit for viscous compressible flows	10.1051/m2an:2005019
+32153	Shape reconstruction of acoustic obstacles from the modulus of the far field pattern	10.3934/ipi.2007.1.609
+32616	Statistical description of acoustic turbulence	10.1103/physreve.56.390
+32648	The No Response Test---A Sampling Method for Inverse Scattering Problems	10.1137/s0036139902406887
+33151	Hydrodynamic limits: some improvements of the relative entropy method	10.1016/j.anihpc.2008.01.001
+33205	EFFICIENCY OF HIGHER ORDER FINITE ELEMENTS FOR THE ANALYSIS OF SEISMIC WAVE PROPAGATION	10.1006/jsvi.1999.2636
+34767	Analysis of the Hessian for inverse scattering problems: I. Inverse shape scattering of acoustic waves	10.1088/0266-5611/28/5/055001
+35386	Boundary Layers and Incompressible Navier-Stokes-Fourier Limit of the Boltzmann Equation in Bounded Domain I	10.1002/cpa.21631
+35395	Numerical study of premixed flame dynamics in a closed tube: Effect of wall boundary condition	10.1016/j.proci.2020.08.032
+36539	Velocity model building in a crosswell acquisition geometry with image-trained artificial neural networks	10.1190/geo2018-0591.1
+36808	A Time-Domain Network Model for Nonlinear Thermoacoustic Oscillations	10.1115/gt2008-50770
+37087	A time-reversal method for an acoustical pulse propagating in randomly layered media	10.1016/s0165-2125(97)00002-4
+37421	Coupled paraxial wave equations in random media in the white-noise regime	10.1214/08-aap543
+38831	Linear interaction of a cylindrical entropy spot with a shock	10.1063/1.1383592
+40326	Multiple Forward Scattering of Surface Waves: Comparison With an Exact Solution and Born Single-Scattering Methods	10.1111/j.1365-246x.1993.tb01454.x
+40332	New Stability Estimates for the Inverse Acoustic Inhomogeneous Medium Problem and Applications	10.1137/s0036141001383564
+41094	A Priori Error Estimates for Mixed Finite Element Approximations of the Acoustic Wave Equation	10.1137/s0036142901388068
+41100	Scattering of acoustic waves by a vortex	10.1017/s0022112099004371
+41839	An iterative inversion of back-scattered acoustic waves	10.1190/1.1442481
+42742	A new iterative solver for the time-harmonic wave equation	10.1190/1.2231109
+43485	ADAPTIVE FINITE ELEMENT TECHNIQUES FOR THE ACOUSTIC WAVE EQUATION	10.1142/s0218396x01000668
+44701	Scattering of dislocated wavefronts by vertical vorticity and the Aharonov-Bohm effect I: Shallow water	10.1103/physreve.60.4908
+45034	Verification of a variational source condition for acoustic inverse medium scattering problems	10.1088/0266-5611/31/7/075006
+45035	Convolutional Perfectly Matched Layer For Isotropic And Anisotropic Acoustic Wave Equations	10.1190/1.3513453
+46993	Finite element approximation of the acoustic wave equation: error control and mesh adaptation
+47036	Operator Upscaling for the Acoustic Wave Equation	10.1137/050622146
+48780	Recovering piecewise constant refractive indices by a single far-field pattern	10.1088/1361-6420/ab958f
+49078	Traveltimes of waves in three-dimensional random media	10.1046/j.1365-246x.2003.01905.x
+50038	The Riccati method for the Helmholtz equation	10.1121/1.415990
+50047	A Nonlinear Model for Ducted Flame Combustion Instabilities	10.1080/00102208808915760
+50219	Acoustic characterization of panel materials under simulated ocean conditions using a parametric array source	10.1121/1.2945119
+51123	MODELING WEAKLY NONLINEAR ACOUSTIC WAVE PROPAGATION	10.1093/qjmam/hbm017
+51131	Acoustic instabilities in premix burners	10.2514/6.1998-2272
+51189	Fast Methods for Three-dimensional Inverse Obstacle Scattering Problems	10.1216/jiea/1190905486
+51662	Experimental localization of an acoustic sound source in a wind-tunnel flow by using a numerical time-reversal technique	10.1121/1.4747015
+51818	Speed and attenuation of acoustic waves in snow: laboratory experiments and modeling with Biot's theory	10.1016/j.coldregions.2016.01.004
+51989	Uniform-in-time superconvergence of the HDG methods for the acoustic wave equation	10.1090/s0025-5718-2013-02743-3
+52245	A new method for solving the inverse scattering problem for acoustic waves in an inhomogeneous medium	10.1088/0266-5611/5/6/009
+52257	Premixed flame response to acoustic waves in a porous-walled chamber with surface mass injection	10.1016/s0010-2180(03)00018-x
+52754	Acoustic energy exchange in compressible turbulence	10.1063/1.868488
+53169	Analysis of the Hessian for inverse scattering problems: II. Inverse medium scattering of acoustic waves	10.1088/0266-5611/28/5/055002
+53423	On the Far Field in Obstacle Scattering	10.1137/s0036139997332257
+53426	A numerical method for general finite amplitude wave propagation in two dimensions and its application to spark pulses	10.1121/1.401863
+53458	Differences between sound scattering by weakly scattering spheres and finite-length cylinders with applications to sound	10.1121/1.421135
+54662	Inverse acoustic wave scattering in two dimensions from impenetrable targets	10.1088/0266-5611/5/6/018
+55648	Retarded Green's function of a Vainshtein system and Galileon waves	10.1103/physrevd.87.024011
+55909	Scattered field calculation in heterogeneous media using a phase-screen propagator	10.1190/1.1821974
+55952	An Adaptive Hybrid FEM/FDM Method for an Inverse Scattering Problem in Scanning Acoustic Microscopy	10.1137/050631252
+58279	Multiple Scales and Singular Limits for Compressible Rotating Fluids with General Initial Data	10.1080/03605302.2013.856917
+58651	Numerical Oscillations in Pipe-Filling Bore Predictions by Shock-Capturing Models	10.1061/(asce)0733-9429(2009)135:4(296)
+58659	Nonlinear and diffraction effects in propagation of N-waves in randomly inhomogeneous moving media	10.1121/1.3557034
+58689	THE INVERSE SCATTERING PROBLEM FOR TIME-HARMONIC ACOUSTIC WAVES IN A PENETRABLE MEDIUM	10.1093/qjmam/40.2.189
+59997	SOME TOPICS IN INVERSE PROBLEMS.
+60005	Parabolic equation for nonlinear acoustic wave propagation in inhomogeneous moving media	10.1134/s1063771006060017
+60018	Reflection of plane acoustic waves from a layer of varying density	10.1121/1.399455
+60030	A Matrix Analysis of Operator-Based Upscaling for the Wave Equation	10.1137/050625369
+60571	Fluid preconditioning for Newton-Krylov-based, fully implicit, electrostatic particle-in-cell simulations	10.1016/j.jcp.2013.10.052
+60665	Acoustic energy and momentum in a moving medium	10.1103/physreve.62.1341
+61609	3D diffraction modeling of singly scattered acoustic wavefields based on the combination of surface integral propagators	10.1190/1.2757616
+61873	Inverse scattering theory: Renormalization of the Lippmann-Schwinger equation for acoustic scattering in one dimension	10.1103/physreve.67.046614
+63097	A critical review of acoustic wave modeling procedures in 2.5 dimensions	10.1190/1.1443798
+63102	One-way versions of the Kirchhoff integral	10.1190/1.1442672
+63105	Validation of first-order diffraction theory for the traveltimes and amplitudes of propagating waves	10.1190/1.2358412
+64468	Direct and Inverse Obstacle Scattering Problems in a Piecewise Homogeneous Medium	10.1137/090777578
+66136	Acoustic waves in unbounded shear flows	10.1063/1.869314
+67506	An Efficient Numerical Method for Acoustic Wave Scattering in Random Media	10.1137/140958232
+67523	Three-dimensional parallel frequency-domain visco-acoustic wave modelling based on a hybrid direct/iterative solver	10.1111/j.1365-2478.2011.00966.x
+68914	Multiscale modeling of acoustic wave propagation in 2D media	10.1190/geo2012-0208.1
+69747	Method to determine cutoff frequencies for acoustic waves propagating in nonisothermal media	10.1103/physreve.73.036612
+71370	Radiation condition and scattering problem for time-harmonic acoustic waves in a stratified medium with a nonstratified 	10.1093/imamat/54.1.9
+72243	Combustion-acoustic interactions through cross-talk area between adjacent model gas turbine combustors	10.1016/j.combustflame.2019.01.027
+72918	Untangling the nonlinearity in inverse scattering with data-driven reduced order models	10.1088/1361-6420/aabb16
+73305	Diffusion in a Weakly Random Hamiltonian Flow	10.1007/s00220-005-1500-9
+73306	Iterative and range test methods for an inverse source problem for acoustic waves	10.1088/0266-5611/25/5/055005
+73327	Direct and Inverse Obstacle Scattering Problems in a Piecewise Homogeneous Medium	10.1137/090777578
+73536	Solution to full coupled wave equations of nonlinear coupled systems	10.1109/3.35729
+74888	Acoustic Scattering Models from Rough Surfaces: A Brief Review and Recent Advances	10.3390/app10228305
+75360	Application of the operator expansion method to scattering from one-dimensional moderately rough Dirichlet random surfac	10.1121/1.410270
+75436	Using the pseudospectral technique on curved grids for 2D acoustic forward modelling1	10.1111/j.1365-2478.1994.tb00213.x
+75437	Comments on “Balance and the Slow Quasimanifold: Some Explicit Results”	10.1175/1520-0469(2002)059<2874:cobats>2.0.co;2
+76941	Incompressible Limit for Compressible Fluids with Stochastic Forcing	10.1007/s00205-016-1014-y
+76980	Combustion noise analysis of a turbulent spray flame using a hybrid DNS/APE-RF approach	10.1016/j.combustflame.2018.10.041
+77473	Measurement and Analysis of Flame Transfer Function in a Sector Combustor Under High Pressure Conditions	10.1115/gt2003-38219
+77567	Two-point closures for weakly compressible turbulence	10.1063/1.1324005
+79103	Role of induced axial acoustics in transverse acoustic flame response	10.1016/j.combustflame.2017.12.035
+79110	A high-order discontinuous Galerkin method for nonlinear sound waves	10.1016/j.jcp.2020.109484
+79654	A well-posed integral equation formulation for three-dimensional rough surface scattering	10.1098/rspa.2006.1752
+80213	Physics-informed neural networks for transcranial ultrasound wave propagation.	10.1016/j.ultras.2023.107026
+82802	Comments on “Biot model of sound propagation in water-saturated sand” [J. Acoust. Soc. Am. 97, 199-214 (1995)]	10.1121/1.422791
+84165	Interaction of a Gaussian acoustic wave with a turbulent premixed flame	10.1016/s0010-2180(03)00065-8
+84184	The enclosure method for inverse obstacle scattering problems with dynamical data over a finite time interval: III. Soun	10.1088/0266-5611/29/8/085013
+84215	A TIME DOMAIN METHOD FOR MODELING VISCOACOUSTIC WAVE PROPAGATION	10.1142/s0218396x06003001
+84222	Numerical simulations of oscillatory cold flows in an axisymmetric ramjet combustor	10.2514/3.23252
+84310	The approximate inverse for solving an inverse scattering problem for acoustic waves in an inhomogeneous medium	10.1088/0266-5611/15/5/307
+84320	Some Comments on the Behavior of the RELAP5 Numerical Scheme at Very Small Time Steps	10.13182/nse134-306
+84366	Use of the distorted wave Born approximation to predict scattering by inhomogeneous objects: Application to squid	10.1121/1.3021298
+84412	Modeling seismic P-Waves with cellular automata	10.1029/gl014i001p00017
+85905	A hybrid scheme for gas-dust systems stiffly coupled via viscous drag	10.1016/j.jcp.2010.01.034
+86325	LOCATE-US: Indoor Positioning for Mobile Devices Using Encoded Ultrasonic Signals, Inertial Sensors and Graph-Matching	10.3390/s21061950
+86778	Third-order nonlinear acoustic waves and triggering of pressure oscillations in combustion chambers. Part I: Longitudina	10.2514/6.1987-1873
+88450	Triad resonance between a surface-gravity wave and two high frequency hydro-acoustic waves	10.1016/j.euromechflu.2015.09.008
+88471	Seismic waveform simulation with pseudo-orthogonal grids for irregular topographic models	10.1093/gji/ggt190
+88906	Experimental investigation of entropy waves generated from acoustically excited premixed swirling flame	10.1016/j.combustflame.2019.03.005
+89600	A TIME DOMAIN METHOD FOR MODELING VISCOACOUSTIC WAVE PROPAGATION	10.1142/s0218396x06003001
+89610	Balance in non-hydrostatic rotating stratified turbulence	10.1017/s0022112007009421
+89616	Diffusion Approximation of Radiative Transfer Problems with Interfaces	10.1137/s0036139999352080
+89654	A fourth-order finite-difference method for the acoustic wave equation on irregular grids	10.1190/1.1567237
+89669	Viscoacoustic wave propagation in 2-D random media and separation of absorption and scattering attenuation	10.1190/1.1443783
+89715	Stefan problem solved by Adomian decomposition method	10.1080/00207160512331331075
+91221	A new technique for solving the 1-D burgers equation	10.2298/tsci17s1129y
+91639	Incompressible Limits and Propagation of Acoustic Waves in Large Domains with Boundaries	10.1007/s00220-009-0954-6
+91650	Analytical linear theory for the interaction of a planar shock wave with a two- or three-dimensional random isotropic ac	10.1103/physreve.85.026312
+91690	Hierarchical Matrix Approximations of Hessians Arising in Inverse Problems Governed by PDEs	10.1137/19m1270367
+92247	The shock-vortex interaction: The origins of the acoustic wave	10.1016/s0169-5983(97)00006-3
+92304	Comparison of direct numerical simulations of turbulent flames using compressible or low-Mach number formulations	10.1002/fld.341
+92347	Reflected wave modeling in heterogeneous acoustic media using the De Wolf approximation	10.1117/12.218501
+92564	Measurement of the Riming Amount on Snowflakes
+94608	Source Localization in Random Acoustic Waveguides	10.1137/100782711
+94615	Perfectly matched layer on curvilinear grid for the second-order seismic acoustic wave equation	10.1071/eg13066
+95214	Fast transient analysis of acoustic wave scattering from rigid bodies using a two-level plane wave time domain algorithm	10.1121/1.428077
+95306	A Comprehensive Study of Combustion Oscillations in a Hydrocarbon-Fueled Scramjet Engine	10.2514/6.2007-836
+95308	Ultrasound scattering by a swirling jet	10.1063/1.869612
+95472	Oblique collision of two vortex rings and its acoustic emission	10.1103/physreve.48.1866
+96680	A sponge-layer damping technique for aeroacoustic Time-Reversal	10.1016/j.jsv.2014.12.007
+97632	Modelling of Thermoacoustic Combustion Instabilities Phenomena: Application to an Experimental Test Rig	10.1016/j.egypro.2014.01.146
+98281	A homotopy method for the inversion of a two-dimensional acoustic wave equation	10.1080/17415970500126393
+98493	On a Class of Integral Equations of the First Kind in Inverse Scattering Theory	10.1137/0153041
+98597	Transfer Function Measurements on a Swirl Stabilized Premix Burner in an Annular Combustion Chamber	10.1115/gt2004-53106
+98976	Development of a continuous, physically-based distributed parameter, nonpoint source model
+100772	Investigation and Analysis of Acoustojets by Spectral Element Method	10.3390/math10173145
+100820	Swirler effects on combustion instabilities analyzed with measured FDFs, injector impedances and damping rates	10.1016/j.combustflame.2021.111947
+101437	An a priori error analysis of operator upscaling for the acoustic wave equation
+101652	Lightning: A Hard Real-Time, Fast, and Lightweight Low-End Wireless Sensor Election Protocol for Acoustic Event Localiza	10.1109/tmc.2007.70752
+102810	Shallow relic gravitational wave spectrum with acoustic peak	10.1088/1475-7516/2023/12/042
+103593	A porosity-based Biot model for acoustic waves in snow	10.3189/2015jog15j040
+103639	A Nonlinear Method for Imaging with Acoustic Waves Via Reduced Order Model Backprojection	10.1137/17m1133580
+104156	Reflection of acoustic wave from the elastic seabed with an overlying gassy poroelastic layer	10.1093/gji/ggv266
+104178	Obstacle segmentation based on the wave equation and deep learning	10.1016/j.jcp.2020.109458
+104198	Laminar Microjet Diffusion Flame Response to Transverse Acoustic Excitation	10.1080/00102202.2020.1726897
+104842	Three-Dimensional Inverse Obstacle Scattering for Time Harmonic Acoustic Waves: A Numerical Method	10.1137/0915072
+104919	A k-space method for acoustic propagation using coupled first-order equations in three dimensions	10.1121/1.3158857
+105209	A matrix-transform numerical solver for fractional Laplacian viscoacoustic wave equation	10.1190/geo2018-0271.1
+107724	Numerical schemes to reconstruct three-dimensional time-dependent point sources of acoustic waves	10.1088/1361-6420/ab8f85
+107752	THOR 2.0: Major Improvements to the Open-source General Circulation Model	10.3847/1538-4365/ab930e
+107765	Experiments and low-order modelling of intermittent transitions between clockwise and anticlockwise spinning thermoacous	10.1016/j.proci.2020.05.008
+108467	Coherent acoustic wave amplification/damping by wrinkled flames	10.1016/j.jsv.2003.11.050
+108473	Modified Rayleigh conjecture and applications	10.1088/0305-4470/35/26/102
+108497	Analysis of acoustic wave interactions with turbulent premixed flames	10.1016/s1540-7489(02)80220-6
+108578	An experimental research on the flow field of water entry by pressure measurements	10.1063/1.1329907
+108617	Coherent acoustic wave amplification/damping by wrinkled flames	10.1016/j.jsv.2003.11.050
+108679	Active control : an investigation method for combustion instabilities	10.1051/jp3:1992103
+108748	Theory of high frequency acoustic wave scattering by turbulent flames	10.1016/s0010-2180(01)00257-7
+108761	Transport equations for waves in a half Space	10.1080/03605309708821324
+108766	On the Low Mach Number Limit for the Compressible Euler System	10.1137/17m1131799
+108781	A Local Level Set Method for Paraxial Geometrical Optics	10.1137/030601673
+108804	Numerical evaluation of the statistics of acoustic scattering from a rough surface	10.1121/1.397149
+109002	Acoustic scattering by a hard or soft body across a wide frequency range by the Helmholtz integral equation method	10.1121/1.420305
+109011	Galerkin-Legendre Spectral Method for the 3D Helmholtz Equation	10.1006/jcph.2000.6504
+110100	Seismic Migration-Imaging of acoustic energy by wavefield extrapolation A-Theoretical aspects (third edition): A.J. Berk	10.1016/0031-9201(87)90020-3
+111480	Unified error analysis for nonconforming space discretizations of wave-type equations	10.1093/imanum/dry036
+112416	On the derivation of boundary integral equations for scattering by an infinite two-dimensional rough surface	10.1063/1.532359
+112450	Nonlinear Longitudinal Mode Instability in Liquid Propellant Rocket Engine Preburners	10.2514/6.2004-4162
+112462	Interface scattering by poroelastic seafloors: First-order theory	10.1121/1.1414704
+112498	Nonlinear evolution of spiral density waves generated by the instability of the shear layer in a rotating compressible f	10.1017/s0022112091000617
+112541	Wave-wave interactions in a compressible atmosphere: 1. A general formulation including rotation and wind shear	10.1029/92jd00347
+112657	Passive Imaging in Nondiffuse Acoustic Wavefields	10.1103/physrevlett.100.218501
+112821	Reciprocity theorems for two-way and one-way wave vectors: A comparison	10.1121/1.417250
+115484	Weakly nonlinear propagation of small-wavelength, impulsive acoustic waves in a general atmosphere	10.1016/j.wavemoti.2016.12.005
+115490	Scattering Control for the Wave Equation with Unknown Wave Speed	10.1007/s00205-018-1283-8
+115498	M-ADAPTATION METHOD FOR ACOUSTIC WAVE EQUATION ON SQUARE MESHES	10.1142/s0218396x12500221
+115530	Propagation speed of inertial waves in cylindrical swirling flows	10.1017/jfm.2019.641
+115540	Energy Spectrum of Two-Dimensional Acoustic Turbulence.	10.1103/physrevlett.128.224501
+116333	A comparison of two methods for solving the inverse scattering problem for acoustic waves in an inhomogeneous medium	10.1016/0377-0427(92)90159-u
+116385	Observation and analysis of scattering interaction between a shock wave and a vortex ring	10.1016/s0169-5983(97)00004-x
+116403	The unidentified object problem in a shallow ocean	10.1121/1.421272
+116444	Control over the instability wave in terms of the two-dimensional model of a nozzle edge	10.1134/s1063771008030056
+116481	The use of the Pontryagin maximum principle in a furtivity problem in time-dependent acoustic obstacle scattering	10.1088/0959-7174/11/4/310
+116527	Acoustics of marine sediment under compaction: Binary grain-size model and viscoelastic extension of Biot’s theory	10.1121/1.2871839
+116612	Reconstruction of fluid motion in acoustic diffraction tomography	10.1121/1.414792
+116638	Optimisation methods for an inverse problem with time-harmonic electromagnetic waves: an inverse problem in electromagne	10.1088/0266-5611/5/4/004
+117497	Potential Vorticity Conservation, Hydrostatic Adjustment, and the Anelastic Approximation	10.1175/1520-0469(1995)052<2302:pvchaa>2.0.co;2
+119739	Nonuniform grid implicit spatial finite difference method for acoustic wave modeling in tilted transversely isotropic me	10.1016/j.jappgeo.2011.09.027
+119792	3D Imaging from Multipath Temporal Echoes.	10.1103/physrevlett.126.174301
+120743	An inverse-scattering sub-series for predicting the spatial location of reflectors without the precise reference medium 	10.1190/1.1816565
+120841	Acoustic penetration of a silty sand sediment in the 1-10-kHz band	10.1109/48.650827
+120881	Domain Decomposition for Large-Scale Viscoacoustic Wave Simulation Using Localized Pseudo-Spectral Method	10.1109/tgrs.2020.3006614
+120893	Adaptive hybrid FEM/FDM methods for inverse scattering problems
+120981	A new method for solving the inverse scattering problem for acoustic waves in an inhomogeneous medium: II	10.1088/0266-5611/6/6/005
+121130	Navier's slip and incompressible limits in domains with variable bottoms	10.3934/dcdss.2008.1.427
+121663	Sound sources in the interactions of two inviscid two-dimensional vortex pairs	10.1017/s0022112000001294
+122647	Response to: “Comments on ‘Biot model of sound propagation in water-saturated sand’ ” [J. Acoust. Soc. Am. 103, 2723-272	10.1121/1.422792
+124320	How vortices and shocks provide for a flux loop in two-dimensional compressible turbulence	10.1103/physrevfluids.2.092603
+124349	A Priori Error Estimates for the Finite Element Approximation of Westervelt's Quasi-linear Acoustic Wave Equation	10.1137/19m1240873
+124370	Grid-Characteristic Method on Joint Structured Regular and Curved Grids for Modeling Coupled Elastic and Acoustic Wave P	10.1134/s1995080220040083
+124404	Time-space-domain implicit finite-difference methods for modeling acoustic wave equations	10.1190/geo2017-0546.1
+125333	Leray weak solutions of the Incompressible Navier Stokes system on exterior domains via the artificial compressibility m	10.1512/iumj.2010.59.3936
+125338	Critical interaction of a shock wave with an acoustic wave	10.1063/1.1351548
+125428	Wave Response during Hydrostatic and Geostrophic Adjustment. Part I: Transient Dynamics	10.1175/jas3283.1
+125556	Point source excitation of a layered sphere: direct and far-field inverse scattering problems	10.1093/qjmam/hbn017
+125558	Convective Scaling of Intrinsic Thermo-Acoustic Eigenfrequencies of a Premixed Swirl Combustor	10.1115/gt2017-64929
+125782	Lowrank approximation for time domain viscoacoustic wave equation with spatially varying order fractional Laplacians	10.1190/segam2014-0055.1
+126046	WAVE EVOLUTION, REFLECTION, AND TRANSMISSION ALONG INHOMOGENEOUS WAVEGUIDES	10.1006/jsvi.1999.2337
+127116	A priori error estimates for the finite element approximation of Westervelt's quasilinear acoustic wave equation	10.1137/19m1240873
+129110	A new and improved analysis of the time domain boundary integral operators for the acoustic wave equation	10.1216/jie-2017-29-1-107
+129129	Swirl Flame Response to Traveling Acoustic Waves	10.1115/gt2014-26829
+130134	Scattering by Obstacles in Acoustic Waveguides	10.1007/978-1-4899-1552-8_7
+130175	The exact solution of the time-harmonic wave equation for a linear velocity profile	10.1111/j.1365-246x.2006.03194.x
+130230	The enclosure method for inverse obstacle scattering problems with dynamical data over a finite time interval: III. Soun	10.1088/0266-5611/29/8/085013
+130250	Development of a high target strength passive acoustic reflector for low-frequency sonar applications	10.1109/48.312920
+130289	Nonlinear sound-vortex interactions in an inviscid isentropic fluid: A two-fluid model	10.1063/1.868769
+130365	A wavelet multiscale method for the inverse problems of a two-dimensional wave equation	10.1080/10682760410001694203
+130439	Acoustic Tomography Method for Measuring Temperature and Wind Velocity	10.1109/icassp.2006.1661175
+130453	The inverse scattering problem for the soft ellipsoid	10.1063/1.527684
+130493	Fractional Laplacian Viscoacoustic Wave Equation Low-Rank Temporal Extrapolation	10.1109/access.2019.2927760
+130513	Stability of recovering the near-field wave from the scattering amplitude	10.1088/0266-5611/12/6/004
+130527	A mixed formulation of the Tikhonov regularization and its application to inverse PDE problems	10.1051/m2an/2018008
+132357	Seismic migration. Imaging of acoustic energy by wave field extrapolation, B. practical aspects	10.1016/0012-8252(87)90055-9
+133396	A SPLITTING METHOD FOR THE ISENTROPIC BAER-NUNZIATO TWO-PHASE FLOW MODEL	10.1051/proc/201238013
+134206	An inverse acoustic waveguide problem in the time domain	10.1088/0266-5611/32/5/055001
+134272	Solving a kind of inverse scattering problem of acoustic waves based on linear sampling method and neural network	10.1016/j.aej.2020.03.047
+135362	Shock wave-thermal inhomogeneity interactions: Analysis and numerical simulations of sound generation	10.1063/1.870296
+135415	A Uniqueness Theorem for an Inverse Scattering Problem in an Exterior Domain	10.1137/s0036141097318614
+135461	3D frequency-domain finite-difference modeling of acoustic wave propagation using a massively parallel direct solver: a 	10.1190/1.2369987
+135632	Combustion Instability in a Turbulent Liquid-Fueled Swirl-Stabilized LDI Combustor	10.2514/6.2009-5014
+135658	An approximation problem in inverse scattering theory	10.1080/00036819108840014
+136082	High frequency vibrations: contributions to experimental and computational sea parameter indentification techniques
+137376	Zero Mach Number Limit of the Compressible Primitive Equations: Ill-prepared Initial Data	10.1007/s00205-020-01553-z
+137876	Finite difference modeling of ultrasonic propagation (coda waves) in digital porous cores with un-split convolutional PM	10.1016/j.jappgeo.2014.02.012
+137884	Compressional Wave Front Propagation through a Simple Vortex	10.1121/1.1906364
+137940	An introduction to seismic diffraction	10.1016/bs.agph.2019.05.001
+138666	The Journal of the Acoustical Society of America Acoustic wave propagation in gassy porous marine sediments : the rheolo
+138763	Frequency domain analysis of acoustic wave propagation in heterogeneous media considering iterative coupling procedures 	10.1002/nme.3274
+138781	Nonlinear interaction between clustered unstable thermoacoustic modes in can-annular combustors	10.1016/j.proci.2020.06.236
+139604	Measurement of sound absorption by underwater acoustic material using pulse-separation method	10.1016/j.apacoust.2014.04.009
+139714	Spectral energy cascade and decay in nonlinear acoustic waves	10.1103/physreve.98.033117
+141004	The Effects of Pressure and Acoustic Field on a Cryogenic Coaxial Jet	10.2514/6.2004-1330
+141036	A new formalism for time-dependent wave scattering from a bounded obstacle	10.1121/1.428462
+141075	Multiple Sound Generation in Interaction of Shock Wave with Strong Vortex	10.2514/1.36050
+141088	Evolution of coherent structures in a plane shear layer	10.1063/1.857902
+141091	Scattering of sound waves by a cylindrical vortex: a semi-analytical theory	10.1017/s0022112096004211
+141152	Inverse boundary value problem for ocean acoustics using point sources	10.1002/mma.504
+141182	Acoustic emission from interaction of a vortex ring with a sphere	10.1016/0169-5983(88)90092-5
+141248	Impact of Heat Release Distribution on the Spinning Modes of an Annular Combustor With Multiple Matrix Burners	10.1115/gt2016-56309
+141631	Sound scattering from a randomly rough fluid-solid interface	10.1121/1.396984
+142335	A note on higher-order surface radiation conditions	10.1093/imamat/57.2.137
+144546	Waveform inversion via reduced order modeling	10.1190/geo2022-0070.1
+145575	New model for acoustic waves propagating through a vortical flow	10.1017/jfm.2017.339
+145585	Stability with respect to domain of the low Mach number limit of compressible viscous fluids	10.1142/s0218202513500371
+146933	The numerical solution of an inverse scattering problem for acoustic waves	10.1093/imamat/49.2.163
+147048	The persistence of balance in geophysical flows	10.1017/s0022112006002990
+147532	Reflections on Q
+148624	Numerical comparison of acoustic wedge models, with application to ultrasonic telemetry	10.1016/j.ultras.2015.10.009
+150012	Enhanced focal-resolution of dipole sources using aeroacoustic time-reversal in a wind tunnel	10.1016/j.ymssp.2015.09.037
+150360	Adaptive finite element method for the sound wave problems in two kinds of media	10.1016/j.camwa.2019.07.029
+152061	Local Decay of Acoustic Waves in the Low Mach Number Limits on General Unbounded Domains Under Slip Boundary Conditions	10.1080/03605302.2011.602168
+152123	A Modification of Gradient Descent Method for Solving Coefficient Inverse Problem for Acoustics Equations	10.3390/computation8030073
+152179	Active suppression of swirl-stabilized combustion instability	10.1016/j.fuel.2020.119559
+152194	Dynamics of spray and swirling flame under acoustic oscillations : A joint experimental and LES investigation	10.1016/j.proci.2020.05.054
+153466	Inverse scattering by an inhomogeneous penetrable obstacle in a piecewise homogeneous medium	10.1016/s0252-9602(12)60099-x
+153483	The acoustic wave from a shock-vortex interaction: comparison between theory and computation	10.1016/s0169-5983(99)00041-6
+153544	Large amplitude acoustic excitation of swirling turbulent jets	10.2514/6.1989-970
+153647	Study on the Biot-Stoll model for porous marine sediments	10.1250/ast.28.230
+153724	Numerical solution of the acoustic wave equation by the rapid expansion method (REM) - A one step time evolution algorit	10.3997/2214-4609-pdb.195.1765_evt_6year_2009
+153785	Nonlinear acoustically-coupled combustion oscillations	10.2514/6.1996-1749
+154085	Approximate solution methods for nonlinear acoustic propagation over long ranges	10.1098/rspa.1989.0120
+154126	A simple and exact acoustic wavefield modeling code for data processing, imaging, and interferometry applications	10.1190/geo2012-0443.1
+154140	Numerical investigation of supercritical combustion dynamics in a multi-element LOx-methane combustor using flamelet-gen	10.1063/5.0172100
+154949	Acoustic radiation from an impulsive point source in a continuously layered fluid-An analysis based on the Cagniard meth	10.1121/1.400080
+156266	Using the Sonification for Hardly Detectable Details in Medical Images	10.1038/s41598-019-54080-7
+157196	An extended linear shallow-water equation	10.1017/jfm.2019.555
+158790	A MATLAB-based frequency-domain finite-difference package for solving 2D visco-acoustic wave equation	10.1080/17455030.2010.537708
+158828	Numerics of acoustical 2D tomography based on the conservation laws	10.1515/jiip-2019-0061
+158896	Incompressible versus compressible large eddy simulation for the identification of premixed flame dynamics	10.1177/17568277231154204
+160382	Scattering and inverse scattering of sound-hard obstacles via shape deformation	10.1088/0266-5611/13/3/005
+160397	A discrete numerical method for modeling volcanic earthquake source mechanisms	10.1029/2004jb003023
+160438	Sound generation by head-on and oblique collisions of two vortex rings	10.1063/1.2919521
+160621	Controlled Excitation of a Cold Turbulent Swirling Free Jet	10.1115/1.3269504
+160664	Adjustment to heating, potential vorticity and cyclogenesis	10.1256/qj.01.65
+160797	Ignition Delay Time Modulation as a Contribution to Thermo-Acoustic Instability in Sequential Combustion	10.1115/2000-gt-0103
+160801	Mechanisms underlying transient growth of planar perturbations in unbounded compressible shear flow	10.1017/s0022112009991273
+161929	Wind turbine blade health monitoring using acoustic beamforming techniques	10.1121/1.4877915
+164906	Improved Accuracy of Incompressible Approximation of Compressible Euler Equations	10.1137/140955173
+166080	Imaging an acoustic waveguide from surface data in the time domain	10.1016/j.wavemoti.2016.05.006
+166114	A Newton method for a simultaneous reconstruction of an interface and a buried obstacle from far-field data	10.1088/0266-5611/29/4/045009
+166154	Super-convergence and post-processing for mixed finite element approximations of the wave equation	10.1007/s00211-018-0966-2
+166155	Extracting the geometry of an obstacle and a zeroth-order coefficient of a boundary condition via the enclosure method u	10.1088/0266-5611/30/4/045011
+166168	Well-posedness of first-order acoustic wave equations and space-time finite element approximation	10.48550/arxiv.2311.10536
+166174	Recovering Density and Speed of Sound Coefficients in the 2D Hyperbolic System of Acoustic Equations of the First Order 	10.3390/math9020199
+166185	Factorization method versus migration imaging in a waveguide	10.1088/1361-6420/ab2c9b
+166195	Finite element discretization of semilinear acoustic wave equations with kinetic boundary conditions	10.1553/etna_vol53s522
+166268	Burner geometry effect on coherent structures and acoustics of a confined swirling partially premixed methane flame	10.1016/j.expthermflusci.2019.03.011
+167590	Acoustic waves generated by a point source in a sloping fluid layer	10.1121/1.397343
+167642	A wavelet multiscale-homotopy method for the inverse problem of two-dimensional acoustic wave equation	10.1016/j.amc.2007.01.050
+167766	Vortices, sound and flames - a damaging combination	10.1017/s000192400002529x
+167821	A new high-order scheme based on numerical dispersion analysis of the wave phase velocity for semidiscrete wave equation	10.1190/geo2017-0441.1
+167844	The inverse scattering problem for time-harmonic acoustic waves in an inhomogeneous medium with complex refraction index	10.1016/0377-0427(93)90092-p
+167937	An analytic signal-based accurate time-domain viscoacoustic wave equation from the constant-Q theory	10.1190/geo2020-0154.1
+167938	On the Propagation of Sound in a High-Speed Non-Isothermal Shear Flow	10.1260/147547208786940035
+168017	Scattering and Generation of Acoustic Energy by a Premix Swirl Burner	10.1115/gt2007-27238
+168098	Sound scattering by rough elongated elastic objects. II: Fluctuations of scattered field	10.1121/1.403906
+168360	Nonlinear parameter estimation in water-saturated sandy sediment with difference frequency acoustic wave	10.1016/j.ultras.2008.11.002
+168367	Iterative high-resolution wavenumber inversion applied to broadband acoustic data	10.1109/tuffc.929
+168483	Delphi; Delft philosophy on acoustic and elastic inversion	10.1190/1.1439716
+168577	A spectrally accurate method for the direct and inverse scattering problems by multiple 3D dielectric obstacles	10.21914/anziamj.v59i0.11534
+168884	Wave fields and domination regions for the interior Lamb problem	10.3103/s0025654415050039
+169296	Acoustic scattering from an arbitrarily rough surface	10.1121/1.395165
+169678	Stochastic simulation of the high-frequency wave propagation in a random medium	10.1063/1.4748274
+170050	Slow sound in a duct, effective transonic flows, and analog black holes	10.1103/physrevd.92.081503
+170188	Reconstruction of an impenetrable obstacle immersed in a shallow water acoustic waveguide	10.1007/bfb0105766
+171139	Transport parameters and sound propagation in an air-saturated sand	10.1063/1.371599
+174200	Stable Determination of a Scattered Wave from its Far-Field Pattern: The High Frequency Asymptotics	10.1007/s00205-015-0855-0
+174204	Avoiding degeneracy in the Westervelt equation by state constrained optimal control	10.3934/eect.2013.2.281
+174263	Multiscale modeling of acoustic wave propagation in 2D heterogeneous media using local spectral basis functions	10.1190/segam2013-1184.1
+174280	The attenuation mechanism and regular of the acoustic wave on propagation path in farmland soil	10.1016/j.compag.2022.107138
+175922	The Inverse Scattering Problem for Time-Harmonic Acoustic Waves in an Inhomogeneous Medium: Numerical Experiments	10.1093/imamat/42.1.77
+175991	An inverse problem for the acoustic wave equation with finite sets of boundary data	10.1515/156939406779801997
+176006	Commutator estimates, Besov spaces and scattering problems for the acoustic wave propagation in perturbed stratified flu	10.1017/s0305004199004120
+176013	Large range step method for acoustic waveguide with two layer media
+176015	Reciprocity relations and completeness of far-field pattern vectors for obstacle scattering of acoustic wave in a strati	10.1002/mma.1670180104
+176021	Identification, by the intersecting canonical domain method, of the size, shape and depth of a soft body of revolution l	10.1088/0266-5611/16/6/308
+176107	The domain derivative in rough-surface scattering and rigorous estimates for first-order perturbation theory	10.1098/rspa.2002.0999
+176535	Fundamentals of Electromagnetic Wave Theory	10.1002/9781119311997.ch2
+176554	On the relation between the velocity coefficient and boundary value for solutions of the one-dimensional wave equation	10.1088/0266-5611/7/4/008
+176637	Inverse scattering of acoustic waves in an ocean with ice cover	10.1080/00036819608840459
+176643	An injective far-field pattern operator and inverse scattering problem in a finite depth ocean	10.1017/s0013091500007185
+176817	Fourier Neural Operator Network for Fast Photoacoustic Wave Simulations	10.3390/a16020124
+177075	Application of SDEs to estimating solutions to heat conduction equations with discontinuous coefficients	10.1134/s1995423915020044
+177161	Variational formulations of sound-proof models	10.1002/qj.2260
+181645	Acoustic waves in a stratified atmosphere
+183132	Determination of sediments diameter using acoustic waves
+183159	Self-adaptive absorbing boundary conditions for quasilinear acoustic wave propagation	10.1016/j.jcp.2019.03.025
+183299	Outgoing solutions and radiation boundary conditions for the ideal atmospheric scalar wave equation in helioseismology	10.1051/m2an/2019088
+183332	Acoustic wave propagation in a temporal evolving shear-layer for low-Mach number perturbations	10.1063/1.4999044
+183333	Variational nonlinear WKB in the Eulerian frame	10.1063/1.5099383
+183395	Space-Time Methods for Acoustic Waves with Applications to Full Waveform Inversion	10.5445/ir/1000082807
+185012	The effect of newtonian cooling on the reflection of vertically propagating acoustic waves in an isothermal atmosphere	10.1016/0165-2125(89)90016-4
+185140	Visualization of shock-vortex interaction radiating acoustic waves	10.1007/bf03181844
+185333	INVERSE ACOUSTIC SCATTERING PROBLEMS IN OCEAN ENVIRONMENTS	10.1142/s0218396x99000096
+185525	Axisymmetric acoustic scattering by vortices	10.1017/s002211200200246x
+185622	Laminar Deflagrated Flame Interaction with a Fluidic Jet Flow for Deflagration-to-Detonation Flame Acceleration	10.2514/6.2015-4096
+185726	The dispersion relation for internal acoustic-gravity waves in a baroclinic fluid	10.1063/1.1359419
+185795	Modeling and imaging with the generalized screen algorithm	10.1190/1.1820317
+185950	Lamb’s Hydrostatic Adjustment for Heating of Finite Duration	10.1175/1520-0469(1999)056<0071:lshafh>2.0.co;2
+185975	Resonance of a Turbulent Flame in a High-Frequency Acoustic Wave	10.1103/physrevlett.89.168302
+186712	Propagation in random stratified waveguides-A modal-spectral treatment	10.1121/1.423968
+188722	On the velocity space discretization for the Vlasov-Poisson system: comparison between Hermite spectral and Particle-in-
+189637	Causality and the Keller approximation for acoustic waves	10.1063/1.336499
+189649	Solution of the inverse electromagnetic scattering problem in the resonance case	10.1109/tap.1981.1142553
+190960	Staggered-Grid Finite Difference Method with Variable-Order Accuracy for Porous Media	10.1155/2013/157071
+190992	Generalized Multiscale Finite Element Modeling of Acoustic Wave Propagation	10.1190/segam2013-1151.1
+191071	On a Singular Limit for the Compressible Rotating Euler System	10.1007/s00021-020-00504-8
+191076	A direct approach to imaging in a waveguide with perturbed geometry	10.1016/j.jcp.2019.04.072
+192692	A study of acoustic waves generated by the shock wave of an antihail gun	10.1134/s1063771011030031
+192739	Uniqueness and Direct Imaging Method for Inverse Scattering by Locally Rough Surfaces with Phaseless Near-Field Data	10.1137/18m1210204
+192858	An immersed boundary method with iterative symmetric interpolation for irregular surface topography in seismic wavefield	10.1093/jge/gxaa019
+192863	Energy Transfer and Spectra in Simulations of Two-Dimensional Compressible Turbulence	10.1007/978-3-030-12547-9_8
+192954	Weyl Formulae for Some Singular Metrics with Application to Acoustic Modes in Gas Giants	10.1007/s00023-026-01678-z
+194833	Nonlinear interaction of acoustic waves in gas-saturated marine sediments
+194869	An approximation scheme for the three-dimensional scattered wave and its propagating far-field pattern in a finite depth	10.1002/zamm.19920721002
+194902	Low-frequency scattering of acoustic waves by a bounded rough surface in a half-plane.	10.1121/1.1348297
+194914	Stochastic Simulations for the Detection of Objects in Three Dimensional Volumes: Applications in Medical Imaging and Oc
+195022	Predicting Thermoacoustic Instability in an Industrial Gas Turbine Combustor: Combining a Low Order Network Model With F	10.1115/gt2017-63247
+195059	Generation of Entropy Waves by Fully Premixed Flames in a Non-Adiabatic Combustor With Hydrogen Enrichment	10.1115/1.4063283
+195151	Existence, Uniqueness, and Variational Methods for Scattering by Unbounded Rough Surfaces	10.1137/040615523\end{doi
+195182	Computational study of shock interaction with a vortex ring	10.1063/1.1399293
+195261	A Velocity Inversion Problem Involving an Unknown Source	10.1137/0150056
+195392	Analyse et Simulation Numérique par Relaxation d'Ecoulements Diphasiques Compressibles. Contribution au Traitement des P
+195683	Prediction of Combustion Dynamics in a Staged Premixed Combustor	10.1115/gt2002-30646
+195689	Inverse obstacle transmission problem in acoustics	10.1088/0266-5611/14/4/010
+195728	Wave Response during Hydrostatic and Geostrophic Adjustment. Part II: Potential Vorticity Conservation and Energy Partit	10.1175/jas3419.1
+195868	Mathematical Models and Methods for Real World Systems	10.1201/9781420026511
+196948	On Asymptotic Behavior at Infinity and the Finite Section Method for Integral Equations on the Half-Line	10.1216/jiea/1181075789
+198899	Anti-symmetric and Positivity Preserving Formulation of a Spectral Method for Vlasov-Poisson Equations	10.48550/arxiv.2312.05439
+199319	Scattering of High-Frequency Acoustic Energy from Discrete Scatterers on the Seafloor: Glass Spheres and Shells
+201487	A level-set approach based on reaction-diffusion equation applied to inversion problems in acoustic wave propagation	10.1088/1361-6420/abbf8e
+201525	The probe and enclosure methods for inverse obstacle scattering problems. The past and present. (New Developments of Fun
+203433	Novel Hybrid Numerical Simulation of the Wave Equation by Combining Physical and Numerical Representation Theorems and a	10.1029/2021jb022368
+205677	Nonlinear dynamics of directed acoustic waves in stratified and homogeneousliquids and gases with~arbitrary equation of 
+205741	The linear sampling method for three-dimensional inverse scattering problems	10.21914/anziamj.v42i0.607
+205950	Monochromatic Identities for the Green Function and Uniqueness Results for Passive Imaging	10.1137/18m1182218
+206167	Emergence of acoustic waves from vorticity fluctuations: Impact of non-normality	10.1103/physreve.80.046321
+206495	Identification of boundary shape and reflectivity in a wave equation by optimal control techniques	10.57262/die/1356061205
+206541	Forward and Inverse Problems for Hyperbolic, Elliptic and Mixed Type Equations	10.1515/9783110944983
+206644	Old-age behaviour of cylindrical and spherical nonlinear waves: numerical and asymptotic results	10.1098/rspa.1989.0036
+206887	Performance Characteristics of a Rotating Detonation Combustor Exiting Into a Pressurized Plenum to Simulate Gas Turbine	10.1115/1.4063710
+207281	Finite Difference and Finite Element Methods	10.1007/978-3-7091-2482-6_5
+207785	On the Behavior at Infinity of Solutions of Integral Equations on the Real Line	10.1216/jiea/1181075679
+208001	The EUROBALL array	10.1007/bf03185326
+208332	Asymptotic Behavior at Infinity of Solutions of Multidimensional Second Kind Integral Equations	10.1216/jiea/1181075881
+208695	A point-like enhanced resolution of experimental Aeolian tone using an iterative point-time-reversal-sponge-layer dampin	10.1016/j.ymssp.2020.107411
+210841	Bifurcation study of azimuthal bulk flow in annular combustion systems with cylindrical symmetry breaking	10.1177/1756827717715858
+214942	Locating a complex inhomogeneous medium with an approximate factorization method	10.1088/1361-6420/ab039a
+214945	Solution of an inverse scattering problem for the acoustic wave equation in three-dimensional media	10.1134/s0965542516120034
+214954	The Oberbeck-Boussinesq approximation in critical spaces	10.3233/asy-131170
+215006	Coupled-mode theory for stationary and nonstationary resonant sound propagation	10.1016/j.wavemoti.2019.03.011
+215032	Forward Scattering and Volterra Renormalization for Acoustic Wavefield Propagation in Vertically Varying Media	10.4208/cicp.050515.210116a
+215046	Modelling damped acoustic waves by a dissipation-preserving conformal symplectic method	10.1098/rspa.2016.0798
+215072	An Assessment of Shock-Disturbances Interaction Considering Real Gas Effects	10.1115/1.4040446
+215084	New full-wave phase-shift approach to solve the Helmholtz acoustic wave equation for modeling	10.1190/geo2010-0026.1
+215100	On a singular limit for the stratified compressible Euler system	10.3233/asy-191518
+215109	Piecewise-analytic interfaces with weakly singular points of arbitrary order always scatter	10.1016/j.jfa.2022.109800
+215193	A weakly nonlinear framework to study shock-vorticity interaction	10.1017/jfm.2021.1076
+215200	Reheat flames response to entropy waves	10.1016/j.proci.2020.05.007
+215272	Solving fractional Laplacian visco-acoustic wave equations on complex-geometry domains using Grünwald-formula based radi	10.1016/j.camwa.2019.10.013
+217559	Destabilization of a vortex by acoustic waves	10.1017/s0022112000008612
+217585	The interaction of a shock with a compressible vortex
+217593	Excitations of vortex waves in weakly compressible isotropic turbulence	10.1088/1468-5248/5/1/010
+217617	Distance function wavelets - Part III: "Exotic" transforms and series
+217791	Low-frequency attenuation of sound in marine sediments	10.1109/oceanse.2005.1513242
+217804	Direct numerical simulation of a realistic acoustic wave interacting with a premixed flame	10.1016/j.proci.2008.06.202
+217805	Inverse theory applied to multi-source cross-hole tomography. Part 1: acoustic wave-equation method	10.1016/0148-9062(90)91275-c
+217929	Absorption of infrasound in the lower and middle clouds of Venus	10.1121/10.0001520
+217975	A hybrid approach for coupling of acoustic wave effects and incompressible LES of reacting flows	10.2514/6.2011-6127
+218071	Interaction of an Entropy Spot with a Shock	10.2514/2.736
+218108	Time-Local Dissipative Formulation and Stable Numerical Schemes for a Class of Integrodifferential Wave Equations	10.1137/070693710
+218119	Acoustic scattering from fish swimbladders	10.1121/1.414656
+218304	Modeling and Control of Combustion Oscillations	10.1115/gt2005-68452
+218350	THE PERFECTLY REFLECTING WEDGE USED AS A CONTROL MODEL IN SEISMIC DIFFRACTION MODELLING*	10.1111/j.1365-2478.1987.tb00844.x
+218406	A hybrid modelling technique for underwater acoustic scattering	10.1002/jnm.1660010404
+218563	A joint absorbing boundary for the multiple-relaxation-time lattice Boltzmann method in seismic acoustic wavefield model	10.1016/j.petsci.2023.02.019
+218706	Adiabatic perturbations in an unbounded Rankine vortex	10.1098/rspa.1987.0062
+218891	Asymptotic Approximation of the Solution of the Reaction-Diffusion-Advection Equation with a Nonlinear Advective Term	10.18255/1818-1015-2018-1-18-32
+218990	Computational method of underwater acoustic radiation from a spherical shell coupled with nonlinear systems	10.1016/j.jsv.2022.117020
+221451	A Frequency Dependent Ray Theory	10.21236/ada201380
+222614	Baroclinic interaction of forced shock waves with random thermal gradients	10.1063/5.0148159
+223232	Complex-network analysis of high-frequency combustion instability in a model single-element rocket engine combustor	10.1017/jfm.2023.52
+223274	Role of Coherent Structures in Turbulent Premixed Flame Acoustics	10.2514/1.j058480
+223641	Acoustic source localization of anisotropic CFRP plate based on time-reversal method and improved Geiger iteration	10.1016/j.measurement.2025.116684
+225762	DIRECT AND INVERSE MEDIUM SCATTERING IN A 3D HOMOGENEOUS PLANAR WAVEGUIDE
+225767	On the low Mach number limit for 2D Navier-Stokes-Korteweg systems	10.3934/mine.2023023
+225795	Inverse Obstacle Scattering in an Unbounded Structure	10.4208/cicp.2019.js60.01
+227967	A novel broadband waterborne acoustic absorber	10.1063/1.4958924
+228090	A hybrid approach for inclusion of acoustic wave effects in incompressible LES of reacting flows	10.2514/6.2011-6127
+228165	Onset of energy equipartition among surface and body waves	10.1098/rspa.2020.0775
+228270	Experimental investigation of the hydrodynamic effects upon convecting entropy waves in nozzle flows	10.1016/j.ast.2020.106301
+230798	RESONANCES OF ACOUSTIC WAVES INTERACTING WITH AN ELASTIC SEABED	10.1016/s0218-396x(01)00135-2
+230852	Acoustic wave propagation in transversely sheared flows
+230863	Direct numerical simulation of a realistic acoustic wave interacting with a premixed flame	10.1016/j.proci.2008.06.202
+230930	Weakly nonlinear dynamics of short acoustic waves in exponentially stratifiedgas
+230939	Numerical Study of Thermo-Acoustic Waves Generation by a Swirling Flame Using a New Approach Based on Large Eddy Simulat	10.1115/gt2005-68136
+231013	LARGE EDDY SIMULATIONS OF COMBUSTION INSTABILITIES	10.1615/tsfp1.10
+231234	Coda spectral power and apparent attenuation factor of acoustic waves in 3-D random media	10.1121/1.407459
+231326	Inverse Neumann obstacle problem	10.1121/1.423845
+231591	Large Eddy Simulations of a Liquid Rocket Injector Under Multiple Operating Conditions	10.2514/6.2020-0421
+231673	Viscoacoustic wave equation for qP-wave in transversely isotropic media	10.1016/j.jappgeo.2022.104681
+231812	Combustion Technology for Low-Emissions Gas-Turbines:Selected Phenomena Beyond NOx	10.1115/1.2793862
+231899	Varying dimensional Bayesian acoustic waveform inversion for 1D semi-infinite heterogeneous media	10.1016/j.probengmech.2014.11.002
+231992	Finite-difference time-domain modeling of low to moderate frequency sea-surface reverberation in the presence of a near-	10.1121/1.1383769
+232047	A Study of Fundamental Shock Noise Mechanisms
+232303	Numerical investigation of scale effect on acoustic scattering by vortex	10.7498/aps.70.20202206
+232345	On a mechanism for ducting of acoustic and short-period acoustic-gravity waves by the upper atmospheric thermocline
+232758	Ultrasound wave propagation through rough interfaces: Iterative methods	10.1121/1.414708
+233261	Variational bound principle for surface wave scattering	10.1063/1.350902
+234347	Scattered noise prediction using acoustic velocity formulations V1A and KV1A	10.1016/j.wavemoti.2017.04.011
+235584	The linear sampling method in a waveguide: A formulation based on modes	10.1088/1742-6596/135/1/012023
+236407	On the velocity space discretization for the Vlasov-Poisson system: comparison between Hermite spectral and Particle-in-
+237162	Study on the Characteristics of Sound Propagation in Shallow Underground by Air-Borne Sound	10.1143/jjap.42.2929
+237441	Measurement of Underwater Acoustic Energy Radiated by Single Raindrops	10.3390/s21082687
+237838	A directional single-element underwater acoustic projector	10.1016/0041-624x(86)90083-1
+240200	An Unsplit Convolutional Perfectly Matched Layer for Visco-Acoustic Wave Equation with Fractional Time Derivatives	10.1190/segam2015-5835254.1
+242736	On the low Mach number limit of compressible flows in exterior moving domains	10.1007/s00028-016-0338-2
+242743	Comparisons of visco-acoustic wave equations	10.1088/1742-2132/11/2/025004
+242813	Transport of power in random waveguides with turning points	10.4310/cms.2017.v15.n8.a9
+242835	Application of the nearly perfectly matched layer to the propagation of low-frequency acoustic waves	10.1088/1742-2132/7/3/006
+242902	The Aerodynamic Response of Fuel Injector Passages to Incident Acoustic Waves	10.1115/gt2015-43248
+242976	Wave-field representations with Green's functions, propagator matrices, and Marchenko-type focusing functions.	10.1121/10.0009236
+242987	Effect of orifice plates spaces on flame propagation in a square cross-section channel	10.1016/j.ijhydene.2018.11.220
+243008	Single Mode Multi-frequency Factorization Method for the Inverse Source Problem in Acoustic Waveguides	10.48550/arxiv.2207.04645
+243035	Experimental study of the transmission of low-frequency acoustic waves through a water-air interface.	10.1121/1.5085774
+243107	Temporal High-Order Time-Space Domain Finite-Difference Methods for Modeling 3D Acoustic Wave Equations on General Cuboi	10.1007/s00024-019-02277-2
+243114	Time evolution of the first-order linear acoustic/elastic wave equation using Lie product formula and Taylor expansion	10.1111/1365-2478.13033
+243115	Introduction to a Two-Way Beam Wave Method and Its Applications in Seismic Imaging	10.1029/2021jb023357
+243123	A finite-element algorithm with a perfectly matched layer boundary condition for seismic modelling in a diffusive-viscou	10.1093/jge/gxab073
+245935	FAR-FIELD PATTERNS AND THE INVERSE SCATTERING PROBLEM FOR ACOUSTIC WAVES IN AN INHOMOGENEOUS MEDIUM	10.1093/qjmam/42.2.317
+246045	A widely convergent generalized pulse-spectrum technique for the inversion of two-dimensional acoustic wave equation	10.1016/j.amc.2005.02.011
+246164	Mathematical treatment of wave propagation in acoustic waveguides with n curved interfaces	10.1631/jzus.a0720064
+246241	NPML boundary conditions for second-order wave equations	10.1190/1.3255611
+246314	Separation of reflected shock waves due to the secondary interaction with vortices: Another mechanism of sound generatio	10.1063/1.1507592
+246599	Numerical Investigation of Reflected Shock/Vortex Interaction near an Open-Ended Duct	10.2514/1.2357
+246670	Flow Visualization of Numerically Simulated Blast Waves Discharging from Open-Ended Duct	10.2514/2.6841
+246692	Joint numerical and experimental study of thermoacoustic instabilities	10.70675/6633373bz4022z4936z8340z8569d6a798f7
+246771	Automated discrimination of shapes in high dimensions	10.1117/12.734657
+246786	Identification of the size, proportions and location of a soft body of revolution in a shallow-water waveguide	10.1088/0266-5611/16/6/309
+246829	Interaction of acoustic, entropic, and vortical waves with a plane shock	10.2514/6.1997-1614
+246989	A stochastic wavefield solution of the acoustic wave equation based on the random Fourier-Stieltjes increments	10.1016/s0926-9851(99)00026-9
+247018	The probe and enclosure methods for inverse obstacle scattering problems. The past and present	10.48550/arxiv.1002.0198
+247300	Reflection and Penetration of a Shock Wave Interacting with a Starting Vortex	10.2514/1.9560
+247433	Acoustic scattering from a rough sphere	10.1121/1.405734
+247724	Efficient 2D acoustic wave finite-difference numerical simulation in strongly heterogeneous media using the adaptive mes	10.1190/geo2020-0801.1
+247734	Discontinuous Galerkin method for solving viscoacoustic wave equations with amplitude dissipation and phase dispersion s	10.1093/gji/ggad369
+247998	Near-field seismoacoustic wave scattering due to an irregular interface: a unified framework	10.1093/gji/ggad358
+249183	Inverse scattering for step-periodic potentials in one dimension	10.1088/0266-5611/6/5/009
+249386	The "thinarray"; a lightweight, ultra-thin (8 mm OD) towed array for use from small vessels of opportunity	10.1109/ut.2000.852514
+251746	Application of Chaos to Sound Propagation in Random Media	10.1007/978-1-4615-3370-2_17
+252778	A cylindrical resonator method for the investigation of low-frequency sound absorption in sea water	10.1121/1.401436
+254033	Evolution of universal high-frequency asymptotic forms of the spectrum in the propagation of high-intensity acoustic noi
+254174	Stability and Accuracy of Aeroacoustic Time- Reversal using the Pseudo-Characteristic Formulation	10.20855/ijav.2015.20.4386
+256859	Perfectly matched layer boundary conditions for the second-order acoustic wave equation solved by the rapid expansion me	10.1111/1365-2478.12868
+259845	Estimating the parameters of pulsed sources from data on acoustic waves recorded in the atmosphere	10.1134/s0001433816060116
+259846	Recovery of the sound speed for the Acoustic wave equation from phaseless measurements	10.4310/cms.2018.v16.n4.a5
+259904	Inverse problem for structural acoustic interaction	10.1016/j.na.2010.12.020
+259922	Sound Wave as a Particular Case of the Gravitational Wave	10.4236/oja.2012.23013
+260037	Low mach number limits and acoustic waves	10.1007/978-3-319-13344-7_69
+260051	Linearized boundary control method for an acoustic inverse boundary value problem	10.1088/1361-6420/ac91eb
+260065	Inverse obstacle scattering for acoustic waves in the time domain	10.3934/ipi.2021037
+260069	A Bayesian method for an inverse transmission scattering problem in acoustics	10.1080/17415977.2021.1912744
+260079	RBF-FD analysis of 2D time-domain acoustic wave propagation in heterogeneous media	10.1016/j.cageo.2021.104796
+260093	The method of finite spheres in acoustic wave propagation through nonhomogeneous media: Inf-sup stability conditions	10.15625/0866-7136/15336
+260106	Unique Determination of the Shape of a Scattering Screen from a Passive Measurement	10.3390/math8071156
+260139	Klein-Gordon Equation and Variable Density Effects on Acoustic Wave Propagation in Brazilian Pre-Salt Fields	10.3997/2214-4609.202210385
+260187	Heat release rate responses in self-excited thermoacoustic instabilities of tangential swirling non-premixed flames	10.1063/5.0256646
+260341	Acoustic wave propagation and scattering in visco-acoustic medium: Integral equation representation and De Wolf approxim	10.1016/j.jappgeo.2024.105394
+260362	Enhanced wave transmission in random media with mirror symmetry	10.1098/rspa.2024.0073
+263681	Identification of a Reflection Boundary Coefficient in an Acoustic Wave Equation by Optimal Control Techniques	10.1007/978-1-4757-3214-6_14
+263684	A note on the uniqueness of the propagating solution for acoustic waves in a finite depth ocean	10.1080/00036819708840605
+263732	A Local Orthogonal Transform for Acoustic Waveguides with an Internal Interface	10.1142/s0218396x04002183
+263754	Interface reflection of spherical acoustic waves in the first- and second-order rational parabolic approximations and th	10.1121/1.406845
+263795	Modification of the spectral method for describing nonlinear acoustic waves containing shocks (ASA Meeting abstract)	10.1121/1.410769
+263971	Acoustic scattering from a rough circular disk	10.1121/1.414644
+264192	Interaction between a composite compression wave and a vortex in a thermodynamically nonideal medium	10.1134/s1063776107040188
+264278	Frequency-domain Iterative Solver for 3D Acoustic Wave Equation with Two-stage Semi-analytical Preconditioner	10.3997/2214-4609.20140811
+264424	A widely convergent generalized pulse-spectrum technique for the inversion of two-dimensional acoustic wave equation	10.1016/j.amc.2005.02.011
+264486	Potential flow for the compressible viscous fluid and its incompressible limit	10.1512/iumj.2000.49.1782
+264684	Advances in Numerical Simulation of Pulsating Combustion at ENEL	10.1080/00102209308935317
+264708	Full reconstruction of acoustic wavefields by means of pointwise measurements	10.1016/j.wavemoti.2022.103084
+264798	A numerical method for an inverse transmission problem	10.1088/0266-5611/17/3/304
+264839	Application of wavelet analysis to inverse scattering: II	10.1088/0266-5611/12/4/011
+265007	Turbulent swirling jets with excitation
+265090	Dynamic Phase Boundaries for Compressible Fluids	10.1137/060661703
+265187	Optimal and robust shockwave detection and estimation	10.1109/icassp.1997.598908
+265269	Modification of the spectral method for describing nonlinear acoustic waves containing shocks	10.1121/1.410769
+265281	Low-frequency acoustic scatter from subsurface bubble clouds	10.1121/1.401265
+265285	Transient acoustic wave modeling: Higher-order Wentzel-Kramers-Brillouin-Jeffreys asymptotics and symbolic manipulation	10.1121/1.405217
+265476	Ray-Kirchhoff migration in inhomogeneous media	10.1190/1.1442511
+265648	Simulation and analysis of the shape, performance and stability of flames in a two-stage lean-burn aeronautical combusto	10.70675/6fc967e2z55caz4b73zb5a1zb03b4801c082
+268497	The modelling of underwater, electroacoustic, sonar transducers	10.1016/0003-682x(94)90093-0
+268673	Local Mode Smoothing Analysis of Various Incomplete Factorization Iterative Methods	10.1007/978-3-322-86200-6_14
+268863	Modelagem acústica por diferenças finitas e elementos finitos em 2-D e 2,5-D	10.1590/s0102-261x2005000400009
+269170	Modeling of wave propagation in polycrystalline ice with hierarchical density gradients	10.1016/j.finel.2023.103916
+270234	Coupled mode theory for irregular acoustic waveguides with loss	10.1134/s1063771011010106
+272134	ULTRASOUND PROPAGATION THROUGH A ROTATIONAL FLOW: NUMERICAL METHODS COMPARED TO EXPERIMENTS	10.1016/s0218-396x(01)00105-4
+272225	Nonlinear Combustion Instabilities Analysis of Azimuthal Mode in Annular Chamber	10.1016/j.egypro.2015.11.840
+272364	Seismic Image Pattern Analysis Using Fuzzy Logic Controller	10.1109/iciss49785.2020.9315993
+273000	Uniformly Valid Perturbation Series for Wave Propagation in an Inhomogeneous Medium	10.1121/1.1912035
+276054	Actions of explosive loads of the protecting designs taking into account vibration combustion	10.1088/1757-899x/365/4/042047
+276285	Bayesian Ensemble Kalman Filter for Gaussian Mixture Models	10.1007/s11004-024-10160-7
+276334	Evaluation Method for Underwater Ultrasonic Energy Radiation Performance Based on the Spatial Distribution Characteristi	10.3390/s24123942
+279779	An Accurate and Efficient Algorithm for Parameter Estimation of 2D Acoustic Wave Equation	10.7763/ijapm.2011.v1.19
+279793	Reconstruction of penetrable obstacles in the anisotropic acoustic scattering	10.3934/ipi.2016020
+279895	3-D Parallel Frequency-domain Visco-acoustic Wave Modelling based on a Hybrid Direct/Iterative Solver	10.3997/2214-4609.20144699
+279949	A novel method for wave phenomena investigation	10.1016/j.procs.2019.09.290
+280091	The Time Domain Linear Sampling Method for Determining the Shape of Multiple Scatterers Using Electromagnetic Waves	10.1515/cmam-2021-0190
+280105	Explicit predictor-corrector method for nonlinear acoustic waves excited by a moving wave emitting boundary	10.1016/j.jsv.2022.116814
+280125	Boundary Effects in Radiative Transfer of Acoustic Waves in a Randomly Fluctuating Half-space	10.1137/22m1537795
+280499	Hamiltonian Information Geometric Regularization of the Compressible Euler Equations
+280510	Burner and Flame Transfer Matrices of Jet Stabilized Flames: Influence of Jet Velocity and Fuel Properties	10.1115/gt2024-124934
+284199	Statistical properties of acoustic waves propagating through turbulent thermal fields	10.2514/6.1987-2727
+284203	Investigation of the flame-acoustic wave interaction during axial solid rocket instabilities
+284267	The Reflection Inverse Problem for Acoustic Waves	10.21236/ada452690
+284390	The parameters of shock acoustic waves generated during rocket launches	10.1016/s0273-1177(01)00186-7
+284400	New Linear Mechanisms of Acoustic Wave Generation in Smooth Shear Flows (Nonmodal Study)	10.1007/3-540-45880-8_7
+284404	Transmission of acoustic waves through strongly heterogeneous, two-dimensional velocity models	10.1016/0165-2125(94)90036-1
+284452	Wavelet analysis of linear transverse acoustic waves
+284494	3D Finite-Difference Frequency-Domain Modeling of Acoustic Wave Propagation Using a Massively Parallel Direct Solver	10.3997/2214-4609.201401528
+284538	Global analysis of linearized inversion for the acoustic wave equation
+284550	Acoustic Wave Refraction in Open Turbulent Flames	10.3813/aaa.918168
+284554	Identification of objects in an acoustic wave guide inversion II: Robin-Dirichlet conditions	10.1002/mma.687
+284571	Numerical analysis of one-dimensional nonlinear acoustic wave	10.2478/s11600-007-0012-8
+284610	Transient acoustic wave fields in continuously layered media with depth-dependent attenuation: An analysis based on high	10.1121/1.418219
+284677	The determination of the surface impedance of an obstacle	10.1017/s001309150000585x
+284715	Using hydrophones as vector sensors	10.1121/1.4877778
+284871	The roles of shock motion and deformation in generation of shock noise	10.2514/6.1996-1777
+285064	Time of arrival disambiguation using the linear Radon transform	10.1109/icassp.2017.7952127
+285092	Finding an inclusion in a shallow ocean using the ICBA method	10.1080/00036819908840722
+285294	Acoustic Techniques for Wind Turbine Blade Monitoring	10.4028/www.scientific.net/kem.347.639
+285315	2.5-dimensional crosshole acoustic response: a variable density approach	10.1046/j.1365-246x.1999.00988.x
+285415	Utilisation des équations Euler-PML en milieu hétérogène borné pour la résolution d'un problème inverse en géophysique.	10.1051/proc/2009025
+285422	Experimental investigation of ultrasound propagation in turbulent, diffractive media	10.1121/1.1687733
+285801	Scattering of Shock into Acoustic Waves in Shock-Vortex Interaction	10.4028/www.scientific.net/msf.465-466.131
+285805	NUMERICAL SIMULATION OF THE SEISMIC WAVE PROPAGATION IN INHOMOGENEOUSISOTROPIC ELASTIC MEDIA
+285970	Lifting of Single and Coaxial Nonpremixed Jet Flames Under Transverse Acoustic Forcing	10.2514/1.j063170
+286035	Free surface dynamics in shallow turbulent flows
+286064	An Arbitrary Lagrangian-Eulerian framework for the consistent analysis of entropy wave generation	10.1016/j.combustflame.2024.113334
+286096	Kolmogorov-type spectrum for the turbulence of acoustic waves in two dimensions	10.1016/0375-9601(94)90005-1
+286285	Nonlinear progressive wave equation model for transient and steady-state sound beams	10.1121/1.402674
+286358	Viscoacoustic wave equations for the power-law dependence of Q on frequency	10.1098/rspa.2022.0024
+287032	Solving fractional Laplacian viscoacoustic wave equation using Hermite distributed approximating functional method	10.1190/segam2016-13777357.1
+289580	Adomian decomposition method used to solve the one-dimensional acoustic equations	10.1088/1742-6596/856/1/012003
+291518	Mesh Density Functions Based on Local Bandwidth Applied to Moving Mesh Methods	10.4208/cicp.oa-2016-0246
+291652	A numerical investigation for a source inverse problem in linear acoustics
+292483	Improving Distributed Acoustic Sensing Data Quality With Self-Supervised Learning	10.1109/lgrs.2024.3400836
+292918	A porpoise-inspired receptor to enhance broadband sound reception	10.1063/5.0155601
+294614	On Sound Scattering and Acoustic Properties of the Upper Layer of the Sea with Bubble Clouds	10.3390/jmse10070872
+294875	Recent Progress in MEMS Based Acoustic Vector Sensor for Underwater Applications	10.1109/iceeie52663.2021.9616884
+295550	Experimental Application of Aeroacoustic Time-Reversal	10.2514/6.2015-3143
+295581	Acoustic detection and location of targets in layered media by a mixed method of time reversal and reverse time migratio
+295606	Asymptotic behavior of the N-wave solution of Burgers’ generalized equation for cylindrical acoustic waves	10.1121/1.387097
+295715	Enhancing the Resolution Characteristics of Aeroacoustic Time-Reversal Using a Point-Time-Reversal-Sponge-Layer	10.2514/6.2014-2316
+299196	Computation of ray-Born seismograms using isochrons	10.1190/geo2017-0669.1
+299448	The coexistence and transition of weak and strong wave turbulences in acoustic broadening	10.1126/sciadv.ado8422
+299465	New ways of estimating the energy of pulsed sources, according to the results from recording acoustic waves in the atmos	10.3103/s1062873817080160
+303869	Simulation of 2.5-dimensional borehole acoustic waves with convolutional perfectly matched layer	10.1109/spawda.2013.6841132
+303910	Frequency-domain iterative solver for 3D acoustic wave equation with two-stage semianalytical preconditioner [Электронны	10.3997/2214-4609.20140811
+303966	A ray-based IPDG method for high-frequency time-domain acoustic wave propagation in inhomogeneous media	10.1016/j.jcp.2017.07.048
+304052	Reconstruction of an impenetrable obstacle in anisotropic inhomogeneous background	10.1093/imamat/hxab002
+304084	A Higher-Order Multiscale Method for the Wave Equation	10.48550/arxiv.2312.14102
+304098	A simple method of reconstructing a point-like scatterer according to time-dependent acoustic wave propagation	10.1080/17415977.2021.1886290
+304111	Rigorous justification of the hydrostatic approximation limit of viscous compressible flows	10.1016/j.physd.2024.134195
+304232	Equivalent boundary conditions for acoustic media with exponential densities. Application to the atmosphere in helioseis	10.1016/j.amc.2019.04.065
+304239	Trapezoid coordinate finite difference modeling of acoustic wave propagation using the CPML boundary condition	10.1016/j.jappgeo.2019.06.006
+304253	EdGeo: A Physics-guided Generative AI Toolkit for Geophysical Monitoring on Edge Devices	10.1145/3649329.3657344
+304264	A non-reflecting wave equation through directional wave-field suppression and its finite difference implementation	10.1038/s41598-021-04064-3
+304279	A hybrid explicit implicit staggered grid finite-difference scheme for the first-order acoustic wave equation modeling	10.1038/s41598-022-15112-x
+304393	Efficient Two-dimensional Acoustic Wave Finite-Difference Numerical Simulation in Strongly Heterogeneous Media Using the	10.1190/geo2020-0801.1
+304472	Numerical Simulation and Parallel Computing of Acoustic Wave Equation in Isotropic-Heterogeneous Media	10.32604/cmes.2024.054892
+304619	Numerical study of the scattering of acoustic waves by an elliptic vortex.	10.1121/10.0025138
+304672	Identification of flame transfer function and mechanism analysis of the influence of boundary impedance characteristics 	10.1177/10775463241273014
+304678	Impact of fuel injection temperature dynamics on the stability of liquid oxygen-methane supercritical combustion	10.1063/5.025310
+307715	Localization Performance Under Middle and Low Frequency Sound Source Based on Time Reversal Method in Enclosed Space	10.1109/access.2018.2884777
+309190	Nonlinear acoustic wave propagation in atmosphere	10.1090/qam/917023
+309280	On the reflection of acoustic waves from a slightly curved interface	10.1121/1.394828
+309347	Analysis of Flame-Acoustic Wave Interactions using Boundary Element Methods
+309417	Superluminescence radiation of atomic oxygen in the upper layers of the atmosphere under the action of an acoustic wave	10.1364/jot.73.000286
+309434	Variational principle for frozen-in vorticity interacting with sound waves.	10.1103/physreve.68.047302
+309556	Finite-Element Waveform Inversion of Acoustic Wave Equation in the Frequency Domain	10.1002/cjg2.206
+309586	Modeling and dynamics of nonlinear acoustic waves in a combustion chamber	10.2514/6.2002-3592
+309619	Full Waveform Inversion of Cross-Dipole Acoustic Waveforms	10.2523/18726-ms
+309766	Determination of the Mechanical Properties of a Solid Elastic Medium from a Seismic Wave Propagation Using Two Statistic	10.1177/1081286507077337
+309773	CLASSIFICATION OF OBJECTS IN AN ACOUSTIC WAVEGUIDE BY INVERSION OF THE FARFIELD DATA	10.1142/s0218396x06003025
+309873	Experimental Investigation of the Acoustic Characteristics of Shock-Vortex Ring Interaction Process	10.2514/6.2007-3422
+309887	Velocity inversion from common offset data	10.1088/0266-5611/5/3/012
+309939	Pulse propagation of acoustic waves scattered in a channel	10.1088/0959-7174/9/1/001
+310315	The incompressible limit in $L^p$ type critical spaces	10.48550/arxiv.1409.7323
+310327	Numerical simulations of frequency shift and amplitude alteration of sound waves in random mass density and velocity fie	10.1088/0959-7174/13/4/305
+310355	Extended local Rytov Fourier migration method	10.1190/1.1820284
+310462	Prediction of thermoacoustic instability in gas turbine combustors	10.25560/70795
+311107	Decomposition of signals in dispersive channels using dual polynomial fourier transform	10.1109/meco.2017.7977200
+311123	A method to improve the computational efficiency for fractional Laplacian viscoacoustic wave equation	10.1190/segam2014-0225.1
+311246	Identification of objects in an acoustic wave guide inversion II: Robin-Dirichlet conditions	10.1002/mma.687
+311335	Applications of higher-order spectral analyses to detection and identification of seismic and acoustic signals generated	10.1117/12.280643
+311403	Prediction of successive radial shock-on-shock interactions using thin shell model	10.2514/6.2000-609
+311534	A contrast source inversion scheme for imaging acoustic contrast	10.1049/cp:20050324
+311579	The validity of the perturbation approximation for rough surface scattering	10.1121/1.2024140
+311657	Huygens' principle in the transmission line matrix method (TLM). Global theory	10.1002/jnm.427
+311824	Bore impact upon vertical wall and water-driven, highmass, low-velocity debris impact
+311892	Efficient modeling of fractional Laplacian viscoacoustic wave equation with fractional finite-difference method	10.1016/j.cageo.2024.105660
+312049	Numerical investigations on the Schardin's problem	10.7498/aps.61.064702
+312052	A Bayesian Scheme for Reconstructing Obstacles in Acoustic Waveguides	10.1007/s10915-023-02368-2
+312862	Interrelation between ray and mode field representations in an acoustic waveguide	10.1007/bf01051866
+317970	Sub-wavelength focusing for low-frequency sound sources using an iterative time reversal method	10.1088/1361-6501/ac8ac0
+318739	Metamaterial-Assisted Single Hydrophone Underwater DOA Estimation in Multipath Environments	10.1109/tgrs.2025.3631897
+322034	The fluid-solid interaction scattering problem with unknown buried objects	10.1515/jiip-2019-0034
+322240	Application of the grid-characteristic method for mathematical modeling in dynamical problems of deformable solid mechan	10.20537/2076-7633-2019-11-6-1041-1048
+322455	The Auxiliary Differential Equations Perfectly Matched Layers Based on the Hybrid SETD and PSTD Algorithms for Acoustic 	10.1142/s0218396x1750031x
+322474	Reconstructing small perturbations of an obstacle for acoustic waves from boundary measurements on the perturbed shape i	10.1002/mma.7764
+322501	Global linear stability analysis of a slit flame subject to intrinsic thermoacoustic instability
+322520	On uniqueness in the inverse obstacle problem via the positive supersolutions of the Helmholtz equation	10.1088/0266-5611/28/3/035007
+322636	Patched Green's function method applied to acoustic wave propagation in disordered media: an interdisciplinary approach	10.1093/jge/gxaa052
+328025	Linking Lagrangian & Acoustic Wave Dynamics via Finite-Time Lyapunov Exponent Fields	10.2514/6.2016-0757
+328031	Multiple Scattering of Acoustic Waves in Potential Mean Flow with Circumferential Distortion	10.2514/6.2017-3197
+328068	M-Adaptation Method for Acoustic Wave Equation on Rectangular Meshes	10.1007/978-3-642-33134-3_46
+328115	Transformation of intense acoustic waves propagating vertically upward in an isothermally stratified atmosphere	10.1134/s0001433815040039
+328120	Uniqueness of scatterer in inverse acoustic obstacle scattering with a single incident plane wave
+328211	An efficient wavenumber-space-time domain finite-difference modeling of acoustic wave equation for synthesizing CMP gath	10.1080/12269328.2014.988298
+328274	On Solving an Acoustic Wave Problem Via Frequency-Domain Approach and Tensorial Spline Galerkin Method	10.1007/s10915-017-0490-z
+328293	Comparison of Scattering Series Solutions For Acoustic Wave And Electromagnetic Diffusion Equations	10.1190/1.3513892
+328373	The effect of entropy noise on combustion instability on the presence of advective shear dispersion
+328396	Transverse Vortico-Acoustic Waves in the Presence of Strong Mean Flow Shear Layers	10.2514/6.2015-3789
+328433	Thermally driven fluid convection in the incompressible limit regime	10.2140/paa.2024.6.835
+328439	A Non-Iterative Reconstruction Algorithm for the Acoustic Inverse Boundary Value Problem
+328509	Equations of motion for weakly compressible point vortices	10.1098/rsta.2021.0052
+328553	Semi-exact local absorbing boundary condition for seismic wave simulation	10.1093/jge/gxaa068
+328592	A contribution to underwater acoustic problem in water entry of wedge-shaped bodies	10.1016/j.apor.2021.102649
+328733	A Semi-Analytic, Numerically Efficient Model for Low-Frequency Sound Scattering by an Infinite Cylinder Located Near a B	10.1142/s2591728520500103
+328755	Random sketching of operators with application to learning preconditioners
+328777	8. Some old and some new results in inverse obstacle scattering	10.1515/9783110543612-008
+328778	Efficient solution of large-scale matrix of acoustic wave equations in 3D frequency domain	10.1007/s11770-020-0844-4
+328838	Computation of Intrinsic Instability and Sound Generation From Autoignition Fronts	10.1115/1.4055421
+328851	Extreme call amplitude from near-field acoustic wave coupling in the stridulating water insect Micronecta scholtzi (Micr	10.1098/rsif.2017.0768
+328853	An unsplit complex frequency-shifted perfectly matched layer for second-order acoustic wave equations	10.1007/s11430-021-9784-7
+329128	A Physics-guided Generative AI Toolkit for Geophysical Monitoring	10.48550/arxiv.2401.03131
+329173	Seismic modeling using pseudo-impedance derived from physical models	10.1190/tle43070444.1
+329202	Efficient hybrid numerical modeling of the seismic wavefield in the presence of solid-fluid boundaries	10.1038/s41467-025-56530-5
+329211	Deep Learning-Based Rapid Fire Detection in Buildings Using Acoustic Wave Travel Time Information	10.1109/access.2025.3554256
+334780	Inverse scattering problems for acoustic waves in an inhomogeneous medium
+334911	Reflection of wide-angle acoustic waves from a high velocity interface	10.1007/bf00878083
+335210	Experimental evidence of accelerated energy transfer in turbulence.	10.1103/physreve.75.016308
+335287	Seismic Wave Field Modeling with Convolutional Differentiator Algorithm
+335369	ON AN INVERSE PROBLEM FOR 1-DIMENSIONAL WAVE EQUATION
+335412	Interaction of Vortical and Acoustic Waves: From General Equations to Integrable Cases	10.1007/s11232-005-0131-9
+335414	ACOUSTIC WAVELET AND ITS APPLICATIONS TO SEISMIC DATA DECOMPOSITION	10.1002/cjg2.151
+335455	Simulation of Time-Domain Acoustic Wave Signals Backscattered from Underwater Targets
+335920	Application of the phase-integral method to the trapping of acoustic waves in a gravitating fluid. I - Planar polytrope 	10.1086/171393
+335951	Time domain finite difference methods for range-dependent Biot media	10.1121/1.416370
+336045	Near-normal incidence scattering from rough, finite surfaces: Kirchhoff theory and data comparison for arctic sea ice	10.1121/1.408132
+336096	Coherence Between the Globally Integrated Heat Release Rate and Acoustic Pressure in an Enclosed Duct	10.2514/6.2024-0795
+336111	Computation of Intrinsic Instability and Sound Generation From Auto-Ignition Fronts	10.1115/1.4055421
+336113	The role of hydrodynamic shear in the thermoacoustic response of slit flames	10.1016/j.proci.2024.105362
+336142	Dynamique et instabilités de combustion des flammes swirlées	10.70675/2680508fz81eez4d55zaf4ez7d6264e5e34b
+336224	Measurement of the underwater acoustic field in water entry of blunt body
+336719	Three-Dimensional Seismic Diffraction Modeling
+336815	Path integral solution of the time-domain progressive wave equation and wave propagation in random media	10.1088/0959-7174/4/2/002
+336845	Resonant acoustic waves in a stratified atmosphere	10.1017/s1743921308014713
+336877	Remote sensing with electromagnetic and acoustic wavelets: a variational approach	10.1117/12.205421
+336960	Particle acceleration at a turbulent shock	10.1063/1.1809539
+336971	Convolutional perfect-matched layer boundary for trapezoid grid finite-difference seismic modeling	10.1190/segam2018-2995754.1
+337002	SEISMIC INVERSION BY A RMS BORN APPROXIMATION IN THE SPACE-TIME DOMAIN1	10.1111/j.1365-2478.1989.tb01821.x
+337059	Modeling acoustic waves with paraxial extrapolators	10.1190/1.1892063
+337177	A static memory sparse spectral method for time-fractional PDEs	10.1016/j.jcp.2023.112522
+337222	Aerodynamic sound of turbulent time-developing shear layer as the outcome of the flow linear non-modal instability	10.48550/arxiv.2104.09663
+337232	Identification of entropy waves in a partially premixed combustor	10.1016/j.proci.2024.105609
+337242	Instabilités couplées à haute fréquence dans les moteurs - fusées à ergols liquides : étude du couplage chambre de combu
+337301	Sound produced by entropic and compositional inhomogeneities	10.17863/cam.23514
+337445	Diffusive energy scattering from weakly random surfaces	10.1063/1.533002
+337480	Self-Excited Azimuthal Instabilities in a Can-Annular Combustion System	10.15231/jksc.2022.27.1.009
+337549	Inverse problem of the wave equation and the Schwinger approximation	10.1121/1.428312
+337573	Physically based likelihood for ultrasound imaging	10.1117/12.323788
+337645	Fast modelling of marine surface multiples	10.1046/j.1365-2478.2002.00321.x
+337649	Contribution à la modélisation numérique des flammes turbulentes : comparaison DNS-EEM-Expériences	10.70675/4b8467bez6b33z475ezb52dz13fab5c01b10
+337795	A mesh-free finite-difference method for frequency-domain viscoacoustic wave equation	10.1190/segam2016-13457674.1
+337803	A method to solve an acoustic inverse scattering problem involving smart obstacles	10.1080/17455030600791660
+337874	Background Noise Effects on Combustor Stability	10.1115/gt2002-30062
+338055	7 Frequency-Domain Numerical Modelling of Visco-Acoustic Waves with Finite-Difference and Finite-Element Discontinuous G
+338198	RECOVERING THE GRADIENTS OF THE SOLUTIONS OF SECOND ORDER HYPERBOLIC EQUATIONS BY INTERPOLATING THE FINITE ELEMENT SOLUT	10.1142/s0218396x95000045
+338298	Comparison of the WKBJ and truncated asymptotic methods for an acoustic medium	10.1111/j.1365-246x.1990.tb00757.x
+338381	Acoustic time-domain reflectometry for irregular surface recognition	10.1121/1.414556
+338478	An Evolutionary Newton Method for Shape Reconstruction	10.1216/jiea/1190905487
+338505	Numerical modeling of combustion dynamics in a lean premixed combustor
+338822	Adaptive low Mach number simulations of nuclear flame microphysics
+338824	Boundary layers and incompressible Navier-Stokes-Fourier limit of the Boltzmann equation in a bounded domain	10.5802/slsedp.95
+338838	CALCULATION OF SEISMIC RESISTANCE OF VARIOUS STRUCTURES USING THE GRID-CHARACTERISTIC METHOD	10.17725/rensit.2019.11.345
+339013	Enhanced Difference Algorithm For Seismic Modeling Based On Fruit Fly Optimization	10.2113/jeeg22.4.353
+339263	Homotopy trust-region method for phase-field approximations in perimeter-regularized binary optimal control	10.1051/cocv/2024075
+339310	Interference of Echo-Signals from Two Buried Spherical Targets	10.3390/acoustics5020030
+339497	Integral Equation Methods for Rough Surface Scattering Problems in three Dimensions	10.53846/goediss-3461
+339902	An efficient Green's function for acoustic waveguide problems	10.1002/cnm.921
+339917	Ray tracing model for long-range acoustic vortex wave propagation underwater	10.3389/facou.2023.1292050
+342830	Magnetically assisted vorticity production in decaying acoustic turbulence	10.3847/1538-4357/adbe38
+342844	Kelvin-Helmholtz instability of relativistic jets - the transition from linear to nonlinear regime
+344128	SOUND PROPAGATION AND INVERSION IN BUBBLY CURTAINS
+344204	Focusing of sonar images as an inverse problem for radiative transfer equation	10.1117/12.2504682
+351349	Comparison of numerical methods for the reconstruction of elastic obstacles from the far-field data of scattered acousti
+351518	Stable and high-order accurate finite difference methods for the diffusive viscous wave equation	10.1016/j.cam.2024.116476
+351555	Acoustic viscoelastic modeling by frequency-domain boundary element method	10.1007/s11589-017-0177-4
+351783	Multilevel Genetic Algorithm-Based Acoustic-Elastodynamic Imaging of Coupled Fluid-Solid Media to Detect an Underground 	10.31224/osf.io/gaz85
+351948	Direct sampling method for solving the inverse acoustic wave scattering problems in the time domain	10.1016/j.camwa.2024.12.018
+352312	Application of the Reflectionless Discrete Perfectly Matched Layer for Acoustic Wave Simulation	10.3389/feart.2022.883160
+352373	Low-order modeling approach for the prediction of transverse combustion instabilities in multi-injector engines	10.1007/s12567-024-00538-y
+352376	Fractional powersof Bessel operator and its numerical calculation	10.47475/2500-0101-2021-16204
+352381	Nonlinear interaction of gravity and acoustic waves	10.1080/16000870.2019.1706705
+352399	Reduced Order Modeling for First Order Hyperbolic Systems with Application to Multiparameter Acoustic Waveform Inversion	10.1137/24m1699784
+359873	On the basic phenomena of acoustic wave generation and dynamics in compressible shear flows
+359909	In-situ measurement of acoustic wave propagation characteristics in middle and upper atmosphere by PDI on-board S-310-41
+359921	The simulation of acoustic wave propagation in the borehole surrounded by vertical transversely isotropic (VTI) media us
+360108	On inverse problem of waves identification by measurements at one point vicinity
+360153	Perfectly Matched Layer Absorbing Boundary Condition of Finite Element Prestack Reverse Time Migration in Rugged Topogra	10.1016/j.proeng.2012.04.244
+360201	Optimized compact finite difference scheme for frequency-domain acoustic wave equation	10.1007/s11600-019-00332-z
+360211	Self-Excited Non-Linear Acoustic Wave in a Single-Element Model Rocket Combustor and Its Influence on Flame	10.2322/tastj.14.pa_1
+360285	The Absence of Stokes Drift in Waves
+360311	Data to accompany the paper 'Acoustic wave propagation in gassy porous marine sediments: the rheological and the elastic	10.5258/soton/402203
+360328	Kinetic Modeling of Multiple Scattering of Acoustic Waves in Randomly Heterogeneous Flows	10.1137/20m1370495
+360371	Kohn-Vogelius criterion applied to inversion problems in acoustic wave propagation in time domain	10.1016/j.jsv.2023.117559
+360420	Incompressible limit on thin domains with periodic boundary condition	10.1088/1361-6544/ac14a0
+360454	On the numerical solutions of two-dimensional scattering problems for an open arc	10.1186/s13661-020-01434-0
+360509	Numerical Simulations of Combustion Instabilities in a Combustor with an Augmentor-Like Geometry	10.3390/aerospace6070082
+360553	Ultra slow acoustic energy transport in dense fish aggregates	10.1038/s41598-021-97062-4
+360571	Simulation of Wave Propagation Using Finite Differences in Oil Exploration	10.3390/app13158852
+360705	Propagation and imaging analysis of vortex acoustic waves in ocean turbulence	10.1049/rsn2.12363
+360888	Multiscale finite-difference method for frequency-domain acoustic wave modeling	10.1190/geo2020-0517.1
+360906	A splitting method adapted to the simulation of mixed flows in pipes with a compressible two-layer model	10.1051/m2an/2018051
+360927	Significance of the Direct Excitation Mechanism for High-Frequency Response of Premixed Flames to Flow Oscillations	10.1115/1.4049204
+360959	NUMERICAL SOLUTION OF THE INVERSE PROBLEM FOR THE ACOUSTIC EQUATION	10.32014/2020.2518-1726.43
+360974	PHD Thesis: Existence, Uniqueness & Explicit Bounds for Scattering By Rough Surfaces
+361014	Richtmyer-Meshkov-like instability of the density perturbation and its coupling to the unperturbed interface	10.7498/aps.72.20230928
+361015	Solution of the discrete Boltzmann equation:based on the finite volume method	10.7498/aps.73.20231984
+361264	Low Mach number limit of the full compressible Navier-Stokes-Korteweg equations with general initial data	10.4310/dpde.2024.v21.n3.a4
+361339	Global Strong Solutions to the Compressible Navier-Stokes-Coriolis System for Large Data	10.1007/s00205-026-02172-w
+361379	Linear analysis of a swirling jet with a realistic swirler model	10.1177/17568277241266827
+369427	NONLINEAR INTEGRAL EQUATION OF COEFFICIENT INVERSION OF ACOUSTIC WAVE EQUATION AND ITERATION
+369620	The physical mechanism (viscosity related) of low-frequency acoustic wave attenuation in sandy/silty sediments.	10.1121/1.4808953
+369700	Time-reverse modeling of acoustic wave propagation in attenuating media	10.1093/gji/ggt519
+369741	Diffraction of acoustic waves at a stiff prolate spheroid in an underwater sound channel
+369748	Inverse problem of acoustic wave propagation in a structure with weak lateral inhomogeneity	10.1109/dd.2006.348169
+369768	The ``unidimensionality'' effect of a nonlinear acoustic wave from a point source in the standard atmosphere
+369796	Emission of acoustic waves and formation of heated jet as a fast source moves through a medium with a relativistic equat
+369874	On the acoustic wave attenuation in a turbulent medium	10.1088/0959-7174/2/4/006
+369981	Fast and accurate 3D acoustic propagation and inversion in layered media environments
+370022	A Posteriori Error Estimates in Time-Domain Decomposition of Final Value Optimal Control of the Acoustic Wave Equation	10.1007/s00245-002-0750-6
+370066	Reflection of Transient Acoustic Waves by a Continuously Layered Halfspace with Depth-Dependent Attenuation	10.1142/s0218396x97000150
+370088	Ray and diffraction effects of acoustic waves when atmospheric conditions produce nonlinear acoustic velocity profiles	10.1121/1.402623
+370181	INVERSION OF THE ACOUSTIC WAVE EQUATION BY INVERSE SCATTERING IN A MEDIUM OF LINEAR REFERENCE VELOCITY
+370185	Pseudorandom realization of transient acoustic waves scattered from randomly rough patches	10.1109/48.585952
+370191	Production of evanescent acoustic waves and their scattering by resonant targets	10.1121/1.4787717
+370228	TIME-DOMAIN FINITE-ELEMENT WAVE FORM INVERSION OF ACOUSTIC WAVE EQUATION	10.1142/s0218396x04002341
+370321	Modeling of the optical properties of nonspherical particles in the atmosphere
+370329	Investigation of combustion instabilities in annular combustors combining injector dynamics and flame describing functio	10.70675/a9324319z217az4ab4za6eez8b417d93a5c9
+370512	Parametric internal waves in a compressible fluid	10.1088/0951-7715/22/12/010
+370560	On compactness of the velocity field in the incompressible limit of the full Navier-Stokes-Fourier system on large domai	10.1002/mma.1087
+370609	Free Surface Boundary Conditions for Elastic Staggered-Grid Modelling Schemes	10.3997/2214-4609.201408342
+370644	Hydrodynamic Flow Stability I: Introduction	10.1017/cbo9781139059961.005
+371014	The pseudoanalytical space-time method: Pseudoanalytical accuracy with a convolutional Laplacian	10.1190/segam2016-13843133.1
+371054	Fiabilité et optimisation des calculs obtenus par des formulations intégrales en propagation d'ondes	10.70675/e25a6557z69bfz4a09za818zcff1cee33d47
+371093	Large-Eddy Simulation and Linear Acoustic Analysis of a Diffusion Swirling Flame Under Forcing and Self-Excitation	10.1115/gt2016-56405
+371342	Distribution and interaction of elastic and electromagnetic waves in sea water	10.1109/ut.2000.852524
+371569	The Influence of Shear Layer Control on DDT	10.2514/6.2003-1207
+371620	Predictive processing of array acoustic waveform data	10.1190/1.1887416
+371674	A constant fractional-order Laplacian viscoacoustic wave equation	10.1190/segam2016-13611117.1
+371745	Transition scattering in stochastically inhomogeneous media	10.1121/1.3058633
+371811	Acoustic-gravity waves in a viscous and thermally conducting isothermal atmosphere (part III: for arbitrary Prandtl numb	10.1155/s0161171297000471
+371894	Turbulent Nonpremixed Jet Flames under Transverse Acoustic Forcing	10.2514/6.2020-3905
+371918	Elongated VCE blast waves and structural response	10.1002/prs.11944
+372226	Inverse acoustic scattering in a half-space	10.1088/0266-5611/19/6/002
+372448	Nonlinear Fréchet derivative and its De Wolf approximation	10.1190/segam2012-1468.1
+372500	Measurements of acoustic wave speeds in a fluid-saturated sandy bottom	10.1121/1.416377
+372518	Using acoustic streamlines to visualize energy flow across boundaries	10.1121/1.2934231
+372557	Series approximation of the Kirchhoff method for wavefield computation on a rough subsurface	10.1046/j.1365-2478.2002.00314.x
+372580	Free-field acoustic calibration of long underwater acoustic arrays in a closed chamber	10.1121/1.402068
+372610	Direct methods for inverse scattering with time dependent and reduced data	10.58088/6waf-wk39
+372615	A Schur complement based fast 2D finite-difference multimodel modeling of acoustic wavefield in the frequency domain	10.1190/segam2017-17655352.1
+372710	A new class of Galerkin expansion models for the study of thermoacoustic instabilities	10.1016/j.proci.2024.105242
+372728	Reduced-order Models of Coalescing Mach Waves	10.2514/6.2022-1792
+372993	Linear Control Strategies for the Suppression of Flame Instabilities
+373110	A classical approach to eigenvalue problems associated with a pair of mixed regular Sturm-Liouville equations I	10.1155/s1048953300000277
+373266	An Analysis of Vibrational Field, Generated by an Underground Tunnel in Soil	10.1177/026309239601500402
+373393	Tomographic reconstruction of stratified fluid flow	10.1121/1.2029346
+373506	Développement d’une méthode numérique pour les équations de Navier-Stokes en approximation anélastique : application aux	10.70675/3f80cca8zc5dfz42dazbb9azda5e1344ddb6
+373612	Proud Target Classification Based on Multiple Aspect Low Frequency Response
+373640	Experimental Investigation of Solid and Fluidic Obstacle Interactions with Premixed Laminar Flames	10.2514/6.2017-4832
+373650	Directional Decomposition in Anisotropic Heterogeneous Media for Acoustic and Electromagnetic Fields
+373726	Damping on shock and acoustic waves in an unsteady two-dimensional flow
+373762	Inverse problem in a weakly horizontally inhomogeneous layered medium
+373890	Propagation of nonlinear acoustic signals through inhomogeneous moving media	10.1109/ultsym.2004.1417780
+373959	Application of mathematical radon transformations to describe acoustic wave propagation in continuum environments	10.5281/zenodo.7699471
+373970	Solution of the Burgers Equation in the Time Domain	10.14311/340
+374143	Computational time-reversal and object localization	10.1121/1.4776808
+374186	Assessment of shock capturing schemes for resonant flows in nonlinear instability analysis	10.2514/6.1990-2358
+374271	Influence of Seafloor on Acoustic Plane Wave	10.1061/(asce)0733-9399(1992)118:10(1987)
+374285	Inversion of penetrable obstacles from far-field data on narrow angular apertures	10.1121/1.428401
+374288	Stability analysis of higher-order time-domain paraxial equations	10.1121/1.405419
+374686	The factorization method for a penetrable cavity scattering with interior near-field measurements	10.1515/jiip-2018-0111
+374717	Boundary conditions and the source term for one-way acoustic depth extrapolation	10.1190/1.1443945
+375109	spyro: a Firedrake-based wave propagation and full waveform inversion finite element solver	10.5194/gmd-2021-363
+375156	Saturation of flames to multiple inputs at one frequency	10.1017/jfm.2023.921
+375160	Adaptive finite element/difference methods for time-dependent inverse scattering problems
+375359	Numerical simulation study on growth of Richtmyer-Meshkov-like instability of density perturbation and its coupling with	10.7498/aps.72.20230928
+375500	A stabilized hybridized Nitsche method for sign-changing elliptic PDEs	10.1142/s021820252550054x
+375508	Experimental investigation of temperature dependence of longitudinal wave velocity and attenuation in marine sediment mo	10.3135/jmasj.30.181
+376239	Wideband Time-Reversal Imaging for Classification of an Elastic Target in an Acoustic Waveguide
+376390	Source Localization in Cluttered Acoustic Waveguides
+376395	Heteroassociative Mapping with Self-Organizing Maps for Probabilistic Multi-output Prediction	10.1109/ijcnn60899.2024.10650225
+376471	Modeling underwater propagation of acoustic vortex beams by ray methods	10.1121/1.5147112
+379197	Bispectral analysis in inverse nonlinear acoustics problems	10.1134/s1063771017060021
+379199	Parametric generation of low-frequency sound in the propagation of high-intensity modulated noise	10.1134/1.1385413
+379319	The reflection of radiation from randomly irregular surfaces	10.1121/1.394543
+379455	On sound scattering by a Rankine vortex	10.2514/6.2007-3421
+379715	Sound Waves from Quenched Jets
+379967	Dispersion and the Speed-Limited Particle-in-Cell Algorithm	10.1063/5.0046935
+379978	The combined incompressible quasineutral limit of the stochastic Navier-Stokes-Poisson system	10.1137/20m1338915
+380728	Research on the coefficient of sound absorption in turbid water	10.1007/s11804-008-7036-6
+382200	Parabolic approximation in the theory of the sound propagation in three-dimensionally heterogeneous media	10.1134/1.1310724
+382502	The effects of scattering from heterogeneities in porosity during sound propagation through sand sediments.	10.1121/1.4784585
+382512	An explicit granular-mechanics approach to marine sediment acoustics.	10.1121/10.0026126
+383205	Parametric Study of Intrinsic Thermoacoustic Feedback-driven Instability in a Partially Premixed Combustor	10.47469/jees.2020.v09.100095
+384377	Aeroacoustic time-reversal in the presence of a reflecting surface
+384431	Sensing resonant objects in the presence of noise and clutter using iterative, single-channel acoustic time reversal
+384553	Scattering of acoustic waves by submerged objects in the presence of a nearby boundary	10.1121/1.2020188
+384724	Expansions for infinite or finite plane circular time-reversal mirrors and acoustic curtains for wave-field-synthesis.	10.1121/1.4864459
+394009	Role of gas bubbles in the attenuation of acoustic waves at the air-sea interface
+394271	Nonlinear acoustic wave propagation in the waveguide formed by the bottom bubble layer	10.1109/dd.2014.7036433
+394364	Trefftz Discontinuous Galerkin approximation of an acoustic waveguide	10.48550/arxiv.2408.14833
+394424	Measurements of microwave scattering by ultrasound in air at oblique incidence	10.1209/0295-5075/131/54003
+394548	Effect of entropy waves generated by different flame models on the thermoacoustic instability	10.3397/in_2024_2976
+394584	A Method for Modeling Acoustic Waves in Moving Subdomains	10.3390/acoustics4020024
+394592	Frequency-Domain Finite-Difference Modeling of Acoustic Waves Using Compressive Sensing Solvers	10.1109/tgrs.2023.3320128
+394704	RNN-Based Full Waveform Inversion for Robust Multi-Parameter Bone Quantitative Imaging	10.1016/j.cmpb.2025.108826
+394734	Acoustic waves in a turbulent giant molecular cloud taking into account the correlations of gravitational field	10.30970/jps.25.1903
+406606	A new methodology for detecting the first arrival time of an acoustic wave
+406678	High resolution acoustic wave full waveform velocity inversion in frequency space domain-theoretical model
+406681	A PML absorbing boundary condition for 2D viscoacoustic wave equation in time domain: modeling and imaging
+406764	Reconstruction of acoustic wave eld from boundary measurements	10.1109/dd.2017.8168002
+406822	Error estimates of a semi-discrete LDG method for the system of damped acoustic wave equation	10.1186/s13662-018-1919-x
+406856	Comparisons of Viscous Acoustic Wave Equations	10.1190/segam2013-1040.1
+406874	Analytical solutions for diffraction problem of nonlinear acoustic wave beam in the stratified atmosphere	10.1109/dd.2011.6094370
+407029	Time-harmonic acoustic wave scattering in an ocean with depth-dependent sound speed	10.1080/00036811.2015.1047831
+407051	Control of combustion instabilities by a second heat source
+407461	Convergence analysis on seismic tomography for inverse problems of acoustic wave propagation	10.4310/cms.2022.v20.n6.a4
+407480	First Order Wavelike Phenomena With Electromagnetic and Acoustic Applications	10.1109/tap.2018.2826572
+407498	The Soundproof Model of an Acoustic-internal Waves System with Low Stratification	10.1007/s00021-022-00712-4
+407546	OAM Spiral Acoustic Wavefront Correction Method Based on GS Algorithm	10.1145/3512388.3512442
+407547	Mixing for acoustic wave motion with boundary random force	10.1063/5.0224839
+407554	A mimetic discretization of Westervelt's equation	10.48550/arxiv.2407.14718
+407582	SEISMIC-ACOUSTIC WAVES OF SEISMIC VIBRATORS IN THE LITHOSPHERE-ATHMOSPHERE SYSTEM	10.52676/1729-7885-2018-2-44-48
+407586	On the Possibility of Reflectionless Propagation of Plane Acoustic Waves in Continuously Stratified Media	10.1134/s1063771022020075
+407612	A single far-field uniquely determines the shape of a scattering screen
+407616	Regularization of the boundary control method for numerical solutions of the inverse problem for an acoustic wave equati	10.1080/17415977.2020.1858077
+407801	On the propagation of mountain waves: Linear theory	10.57262/die039-0708-457
+407806	Localization of point scatterers via sparse optimization on measures	10.1137/24m1636265
+407867	Joint Inversion of Acoustic and Electromagnetic Wave fields	10.1109/ius54386.2022.9958627
+407869	COUPLED CFD-GREEN'S FUNCTION APPROACH FOR PREDICTION OF COMBUSTION INSTABILITIES IN GAS TURBINES	10.25144/23733
+407882	Study of the tension of a heterogeneous hydroelastic system	10.1088/1757-899x/1103/1/012032
+407894	Weak localization in radiative transfer of acoustic waves in a randomly-fluctuating slab	10.1016/j.wavemoti.2024.103377
+407960	A staggered time integrator for the linear acoustic wave equation using the Jacobi-Anger expansion	10.1016/j.jcp.2020.109489
+408055	A GPU implementation of the second order adjoint state theory to quantify the uncertainty on FWI results	10.29047/01225383.86
+408095	An efficient explicit group method for time fractional Burgers equation	10.3389/fphy.2025.1631259
+408159	A novel equivalent staggered-grid finite-difference scheme and its optimization strategy for variable-density acoustic w	10.1080/08123985.2022.2034477
+408166	Wavelet compressed, modified Hilbert transform in the space-time discretization of the heat equation	10.48550/arxiv.2402.10346
+408182	Sound scattering by a vortex: case of exponentially decaying velocity	10.1017/jfm.2021.355
+408213	Multiple eigenmodes of the Rayleigh-Taylor instability observed for a fluid interface with smoothly varying density. III	10.1103/physreve.101.063103
+408264	SUBSTANTIATION OF SCALES OF ACOUSTIC VALUES SIMILARITY IN RECIRCULATION AQUATIC SYSTEMS FOR GROWING HYDROBIONTS	10.24143/2073-5529-2020-4-29-36
+408278	Interplay of Kelvin-Helmholtz instability with acoustics in a viscous potential flow	10.1063/5.0017448
+408553	Stability of stationary solutions in acoustic wave turbulence.	10.1103/j1hs-b71h
+408641	WavKinS.jl : an efficient and modular Julia software for solving wave kinetic equations
+408684	Research on recovering scattering obstacles in inhomogeneous medium based on Bayesian method	10.1080/00036811.2024.2346275
+408691	Investigation of Acoustic Waves generated by the Detonation Gun of a Zenith-M modernized Powerful Antihail Station	10.48084/etasr.8800
+408717	Characterization of the Eigenvalues and Eigenfunctions of the Helmholtz Newtonian operator N^k
+408790	Asymptotic Solution for Three-Dimensional Reaction-Diffusion-Advection Equation with Periodic Boundary Conditions	10.1134/s0012266124090027
+408832	Convergence rates for Tikhonov regularization of a coefficient identification problem	10.1515/jiip-2024-0057
+408839	An Efficient Method for Solving Problems of Acoustic Scattering on Three-Dimensional Transparent Structures	10.3390/math12060789
+408858	Interference of echo-signals from spherical scatterers located near the seabed	10.31857/s0320791924030021
+408874	Quantitative fluid approximation in fractional regimes of transport equations with more invariants
+408987	Experimental Study on the Scintillation Index of Vortex Beam Superposition States Perturbed by Linear Array Acoustic Sou	10.3390/photonics12111124
+409001	OpenMP Accelerated Nonlinear Ultrasound Simulations via the Discontinuous Galerkin Method	10.1109/uffc-js60046.2024.10793942
+409064	Hydroacoustic Absorption and Amplification by Turbulence
+409120	Research on the Acoustic Scattering Characteristics of Underwater Corner Reflector Linear Arrays	10.3390/s25072129
+421526	A note on the acoustic wave of an explosion	10.1080/02533839.1989.9677153
+421589	A uniqueness theorem for the reduced wave equation governing the acoustic wave in a heterogeneous medium	10.1093/qjmam/41.1.141
+421824	MECHANISM OF ACOUSTIC WAVE PROPAGATION: A REAL ROLE OF VIRTUAL SOURCES	10.1016/s0218-396x(01)00129-7
+422059	Simulation of Shocked Acoustic Wave Using DRP Scheme
+422062	Coherent Acoustic Wave Scattering by Turbulent Flames
+422098	PROPAGATION AND SCATTERING OF ACOUSTIC WAVES IN A TURBULENT MEDIUM	10.1006/jsvi.2000.3297
+422133	3D frequency-domain finite-difference modeling of acoustic wave propagation
+422179	UNAMBIGUOUS RECONSTRUCTION OF THE 2D BOUNDARY OF A HALF-SPACE PROBED BY ACOUSTIC WAVES	10.1142/9789812794253_0156
+422211	Interactions between acoustic waves and turbulent combustion with the Eddy Dissipation Concept
+422220	Acoustic Wave Generation by Finite Surface Motions Simulated by Full 3-D Finite-Difference Method
+422276	Eigenvalues of the far field operator for time harmonic acoustic waves by an inhomogeneous medium and inverse scattering	10.1016/j.amc.2003.08.149
+422460	Isoparametric Chebyshev spectral element method for acoustic wave simulation	10.3997/2214-4609.201410490
+422612	Influence of vortices on a progressive quasi-plane acoustic wave
+422633	Compare of time delay estimation methods of acoustic wave signal in strong noise environment
+422635	Reflection and Refraction of Acoustic Waves at a Water-Porous Sediment Interface
+422729	Pulse propagation of acoustic waves scattered in a three-dimensional channel	10.1121/1.427564
+422742	Pulse propagation of acoustic waves scattered in a three-dimensional channel	10.1080/13616670009409772
+422750	The Effect of Source Depth on the Characteristics of Seismic Wave Propagation of Weathering Area
+422986	Localised Boundary-Domain Singular Integral Equations of Acoustic Scattering by Inhomogeneous Anisotropic Obstacle
+423046	Space-time domain acoustic wave fields in media with attenuation: An analysis based on the symbolic manipulation approac	10.1121/1.409061
+423048	Interaction of an isotropic field of acoustic waves with a shock wave	10.1017/s0022112095003739
+423103	Time-Domain Acoustic Wave Solutions in Sheared Mean Flows	10.1260/1475-472x.5.3.263
+423160	EXPERIMENTAL CHARACTERIZATION OF ACOUSTIC WAVE PROPAGATION THROUGH A SUPERSONIC DUCTED FLOW
+423196	High frequency acoustic wave scattering from turbulent premixed flames
+423234	AN LES STUDY OF UNSTEADY FLOW EVOLUTION IN A SWIRL-STABILIZED INJECTOR WITH EXTERNAL EXCITATIONS	10.1615/tsfp3.1510
+423793	The interior transmission eigenvalue problemfor a spherically-symmetric domain withanisotropic medium and a cavity	10.1515/jiip-2014-0021
+423874	Instantaneous Attributes Based on Time-Frequency Transforms in Application to Acoustic Full Waveforms	10.3997/2214-4609.201401792
+423885	Inverse Problem for a Structural Acoustic Interaction	10.48550/arxiv.1010.2695
+424033	Sparse signal reconstruction in dual polynomial Fourier transform	10.1109/meco.2018.8406071
+424118	Waves in Heterogeneous Media	10.1017/9781108601740.006
+424185	The effects of boundary surface inhomogeneities on acoustic scattering. I. Theory	10.1121/1.394791
+424217	THE USE OF THE HERGLOTZ FUNCTION METHOD TO RECONSTRUCT OBSTACLES FROM REAL AND FROM SYNTHETIC SCATTERING DATA	10.1142/s0218396x01000942
+424324	Experimental and Numerical Investigation of the Acoustic Response of Multi-slit Bunsen Burners	10.1121/1.2988187
+424511	From Flow Choking to Inlet Buzz of Axisymmetric Scramjets in Mach 4.5 Flows	10.2514/6.2022-0202
+424614	Mode Shapes and Dominant Frequency Predictions in a Swirl Stabilized Premixed Air-Methane Combustor Using Modal Analysis	10.1115/gt2017-65125
+425220	Optimized Equivalent Staggered Grid Finite Difference for Acoustic Modeling	10.3997/2214-4609.201601172
+425307	3-D Acoustic Green’s Function Modeling in Multilayered Overburden	10.3997/2214-4609.201401936
+425354	10. Advection Equations and Hyperbolic Systems	10.1137/1.9780898717839.ch10
+425387	Facet-ensemble method for wave scattering from rough surface	10.1109/ultsym.1988.49543
+425969	SONAR Imaging using Compressive Sensing
+426008	NUMERICAL ANALYSIS OF ELECTROMAGNETIC SCATTERING FROM A DIELECTRIC ROUGH SURFACE CYLINDER
+426017	10.1063/1.3035992.3	10.1063/1.3035992.3
+426151	Acoustic tomography imaging for atmospheric temperature and wind velocity field reconstruction
+426302	Eigenvalues of the far field operator for time harmonic acoustic waves by an inhomogeneous medium and inverse scattering	10.1016/j.amc.2003.08.149
+426436	Propagation of Seismic and Acoustic Waves in Horizontally Stratified Media with Stochastically Rough Interfaces	10.1007/978-1-4613-1871-2_55
+426792	Analysis of Acoustic Full Waveforms Based on Matching Pursuit Parameterization	10.3997/2214-4609.201402445
+426831	Supplementary material to "Monitoring induced distributed double-couple sources using Marchenko-based virtual receivers"	10.5194/se-2018-142-supplement
+426873	Time-Dependent Compression of Cylindrical or Spherical Ideal Gas Volumes	10.1063/1.2337179
+426987	Integral equation methods for wave propagation over rough surfaces	10.1049/ic:19960357
+427265	Wave refraction at an interface: Snell’s law versus Chapman’s law.	10.1121/1.4783367
+427482	A wedge diffraction based scattering model for acoustic scattering from rough littoral seafloors	10.1109/oceans.2008.5152131
+427521	Target characterization using hidden Markov models and classifiers	10.1063/1.51054
+427585	Propagation des ondes acoustiques à travers un milieu turbulent : Etudes théorique et expériementale des effets de diffr
+428477	CHANDRAOBSERVATION OF A WEAK SHOCK IN THE GALAXY CLUSTER A2556	10.1088/0004-637x/762/1/22
+428594	How to Get Second-Order Accurate Solutions From the First-Order Accurate RELAP5 Code	10.1115/imece1998-1128
+428609	Velocity model building from one-shot VSP data via a convolutional neural network	10.1190/segam2021-3581912.1
+428650	A study on simplification of the Biot-Stoll model in water-saturated porous medium	10.1121/1.4779759
+428718	Acoustic scattering by targets in porous ocean sediments	10.1121/1.416369
+428730	Prediction of Self Excitation Frequencies and Amplitudes for a Model Gas Turbine Burner	10.1121/1.2934104
+428778	Performance and Efficiency of HPC by High Accuracy Compact Scheme: Direct Numerical Simulation of Rayleigh-Taylor Instab	10.2514/6.2023-3691
+428973	A numerical method to solve an acoustic inverse scattering problem involving ghost obstacles	10.1515/jiip.2007.003
+429005	Influence of depth-dependent sediment properties on the pressure reflection coefficient at normal incidence using the Bi	10.1109/oceans.2004.1406470
+429014	Microlocal regularity of an inverse problem for the multidimensional wave equation
+429017	Multiple Scattering Theory	10.1109/9780470547045.part4
+429027	Ultrasonic Technique In Determination Of Grid-Generated Turbulent Flow Characteristics And Caustic Formation
+429834	A Hybrid Scattering Model of Scalar/Viscoacoustic Wavefield Events	10.3997/2214-4609.201401955
+429965	Inverse scattering theory: Time-dependent perturbation theory for wave scattering in time varying media	10.1190/image2022-3740290.1
+430052	Application of Spread-Spectrum and Frequency Hopping Techniques to Geophysical Inversion Problems	10.1109/ccece.2007.268
+430083	Chapter 4: Boundary-Value Problems for the Time-Harmonic Maxwell Equations and the Vector Helmholtz Equation	10.1137/1.9781611973167.ch4
+430216	Simultaneous Shadowgraph and Chemiluminescence Measurements of a Reactive Flow-Through Rotating Detonation Combustor	10.2514/6.2023-1107
+430228	Models of low-speed flow for near-critical fluids with gravitational and capillary effects	10.48550/arxiv.physics/9803027
+430259	Acoustic waves in random fields	10.1088/0959-7174/14/3/015
+430508	INFORMATIONAL CAPACITY OF ACOUSTIC MEASUREMENTS	10.1142/s0218396x01001194
+430543	The time-accurate solution of the fractional Laplacian-based viscoacoustic wave equation based on the hybrid rapid expan	10.1093/jge/gxae124
+430630	Experimental investigation of transverse acoustic instabilities
+430695	On entropic and compositional sound and its sources
+431157	Experimental evidence of accelerated energy transfer in turbulence	10.1103/physreve.75.016308
+431478	NONHYDROSTATIC ACOUSTICALLY FILTERED EQUATIONS OF ATMOSPHERIC DYNAMICS IN PRESSURE COORDINATES	10.3176/phys.math.1996.4.04
+431516	Asymptotic Solution for Three-DimensionalReaction-Diffusion-Advection Equationwith Periodic Boundary Conditions	10.1134/s0012266124090027
+431547	On inverse problem of waves identification by measurements at one point\n vicinity	10.48550/arxiv.1412.7926
+431732	On “A new insight into the reciprocity principle” (Børge Arntsen and José M. Carcione, Geophysics, 65, 1604-1612).	10.1190/1.1444986
+431760	A Mathematical and Numerical Model for the Analysis of Hybrid Rocket Motors	10.13111/2066-8201.2011.3.4.11
+432072	The Navier-Stokes system with temperature and salinity for free surface flows Part I: Low-Mach approximation & layer-ave
+432441	Phase-preserving theory and its linearization approximation for forward scattering field of scalar acoustic wave equatio	10.7498/aps.72.20230194
+432444	Solving the nonlinear Riccati equation for the 1D plane-wave reflection response from a velocity gradient interface by a	10.1190/geo2022-0186.1
+432880	Applications of Remote Sensing and GIS in Mineral Exploration	10.22214/ijraset.2023.56592
+433025	A Space-Time Trefftz DG Method for the Second Order Time-Dependent Maxwell System in Anisotropic Media	10.4208/jcm.2412-m2024-0141
+433447	Study on Reducing the Order of Mathematical Model for Combustion Instability	10.11159/jffhmt.2025.016
+433563	Galactic cosmic ray induced ionisation on Venus and its effect on cloud droplet stability	10.5194/egusphere-egu2020-3000
+433587	Applications of dispersive estimates to the acoustic pressure waves for incompressible fluid problems	10.1090/psapm/067.1/2605225
+434353	Estimates Of Directional Spectra From The Surface Acoustic Shear Sensor (SASS)	10.1109/oceans.1990.584702
+434435	A transient inverse scattering problem for acoustic waveguides	10.1080/00036819808840663
+435045	Sound Propagation in Upper Layers of the Ocean Comprising Bubble Clouds	10.1007/978-94-011-1604-6_7
+435163	One-dimensional single-sided acoustic focusing in a Goupillaud layered model.	10.1121/1.4897405
+437595	EDITORIAL: SPECIAL ISSUE "EFFICIENT NUMERICAL METHODS"	10.1142/s0218396x07003263
+438475	Fourier decomposition of a plane nonlinear sound wave developing from a sinusoidal source
+438857	Multiple Sound Scattering by Combinations of Cylindrically Symmetric and Linearly Invariant Anomalies	10.1142/s2591728524500087
+440325	The generalised buoyancy/inertial forces and available energy of axisymmetric compressible stratified vortex motions
+440352	Sound Propagation in a Weakly Turbulent Flow in a Waveguide	10.1137/19m1252144
+440998	AHKASH: a new Hybrid particle-in-cell code for simulations of astrophysical collisionless plasma	10.1093/mnras/stae2188
+443577	EXPERIMENTAL STUDIES OF SOUND PROPAGATION THROUGH THERMAL TURBULENCE NEAR A BOUNDARY
+443789	Features of Sound Propagation in the Presence of Bubble Clouds in the Perturbed Surface Layer of the Ocean	10.1134/s1028334x1908021x
+443995	Potential of data-driven discovery of nonlinear wave equations	10.3397/in_2024_3271
+444037	On the sonification technique	10.56958/jesi.2019.4.2.155
+444195	Predictions of the Effect of Non-Homogeneous Ocean Bubbles on Sound Propagation	10.3390/jmse12091510
+445200	The influence of projection angle on nappe stability at low energy heads over the weir crest	10.2166/ws.2022.320
+447146	Multi-path propagation of acoustical wave and time reversal acoustical field in solid plate
+447180	Acoustic imaging in confined and noisy environments using double layer Time Reversal and Field Separation Methods
+447421	Acoustic imaging using unknown random sources.	10.1121/10.0003334
+447609	Flow rate estimation using acoustic field distortions caused by turbulent flows: time-reversal approach	10.1088/1742-6596/296/1/012010
+471523	Coupling elastic and acoustic wave simulations for seismic studies
+471555	Numerical Modeling of Hydro-acoustic Waves In Weakly Compressible Fluid
+471877	Hamiltonian canonical equations of elastic medium and symplectic geometric algorithm of acoustic wave equation
+472828	Imaging of layered media in inverse scattering problems for an acoustic wave equation	10.1134/s2070048216060041
+473843	HMCtomo: A framework for Hamiltonian Monte Carlo sampling of Bayesian geophysical inverse problems	10.5194/egusphere-egu2020-9394
+474084	Rocket Induced High Altitude Acoustic Waves
+474334	Saturated Sandy Sediment by using Difference Frequency Acoustic wave
+474598	Marchenko scheme based internal multiple re fl ection elimination in acoustic wave fi	10.1016/j.jappgeo.2018.09.024
+474883	Computational Approaches to Solve the Nonlinear Acoustic Wave Equation Via a Bilinear Pseudo-Spectral Method	10.2139/ssrn.3951006
+474929	Reverse time migration using pseudo spectral method based on Jacobi-Anger expansion for the acoustic wave equation
+475134	FINAL REPORT on INVESTIGATION OF THE FLAME-ACOUSTIC WAVE INTERACTION DURING AXIAL SOLID ROCKET INSTABILITIES Prepared fo
+475159	Laboratory Physical Simulation of Acoustic Wave Propagation on the Shelf	10.1134/s106377102004003x
+475526	Imaging sound-soft targets in waveguides using the topological derivative	10.1088/1361-6420/adb06e
+475658	Increasing stability for inverse acoustic source problems in the time domain	10.1016/j.jde.2026.114114
+475777	Singular Limit for the Compressible Navier-Stokes Equations with the Hard Sphere Pressure Law on Expanding Domains	10.1007/s00021-022-00750-y
+475823	Frequency-Domain Trapezoid Grid Acoustic Wave Simulating Method	10.1109/igarss47720.2021.9553874
+475835	Quantity of the inverse problem data for the system of conservation laws	10.1088/1742-6596/2092/1/012020
+475975	CHARACTERISTICS OF MICROSEISMS AND ACOUSTIC NOISES IN THE TRANSPORT POLYGON CONDITIONS	10.33764/2618-981x-2021-4-1-118-125
+475990	Numerically Solving Fractional Laplacian Constant-Q Visco-Acoustic Wave Equation by a Matrix-Transform Method	10.3997/2214-4609.201901530
+476058	Numerical Study of Acoustic Propagation Characteristics in the Multi-scale Seafloor Random Media	10.1109/icicsp50920.2020.9232061
+476060	Shock wave interaction with a naturally generated vortex ring	10.1063/5.0235501
+476076	Numerical simulation of acoustic wave field of seafloor sediments based on Biot model	10.1109/mace.2011.5987686
+476128	On the iterative regularization of non-linear illposed problems in $$L^{\infty }$$	10.1007/s00211-023-01359-7
+476209	Recovery of piecewise smooth parameters in an acoustic-gravitational system of equations from exterior Cauchy data	10.1088/1361-6420/adec14
+476257	3D Frequency-Domain Finite-Difference Acoustic Wave Modeling on Discontinuous Grids	10.3997/2214-4609.201900650
+476262	Main flow oriented vorticity noise experiments	10.3397/in_2022_0068
+476271	Low mach Number Limit of the Viscous and Heat Conductive Flow with general pressure law on torus
+476275	CaTSM: A Pseudo-Spectral Thermodynamically Consistent Model of Compressible Flows	10.1029/2022ms003112
+476309	Computation of nonlinear acoustic waves using smoothed particle hydrodynamics	10.1121/1.4988228
+476478	Scaling of energy spectra in weakly compressible turbulence	10.1007/s10409-017-0663-x
+476492	Multiscale model reduction of finite-difference frequency-domain wave modelling in acoustic media	10.1093/gji/ggad277
+476567	Mathematical modeling of a new method for processing a seismic signal on the example of a section of the Saratov right b	10.21684/2411-7978-2023-9-2-139-152
+512952	acoustic waves and ground vibration
+512961	DYNAMICAL METEOROLOGY | Acoustic Waves	10.1016/b978-0-12-382225-3.00046-3
+513103	Determination of sediments diameter using acoustic waves 1
+513138	Exascale challenges for acoustic waves: the SPECFEM3D package
+513143	Parabolic reflector for focusing of underwater acoustic waves
+513207	Numerical simulation of decoupled VTI media acoustic wave equation
+513220	Acoustic Wave Propagation in Snow Based on a Biot-Type Porous Model
+513396	Transparency Property of One Dimensional Acoustic Wave Equations by Yin Huang
+513430	Two dimensional Visco-acoustic Wave Modeling Research in Frequency-space Domain
+513450	Acoustic Waves Generated by a Disturbance in a Gravitationally-Stratified Medium	10.1088/0004-637x/808/2/118
+513494	DIRECT AND INVERSE PROBLEMS OF ELECTROMAGNETIC AND ACOUSTIC WAVE THEORY Proceedings
+513584	Coupled and separated finite-difference calculations of seismo-acoustic wave propagation.
+513616	Non-splitting PML Absorbing Boundary Conditions in Reverse-time Migration of Acoustic Waves	10.3969/j.issn.1672-7940.2015.05.003
+513699	On the sole linear mechanism of acoustic wave generation by vortical perturbations in shear flows
+513783	Generalized Dual Space Indicator Method for Inverse Scattering of Acoustic Waves in a Stratified Medium
+513841	Solution of an Inverse Scattering Problem for the Acoustic Wave Equation in Three-Dimensional Layered Media	10.1134/s0965542516120034
+513848	The approximation of second-order miniterm approximation acoustic wave equation via homotopy analysis method
+513894	Formation of Hydro-acoustic Waves in Weakly Compressible Fluid Interacting with Viscous Weakly Compressible Seabed
+513906	Accurate solutions of elastic and acoustic waves propagation problems by the linear elements with reduced dispersion
+513913	Implementation of operator upscaling for the variable density acoustic wave equation in the IWAVE inversion framework
+513952	An improved staggered finite-difference method for acoustic wave simulation in viscoelastic media with a rugged free sur
+513981	Title: INVESTIGATION OF FLAME-ACOUSTIC WAVE INTERACTION AXIAL SOLID ROCKET OCA contact: David B. Bridges Sponsor technic
+514061	Emission of acoustic waves in the atmosphere of concentrated sources and evolution of spatially modulated waves and boun
+514099	Three-dimensional finite-di ff erence frequency-domain visco-acoustic wave modeling in vertical transversely isotropic m
+514175	Interaction of Acoustic Waves with Boundary	10.1007/978-3-319-63781-5_7
+514183	Regions of high correlation of acoustic waves in oceanic waveguides	10.1007/s11141-011-9307-3
+514317	Exact description of nonlinear three-dimensional acoustic waves in barotropic gas	10.1134/s1063771010050039
+514384	Using the Effects of Acoustic wave Interaction with Charged by Atmospheric Aerosols to As-sess the Electrical State of t	10.17516/1999-494x-2016-9-8-1153-1161
+514522	3D Acoustic Wave Modelling with a Globally Optimal Finite-difference Scheme Based on Least Squares	10.3997/2214-4609.20140815
+514560	Frequency-domain mesh-free finite difference operator for visco-acoustic wave equation	10.3997/2352-8265.20140211
+514607	Scale analysis for an atmosphere flow
+514653	On acoustic wave generation in uniform shear flow	10.1088/1751-8113/49/29/295501
+514670	Convolution Approximating Perfect Matched Layer Absorbing Boundary Condition of 3D Scalar Acoustic Wave Equation	10.4028/www.scientific.net/amr.971-973.1095
+514697	A New Optimization Difference Algorithm Based on Fly Fruit	10.2991/iceeg-16.2016.56
+514734	1.5D Acoustic Wave Equation Modeling using Finite-Difference Method in Time Domain for CMP Synthetic Gathers	10.1190/segam2015-5900931.1
+514735	Generation of acoustic waves by a vorticity wave in a shear flow	10.1134/s0015462815040110
+514742	Анализ эффекта аномальной прозрачности границы раздела вода-воздух	10.31857/s032079192002015x
+514817	Exact single-sided inverse scattering in three-dimensions	10.1190/segam2013-0054.1
+514850	Solving coefficient of acoustic wave equation by inverse scattering iterative method	10.1190/segj092009-001.46
+514864	An image method for a sphere in an acoustic waveguide	10.1088/0266-5611/28/5/055006
+514931	S191014 The effect of the acoustic waves to the shockwaves in front of a hemisphere model	10.1299/jsmemecj.2011._s191014-1
+514946	A model for Thundercloud Charge Separation	10.4038/sljp.v13i2.5432
+514965	A Novel Idea of Coherent Acoustic Wave-Induced Atmospheric Refractivity Fluctuation and Its Applications	10.5772/intechopen.70996
+514995	ON THE ANISOTROPY OF THE LINEAR MECHANISM OF AERODYNAMIC SOUND GENERATION BY VORTICAL PERTURBATIONS IN SHEAR FLOWS	10.1615/tsfp10.1020
+515062	Simulation of nonlinear acoustic waves based on the semi-Lagrangian method.	10.1121/1.3384098
+515079	Meshless RBF based pseudospectral solution of acoustic wave equation
+515110	Acoustic Wave Equations for a Virtual Source Shift	10.3997/2214-4609.201400684
+515123	The Second SREE Conference on Engineering Modelling and Simulation ( CEMS 2012 ) Perfectly matched layer absorbing bound
+515176	Acoustic Wave Modelling in Frequency Domain with Irregular Topography	10.3997/2214-4609.201700770
+515177	Numerical model of nonlinear acoustic wave propagation in seabed	10.1121/1.3654331
+515206	Profile reconstruction of a continuously-stratified layer from reflection data on acoustic waves	10.24423/aom.320
+515260	Space discretization using the wavelet-Galerkin Method for the solution of the acoustic wave equation in seismic modelin	10.1109/rioacoustics.2015.7473590
+515414	Observing the effect of morphology on the elastic properties of new snow using a non-contacting laser ultrasound system	10.1017/jog.2026.10138
+515465	Effects of liquid pore water on acoustic wave propagation in snow as a Biot-type porous material
+515628	Inverse Scattering in the Low-Frequency Region by Using Acoustic Point Sources	10.5772/21820
+515681	SCATTERING OF ACOUSTIC WAVES BY TURBULENCE	10.25144/22298
+515687	Viscoacoustic wavefield reconstruction inversion
+515764	The fast-traveling shock acoustic waves triggered by the 2017 North Korean missile
+515796	A Semi-Analytical Method for Solving Non-Linear Multi-Dimensional Acoustic Wave Equations	10.18280/mmep.111230
+515842	A Novel Idea of Coherent Acoustic Wave-Induced Atmospheric Refractivity Fluctuation and Its Applications	10.5772/intechopen.70996
+515846	ACOUSTIC WAVE PROPAGATION IN RANDOM MEDIA USING THE PARABOLIC EQUATION AND GREEN'S FUNCTION	10.25144/21951
+515859	INTENSITY FLUCTUATIONS OF AN ACOUSTIC WAVE PROPAGATING THROUGH THERMAL TURBULENT FIELDS	10.25144/21819
+515889	On the recovery of boundary impedance for 3-dimensional obstacle by acoustic wave scattering using modified Kaczmarz ite	10.1016/j.apnum.2025.08.010
+515923	A Novel Idea of Coherent Acoustic Wave-Induced Atmospheric Refractivity Fluctuation and Its Applications A Novel Idea of
+515932	Two-Dimensional Low Frequency Scattering of Acoustic Wave by a Rough Surface	10.1201/9780429319426-14
+515960	Application of Acoustic Wave Measurement System in Water and Rain Monitoring of Reservoir	10.35534/mcta.0402007
+515962	Dynamic Inverse Problems for the Acoustic Wave Equation	10.1007/978-3-030-57784-1_2
+516000	A Source Problem for the Helmholtz Equation via a Dirichlet-to-Neumann Map	10.1155/2021/2298192
+516044	The Linear Sampling Method for an Open Crack and an Impenetrable Obstacle	10.1002/mma.70367
+516056	Acoustic scattering and the exact Green function.	10.1121/10.0014346
+516061	Random noise attenuation on finite-difference wave propagation using fuzzy transform
+516184	An omnidirectional seismic image extension	10.1088/1361-6420/acb285
+516204	Simulation of acoustic wave equation in viscoelastic media by ONADM method	10.1088/1755-1315/384/1/012113
+516221	Upscaling acoustic wave equation using renormalization group theory	10.1190/image2022-3744890.1
+516242	Stability with respect to domain of the low Mach number limit of compressible heat-conducting viscous fluid	10.5817/am2023-2-231
+516277	Features of propagation in the atmosphere of nonlinear acoustic disturbances from pulse sources	10.31857/s0320791924030122
+516312	Simultaneous density-velocity inversion by extended Gel'fand-Levitan-Marchenko solution in layered acoustic media for ob
+516328	Frequency-Domain Finite Difference Heterogeneous Multiscale Method for Acoustic Wave Modelling	10.3997/2214-4609.202011196
+516339	Acoustic Tunnelling of Internal Gravity waves in the stratified fluids	10.24297/jap.v15i0.8051
+516356	Out-of-plane enhancement in a discrete random halfspace	10.1080/17455030.2020.1849866
+516420	Simulation of the Acoustic Wave Impact on the Marine Mammal Brain, Taking the Skull Geometry into Account	10.32603/2071-8985-2024-17-1-42-47
+516443	The imaginary part of the scattering Green function: monochromatic relations to the real part and uniqueness results for
+516446	Acoustic Wave Inversion	10.1002/9781119741602.ch5
+516478	A Modified PML in Discontinuous Galerkin FEM Wave Simulation in Isotropic Media with Sharp Undulating Surface	10.3997/2214-4609.202011247
+516508	Modeling of airborne ultrasound reflection from water surface waves	10.1121/10.0016114
+516555	Акустические характеристики автоколебательного процесса, возникающего при взаимодействии сверхзвуковой недорасширенной с	10.21883/jtf.2020.05.49172.345-19
+516609	Well-Posedness and Convergence Analysis of PML Method for Time-Dependent Acoustic Scattering Problems Over a Locally Rou	10.48550/arxiv.2301.06686
+516681	Using the frequency-difference autoproduct to regain coherence in rough surface scattering	10.1121/1.5136686
+516686	Numerical Simulation of Acoustic Scattering by a Rotating Cylinder Based on the Enhanced Optimized Scheme	10.1088/1742-6596/2329/1/012001
+516707	Full discretization error analysis of exponential integrators for semilinear wave equations	10.1090/mcom/3736
+516721	Historical Background of Surface Scatter Theory	10.1117/3.2530114.ch3
+516808	Frequency-domain acoustic wave modeling using regularized preconditioning iterative method	10.6038/cjg2019m0101
+516829	Algorithms for numerical solution of integral equations of three-dimensional scalar diffraction problem	10.1088/1742-6596/1392/1/012040
+516833	Computing fractional Laplacian visco-acoustic wave equation using Grünwald-formula based radial basis collocation method	10.1190/segam2019-3216869.1
+516897	2D nonlinear Acoustic Wave equation in heterogeneous fluid	10.55592/cilamce.v6i06.10254
+516912	Numerical Simulation of Wave Equation Using the Finite Difference Method with Variable Refined Grid in Complex Near-surf	10.1088/1742-6596/2651/1/012138
+516925	Spectral energy cascade in nonlinear acoustic and thermoacoustic waves	10.1121/2.0000866
+516956	High-fidelity target scattering simulations and application to objects recognition	10.1121/10.0040700
+517116	Reducing Numerical Dispersion with High-Order Finite Difference to Increase Seismic Wave Energy	10.5614/j.eng.technol.sci.2023.55.4.5
+517129	Amplitude behavior in low-rank acoustic modeling	10.22564/brjg.v40i5.2143
+517203	Fourier Analysis of Thermoacoustic Instability in Lean Combustion Engines	10.1137/25s1758295
+517210	An overview of the sediment acoustic models and their experimental validations	10.1121/1.5068563
+517313	Assessment of a Hybrid LES-CAA Method for Predicting Flame Responses in Swirl-Stabilized Combustion Under Various Acoust	10.1115/1.4069574
+517322	Sketching and Stacking With Random Fork Based Exact Signal Recovery Under Sample Corruption	10.1109/access.2020.3024565
+517391	Acoustic Pressure Signals Observed at 90 m and 130 m from the Return Strokes of Rocket-triggered Lightning	10.1109/icops58192.2024.10626161
+517428	DESIGN OF DETECTING ACOUSTIC WAVES AT THE EXERCISE SMART MINE USING ACOUSTIC SENSOR	10.37875/asro.v11i2.270
+517461	EXPERIMENTAL CHARACTERISTICS OF AN ATMOSPHERIC-FIBER LASER SYSTEM FOR DETECTING ACOUSTIC INFRASOUND VIBRATIONS IN GEOECO	10.15372/aut20230608
+517480	Isentropic Formulation of the Linearized Euler Equations For Perfectly Premixed Combustion Systems	10.1115/gt2021-60055
+517501	Solving the non-linear Riccati equation for the 1D plane-wave reflection response from a velocity gradient interface by 	10.1190/geo2022-0186.1
+517591	Experimental Study of the Dynamic Responses of an Asymmetric Two-Dimensional Bunsen Flame	10.33737/gpps19-bj-107
+517608	Imaging Diagnositics of Combustion Instability in Premixed Swirling Combustion	10.33737/gpps19-bj-104
+517632	Numerical Analysis of Combustion Instability in Annular Combustion Chamber with Spatially Distributed Heat Release Rate 	10.33737/gpps19-bj-072
+518046	Quantitative error assessment of radiative transfer approximations of acoustic wave energies in unbounded and bounded ra	10.1016/j.wavemoti.2026.103715
+518480	Direct sampling method for inverse acoustic wave obstacle scattering problems	10.1088/1742-6596/3119/1/012001
+518603	Increasing stability for inverse acoustic source problems
+518654	Singular limits for non-isentropic compressible rotating fluids
+518677	Boundary observability for gas giant metrics
+518878	Wave-DNA: A software tool for simulating nonlinear acoustic waves emitted by moving boundaries	10.1016/j.softx.2025.102101
+518912	Propagation of Pulsed Acoustic Waves in the Surface Layer of the Atmosphere: Part 1. Influence of Physicochemical Charac	10.1134/s0001433825700847
+519032	Low Mach number limit of the compressible Navier-Stokes system for large initial date with critical regularity on the to
+519078	On uniqueness of inverse conductive scattering problem with unknown embedded obstacles	10.1016/j.jde.2026.114101
+519159	Frequency-dependent contraction rates for the Bayesian method to the inverse source problem	10.1112/tlm3.70031
+519181	Global strong solutions to the $3$D rotating compressible Navier--Stokes--Korteweg system for large data in the critical
+519207	Nonlinear stability threshold for 3D compressible Couette flow	10.1007/s00220-025-05519-8
+519227	Resonant solutions and (in)stability of the linear wave equation
+519405	Anelastic approximation for the degenerate compressible Navier--Stokes equations revisited
+519437	Hölder-Logarithmic Stability and Convergence Rates for an Inverse Random Source Problem	10.48550/arxiv.2602.20822
+519483	VARIATIONAL APPROACH FOR IDENTIFYING ENVIRONMENTAL PARAMETERS VIA INVERSE ANALYSIS OF ACOUSTIC WAVE PROPAGATION	10.55452/1998-6688-2026-23-1-265-280
+519534	The temporal domain derivative in inverse acoustic obstacle scattering	10.1007/s00211-025-01481-8
+519726	Simulation of acoustic waves in 2D circular regions using the multi-block structured grid finite-difference method	10.1016/j.eqs.2025.08.005
+519740	The Application of the Linearization Method to the Numerical Solution of the Inverse Kinematic Problem in Vertically Inh	10.1109/apeie66761.2025.11289429
+519775	ОБРАТНЫЕ ЗАДАЧИ ГЕОЛОКАЦИИ В МОНИТОРИНГОВЫХ СИСТЕМАХ	10.15372/aut20250307
+519778	Parametric Instabilities in Time-Varying Compressible Linear Flows	10.3390/fluids10010018
+519861	A localized radial basis function-based approach for quenching phenomenon of two-dimensional semilinear wave equation	10.1108/hff-11-2025-0872
+519990	GPU Accelerated Transducer-Field Calculation using the Traditional Born Series Formulation for Realistic Media
+520105	A Structure-Preserving PML-Domain-Embedding Method for Acoustic Wave Scattering by Moving Objects
+520251	Counterexamples to Strichartz estimates and gallery waves for the irrotational compressible Euler equation in a vacuum s
+520415	Improved Response Function for Low-Order Modeling of Longitudinal Combustion Instabilities	10.2514/1.b40246
+520466	Nonresonance, near resonance, and exact resonance in steady-state acoustic-gravity wave systems	10.1063/5.0279178
+520638	Well-posedness and potential-based formulation for the propagation of hydro-acoustic waves and tsunamis	10.1051/m2an/2024076
+520642	Impact of species diffusion on the attenuation of acoustic waves in multi-component planetary atmospheres.	10.1121/10.0042249
+520757	Numerical Simulation of Time Domain Thermoacoustic Wave Equation Using the FDTD Method with Comparison to the k-Space Ps	10.11648/j.ajmp.20261503.12
+520771	Multistage Grid-Characteristic Method of Increased Order of Accuracy for Acoustic Problems	10.23947/2587-8999-2025-9-3-7-15
+520790	Investigation of grid convergence in hydroacoustic signal simulation problem in the COMSOL Multiphysics	10.62669/17270227.2025.1.6
+520822	Acoustic instability of a circular vortex with a smoothed vorticity profile in the subsonic and supersonic case	10.7868/s3034500625050095
+539424	Experimental Investigation on Measuring Sound Absorption in the Water Medium Containing Suspended Sediment Particles	10.1109/icemi.2009.5274663
+557343	Filter surface acoustic waves.
+557630	The mixing length ratio, Eddy diffusivity, and acoustic waves	10.1007/bfb0034589
+557749	Acoustic Waveform Tomography : A Blind Test on A Synthetic Dataset
+557902	Finite difference modeling of acoustic wave in two-phase and elastic media
+558248	SOME NUMERICAL RESULTS OF ONE-DIMENSIONALINVERSION FOR ACOUSTIC WAVESUSING DIFFERENCE METHOD
+558939	Some properties of far field patterns of acoustic waves in an inhomogeneous medium	10.1007/bf02015154
+559029	Determination of the coherent condition for the scattering of an acoustic wave with an arbitrarily shaped wavefront by a	10.1190/1.1442396
+559240	Elastic mean free path of acoustic waves in randomly inhomogeneous media	10.1117/12.131938
+559406	Linear and nonlinear acoustic wave propagation in the atmosphere	10.1137/0910032
+559525	Space-time-frequency analysis of the scattered acoustic wave field from elastic shells recorded by bistatic sonar system	10.1121/1.3248680
+559546	Acoustic wave propagation employing Gaussian wave packets	10.1121/1.2026550
+559623	Velocity field and source function inversion for the acoustic wave equation	10.1190/1.1889961
+559714	Frequency-domain Acoustic Wave Modeling Using a Hybrid Direct-iterative Solver Based on a Domain Decomposition Method	10.3997/2214-4609.20147777
+559865	Inverse scattering of acoustic waves by two elastic shells in water	10.1121/1.425307
+560018	Seismoacoustic Waves in Water-Covered Sand
+560283	Acoustic Waves in a Three-Dimensional Stratified Atmosphere
+560350	Acoustic wave propagation and inversion of physical parameters
+560368	Scattering and excitation of acoustic waves by turbulent flames
+560379	Electrokinetic Transduction of Acoustic Waves in Ocean Sediments	10.21236/ada628874
+560398	2-D ROBUST ITERATIVE VELOCITY INVERSION OF ACOUSTIC WAVE EQUATION
+560441	2.5-D ACOUSTIC WAVE MODELING BASED ON QUASI-CYLINDRICAL COORDINATE
+560449	Analysis of Acoustic Wave Transmission through Turbulent , Premixed
+560511	Properties of the far field operator for time harmonic acoustic waves	10.1016/j.amc.2005.06.008
+560560	The reconstruction of scattering domain with a corner of acoustic waves
+560625	Effect of Water Content and Sea Salt on Seismoacoustic Waves in Beach Sand
+560735	Reflection of Electro magnetic Waves Caused by Acoustic Waves in the Atmosphere
+560804	A Method for Recovering the Shape for Inverse Scattering Problem of Acoustic Waves
+560980	Analysis of the migration aperture of the forward modeling based on acoustic wave equation
+560985	Downward Continuation of Seismic Wavefield with Topography From 2-D Acoustic Wave Equation
+561010	Integral trace and 1-D velocity inversion of acoustic wave equation based on born scattering
+561041	Recovering the acoustic wave impedance coefficient from the incomplete far field pattern data
+561046	Nonlinear Effects in the Propagation of Intense Acoustic Waves in Atmosphere Sounding Problems	10.1615/telecomradeng.v52.i10.210
+561057	Characteristics of the radiation of acoustic waves by fast moving sources in a turbulent medium
+561059	Characteristics of the radiation of acoustic waves by fast moving sources in a turbulent medium	10.1016/0967-0653(93)94564-f
+561238	A Differential Continuation－Regularization Method for Solving Inverse Problems of Acoustic Wave Equations
+561244	Inverse problem for the acoustic wave equation: a probabilistic approach to approximations and uniqueness	10.1016/s0096-3003(00)00022-9
+561255	Three Dimensional Inverse Problems of the Acoustic Wave Equation with Variable Density and Compressibility
+561289	NUMERICAL DISPERSION RELATION OF 3-D ACOUSTIC WAVE EQUATION AND ITS PRESTACK AND AFTERSTACK FORWARD MODELING
+561341	Side-Scan SONAR를 기반으로 하는 초음파 산란에 대한 연구 = A study on the scattering of an acoustic wave based on a Side-Scan SONAR
+561344	Wavefield replacement in 3D prestack forward modeling based on one way acoustic wave equation of frequency domain
+561357	The effect of one-dimensionality' on propagation of a nonlinear acoustic wave from a point source in the atmosphere
+561368	NUMERICAL SOLUTION FOR THE DIRECT AND INVERSE SCATTERING OF ACOUSTIC WAVE BY A SMALL PERTURBATION OF THE SOFT SPHERE	10.1142/9789812792327_0004
+561395	Seismic and acoustic wave propagation in the heterogeneous media : application to wave scattering and T-wave excitation
+561591	Acoustic Waves in Planetary Atmospheres	10.1119/1.1474150
+561632	Lidar-Acoustic Sounding of the Atmosphere	10.1364/orsa.1991.otha6
+561634	Remarks on the Inverse Scattering Problem for Acoustic Waves	10.1007/978-3-662-08966-8_8
+561643	Efficient iterative solution of the 3D acoustic wave equation	10.3997/2214-4609.201405073
+561664	On Minimax Estimation in the Problems of Acoustic Wave Diffraction	10.1615/jautomatinfscien.v31.i1-3.230
+561665	Occurrence of Caustics for High-Frequency Acoustic Waves Propagating Through Turbulent Fields 1	10.1007/978-1-4612-2792-2_27
+561674	Scattering of Acoustic Waves in Randomly Inhomogeneous Media by Means of the Small Perturbations Method	10.1007/978-1-4615-9573-1_84
+561681	1D-imaging of velocity for acoustic waves with multi-scale operator	10.1007/bf02652000
+561725	Space-time mesh refinement for 1D acoustic wave equation	10.1190/1.2792900
+561789	On Instability of Acoustic Waves Propagating in Stratified Vortical Flows	10.1299/jsmeb.45.79
+561848	High Pressure and Supercritical Combustion: Interactions of Jets with Acoustic Waves	10.21236/ada405725
+561884	Acoustic wave scattering from a randomly rough surface	10.1139/p96-093
+561950	Weak Scattering Acoustic Wave Field Analysis Using Backward Propagation Rytov Transform	10.1143/jjap.36.3203
+561986	Transient acoustic wave modeling with higher-order WKBJ asymptotic expansions and symbolic manipulation.	10.1121/1.403419
+562024	Variation method for acoustic wave imaging of two dimensional targets	10.1007/bf02437871
+562107	The scattering of acoustic waves by small, surficial inhomogeneities	10.1121/1.401279
+562124	ANALYSIS OF TIME-DOMAIN ACOUSTIC WAVEFIELDS IN HORIZONTALLY CONTINUOUSLY LAYERED CONFIGURATIONS BASED ON THE MODIFIED CA	10.1142/s0218396x93000111
+562130	Rayleigh scattering to study acoustic waves in a turbulent jet flow	10.1121/1.4780025
+562134	Propagation of acoustic waves in randomly inhomogeneous media	10.1117/12.222771
+562150	Estudo de formas implementacionais da equação da onda imagem para remigração em profundidade	10.1590/s0102-261x2008000400009
+562158	Absorbing Boundary Conditions For an Acoustic Wave Based Seismic Migration	10.1190/1.1826287
+562159	Acoustic wave reflection from a rough surface over a random fluid half-space	10.1121/1.428878
+562199	Nonreflecting Boundary Condition for the Helmholtz Equation
+562214	Multifrequency analysis of underwater acoustic waves reflected by complex media: principles and water tank experiments	10.1109/oceanse.2005.1513149
+562234	Determination of transient acoustic wave fields in continuously layered media using the modified Cagniard method	10.1121/1.2029728
+562288	Tollmien-Shlichting and sound waves interaction: general description and nonlinear resonances
+562294	Scattering of acoustic waves from rigid targets in stratified waveguides	10.1121/1.414194
+562298	Vector subspace methods in inverse acoustic wave scattering	10.1121/1.4780237
+562319	The acoustic wave propagation in a turbulent combusting flow	10.1121/1.2934115
+562326	The acoustic wave propagation equation in a turbulent combusting flow	10.1121/1.2934115
+562352	On the horizontal structure of a field in separate modes radiated by a parametric antenna in axially nonuniform acoustic	10.1121/1.424561
+562656	Acoustic wave inversion using incomplete data in a stratified ocean	10.1121/1.417483
+565251	Factorization method for inverse obstacle scattering problem in three-dimensional planar acoustic waveguides	10.1088/1674-1056/27/10/100203
+565314	Methods and means of measuring the kinematic characteristics of acoustic waveguides	10.37102/1992-4429_2025_54_04_08
+565825	Acoustic vortex appearing at the pre-steady state and disappearing at the steady state in organ pipes	10.1121/1.429186
+566035	Push the Limit of Acoustic Indoor Fire Monitoring	10.1109/infocom55648.2025.11044751
+566084	3-D Frequency-Domain Acoustic Wavefield Simulations Based on Deep Transfer Learning Preconditioned BiCGSTAB Solvers	10.1109/tgrs.2025.3612355
+566184	Research on Real-Time Rainfall Intensity Monitoring Methods Based on Deep Learning and Audio Signals in the Semi-Arid Re	10.3390/atmos17020131
+566257	Propagation mechanisms and identification of acoustic vortex affected by oceanic reflection and refraction	10.1063/5.0302278
+566309	A memory-efficient adjoint method to enable billion parameter optimization on a single GPU in dynamic problems	10.1007/s00158-025-04237-y
+567860	Investigation of intensity and phase fluctuations of an acoustic wave after crossing thermal turbulence
+569530	Relation of sound absorption and shallow water modal attenuation to plane wave attenuation	10.1121/1.3245880
+578036	Reflectivity of a Layer with Arbitrary Profiles of Density and Sound Velocity	10.1007/978-1-4613-1871-2_36
+578123	The Integration of delta prime (f) in a Multidimensional Space
+579294	Fourier decomposition of a plane nonlinear sound wave and transition from Fubini’s to Fay’s solution of Burgers’ equatio	10.1063/1.1309185
+579349	Numerical simulation of acoustical shock waves: Beyond the parabolic approximation.	10.1121/1.4783893
+580048	Low-frequency dispersion computations by compound-matrix propagation	10.1121/1.425546
+580224	Theory for attenuation and dispersion of acoustic propagation through a muddy medium	10.1121/10.0007542
+581335	2D mode equations with the resonant mode interaction
+583343	On the vanishing electron-mass limit in plasma hydrodynamics in unbounded media	10.1007/s00332-012-9134-5
+585212	Complex frequency full waveform inversion using a fast 3D frontal solver
+585288	Higher-order topological sensitivity for acoustic and elastodynamic inverse scattering
+585529	Nonlinear three-wave interaction in marine sediments	10.3103/s1541308x12030077
+585949	Wave Propagation in Random Waveguides with Long-Range Correlations	10.4310/cms.2018.v16.n6.a4
+586194	Acoustic wave propagation in 3D unbounded randomly-fluctuating media: observation for varying wavelength, correlation le
+586381	Description of a boundary layer phenomenon in acoustic media with a multi-scale expansion. Application
+586471	The linear sampling method in a waveguide: A modal formulation	10.1088/0266-5611/24/1/015018
+586531	HPC Implementations on SEM46: A 3D Modeling and Inversion Code for Anisotropic Visco-Elastic Coupled Acoustic Media	10.3997/2214-4609.2022615011
+586891	Quantitative assessment of the validity range of radiative transfer approximations of acoustic wave energies in unbounde
+586930	Air detection in an oyster
+587249	A robust absorbing layer method for anisotropic seismic wave modeling	10.1016/j.jcp.2014.09.007
+587335	Wave propagation in 3D unbounded random media: comparison of energies predicted by the wave equation in a heterogeneous 
+587402	Multiparameter identification of a lossy fluid-like object from its transient acoustic response	10.1080/17415977.2013.867485
+587497	Acoustic-vorticity coupling in linear flows using Wentzel-Kramers-Brillouin (WKB) method
+587542	On a boundary layer phenomenon in acoustic media
+587557	Wave propagation in 3D unbounded random media: comparison of energies predicted by the wave equation in a heterogeneous 
+587606	Inversion of synthetic and experimental acoustical scattering data for the comparison of two reconstruction methods empl	10.1016/s0041-624x(00)00054-8
+587920	Wave propagation in 3D unbounded random media: comparison of energies predicted by the wave equation and the radiative t
+587939	Acoustic inverse scattering using topological derivative of far-field measurements-based L2 cost functionals	10.1088/0266-5611/29/7/075012
+588073	Model based target classification for high frequency - high resolution imaging sonar
+588243	Multi-level, Multi-frequency, compressed Full Waveform Inversion
+588298	Low Order Modeling of High-Frequency Combustion Instabilities in Liquid Rocket Engines	10.70675/31761767z3506z4985z9474zf30b4ff89686
+588302	Multi-level, multi-frequency, compressed full waveform inversion in 3D including attenuation
+588334	Axis retrieval of a supersonic source in a reverberant space using time reversal	10.1016/j.jsv.2017.04.032
+588648	Theory and Modelling of Isotropic Turbulence: From Incompressible through Increasingly Compressible Flows	10.3390/atmos15081000
+588779	Role of hydrodynamic instabilities in high-frequency transverse thermoacoustic instabilities in a dual-swirl H2 burner	10.1016/j.proci.2025.105837
+588827	Schémas numérique d'ordre élevé en temps et en espace pour l'équation des ondes du premier ordre. Application à la Rever	10.70675/9257a07dz4fa1z4ca2za513z2829912949ac
+588859	Anelastic Limits for Euler Type Systems	10.1093/amrx/abq012
+588892	On the justification of topological derivative for wave-based qualitative imaging of finite-sized defects in bounded med	10.1108/ec-08-2021-0471
+589139	Propagation des ondes : approches espace et ondelette
+589627	Estimation du coefficient d'atténuation des ondes acoustiques de compression au sein d`une structure sédimentaire multi-
+589899	PROPAGATION ACOUSTIQUE SOUS-MARINE EN PRÉSENCE D'UNE HOULE	10.1051/jphyscol:19902235
+590163	Emploi des profileurs acoustiques à effet Doppler (aDcp) pour étudier la structure des écoulements en rivière
+590629	Identification du signal source dans un problème de transmission
+590676	A journey with Bill Kuperman from ocean acoustics to structural health monitoring	10.1121/10.0038375
+590683	Large-eddy simulation and acoustic analysis of a swirled staged turbulent combustor	10.2514/1.14689
+590797	CONTRIBUTION À LA CONNAISSANCE DE L'INFLUENCE DES ÉCOULEMENTS TURBULENTS SUR LA DIFFUSION ULTRASONORE PAR UN FOND RUGUEU	10.1051/jp4:19921211
+590830	Frequency dependence of phase speed, group speed and attenuation in water-saturated sand: laboratory experiments.	10.1109/joe.2008.927584
+591056	H\"older-Logarithmic Stability and Convergence Rates for an Inverse Random Source Problem	10.48550/arxiv.2602.20822
+591156	Propagation of singularities and inverse problems for the viscoacoustic wave equation
+591265	Influence of the geopathic stress wave on acoustics of halls	10.48465/fa.2020.0258
+591476	Applications of ML-Based Surrogates in Bayesian Approaches to Inverse Problems	10.48550/arxiv.2310.12046
+592015	Disturbance energy transport and sound production in gaseous combustion	10.1017/jfm.2012.264
+592027	Analytical model for the prediction of pulsations in a cold-gas scale-model of a Solid Rocket Motor	10.1016/j.jsv.2018.01.025
+592130	Une méthode d'inversion non linéaire pour l'imagerie sismique haute résolution
+592138	Strong Azimuthal Combustion Instabilities in a Spray Annular Chamber With Intermittent Partial Blow-Off.	10.1115/1.4037824
+592194	Unified limit-cycle amplitude prediction and symmetry-breaking analysis of combustion instabilities	10.1017/jfm.2025.10
+592201	Experimental and theoretical estimation of acoustic energy source terms and instability growth rates in an annular combu	10.1016/j.proci.2024.105204
+592227	Etude de schemas numeriques pour des modeles de propagation d'ondes en milieux heterogenes
+592245	Experiments on symmetry breaking of azimuthal combustion instabilities and their analysis combining acoustic energy bala	10.1017/jfm.2024.307
+592405	Effect of air preheating temperature on the dynamic behaviour of a swirled spray flame	10.1016/j.proci.2024.105383
+592726	Prédiction des faciès sédimentaires dans un continuum terre-mer. Apport de la modélisation sismique appliquée à la Plain
+592729	Investigation of combustion instabilities in annular systems combining symmetry breaking experiments, systematic flame d	10.70675/bd6ea884z059cz47d5za1dezc98f14b903f7
+592766	Time-Domain Full Waveform Inversion using advanced Discontinuous Galerkin method.
+592893	Tomographie acoustique : Contexte, bilan, perspectives et outils de recherche expérimentale
+592921	Exploitation de la cohérence locale des données sismiques pour l'imagerie du sous-sol
+593557	Measurements of Sound Absorption and Sound Speed in Water Saturated Glacial-Fluvial Sediments
+594593	The investigation on measuring the coefficient of sound absorption at 20-60 kHz in turbid seawater	10.1109/ultsym.2008.0350
+594724	The research on measuring the coefficient of sound absorption in turbid seawater	10.1121/1.2936072
+595051	Effect of pressure on sound absorption in seawater at 0°C	10.1121/1.2027330
+595164	The experimental investigation on measuring sound absorption in the seawater containing suspended sediment particles	10.1109/icemi.2009.5274663
+600899	Sound Propagation through an Underwater Bubble Layer with Transition Sublayers	10.1142/9789814447102_0026
+601094	Acoustics Seminar Abstracts 1996 University of Texas at Austin Sound Propagation in Water-Saturated Sand
+601146	SOUND PROPAGATION IN SINGLE-LAYER TARGETS USING BIO-INSPIRED ULTRASOUND WITH POTENTIAL APPLICATIONS IN GEOPHYSICS	10.25144/17418
+601165	Numerical Study of Nonlinear Sound Propagation through Different Fluid Layer for Application to Underwater Technology
+601288	Sound Propagation and Scattering in Random Moving Media	10.1007/3-540-45880-8_5
+601774	Reflection Characteristics of a Near-Interface Cavity in Ice at Supercritical Incidence	10.1155/2019/2143487
+602979	Spatial Undersampling SAS Imaging Algorithm Utilizes Dual Carrier Frequency Azimuth Compressed Sensing	10.1109/oceans51537.2024.10682383
+603560	Valerian Il’ich Tatarskii (on his 90th birthday)	10.3367/ufne.2019.08.038659
+603567	A bubble population model in the analog ship wake	10.2991/iiicec-15.2015.375
+604299	SCATTERING OF HIGH-FREQUENCY ACOUSTIC ENERGY FROM DISCRETE SCATTERERS ON THE SEAFLOOR: GLASS SPHERES AND SHELLS	10.25144/18402
+605012	The acoustic energy conversion efficiency of a single raindrop	10.1121/1.5014792
+605121	Directivity control of underwater sound reception inspired by the finless porpoise.	10.1121/10.0042246
+605280	Shock formation distance-A design parameter for high power acoustic energy transfer systems	10.1121/1.5147105
+605583	Measured acoustic energy and neural network models for low-speed water entry by steel spheres.	10.1121/10.0042826
+609470	Symmetry groups of geodesic equations with applications in water waves
+610863	Detection of Acoustic Sources Using Time-Reversal Methods
+610895	Acoustic room de-reverberation using time-reversal acoustics
+611084	Multi-path propagation of acoustical wave and time reversal field in a solid plate
+611197	A Basic Study of Utilization of Time Reversal Process for Ambient Noise Imaging Using Acoustic Lens
+611242	Effect of atmospheric turbulence on the interference of acoustic waves due to the presence of a boundary.	10.22215/etd/1977-00190
+611391	On the effect of mean flow profile , wavelength and array length on focal-resolution of a quadrupole source using aeroac
+611566	Time - Domain Analysis of Acoustic Wave Propagation, Diffraction And Radiation	10.1007/978-1-4613-2523-9_61
+611925	Kinetic description of sound absorption in the atmosphere	10.1121/1.1914055
+612033	Nonlinear Theory of Sound Propagation through a Random Medium	10.1121/1.1981755
+612547	Harmonic Distortion of Initially Sinusoidal Plane Wave	10.1121/1.2143283
+612748	A single-sided representation for passive and active Green's function retrieval, time-reversal acoustics, and holographi	10.1121/1.4987220
+612803	Sponge-layer damping techniques for enhancing the resolution and localization accuracy of acoustic time-reversal simulat	10.1121/10.0008095
+612893	A finite-element based implementation of time-reversal and phase-conjugation acoustic source localization techniques in 	10.1121/10.0008104
